@@ -1,8 +1,16 @@
 # Build status
 
-**The build machine is not running.**
+![Progress of the build](progress.png)
 
-Last check: 2026-12-23 12:45 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+**Building llvm**
+
+| Stage | Progress | |
+| --- | --- | --- |
+| 1. Compiler and C library | `####################` | 7 of 7 |
+| 2. Temporary system | `####################` | 34 of 34 |
+| 3. Packages | `##########..........` | 224 of 415 |
+
+Last check: 2026-12-23 12:56 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -62,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 12:47 | docs: unlocking the screen, forgetting a WiFi network |
 | 23.12. 12:20 | Moth OS: lock screen with a picture of its own and a visible ring |
 | 23.12. 12:10 | podman: do not pass our SOURCES to its Makefile |
 | 23.12. 11:58 | Moth OS: backgrounds are a package of their own |
@@ -71,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 11:12 | Correct the build order |
 | 23.12. 11:12 | Add recipes for Qt 6, KDE Frameworks and Plasma |
 | 23.12. 11:05 | Containers: firewall rules and documentation |
-| 23.12. 11:03 | Add recipes for X11, LLVM and Mesa |
 
 ## Screenshots
 
