@@ -1,4 +1,4 @@
-./configure $options --with-mini-gmp --without-cli --disable-man-doc --disable-python
+./configure $options --with-mini-gmp --with-json --without-cli --disable-man-doc --disable-python
 make
 make DESTDIR="$1" install
 rm -rf "$1/etc"
@@ -31,7 +31,7 @@ table inet filter {
 }
 EOF
 mkdir "$1/etc/nftables.d"
-mkdir -p "$1/usr/lib/nftables"
+mkdir -p "$1/usr/lib/nftables/reload.d"
 cat > "$1/usr/lib/nftables/load" <<'EOF'
 #!/usr/bin/sh
 # Loads the closed firewall first, so a mistake in one file cannot open all ports
@@ -40,6 +40,12 @@ result=0
 for file in /etc/nftables.d/*.nft; do
 	[ ! -f "$file" ] || nft -f "$file" || result=1
 done
+# Programs with rules of their own put them back after a reload
+if [ "$1" = reload ]; then
+	for hook in /usr/lib/nftables/reload.d/*; do
+		[ ! -x "$hook" ] || "$hook" || echo "$hook failed" >&2
+	done
+fi
 exit $result
 EOF
 chmod 755 "$1/usr/lib/nftables/load"
@@ -55,7 +61,7 @@ After=systemd-modules-load.service local-fs.target
 Type=oneshot
 RemainAfterExit=yes
 ExecStart=/usr/lib/nftables/load
-ExecReload=/usr/lib/nftables/load
+ExecReload=/usr/lib/nftables/load reload
 
 [Install]
 WantedBy=sysinit.target

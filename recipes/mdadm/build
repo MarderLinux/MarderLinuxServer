@@ -8,3 +8,6 @@ mkdir -p "$1/etc"
 echo 'MAILADDR root' > "$1/etc/mdadm.conf"
 # The timers of systemd start it
 install -D -m 755 misc/mdcheck "$1/usr/share/mdadm/mdcheck"
+# Without a mail program, only the journal can tell about a broken disk
+sed -i '/^ExecStart=/s/--monitor/--monitor --syslog/' "$1"/usr/lib/systemd/system/mdmonitor*.service
+grep -q -- '--monitor --syslog' "$1/usr/lib/systemd/system/mdmonitor.service"

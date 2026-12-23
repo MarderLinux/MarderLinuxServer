@@ -1,6 +1,6 @@
 # Programs find the socket here, /tmp belongs to the service alone
 sed -i 's|^#define DEFAULT_PGSOCKET_DIR .*|#define DEFAULT_PGSOCKET_DIR "/run/postgresql"|' src/include/pg_config_manual.h
-./configure $options --without-icu --with-openssl --with-pam --with-systemd --with-uuid=e2fs --with-zstd \
+./configure $options --with-icu --with-lz4 --with-openssl --with-pam --with-systemd --with-uuid=e2fs --with-zstd \
 	--with-system-tzdata=/usr/share/zoneinfo --datadir=/usr/share/postgresql
 make world-bin
 make DESTDIR="$1" install-world-bin

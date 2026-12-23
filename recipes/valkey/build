@@ -18,6 +18,8 @@ Group=valkey
 ExecStart=/usr/bin/valkey-server /etc/valkey/valkey.conf
 RuntimeDirectory=valkey
 Restart=on-failure
+# Loading and saving much data takes long
+TimeoutSec=infinity
 LimitNOFILE=10032
 PrivateTmp=yes
 ProtectHome=yes

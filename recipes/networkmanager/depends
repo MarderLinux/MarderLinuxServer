@@ -2,6 +2,7 @@ curl
 dbus
 glib
 glibc
+gnutls
 iwd
 libndp
 polkit

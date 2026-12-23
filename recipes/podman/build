@@ -14,7 +14,7 @@ cat > "$stage/etc/containers/registries.conf" <<'EOF'
 unqualified-search-registries = ["docker.io"]
 EOF
 # The firewall blocks forwarded connections, containers of root need some of them
-mkdir -p "$stage/etc/nftables.d" "$stage/usr/lib/systemd/system/nftables.service.d"
+mkdir -p "$stage/etc/nftables.d" "$stage/usr/lib/nftables/reload.d"
 cat > "$stage/etc/nftables.d/podman.nft" <<'EOF'
 # Containers may open connections and ask for names
 add rule inet filter forward iifname "podman*" accept
@@ -24,7 +24,8 @@ add rule inet filter forward oifname "podman*" ct state established,related acce
 add rule inet filter forward oifname "podman*" ct status dnat accept
 EOF
 # Loading the firewall again removes the rules of running containers
-cat > "$stage/usr/lib/systemd/system/nftables.service.d/podman.conf" <<'EOF'
-[Service]
-ExecReload=-/usr/bin/podman network reload --all
+cat > "$stage/usr/lib/nftables/reload.d/podman" <<'EOF'
+#!/usr/bin/sh
+exec podman network reload --all
 EOF
+chmod 755 "$stage/usr/lib/nftables/reload.d/podman"

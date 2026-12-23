@@ -1,4 +1,7 @@
+gcc-libs
 glibc
+icu
+lz4
 openssl
 pam
 readline

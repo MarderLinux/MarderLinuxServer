@@ -1,14 +1,15 @@
 ./configure --prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --with-libdir=lib --sysconfdir=/etc/php --localstatedir=/var \
 	--with-config-file-path=/etc/php --with-config-file-scan-dir=/etc/php/conf.d --mandir=/usr/share/man \
 	--enable-fpm --with-fpm-systemd --with-fpm-user=php --with-fpm-group=php --enable-bcmath --enable-calendar \
-	--enable-exif --enable-ftp --enable-intl=no --enable-mbstring --enable-pcntl --enable-sockets --with-curl --with-gettext \
+	--enable-exif --enable-ftp --enable-intl --enable-gd --with-jpeg --with-webp --with-freetype --with-zip --with-gmp --with-bz2 --with-sodium --enable-mbstring --enable-pcntl --enable-sockets --with-curl --with-gettext \
 	--with-gdbm --with-openssl --with-readline --with-external-pcre=no --with-zlib --with-pgsql --with-pdo-pgsql \
-	--with-mysqli --with-pdo-mysql --with-pdo-sqlite --without-pear
+	--with-mysqli --with-pdo-mysql --with-mysql-sock=/run/mysqld/mysqld.sock --with-pdo-sqlite --without-pear
 make
 make INSTALL_ROOT="$1" install
 rm -rf "$1/var" "$1/run"
 install -D -m 644 php.ini-production "$1/etc/php/php.ini"
 mkdir -p "$1/etc/php/conf.d" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d"
+printf 'mysqli.default_socket = /run/mysqld/mysqld.sock\npdo_mysql.default_socket = /run/mysqld/mysqld.sock\n' > "$1/etc/php/conf.d/mariadb.ini"
 mv "$1/etc/php/php-fpm.conf.default" "$1/etc/php/php-fpm.conf"
 mv "$1/etc/php/php-fpm.d/www.conf.default" "$1/etc/php/php-fpm.d/www.conf"
 sed -i -e 's|^listen = .*|listen = /run/php/php.sock|' -e 's|^;listen.owner = .*|listen.owner = php|' \

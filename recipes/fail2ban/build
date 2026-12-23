@@ -7,7 +7,15 @@ sed -i '1s|.*|#!/usr/bin/python3|' "$1"/usr/bin/fail2ban-*
 cp -R config/. "$1/etc/fail2ban/"
 rm -f "$1"/etc/fail2ban/paths-[!c]*.conf
 sed -i 's/^before = paths-debian\.conf/before = paths-common.conf/' "$1/etc/fail2ban/jail.conf"
-mkdir -p "$1/etc/fail2ban/jail.d"
+mkdir -p "$1/etc/fail2ban/jail.d" "$1/etc/fail2ban/fail2ban.d" "$1/usr/lib/nftables/reload.d"
+printf '[Definition]\nlogtarget = SYSTEMD-JOURNAL\n' > "$1/etc/fail2ban/fail2ban.d/moth.conf"
+# Loading the firewall again removes the rules of locked out computers
+cat > "$1/usr/lib/nftables/reload.d/fail2ban" <<'EOF'
+#!/usr/bin/sh
+systemctl -q is-active fail2ban || exit 0
+exec fail2ban-client reload --restart
+EOF
+chmod 755 "$1/usr/lib/nftables/reload.d/fail2ban"
 cat > "$1/etc/fail2ban/jail.d/moth.conf" <<'EOF'
 # Own settings belong in /etc/fail2ban/jail.local
 [DEFAULT]
