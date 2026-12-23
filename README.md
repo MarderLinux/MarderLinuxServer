@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building openjpeg2**
+**Building syndication**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `##############......` | 417 of 570 |
+| 3. Packages | `##############......` | 424 of 570 |
 
-Last check: 2026-12-23 21:34 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 21:44 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 21:35 | installer: reserve the user name uuidd |
 | 23.12. 21:33 | image.sh: write ISO images that also start from sticks with Ventoy |
 | 23.12. 21:33 | tests: unknown keyboards, missing dependencies on the medium and capabilities without a program |
 | 23.12. 21:25 | docbook-xsl: install the file VERSION, kdoctools looks for it |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 19:27 | plasma: keep the default favorites in the start menu |
 | 23.12. 19:27 | publish: allow ~ in versions, remove what a failed promotion leaves |
 | 23.12. 19:27 | postgresql: do not create an empty database next to one of another version |
-| 23.12. 19:27 | installer: check the partition table and all dependencies before the disk is erased, keyboard for Plasma |
 
 ## Screenshots
 
