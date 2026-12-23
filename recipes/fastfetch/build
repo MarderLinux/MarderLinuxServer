@@ -5,4 +5,3 @@ cmake --build build
 DESTDIR="$1" cmake --install build
 install -D -m 644 "$recipe/config.jsonc" "$1/etc/fastfetch/config.jsonc"
 install -D -m 644 "$recipe/logo.txt" "$1/usr/share/moth/logo.txt"
-install -D -m 644 "$recipe/logo-large.txt" "$1/usr/share/moth/logo-large.txt"
