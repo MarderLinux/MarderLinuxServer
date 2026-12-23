@@ -4,7 +4,7 @@ This document records the decisions behind MothLinuxServer and Moth OS. It descr
 
 ## Goals
 
-- Independent: packages are built from the original sources, not taken from another distribution.
+- Independent: all packages are built from the original sources.
 - Ready to use: users install finished packages and never have to compile.
 - One base for servers and PCs.
 - Safe defaults that an experienced user can change.

@@ -27,7 +27,7 @@ cat > "$1/etc/samba/smb.conf" <<'EOF'
 #[files]
 #	path = /srv/files
 #	read only = no
-#	valid users = you
+#	valid users = anna
 EOF
 for kind in auth account session; do echo "$kind include system-auth"; done > "$1/etc/pam.d/samba"
 echo 'add element inet filter open_tcp { 445 }' > "$1/etc/nftables.d/samba.nft"

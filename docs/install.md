@@ -14,7 +14,7 @@ This page takes you from an image file to a running server. The installer works 
 | Start mode | UEFI or the old BIOS mode. An installed disk starts in both. |
 | Secure Boot | Off. The boot files are not signed. |
 | Disk | At least 4 GB for a server and 16 GB with the desktop, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines and many RAID controllers of servers, for example HPE Smart Array. Create the RAID volume in the menu of the controller first. |
-| Network | A cable during the installation. The desktop supports [WiFi](desktop.md#wifi) afterwards. |
+| Network | Not needed for the installation. Afterwards the server needs a cable, the desktop also supports [WiFi](desktop.md#wifi). |
 | USB stick | 8 GB. Everything on it is erased. |
 
 The installer takes all packages from the stick, so it does not need the internet.
@@ -110,7 +110,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 - Every start stops at the question `Enter passphrase for ...` and waits. The question appears on the screen and on the first serial port with 115200 baud, and you can answer on either. A server in another room needs one of them, or a remote console such as iLO or iDRAC.
 - **Nobody can read the disk without the passphrase.** Write it down and keep it in a safe place.
-- The question uses the keyboard layout that you chose during the installation.
+- The question uses the keyboard layout that you chose during the installation. If you change it later with `localectl`, run `sudo moth-initramfs` afterwards.
 - Updates renew the program that asks for the passphrase. The entry for the previous kernel keeps the old one, in case the new one does not work.
 - You can change the passphrase later. Replace `/dev/sda2` with the partition that `lsblk -f` shows as `crypto_LUKS`:
 
@@ -126,7 +126,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 The desktop is new. With KDE Plasma (`moth-plasma`), the computer starts with a login window. With the small desktop (`moth-desktop`), log in on the screen and type `moth-desktop` to start it.
 
-Many WiFi, graphics and sound chips need firmware that is not free software. The installer looks at your hardware and adds only the packages that it needs: for network cards in both systems, for graphics, WiFi and sound with the desktop. It also adds the updates that Intel and AMD publish for your processor (`microcode-intel` or `microcode-amd`). It names each of them, and it also says when one is not on the stick.
+Many WiFi, graphics and sound chips need firmware that is not free software. The installer looks at your hardware and adds only the packages that it needs: for network cards from Broadcom (NetXtreme II) and Realtek in both systems, for graphics, WiFi and sound with the desktop. It also adds the updates that Intel and AMD publish for your processor (`microcode-intel` or `microcode-amd`). It names each of them, and it also says when one is not on the stick.
 
 ## What the installer sets up
 
@@ -134,7 +134,7 @@ Many WiFi, graphics and sound chips need firmware that is not free software. The
 - The package `server`: the base system and OpenSSH.
 - Your user, who may use `sudo`. The user `root` has no usable password.
 - Automatic network settings (DHCP) on every wired connection.
-- A firewall that blocks incoming connections. Ping and port 22 for SSH are open. As long as SSH is off, nothing answers on port 22.
+- A firewall that blocks incoming connections. Ping and port 22 for SSH are open. As long as SSH is off, nothing answers on port 22. The desktop also opens UDP port 5353 to find printers and other devices in your network.
 - The clock is set through the internet.
 
 ## First start

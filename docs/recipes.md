@@ -1,7 +1,5 @@
 # Writing recipes
 
-> **Status: early development.** The package tools work, but the format of recipes can still change.
-
 A recipe describes how a package is made. It is a directory with small text files. Three tools use it:
 
 | Tool | Task |
@@ -92,7 +90,7 @@ make
 make DESTDIR="$1" install
 ```
 
-`DESTDIR="$1"` is the important part. It installs into the package and not into the running system.
+Do not forget `DESTDIR="$1"`. Without it, the files go into the running system.
 
 ## The files of a recipe
 

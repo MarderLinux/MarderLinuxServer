@@ -1,6 +1,6 @@
 # MothLinuxServer
 
-An independent Linux distribution for servers and everyday PCs. It is not based on Debian, Arch or any other distribution: every package is built from its original source with our own recipes, and you install it ready-made.
+An independent Linux distribution for servers and everyday PCs. Every package is built from its original source with our own recipes. You install finished packages and do not have to compile anything.
 
 > **Status: early development.** The server edition installs and starts in a virtual machine, but there is no public download yet. The [roadmap](#roadmap) shows what works and what comes next.
 
@@ -8,11 +8,11 @@ An independent Linux distribution for servers and everyday PCs. It is not based 
 
 | | Moth OS | MothLinuxServer |
 | --- | --- | --- |
-| **For** | Desktop PCs and laptops | Servers and home servers |
-| **Interface** | Graphical desktop | Text console and SSH |
-| **Default channel** | rolling | stable |
-| **Installer** | Text, graphical planned | Text |
-| **Focus** | Everyday use, gaming, programming | Web, game servers, containers, storage |
+| For | Desktop PCs and laptops | Servers and home servers |
+| Interface | Graphical desktop | Text console and SSH |
+| Default channel | rolling | stable |
+| Installer | Text, graphical planned | Text |
+| Focus | Everyday use, gaming, programming | Web, game servers, containers, storage |
 
 Both editions use the same recipes, the same package manager and the same repositories. They differ in the packages they start with and in their default settings.
 
@@ -61,16 +61,16 @@ Drivers and firmware that are not free software are allowed where hardware needs
 
 ## Roadmap
 
-- [x] **Package manager:** binary packages, dependencies, signatures, repositories
-- [x] **Toolchain:** our own GCC, binutils and glibc
-- [x] **Base system:** boots to a login with systemd
-- [x] **Server edition:** network, SSH, firewall, text installer
-- [x] **Server programs:** nginx, PHP, PostgreSQL, Valkey, NFS, RAID, LVM, disk encryption
-- [ ] **Containers:** Podman
-- [ ] **Package repository:** public downloads for both channels
-- [ ] **Desktop edition:** graphics, sound, desktop, graphical installer
-- [ ] **Gaming:** 32-bit libraries, graphics drivers, Steam
-- [ ] **ARM:** Raspberry Pi and other boards
+- [x] Package manager: binary packages, dependencies, signatures, repositories
+- [x] Toolchain: our own GCC, binutils and glibc
+- [x] Base system: boots to a login with systemd
+- [x] Server edition: network, SSH, firewall, text installer
+- [x] Server programs: nginx, PHP, PostgreSQL, Valkey, NFS, RAID, LVM, disk encryption
+- [ ] Containers: Podman
+- [ ] Package repository: public downloads for both channels
+- [ ] Desktop edition: graphics, sound, desktop, graphical installer
+- [ ] Gaming: 32-bit libraries, graphics drivers, Steam
+- [ ] ARM: Raspberry Pi and other boards
 
 ## Origin
 

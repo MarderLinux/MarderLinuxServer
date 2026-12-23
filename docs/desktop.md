@@ -12,12 +12,12 @@ flatpak install flathub com.valvesoftware.Steam
 flatpak update
 ```
 
-These programs come from Flathub and not from MothLinuxServer. Each one runs in a sandbox. What it may use is in System Settings under Application Permissions.
+These programs come from Flathub. Each one runs in a sandbox. What it may use is in System Settings under Application Permissions.
 
 Discover does not update the system itself, that is still `sudo emperor upgrade`.
 
 ## The small desktop
-The rest of this page is about the **small desktop** (package `moth-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. Log in on the screen and type:
+The rest of this page is about the **small desktop** (package `moth-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. If you have Plasma, add it with `sudo emperor install moth-desktop`. Log in on the screen and type:
 
 ```sh
 moth-desktop
@@ -85,13 +85,20 @@ This lasts until you log out. To keep it, copy `/etc/xdg/labwc/autostart` to `~/
 
 ## Printing
 
+In Plasma, open System Settings and then Printers. The small desktop does not contain printing, so install it first:
+
+```sh
+sudo emperor install cups cups-filters nss-mdns
+sudo systemctl enable --now cups.socket avahi-daemon
+```
+
 Most printers since about 2012 work without a driver. Connect the printer to the same network or with a USB cable, then look for it:
 
 ```sh
 lpinfo -v
 ```
 
-Printers in the network appear by themselves in the print window of programs. In Plasma, open System Settings and then Printers. To set one up in the terminal, use the address that `lpinfo` has shown:
+Printers in the network appear by themselves in the print window of programs. To set one up in the terminal, use the address that `lpinfo` has shown:
 
 ```sh
 sudo lpadmin -p office -E -v ipp://printer.local/ipp/print -m everywhere

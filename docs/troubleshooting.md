@@ -1,7 +1,5 @@
 # Troubleshooting
 
-> **Status: early development.** The server edition is not finished, and there is no public package repository yet.
-
 First steps that help with most problems:
 
 ```sh
@@ -114,6 +112,8 @@ Open the installed system from the stick as described above. After `chroot`, typ
 
 This happens when an important part of the start fails, often because of a mistake in `/etc/fstab`. The user `root` has no password, so you cannot log in there. Open the system from the stick and correct the file. For additional disks, use the option `nofail` in `/etc/fstab`, so that a missing disk does not stop the start.
 
+It also happens when the file system of `/` has errors that the start cannot repair. Then start from the stick, do not mount the disk, and run `e2fsck -f` with its partition, for example `e2fsck -f /dev/sda2`. On an encrypted system, open the disk first and use `/dev/mapper/moth-root`.
+
 ## Network
 
 ### No connection
@@ -124,15 +124,16 @@ ip address
 sudo journalctl -b -u systemd-networkd
 ```
 
-- **Only `lo` is listed:** the driver or its firmware is missing. Look with `sudo dmesg | grep -i firmware`. Some network cards need the package `linux-firmware`, which is not installed by default. If the computer has no connection, take the package from the stick or another computer and install it as a file, see below.
+- **Only `lo` is listed:** the driver or its firmware is missing. Look with `sudo dmesg | grep -i firmware`. Some network cards need the package `linux-firmware`, which is not installed by default. If the computer has no connection, take the packages from the stick and install them as files, see below.
 - **`no-carrier`:** the cable is not connected, or the device at the other end is off.
 - **`configuring` for a long time:** no router answers with an address. Check the cable and the router, or set a [fixed address](server.md#a-fixed-address).
-- **WiFi:** there is no package for it yet.
+- **WiFi:** the desktop supports it, see [WiFi](desktop.md#wifi). The server edition does not set it up.
 
-On a stick with the installer the packages are in `/usr/share/moth/repository`. A package from a file is installed like this:
+On a stick with the installer the packages are in `/usr/share/moth/repository`. Packages from files are installed like this, all in one command because they need each other:
 
 ```sh
-sudo emperor --unsigned install ./linux-firmware-VERSION-ARCH.moth.tar.zst
+cd /usr/share/moth/repository
+sudo emperor --unsigned install ./linux-firmware-*.zst ./firmware-*.zst ./microcode*.zst ./wireless-regdb-*.zst
 ```
 
 `--unsigned` skips the check of the signature. Use it only with files whose origin you know.

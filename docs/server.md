@@ -77,7 +77,7 @@ Turn it off again with `sudo systemctl disable --now emperor-upgrade.timer`.
 | `sudo emperor autoremove` | Remove packages that were only installed for others and are no longer needed |
 | `emperor files NAME` | List the files of a package |
 | `emperor owns PATH` | Show which package a file belongs to |
-| `sudo emperor check` | Compare all files with the packages |
+| `sudo emperor check` | Compare the contents of all files with the packages |
 | `emperor history` | Show what was installed, changed and removed, and when. With a name only for this package |
 | `sudo emperor clean` | Delete downloaded packages, which otherwise stay on the disk |
 | `sudo emperor channel stable` | Follow another channel, `rolling` or `stable` |
@@ -99,7 +99,7 @@ sudo useradd -m -s /usr/bin/bash ben
 sudo passwd ben
 ```
 
-Other users cannot look into the new home directory. For users from before shadow 4.20.5-4, `sudo chmod 700 /home/ben` does the same.
+Other users cannot look into the new home directory.
 
 Allow this user to use `sudo`. It works from the next login on:
 
@@ -331,7 +331,7 @@ To close a port, delete the file or the line and reload the firewall.
 
 If one of your files has a mistake, the ports in it stay closed and the status names the file and the line. The other files still work. **Look at the status after every change**, especially when you are connected through SSH.
 
-If the status says `failed` after a start of the computer, a reload is refused. Correct the file and use `sudo systemctl restart nftables` once.
+If the status says `failed` after a start of the computer, a reload is refused. Correct the file and use `sudo systemctl restart nftables` once. This also removes the rules of containers that root has started, `sudo podman network reload --all` brings them back.
 
 Do not edit `/etc/nftables.conf` for this. Your own files in `/etc/nftables.d` are easier to keep during updates.
 
@@ -440,7 +440,7 @@ sudo emperor install nginx php
 sudo systemctl enable --now php-fpm nginx
 ```
 
-nginx may use the socket of PHP already. Create `/etc/nginx/conf.d/site.conf` and replace the name and the directory:
+nginx may use the socket of PHP already. Create `/etc/nginx/conf.d/site.conf` and replace the name and the directory. Only one file may use each name, so delete `example.conf` from above first if it has the same one:
 
 ```
 server {
@@ -491,6 +491,8 @@ GRANT ALL ON shop.* TO shop@localhost;
 
 Leave it with `exit`. Programs connect through `/run/mysqld/mysqld.sock`.
 
+After an update to a new version of MariaDB, run `sudo mariadb-upgrade` once. It adapts the tables of the system.
+
 **Valkey** keeps data in memory and speaks the protocol of Redis. It answers only on this computer:
 
 ```sh
@@ -505,6 +507,7 @@ Podman runs containers without a permanent service, and also for normal users:
 
 ```sh
 sudo emperor install podman
+sudo systemctl reload nftables
 podman run --rm docker.io/library/alpine echo hello
 ```
 
@@ -526,7 +529,7 @@ sudo loginctl enable-linger NAME
 
 ### Start with the system
 
-systemd starts containers that are described in a file. The directories in it must exist, Podman does not create them. For example, `/etc/containers/systemd/web.container`:
+systemd starts containers that are described in a file. The directories in it must exist, Podman does not create them. Run `sudo mkdir -p /etc/containers/systemd` first, then create for example `/etc/containers/systemd/web.container`:
 
 ```
 [Container]
@@ -545,7 +548,7 @@ sudo systemctl start web
 sudo journalctl -u web
 ```
 
-Files of a normal user belong in `~/.config/containers/systemd`, with `systemctl --user` and `WantedBy=default.target`.
+Files of a normal user belong in `~/.config/containers/systemd`, which you also have to create, with `systemctl --user` and `WantedBy=default.target`.
 
 ### Containers and the firewall
 
@@ -575,16 +578,15 @@ sudo exportfs -ra
 
 Open port 2049 in the [firewall](#firewall) for the same addresses. Run `sudo exportfs -ra` again after every change of the file. Only NFS 4 is supported.
 
-The owner of a directory decides who may write. NFS compares the numbers of the users, not their names: `id -u` must show the same number on both computers. root of another computer has no special rights.
+The owner of a directory decides who may write. NFS only knows the numbers of the users, so `id -u` must show the same number on both computers. root of another computer has no special rights.
 
 On the other computer:
 
 ```sh
+sudo emperor install nfs-utils   # on Debian and Ubuntu: sudo apt install nfs-common
 sudo mkdir -p /mnt/files
 sudo mount -t nfs4 192.168.1.50:/srv/files /mnt/files
 ```
-
-The numbers of the users have to be the same on both sides, because NFS compares numbers and not names. Look at them with `id`.
 
 ## Shared directories of Windows and Samba
 
@@ -634,6 +636,12 @@ The package opens port 445. Do not make it reachable from the internet. To allow
 
 ```
 add rule inet filter input ip saddr 192.168.1.0/24 tcp dport 445 accept
+```
+
+The port stays open for everybody until you load the rules again:
+
+```sh
+sudo systemctl reload nftables
 ```
 
 Guests without a password and the old versions 1 and 2 of the protocol are turned off. Windows 7 and older cannot connect.
@@ -759,7 +767,7 @@ sudo journalctl --since "1 hour ago"
 
 In the list, the space bar goes forward and `q` ends the program.
 
-`sudo journalctl --list-boots` shows from which starts messages exist. To be sure that they are kept after a restart, and to limit their size, create `/etc/systemd/journald.conf.d/keep.conf`:
+`sudo journalctl --list-boots` shows from which starts messages exist. To be sure that they are kept after a restart, and to limit their size, run `sudo mkdir -p /etc/systemd/journald.conf.d` and create `/etc/systemd/journald.conf.d/keep.conf`:
 
 ```
 [Journal]
@@ -771,8 +779,6 @@ SystemMaxUse=500M
 sudo systemctl restart systemd-journald
 sudo journalctl --flush
 ```
-
-Create the directory first with `sudo mkdir -p /etc/systemd/journald.conf.d`.
 
 ### Log files of web servers
 
@@ -825,7 +831,7 @@ Stop a database before you copy its files, or use its own export. Otherwise the 
    sudo rsync -aHR --numeric-ids --delete /etc /home /root /srv /var/lib /mnt/backup/
    ```
 
-   `--delete` removes files from the backup that you deleted on the server. So this is a copy of today, not an archive of older versions.
+   `--delete` removes files from the backup that you deleted on the server. Older versions of a file are not kept.
 
 ### To another computer
 
@@ -882,6 +888,6 @@ Copy them to another place first and look at them:
 sudo rsync -aH /mnt/backup/etc/nginx/ /root/nginx-from-backup/
 ```
 
-Try this once before you need it. A backup that nobody has tested is only a hope.
+Try this once before you need it.
 
 Do not copy a whole old `/etc` over a new installation. Files such as `/etc/fstab` belong to the old disk.
