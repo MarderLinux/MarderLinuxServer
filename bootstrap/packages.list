@@ -355,6 +355,13 @@ qt6-wayland
 qt6-5compat
 qt6-tools
 qt6-positioning
+nasm
+dav1d
+opus
+libvpx
+libunibreak
+libass
+ffmpeg
 qt6-multimedia
 qt6-sensors
 qt6-quick3d
@@ -408,13 +415,6 @@ kpty
 openjpeg2
 exiv2
 poppler
-nasm
-dav1d
-opus
-libvpx
-libunibreak
-libass
-ffmpeg
 kfilemetadata
 kpackage
 syndication

@@ -1,5 +1,12 @@
+ffmpeg
 gcc-libs
 glibc
+libglvnd
 libpulse
+libva
+libx11
+libxext
+libxrandr
 pipewire
 qt6-base
+qt6-declarative
