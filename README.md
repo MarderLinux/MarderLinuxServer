@@ -2,7 +2,7 @@
 
 ![Progress of the build](progress.png)
 
-**All packages are built**
+**Installed from the medium and started, remote login works**
 
 | Stage | Progress | |
 | --- | --- | --- |
@@ -10,10 +10,20 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `####################` | 83 of 83 |
 
-Last check: 2026-12-23 06:35 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 06:48 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
-## First boot
+## Screenshots
 
-A real screenshot of the system in a virtual machine: started in 5 seconds, 88 MB of memory in use.
+Real pictures of the system in a virtual machine.
 
-![MothLinuxServer after its first boot](first-boot.png)
+The installer asks its questions, nothing is changed before the last answer:
+
+![Questions of the installer](install.png)
+
+The installed system after its first start, without failed services:
+
+![Installed system](installed.png)
+
+Packages of emperor and the rules of the firewall:
+
+![Packages and firewall](packages.png)
