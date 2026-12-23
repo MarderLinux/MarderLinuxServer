@@ -89,6 +89,7 @@ The value in square brackets is used when you only press Enter. If an answer is 
 
 | Question | Default | What to type |
 | --- | --- | --- |
+| System: server or desktop | `server` | `server` installs MothLinuxServer, `desktop` installs Moth OS with windows. The question only appears when the stick contains the desktop. |
 | Keyboard | `us` | Layout of your keyboard, for example `us`, `de-latin1` or `fr`. It is active at once. If the installer says that the layout is not known, stop with Ctrl+C and start again with another name. |
 | Disk to install on | none | The name from the list above the question, for example `/dev/sda` or only `sda`. Disks that are in use, such as the stick, are refused. |
 | Encrypt the system (yes or no) | `no` | `yes` encrypts everything except the boot files. The next question is the passphrase, at least 8 characters. |
@@ -97,7 +98,7 @@ The value in square brackets is used when you only press Enter. If an answer is 
 | Password for NAME | none | At least 8 characters. You type it twice. |
 | Language | `en_US.UTF-8` | `en_US.UTF-8`, `de_DE.UTF-8` or `C.UTF-8`. |
 | Time zone | `UTC` | A region and city, for example `Europe/Berlin` or `America/New_York`. |
-| Channel (rolling or stable) | `stable` | Where updates come from later, see below. |
+| Channel (rolling or stable) | `stable`, for the desktop `rolling` | Where updates come from later, see below. |
 | Allow remote login with SSH (yes or no) | `no` | `yes` turns SSH on. You can also do this later. |
 | Type /dev/... to continue | none | The name of the disk once more. Anything else stops the installer. |
 
@@ -120,6 +121,12 @@ An encrypted disk protects your files when somebody steals the computer or the d
 ### Which channel
 
 **stable** gets fewer, longer-tested updates and suits servers. **rolling** gets new versions as soon as they are tested. The packages on the stick are the same for both. You can change the channel later with `emperor channel`.
+
+### Moth OS
+
+The desktop is new and still small: windows, a menu with a right click on the background, and a terminal. Log in and type `moth-desktop` to start it.
+
+Many WiFi, graphics and sound chips need firmware that is not free software. For the desktop the installer looks at your hardware and adds only the packages that it needs. It names each of them, and it also says when one is not on the stick.
 
 ## What the installer sets up
 
@@ -169,6 +176,7 @@ Only one previous kernel is kept. [troubleshooting.md](troubleshooting.md#the-sy
 You can write the answers into a file. This is useful for several machines or for tests.
 
 ```
+system=server
 keymap=us
 disk=/dev/sda
 hostname=moth
@@ -191,7 +199,7 @@ sudo moth-install --answers answers.txt
 - `encrypt=yes` needs `passphrase` too.
 - `disk`, `user`, `password` and `confirm` are required. The others have the defaults from the table above.
 - `confirm` must name the same disk as `disk`.
-- `packages` exists only here. It is a list with spaces between the names, and the default is `server`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
+- `packages` exists only here. It is a list with spaces between the names, and the default is `server`, or `server moth-desktop` with `system=desktop`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
 - **The installer erases the disk without asking again.** Wrong answers stop it before that, but a package that is not on the stick is only noticed after the disk was erased.
 - The file contains your password as plain text. Delete it afterwards.
 

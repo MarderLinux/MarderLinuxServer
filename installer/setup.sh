@@ -97,6 +97,24 @@ firmware_packages() {
 	done
 }
 
+# hardware_packages DEVICES, names the firmware for the PCI devices of a desktop computer
+hardware_packages() {
+	for device in "$1"/*; do
+		[ -r "$device/class" ] && [ -r "$device/vendor" ] || continue
+		read -r class < "$device/class"
+		read -r vendor < "$device/vendor"
+		case $class:$vendor in
+		0x03*:0x1002|0x03*:0x8086) echo firmware-graphics ;;
+		0x03*:0x10de) echo firmware-nvidia ;;
+		0x0280*:0x8086) echo firmware-wireless-intel ;;
+		0x0280*) echo firmware-wireless ;;
+		0x0200*:0x10ec) echo firmware-network ;;
+		0x0401*:0x8086|0x0403*:0x8086) echo firmware-sound; echo firmware-sound-intel ;;
+		0x0403*:0x1102) echo firmware-sound ;;
+		esac
+	done | sort -u
+}
+
 little_endian() {
 	value=$1
 	for _ in 1 2 3 4 5 6 7 8; do

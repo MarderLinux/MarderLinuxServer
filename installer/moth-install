@@ -1,5 +1,5 @@
 #!/usr/bin/bash
-# moth-install: text installer for MothLinuxServer
+# moth-install: text installer for MothLinuxServer and Moth OS
 set -euo pipefail
 umask 022
 export LC_ALL=C
@@ -8,12 +8,12 @@ usage() {
 	cat <<'EOF'
 usage: moth-install [--answers FILE] [--repository DIR] [--key FILE]
 
-Installs MothLinuxServer on a whole disk and asks for everything it needs.
+Installs MothLinuxServer or Moth OS on a whole disk and asks for everything it needs.
 
 FILE contains lines like name=value and answers the questions beforehand:
-  disk, encrypt, passphrase, hostname, user, password, locale, keymap,
-  timezone, channel, ssh, packages, confirm (must be the same as disk). Names in /dev/disk/by-id
-  always mean the same disk.
+  system, disk, encrypt, passphrase, hostname, user, password, locale, keymap,
+  timezone, channel, ssh, packages, confirm (must be the same as disk).
+  Names in /dev/disk/by-id always mean the same disk.
 EOF
 }
 
@@ -85,6 +85,7 @@ is_keymap() { [[ $1 =~ ^[a-zA-Z0-9_.-]+$ ]] || bad "Examples: us, de-latin1, fr"
 is_locale() { [[ $1 =~ ^(C|en_US|de_DE)\.UTF-8$ ]] || bad "Type en_US.UTF-8, de_DE.UTF-8 or C.UTF-8."; }
 is_channel() { [[ $1 = rolling || $1 = stable ]] || bad "Type rolling or stable."; }
 is_yes_no() { [[ $1 = yes || $1 = no ]] || bad "Type yes or no."; }
+is_system() { [[ $1 = server || $1 = desktop ]] || bad "Type server or desktop."; }
 is_text() { [ -n "$1" ]; }
 
 # Opening the disk alone with wipefs also finds LVM, RAID and encryption, it writes nothing
@@ -120,7 +121,7 @@ read_secret() {
 }
 
 if [ -z "$answers" ]; then
-	echo "This installs MothLinuxServer. Nothing is changed until you confirm at the end."
+	echo "This installs a new system. Nothing is changed until you confirm at the end."
 	echo
 fi
 
@@ -131,6 +132,13 @@ use_repository "$work" "$repository" "$key" >/dev/null || die "the packages in $
 rm -rf "$work"
 trap - EXIT
 
+available() { awk -F '\t' -v p="$1" 'NR > 1 && $1 == p { found = 1 } END { exit !found }' "$repository/index"; }
+system_name=MothLinuxServer
+kind=server
+if available moth-desktop; then
+	ask system "System: server (MothLinuxServer) or desktop (Moth OS)" server is_system
+	kind=$system
+fi
 ask keymap "Keyboard" us is_keymap
 [ -n "$answers" ] || loadkeys "$keymap" 2>/dev/null || echo "  This keyboard layout is not known here."
 if [ -z "$answers" ]; then
@@ -155,14 +163,27 @@ ask user "Your user name" "" is_user
 read_secret password "Password for $user"
 ask locale "Language" en_US.UTF-8 is_locale
 ask timezone "Time zone" UTC is_zone
-ask channel "Channel (rolling or stable)" stable is_channel
+later=stable
+[ "$kind" = server ] || later=rolling
+ask channel "Channel (rolling or stable)" "$later" is_channel
 ask ssh "Allow remote login with SSH (yes or no)" no is_yes_no
-packages=server
+packages=
 [ -z "$answers" ] || packages=$(given packages)
-packages=${packages:-server}
 firmware=$(firmware_packages /sys/bus/pci/drivers)
-[ -z "$firmware" ] || echo "Your network card needs the package $firmware, which is not free software."
-packages="$packages $firmware"
+if [ "$kind" = desktop ]; then
+	system_name="Moth OS"
+	packages=${packages:-server moth-desktop}
+	firmware=$(printf '%s\n' "$firmware" $(hardware_packages /sys/bus/pci/devices) | sort -u)
+fi
+packages=${packages:-server}
+for package in $firmware; do
+	if available "$package"; then
+		echo "Your hardware needs the package $package, which is not free software."
+		packages="$packages $package"
+	else
+		echo "Your hardware needs the package $package, but it is not on this medium."
+	fi
+done
 [ "$encrypt" = no ] || packages="$packages initramfs"
 
 echo
@@ -242,4 +263,4 @@ leave
 trap - EXIT
 
 echo
-echo "MothLinuxServer is installed. Remove the installation medium and restart."
+echo "$system_name is installed. Remove the installation medium and restart."

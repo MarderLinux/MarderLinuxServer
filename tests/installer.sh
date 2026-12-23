@@ -186,6 +186,24 @@ ok "no firmware for other network cards" [ -z "$(firmware_for)" ]
 mkdir "$dir/drivers/bnx2/0000:02:00.0" "$dir/drivers/bnx2/0000:02:00.1"
 ok "firmware for Broadcom network cards" [ "$(firmware_for)" = firmware-network ]
 
+# device NUMBER CLASS VENDOR
+device() {
+	mkdir -p "$dir/devices/$1"
+	echo "$2" > "$dir/devices/$1/class"
+	echo "$3" > "$dir/devices/$1/vendor"
+}
+hardware_for() { sh -c '. "$1/installer/setup.sh"; hardware_packages "$2"' sh "$top" "$dir/devices" | tr '\n' ' '; }
+device 1 0x030000 0x1234
+ok "no firmware for the graphics of a virtual machine" [ -z "$(hardware_for)" ]
+device 1 0x030000 0x1002
+device 2 0x028000 0x8086
+device 3 0x040300 0x8086
+device 4 0x028000 0x14c3
+ok "firmware for the devices of a laptop" [ "$(hardware_for)" = \
+	"firmware-graphics firmware-sound firmware-sound-intel firmware-wireless firmware-wireless-intel " ]
+device 1 0x030200 0x10de
+ok "firmware for graphics from NVIDIA" sh -c 'case $1 in *firmware-nvidia*) ;; *) exit 1 ;; esac' sh "$(hardware_for)"
+
 mke2fs -q -F -t ext4 -L old "$disk" || exit 1
 mount -t ext4 "$disk" "$mnt" || exit 1
 no "a mounted disk is refused" try
