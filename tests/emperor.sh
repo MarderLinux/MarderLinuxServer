@@ -329,6 +329,19 @@ printf "#!/bin/sh\nexit 73\n" > "$root/usr/bin/systemd-tmpfiles"; chmod 755 "$ro
 echo /usr/lib/tmpfiles.d/x.conf > "$root/var/lib/emperor/changed"
 ok "a line that tmpfiles cannot carry out is no error" e install base
 rm -f "$root/usr/bin/systemd-tmpfiles"
+for program in update-mime-database glib-compile-schemas update-desktop-database; do
+	printf '#!/bin/sh\necho "%s $*" >> /desktop\n' "$program" > "$root/usr/bin/$program"
+	chmod 755 "$root/usr/bin/$program"
+done
+printf '%s\n' /usr/share/mime/packages/x.xml /usr/share/applications/x.desktop > "$root/var/lib/emperor/changed"
+ok "lists for the desktop are made" e install base
+ok "file types" grep -qx "update-mime-database /usr/share/mime" "$root/desktop"
+ok "programs for them" grep -qx "update-desktop-database -q /usr/share/applications" "$root/desktop"
+no "settings only if they changed" grep -q schemas "$root/desktop"
+echo /usr/share/glib-2.0/schemas/x.gschema.xml > "$root/var/lib/emperor/changed"
+e install base
+ok "settings" grep -qx "glib-compile-schemas /usr/share/glib-2.0/schemas" "$root/desktop"
+rm -f "$root/desktop" "$root/usr/bin/update-mime-database" "$root/usr/bin/glib-compile-schemas" "$root/usr/bin/update-desktop-database"
 printf "#!/bin/sh\necho second > /boot/moth/initramfs.img\n" > "$root/usr/bin/moth-initramfs"
 chmod 755 "$root/usr/bin/moth-initramfs"
 echo /usr/bin/other > "$root/var/lib/emperor/changed"
