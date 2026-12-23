@@ -146,6 +146,9 @@ ask ssh "Allow remote login with SSH (yes or no)" no is_yes_no
 packages=server
 [ -z "$answers" ] || packages=$(given packages)
 packages=${packages:-server}
+firmware=$(firmware_packages /sys/bus/pci/drivers)
+[ -z "$firmware" ] || echo "Your network card needs the package $firmware, which is not free software."
+packages="$packages $firmware"
 
 echo
 echo "Everything on $disk will be deleted:"

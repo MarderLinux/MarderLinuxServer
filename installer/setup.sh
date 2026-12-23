@@ -84,6 +84,15 @@ EOF
 	printf 'set timeout=3\nset default=moth\nblscfg\n' > "$1/grub/grub.cfg"
 }
 
+# firmware_packages DRIVERS, names the packages that the network cards of this computer need
+firmware_packages() {
+	for card in "$1"/bnx2/*:* "$1"/bnx2x/*:*; do
+		[ -e "$card" ] || continue
+		echo firmware-network
+		break
+	done
+}
+
 little_endian() {
 	value=$1
 	for _ in 1 2 3 4 5 6 7 8; do
@@ -102,4 +111,6 @@ install_bios_loader() {
 	little_endian $((first + 1)) | dd of="$1" bs=1 seek=$((first * 512 + 500)) conv=notrunc status=none
 	dd if="$files/boot.img" of="$1" bs=440 count=1 conv=notrunc status=none
 	little_endian $first | dd of="$1" bs=1 seek=92 conv=notrunc status=none
+	# Some old computers only start disks with an active partition
+	printf '\200' | dd of="$1" bs=1 seek=446 conv=notrunc status=none
 }

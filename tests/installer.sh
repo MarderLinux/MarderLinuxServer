@@ -154,6 +154,7 @@ check_system() {
 	ok "loader for the BIOS has its settings" grep -q '^blscfg$' "$mnt/boot/grub/grub.cfg"
 	ok "loader for the BIOS is in the first sector" same_boot
 	ok "it finds its second part" same_core
+	ok "old computers see an active partition" [ "$(od -An -t x1 -j 446 -N 1 "$disk" | tr -d ' ')" = 80 ]
 	ok "kernel is the installed one" same_kernel
 
 	: > "$dir/out"
@@ -177,6 +178,12 @@ check_system() {
 	umount "$mnt/boot"
 	umount "$mnt"
 }
+
+firmware_for() { sh -c '. "$1/installer/setup.sh"; firmware_packages "$2"' sh "$top" "$dir/drivers"; }
+mkdir -p "$dir/drivers/bnx2" "$dir/drivers/e1000e/0000:03:00.0"
+ok "no firmware for other network cards" [ -z "$(firmware_for)" ]
+mkdir "$dir/drivers/bnx2/0000:02:00.0" "$dir/drivers/bnx2/0000:02:00.1"
+ok "firmware for Broadcom network cards" [ "$(firmware_for)" = firmware-network ]
 
 mke2fs -q -F -t ext4 -L old "$disk" || exit 1
 mount -t ext4 "$disk" "$mnt" || exit 1
