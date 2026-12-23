@@ -8,10 +8,13 @@ breeze-icons
 cups
 cups-filters
 dejavu-fonts
+discover
 dolphin
 ffmpegthumbs
 filelight
 firefox
+flatpak
+flatpak-kcm
 gwenview
 iwd
 kate
@@ -28,7 +31,7 @@ mesa
 moth-backgrounds
 mpv
 networkmanager
-flatpak-kcm
+noto-emoji
 nss-mdns
 okular
 partitionmanager
@@ -56,6 +59,3 @@ xdg-user-dirs
 xdg-utils
 xwayland
 zram
-discover
-flatpak
-noto-emoji
