@@ -99,7 +99,7 @@ sudo useradd -m -s /usr/bin/bash ben
 sudo passwd ben
 ```
 
-Other users cannot look into the new home directory. For users from before shadow 4.20.5-4, sudo chmod 700 /home/ben does the same.
+Other users cannot look into the new home directory. For users from before shadow 4.20.5-4, `sudo chmod 700 /home/ben` does the same.
 
 Allow this user to use `sudo`. It works from the next login on:
 

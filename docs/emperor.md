@@ -42,7 +42,7 @@ server=https://example.org/{channel}/{arch}
 - The index is signed with Ed25519 and contains the SHA-256 checksum of every package. Nothing is unpacked before both are verified.
 - An index for another channel or processor type, or one older than the known one, is refused.
 - All packages are unpacked and checked for conflicts before the first file of the system changes.
-- Each file is replaced in one step, so a program is either old or new. An interrupted installation is completed by running the same command again.
+- Each file is replaced in one step, so a program is either old or new. An interrupted installation is completed by running the same command again, or by `emperor upgrade`.
 - Files and links in `/etc` that were changed on the machine stay as they are.
 - Packages contain no scripts of their own. emperor itself updates the library cache, system users, temporary files, kernel modules and systemd when a package touches them. A new kernel is copied to `/boot/moth`, and the previous one stays in the boot menu together with its drivers.
 
@@ -53,7 +53,7 @@ moth-build recipes/NAME OUTPUT
 moth-index OUTPUT rolling x86_64 PRIVATE_KEY
 ```
 
-The `build` script starts in the unpacked first source with `sh -e` and installs into `$1`. It can use `$SOURCES` (all downloads), `$recipe` (directory of the recipe), `$version`, `$JOBS` and `$options` (the usual arguments for `configure`).
+The `build` script starts in the unpacked first source with `sh -e` and installs into `$1`. It can use `$SOURCES` (all downloads), `$recipe` (directory of the recipe), `$version`, `$JOBS` and `$options` (the usual arguments for `configure`). The programs it starts do not see these names, because many Makefiles use the same ones.
 
 Besides the [normal files](design.md#packages) a recipe can contain:
 
