@@ -355,20 +355,56 @@ nginx uses every file in `/etc/nginx/conf.d` that ends with `.conf`. The file `d
 
 ### HTTPS
 
-nginx can use HTTPS, but there is no package yet that gets certificates for you. If you have a certificate and its key as files, change the site like this:
+`dehydrated` gets free certificates from Let's Encrypt and renews them. Your domain has to lead to this computer, and port 80 has to be reachable from the internet.
 
-```nginx
-server {
-	listen 443 ssl;
-	listen [::]:443 ssl;
-	server_name example.org www.example.org;
-	ssl_certificate /etc/nginx/example.crt;
-	ssl_certificate_key /etc/nginx/example.key;
-	root /srv/www/example;
-}
-```
+1. Install it and enter your domain. All names in one line share a certificate:
 
-Protect the key with `sudo chmod 600 /etc/nginx/example.key`.
+   ```sh
+   sudo emperor install dehydrated
+   echo 'example.org www.example.org' | sudo tee /etc/dehydrated/domains.txt
+   ```
+
+2. Let's Encrypt asks for a file on your website. Add this to the `server` block with `listen 80`:
+
+   ```nginx
+   location /.well-known/acme-challenge/ {
+   	alias /var/lib/dehydrated/acme/;
+   }
+   ```
+
+3. Read the [terms of Let's Encrypt](https://letsencrypt.org/repository/). If you agree, get the certificate:
+
+   ```sh
+   sudo systemctl reload nginx
+   sudo dehydrated --register --accept-terms
+   sudo systemctl start dehydrated
+   sudo ls /var/lib/dehydrated/certs/example.org
+   ```
+
+   If the last command shows no files, look at `sudo journalctl -u dehydrated`.
+
+4. Add a second `server` block to the file of your site:
+
+   ```nginx
+   server {
+   	listen 443 ssl;
+   	listen [::]:443 ssl;
+   	server_name example.org www.example.org;
+   	ssl_certificate /var/lib/dehydrated/certs/example.org/fullchain.pem;
+   	ssl_certificate_key /var/lib/dehydrated/certs/example.org/privkey.pem;
+   	root /srv/www/example;
+   }
+   ```
+
+5. Check the file, use it, and renew the certificate by itself from now on:
+
+   ```sh
+   sudo nginx -t
+   sudo systemctl reload nginx
+   sudo systemctl enable --now dehydrated.timer
+   ```
+
+If you already have a certificate from somewhere else, enter the paths of its files instead. Protect the key with `sudo chmod 600`.
 
 ### PHP
 
@@ -409,6 +445,24 @@ sudo systemctl enable --now postgresql
 sudo -u postgres createuser --pwprompt shop
 sudo -u postgres createdb --owner=shop shop
 ```
+
+**MariaDB** speaks the protocol of MySQL. It creates its files at the first start and answers only on this computer:
+
+```sh
+sudo emperor install mariadb
+sudo systemctl enable --now mariadb
+sudo mariadb
+```
+
+Create a database and a user for your program, with your own password:
+
+```sql
+CREATE DATABASE shop;
+CREATE USER shop@localhost IDENTIFIED BY 'your password';
+GRANT ALL ON shop.* TO shop@localhost;
+```
+
+Leave it with `exit`. Programs connect through `/run/mysqld/mysqld.sock`.
 
 **Valkey** keeps data in memory and speaks the protocol of Redis. It answers only on this computer:
 

@@ -15,6 +15,9 @@ ConditionFileNotEmpty=/etc/dehydrated/domains.txt
 [Service]
 Type=oneshot
 ExecStart=/usr/bin/dehydrated --cron
+# The web servers read the new files
+ExecStartPost=-/usr/bin/systemctl try-reload-or-restart nginx.service
+ExecStartPost=-/usr/bin/systemctl try-reload-or-restart httpd.service
 PrivateTmp=yes
 ProtectHome=yes
 EOF
