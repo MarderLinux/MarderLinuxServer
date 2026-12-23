@@ -79,6 +79,11 @@ stage=$work/stage
 
 find "$stage/usr/lib" -name '*.la' ! -type d -delete 2>/dev/null || true
 rm -f "$stage/usr/share/info/dir"
+# strip removes file capabilities
+caps=$work/caps
+: > "$caps"
+! command -v getcap >/dev/null || getcap -r "$stage" |
+	sed "s/ \\(\\(cap_[^ ]*\\|=[^ ]*\\)\\( cap_[^ ]*\\| =[^ ]*\\)*\\)\$/$(printf '\t')\\1/" > "$caps"
 if [ ! -f "$recipe/nostrip" ]; then
 	find "$stage" -type f \( -perm -100 -o -name '*.so*' \) | while IFS= read -r file; do
 		case $(od -An -tx1 -N4 "$file" | tr -d ' ') in
@@ -87,6 +92,9 @@ if [ ! -f "$recipe/nostrip" ]; then
 	done
 	find "$stage" -type f -name '*.a' -exec "${STRIP:-strip}" --strip-debug {} + 2>/dev/null || true
 fi
+while IFS=$(printf '\t') read -r file text; do
+	setcap "$text" "$file" || die "$name: cannot set capabilities"
+done < "$caps"
 
 # package NAME RECIPE STAGE
 package() {
@@ -124,7 +132,10 @@ package() {
 
 	file=$work/output/$1-$version-$release-$arch.moth.tar.zst
 	mv "$meta" "$stage/.moth"
-	tar -cf - -C "$stage" --sort=name --mtime=@1 --owner=0 --group=0 --numeric-owner . |
+	xattrs=
+	[ ! -s "$caps" ] || xattrs='--xattrs --xattrs-include=security.capability --pax-option=delete=atime,delete=ctime'
+	# shellcheck disable=SC2086
+	tar -cf - $xattrs -C "$stage" --sort=name --mtime=@1 --owner=0 --group=0 --numeric-owner . |
 		zstd -q -T0 -12 -f -o "$file"
 }
 
@@ -141,6 +152,7 @@ for file in "${recipe%/*}"/*/part-of; do
 	done ) > "$work/moved"
 	while read -r path; do
 		mkdir -p "$work/parts/$part/$(dirname "$path")"
+		[ ! -e "$work/parts/$part/$path" ] || die "$part: write $path before the files in it, or leave them out"
 		mv "$work/stage/$path" "$work/parts/$part/$path"
 	done < "$work/moved"
 	package "$part" "$dir" "$work/parts/$part"

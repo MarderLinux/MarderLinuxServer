@@ -9,6 +9,8 @@ export LC_ALL=C
 [ $# = 4 ] || { echo "usage: moth-index DIRECTORY CHANNEL ARCH KEY" >&2; exit 1; }
 key=$(cd "$(dirname "$4")" && pwd)/$(basename "$4")
 cd "$1"
+exec 9< .
+flock -n 9 || { echo "moth-index: another run is writing the index of $1" >&2; exit 1; }
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 

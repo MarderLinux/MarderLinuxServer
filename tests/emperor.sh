@@ -2,7 +2,7 @@
 # Tests emperor in a temporary directory. Needs root, nothing outside changes.
 set -u
 top=$(cd "$(dirname "$0")/.." && pwd)
-dir=$(mktemp -d)
+dir=$(mktemp -d) || exit 1
 trap 'rm -rf "$dir"' EXIT
 root=$dir/root
 repo=$dir/repo
@@ -77,7 +77,7 @@ ok "and it says so" says "Nothing is recorded"
 for p in base lib app clash broken; do ok "build $p" build $p; done
 no "build refuses files in /lib" build wrong
 first=$(sha256sum "$repo"/app-*.zst)
-build app
+ok "build app again" build app
 ok "building twice gives the same package" [ "$first" = "$(sha256sum "$repo"/app-*.zst)" ]
 ok "write the index" index
 if sh "$top/emperor/moth-index" "$repo" rolling other "$dir/key" > "$dir/out" 2>&1; then r=1; else r=0; fi
@@ -265,6 +265,8 @@ ok "changed setting survives" [ "$(cat "$root/etc/app/a.conf")" = mine ]
 ok "autoremove" e autoremove
 ok "unused dependency is gone" [ ! -e "$root/usr/lib/lib" ]
 ok "essential package survives autoremove" [ -f "$root/usr/bin/base" ]
+no "essential package stays when nothing needs it" e remove base
+ok "and the reason is right" says "essential"
 
 echo foreign > "$root/usr/bin/app"
 no "foreign file is not replaced" e install app
@@ -594,6 +596,27 @@ ok "new library is there" [ -f "$root/usr/lib/libold.so.2" ]
 ok "new setting is next to the changed one" [ "$(cat "$root/etc/olduser.conf.new")" = 2 ]
 ok "no pending record is left" [ -z "$(ls -A "$root/var/lib/emperor/pending")" ]
 
+# A new package needs a newer library, the other programs with this library must not stay behind
+for v in 1 2; do
+	recipe sharelib $v.0 "" <<EOF
+mkdir -p "\$1/usr/lib"
+echo $v > "\$1/usr/lib/libshare.so.$v"
+EOF
+	recipe shareuser $v.0 sharelib <<EOF
+mkdir -p "\$1/usr/bin"
+echo $v > "\$1/usr/bin/shareuser"
+EOF
+	publish sharelib shareuser
+	[ $v = 2 ] || e install shareuser
+done
+recipe sharenew 1.0 sharelib <<'EOF'
+mkdir -p "$1/usr/bin"
+echo 1 > "$1/usr/bin/sharenew"
+EOF
+publish sharenew
+ok "install a package that needs a newer library" e install sharenew
+ok "the other program with this library is new too" [ "$(cat "$root/usr/bin/shareuser")" = 2 ]
+
 # Version 2 was interrupted, then version 3 comes
 recipe skip 1.0 "" <<'EOF'
 mkdir -p "$1/etc" "$1/usr/share/skip"
@@ -680,6 +703,21 @@ rm -f "$repo"/kernel-1.2-*
 index stable; e update
 ok "go back to the fallback kernel" e upgrade
 ok "its modules are there" [ -f "$root/usr/lib/modules/1.1/kernel/net.ko" ]
+
+# Capabilities of files, where the tools for them exist
+if command -v setcap getcap >/dev/null && tar --version 2>/dev/null | grep -q GNU; then
+	recipe caps 1.0 "" <<'EOF'
+install -D -m 755 /usr/bin/true "$1/usr/bin/caps"
+setcap cap_net_raw=ep "$1/usr/bin/caps"
+EOF
+	publish caps
+	ok "install a program with capabilities" e install caps
+	ok "the capabilities are kept" [ "$(getcap "$root/usr/bin/caps")" = "$root/usr/bin/caps cap_net_raw=ep" ]
+	ok "the package with them is complete" e check caps
+	e remove caps
+else
+	echo "SKIPPED file capabilities, setcap or GNU tar is missing"
+fi
 
 # The machine stops before, while and after the files are replaced
 mkdir "$dir/stop"
