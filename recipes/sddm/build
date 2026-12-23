@@ -5,4 +5,4 @@ ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install
 # Upstream names files of other distributions
 sed -i 's/system-local-login$/system-auth/; s/system-login$/system-auth/' $(find "$1" -path '*pam.d/sddm*' -type f)
-! grep -rl 'system-.*login' $(find "$1" -name pam.d)
+if grep -r 'system-.*login' $(find "$1" -name pam.d); then exit 1; fi
