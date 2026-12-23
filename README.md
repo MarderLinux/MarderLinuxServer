@@ -1,8 +1,16 @@
 # Build status
 
-**The build machine is not running.**
+![Progress of the build](progress.png)
 
-Last check: 2026-12-23 17:04 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+**Building qt6-declarative**
+
+| Stage | Progress | |
+| --- | --- | --- |
+| 1. Compiler and C library | `####################` | 7 of 7 |
+| 2. Temporary system | `####################` | 34 of 34 |
+| 3. Packages | `############........` | 347 of 540 |
+
+Last check: 2026-12-23 17:21 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
