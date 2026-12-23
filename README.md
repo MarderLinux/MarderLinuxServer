@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building boost**
+**Building memcached**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `#########...........` | 242 of 507 |
+| 3. Packages | `##########..........` | 263 of 501 |
 
-Last check: 2026-12-23 14:59 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 15:10 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,9 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 15:09 | nmap: build the included libraries statically |
+| 23.12. 15:08 | Remove iperf3, the package iperf contains it already |
+| 23.12. 15:06 | libcap-ng: create the file that automake expects |
 | 23.12. 14:46 | nfs-utils: the helper waits for the server instead of reading from a closed pipe |
 | 23.12. 14:17 | Add fail2ban, which locks out computers that guess passwords |
 | 23.12. 14:17 | Describe certificates for HTTPS and MariaDB |
@@ -77,9 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 14:09 | llvm: clang finds the files of gcc |
 | 23.12. 14:08 | Load updates for processors from Intel and AMD at the start |
 | 23.12. 14:04 | Plasma: USB sticks, network menu, file windows, emoji and compressed memory |
-| 23.12. 13:57 | Plasma comes with a browser, an editor and other programs |
-| 23.12. 13:57 | emperor: keep the lists of file types, programs and settings up to date |
-| 23.12. 13:56 | Programs for every day: Firefox, Kate, Okular, Gwenview, Ark, mpv and others |
 
 ## Screenshots
 
