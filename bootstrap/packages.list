@@ -79,6 +79,8 @@ htop
 git
 wireless-regdb
 firmware-sound-intel
+microcode
+microcode-intel
 linux-firmware
 cmake
 json-c

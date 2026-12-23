@@ -615,6 +615,7 @@ triggers() {
 	[ ! -f "$root/boot/moth/initramfs.img" ] ||
 		trigger '^/usr/\(bin/\(bash\|cryptsetup\|findfs\|loadkeys\|mount\|sleep\|switch_root\|moth-initramfs\)$\|lib/[^/]*\.so\)' \
 			moth-initramfs
+	trigger '^/usr/lib/firmware/\(intel\|amd\)-ucode/' moth-microcode
 	if [ -z "$root" ] && [ -d /run/systemd/system ]; then
 		trigger '^/usr/lib/systemd/system/' systemctl daemon-reload
 	fi

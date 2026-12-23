@@ -1,6 +1,6 @@
 make DESTDIR="$1" FIRMWAREDIR=/usr/lib/firmware install-zst
 # Every part carries the licenses
-for name in linux-firmware network graphics nvidia wireless wireless-intel sound; do
-	[ "$name" = linux-firmware ] || name=firmware-$name
+for name in linux-firmware amd network graphics nvidia wireless wireless-intel sound; do
+	case $name in linux-firmware) ;; amd) name=microcode-amd ;; *) name=firmware-$name ;; esac
 	install -D -m 644 -t "$1/usr/share/licenses/$name" WHENCE LICENSE LICENSES/*
 done

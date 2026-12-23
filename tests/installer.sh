@@ -205,6 +205,35 @@ ok "firmware for the devices of a laptop" [ "$(hardware_for)" = \
 device 1 0x030200 0x10de
 ok "firmware for graphics from NVIDIA" sh -c 'case $1 in *firmware-nvidia*) ;; *) exit 1 ;; esac' sh "$(hardware_for)"
 
+processor_for() { sh -c '. "$1/installer/setup.sh"; processor_packages "$2"' sh "$top" "$dir/cpuinfo"; }
+printf 'vendor_id\t: GenuineIntel\nflags\t\t: fpu vme\nvendor_id\t: GenuineIntel\n' > "$dir/cpuinfo"
+ok "updates for processors from Intel" [ "$(processor_for)" = microcode-intel ]
+printf 'vendor_id\t: AuthenticAMD\nflags\t\t: fpu vme\n' > "$dir/cpuinfo"
+ok "updates for processors from AMD" [ "$(processor_for)" = microcode-amd ]
+printf 'vendor_id\t: AuthenticAMD\nflags\t\t: fpu hypervisor vme\n' > "$dir/cpuinfo"
+ok "no updates in a virtual machine" [ -z "$(processor_for)" ]
+
+code=$dir/microcode
+microcode() { bash "$top/installer/moth-microcode" "$code/boot" "$code/root" > "$dir/out" 2>&1; }
+mkdir -p "$code/boot" "$code/root/usr/lib/firmware/intel-ucode" "$code/root/usr/lib/firmware/amd-ucode"
+ok "without a boot loader nothing happens" microcode
+no "no image yet" [ -e "$code/boot/moth" ]
+mkdir -p "$code/boot/moth" "$code/boot/loader/entries"
+printf 'title Test\nlinux /moth/linux.efi\ninitrd /moth/initramfs.img\noptions quiet\n' > "$code/boot/loader/entries/moth.conf"
+ok "without updates nothing changes" microcode
+no "no entry for a missing image" grep -q microcode "$code/boot/loader/entries/moth.conf"
+printf one > "$code/root/usr/lib/firmware/intel-ucode/06-01-01"
+printf three > "$code/root/usr/lib/firmware/intel-ucode/06-01-02"
+printf amd > "$code/root/usr/lib/firmware/amd-ucode/microcode_amd.bin"
+ok "the image with the updates is made" microcode
+ok "a second time too" microcode
+cat "$code/boot/loader/entries/moth.conf" > "$dir/out"
+ok "it is loaded once and first" [ "$(grep '^initrd' "$dir/out" | tr '\n' ' ')" = "initrd /moth/microcode.img initrd /moth/initramfs.img " ]
+mkdir "$code/files"
+(cd "$code/files" && cpio -id < "$code/boot/moth/microcode.img") > "$dir/out" 2>&1
+ok "updates for Intel are in it" [ "$(cat "$code/files/kernel/x86/microcode/GenuineIntel.bin")" = onethree ]
+ok "updates for AMD are in it" [ "$(cat "$code/files/kernel/x86/microcode/AuthenticAMD.bin")" = amd ]
+
 mke2fs -q -F -t ext4 -L old "$disk" || exit 1
 mount -t ext4 "$disk" "$mnt" || exit 1
 no "a mounted disk is refused" try

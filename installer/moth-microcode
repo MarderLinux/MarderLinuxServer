@@ -1,0 +1,74 @@
+#!/usr/bin/bash
+# Puts the updates for the processor on the boot partition.
+#
+#   moth-microcode [BOOT_DIRECTORY [ROOT]]
+#
+# The boot loader hands the image to the kernel, which loads the part for its
+# processor before anything else starts.
+set -euo pipefail
+umask 022
+export LC_ALL=C
+
+die() { echo "moth-microcode: $*" >&2; exit 1; }
+
+[ $# -le 2 ] || die "usage: moth-microcode [BOOT_DIRECTORY [ROOT]]"
+boot=${1:-/boot}
+firmware=${2:-}/usr/lib/firmware
+# The installer calls this again as soon as there is a boot loader
+[ -d "$boot/moth" ] || exit 0
+
+output=$boot/moth/microcode.img
+work=$(mktemp -d)
+trap 'rm -rf "$work"; rm -f "$output.new"' EXIT
+trap 'exit 1' HUP INT TERM
+
+shopt -s nullglob
+intel=("$firmware"/intel-ucode/*)
+amd=("$firmware"/amd-ucode/*.bin)
+[ ${#intel[@]} -eq 0 ] || cat "${intel[@]}" > "$work/GenuineIntel.bin"
+[ ${#amd[@]} -eq 0 ] || cat "${amd[@]}" > "$work/AuthenticAMD.bin"
+parts=("$work"/*.bin)
+# An image without content does no harm, but a missing one stops the start
+[ ${#parts[@]} -gt 0 ] || [ -f "$output" ] || exit 0
+
+pad() {
+	case $(($1 % 4)) in
+	1) printf '\0\0\0' ;;
+	2) printf '\0\0' ;;
+	3) printf '\0' ;;
+	esac
+}
+
+# entry NAME MODE SIZE, writes a header of the cpio format newc
+inode=0
+entry() {
+	local length=$((${#1} + 1))
+	inode=$((inode + 1))
+	printf '070701%08X%08X%08X%08X%08X%08X%08X%08X%08X%08X%08X%08X%08X' \
+		"$inode" "$2" 0 0 1 0 "$3" 0 0 0 0 "$length" 0
+	printf '%s\0' "$1"
+	pad $((110 + length))
+}
+
+{
+	for directory in kernel kernel/x86 kernel/x86/microcode; do
+		entry "$directory" $((8#040755)) 0
+	done
+	for file in "${parts[@]}"; do
+		size=$(stat -c %s "$file")
+		entry "kernel/x86/microcode/${file##*/}" $((8#100644)) "$size"
+		cat "$file"
+		pad "$size"
+	done
+	entry 'TRAILER!!!' 0 0
+} > "$output.new"
+sync "$output.new"
+mv -f "$output.new" "$output"
+
+# It has to be the first image of each entry
+for file in "$boot"/loader/entries/*.conf; do
+	grep -q '^linux /moth/' "$file" && ! grep -q '^initrd /moth/microcode.img$' "$file" || continue
+	sed '/^linux /a initrd /moth/microcode.img' "$file" > "$file.new"
+	sync "$file.new"
+	mv -f "$file.new" "$file"
+done

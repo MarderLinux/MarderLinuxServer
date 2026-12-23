@@ -86,6 +86,16 @@ install_loader() {
 	# GRUB reads the same entries
 	mkdir -p "$1/grub"
 	printf 'set timeout=3\nset default=moth\nblscfg\n' > "$1/grub/grub.cfg"
+	[ ! -f "$root/usr/bin/moth-microcode" ] || bash "$root/usr/bin/moth-microcode" "$1" "$root"
+}
+
+# processor_packages CPUINFO, names the updates for the processor. In a virtual machine the host loads them
+processor_packages() {
+	if grep -q '^flags.* hypervisor' "$1"; then return; fi
+	case $(sed -n 's/^vendor_id[^:]*: //p' "$1" | head -n 1) in
+	GenuineIntel) echo microcode-intel ;;
+	AuthenticAMD) echo microcode-amd ;;
+	esac
 }
 
 # firmware_packages DRIVERS, names the packages that the network cards of this computer need

@@ -126,7 +126,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 The desktop is new and still small: windows, a menu with a right click on the background, and a terminal. Log in and type `moth-desktop` to start it.
 
-Many WiFi, graphics and sound chips need firmware that is not free software. The installer looks at your hardware and adds only the packages that it needs: for network cards in both systems, for graphics, WiFi and sound with the desktop. It names each of them, and it also says when one is not on the stick.
+Many WiFi, graphics and sound chips need firmware that is not free software. The installer looks at your hardware and adds only the packages that it needs: for network cards in both systems, for graphics, WiFi and sound with the desktop. It also adds the updates that Intel and AMD publish for your processor (`microcode-intel` or `microcode-amd`). It names each of them, and it also says when one is not on the stick.
 
 ## What the installer sets up
 

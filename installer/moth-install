@@ -175,7 +175,7 @@ ask channel "Channel (rolling or stable)" "$later" is_channel
 ask ssh "Allow remote login with SSH (yes or no)" no is_yes_no
 packages=
 [ -z "$answers" ] || packages=$(given packages)
-firmware=$(firmware_packages /sys/bus/pci/drivers)
+firmware=$(firmware_packages /sys/bus/pci/drivers; processor_packages /proc/cpuinfo)
 if [ "$kind" = desktop ]; then
 	system_name="Moth OS"
 	packages=${packages:-server moth-desktop}

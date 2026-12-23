@@ -1,0 +1,4 @@
+mkdir -p "$1/usr/lib/firmware"
+cp -R intel-ucode "$1/usr/lib/firmware/"
+chmod 644 "$1"/usr/lib/firmware/intel-ucode/*
+install -D -m 644 license "$1/usr/share/licenses/microcode-intel/license"
