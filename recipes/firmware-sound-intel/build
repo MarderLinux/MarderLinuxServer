@@ -1,0 +1,5 @@
+mkdir -p "$1/usr/lib/firmware/intel"
+for dir in sof*/; do
+	cp -R "${dir%/}" "$1/usr/lib/firmware/intel/"
+done
+install -D -m 644 -t "$1/usr/share/licenses/firmware-sound-intel" LICENCE.* README.Intel
