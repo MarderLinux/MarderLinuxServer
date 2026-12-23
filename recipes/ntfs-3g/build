@@ -1,4 +1,6 @@
+# Encrypted NTFS files would need libgcrypt and gnutls
+echo 'AC_DEFUN([AM_PATH_LIBGCRYPT], [$3])' > m4/libgcrypt.m4
 ./autogen.sh
-./configure $options --disable-ldconfig --with-fuse=internal --enable-extras
+./configure $options --disable-crypto --disable-ldconfig --with-fuse=internal --enable-extras
 make rootbindir=/usr/bin rootsbindir=/usr/bin rootlibdir=/usr/lib
 make rootbindir=/usr/bin rootsbindir=/usr/bin rootlibdir=/usr/lib DESTDIR="$1" install
