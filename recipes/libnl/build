@@ -1,0 +1,3 @@
+./configure $options --disable-cli
+make
+make DESTDIR="$1" install
