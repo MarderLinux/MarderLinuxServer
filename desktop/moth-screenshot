@@ -1,0 +1,16 @@
+#!/usr/bin/sh
+# Takes a picture of the screen, saves it and copies it
+#
+#   moth-screenshot [part]
+set -eu
+dir=${XDG_PICTURES_DIR:-$HOME/Pictures}
+mkdir -p "$dir"
+file=$dir/$(date +%Y-%m-%d-%H%M%S).png
+if [ "${1:-}" = part ]; then
+	area=$(slurp) || exit 0
+	grim -g "$area" "$file"
+else
+	grim "$file"
+fi
+wl-copy --type image/png < "$file"
+echo "$file"

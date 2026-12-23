@@ -1,0 +1,16 @@
+image=/usr/share/backgrounds/moth.png
+scaling=fill
+font=DejaVu Sans
+indicator-radius=90
+inside-color=16131fcc
+ring-color=2a2640
+key-hl-color=efb04a
+line-color=00000000
+separator-color=00000000
+text-color=f2edfb
+ring-ver-color=7fd6b0
+inside-ver-color=16131fcc
+text-ver-color=f2edfb
+ring-wrong-color=e8697d
+inside-wrong-color=16131fcc
+text-wrong-color=f2edfb
