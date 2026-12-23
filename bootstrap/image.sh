@@ -1,5 +1,5 @@
 #!/bin/sh
-# Creates a disk image for UEFI from a signed package repository.
+# Creates a disk image for UEFI and BIOS from a signed package repository.
 #
 #   bootstrap/image.sh REPOSITORY PUBLIC_KEY IMAGE [PACKAGE...]
 #
@@ -56,7 +56,7 @@ mount -t vfat -o loop "$work/efi.img" "$work/mnt"
 cp -R "$work/efi/." "$work/mnt/"
 umount "$work/mnt"
 
-root_size=$((size - efi_size - 2))
+root_size=$((size - efi_size - 3))
 truncate -s ${root_size}M "$work/root.img"
 mke2fs -q -t ext4 -L moth-root -d "$root" "$work/root.img"
 
@@ -64,9 +64,11 @@ rm -f "$image"
 truncate -s "${size}M" "$image"
 sfdisk -q "$image" <<EOF
 label: gpt
-start=1MiB, size=${efi_size}MiB, type=uefi, name=moth-efi, uuid=$efi_id
-start=$((efi_size + 1))MiB, size=${root_size}MiB, type=linux, name=moth-root, uuid=$root_id
+start=2MiB, size=${efi_size}MiB, type=uefi, name=moth-efi, uuid=$efi_id
+start=$((efi_size + 2))MiB, size=${root_size}MiB, type=linux, name=moth-root, uuid=$root_id
+start=1MiB, size=1MiB, type=21686148-6449-6E6F-744E-656564454649, name=moth-bios
 EOF
-dd if="$work/efi.img" of="$image" bs=1M seek=1 conv=notrunc,sparse status=none
-dd if="$work/root.img" of="$image" bs=1M seek=$((efi_size + 1)) conv=notrunc,sparse status=none
+dd if="$work/efi.img" of="$image" bs=1M seek=2 conv=notrunc,sparse status=none
+dd if="$work/root.img" of="$image" bs=1M seek=$((efi_size + 2)) conv=notrunc,sparse status=none
+install_bios_loader "$image"
 echo "$image is ready"

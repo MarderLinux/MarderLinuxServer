@@ -16,7 +16,7 @@ df -h                       # free space
 
 - Choose the stick in the boot menu of the computer. If it appears twice, take the entry with UEFI.
 - Turn off Secure Boot in the settings of the computer.
-- Turn off legacy mode, also called CSM.
+- If the computer has UEFI, turn off legacy mode, also called CSM.
 - Write the image again. On Windows use the mode **DD** in Rufus. A copied file does not work.
 
 ### Messages of the installer
@@ -24,7 +24,6 @@ df -h                       # free space
 | Message | What to do |
 | --- | --- |
 | `this needs root rights` | Start it with `sudo moth-install`. |
-| `this computer was not started with UEFI` | Turn off legacy mode (CSM) and start the stick through its UEFI entry. In a virtual machine, set the firmware to UEFI. |
 | `no packages in /usr/share/moth/repository` | The image was made without `INSTALLER=1`. Use another image or name the directory with `--repository`. |
 | `no public key for the packages` | Name the key with `--key FILE`. |
 | `/dev/... is in use` | Something on this disk is mounted. This is also the answer when you choose the stick itself. |
@@ -47,7 +46,8 @@ Look at all disks with `lsblk`. If it is missing there too, check the cable. In 
 
 - Remove the stick.
 - Choose the disk with the new system in the boot menu of the computer. The installer adds no entry of its own there, so the disk may be listed with its model name.
-- The computer must start in UEFI mode, and Secure Boot must be off.
+- Secure Boot must be off.
+- Without UEFI, disks with sectors of 4096 bytes cannot start the system. `cat /sys/block/sda/queue/logical_block_size` shows the size.
 
 ### The system does not start after an update
 

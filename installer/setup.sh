@@ -79,4 +79,27 @@ title MothLinuxServer
 linux /moth/linux.efi
 options root=PARTUUID=$2 rootwait rw console=ttyS0,115200 console=tty0
 EOF
+	# GRUB reads the same entries
+	mkdir -p "$1/grub"
+	printf 'set timeout=3\nset default=moth\nblscfg\n' > "$1/grub/grub.cfg"
+}
+
+little_endian() {
+	value=$1
+	for _ in 1 2 3 4 5 6 7 8; do
+		printf "\\$(printf %03o $((value % 256)))"
+		value=$((value / 256))
+	done
+}
+
+# install_bios_loader DISK, for computers without UEFI. Needs a partition of 1 MiB at 1 MiB
+install_bios_loader() {
+	files=$root/usr/lib/grub/i386-pc
+	first=2048
+	[ "$(wc -c < "$files/core.img")" -le 1048576 ] || die "the boot loader is too big"
+	dd if="$files/core.img" of="$1" bs=512 seek=$first conv=notrunc status=none
+	# The rest of the image follows its first sector, bytes 440 to 511 belong to the partition table
+	little_endian $((first + 1)) | dd of="$1" bs=1 seek=$((first * 512 + 500)) conv=notrunc status=none
+	dd if="$files/boot.img" of="$1" bs=440 count=1 conv=notrunc status=none
+	little_endian $first | dd of="$1" bs=1 seek=92 conv=notrunc status=none
 }

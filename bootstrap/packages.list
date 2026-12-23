@@ -68,6 +68,7 @@ kbd
 sudo
 tzdata
 linux
+grub
 pcre2
 nginx
 rsync

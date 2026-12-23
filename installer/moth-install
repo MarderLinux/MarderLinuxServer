@@ -12,8 +12,8 @@ Installs MothLinuxServer on a whole disk and asks for everything it needs.
 
 FILE contains lines like name=value and answers the questions beforehand:
   disk, hostname, user, password, locale, keymap, timezone, channel, ssh,
-  packages, confirm (must be the same as disk), firmware (any: do not insist
-  on UEFI). Names in /dev/disk/by-id always mean the same disk.
+  packages, confirm (must be the same as disk). Names in /dev/disk/by-id
+  always mean the same disk.
 EOF
 }
 
@@ -120,11 +120,6 @@ if [ -z "$answers" ]; then
 	echo "This installs MothLinuxServer. Nothing is changed until you confirm at the end."
 	echo
 fi
-firmware=
-[ -z "$answers" ] || firmware=$(given firmware)
-[ -d /sys/firmware/efi ] || [ "$firmware" = any ] ||
-	die "this computer was not started with UEFI, which the installer needs"
-
 # A wrong key or a damaged repository has to show up before the disk is erased
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
@@ -171,8 +166,9 @@ echo "Preparing the disk"
 wipefs -qa "$disk"
 sfdisk -q --wipe always --wipe-partitions always "$disk" <<'EOF'
 label: gpt
-size=1GiB, type=uefi, name=moth-efi
-type=linux, name=moth-root
+start=2MiB, size=1GiB, type=uefi, name=moth-efi
+start=1026MiB, type=linux, name=moth-root
+start=1MiB, size=1MiB, type=21686148-6449-6E6F-744E-656564454649, name=moth-bios
 EOF
 udevadm settle 2>/dev/null || true
 part() {
@@ -204,6 +200,8 @@ system_id=$(blkid -c /dev/null -s PARTUUID -o value "$system")
 efi_id=$(blkid -c /dev/null -s PARTUUID -o value "$efi")
 write_fstab "$system_id" "$efi_id"
 install_loader "$root/boot" "$system_id"
+# The BIOS cannot start disks with sectors of 4096 bytes
+[ "$(blockdev --getss "$disk")" != 512 ] || install_bios_loader "$disk"
 sync
 leave
 trap - EXIT

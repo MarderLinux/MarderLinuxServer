@@ -70,7 +70,7 @@ try() {
 	(
 		umask 077
 		printf '%s\n' "disk=$disk" "confirm=$disk" hostname=test user=tester "password=$password" \
-			locale=en_US.UTF-8 keymap=us timezone=UTC "channel=$channel" ssh=no firmware=any "$@" > "$dir/answers"
+			locale=en_US.UTF-8 keymap=us timezone=UTC "channel=$channel" ssh=no "$@" > "$dir/answers"
 	)
 	bash "$top/installer/moth-install" --answers "$dir/answers" --repository "$repo" \
 		--key "$dir/test.pem" > "$dir/out" 2>&1 < /dev/null
@@ -108,6 +108,17 @@ same_kernel() {
 	return 1
 }
 
+number_at() { od -An -t u8 -j "$1" -N 8 "$disk" | tr -d ' '; }
+same_boot() {
+	[ "$(number_at 92)" = 2048 ] && cmp -s -n 92 "$disk" "$mnt/usr/lib/grub/i386-pc/boot.img" &&
+		cmp -s -i 100 -n 340 "$disk" "$mnt/usr/lib/grub/i386-pc/boot.img"
+}
+same_core() {
+	core=$mnt/usr/lib/grub/i386-pc/core.img
+	[ "$(number_at $((2048 * 512 + 500)))" = 2049 ] &&
+		cmp -s -i $((2048 * 512 + 512)):512 -n $(($(wc -c < "$core") - 512)) "$disk" "$core"
+}
+
 # check_system HOSTNAME USER LOCALE KEYMAP TIMEZONE SSH
 check_system() {
 	ok "nothing stays mounted" [ -z "$(mounts)" ]
@@ -115,9 +126,10 @@ check_system() {
 
 	sfdisk -d "$disk" > "$dir/out" 2>&1
 	ok "GPT" says "^label: gpt"
-	ok "two partitions" [ "$(grep -c '^/dev/.* : start=' "$dir/out")" = 2 ]
+	ok "three partitions" [ "$(grep -c '^/dev/.* : start=' "$dir/out")" = 3 ]
 	ok "type of the EFI partition" says "^${disk}p1 :.*type=C12A7328-F81F-11D2-BA4B-00A0C93EC93B"
 	ok "type of the system partition" says "^${disk}p2 :.*type=0FC63DAF-8483-4772-8E79-3D69D8477DE4"
+	ok "type of the BIOS partition" says "^${disk}p3 : start= *2048, size= *2048, type=21686148-6449-6E6F-744E-656564454649"
 	ok "EFI partition has FAT" [ "$(type_of "${disk}p1")" = vfat ]
 	ok "system partition has ext4" [ "$(type_of "${disk}p2")" = ext4 ]
 	e2fsck -fn "${disk}p2" > "$dir/out" 2>&1
@@ -139,6 +151,9 @@ check_system() {
 	ok "loader starts the kernel" says "^linux /moth/linux.efi\$"
 	ok "loader uses this entry" grep -q '^default moth.conf$' "$mnt/boot/loader/loader.conf"
 	ok "loader is installed" [ -s "$mnt/boot/EFI/BOOT/BOOTX64.EFI" ]
+	ok "loader for the BIOS has its settings" grep -q '^blscfg$' "$mnt/boot/grub/grub.cfg"
+	ok "loader for the BIOS is in the first sector" same_boot
+	ok "it finds its second part" same_core
 	ok "kernel is the installed one" same_kernel
 
 	: > "$dir/out"

@@ -11,7 +11,7 @@ This page takes you from an image file to a running server. The installer works 
 | | |
 | --- | --- |
 | Processor | 64-bit Intel or AMD (x86_64) |
-| Start mode | UEFI. The installed system cannot start in the old BIOS mode. |
+| Start mode | UEFI or the old BIOS mode. An installed disk starts in both. |
 | Secure Boot | Off. The boot files are not signed. |
 | Disk | At least 4 GB, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines. |
 | Network | A cable. There is no package for WiFi yet. |
@@ -19,7 +19,7 @@ This page takes you from an image file to a running server. The installer works 
 
 The installer takes all packages from the stick, so it does not need the internet.
 
-A virtual machine is the easiest way to try it. Set the machine to UEFI and turn Secure Boot off.
+A virtual machine is the easiest way to try it. It can use UEFI or BIOS. With UEFI, turn Secure Boot off.
 
 ## Getting an image
 
@@ -71,7 +71,7 @@ Do not copy the file onto the stick like a normal file. It has to be written byt
 
 1. Plug in the stick and turn the computer on.
 2. Open the boot menu of the computer. The key is often F8, F11, F12 or Esc.
-3. Choose the stick. If it appears twice, take the entry with **UEFI**.
+3. Choose the stick. If it appears twice, take the entry with **UEFI**. Computers without UEFI show it once.
 4. Log in as `moth`. The password is `moth` too, unless the image was made with another one.
 5. Start the installer:
 
@@ -177,7 +177,6 @@ sudo moth-install --answers answers.txt
 - `confirm` must name the same disk as `disk`.
 - `packages` exists only here. It is a list with spaces between the names, and the default is `server`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
 - **The installer erases the disk without asking again.** Wrong answers stop it before that, but a package that is not on the stick is only noticed after the disk was erased.
-- `firmware=any` turns off the check for UEFI. The installed system still needs UEFI to start.
 - The file contains your password as plain text. Delete it afterwards.
 
 ## Other options
