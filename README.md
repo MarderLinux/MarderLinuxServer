@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building libkscreen**
+**Building qt6-graphs**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `##############......` | 398 of 568 |
+| 3. Packages | `##############......` | 406 of 570 |
 
-Last check: 2026-12-23 21:13 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 21:23 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,8 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 21:15 | zxing-cpp: leave out the interface for C, it needs stb |
+| 23.12. 21:14 | zxing-cpp: new package, prison and spectacle need it to read barcodes |
 | 23.12. 19:27 | Correct the handbook and shorten descriptions |
 | 23.12. 19:27 | plasma: keep the default favorites in the start menu |
 | 23.12. 19:27 | publish: allow ~ in versions, remove what a failed promotion leaves |
@@ -78,8 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 19:27 | emperor: upgrade all packages when an installation needs a newer library, keep file capabilities |
 | 23.12. 19:02 | Name libraries that programs need: liburing for Qt, popt for rsync and others; Qt without drivers for database servers |
 | 23.12. 18:55 | image.sh: copy only current packages to the installation medium |
-| 23.12. 18:48 | steam-devices: game controllers for Steam |
-| 23.12. 18:47 | taglib: the file search reads names and artists of music |
 
 ## Screenshots
 
