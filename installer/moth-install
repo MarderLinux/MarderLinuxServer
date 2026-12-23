@@ -82,7 +82,10 @@ is_user() {
 	http|cups|haproxy|memcached|flatpak|mosquitto|openvpn|pipewire|sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers) bad "This name is reserved." ;; esac
 }
 is_zone() { [[ $1 != *..* && -f /usr/share/zoneinfo/$1 ]] || bad "Example: Europe/Berlin"; }
-is_keymap() { [[ $1 =~ ^[a-zA-Z0-9_.-]+$ ]] || bad "Examples: us, de-latin1, fr"; }
+is_keymap() {
+	[[ $1 =~ ^[a-zA-Z0-9_.-]+$ ]] && { [ ! -d /usr/share/keymaps ] ||
+		[ -n "$(find /usr/share/keymaps \( -name "$1.map" -o -name "$1.map.gz" \) -print -quit)" ]; } || bad "Examples: us, de-latin1, fr"
+}
 is_locale() { [[ $1 =~ ^(C|en_US|de_DE)\.UTF-8$ ]] || bad "Type en_US.UTF-8, de_DE.UTF-8 or C.UTF-8."; }
 is_channel() { [[ $1 = rolling || $1 = stable ]] || bad "Type rolling or stable."; }
 is_yes_no() { [[ $1 = yes || $1 = no ]] || bad "Type yes or no."; }
@@ -187,6 +190,7 @@ if [ "$kind" = desktop ]; then
 	firmware=$(printf '%s\n' "$firmware" $(hardware_packages /sys/bus/pci/devices) | sort -u)
 fi
 packages=${packages:-server}
+[ "$ssh" = no ] || packages="$packages openssh"
 for package in $firmware; do
 	if available "$package"; then
 		echo "Your hardware needs the package $package, which is not free software."
@@ -197,12 +201,29 @@ for package in $firmware; do
 done
 [ "$encrypt" = no ] || packages="$packages initramfs"
 # A damaged medium has to show up before the disk is erased
-for package in $packages; do
-	available "$package" || die "the package $package is not on this medium, nothing was changed"
-done
+missing=$(awk -F '\t' -v wanted="$packages" '
+	NR > 1 { depends[$1] = $6 }
+	function visit(name,    list, count, i) {
+		if (name == "-" || name in seen) return
+		seen[name] = 1
+		if (!(name in depends)) { print name; return }
+		count = split(depends[name], list, " ")
+		for (i = 1; i <= count; i++) visit(list[i])
+	}
+	END { count = split(wanted, names, " "); for (i = 1; i <= count; i++) visit(names[i]) }' "$repository/index")
+[ -z "$missing" ] || die "not on this medium, nothing was changed:" $missing
 echo "Checking the packages on this medium, this can take some minutes"
 damaged=$(cd "$repository" && awk -F '\t' 'NR > 1 { print $4 "  " $1 "-" $2 "-" $3 ".moth.tar.zst" }' index |
 	sha256sum -c --quiet - 2>/dev/null) || die "damaged packages on this medium, nothing was changed: $(echo $damaged)"
+
+# RAID controllers can report large blocks, without first-lba sfdisk then refuses the first partition
+layout='label: gpt
+first-lba: 34
+grain: 1MiB
+start=2MiB, size=1GiB, type=uefi, name=moth-efi
+start=1026MiB, type=linux, name=moth-root
+start=1MiB, size=1MiB, type=21686148-6449-6E6F-744E-656564454649, name=moth-bios'
+echo "$layout" | sfdisk -q --no-act "$disk" >/dev/null || die "$disk cannot be partitioned, nothing was changed"
 
 echo
 echo "Everything on $disk will be deleted:"
@@ -224,12 +245,7 @@ trap 'exit 1' HUP INT TERM
 
 echo "Preparing the disk"
 wipefs -qa "$disk"
-sfdisk -q --wipe always --wipe-partitions always "$disk" <<'EOF'
-label: gpt
-start=2MiB, size=1GiB, type=uefi, name=moth-efi
-start=1026MiB, type=linux, name=moth-root
-start=1MiB, size=1MiB, type=21686148-6449-6E6F-744E-656564454649, name=moth-bios
-EOF
+echo "$layout" | sfdisk -q --wipe always --wipe-partitions always "$disk"
 udevadm settle 2>/dev/null || true
 part() {
 	local dir

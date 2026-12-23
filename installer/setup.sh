@@ -46,11 +46,26 @@ configure_system() {
 		split("LAYOUT MODEL VARIANT OPTIONS", name, " ")
 		for (i = 1; i <= 4; i++) if ($(i + 1) != "" && $(i + 1) != "-") print "XKB" name[i] "=" $(i + 1)
 		exit }' "$root/usr/share/systemd/kbd-model-map" >> "$root/etc/vconsole.conf"
+	# Not every keyboard is in that list
+	if ! grep -q '^XKBLAYOUT=' "$root/etc/vconsole.conf"; then
+		layout=${3%%[-_.]*}
+		[ "$layout" != uk ] || layout=gb
+		[ ! -f "$root/usr/share/X11/xkb/symbols/$layout" ] || echo "XKBLAYOUT=$layout" >> "$root/etc/vconsole.conf"
+	fi
+	# Plasma has settings of its own for the keyboard
+	if [ -x "$root/usr/bin/kwin_wayland" ] && grep -q '^XKBLAYOUT=' "$root/etc/vconsole.conf"; then
+		mkdir -p "$root/etc/xdg"
+		{
+			printf '[Layout]\nUse=true\n'
+			sed -n 's/^XKBLAYOUT=/LayoutList=/p; s/^XKBVARIANT=/VariantList=/p; s/^XKBMODEL=/Model=/p
+				s/^XKBOPTIONS=\(.*\)/ResetOldOptions=true\nOptions=\1/p' "$root/etc/vconsole.conf"
+		} > "$root/etc/xdg/kxkbrc"
+	fi
 	[ -f "$root/usr/share/zoneinfo/$4" ] || die "unknown time zone $4"
 	ln -sf "../usr/share/zoneinfo/$4" "$root/etc/localtime"
 	ln -sf ../run/systemd/resolve/stub-resolv.conf "$root/etc/resolv.conf"
 	: > "$root/etc/machine-id"
-	# With the desktop the system is called Moth OS
+	# This file comes with the desktop and names the system Moth OS
 	[ ! -f "$root/usr/share/moth/os-release" ] || ln -sf ../usr/share/moth/os-release "$root/etc/os-release"
 	inside systemd-sysusers
 	inside systemctl preset-all
@@ -61,7 +76,7 @@ configure_system() {
 add_user() {
 	inside getent group wheel >/dev/null || inside groupadd -r wheel
 	inside useradd -m -G wheel -s /usr/bin/bash "$1"
-	# Sound gets more priority
+	# Members of pipewire may use real-time priority for sound
 	! inside getent group pipewire >/dev/null || inside usermod -aG pipewire "$1"
 	{ printf '%s:' "$1"; cat; } | inside chpasswd
 }
@@ -107,7 +122,7 @@ processor_packages() {
 
 # firmware_packages DRIVERS, names the packages that the network cards of this computer need
 firmware_packages() {
-	for card in "$1"/bnx2/*:* "$1"/bnx2x/*:*; do
+	for card in "$1"/bnx2/*:* "$1"/bnx2x/*:* "$1"/r8169/*:*; do
 		[ -e "$card" ] || continue
 		echo firmware-network
 		break
@@ -127,7 +142,7 @@ hardware_packages() {
 		0x0280*) echo firmware-wireless ;;
 		0x0200*:0x10ec) echo firmware-network ;;
 		0x0401*:0x8086|0x0403*:0x8086) echo firmware-sound; echo firmware-sound-intel ;;
-		0x0403*:0x1102) echo firmware-sound ;;
+		0x0403*:0x1022|0x0403*:0x1102) echo firmware-sound ;;
 		esac
 	done | sort -u
 }
