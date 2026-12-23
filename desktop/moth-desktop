@@ -1,0 +1,12 @@
+#!/usr/bin/sh
+# Starts the desktop on the screen where you are logged in
+export XDG_CURRENT_DESKTOP=labwc:wlroots XDG_SESSION_TYPE=wayland
+if [ -z "${XKB_DEFAULT_LAYOUT:-}" ] && [ -f /etc/vconsole.conf ]; then
+	keymap=$(sed -n 's/^KEYMAP=//p' /etc/vconsole.conf | tail -n 1 | tr -d "\"'")
+	case $keymap in
+	uk) XKB_DEFAULT_LAYOUT=gb ;;
+	*) XKB_DEFAULT_LAYOUT=${keymap%%[-_.]*} ;;
+	esac
+	export XKB_DEFAULT_LAYOUT
+fi
+exec labwc "$@"

@@ -1,0 +1,8 @@
+top=$recipe/../../desktop
+mkdir -p "$1/usr/bin" "$1/usr/share/backgrounds" "$1/usr/share/themes" "$1/etc/xdg/labwc" "$1/etc/xdg/foot"
+install -m 755 "$top/moth-desktop" "$1/usr/bin/"
+install -m 644 "$top/background.png" "$1/usr/share/backgrounds/moth.png"
+install -m 644 "$top/background.svg" "$1/usr/share/backgrounds/moth.svg"
+cp -R "$top/themes/Moth" "$1/usr/share/themes/"
+install -m 644 "$top"/labwc/* "$1/etc/xdg/labwc/"
+install -m 644 "$top/foot.ini" "$1/etc/xdg/foot/foot.ini"
