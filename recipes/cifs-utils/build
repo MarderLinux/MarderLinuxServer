@@ -1,0 +1,4 @@
+export ROOTSBINDIR=/usr/bin
+./configure $options --disable-cifsupcall --disable-cifsidmap --disable-cifsacl --disable-smbinfo --disable-pythontools --disable-pam --disable-systemd --disable-man
+make ROOTSBINDIR=/usr/bin
+make ROOTSBINDIR=/usr/bin DESTDIR="$1" install

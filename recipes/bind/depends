@@ -1,0 +1,12 @@
+glibc
+jemalloc
+json-c
+libcap
+liburcu
+libuv
+libxml2
+lmdb
+openssl
+readline
+systemd
+zlib

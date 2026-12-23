@@ -1,0 +1,47 @@
+./configure $options --disable-doh --disable-geoip --without-gssapi --without-libidn2 --without-cmocka --with-jemalloc=yes --with-lmdb=/usr --with-libxml2 --with-json-c --with-readline=readline
+make
+make DESTDIR="$1" install
+rm -rf "$1/var"
+mkdir -p "$1/etc" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+cat > "$1/etc/named.conf" <<'EOF'
+// Answers only programs on this computer. See /usr/share/man/man5/named.conf.5
+options {
+	directory "/var/lib/named";
+	pid-file "/run/named/named.pid";
+	session-keyfile "/run/named/session.key";
+	listen-on { 127.0.0.1; };
+	listen-on-v6 { ::1; };
+	allow-query { localhost; };
+	allow-transfer { none; };
+	dnssec-validation auto;
+	version none;
+};
+
+controls { };
+
+// An own domain, with its records in /var/lib/named/example.org.zone:
+//zone "example.org" { type primary; file "example.org.zone"; };
+EOF
+echo 'u named - "Name server" /var/lib/named' > "$1/usr/lib/sysusers.d/bind.conf"
+echo 'd /var/lib/named 0770 root named' > "$1/usr/lib/tmpfiles.d/bind.conf"
+cat > "$1/usr/lib/systemd/system/named.service" <<'EOF'
+[Unit]
+Description=Name server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStartPre=/usr/bin/named-checkconf /etc/named.conf
+ExecStart=/usr/bin/named -f -u named -c /etc/named.conf
+ExecReload=/usr/bin/kill -HUP $MAINPID
+Restart=on-failure
+RuntimeDirectory=named
+RuntimeDirectoryMode=0775
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF

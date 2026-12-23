@@ -70,6 +70,8 @@ tzdata
 linux
 grub
 pcre2
+popt
+logrotate
 nginx
 rsync
 sqlite
@@ -84,7 +86,6 @@ microcode-intel
 linux-firmware
 cmake
 json-c
-popt
 libaio
 hwdata
 lvm2
@@ -262,9 +263,13 @@ apache
 ripgrep
 fd
 mariadb
-nodejs
 python-systemd
 fail2ban
+squashfs-tools
+yaml-cpp
+lmdb
+bind
+cifs-utils
 llvm
 python-mako
 python-yaml
@@ -300,7 +305,6 @@ libcanberra
 gmp
 mpfr
 libqalculate
-lmdb
 libice
 libsm
 libxt
@@ -505,4 +509,14 @@ plasma-nm
 kwallet-pam
 plasma-disks
 noto-emoji
+highway
+libssh
+leptonica
+tesseract
+xdg-utils
+purpose
+kquickimageeditor
+spectacle
+kio-extras
 moth-plasma
+nodejs

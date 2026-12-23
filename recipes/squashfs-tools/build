@@ -1,0 +1,3 @@
+cd squashfs-tools
+make
+make INSTALL_PREFIX="$1/usr" INSTALL_MANPAGES_DIR="$1/usr/share/man/man1" USE_PREBUILT_MANPAGES=y install

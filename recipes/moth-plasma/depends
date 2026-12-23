@@ -16,6 +16,7 @@ kate
 kcalc
 kde-cli-tools
 kinfocenter
+kio-extras
 kmenuedit
 konsole
 kscreen
@@ -38,6 +39,7 @@ plasma-workspace
 polkit-kde-agent
 powerdevil
 sddm
+spectacle
 systemsettings
 udisks2
 upower
@@ -47,5 +49,6 @@ wireplumber
 xdg-desktop-portal
 xdg-desktop-portal-kde
 xdg-user-dirs
+xdg-utils
 xwayland
 zram
