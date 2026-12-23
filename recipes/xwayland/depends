@@ -1,0 +1,14 @@
+glibc
+libdrm
+libepoxy
+libxau
+libxcvt
+libxdmcp
+libxfont2
+libxshmfence
+mesa
+openssl
+pixman
+wayland
+xkbcomp
+xkeyboard-config

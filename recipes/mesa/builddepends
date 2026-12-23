@@ -1,0 +1,16 @@
+bison
+flex
+glslang
+libclc
+libva
+llvm
+meson
+ninja
+pkgconf
+python
+python-mako
+python-packaging
+python-yaml
+spirv-llvm-translator
+wayland-protocols
+xorgproto

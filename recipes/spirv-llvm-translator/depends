@@ -1,0 +1,4 @@
+gcc-libs
+glibc
+llvm-libs
+spirv-tools

@@ -1,0 +1,6 @@
+meson
+ninja
+pkgconf
+wayland-protocols
+xorgproto
+xtrans

@@ -1,0 +1,17 @@
+expat
+gcc-libs
+glibc
+libdisplay-info
+libdrm
+libglvnd
+libx11
+libxcb
+libxext
+libxshmfence
+libxxf86vm
+llvm-libs
+spirv-tools
+wayland
+xcb-util-keysyms
+zlib
+zstd
