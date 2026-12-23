@@ -2,7 +2,7 @@
 
 ![Progress of the build](progress.png)
 
-**Building python**
+**Building qt6-quick3d**
 
 | Stage | Progress | |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `#############.......` | 356 of 542 |
 
-Last check: 2026-12-23 18:12 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 18:22 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
