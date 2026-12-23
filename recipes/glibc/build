@@ -1,3 +1,5 @@
+# Security and bug fixes of the 2.44 release branch
+patch -Np1 -i "$SOURCES/glibc-2.44-upstream_fixes-5.patch"
 mkdir build
 cd build
 cat > configparms <<EOF
