@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building nghttp2**
+**Building postgresql**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `############........` | 359 of 566 |
+| 3. Packages | `############........` | 363 of 566 |
 
-Last check: 2026-12-23 18:40 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 18:50 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,16 +70,16 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 18:48 | steam-devices: game controllers for Steam |
+| 23.12. 18:47 | taglib: the file search reads names and artists of music |
+| 23.12. 18:46 | qt6-multimedia: play video and sound with ffmpeg |
+| 23.12. 18:44 | ostree: build without composefs |
+| 23.12. 18:42 | Installer test: check the password with the library of the login |
+| 23.12. 18:41 | emperor, installer: raise the release, so the last corrections are delivered |
 | 23.12. 18:39 | moth-plasma: sort the list of packages |
 | 23.12. 18:37 | Flatpak with Flathub and the app store Discover for KDE Plasma |
 | 23.12. 18:29 | File search: read photos, videos and PDF files; docs: where a failed RAID disk is reported |
 | 23.12. 18:27 | breeze-icons, cairo: build without lxml, support X11 for GTK |
-| 23.12. 18:23 | Language, home directories, SSD care and sound priority; Windows shares and phones in Dolphin |
-| 23.12. 18:22 | Containers, bans and PHP: add what the test system has missed |
-| 23.12. 18:22 | linux: sound and touchpads of laptops, more disks, network and WiFi cards, zram with zstd |
-| 23.12. 18:22 | emperor: give up when a download stands still, delete old packages after the nightly upgrade |
-| 23.12. 18:22 | installer: check the packages before the disk is erased, set the keyboard of the desktop, offer Plasma |
-| 23.12. 18:09 | Plasma: correct the build order, add libsecret, let the lock screen accept passwords |
 
 ## Screenshots
 
