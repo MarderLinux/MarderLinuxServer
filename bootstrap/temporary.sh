@@ -129,15 +129,23 @@ prepare() {
 inner="gettext bison perl Python texinfo util-linux zlib libffi expat openssl flex pkgconf bzip2 curl"
 
 inside() {
+	trap leave EXIT
 	for dir in dev proc sys; do
 		mountpoint -q "$root/$dir" || mount --bind "/$dir" "$root/$dir"
 	done
 	result=0
 	chroot "$root" /usr/bin/env -i HOME=/root TERM=dumb PATH=/usr/bin LC_ALL=C JOBS="$jobs" \
 		/usr/bin/bash /build/inside.sh || result=1
-	for dir in dev proc sys; do umount "$root/$dir"; done
+	leave
 	return $result
 }
+
+leave() {
+	for dir in dev proc sys; do
+		! mountpoint -q "$root/$dir" || umount "$root/$dir"
+	done
+}
+trap 'exit 1' HUP INT TERM
 
 fetch
 for s in t_m4 t_ncurses t_bash t_coreutils t_diffutils t_file t_findutils t_gawk t_grep \

@@ -44,6 +44,10 @@ while read -r name; do
 		if [ -f "$recipe/sources" ]; then
 			while read -r url; do
 				file=${url##*/}
+				[ -f "$top/src/$file" ] || {
+					curl -fsSL --retry 3 --proto '=https' -o "$top/src/$file.part" "$url"
+					mv "$top/src/$file.part" "$top/src/$file"
+				}
 				[ -f "$root/build/sources/$file" ] || cp "$top/src/$file" "$root/build/sources/$file"
 			done < "$recipe/sources"
 		fi

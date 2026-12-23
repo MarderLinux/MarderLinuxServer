@@ -43,9 +43,8 @@ inside() { chroot "$root" /usr/bin/env -i PATH=/usr/bin LC_ALL=C "$@"; }
 inside systemd-sysusers
 inside useradd -m -s /usr/bin/bash moth
 printf 'root:%s\nmoth:%s\n' "$password" "$password" | inside chpasswd
-inside systemctl preset-all >/dev/null 2>&1 || true
+inside systemctl preset-all
 inside systemctl enable systemd-networkd systemd-resolved systemd-timesyncd nftables getty@tty1
-inside systemctl disable sshd 2>/dev/null || true
 ln -sf ../run/systemd/resolve/stub-resolv.conf "$root/etc/resolv.conf"
 ln -sf ../usr/share/zoneinfo/UTC "$root/etc/localtime"
 echo 'LANG=C.UTF-8' > "$root/etc/locale.conf"

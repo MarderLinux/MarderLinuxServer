@@ -10,6 +10,7 @@ ncurses
 m4
 perl
 openssl
+ca-certificates
 pkgconf
 flex
 bison
@@ -30,6 +31,7 @@ expat
 libffi
 gperf
 curl
+libxcrypt
 util-linux
 python
 gettext
@@ -38,7 +40,6 @@ emperor
 readline
 less
 nano
-libxcrypt
 libcap
 libseccomp
 elfutils
@@ -62,7 +63,6 @@ libnftnl
 nftables
 openssh
 tzdata
-ca-certificates
 linux
 base
 server

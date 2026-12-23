@@ -27,7 +27,12 @@ gettext() {
 }
 
 bison() { usual bison; }
-zlib() { usual zlib; }
+zlib() {
+	unpack zlib
+	./configure --prefix=/usr --libdir=/usr/lib
+	make -j"$JOBS"
+	make install
+}
 
 bzip2() {
 	unpack bzip2
