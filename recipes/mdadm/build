@@ -3,3 +3,6 @@ make CWFLAGS= CXFLAGS="$CFLAGS" CHECK_RUN_DIR=0 BINDIR=/usr/bin DESTDIR="$1" \
 	UDEVDIR=/usr/lib/udev SYSTEMD_DIR=/usr/lib/systemd/system install install-systemd
 rm -rf "$1/run" "$1/var"
 [ ! -d "$1/lib" ] || { cp -a "$1/lib/." "$1/usr/lib/"; rm -r "$1/lib"; }
+# Without an address the monitor of arrays does not start
+mkdir -p "$1/etc"
+echo 'MAILADDR root' > "$1/etc/mdadm.conf"

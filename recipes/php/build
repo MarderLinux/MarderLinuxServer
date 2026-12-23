@@ -13,7 +13,7 @@ mv "$1/etc/php/php-fpm.conf.default" "$1/etc/php/php-fpm.conf"
 mv "$1/etc/php/php-fpm.d/www.conf.default" "$1/etc/php/php-fpm.d/www.conf"
 sed -i -e 's|^listen = .*|listen = /run/php/php.sock|' -e 's|^;listen.owner = .*|listen.owner = php|' \
 	-e 's|^;listen.group = .*|listen.group = php|' -e 's|^;listen.mode = .*|listen.mode = 0660|' "$1/etc/php/php-fpm.d/www.conf"
-echo 'u php - "PHP" /' > "$1/usr/lib/sysusers.d/php.conf"
+printf 'u php - "PHP" /\nu nginx - "Web server" /var/lib/nginx\nm nginx php\n' > "$1/usr/lib/sysusers.d/php.conf"
 cat > "$1/usr/lib/systemd/system/php-fpm.service" <<'EOF'
 [Unit]
 Description=PHP for web servers

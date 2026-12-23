@@ -101,6 +101,7 @@ libpcap
 tcpdump
 strace
 iperf
+oniguruma
 jq
 parted
 wget
@@ -116,7 +117,6 @@ wireless-regdb
 valkey
 postgresql
 libxml2
-oniguruma
 php
 installer
 base
