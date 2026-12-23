@@ -1,4 +1,5 @@
 mkdir -p m4
+touch NEWS
 autoreconf -fi
 ./configure $options --without-python --without-python3
 make
