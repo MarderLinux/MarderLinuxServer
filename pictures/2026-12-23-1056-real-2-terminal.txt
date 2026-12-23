@@ -1,0 +1,1 @@
+Moth OS with a terminal and fastfetch: 120 MB of memory in use

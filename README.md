@@ -16,6 +16,14 @@ Last check: 2026-12-23 10:52 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-23 10:56** Moth OS with a terminal and fastfetch: 120 MB of memory in use
+
+![Moth OS with a terminal and fastfetch: 120 MB of memory in use](pictures/2026-12-23-1056-real-2-terminal.png)
+
+**2026-12-23 10:56** The first real desktop of Moth OS, running in a virtual machine
+
+![The first real desktop of Moth OS, running in a virtual machine](pictures/2026-12-23-1056-real-1-desktop.png)
+
 **2026-12-23 10:47** Design draft A: one floating bar with the start menu
 
 ![Design draft A: one floating bar with the start menu](pictures/2026-12-23-1047-draft-5-floating-bar.png)
@@ -52,6 +60,9 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 | Time | Change |
 | --- | --- |
+| 23.12. 10:57 | Readable theme and the same prompt in every shell |
+| 23.12. 10:55 | Describe the desktop |
+| 23.12. 10:53 | Moth OS: search, lock screen, screenshots, notifications, WiFi and sound |
 | 23.12. 10:51 | Copy the desktop files for the build |
 | 23.12. 10:50 | Add recipes for WiFi, sound, Bluetooth and small desktop programs |
 | 23.12. 10:00 | Installer: choose between server and desktop, find the firmware |
@@ -59,9 +70,6 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 | 23.12. 09:54 | Build the WiFi rules before the firmware |
 | 23.12. 09:53 | Add firmware for sound of Intel laptops and the rules for WiFi |
 | 23.12. 09:52 | Split the firmware into packages for each kind of device |
-| 23.12. 09:48 | Add recipes for Podman, Go and Rust |
-| 23.12. 09:38 | Avoid a warning while the initramfs is built |
-| 23.12. 09:28 | Kernel: NFS 4.2 and drivers for desktop PCs and laptops |
 
 ## Screenshots
 
