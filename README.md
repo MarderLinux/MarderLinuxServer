@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `##########..........` | 224 of 415 |
 
-Last check: 2026-12-23 12:56 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 13:26 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,8 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 13:11 | sddm: stop the build if a login file is unknown |
+| 23.12. 13:11 | Correct the login of SDDM, laptop keyboards, the menu and the documentation |
 | 23.12. 12:47 | docs: unlocking the screen, forgetting a WiFi network |
 | 23.12. 12:20 | Moth OS: lock screen with a picture of its own and a visible ring |
 | 23.12. 12:10 | podman: do not pass our SOURCES to its Makefile |
@@ -78,8 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 11:47 | Plasma: add NetworkManager, KWallet, manuals and 3D for Qt |
 | 23.12. 11:14 | Add the look of Moth OS for Plasma |
 | 23.12. 11:12 | Correct the build order |
-| 23.12. 11:12 | Add recipes for Qt 6, KDE Frameworks and Plasma |
-| 23.12. 11:05 | Containers: firewall rules and documentation |
 
 ## Screenshots
 
