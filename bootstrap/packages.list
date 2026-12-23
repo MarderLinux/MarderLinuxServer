@@ -337,6 +337,9 @@ perl-mime-base32
 docbook-xml
 libgpg-error
 libndp
+libdaemon
+avahi
+cups
 qt6-base
 extra-cmake-modules
 perl-uri
@@ -536,15 +539,12 @@ xdg-utils
 purpose
 kquickimageeditor
 spectacle
-libdaemon
-avahi
 kdnssd
 kdsoap
 kdsoap-ws-discovery-client
 kio-extras
 nss-mdns
 qpdf
-cups
 libcupsfilters
 libppd
 cups-filters
