@@ -1,3 +1,3 @@
 to=$1/usr/share/xml/docbook/xsl-stylesheets-1.79.2
 mkdir -p "$to"
-cp -R VERSION.xsl common fo highlighting html lib manpages params profiling template xhtml xhtml-1_1 xhtml5 epub epub3 htmlhelp images "$to/"
+cp -R VERSION VERSION.xsl common fo highlighting html lib manpages params profiling template xhtml xhtml-1_1 xhtml5 epub epub3 htmlhelp images "$to/"
