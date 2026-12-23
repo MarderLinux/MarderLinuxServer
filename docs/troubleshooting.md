@@ -82,6 +82,15 @@ sudo chroot /mnt
 
 Replace `/dev/sda2` with the partition that has the label `moth-root`, and `/dev/sda1` with the one that has the label `MOTH-EFI`. On NVMe disks they are called `/dev/nvme0n1p2` and `/dev/nvme0n1p1`. If you see each label twice, one of them is on the stick. Check the size.
 
+If you encrypted the disk, there is no label `moth-root` yet. Open the partition that `lsblk` shows as `crypto_LUKS` with your passphrase first:
+
+```sh
+sudo cryptsetup open /dev/sda2 moth-root
+sudo mount /dev/mapper/moth-root /mnt
+```
+
+The second line replaces the first `mount` above. The other commands stay the same.
+
 Now you work as root in the installed system. For example, correct a file in `/etc` with nano. When you are done:
 
 ```sh
