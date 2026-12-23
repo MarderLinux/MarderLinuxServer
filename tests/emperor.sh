@@ -180,15 +180,17 @@ ok "nothing left to upgrade" e upgrade
 no "check reports the changed setting" e check app
 ok "check names the file" says "changed /etc/app/a.conf"
 
-mkdir -p "$root/boot/EFI/BOOT"; echo old > "$root/boot/EFI/BOOT/BOOTX64.EFI"
+mkdir -p "$root/boot/moth" "$root/boot/loader/entries"; echo old > "$root/boot/moth/linux.efi"
+printf 'title Moth\nlinux /moth/linux.efi\n' > "$root/boot/loader/entries/moth.conf"
 recipe kernel 1.0 "" <<'EOF'
 mkdir -p "$1/usr/lib/modules/1.0/kernel"
 echo new > "$1/usr/lib/modules/1.0/vmlinuz"
 EOF
 build kernel; index; e update
 ok "install a kernel" e install kernel
-ok "the firmware gets the new kernel" [ "$(cat "$root/boot/EFI/BOOT/BOOTX64.EFI")" = new ]
-ok "the old kernel is kept" [ "$(cat "$root/boot/EFI/moth/previous.efi")" = old ]
+ok "the new kernel is started" [ "$(cat "$root/boot/moth/linux.efi")" = new ]
+ok "the old kernel is kept" [ "$(cat "$root/boot/moth/previous.efi")" = old ]
+ok "the old kernel is in the menu" grep -q '^linux /moth/previous.efi' "$root/boot/loader/entries/moth-previous.conf"
 
 no "essential package stays" e remove base
 no "needed package stays" e remove lib

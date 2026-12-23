@@ -1,0 +1,6 @@
+set -- "$1" prefix=/usr gitexecdir=/usr/lib/git-core sysconfdir=/etc perllibdir=/usr/share/perl5 \
+	NO_GETTEXT=1 NO_TCLTK=1 NO_PYTHON=1 NO_RUST=1 USE_LIBPCRE2=1 INSTALL_SYMLINKS=1
+stage=$1
+shift
+make "$@"
+make "$@" DESTDIR="$stage" install

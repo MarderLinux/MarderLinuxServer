@@ -4,7 +4,8 @@
 #   bootstrap/image.sh REPOSITORY PUBLIC_KEY IMAGE [PACKAGE...]
 #
 # REPOSITORY holds the packages and their index. SIZE is the size of the image
-# in MiB, PASSWORD the password of root and of the user moth. Needs root.
+# in MiB, PASSWORD the password of root and of the user moth. With INSTALLER=1
+# the image also contains the repository for moth-install. Needs root.
 set -eu
 umask 022
 
@@ -19,49 +20,38 @@ size=${SIZE:-4096}
 password=${PASSWORD:-moth}
 work=$(mktemp -d "${TMPDIR:-/var/tmp}/moth-image.XXXXXX")
 root=$work/root
+emperor=$here/../emperor/emperor
+. "$here/../installer/setup.sh"
 
 cleanup() {
-	for dir in dev proc sys; do
-		! mountpoint -q "$root/$dir" || umount "$root/$dir"
-	done
+	unmount_system
 	rm -rf --one-file-system "$work"
 }
 trap cleanup EXIT
 trap 'exit 1' HUP INT TERM
 
-mkdir -p "$root/dev" "$root/proc" "$root/sys" "$root/etc/emperor/keys"
-for dir in dev proc sys; do mount --bind "/$dir" "$root/$dir"; done
-cp "$key" "$root/etc/emperor/keys/"
-printf 'channel=rolling\nserver=file://%s\n' "$repo" > "$root/etc/emperor/emperor.conf"
-sh "$here/../emperor/emperor" --root "$root" update
-sh "$here/../emperor/emperor" --root "$root" -y install "$@"
-echo 'channel=rolling' > "$root/etc/emperor/emperor.conf"
-rm -rf "$root/var/cache/emperor" "$root/etc/emperor/emperor.conf.new"
+mkdir -p "$root"
+mount_system
+install_packages "$repo" "$key" rolling "$@"
+configure_system moth C.UTF-8 us UTC
+printf '%s\n' "$password" | add_user moth
+printf 'root:%s\n' "$password" | inside chpasswd
+if [ "${INSTALLER:-0}" = 1 ]; then
+	mkdir -p "$root/usr/share/moth"
+	cp -R "$repo" "$root/usr/share/moth/repository"
+fi
+unmount_system
 
-# Settings of the image
-inside() { chroot "$root" /usr/bin/env -i PATH=/usr/bin LC_ALL=C "$@"; }
-inside systemd-sysusers
-inside useradd -m -s /usr/bin/bash moth
-printf 'root:%s\nmoth:%s\n' "$password" "$password" | inside chpasswd
-inside systemctl preset-all
-inside systemctl enable systemd-networkd systemd-resolved systemd-timesyncd nftables getty@tty1
-ln -sf ../run/systemd/resolve/stub-resolv.conf "$root/etc/resolv.conf"
-ln -sf ../usr/share/zoneinfo/UTC "$root/etc/localtime"
-echo 'LANG=C.UTF-8' > "$root/etc/locale.conf"
-echo uninitialized > "$root/etc/machine-id"
-cat > "$root/etc/fstab" <<'EOF'
-PARTLABEL=moth-root  /      ext4  defaults         0 1
-PARTLABEL=moth-efi   /boot  vfat  umask=0077       0 2
-EOF
-for dir in dev proc sys; do umount "$root/$dir"; done
+root_id=$(cat /proc/sys/kernel/random/uuid)
+efi_id=$(cat /proc/sys/kernel/random/uuid)
+write_fstab "$root_id" "$efi_id"
 
-# The kernel starts directly from the firmware
-kernel=$(ls "$root"/usr/lib/modules/*/vmlinuz | sort -V | tail -n 1)
-efi_size=128
-mkdir -p "$work/efi/EFI/BOOT" "$work/mnt"
-cp "$kernel" "$work/efi/EFI/BOOT/BOOTX64.EFI"
+efi_size=256
+mkdir -p "$work/efi"
+install_loader "$work/efi" "$root_id"
 truncate -s ${efi_size}M "$work/efi.img"
 mkfs.fat -F 32 -n MOTH-EFI "$work/efi.img" >/dev/null
+mkdir "$work/mnt"
 mount -o loop "$work/efi.img" "$work/mnt"
 cp -R "$work/efi/." "$work/mnt/"
 umount "$work/mnt"
@@ -74,8 +64,8 @@ rm -f "$image"
 truncate -s "${size}M" "$image"
 sfdisk -q "$image" <<EOF
 label: gpt
-start=1MiB, size=${efi_size}MiB, type=uefi, name=moth-efi
-start=$((efi_size + 1))MiB, size=${root_size}MiB, type=linux, name=moth-root
+start=1MiB, size=${efi_size}MiB, type=uefi, name=moth-efi, uuid=$efi_id
+start=$((efi_size + 1))MiB, size=${root_size}MiB, type=linux, name=moth-root, uuid=$root_id
 EOF
 dd if="$work/efi.img" of="$image" bs=1M seek=1 conv=notrunc,sparse status=none
 dd if="$work/root.img" of="$image" bs=1M seek=$((efi_size + 1)) conv=notrunc,sparse status=none

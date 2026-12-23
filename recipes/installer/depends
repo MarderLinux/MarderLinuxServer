@@ -1,0 +1,7 @@
+bash
+coreutils
+dosfstools
+e2fsprogs
+emperor
+kbd
+util-linux

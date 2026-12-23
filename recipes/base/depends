@@ -16,6 +16,7 @@ grep
 gzip
 iproute2
 iputils
+kbd
 kmod
 less
 linux
@@ -25,6 +26,7 @@ pam
 procps
 sed
 shadow
+sudo
 systemd
 tar
 tzdata

@@ -1,0 +1,7 @@
+glibc
+curl
+expat
+openssl
+pcre2
+perl
+zlib

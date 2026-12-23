@@ -1,0 +1,4 @@
+./configure --prefix=/usr --libdir=/usr/lib --disable-static --enable-fts5 \
+	CFLAGS="$CFLAGS -DSQLITE_ENABLE_COLUMN_METADATA=1 -DSQLITE_SECURE_DELETE=1 -DSQLITE_ENABLE_UNLOCK_NOTIFY=1"
+make
+make DESTDIR="$1" install

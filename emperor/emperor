@@ -421,17 +421,20 @@ trigger() {
 	inside "/usr/bin/$@" || warn "$1 failed"
 }
 
-# The firmware starts the kernel directly, the one before stays as a fallback
+# The kernel before stays in the boot menu as a fallback
 install_kernel() {
-	for file in "$root"/boot/EFI/BOOT/BOOT*.EFI; do
-		[ -f "$file" ] && [ -f "$1" ] && ! cmp -s "$1" "$file" || continue
-		mkdir -p "$root/boot/EFI/moth"
-		cp "$file" "$root/boot/EFI/moth/previous.efi"
-		cp "$1" "$file.new"
-		sync
-		mv -f "$file.new" "$file"
-		sync
-	done
+	boot=$root/boot/moth
+	entries=$root/boot/loader/entries
+	[ -f "$boot/linux.efi" ] && [ -f "$1" ] && ! cmp -s "$1" "$boot/linux.efi" || return 0
+	cp "$1" "$boot/linux.new"
+	cp "$boot/linux.efi" "$boot/previous.new"
+	sync
+	mv -f "$boot/previous.new" "$boot/previous.efi"
+	mv -f "$boot/linux.new" "$boot/linux.efi"
+	[ ! -f "$entries/moth.conf" ] ||
+		sed 's/^title .*/& (previous kernel)/; s|/moth/linux.efi|/moth/previous.efi|' "$entries/moth.conf" \
+			> "$entries/moth-previous.conf"
+	sync
 }
 
 # The list of changes stays until all of this is done

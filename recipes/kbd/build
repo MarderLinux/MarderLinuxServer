@@ -1,0 +1,6 @@
+./configure $options --disable-nls --disable-tests
+make
+make DESTDIR="$1" install
+rm -rf "$1/etc"
+mkdir -p "$1/etc/pam.d"
+for kind in auth account; do echo "$kind include system-auth"; done > "$1/etc/pam.d/vlock"

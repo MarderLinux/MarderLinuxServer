@@ -2,4 +2,5 @@ meson
 ninja
 gperf
 pkgconf
+python-elftools
 python-jinja

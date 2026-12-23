@@ -1,0 +1,191 @@
+#!/usr/bin/bash
+# moth-install: text installer for MothLinuxServer
+set -euo pipefail
+umask 022
+export LC_ALL=C
+
+usage() {
+	cat <<'EOF'
+usage: moth-install [--answers FILE] [--repository DIR] [--key FILE]
+
+Installs MothLinuxServer on a whole disk and asks for everything it needs.
+
+FILE contains lines like name=value and answers the questions beforehand:
+  disk, hostname, user, password, locale, keymap, timezone, channel, ssh,
+  packages, confirm (must be the same as disk)
+EOF
+}
+
+repository=/usr/share/moth/repository
+key=
+answers=
+while [ $# -gt 0 ]; do
+	case $1 in
+	--answers) answers=$2; shift 2 ;;
+	--repository) repository=$2; shift 2 ;;
+	--key) key=$2; shift 2 ;;
+	-h|--help) usage; exit ;;
+	*) usage >&2; exit 1 ;;
+	esac
+done
+
+library=/usr/lib/moth/setup.sh
+emperor=/usr/bin/emperor
+if [ ! -f "$library" ]; then
+	here=$(cd "$(dirname "$0")" && pwd)
+	library=$here/setup.sh
+	emperor=$here/../emperor/emperor
+fi
+# shellcheck source=setup.sh
+. "$library"
+
+[ "$(id -u)" = 0 ] || die "this needs root rights"
+[ -f "$repository/index" ] || die "no packages in $repository"
+repository=$(cd "$repository" && pwd)
+if [ -z "$key" ]; then
+	for file in /etc/emperor/keys/*.pem; do key=$file; done
+fi
+[ -f "$key" ] || die "no public key for the packages"
+[ -z "$answers" ] || [ -f "$answers" ] || die "cannot read $answers"
+
+given() { sed -n "s/^$1=//p" "$answers" | tail -n 1; }
+
+# ask NAME QUESTION DEFAULT CHECK, repeats the question until the check accepts the answer
+ask() {
+	local answer
+	while true; do
+		if [ -n "$answers" ]; then
+			answer=$(given "$1")
+		else
+			printf '%s%s: ' "$2" "${3:+ [$3]}"
+			read -r answer || die "no answer"
+		fi
+		answer=${answer:-$3}
+		if "$4" "$answer"; then
+			printf -v "$1" '%s' "$answer"
+			return
+		fi
+		[ -z "$answers" ] || die "answer for $1 is not usable: $answer"
+	done
+}
+
+bad() { echo "  $*" >&2; return 1; }
+is_host() { [[ $1 =~ ^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$ ]] || bad "Use small letters, digits and hyphens."; }
+is_user() {
+	[[ $1 =~ ^[a-z_][a-z0-9_-]{0,30}$ ]] || bad "Use small letters, digits, hyphens and underscores." || return 1
+	case $1 in root|bin|daemon|nobody|sshd|systemd*|messagebus) bad "This name is reserved." ;; esac
+}
+is_zone() { [[ $1 != *..* && -f /usr/share/zoneinfo/$1 ]] || bad "Example: Europe/Berlin"; }
+is_keymap() { [[ $1 =~ ^[a-zA-Z0-9_.-]+$ ]] || bad "Examples: us, de-latin1, fr"; }
+is_locale() { [[ $1 =~ ^[A-Za-z_]+\.UTF-8$ ]] || bad "Examples: en_US.UTF-8, de_DE.UTF-8"; }
+is_channel() { [[ $1 = rolling || $1 = stable ]] || bad "Type rolling or stable."; }
+is_yes_no() { [[ $1 = yes || $1 = no ]] || bad "Type yes or no."; }
+is_text() { [ -n "$1" ]; }
+
+# A disk is usable when nothing on it is mounted or used as swap
+is_disk() {
+	[ -n "$1" ] || bad "Type the name of a disk from the list." || return 1
+	[ "$(lsblk -dnro TYPE "$1" 2>/dev/null)" = disk ] || [ "$(lsblk -dnro TYPE "$1" 2>/dev/null)" = loop ] ||
+		bad "$1 is not a disk." || return 1
+	[ -z "$(lsblk -nro MOUNTPOINTS "$1" | tr -d '[:space:]')" ] || bad "$1 is in use." || return 1
+	[ "$(lsblk -bdnro SIZE "$1")" -ge 4000000000 ] || bad "$1 is smaller than 4 GB."
+}
+full_name() { case $1 in /*|"") echo "$1" ;; *) echo "/dev/$1" ;; esac; }
+is_disk_name() { is_disk "$(full_name "$1")"; }
+
+read_password() {
+	local again
+	if [ -n "$answers" ]; then
+		password=$(given password)
+		[ ${#password} -ge 8 ] || die "the password needs at least 8 characters"
+		return
+	fi
+	while true; do
+		read -rsp "Password for $user: " password; echo
+		[ ${#password} -ge 8 ] || { echo "  Use at least 8 characters."; continue; }
+		read -rsp "Repeat the password: " again; echo
+		[ "$password" != "$again" ] || return 0
+		echo "  The passwords are different."
+	done
+}
+
+if [ -z "$answers" ]; then
+	echo "This installs MothLinuxServer. Nothing is changed until you confirm at the end."
+	echo
+fi
+[ -d /sys/firmware/efi ] || [ -n "$answers" ] || die "this computer was not started with UEFI, which the installer needs"
+
+ask keymap "Keyboard" us is_keymap
+[ -n "$answers" ] || loadkeys "$keymap" 2>/dev/null || echo "  This keyboard layout is not known here."
+if [ -z "$answers" ]; then
+	echo
+	lsblk -dpo NAME,SIZE,MODEL -e 7,11
+	echo
+fi
+ask disk "Disk to install on" "" is_disk_name
+disk=$(full_name "$disk")
+ask hostname "Name of this computer" moth is_host
+ask user "Your user name" "" is_user
+read_password
+ask locale "Language" en_US.UTF-8 is_locale
+ask timezone "Time zone" UTC is_zone
+ask channel "Channel (rolling or stable)" stable is_channel
+ask ssh "Allow remote login with SSH (yes or no)" no is_yes_no
+packages=server
+[ -z "$answers" ] || packages=$(given packages)
+packages=${packages:-server}
+
+echo
+echo "Everything on $disk will be deleted:"
+lsblk -po NAME,SIZE,FSTYPE,LABEL "$disk"
+echo
+same_disk() { [ "$(full_name "$1")" = "$disk" ] || { echo "Nothing was changed." >&2; exit 1; }; }
+ask confirm "Type $disk to continue" "" same_disk
+
+root=$(mktemp -d /run/moth-install.XXXXXX)
+leave() {
+	unmount_system
+	! mountpoint -q "$root/boot" || umount "$root/boot"
+	! mountpoint -q "$root" || umount "$root"
+	rmdir "$root" 2>/dev/null || true
+}
+trap leave EXIT
+trap 'exit 1' HUP INT TERM
+
+echo "Preparing the disk"
+wipefs -qa "$disk"
+sfdisk -q --wipe always "$disk" <<'EOF'
+label: gpt
+size=1GiB, type=uefi, name=moth-efi
+type=linux, name=moth-root
+EOF
+udevadm settle 2>/dev/null || true
+part() { lsblk -nrpo NAME,PARTN "$disk" | awk -v n="$1" '$2 == n { print $1 }'; }
+efi=$(part 1)
+system=$(part 2)
+[ -b "$efi" ] && [ -b "$system" ] || die "the new partitions did not appear"
+mkfs.fat -F 32 -n MOTH-EFI "$efi" >/dev/null
+mke2fs -q -F -t ext4 -L moth-root "$system"
+mount "$system" "$root"
+mkdir "$root/boot"
+mount -o umask=0077 "$efi" "$root/boot"
+
+echo "Installing packages"
+mount_system
+# shellcheck disable=SC2086
+install_packages "$repository" "$key" "$channel" $packages
+
+echo "Setting up the system"
+configure_system "$hostname" "$locale" "$keymap" "$timezone"
+printf '%s\n' "$password" | add_user "$user"
+inside passwd -l root >/dev/null
+[ "$ssh" = no ] || inside systemctl enable sshd
+system_id=$(blkid -s PARTUUID -o value "$system")
+write_fstab "$system_id" "$(blkid -s PARTUUID -o value "$efi")"
+install_loader "$root/boot" "$system_id"
+sync
+leave
+trap - EXIT
+
+echo
+echo "MothLinuxServer is installed. Remove the installation medium and restart."

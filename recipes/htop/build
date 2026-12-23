@@ -1,0 +1,3 @@
+./configure $options --enable-unicode --enable-capabilities
+make
+make DESTDIR="$1" install

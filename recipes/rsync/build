@@ -1,0 +1,3 @@
+./configure $options --disable-xxhash --disable-lz4 --disable-md2man --without-included-zlib
+make
+make DESTDIR="$1" install
