@@ -1,0 +1,3 @@
+./configure $options --disable-ldap --disable-tpm2d
+make
+make DESTDIR="$1" install

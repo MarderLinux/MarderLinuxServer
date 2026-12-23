@@ -1,0 +1,12 @@
+curl
+e2fsprogs
+fuse3
+glib
+glibc
+gpgme
+libarchive
+openssl
+systemd-libs
+util-linux
+xz
+zlib

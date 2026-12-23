@@ -79,7 +79,7 @@ is_user() {
 	[[ $1 =~ ^[a-z_][a-z0-9_-]{0,30}$ ]] || bad "Use small letters, digits, hyphens and underscores." || return 1
 	case $1 in root|bin|daemon|nobody|sshd|systemd*|messagebus|wheel|tty|disk|kmem|audio|video|input|kvm|render|\
 	users|adm|lp|tape|cdrom|dialout|utmp|sgx|clock|nogroup|nginx|php|postgres|valkey|dnsmasq|empower|polkitd|\
-	http|cups|haproxy|memcached|mosquitto|openvpn|pipewire|sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers) bad "This name is reserved." ;; esac
+	http|cups|haproxy|memcached|flatpak|mosquitto|openvpn|pipewire|sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers) bad "This name is reserved." ;; esac
 }
 is_zone() { [[ $1 != *..* && -f /usr/share/zoneinfo/$1 ]] || bad "Example: Europe/Berlin"; }
 is_keymap() { [[ $1 =~ ^[a-zA-Z0-9_.-]+$ ]] || bad "Examples: us, de-latin1, fr"; }

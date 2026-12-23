@@ -1,0 +1,8 @@
+bison
+gettext
+meson
+ninja
+pkgconf
+python
+python-pyparsing
+wayland-protocols

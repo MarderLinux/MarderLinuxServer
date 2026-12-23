@@ -28,7 +28,7 @@ mesa
 moth-backgrounds
 mpv
 networkmanager
-noto-emoji
+flatpak-kcm
 nss-mdns
 okular
 partitionmanager
@@ -56,3 +56,6 @@ xdg-user-dirs
 xdg-utils
 xwayland
 zram
+discover
+flatpak
+noto-emoji

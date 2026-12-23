@@ -1,0 +1,3 @@
+./configure $options --disable-gpg-test --disable-gpgconf-test --disable-gpgsm-test --disable-g13-test
+make
+make DESTDIR="$1" install

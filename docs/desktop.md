@@ -2,6 +2,21 @@
 
 Moth OS has two desktops. **KDE Plasma** (package `moth-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished.
 
+## More programs
+
+Plasma contains the app store **Discover**. It installs programs from [Flathub](https://flathub.org), for example Steam, Discord, Spotify or LibreOffice. In a terminal the same works with:
+
+```sh
+flatpak search steam
+flatpak install flathub com.valvesoftware.Steam
+flatpak update
+```
+
+These programs come from Flathub and not from MothLinuxServer. Each one runs in a sandbox. What it may use is in System Settings under Application Permissions.
+
+Discover does not update the system itself, that is still `sudo emperor upgrade`.
+
+## The small desktop
 The rest of this page is about the **small desktop** (package `moth-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. Log in on the screen and type:
 
 ```sh

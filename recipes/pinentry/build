@@ -1,0 +1,3 @@
+./configure $options --disable-doc --enable-pinentry-curses --enable-pinentry-tty --disable-pinentry-qt --disable-pinentry-gtk2 --disable-pinentry-gnome3 --disable-libsecret
+make
+make DESTDIR="$1" install

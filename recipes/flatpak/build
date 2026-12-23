@@ -1,0 +1,6 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dman=disabled -Dgir=disabled -Dgtkdoc=disabled -Ddocbook_docs=disabled -Ddconf=disabled -Dmalcontent=disabled -Dselinux_module=disabled -Dtests=false -Dsystem_bubblewrap=/usr/bin/bwrap -Dsystem_dbus_proxy=/usr/bin/xdg-dbus-proxy -Dsystem_fusermount=/usr/bin/fusermount3 -Ddbus_config_dir=/usr/share/dbus-1/system.d
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install
+install -D -m 644 "$recipe/flathub.flatpakrepo" "$1/usr/share/flatpak/remotes.d/flathub.flatpakrepo"

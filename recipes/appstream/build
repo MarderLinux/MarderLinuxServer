@@ -1,0 +1,8 @@
+# The translated description of its own tool needs itstool
+sed -i -e "s/i18n.itstool_join(/custom_target('metainfo', command: ['cp', '@INPUT@', '@OUTPUT@'],/" \
+	-e '/mo_targets: i18n_result/d' -e '/its_files: /d' data/meson.build
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dstemming=false -Dblake3-support=false -Dqt=true -Dgir=false -Dapidocs=false -Dinstall-docs=false -Dman=false -Dbash-completion=false
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install
