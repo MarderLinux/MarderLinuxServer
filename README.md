@@ -44,7 +44,7 @@ There are two channels, and you can switch between them:
 - **rolling** gets new versions as soon as they are built and tested.
 - **stable** gets fewer, longer-tested updates and security fixes.
 
-[docs/emperor.md](docs/emperor.md) describes emperor, and [docs/recipes.md](docs/recipes.md) how packages are built.
+[docs/emperor.md](docs/emperor.md) describes emperor, [docs/recipes.md](docs/recipes.md) how packages are built, and [docs/repositories.md](docs/repositories.md) how a repository is checked and released.
 
 ## Handbook
 
