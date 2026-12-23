@@ -107,7 +107,7 @@ Nothing on the disk changes before the last question. The installer shows once m
 
 An encrypted disk protects your files when somebody steals the computer or the disk. It does not protect a computer that is running.
 
-- Every start stops at the question `Enter passphrase for ...` and waits. A server in another room needs a screen and keyboard, or a remote console such as iLO or iDRAC.
+- Every start stops at the question `Enter passphrase for ...` and waits. The question appears on the screen and on the first serial port with 115200 baud, and you can answer on either. A server in another room needs one of them, or a remote console such as iLO or iDRAC.
 - **Nobody can read the disk without the passphrase.** Write it down and keep it in a safe place.
 - The question uses the keyboard layout that you chose during the installation.
 - Updates renew the program that asks for the passphrase. The entry for the previous kernel keeps the old one, in case the new one does not work.

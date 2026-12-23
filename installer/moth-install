@@ -143,7 +143,11 @@ disk=$(realpath "$(full_name "$disk")")
 ask encrypt "Encrypt the system (yes or no)" no is_yes_no
 passphrase=
 if [ "$encrypt" = yes ]; then
-	[ -n "$answers" ] || echo "Every start will ask for the passphrase. Nobody can read the disk without it."
+	if [ -z "$answers" ]; then
+		echo "Every start will ask for the passphrase. Nobody can read the disk without it."
+		echo "The start uses the keyboard layout $keymap. If you install over a network or a serial line,"
+		echo "use only letters and digits that are on the same keys in both layouts."
+	fi
 	read_secret passphrase "Passphrase for the disk"
 fi
 ask hostname "Name of this computer" moth is_host

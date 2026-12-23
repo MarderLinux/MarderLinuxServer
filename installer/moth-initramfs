@@ -104,6 +104,12 @@ device() {
 	return 1
 }
 
+ask() {
+	until cryptsetup open --type luks --tries 3 "$disk" moth-root || [ -b /dev/mapper/moth-root ]; do
+		sleep 2
+	done < "/dev/$1" > "/dev/$1" 2>&1
+}
+
 root= type= flags= mode=ro crypt= init=/sbin/init
 set -f
 read -r line < /proc/cmdline
@@ -127,7 +133,16 @@ if [ -n "$crypt" ]; then
 	# Keeps kernel messages out of the question
 	read -r level _ < /proc/sys/kernel/printk
 	echo 1 > /proc/sys/kernel/printk
-	cryptsetup open --type luks --tries 3 "$disk" moth-root || stop "The disk was not unlocked."
+	# Every console asks, so a server without a screen can be unlocked too
+	read -r consoles < /sys/class/tty/console/active || consoles=console
+	set -m
+	for console in $consoles; do ask "$console" & done
+	until [ -b /dev/mapper/moth-root ]; do sleep 0.5; done
+	# cryptsetup is ready with its disk before the others are stopped
+	sleep 0.5
+	for job in $(jobs -p); do kill -KILL -- "-$job"; done 2>/dev/null
+	wait 2>/dev/null
+	set +m
 	echo "$level" > /proc/sys/kernel/printk
 fi
 
