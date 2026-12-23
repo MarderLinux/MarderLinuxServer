@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "MothLinuxServer"
+            }
+        ],
+        "Category": "",
+        "Description": "The look of Moth OS",
+        "Id": "org.mothos.light",
+        "License": "MIT",
+        "Name": "Moth Light",
+        "Version": "1.0",
+        "Website": "https://github.com/MothLinuxServer"
+    },
+    "X-Plasma-APIVersion": "2"
+}

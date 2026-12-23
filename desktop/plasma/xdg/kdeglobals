@@ -1,0 +1,12 @@
+[General]
+ColorScheme=MothDark
+AccentColor=239,176,74
+
+[KDE]
+LookAndFeelPackage=org.mothos.dark
+DefaultDarkLookAndFeel=org.mothos.dark
+DefaultLightLookAndFeel=org.mothos.light
+SingleClick=false
+
+[Icons]
+Theme=breeze-dark

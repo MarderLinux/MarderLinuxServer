@@ -1,0 +1,7 @@
+top=$recipe/../../desktop
+install -D -m 644 "$top/background.png" "$1/usr/share/backgrounds/moth.png"
+install -D -m 644 "$top/background.svg" "$1/usr/share/backgrounds/moth.svg"
+install -D -m 644 "$top/os-release" "$1/usr/share/moth/os-release"
+install -D -m 644 "$top/plasma/wallpapers/Moth/metadata.json" "$1/usr/share/wallpapers/Moth/metadata.json"
+mkdir -p "$1/usr/share/wallpapers/Moth/contents/images"
+ln -s ../../../../backgrounds/moth.png "$1/usr/share/wallpapers/Moth/contents/images/1920x1080.png"

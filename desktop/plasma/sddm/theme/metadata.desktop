@@ -1,0 +1,13 @@
+[SddmGreeterTheme]
+Name=Moth
+Description=Login screen of Moth OS
+Author=MothLinuxServer
+License=MIT
+Type=sddm-theme
+Version=1.0
+Website=https://github.com/MothLinuxServer
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=moth
+Theme-API=2.0
+QtVersion=6

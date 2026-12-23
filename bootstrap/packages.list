@@ -199,6 +199,7 @@ brightnessctl
 swaylock
 swayidle
 wlr-randr
+moth-backgrounds
 moth-desktop
 installer
 base
@@ -386,3 +387,4 @@ baloo-widgets
 dolphin
 konsole
 sddm
+moth-plasma

@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "MothLinuxServer"
+            }
+        ],
+        "Id": "Moth",
+        "License": "MIT",
+        "Name": "Moth"
+    }
+}
