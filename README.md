@@ -2,7 +2,7 @@
 
 An independent Linux distribution for servers and everyday PCs. It is not based on Debian, Arch or any other distribution: every package is built from its original source with our own recipes, and you install it ready-made.
 
-> **Status: early development.** There is nothing to install yet. The [roadmap](#roadmap) shows what works and what comes next.
+> **Status: early development.** The server edition installs and starts in a virtual machine, but there is no public download yet. The [roadmap](#roadmap) shows what works and what comes next.
 
 ## Two editions, one base
 
@@ -61,9 +61,9 @@ Drivers and firmware that are not free software are allowed where hardware needs
 ## Roadmap
 
 - [x] **Package manager:** binary packages, dependencies, signatures, repositories
-- [ ] **Toolchain:** our own GCC, binutils and glibc
-- [ ] **Base system:** boots to a login with systemd
-- [ ] **Server edition:** network, SSH, firewall, text installer
+- [x] **Toolchain:** our own GCC, binutils and glibc
+- [x] **Base system:** boots to a login with systemd
+- [x] **Server edition:** network, SSH, firewall, text installer
 - [ ] **Package repository:** public downloads for both channels
 - [ ] **Desktop edition:** graphics, sound, desktop, graphical installer
 - [ ] **Gaming:** 32-bit libraries, graphics drivers, Steam
