@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building linux**
+**Building linux-firmware**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `#########...........` | 236 of 507 |
+| 3. Packages | `#########...........` | 238 of 507 |
 
-Last check: 2026-12-23 14:24 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 14:48 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 14:46 | nfs-utils: the helper waits for the server instead of reading from a closed pipe |
 | 23.12. 14:17 | Add fail2ban, which locks out computers that guess passwords |
 | 23.12. 14:17 | Describe certificates for HTTPS and MariaDB |
 | 23.12. 14:16 | nfs-utils: stop the helper with the server, correct a path |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 13:57 | Plasma comes with a browser, an editor and other programs |
 | 23.12. 13:57 | emperor: keep the lists of file types, programs and settings up to date |
 | 23.12. 13:56 | Programs for every day: Firefox, Kate, Okular, Gwenview, Ark, mpv and others |
-| 23.12. 13:47 | iwd: remove a rule for a missing group, describe NetworkManager |
 
 ## Screenshots
 
