@@ -98,6 +98,15 @@ refused() {
 id_of() { blkid -c /dev/null -s PARTUUID -o value "$1"; }
 type_of() { blkid -c /dev/null -s TYPE -o value "$1"; }
 source_of() { awk -v p="$1" '$1 !~ /^#/ && $2 == p { print $1 }' "$mnt/etc/fstab"; }
+# The same library checks the password at the login
+crypted() {
+	python3 - "$@" <<'EOF'
+import ctypes, sys
+crypt = ctypes.CDLL("libcrypt.so.2").crypt
+crypt.restype = ctypes.c_char_p
+print((crypt(sys.argv[1].encode(), sys.argv[2].encode()) or b"").decode())
+EOF
+}
 hash_of() { awk -F : -v n="$1" '$1 == n { print $2 }' "$mnt/etc/shadow"; }
 root_locked() { case $(hash_of root) in '!'*|'*'*) ;; *) return 1 ;; esac; }
 has_password() { case $(hash_of "$1") in '$'*) ;; *) return 1 ;; esac; }
@@ -174,7 +183,7 @@ check_system() {
 	ok "user has a home directory" [ -d "$mnt/home/$2" ]
 	ok "it belongs to the user" [ "$(stat -c %u:%g "$mnt/home/$2")" = "$(awk -F : -v n="$2" '$1 == n { print $3 ":" $4 }' "$mnt/etc/passwd")" ]
 	hash=$(hash_of "$2")
-	ok "it is the right password" [ "$(perl -e 'print crypt($ARGV[0], $ARGV[1])' "$password" "${hash:-none}")" = "$hash" ]
+	ok "it is the right password" [ "$(crypted "$password" "${hash:-none}")" = "$hash" ]
 	ok "root is locked" root_locked
 	no "the password is not stored" grep -rqF -- "$password" "$mnt/etc" "$mnt/var/log"
 	link=$mnt/etc/systemd/system/multi-user.target.wants/sshd.service
