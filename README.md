@@ -16,6 +16,10 @@ Last check: 2026-12-24 00:37 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-24 00:41** Draft of the new background with the marten
+
+![Draft of the new background with the marten](pictures/2026-12-24-0041-marten-background-draft.png)
+
 **2026-12-23 12:20** Typing the password on the lock screen of Moth OS
 
 ![Typing the password on the lock screen of Moth OS](pictures/2026-12-23-1220-lock-typing.png)
@@ -60,16 +64,14 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 ![Design draft C: a dock on the side and the search](pictures/2026-12-23-1047-draft-3-side-dock.png)
 
-**2026-12-23 10:47** Design draft D: light mode and the page for updates
-
-![Design draft D: light mode and the page for updates](pictures/2026-12-23-1047-draft-2-light-updates.png)
-
 Older ones are in [pictures](pictures).
 
 ## Latest changes
 
 | Time | Change |
 | --- | --- |
+| 24.12. 00:41 | Add a draft of the background with the marten |
+| 24.12. 00:39 | qt6-base: build with cups, xdg-desktop-portal-kde needs it for printing |
 | 24.12. 00:27 | Use the new name MarderLinux |
 | 24.12. 00:27 | fastfetch: show the marten |
 | 24.12. 00:26 | Rename the editions to MarderLinuxServer and MarderLinuxOS |
@@ -78,8 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 21:33 | image.sh: write ISO images that also start from sticks with Ventoy |
 | 23.12. 21:33 | tests: unknown keyboards, missing dependencies on the medium and capabilities without a program |
 | 23.12. 21:25 | docbook-xsl: install the file VERSION, kdoctools looks for it |
-| 23.12. 21:15 | zxing-cpp: leave out the interface for C, it needs stb |
-| 23.12. 21:14 | zxing-cpp: new package, prison and spectacle need it to read barcodes |
 
 ## Screenshots
 
