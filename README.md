@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building spirv-tools**
+**Building spirv-llvm-translator**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `##########..........` | 228 of 415 |
+| 3. Packages | `###########.........` | 232 of 415 |
 
-Last check: 2026-12-23 13:53 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 14:03 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,9 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 13:57 | Plasma comes with a browser, an editor and other programs |
+| 23.12. 13:57 | emperor: keep the lists of file types, programs and settings up to date |
+| 23.12. 13:56 | Programs for every day: Firefox, Kate, Okular, Gwenview, Ark, mpv and others |
 | 23.12. 13:47 | iwd: remove a rule for a missing group, describe NetworkManager |
 | 23.12. 13:46 | More programs for servers: MariaDB, Apache, HAProxy, Mosquitto, OpenVPN, Node.js, nmap and others |
 | 23.12. 13:39 | emperor, installer: raise the release |
@@ -77,9 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 13:36 | docs: home directories are private |
 | 23.12. 13:36 | Correct what the system test and the second review have found |
 | 23.12. 13:11 | sddm: stop the build if a login file is unknown |
-| 23.12. 13:11 | Correct the login of SDDM, laptop keyboards, the menu and the documentation |
-| 23.12. 12:47 | docs: unlocking the screen, forgetting a WiFi network |
-| 23.12. 12:20 | Moth OS: lock screen with a picture of its own and a visible ring |
 
 ## Screenshots
 
