@@ -1,0 +1,35 @@
+mkdir -p "$1/usr/lib/firefox" "$1/usr/bin" "$1/usr/share/applications"
+cp -R . "$1/usr/lib/firefox/"
+ln -s ../lib/firefox/firefox "$1/usr/bin/firefox"
+for size in 16 32 48 64 128; do
+	mkdir -p "$1/usr/share/icons/hicolor/${size}x$size/apps"
+	ln -s "../../../../../lib/firefox/browser/chrome/icons/default/default$size.png" "$1/usr/share/icons/hicolor/${size}x$size/apps/firefox.png"
+done
+# Updates come from the package manager
+mkdir -p "$1/etc/firefox/policies"
+printf '{ "policies": { "DisableAppUpdate": true, "DontCheckDefaultBrowser": true } }\n' > "$1/etc/firefox/policies/policies.json"
+cat > "$1/usr/share/applications/firefox.desktop" <<'EOF'
+[Desktop Entry]
+Type=Application
+Name=Firefox
+GenericName=Web Browser
+GenericName[de]=Webbrowser
+Exec=/usr/bin/firefox %u
+Icon=firefox
+Terminal=false
+StartupNotify=true
+StartupWMClass=firefox
+Categories=Network;WebBrowser;
+MimeType=text/html;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;
+Actions=new-window;new-private-window;
+
+[Desktop Action new-window]
+Name=New Window
+Name[de]=Neues Fenster
+Exec=/usr/bin/firefox --new-window %u
+
+[Desktop Action new-private-window]
+Name=New Private Window
+Name[de]=Neues privates Fenster
+Exec=/usr/bin/firefox --private-window %u
+EOF

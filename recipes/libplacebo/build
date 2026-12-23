@@ -1,0 +1,7 @@
+mkdir -p 3rdparty/glad
+tar -xf "$SOURCES/glad-2.0.8.tar.gz" -C 3rdparty/glad --strip-components=1 --no-same-owner
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dvulkan=enabled -Dopengl=enabled -Dglslang=enabled -Dshaderc=disabled -Dlcms=enabled -Dlibdovi=disabled -Dunwind=disabled -Dxxhash=disabled -Ddemos=false
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

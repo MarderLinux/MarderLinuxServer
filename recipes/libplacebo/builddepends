@@ -1,0 +1,10 @@
+libglvnd
+meson
+ninja
+pkgconf
+python
+python-jinja
+python-mako
+python-markupsafe
+spirv-tools
+vulkan-headers

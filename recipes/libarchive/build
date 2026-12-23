@@ -1,0 +1,3 @@
+./configure $options --without-nettle --without-expat --without-mbedtls --disable-rpath
+make
+make DESTDIR="$1" install

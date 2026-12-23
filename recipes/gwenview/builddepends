@@ -1,0 +1,9 @@
+cmake
+extra-cmake-modules
+gettext
+kdoctools
+ninja
+pkgconf
+python
+qt6-wayland
+wayland-protocols

@@ -1,0 +1,4 @@
+cmake
+extra-cmake-modules
+ninja
+qt6-tools

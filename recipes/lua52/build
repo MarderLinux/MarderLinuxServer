@@ -1,0 +1,13 @@
+make linux MYCFLAGS="$CFLAGS -fPIC" MYLIBS=-ldl
+gcc -shared -Wl,-soname,liblua5.2.so.5.2 -o src/liblua5.2.so.5.2 -Wl,--whole-archive src/liblua.a -Wl,--no-whole-archive -lm -ldl
+install -D -m 755 src/liblua5.2.so.5.2 "$1/usr/lib/liblua5.2.so.5.2"
+ln -s liblua5.2.so.5.2 "$1/usr/lib/liblua5.2.so"
+install -D -m 644 -t "$1/usr/include/lua5.2" src/lua.h src/luaconf.h src/lualib.h src/lauxlib.h src/lua.hpp
+mkdir -p "$1/usr/lib/pkgconfig"
+cat > "$1/usr/lib/pkgconfig/lua52.pc" <<EOF
+Name: Lua 5.2
+Description: Small programming language
+Version: $version
+Libs: -llua5.2 -lm -ldl
+Cflags: -I/usr/include/lua5.2
+EOF

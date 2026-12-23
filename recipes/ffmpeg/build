@@ -1,0 +1,7 @@
+./configure --prefix=/usr --libdir=/usr/lib --shlibdir=/usr/lib --mandir=/usr/share/man --enable-shared --disable-static \
+	--disable-debug --disable-htmlpages --disable-txtpages --disable-podpages --enable-gpl --enable-version3 --enable-openssl --enable-libass \
+	--enable-libdav1d --enable-libdrm --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libharfbuzz \
+	--enable-libopus --enable-libpulse --enable-libvpx --enable-libwebp --enable-vaapi --disable-vulkan --disable-sdl2
+make
+make DESTDIR="$1" install
+rm -rf "$1/usr/share/ffmpeg/examples"

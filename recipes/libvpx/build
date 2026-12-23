@@ -1,0 +1,5 @@
+./configure --prefix=/usr --libdir=/usr/lib --target=x86_64-linux-gcc --as=nasm --enable-shared --disable-static --enable-pic \
+	--enable-vp8 --enable-vp9 --enable-vp9-highbitdepth --enable-runtime-cpu-detect --disable-install-docs --disable-examples \
+	--disable-unit-tests --disable-docs
+make
+make DIST_DIR="$1/usr" install
