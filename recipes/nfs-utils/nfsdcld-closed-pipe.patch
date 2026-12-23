@@ -1,0 +1,30 @@
+--- a/utils/nfsdcld/nfsdcld.c
++++ b/utils/nfsdcld/nfsdcld.c
+@@ -753,7 +753,9 @@ cld_pipe_read_msg(struct cld_client *clnt)
+ 	return 0;
+ 
+ fail_read:
+-	cld_pipe_open(clnt);
++	/* without a pipe cld_inotify_cb waits for the next one */
++	if (cld_pipe_open(clnt) == -ENOENT)
++		return -ENOENT;
+ 	return -1;
+ }
+ 
+@@ -762,11 +764,15 @@ cldcb(int UNUSED(fd), short which, void *data)
+ {
+ 	struct cld_client *clnt = data;
+ 	struct cld_msg_hdr *hdr = (struct cld_msg_hdr *)&clnt->cl_u;
++	int ret;
+ 
+ 	if (which != EV_READ)
+ 		goto out;
+ 
+-	if (cld_pipe_read_msg(clnt) < 0)
++	ret = cld_pipe_read_msg(clnt);
++	if (ret == -ENOENT)
++		return;
++	if (ret < 0)
+ 		goto out;
+ 
+ 	switch (hdr->cm_cmd) {
