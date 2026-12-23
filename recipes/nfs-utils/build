@@ -1,3 +1,4 @@
+patch -Np1 -i "$recipe/nfsdcld-closed-pipe.patch"
 ./configure $options --with-statedir=/var/lib/nfs --with-systemd=/usr/lib/systemd/system --with-statduser=nobody \
 	--with-pluginpath=/usr/lib/libnfsidmap --disable-sbin-override --disable-gss --disable-svcgss --disable-blkmapd \
 	--disable-nfsdctl --disable-ldap --enable-libmount-mount --enable-nfsv4server
@@ -8,7 +9,7 @@ make DESTDIR="$1" install
 	rpc-statd.service rpc-statd-notify.service )
 rm -rf "$1/var"
 sed -i 's|/usr/libexec/|/usr/lib/|' "$1/usr/lib/udev/rules.d/99-nfs.rules"
-# Without the server it would read from a closed pipe without end
+# It is only needed by the server
 mkdir -p "$1/usr/lib/systemd/system/nfsdcld.service.d"
 printf '[Unit]\nPartOf=nfsv4-server.service\n' > "$1/usr/lib/systemd/system/nfsdcld.service.d/server.conf"
 mkdir -p "$1/usr/lib/tmpfiles.d" "$1/etc/exports.d"
