@@ -16,6 +16,26 @@ Last check: 2026-12-23 10:41 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-23 10:47** Design draft A: one floating bar with the start menu
+
+![Design draft A: one floating bar with the start menu](pictures/2026-12-23-1047-draft-5-floating-bar.png)
+
+**2026-12-23 10:47** Design draft B: three islands with the calendar and the focus timer
+
+![Design draft B: three islands with the calendar and the focus timer](pictures/2026-12-23-1047-draft-4-three-islands.png)
+
+**2026-12-23 10:47** Design draft C: a dock on the side and the search
+
+![Design draft C: a dock on the side and the search](pictures/2026-12-23-1047-draft-3-side-dock.png)
+
+**2026-12-23 10:47** Design draft D: light mode and the page for updates
+
+![Design draft D: light mode and the page for updates](pictures/2026-12-23-1047-draft-2-light-updates.png)
+
+**2026-12-23 10:47** Design draft E: the lock screen
+
+![Design draft E: the lock screen](pictures/2026-12-23-1047-draft-1-lock-screen.png)
+
 **2026-12-23 09:43** fastfetch on MothLinuxServer
 
 ![fastfetch on MothLinuxServer](pictures/2026-12-23-0943-fastfetch.png)
