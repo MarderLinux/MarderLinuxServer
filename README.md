@@ -1,5 +1,7 @@
 # Build status
 
+![Progress of the build](progress.png)
+
 **Building gettext**
 
 | Stage | Progress | |
