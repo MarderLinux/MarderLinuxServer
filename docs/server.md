@@ -180,6 +180,18 @@ Only the first matching file is used, in the order of the file names. The settin
 
 To go back to DHCP, delete your file and run `sudo networkctl reload`.
 
+### NetworkManager
+
+A desktop such as Plasma uses NetworkManager instead of systemd-networkd. Only one of them may manage the network. As soon as NetworkManager is turned on, systemd-networkd no longer starts:
+
+```sh
+sudo emperor install networkmanager
+sudo systemctl enable NetworkManager
+sudo systemctl reboot
+```
+
+Files in `/etc/systemd/network` are then ignored. Set a fixed address with `nmcli` or in the settings of the desktop. To go back, run `sudo systemctl disable NetworkManager` and restart.
+
 ## SSH
 
 SSH lets you work on the server from another computer. It is off unless you turned it on during the installation. Root can never log in through SSH.

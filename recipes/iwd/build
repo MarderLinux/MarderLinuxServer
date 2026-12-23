@@ -6,6 +6,8 @@ done
 	--with-systemd-modloaddir=/usr/lib/modules-load.d --with-dbus-datadir=/usr/share
 make
 make DESTDIR="$1" install
+# This system has no group netdev
+sed -i '/<policy group="netdev">/,/<\/policy>/d' "$1/usr/share/dbus-1/system.d/iwd-dbus.conf"
 mkdir -p "$1/etc/iwd"
 printf '[General]\nEnableNetworkConfiguration=false\n' > "$1/etc/iwd/main.conf"
 cat > "$1/usr/lib/systemd/network/80-moth-wifi.network" <<'EOF'
