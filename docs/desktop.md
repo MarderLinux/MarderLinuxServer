@@ -25,7 +25,7 @@ A right click on the background opens the menu.
 
 Pictures of the screen are saved in `Pictures` in your home directory and can be pasted right away. The keys for volume and brightness work as printed on the keyboard.
 
-The screen locks after ten minutes and before the computer sleeps.
+The screen locks after ten minutes and before the computer sleeps. Type your password and press Enter to unlock it. The ring in the middle lights up with every key and turns red if the password was wrong.
 
 ## WiFi
 
@@ -36,7 +36,7 @@ iwctl station wlan0 get-networks
 iwctl station wlan0 connect "Name of the network"
 ```
 
-Use the name from the first command instead of `wlan0`. The password is asked once, after that the computer connects by itself. `iwctl` alone starts an interactive mode with help.
+Use the name from the first command instead of `wlan0`. The password is asked once, after that the computer connects by itself. `iwctl station wlan0 show` tells whether you are connected, and `iwctl known-networks "Name of the network" forget` removes a network with its password. `iwctl` alone starts an interactive mode with help.
 
 If no device is shown, the firmware may be missing. `sudo emperor install firmware-wireless firmware-wireless-intel` adds it for most cards.
 
