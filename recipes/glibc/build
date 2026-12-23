@@ -3,14 +3,15 @@ cd build
 cat > configparms <<EOF
 slibdir=/usr/lib
 rtlddir=/usr/lib
+sbindir=/usr/bin
 rootsbindir=/usr/bin
 EOF
 ../configure --prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --libexecdir=/usr/lib \
 	--sysconfdir=/etc --localstatedir=/var --enable-kernel=5.10 --disable-nscd \
 	--disable-werror --enable-stack-protector=strong --enable-bind-now \
 	libc_cv_slibdir=/usr/lib
-make
-make install_root="$1" install
+make || make -j1
+make -j1 install_root="$1" install
 sed -i '/RTLDLIST=/s@/usr@@g' "$1/usr/bin/ldd"
 mkdir -p "$1/usr/lib/locale" "$1/etc"
 for locale in C en_US de_DE; do

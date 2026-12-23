@@ -1,7 +1,7 @@
 ./configure $options --bindir=/usr/bin --with-libpam --without-selinux --without-libbsd \
 	--with-yescrypt --without-nscd --without-sssd --disable-nls --disable-logind
 make
-make DESTDIR="$1" exec_prefix=/usr install
+make DESTDIR="$1" exec_prefix=/usr usbindir=/usr/bin install
 rm -rf "$1/etc/pam.d"
 rm -f "$1/usr/bin/groups"
 find "$1/usr/share/man" -name groups.1 -delete
