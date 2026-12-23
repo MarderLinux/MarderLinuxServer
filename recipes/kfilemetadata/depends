@@ -1,3 +1,5 @@
+exiv2
+ffmpeg
 gcc-libs
 glibc
 karchive
@@ -5,4 +7,5 @@ kcodecs
 kconfig
 kcoreaddons
 ki18n
+poppler
 qt6-base

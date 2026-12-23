@@ -673,7 +673,7 @@ sudo mdadm --detail --scan | sudo tee -a /etc/mdadm.conf
 cat /proc/mdstat
 ```
 
-The last command shows the state. `[UU]` means that both disks work, `[U_]` that one is missing.
+The last command shows the state. `[UU]` means that both disks work, `[U_]` that one is missing. A failed disk is also written to the journal: `journalctl -u mdmonitor`.
 
 ### Volumes that can grow
 
