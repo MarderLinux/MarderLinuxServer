@@ -1,4 +1,4 @@
-# MothLinuxServer
+# MarderLinuxServer
 
 An independent Linux distribution for servers and everyday PCs. It is not based on Debian, Arch or any other distribution: every package is built from its original source with our own recipes, and you install it ready-made.
 
@@ -6,7 +6,7 @@ An independent Linux distribution for servers and everyday PCs. It is not based 
 
 ## Two editions, one base
 
-| | Moth OS | MothLinuxServer |
+| | MarderLinuxOS | MarderLinuxServer |
 | --- | --- | --- |
 | **For** | Desktop PCs and laptops | Servers and home servers |
 | **Interface** | Graphical desktop | Text console and SSH |
@@ -73,7 +73,7 @@ Drivers and firmware that are not free software are allowed where hardware needs
 
 ## Origin
 
-MothLinuxServer grew out of [MothLinux](https://github.com/mothlinux2/mothlinux), a small source-based distribution. The name, the moth and the idea of emperor come from there. The two projects are developed separately.
+MarderLinuxServer grew out of [MothLinux](https://github.com/mothlinux2/mothlinux), a small source-based distribution. The idea of emperor comes from there. The two projects are developed separately. Until December 2026 this one was called MothLinuxServer and Moth OS, and commands and packages still start with `moth`.
 
 This project is developed with the help of AI.
 
