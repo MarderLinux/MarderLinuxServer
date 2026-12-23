@@ -1,0 +1,5 @@
+usr/lib/firmware/amdgpu
+usr/lib/firmware/radeon
+usr/lib/firmware/i915
+usr/lib/firmware/xe
+usr/share/licenses/firmware-graphics

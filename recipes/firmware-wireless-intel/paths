@@ -1,0 +1,4 @@
+usr/lib/firmware/intel/iwlwifi
+usr/lib/firmware/intel/ibt*
+usr/lib/firmware/iwlwifi-*
+usr/share/licenses/firmware-wireless-intel

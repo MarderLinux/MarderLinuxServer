@@ -1,2 +1,7 @@
 filesystem
+firmware-graphics
 firmware-network
+firmware-nvidia
+firmware-sound
+firmware-wireless
+firmware-wireless-intel

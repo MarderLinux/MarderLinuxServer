@@ -1,2 +1,6 @@
 make DESTDIR="$1" FIRMWAREDIR=/usr/lib/firmware install-zst
-install -D -m 644 -t "$1/usr/share/licenses/linux-firmware" WHENCE LICENSE LICENSES/*
+# Every part carries the licenses
+for name in linux-firmware network graphics nvidia wireless wireless-intel sound; do
+	[ "$name" = linux-firmware ] || name=firmware-$name
+	install -D -m 644 -t "$1/usr/share/licenses/$name" WHENCE LICENSE LICENSES/*
+done

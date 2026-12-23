@@ -1,0 +1,16 @@
+usr/lib/firmware/cirrus
+usr/lib/firmware/ti
+usr/lib/firmware/intel/dsp*
+usr/lib/firmware/intel/avs
+usr/lib/firmware/intel/catpt
+usr/lib/firmware/intel/IntcSST2*
+usr/lib/firmware/intel/fw_sst*
+usr/lib/firmware/ctefx*
+usr/lib/firmware/ctspeq*
+usr/lib/firmware/awinic
+usr/lib/firmware/TAS*
+usr/lib/firmware/TIAS*
+usr/lib/firmware/tas2*
+usr/lib/firmware/TXNW*
+usr/lib/firmware/*-0x*.bin*
+usr/share/licenses/firmware-sound

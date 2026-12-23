@@ -1,4 +1,5 @@
 usr/lib/firmware/bnx2
 usr/lib/firmware/bnx2x
 usr/lib/firmware/tigon
-usr/share/licenses/linux-firmware
+usr/lib/firmware/rtl_nic
+usr/share/licenses/firmware-network
