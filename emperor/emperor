@@ -535,6 +535,7 @@ triggers() {
 	[ -s "$db/changed" ] || return 0
 	trigger '^/usr/lib\(32\)\{0,1\}/[^/]*\.so' ldconfig
 	trigger '^/usr/lib/sysusers\.d/' systemd-sysusers
+	trigger '^/usr/lib/udev/hwdb\.d/' systemd-hwdb update
 	trigger '^/usr/lib/tmpfiles\.d/' systemd-tmpfiles --create
 	kernels=$(sed -n 's|^/usr/lib/modules/\([^/]*\)/kernel$|\1|p' "$db/changed" | sort -u)
 	for kernel in $kernels; do

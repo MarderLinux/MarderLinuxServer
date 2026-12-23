@@ -14,6 +14,7 @@ gawk
 glibc
 grep
 gzip
+iana-etc
 iproute2
 iputils
 kbd
