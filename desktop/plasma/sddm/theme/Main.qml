@@ -4,7 +4,7 @@ import QtQuick.Layouts
 
 Rectangle {
     id: root
-    color: "#16131f"
+    color: "#17100c"
 
     property date now: new Date()
     property bool failed: false
@@ -42,9 +42,9 @@ Rectangle {
     Column {
         x: root.width * 0.047
         y: root.height * 0.14
-        Text { text: Qt.formatTime(root.now, "HH"); color: "#f2edfb"; font.pixelSize: root.height * 0.165; font.weight: Font.Light }
+        Text { text: Qt.formatTime(root.now, "HH"); color: "#f7ecdc"; font.pixelSize: root.height * 0.165; font.weight: Font.Light }
         Text { text: Qt.formatTime(root.now, "mm"); color: "#ffd98f"; font.pixelSize: root.height * 0.165; font.weight: Font.Light; topPadding: -root.height * 0.045 }
-        Text { text: root.now.toLocaleDateString(Qt.locale(), Locale.LongFormat); color: "#f2edfb"; font.pixelSize: root.height * 0.024 }
+        Text { text: root.now.toLocaleDateString(Qt.locale(), Locale.LongFormat); color: "#f7ecdc"; font.pixelSize: root.height * 0.024 }
     }
 
     component Field: TextField {
@@ -52,14 +52,14 @@ Rectangle {
         Layout.preferredHeight: 48
         leftPadding: 22
         rightPadding: 22
-        color: "#f2edfb"
-        placeholderTextColor: "#aba3c6"
+        color: "#f7ecdc"
+        placeholderTextColor: "#c4ab92"
         font.pixelSize: 16
         background: Rectangle {
             radius: 24
             color: "#d91a1626"
             border.width: parent.activeFocus ? 2 : 1
-            border.color: root.failed ? "#e8697d" : parent.activeFocus ? "#efb04a" : "#33ffeccc"
+            border.color: root.failed ? "#e8697d" : parent.activeFocus ? "#f0982f" : "#33ffeccc"
         }
     }
 
@@ -85,10 +85,10 @@ Rectangle {
             Layout.preferredWidth: 340
             Layout.preferredHeight: 46
             onClicked: root.login()
-            background: Rectangle { radius: 23; color: parent.down ? "#c77f12" : "#efb04a" }
+            background: Rectangle { radius: 23; color: parent.down ? "#c77f12" : "#f0982f" }
             contentItem: Text {
                 text: qsTr("Log in")
-                color: "#16131f"
+                color: "#17100c"
                 font.pixelSize: 16
                 font.weight: Font.DemiBold
                 horizontalAlignment: Text.AlignHCenter

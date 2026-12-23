@@ -1,3 +1,5 @@
 cairo
+gdk-pixbuf
+glib
 glibc
 wayland

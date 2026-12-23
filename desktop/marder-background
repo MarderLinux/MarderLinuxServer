@@ -1,0 +1,17 @@
+#!/usr/bin/sh
+# Shows a background and remembers it: marder-background [NAME]
+dir=/usr/share/backgrounds/marder
+choice=${XDG_CONFIG_HOME:-$HOME/.config}/marder-background
+if [ $# -gt 0 ]; then
+	if [ ! -f "$dir/$1.jpg" ]; then
+		echo "marder-background: choose one of these names:" >&2
+		for file in "$dir"/*.jpg; do basename "$file" .jpg; done >&2
+		exit 1
+	fi
+	mkdir -p "${choice%/*}"
+	echo "$1" > "$choice"
+fi
+name=$(cat "$choice" 2>/dev/null)
+[ -n "$name" ] && [ -f "$dir/$name.jpg" ] || name=Night
+pkill -x swaybg
+swaybg -m fill -i "$dir/$name.jpg" >/dev/null 2>&1 &

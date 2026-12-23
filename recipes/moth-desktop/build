@@ -1,6 +1,6 @@
 top=$recipe/../../desktop
 mkdir -p "$1/usr/bin" "$1/usr/share/themes" "$1/etc/xdg/labwc" "$1/etc/xdg/foot"
-install -m 755 "$top/moth-desktop" "$top/moth-screenshot" "$1/usr/bin/"
+install -m 755 "$top/moth-desktop" "$top/moth-screenshot" "$top/marder-background" "$1/usr/bin/"
 cp -R "$top/themes/Moth" "$1/usr/share/themes/"
 # The rights of a checkout depend on the umask
 chmod -R u=rwX,go=rX "$1/usr/share/themes"

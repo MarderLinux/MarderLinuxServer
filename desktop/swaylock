@@ -1,17 +1,17 @@
-image=/usr/share/backgrounds/moth-lock.png
+image=/usr/share/backgrounds/marder-lock.png
 scaling=fill
 font=DejaVu Sans
 indicator-radius=90
 indicator-idle-visible
-inside-color=16131fcc
-ring-color=5c4a8c
-key-hl-color=efb04a
+inside-color=17100ccc
+ring-color=6b4229
+key-hl-color=f0982f
 line-color=00000000
 separator-color=00000000
-text-color=f2edfb
+text-color=f7ecdc
 ring-ver-color=7fd6b0
-inside-ver-color=16131fcc
-text-ver-color=f2edfb
+inside-ver-color=17100ccc
+text-ver-color=f7ecdc
 ring-wrong-color=e8697d
-inside-wrong-color=16131fcc
-text-wrong-color=f2edfb
+inside-wrong-color=17100ccc
+text-wrong-color=f7ecdc

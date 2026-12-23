@@ -1,8 +1,12 @@
 top=$recipe/../../desktop
-install -D -m 644 "$top/background.png" "$1/usr/share/backgrounds/moth.png"
-install -D -m 644 "$top/background.svg" "$1/usr/share/backgrounds/moth.svg"
-install -m 644 "$top/lock.png" "$1/usr/share/backgrounds/moth-lock.png"
+mkdir -p "$1/usr/share/backgrounds/marder"
+install -m 644 "$top"/wallpapers/*.jpg "$1/usr/share/backgrounds/marder/"
+install -m 644 "$top/lock.png" "$1/usr/share/backgrounds/marder-lock.png"
+for file in "$top"/wallpapers/*.jpg; do
+	name=$(basename "$file" .jpg)
+	dir=$1/usr/share/wallpapers/Marder-$name
+	mkdir -p "$dir/contents/images"
+	printf '{ "KPlugin": { "Id": "Marder-%s", "Name": "Marder %s", "License": "MIT" } }\n' "$name" "$name" > "$dir/metadata.json"
+	ln -s "../../../../backgrounds/marder/$name.jpg" "$dir/contents/images/1920x1080.jpg"
+done
 install -D -m 644 "$top/os-release" "$1/usr/share/moth/os-release"
-install -D -m 644 "$top/plasma/wallpapers/Moth/metadata.json" "$1/usr/share/wallpapers/Moth/metadata.json"
-mkdir -p "$1/usr/share/wallpapers/Moth/contents/images"
-ln -s ../../../../backgrounds/moth.png "$1/usr/share/wallpapers/Moth/contents/images/1920x1080.png"

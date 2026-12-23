@@ -1,4 +1,4 @@
-swaybg -m fill -i /usr/share/backgrounds/moth.png >/dev/null 2>&1 &
+marder-background
 if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/mako/config" ]; then mako; else mako -c /etc/xdg/mako/config; fi >/dev/null 2>&1 &
 # Locks the screen after ten minutes and before the computer sleeps
 swayidle -w timeout 600 'swaylock -f' before-sleep 'swaylock -f' lock 'swaylock -f' >/dev/null 2>&1 &

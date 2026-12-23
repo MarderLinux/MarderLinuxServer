@@ -186,7 +186,6 @@ labwc
 tllist
 fcft
 foot
-swaybg
 ell
 iwd
 alsa-topology-conf
@@ -307,7 +306,6 @@ lcms2
 libei
 duktape
 polkit
-moth-desktop
 shared-mime-info
 libogg
 libvorbis
@@ -512,6 +510,8 @@ lua52
 mpv
 at-spi2-core
 gdk-pixbuf
+swaybg
+moth-desktop
 gtk3
 firefox
 zram
