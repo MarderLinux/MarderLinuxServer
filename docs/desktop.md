@@ -68,6 +68,24 @@ wlr-randr --output HDMI-A-1 --mode 1920x1080 --scale 1.25
 
 This lasts until you log out. To keep it, copy `/etc/xdg/labwc/autostart` to `~/.config/labwc/autostart` and add the command at the end. Your file replaces the one of the system, so the lines that are there have to stay.
 
+## Printing
+
+Most printers since about 2012 work without a driver. Connect the printer to the same network or with a USB cable, then look for it:
+
+```sh
+lpinfo -v
+```
+
+Printers in the network appear by themselves in the print window of programs. In Plasma, open System Settings and then Printers. To set one up in the terminal, use the address that `lpinfo` has shown:
+
+```sh
+sudo lpadmin -p office -E -v ipp://printer.local/ipp/print -m everywhere
+sudo lpadmin -d office
+lp letter.pdf
+```
+
+`lpstat -t` shows printers and waiting pages, `cancel -a` deletes the waiting pages.
+
 ## Your own settings
 
 Copy a file to your home directory and change it there. Updates do not touch it.

@@ -331,6 +331,8 @@ To close a port, delete the file or the line and reload the firewall.
 
 If one of your files has a mistake, the ports in it stay closed and the status names the file and the line. The other files still work. **Look at the status after every change**, especially when you are connected through SSH.
 
+If the status says `failed` after a start of the computer, a reload is refused. Correct the file and use `sudo systemctl restart nftables` once.
+
 Do not edit `/etc/nftables.conf` for this. Your own files in `/etc/nftables.d` are easier to keep during updates.
 
 If the server is behind a router at home, the router also needs port forwarding before anybody can reach it from the internet.
@@ -509,6 +511,8 @@ podman run --rm docker.io/library/alpine echo hello
 A web server in the background that can be reached on port 8080:
 
 ```sh
+mkdir -p ~/website
+echo Hello > ~/website/index.html
 podman run -d --name web -p 8080:80 -v ~/website:/usr/share/nginx/html:ro docker.io/library/nginx
 podman logs web
 podman stop web
@@ -522,7 +526,7 @@ sudo loginctl enable-linger NAME
 
 ### Start with the system
 
-systemd starts containers that are described in a file. For example, `/etc/containers/systemd/web.container`:
+systemd starts containers that are described in a file. The directories in it must exist, Podman does not create them. For example, `/etc/containers/systemd/web.container`:
 
 ```
 [Container]
@@ -535,6 +539,7 @@ WantedBy=multi-user.target
 ```
 
 ```sh
+sudo mkdir -p /srv/website
 sudo systemctl daemon-reload
 sudo systemctl start web
 sudo journalctl -u web
@@ -549,6 +554,7 @@ Files of a normal user belong in `~/.config/containers/systemd`, with `systemctl
 - Use `systemctl reload nftables` after changes, not `restart`. A reload also brings back the rules of running containers.
 
 New versions of an image do not come with `emperor upgrade`. Fetch them with `podman pull` and start the container again.
+
 ## Shared directories with NFS
 
 NFS shares a directory with other Linux computers in the same network. There is no password: everybody who can use an allowed address gets in. Do not open it to the internet.
@@ -562,11 +568,14 @@ On the server, allow the addresses of your network in `/etc/exports`:
 ```sh
 sudo emperor install nfs-utils
 sudo mkdir -p /srv/files
+sudo chown "$USER": /srv/files
 sudo systemctl enable --now nfsv4-server
 sudo exportfs -ra
 ```
 
 Open port 2049 in the [firewall](#firewall) for the same addresses. Run `sudo exportfs -ra` again after every change of the file. Only NFS 4 is supported.
+
+The owner of a directory decides who may write. NFS compares the numbers of the users, not their names: `id -u` must show the same number on both computers. root of another computer has no special rights.
 
 On the other computer:
 
@@ -589,6 +598,46 @@ sudo mount -t cifs //192.168.1.20/files /mnt/nas -o username=you,uid=$(id -u),gi
 
 It asks for the password of the share. Close it with `sudo umount /mnt/nas`.
 
+### Share a directory of this server
+
+Windows, macOS, Linux and phones can open directories that Samba shares:
+
+```sh
+sudo emperor install samba
+sudo mkdir -p /srv/files
+sudo chown "$USER": /srv/files
+```
+
+Add the directory to `/etc/samba/smb.conf`, with your own name:
+
+```
+[files]
+    path = /srv/files
+    read only = no
+    valid users = anna
+```
+
+Samba has its own passwords. The user must exist on the server already:
+
+```sh
+sudo smbpasswd -a anna
+testparm -s
+sudo systemctl enable --now smb
+sudo systemctl reload nftables
+```
+
+`testparm` shows mistakes in the file. After later changes, use `sudo systemctl reload smb`.
+
+In Windows, type `\\192.168.1.10\files` into the address bar of the Explorer, with the address of your server. On macOS and Linux it is `smb://192.168.1.10/files`.
+
+The package opens port 445. Do not make it reachable from the internet. To allow only your own network, replace the line in `/etc/nftables.d/samba.nft`:
+
+```
+add rule inet filter input ip saddr 192.168.1.0/24 tcp dport 445 accept
+```
+
+Guests without a password and the old versions 1 and 2 of the protocol are turned off. Windows 7 and older cannot connect.
+
 ## Your own name server
 
 `bind` answers questions for names, and `dig` asks them:
@@ -608,6 +657,7 @@ dig @127.0.0.1 example.org
 At first it answers only programs on the same computer. Change `listen-on` and `allow-query` in `/etc/named.conf` for your network, and open port 53 for UDP and TCP in the firewall. Never let the whole internet ask it, or it will be used for attacks on others.
 
 For names in a home network, `dnsmasq` is easier.
+
 ## Disks
 
 ### Two disks as a mirror
@@ -724,18 +774,12 @@ sudo journalctl --flush
 
 Create the directory first with `sudo mkdir -p /etc/systemd/journald.conf.d`.
 
-nginx writes errors to the journal and every request to `/var/log/nginx/access.log`. Nothing shortens this file by itself. To start a new one:
-
-```sh
-sudo mv /var/log/nginx/access.log /var/log/nginx/access.log.1
-sudo nginx -s reopen
-```
-
 ### Log files of web servers
 
 nginx and Apache write every visit into files in `/var/log/nginx` and `/var/log/httpd`. `logrotate` starts a new file every week, compresses the old ones and keeps eight of them. It is installed together with the web servers and needs no settings.
 
 To keep more or fewer files, change `rotate` in `/etc/logrotate.conf`. A program of your own gets its own file in `/etc/logrotate.d`.
+
 ## Backup
 
 The tool for this is rsync. It copies only what has changed.
