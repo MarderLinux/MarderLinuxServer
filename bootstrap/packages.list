@@ -411,7 +411,15 @@ kunitconversion
 kdecoration
 plasma-activities
 knighttime
+nasm
+dav1d
+opus
+libvpx
+libunibreak
+libass
+ffmpeg
 kpipewire
+libsecret
 kwallet
 kconfigwidgets
 kiconthemes
@@ -450,6 +458,7 @@ kinfocenter
 libksysguard
 plasma-integration
 dolphin
+libssh
 konsole
 breeze
 plasma5support
@@ -484,13 +493,6 @@ kpmcore
 partitionmanager
 filelight
 plasma-systemmonitor
-nasm
-dav1d
-opus
-libvpx
-libunibreak
-libass
-ffmpeg
 ffmpegthumbs
 libplacebo
 lua52
@@ -518,7 +520,6 @@ kwallet-pam
 plasma-disks
 noto-emoji
 highway
-libssh
 leptonica
 tesseract
 xdg-utils

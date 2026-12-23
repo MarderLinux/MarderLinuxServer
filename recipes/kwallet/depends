@@ -9,5 +9,6 @@ knotifications
 kwidgetsaddons
 kwindowsystem
 libgcrypt
+libsecret
 qca
 qt6-base
