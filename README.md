@@ -16,6 +16,10 @@ Last check: 2026-12-23 12:05 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-23 12:12** A notification in Moth OS
+
+![A notification in Moth OS](pictures/2026-12-23-1212-notification.png)
+
 **2026-12-23 11:57** The lock screen of Moth OS
 
 ![The lock screen of Moth OS](pictures/2026-12-23-1157-wave-4-lock.png)
@@ -60,16 +64,13 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 ![fastfetch on MothLinuxServer](pictures/2026-12-23-0943-fastfetch.png)
 
-**2026-12-23 09:39** An encrypted system refuses a wrong passphrase and asks again
-
-![An encrypted system refuses a wrong passphrase and asks again](pictures/2026-12-23-0939-passphrase.png)
-
 Older ones are in [pictures](pictures).
 
 ## Latest changes
 
 | Time | Change |
 | --- | --- |
+| 23.12. 12:10 | podman: do not pass our SOURCES to its Makefile |
 | 23.12. 11:58 | Moth OS: backgrounds are a package of their own |
 | 23.12. 11:49 | Plasma: add Union and what it needs |
 | 23.12. 11:47 | Plasma: add NetworkManager, KWallet, manuals and 3D for Qt |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 11:05 | Containers: firewall rules and documentation |
 | 23.12. 11:03 | Add recipes for X11, LLVM and Mesa |
 | 23.12. 11:02 | Describe PHP, databases, NFS, disks and hardware |
-| 23.12. 10:57 | Readable theme and the same prompt in every shell |
 
 ## Screenshots
 
