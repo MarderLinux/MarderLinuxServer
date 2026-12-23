@@ -100,7 +100,7 @@ The value in square brackets is used when you only press Enter. If an answer is 
 | Time zone | `UTC` | A region and city, for example `Europe/Berlin` or `America/New_York`. |
 | Channel (rolling or stable) | `stable`, for the desktop `rolling` | Where updates come from later, see below. |
 | Allow remote login with SSH (yes or no) | `no` | `yes` turns SSH on. You can also do this later. |
-| Type /dev/... to continue | none | The name of the disk once more. Anything else stops the installer. |
+| Type /dev/... to continue or no to stop | none | The name of the disk once more, for example `sda`. After any other name the installer asks again, and `no` stops it. |
 
 Nothing on the disk changes before the last question. The installer shows once more what is on the disk. After you confirm, everything on it is deleted.
 

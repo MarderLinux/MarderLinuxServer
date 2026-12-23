@@ -1,5 +1,11 @@
 #!/usr/bin/sh
 # Starts the desktop on the screen where you are logged in
+if [ -n "${SSH_CONNECTION:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ] && [ -z "${WLR_BACKENDS:-}" ]; then
+	echo "moth-desktop: log in at the computer itself, the desktop cannot start over SSH" >&2
+	exit 1
+fi
+# labwc draws with the processor and does not choose that itself when there is a graphics card
+export WLR_RENDERER="${WLR_RENDERER:-pixman}"
 export XDG_CURRENT_DESKTOP=labwc:wlroots XDG_SESSION_TYPE=wayland
 if [ -z "${XKB_DEFAULT_LAYOUT:-}" ] && [ -f /etc/vconsole.conf ]; then
 	value() { sed -n "s/^$1=//p" /etc/vconsole.conf | tail -n 1 | tr -d "\"'"; }
