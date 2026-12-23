@@ -2,6 +2,7 @@ bzip2
 gcc-libs
 glibc
 icu
+openssl
 xz
 zlib
 zstd

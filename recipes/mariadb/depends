@@ -1,9 +1,14 @@
 bash
+bzip2
 coreutils
 gcc-libs
 glibc
+libaio
+liburing
 libxcrypt
 libxml2
+lz4
+lzo
 ncurses
 openssl
 pam
