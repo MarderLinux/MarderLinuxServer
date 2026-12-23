@@ -23,7 +23,7 @@ controls { };
 //zone "example.org" { type primary; file "example.org.zone"; };
 EOF
 echo 'u named - "Name server" /var/lib/named' > "$1/usr/lib/sysusers.d/bind.conf"
-echo 'd /var/lib/named 0770 root named' > "$1/usr/lib/tmpfiles.d/bind.conf"
+printf 'd /var/lib/named 0770 root named\nd /run/named 0775 root named\n' > "$1/usr/lib/tmpfiles.d/bind.conf"
 cat > "$1/usr/lib/systemd/system/named.service" <<'EOF'
 [Unit]
 Description=Name server
@@ -35,8 +35,6 @@ ExecStartPre=/usr/bin/named-checkconf /etc/named.conf
 ExecStart=/usr/bin/named -f -u named -c /etc/named.conf
 ExecReload=/usr/bin/kill -HUP $MAINPID
 Restart=on-failure
-RuntimeDirectory=named
-RuntimeDirectoryMode=0775
 PrivateTmp=yes
 ProtectHome=yes
 ProtectSystem=full

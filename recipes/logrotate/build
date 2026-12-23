@@ -1,7 +1,8 @@
 ./configure $options --with-state-file-path=/var/lib/logrotate/status --without-acl --without-selinux
 make
 make DESTDIR="$1" install
-mkdir -p "$1/etc/logrotate.d" "$1/usr/lib/systemd/system/timers.target.wants"
+mkdir -p "$1/etc/logrotate.d" "$1/usr/lib/systemd/system/timers.target.wants" "$1/usr/lib/tmpfiles.d"
+echo 'd /var/lib/logrotate 0700 root root' > "$1/usr/lib/tmpfiles.d/logrotate.conf"
 cat > "$1/etc/logrotate.conf" <<'EOF'
 # Every program has a file of its own in /etc/logrotate.d
 weekly

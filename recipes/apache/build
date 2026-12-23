@@ -5,7 +5,7 @@ make
 make DESTDIR="$1" install
 rm -rf "$1/var" "$1/usr/logs" "$1/etc/httpd/original" "$1/usr/share/httpd/manual"
 sed -i -e 's|^User .*|User http|' -e 's|^Group .*|Group http|' -e 's|^ErrorLog .*|ErrorLog "/var/log/httpd/error.log"|' \
-	-e 's|CustomLog "logs/access_log"|CustomLog "/var/log/httpd/access.log"|' "$1/etc/httpd/httpd.conf"
+	-e 's|^\( *\)CustomLog "[^"]*"|\1CustomLog "/var/log/httpd/access.log"|' "$1/etc/httpd/httpd.conf"
 mkdir -p "$1/etc/httpd/conf.d" "$1/etc/nftables.d" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
 printf 'ServerTokens Prod\nServerSignature Off\nTraceEnable Off\nPidFile /run/httpd/httpd.pid\nDefaultRuntimeDir /run/httpd\nServerName localhost\nIncludeOptional conf.d/*.conf\n' \
 	>> "$1/etc/httpd/httpd.conf"
