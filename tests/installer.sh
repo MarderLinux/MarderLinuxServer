@@ -199,6 +199,9 @@ mkdir -p "$dir/drivers/bnx2" "$dir/drivers/e1000e/0000:03:00.0"
 ok "no firmware for other network cards" [ -z "$(firmware_for)" ]
 mkdir "$dir/drivers/bnx2/0000:02:00.0" "$dir/drivers/bnx2/0000:02:00.1"
 ok "firmware for Broadcom network cards" [ "$(firmware_for)" = firmware-network ]
+rm -r "$dir/drivers/bnx2"
+mkdir -p "$dir/drivers/r8169/0000:04:00.0"
+ok "firmware for Realtek network cards" [ "$(firmware_for)" = firmware-network ]
 
 # device NUMBER CLASS VENDOR
 device() {
@@ -283,8 +286,16 @@ if grep -Eq '^moth-(desktop|plasma)[[:space:]]' "$repo/index"; then
 else
 	refused "a desktop without its packages" "no packages for the desktop" system=desktop
 fi
-refused "a package that is not there" "not-there is not on this medium" "packages=server not-there"
+refused "a package that is not there" "not on this medium, nothing was changed: not-there" "packages=server not-there"
+refused "an unknown keyboard" "answer for keymap" keymap=de-latin
 good=$repo
+repo=$dir/incomplete
+mkdir "$repo" && ln -s "$good"/* "$repo/" && rm "$repo/index" "$repo/index.sig" || exit 1
+cp "$good/index.sig" "$repo/"
+awk -F "\t" 'BEGIN { OFS = FS } NR > 1 && $1 == "bash" { $6 = $6 " not-there" } { print }' "$good/index" > "$repo/index"
+missing=$(awk '/^missing=/, /repository\/index/' "$top/installer/moth-install")
+ok "a missing dependency is found" [ "$(packages=bash repository=$repo sh -c "$missing"'; echo $missing')" = not-there ]
+ok "a complete medium has all dependencies" [ -z "$(packages=server repository=$good sh -c "$missing"'; echo $missing')" ]
 repo=$dir/damaged
 first=$(cd "$good" && ls ./*.moth.tar.zst | head -n 1)
 mkdir "$repo" && ln -s "$good"/* "$repo/" && rm "$repo/$first" && echo damaged > "$repo/$first" || exit 1

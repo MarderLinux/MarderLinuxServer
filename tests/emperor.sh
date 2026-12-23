@@ -707,10 +707,10 @@ ok "its modules are there" [ -f "$root/usr/lib/modules/1.1/kernel/net.ko" ]
 # Capabilities of files, where the tools for them exist
 if command -v setcap getcap >/dev/null && tar --version 2>/dev/null | grep -q GNU; then
 	recipe caps 1.0 "" <<'EOF'
-install -D -m 755 /usr/bin/true "$1/usr/bin/caps"
+install -D -m 755 /dev/null "$1/usr/bin/caps"
 setcap cap_net_raw=ep "$1/usr/bin/caps"
 EOF
-	publish caps
+	ok "build a program with capabilities" publish caps
 	ok "install a program with capabilities" e install caps
 	ok "the capabilities are kept" [ "$(getcap "$root/usr/bin/caps")" = "$root/usr/bin/caps cap_net_raw=ep" ]
 	ok "the package with them is complete" e check caps
