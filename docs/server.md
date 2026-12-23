@@ -356,6 +356,128 @@ server {
 
 Protect the key with `sudo chmod 600 /etc/nginx/example.key`.
 
+### PHP
+
+```sh
+sudo emperor install nginx php
+sudo systemctl enable --now php-fpm nginx
+```
+
+nginx may use the socket of PHP already. Create `/etc/nginx/conf.d/site.conf` and replace the name and the directory:
+
+```
+server {
+	listen 80;
+	server_name example.org;
+	root /srv/site;
+	index index.php index.html;
+	location ~ \.php$ {
+		try_files $uri =404;
+		include fastcgi_params;
+		fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+		fastcgi_pass unix:/run/php/php.sock;
+	}
+}
+```
+
+```sh
+sudo nginx -t
+sudo systemctl reload nginx
+```
+
+## Databases
+
+**PostgreSQL** creates its files at the first start:
+
+```sh
+sudo emperor install postgresql
+sudo systemctl enable --now postgresql
+sudo -u postgres createuser --pwprompt shop
+sudo -u postgres createdb --owner=shop shop
+```
+
+**Valkey** keeps data in memory and speaks the protocol of Redis. It answers only on this computer:
+
+```sh
+sudo emperor install valkey
+sudo systemctl enable --now valkey
+valkey-cli ping
+```
+
+## Shared directories with NFS
+
+NFS shares a directory with other Linux computers in the same network. There is no password: everybody who can use an allowed address gets in. Do not open it to the internet.
+
+On the server, allow the addresses of your network in `/etc/exports`:
+
+```
+/srv/files 192.168.1.0/24(rw)
+```
+
+```sh
+sudo emperor install nfs-utils
+sudo mkdir -p /srv/files
+sudo systemctl enable --now nfsv4-server
+sudo exportfs -ra
+```
+
+Open port 2049 in the [firewall](#firewall) for the same addresses. Run `sudo exportfs -ra` again after every change of the file. Only NFS 4 is supported.
+
+On the other computer:
+
+```sh
+sudo mkdir -p /mnt/files
+sudo mount -t nfs4 192.168.1.50:/srv/files /mnt/files
+```
+
+The numbers of the users have to be the same on both sides, because NFS compares numbers and not names. Look at them with `id`.
+
+## Disks
+
+### Two disks as a mirror
+
+With RAID 1 the server keeps running when one disk fails. It does not replace a backup. **Everything on both disks is deleted.**
+
+```sh
+sudo emperor install mdadm
+lsblk -po NAME,SIZE,MODEL
+sudo mdadm --create /dev/md/data --level=1 --raid-devices=2 /dev/sdb /dev/sdc
+sudo mkfs.ext4 /dev/md/data
+sudo mdadm --detail --scan | sudo tee -a /etc/mdadm.conf
+cat /proc/mdstat
+```
+
+The last command shows the state. `[UU]` means that both disks work, `[U_]` that one is missing.
+
+### Volumes that can grow
+
+LVM joins disks and divides the space again. You can add space while the system is running:
+
+```sh
+sudo emperor install lvm2
+sudo pvcreate /dev/sdb
+sudo vgcreate data /dev/sdb
+sudo lvcreate -L 100G -n files data
+sudo mkfs.ext4 /dev/data/files
+sudo lvextend -r -L +50G /dev/data/files
+```
+
+`pvcreate` deletes the disk. The last line adds 50 GB later, together with the file system.
+
+## Hardware
+
+```sh
+sudo emperor install smartmontools lm-sensors ipmitool lsof
+```
+
+| Command | Shows |
+| --- | --- |
+| `sudo smartctl -a /dev/sda` | Health of a disk. Look at the number of reallocated sectors. |
+| `sensors` | Temperatures and fans, if the drivers are loaded. `sudo sensors-detect` looks for them. |
+| `sudo ipmitool sdr` | Sensors of a server with remote management, such as iLO or iDRAC |
+| `sudo ipmitool sel list` | Its log, with failed power supplies and memory errors |
+| `sudo lsof -i` | Programs that use the network |
+
 ## Services
 
 Programs that run in the background are called services.
