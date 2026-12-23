@@ -18,7 +18,7 @@ Type=notify
 User=postgres
 Group=postgres
 Environment=PGDATA=/var/lib/postgresql/18
-ExecStartPre=/usr/bin/bash -c '[ -s "$PGDATA/PG_VERSION" ] || initdb --auth-local=peer --auth-host=scram-sha-256 --encoding=UTF8 --locale=C.UTF-8'
+ExecStartPre=/usr/bin/bash -c 'for old in "$PGDATA"/../*/PG_VERSION; do [ -s "$PGDATA/PG_VERSION" ] || [ ! -s "$old" ] || { echo "$old belongs to another version, move the data with pg_upgrade or pg_dumpall first"; exit 1; }; done; [ -s "$PGDATA/PG_VERSION" ] || initdb --auth-local=peer --auth-host=scram-sha-256 --encoding=UTF8 --locale=C.UTF-8'
 ExecStart=/usr/bin/postgres
 ExecReload=/usr/bin/kill -HUP $MAINPID
 KillMode=mixed
@@ -26,6 +26,7 @@ KillSignal=SIGINT
 RuntimeDirectory=postgresql
 TimeoutSec=infinity
 OOMScoreAdjust=-900
+Environment=PG_OOM_ADJUST_FILE=/proc/self/oom_score_adj PG_OOM_ADJUST_VALUE=0
 PrivateTmp=yes
 ProtectHome=yes
 ProtectSystem=full
