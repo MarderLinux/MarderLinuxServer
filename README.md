@@ -1,16 +1,8 @@
 # Build status
 
-![Progress of the build](progress.png)
+**The build machine is not running.**
 
-**Building **
-
-| Stage | Progress | |
-| --- | --- | --- |
-| 1. Compiler and C library | `####################` | 7 of 7 |
-| 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `##########..........` | 270 of 500 |
-
-Last check: 2026-12-23 15:50 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 16:03 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,16 +62,16 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 15:56 | Add talloc for cifs-utils and samba |
+| 23.12. 15:55 | Add which |
+| 23.12. 15:55 | squashfs-tools: install the programs and manuals directly |
+| 23.12. 15:54 | Add printing: cups, avahi, filters and the KDE settings |
+| 23.12. 15:54 | Add samba and what it needs |
+| 23.12. 15:54 | ntfs-3g: install everything into /usr |
+| 23.12. 15:51 | docs: fail2ban, log files, shared directories of Windows, name server |
 | 23.12. 15:49 | Add bind, cifs-utils, spectacle, kio-extras, xdg-utils and what they need |
 | 23.12. 15:49 | Add logrotate, which keeps the logs of web servers small |
 | 23.12. 15:12 | apache: find pcre2 without the program which |
-| 23.12. 15:10 | ntfs-3g: build without the support for encrypted files |
-| 23.12. 15:10 | zsh, libblockdev, udisks2: pass all options to configure |
-| 23.12. 15:09 | nmap: build the included libraries statically |
-| 23.12. 15:08 | Remove iperf3, the package iperf contains it already |
-| 23.12. 15:06 | libcap-ng: create the file that automake expects |
-| 23.12. 14:46 | nfs-utils: the helper waits for the server instead of reading from a closed pipe |
-| 23.12. 14:17 | Add fail2ban, which locks out computers that guess passwords |
 
 ## Screenshots
 
