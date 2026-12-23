@@ -131,6 +131,17 @@ lsof
 ipmitool
 socat
 lm-sensors
+python-packaging
+glib
+go
+rust
+crun
+conmon
+catatonit
+passt
+aardvark-dns
+netavark
+podman
 installer
 base
 server

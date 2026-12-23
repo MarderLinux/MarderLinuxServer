@@ -8,3 +8,6 @@ rm -f "$1/usr/share/man/man1/groups.1"
 sed -i 's/^#*ENCRYPT_METHOD.*/ENCRYPT_METHOD YESCRYPT/; s|^MAIL_CHECK_ENAB|#&|; s|^ENV_SUPATH.*|ENV_SUPATH PATH=/usr/bin|; s|^ENV_PATH.*|ENV_PATH PATH=/usr/bin|' "$1/etc/login.defs"
 mkdir -p "$1/etc/default"
 printf 'SHELL=/usr/bin/bash\nCREATE_MAIL_SPOOL=no\n' > "$1/etc/default/useradd"
+# useradd gives every new user numbers for containers when these files exist
+install -m 644 /dev/null "$1/etc/subuid"
+install -m 644 /dev/null "$1/etc/subgid"

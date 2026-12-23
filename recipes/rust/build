@@ -1,0 +1,3 @@
+bash install.sh --prefix=/usr --sysconfdir=/etc --destdir="$1" --disable-ldconfig \
+	--components=rustc,cargo,rust-std-x86_64-unknown-linux-gnu,rustfmt-preview,clippy-preview
+( cd "$1/usr/lib/rustlib" && rm -f install.log uninstall.sh components rust-installer-version manifest-* )

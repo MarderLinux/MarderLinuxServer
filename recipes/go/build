@@ -1,0 +1,9 @@
+# Go is written in Go, the official program builds the first one
+mkdir ../first
+tar -xf "$SOURCES/go$version.linux-amd64.tar.gz" -C ../first --strip-components=1 --no-same-owner
+export GOROOT_BOOTSTRAP="$PWD/../first" GOCACHE="$PWD/../cache" HOME="$PWD/.."
+( cd src && bash make.bash )
+rm -rf pkg/obj pkg/bootstrap ../first ../cache
+mkdir -p "$1/usr/lib/go" "$1/usr/bin"
+cp -R VERSION go.env api bin lib misc pkg src test "$1/usr/lib/go/"
+ln -s ../lib/go/bin/go ../lib/go/bin/gofmt "$1/usr/bin/"

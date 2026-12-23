@@ -1,0 +1,4 @@
+[ -x configure ] || autoreconf -fi
+./configure $options
+make
+install -D -m 755 catatonit "$1/usr/lib/podman/catatonit"

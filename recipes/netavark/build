@@ -1,0 +1,9 @@
+tar -xf "$SOURCES/netavark-v$version-vendor.tar.gz" --no-same-owner
+mkdir -p .cargo ../protoc
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "vendor"\n' > .cargo/config.toml
+# Only used while building
+python3 -m zipfile -e "$SOURCES/protoc-33.2-linux-x86_64.zip" ../protoc
+chmod 755 ../protoc/bin/protoc
+export CARGO_HOME="$PWD/../cargo" PROTOC="$PWD/../protoc/bin/protoc"
+cargo build --release --frozen
+install -D -m 755 target/release/netavark "$1/usr/lib/podman/netavark"

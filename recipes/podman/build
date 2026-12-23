@@ -1,0 +1,13 @@
+export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOFLAGS="-mod=vendor -trimpath" HOME="$PWD/.."
+set -- "$1" PREFIX=/usr ETCDIR=/etc LIBEXECDIR=/usr/lib LIBEXECPODMAN=/usr/lib/podman \
+	BUILDTAGS="seccomp systemd libsqlite3 exclude_graphdriver_btrfs containers_image_openpgp"
+stage=$1
+shift
+make "$@" podman rootlessport quadlet
+make "$@" DESTDIR="$stage" install.bin install.systemd install.completions
+mkdir -p "$stage/etc/containers/registries.conf.d"
+echo '{ "default": [ { "type": "insecureAcceptAnything" } ] }' > "$stage/etc/containers/policy.json"
+cat > "$stage/etc/containers/registries.conf" <<'EOF'
+# Where short names such as "nginx" are looked for
+unqualified-search-registries = ["docker.io"]
+EOF
