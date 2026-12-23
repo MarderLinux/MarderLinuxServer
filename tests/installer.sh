@@ -12,7 +12,7 @@ top=$(cd "$(dirname "$0")/.." && pwd)
 [ -f "$1/index" ] || stop "no index in $1"
 [ -f "$2" ] || stop "cannot read $2"
 repo=$(cd "$1" && pwd)
-for tool in bash blkid chroot cryptsetup curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl \
+for tool in bash blkid chroot cryptsetup curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl perl \
 	sfdisk sha256sum truncate wipefs zstd; do
 	command -v "$tool" >/dev/null || stop "$tool is missing"
 done
@@ -162,7 +162,8 @@ check_system() {
 	: > "$dir/out"
 	ok "host name" [ "$(cat "$mnt/etc/hostname")" = "$1" ]
 	ok "locale" [ "$(cat "$mnt/etc/locale.conf")" = "LANG=$3" ]
-	ok "keyboard" [ "$(cat "$mnt/etc/vconsole.conf")" = "KEYMAP=$4" ]
+	ok "keyboard" [ "$(head -n 1 "$mnt/etc/vconsole.conf")" = "KEYMAP=$4" ]
+	ok "keyboard of the login window" grep -qx "XKBLAYOUT=${4%%-*}" "$mnt/etc/vconsole.conf"
 	ok "time zone" [ "$(readlink "$mnt/etc/localtime")" = "../usr/share/zoneinfo/$5" ]
 	ok "time zone exists" [ -f "$mnt/usr/share/zoneinfo/$5" ]
 	ok "channel" [ "$(sed -n 's/^channel=//p' "$mnt/etc/emperor/emperor.conf")" = "$channel" ]
@@ -171,6 +172,9 @@ check_system() {
 	ok "user is in wheel" in_wheel "$2"
 	ok "user has a password" has_password "$2"
 	ok "user has a home directory" [ -d "$mnt/home/$2" ]
+	ok "it belongs to the user" [ "$(stat -c %u:%g "$mnt/home/$2")" = "$(awk -F : -v n="$2" '$1 == n { print $3 ":" $4 }' "$mnt/etc/passwd")" ]
+	hash=$(hash_of "$2")
+	ok "it is the right password" [ "$(perl -e 'print crypt($ARGV[0], $ARGV[1])' "$password" "${hash:-none}")" = "$hash" ]
 	ok "root is locked" root_locked
 	no "the password is not stored" grep -rqF -- "$password" "$mnt/etc" "$mnt/var/log"
 	link=$mnt/etc/systemd/system/multi-user.target.wants/sshd.service
@@ -230,7 +234,21 @@ ok "a second time too" microcode
 cat "$code/boot/loader/entries/moth.conf" > "$dir/out"
 ok "it is loaded once and first" [ "$(grep '^initrd' "$dir/out" | tr '\n' ' ')" = "initrd /moth/microcode.img initrd /moth/initramfs.img " ]
 mkdir "$code/files"
-(cd "$code/files" && cpio -id < "$code/boot/moth/microcode.img") > "$dir/out" 2>&1
+python3 - "$code/boot/moth/microcode.img" "$code/files" > "$dir/out" 2>&1 <<'EOF'
+import os, sys
+data, place = open(sys.argv[1], "rb").read(), 0
+while True:
+    size, length = int(data[place + 54:place + 62], 16), int(data[place + 94:place + 102], 16)
+    name = data[place + 110:place + 109 + length].decode()
+    if name == "TRAILER!!!":
+        break
+    start = (place + 110 + length + 3) // 4 * 4
+    place = (start + size + 3) // 4 * 4
+    if size:
+        file = os.path.join(sys.argv[2], name)
+        os.makedirs(os.path.dirname(file), exist_ok=True)
+        open(file, "wb").write(data[start:start + size])
+EOF
 ok "updates for Intel are in it" [ "$(cat "$code/files/kernel/x86/microcode/GenuineIntel.bin")" = onethree ]
 ok "updates for AMD are in it" [ "$(cat "$code/files/kernel/x86/microcode/AuthenticAMD.bin")" = amd ]
 
@@ -251,18 +269,33 @@ refused "a host name with a hyphen at the end" "answer for hostname" hostname=mo
 refused "the user name root" "answer for user" user=root
 refused "a user name that a package needs" "This name is reserved" user=postgres
 refused "an unknown time zone" "answer for timezone" timezone=Nowhere/None
-if ! grep -q '^moth-desktop[[:space:]]' "$repo/index"; then
+if grep -Eq '^moth-(desktop|plasma)[[:space:]]' "$repo/index"; then
+	refused "the desktop on a small disk" "smaller than 16 GB" system=desktop
+else
 	refused "a desktop without its packages" "no packages for the desktop" system=desktop
 fi
+refused "a package that is not there" "not-there is not on this medium" "packages=server not-there"
+good=$repo
+repo=$dir/damaged
+first=$(cd "$good" && ls ./*.moth.tar.zst | head -n 1)
+mkdir "$repo" && ln -s "$good"/* "$repo/" && rm "$repo/$first" && echo damaged > "$repo/$first" || exit 1
+refused "a damaged package" "damaged packages on this medium"
+repo=$good
 # Names that packages create must not be free for users
-for name in $(sed -n 's/^[ug]!* *\([^ ]*\) .*/\1/p' /usr/lib/sysusers.d/*.conf | sort -u); do
+sed -n '/^is_user()/,/^}/p' "$top/installer/moth-install" > "$dir/check"
+name_ok() { bash -c 'bad() { return 1; }; . "$1"; is_user "$2"' - "$dir/check" "$1" > "$dir/out" 2>&1; }
+ok "an ordinary name is free" name_ok tester
+names=$({ sed -n 's/^[ug]!* *\([^ ]*\) .*/\1/p' /usr/lib/sysusers.d/*.conf
+	sed -n "s/^\(echo\|printf\) 'u!* \([^ ]*\) .*/\2/p" "$top"/recipes/*/build; } | sort -u)
+ok "there are names to check" [ -n "$names" ]
+for name in $names; do
 	case $name in systemd*) continue ;; esac
-	no "the name $name is reserved" sh -c "sed -n '/^is_user()/,/^}/p' '$top/installer/moth-install' > '$dir/check' &&
-		bash -c 'bad() { return 1; }; . \"\$1\"; is_user \"\$2\"' - '$dir/check' '$name'"
+	no "the name $name is reserved" name_ok "$name"
 done
 if [ ! -d /sys/firmware/efi ] && losetup --sector-size 4096 "$disk" 2>/dev/null; then
 	refused "a disk that the BIOS cannot start" "the BIOS cannot start $disk"
 	losetup --sector-size 512 "$disk"
+else echo "SKIPPED a disk that the BIOS cannot start"
 fi
 
 try hostname=moth-one user=first locale=de_DE.UTF-8 keymap=de-latin1 timezone=Europe/Berlin ssh=yes

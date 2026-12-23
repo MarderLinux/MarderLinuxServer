@@ -1,8 +1,8 @@
 # Using Moth OS
 
-This is the small first desktop of Moth OS. It has windows, a program search, WiFi, sound and Bluetooth. KDE Plasma as the full desktop is in progress.
+Moth OS has two desktops. **KDE Plasma** (package `moth-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished.
 
-Log in on the screen and type:
+The rest of this page is about the **small desktop** (package `moth-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. Log in on the screen and type:
 
 ```sh
 moth-desktop

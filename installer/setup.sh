@@ -41,6 +41,11 @@ configure_system() {
 	echo "$1" > "$root/etc/hostname"
 	echo "LANG=$2" > "$root/etc/locale.conf"
 	echo "KEYMAP=$3" > "$root/etc/vconsole.conf"
+	# The login window and the desktop need the names of X11 for the same keyboard
+	[ ! -f "$root/usr/share/systemd/kbd-model-map" ] || awk -v k="$3" '$1 == k {
+		split("LAYOUT MODEL VARIANT OPTIONS", name, " ")
+		for (i = 1; i <= 4; i++) if ($(i + 1) != "" && $(i + 1) != "-") print "XKB" name[i] "=" $(i + 1)
+		exit }' "$root/usr/share/systemd/kbd-model-map" >> "$root/etc/vconsole.conf"
 	[ -f "$root/usr/share/zoneinfo/$4" ] || die "unknown time zone $4"
 	ln -sf "../usr/share/zoneinfo/$4" "$root/etc/localtime"
 	ln -sf ../run/systemd/resolve/stub-resolv.conf "$root/etc/resolv.conf"
@@ -56,6 +61,8 @@ configure_system() {
 add_user() {
 	inside getent group wheel >/dev/null || inside groupadd -r wheel
 	inside useradd -m -G wheel -s /usr/bin/bash "$1"
+	# Sound gets more priority
+	! inside getent group pipewire >/dev/null || inside usermod -aG pipewire "$1"
 	{ printf '%s:' "$1"; cat; } | inside chpasswd
 }
 
@@ -81,7 +88,7 @@ install_loader() {
 		echo "title ${title:-MothLinuxServer}"
 		echo "linux /moth/linux.efi"
 		[ -z "${3:-}" ] || echo "initrd /moth/initramfs.img"
-		echo "options root=$2 ${3:+moth.crypt=$3 }rootwait rw console=ttyS0,115200 console=tty0"
+		echo "options root=$2 ${3:+moth.crypt=$3 }rootwait ro console=ttyS0,115200 console=tty0"
 	} > "$1/loader/entries/moth.conf"
 	# GRUB reads the same entries
 	mkdir -p "$1/grub"

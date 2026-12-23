@@ -26,10 +26,11 @@ df -h                       # free space
 | `this needs root rights` | Start it with `sudo moth-install`. |
 | `no packages in /usr/share/moth/repository` | The image was made without `INSTALLER=1`. Use another image or name the directory with `--repository`. |
 | `no public key for the packages` | Name the key with `--key FILE`. |
-| `/dev/... is in use` | Something on this disk is mounted. This is also the answer when you choose the stick itself. |
-| `/dev/... is smaller than 4 GB` | Choose a larger disk. |
+| `/dev/... is in use` | Something on this disk is mounted, or a volume of an old system (LVM) is open: close it with `sudo vgchange -an` and start again. This is also the answer when you choose the stick itself. |
+| `/dev/... is smaller than 4 GB` | Choose a larger disk. The desktop needs 16 GB. |
 | `/dev/... is not a disk` | Type the name of the whole disk, `/dev/sda` and not `/dev/sda1`. |
 | `the packages in ... cannot be used` | The image is damaged or the key does not belong to the packages. The disk was not changed. Write the image again. |
+| `damaged packages on this medium` | The stick or the image on it is damaged. The disk was not changed. Compare the checksum of the image, write it again or use another stick. |
 | `there are several keys` | Name the right one with `--key FILE`. |
 | `answer for ... is not usable` | Correct this line in the answers file. |
 | `Nothing was changed.` | The name at the last question was not the chosen disk. Start again. |
@@ -246,7 +247,7 @@ sudo emperor clean
 sudo journalctl --vacuum-size=200M
 ```
 
-`emperor clean` deletes downloaded packages. The file `/var/log/nginx/access.log` grows without a limit, see [Logs](server.md#logs).
+`emperor clean` deletes downloaded packages.
 
 ### The time is wrong
 
@@ -257,13 +258,19 @@ sudo timedatectl set-timezone Europe/Berlin
 
 The clock is set through the internet, so it needs a network connection.
 
+If Windows on the same computer shows a wrong time afterwards, use `sudo timedatectl set-local-rtc 1`.
+
 ### The keyboard has the wrong layout
 
 ```sh
 sudo loadkeys de-latin1
 ```
 
-This works until the next start. To keep it, write the name into `/etc/vconsole.conf`, for example `KEYMAP=de-latin1`.
+This works until the next start. To keep it, also for the login window and the desktop:
+
+```sh
+sudo localectl set-keymap de-latin1
+```
 
 ### Messages about the locale
 

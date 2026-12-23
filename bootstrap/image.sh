@@ -39,6 +39,9 @@ printf 'root:%s\n' "$password" | inside chpasswd
 if [ "${INSTALLER:-0}" = 1 ]; then
 	mkdir -p "$root/usr/share/moth"
 	cp -R "$repo" "$root/usr/share/moth/repository"
+	# Volumes of an old system on the disk must not be opened, or the disk is in use
+	mkdir -p "$root/etc/lvm"
+	printf 'activation {\n\tauto_activation_volume_list = []\n}\n' > "$root/etc/lvm/lvmlocal.conf"
 fi
 unmount_system
 

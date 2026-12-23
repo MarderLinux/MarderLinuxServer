@@ -255,6 +255,7 @@ ok "the old initramfs is kept" [ "$(cat "$root/boot/moth/previous.img")" = first
 ok "the old kernel uses it" grep -q '^initrd /moth/previous.img' "$root/boot/loader/entries/moth-previous.conf"
 
 if sh "$top/emperor/emperor" -y --root "" remove app > "$dir/out" 2>&1; then r=1; else r=0; fi
+says "root needs a directory" || r=1
 result $r "an empty name for --root is refused"
 no "essential package stays" e remove base
 no "needed package stays" e remove lib
@@ -363,6 +364,7 @@ echo out > "$1/usr/share/app/file"
 EOF
 build outside; index; e update
 no "link out of the root is refused" e install outside
+ok "because of the link" says "leads out of"
 ok "nothing is written outside" [ ! -e "$dir/outside/file" ]
 rm -f "$root/usr/share/app"
 e install app
@@ -371,6 +373,7 @@ e remove app; e clean
 file=$(ls "$repo"/app-1.1-*.zst)
 cp "$file" "$dir/good"; echo x >> "$file"
 no "package with a wrong checksum is refused" e install app
+ok "because of the checksum" says "wrong checksum: app"
 ok "nothing is installed from it" [ ! -e "$root/usr/bin/app" ]
 cp "$dir/good" "$file"
 mkdir "$dir/local"; cp "$file" "$dir/local/"
@@ -678,6 +681,29 @@ index stable; e update
 ok "go back to the fallback kernel" e upgrade
 ok "its modules are there" [ -f "$root/usr/lib/modules/1.1/kernel/net.ko" ]
 
+# The machine stops before, while and after the files are replaced
+mkdir "$dir/stop"
+cat > "$dir/stop/sync" <<'EOF'
+#!/bin/sh
+n=$(($(cat "$COUNT") - 1)); echo "$n" > "$COUNT"
+[ "$n" != 0 ] || kill -9 $PPID
+EOF
+chmod 755 "$dir/stop/sync"
+for n in 0 1 2; do
+	recipe crash $((n + 1)).0 "" <<'EOF'
+mkdir -p "$1/usr/share/crash"
+echo "$version" > "$1/usr/share/crash/$version"
+EOF
+	publish crash
+	[ $n != 0 ] || { e install crash; continue; }
+	echo $n > "$dir/count"
+	(export PATH="$dir/stop:$PATH" COUNT="$dir/count"; e upgrade)
+	ok "emperor is killed at point $n" [ $? = 137 ]
+	ok "the upgrade can be repeated" e upgrade
+	ok "only the new files are there" [ "$(ls "$root/usr/share/crash")" = $((n + 1)).0 ]
+	ok "the package is complete" e check crash
+done
+
 # The shell reads the script while the package replaces it
 recipe self 1.0 "" <<'EOF'
 install -D -m 755 "$recipe/script" "$1/usr/bin/self"
@@ -699,6 +725,7 @@ ok "update from the first channel again" e update
 e channel stable
 cp "$dir/index.old" "$repo/index"; cp "$dir/index.old.sig" "$repo/index.sig"
 no "older index is refused after two changes of the channel" e update
+ok "because of its age" says "older index"
 index stable
 : > "$root/var/lib/emperor/index"
 ok "an empty index after a power loss is replaced" e update

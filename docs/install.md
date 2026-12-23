@@ -13,7 +13,7 @@ This page takes you from an image file to a running server. The installer works 
 | Processor | 64-bit Intel or AMD (x86_64) |
 | Start mode | UEFI or the old BIOS mode. An installed disk starts in both. |
 | Secure Boot | Off. The boot files are not signed. |
-| Disk | At least 4 GB, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines and many RAID controllers of servers, for example HPE Smart Array. Create the RAID volume in the menu of the controller first. |
+| Disk | At least 4 GB for a server and 16 GB with the desktop, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines and many RAID controllers of servers, for example HPE Smart Array. Create the RAID volume in the menu of the controller first. |
 | Network | A cable during the installation. The desktop supports [WiFi](desktop.md#wifi) afterwards. |
 | USB stick | 8 GB. Everything on it is erased. |
 
@@ -124,7 +124,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 ### Moth OS
 
-The desktop is new and still small: windows, a menu with a right click on the background, and a terminal. Log in and type `moth-desktop` to start it.
+The desktop is new. With KDE Plasma (`moth-plasma`), the computer starts with a login window. With the small desktop (`moth-desktop`), log in on the screen and type `moth-desktop` to start it.
 
 Many WiFi, graphics and sound chips need firmware that is not free software. The installer looks at your hardware and adds only the packages that it needs: for network cards in both systems, for graphics, WiFi and sound with the desktop. It also adds the updates that Intel and AMD publish for your processor (`microcode-intel` or `microcode-amd`). It names each of them, and it also says when one is not on the stick.
 
@@ -199,8 +199,8 @@ sudo moth-install --answers answers.txt
 - `encrypt=yes` needs `passphrase` too.
 - `disk`, `user`, `password` and `confirm` are required. The others have the defaults from the table above.
 - `confirm` must name the same disk as `disk`.
-- `packages` exists only here. It is a list with spaces between the names, and the default is `server`, or `server moth-desktop` with `system=desktop`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
-- **The installer erases the disk without asking again.** Wrong answers stop it before that, but a package that is not on the stick is only noticed after the disk was erased.
+- `packages` exists only here. It is a list with spaces between the names, and the default is `server`, or `server` with the package of the desktop (`moth-plasma` or `moth-desktop`) with `system=desktop`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
+- **The installer erases the disk without asking again.** Wrong answers, damaged packages and names of packages that are not on the stick stop it before that.
 - The file contains your password as plain text. Delete it afterwards.
 
 ## Other options

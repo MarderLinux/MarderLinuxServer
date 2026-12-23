@@ -79,7 +79,7 @@ is_user() {
 	[[ $1 =~ ^[a-z_][a-z0-9_-]{0,30}$ ]] || bad "Use small letters, digits, hyphens and underscores." || return 1
 	case $1 in root|bin|daemon|nobody|sshd|systemd*|messagebus|wheel|tty|disk|kmem|audio|video|input|kvm|render|\
 	users|adm|lp|tape|cdrom|dialout|utmp|sgx|clock|nogroup|nginx|php|postgres|valkey|dnsmasq|empower|polkitd|\
-	sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers) bad "This name is reserved." ;; esac
+	http|cups|haproxy|memcached|mosquitto|openvpn|pipewire|sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers) bad "This name is reserved." ;; esac
 }
 is_zone() { [[ $1 != *..* && -f /usr/share/zoneinfo/$1 ]] || bad "Example: Europe/Berlin"; }
 is_keymap() { [[ $1 =~ ^[a-zA-Z0-9_.-]+$ ]] || bad "Examples: us, de-latin1, fr"; }
@@ -97,7 +97,10 @@ is_disk() {
 	local used
 	used=$(lsblk -nro MOUNTPOINTS "$1") && [ -z "$(printf %s "$used" | tr -d '[:space:]')" ] &&
 		wipefs -qan "$1" >/dev/null 2>&1 || bad "$1 is in use." || return 1
-	[ "$(lsblk -bdnro SIZE "$1")" -ge 4000000000 ] || bad "$1 is smaller than 4 GB." || return 1
+	local size=4
+	# The packages need room twice while they are unpacked
+	[ "${kind:-server}" = server ] || size=16
+	[ "$(lsblk -bdnro SIZE "$1")" -ge "${size}000000000" ] || bad "$1 is smaller than $size GB." || return 1
 	# The BIOS cannot start disks with sectors of 4096 bytes
 	[ -d /sys/firmware/efi ] || [ "$(blockdev --getss "$1")" = 512 ] ||
 		bad "This computer has started with the BIOS, and the BIOS cannot start $1. Turn on UEFI or use another disk."
@@ -139,7 +142,9 @@ trap - EXIT
 available() { awk -F '\t' -v p="$1" 'NR > 1 && $1 == p { found = 1 } END { exit !found }' "$repository/index"; }
 system_name=MothLinuxServer
 kind=server
-if available moth-desktop; then
+desktop=moth-desktop
+! available moth-plasma || desktop=moth-plasma
+if available "$desktop"; then
 	ask system "System: server (MothLinuxServer) or desktop (Moth OS)" server is_system
 	kind=$system
 elif [ -n "$answers" ] && [ "$(given system)" = desktop ]; then
@@ -178,7 +183,7 @@ packages=
 firmware=$(firmware_packages /sys/bus/pci/drivers; processor_packages /proc/cpuinfo)
 if [ "$kind" = desktop ]; then
 	system_name="Moth OS"
-	packages=${packages:-server moth-desktop}
+	packages=${packages:-server $desktop}
 	firmware=$(printf '%s\n' "$firmware" $(hardware_packages /sys/bus/pci/devices) | sort -u)
 fi
 packages=${packages:-server}
@@ -191,6 +196,13 @@ for package in $firmware; do
 	fi
 done
 [ "$encrypt" = no ] || packages="$packages initramfs"
+# A damaged medium has to show up before the disk is erased
+for package in $packages; do
+	available "$package" || die "the package $package is not on this medium, nothing was changed"
+done
+echo "Checking the packages on this medium, this can take some minutes"
+damaged=$(cd "$repository" && awk -F '\t' 'NR > 1 { print $4 "  " $1 "-" $2 "-" $3 ".moth.tar.zst" }' index |
+	sha256sum -c --quiet - 2>/dev/null) || die "damaged packages on this medium, nothing was changed: $(echo $damaged)"
 
 echo
 echo "Everything on $disk will be deleted:"
