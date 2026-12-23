@@ -1,5 +1,5 @@
 ./configure --prefix=/usr --sbindir=/usr/bin --libexecdir=/usr/lib/httpd/modules --sysconfdir=/etc/httpd --datadir=/usr/share/httpd \
-	--localstatedir=/var --with-apr=/usr --with-apr-util=/usr --with-pcre=/usr/bin/pcre2-config --enable-so --enable-ssl \
+	--localstatedir=/var --with-apr=/usr --with-apr-util=/usr --with-pcre=/usr --enable-so --enable-ssl \
 	--enable-mods-shared=most --enable-mpms-shared=all --with-mpm=event --disable-http2 --disable-md --disable-ldap --disable-lua
 make
 make DESTDIR="$1" install
