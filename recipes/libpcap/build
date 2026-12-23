@@ -1,0 +1,4 @@
+./configure $options --disable-usb --disable-dbus --disable-bluetooth --disable-rdma --without-libnl
+make
+make DESTDIR="$1" install
+rm -f "$1/usr/lib/libpcap.a"

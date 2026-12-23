@@ -1,0 +1,3 @@
+./configure $options --with-ssl=openssl --disable-nls --without-libpsl --disable-iri
+make
+make DESTDIR="$1" install

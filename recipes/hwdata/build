@@ -1,0 +1,2 @@
+./configure --prefix=/usr --datadir=/usr/share --disable-blacklist
+make DESTDIR="$1" install

@@ -1,0 +1,2 @@
+rm -f man/man3/crypt*
+make -R GIT=false prefix=/usr DESTDIR="$1" install

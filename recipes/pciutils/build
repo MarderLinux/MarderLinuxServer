@@ -1,0 +1,7 @@
+set -- "$1" PREFIX=/usr SBINDIR=/usr/bin LIBDIR=/usr/lib SHARED=yes ZLIB=no HWDB=no LIBKMOD=yes \
+	IDSDIR=/usr/share/hwdata MANDIR=/usr/share/man STRIP=
+stage=$1
+shift
+make "$@" OPT="$CFLAGS"
+make "$@" DESTDIR="$stage" install install-lib
+rm -rf "$stage/usr/share/hwdata" "$stage/usr/bin/update-pciids" "$stage/usr/share/man/man8/update-pciids.8"

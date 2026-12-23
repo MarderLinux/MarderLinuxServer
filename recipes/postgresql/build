@@ -1,0 +1,36 @@
+# Programs find the socket here, /tmp belongs to the service alone
+sed -i 's|^#define DEFAULT_PGSOCKET_DIR .*|#define DEFAULT_PGSOCKET_DIR "/run/postgresql"|' src/include/pg_config_manual.h
+./configure $options --without-icu --with-openssl --with-pam --with-systemd --with-uuid=e2fs --with-zstd \
+	--with-system-tzdata=/usr/share/zoneinfo --datadir=/usr/share/postgresql
+make world-bin
+make DESTDIR="$1" install-world-bin
+find "$1/usr/lib" -name '*.a' -delete
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+echo 'u postgres - "Database server" /var/lib/postgresql /usr/bin/bash' > "$1/usr/lib/sysusers.d/postgresql.conf"
+printf 'd /var/lib/postgresql 0700 postgres postgres\n' > "$1/usr/lib/tmpfiles.d/postgresql.conf"
+cat > "$1/usr/lib/systemd/system/postgresql.service" <<'EOF'
+[Unit]
+Description=Database server
+After=network.target
+
+[Service]
+Type=notify
+User=postgres
+Group=postgres
+Environment=PGDATA=/var/lib/postgresql/18
+ExecStartPre=/usr/bin/bash -c '[ -s "$PGDATA/PG_VERSION" ] || initdb --auth-local=peer --auth-host=scram-sha-256 --encoding=UTF8 --locale=C.UTF-8'
+ExecStart=/usr/bin/postgres
+ExecReload=/usr/bin/kill -HUP $MAINPID
+KillMode=mixed
+KillSignal=SIGINT
+RuntimeDirectory=postgresql
+TimeoutSec=infinity
+OOMScoreAdjust=-900
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF

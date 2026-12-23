@@ -1,0 +1,4 @@
+./configure $options --with-crypto_backend=openssl --with-tmpfilesdir=/usr/lib/tmpfiles.d \
+	--disable-asciidoc --disable-ssh-token --disable-selinux --disable-nls
+make
+make DESTDIR="$1" install

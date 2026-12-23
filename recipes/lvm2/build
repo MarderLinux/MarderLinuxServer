@@ -1,0 +1,10 @@
+./configure $options --with-usrlibdir=/usr/lib --with-usrsbindir=/usr/bin --with-udevdir=/usr/lib/udev/rules.d \
+	--with-systemdsystemunitdir=/usr/lib/systemd/system --with-tmpfilesdir=/usr/lib/tmpfiles.d \
+	--with-default-dm-run-dir=/run --with-default-run-dir=/run/lvm --with-default-pid-dir=/run \
+	--with-default-locking-dir=/run/lock/lvm --with-thin-check= --with-thin-dump= --with-thin-repair= \
+	--with-cache-check= --with-cache-dump= --with-cache-repair= --enable-pkgconfig --enable-cmdlib \
+	--enable-dmeventd --enable-udev_sync --enable-udev_rules --disable-selinux
+make
+make DESTDIR="$1" install install_systemd_units install_tmpfiles_configuration
+mkdir -p "$1/usr/lib/systemd/system-preset"
+printf 'enable dm-event.socket\nenable lvm2-monitor.service\n' > "$1/usr/lib/systemd/system-preset/80-lvm2.preset"

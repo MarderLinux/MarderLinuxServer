@@ -1,0 +1,7 @@
+./configure --prefix=/usr --with-features=huge --enable-gui=no --without-x --with-tlib=ncursesw --enable-multibyte \
+	--disable-nls --disable-gpm --disable-canberra --disable-libsodium --disable-selinux --with-compiledby=MothLinuxServer
+make
+make DESTDIR="$1" STRIP=true install
+ln -s vim "$1/usr/bin/vi"
+mkdir -p "$1/etc"
+printf 'set nocompatible\nset backspace=indent,eol,start\nsyntax on\n' > "$1/usr/share/vim/vimrc"

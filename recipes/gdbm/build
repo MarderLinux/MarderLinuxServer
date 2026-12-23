@@ -1,0 +1,3 @@
+./configure $options --enable-libgdbm-compat --disable-nls
+make
+make DESTDIR="$1" install

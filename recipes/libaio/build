@@ -1,0 +1,3 @@
+make prefix=/usr libdir=/usr/lib
+make prefix="$1/usr" libdir="$1/usr/lib" install
+rm -f "$1/usr/lib/libaio.a"

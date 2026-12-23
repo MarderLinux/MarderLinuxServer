@@ -1,0 +1,9 @@
+glibc
+openssl
+pam
+readline
+systemd-libs
+tzdata
+util-linux
+zlib
+zstd

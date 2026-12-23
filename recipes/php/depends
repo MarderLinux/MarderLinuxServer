@@ -1,0 +1,13 @@
+curl
+gcc-libs
+gdbm
+glibc
+libxcrypt
+libxml2
+oniguruma
+openssl
+postgresql
+readline
+sqlite
+systemd-libs
+zlib

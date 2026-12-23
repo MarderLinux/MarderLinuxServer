@@ -1,0 +1,5 @@
+glibc
+libaio
+readline
+systemd-libs
+util-linux

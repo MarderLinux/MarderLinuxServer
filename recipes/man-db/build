@@ -1,0 +1,5 @@
+./configure $options --disable-setuid --enable-cache-owner=root --disable-nls --with-systemdtmpfilesdir=/usr/lib/tmpfiles.d \
+	--with-systemdsystemunitdir=/usr/lib/systemd/system --without-libseccomp
+make
+make DESTDIR="$1" install
+rm -rf "$1/var"

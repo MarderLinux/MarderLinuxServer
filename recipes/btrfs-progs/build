@@ -1,0 +1,4 @@
+./configure $options --bindir=/usr/bin --disable-documentation --disable-python --disable-lzo --disable-convert
+make
+make DESTDIR="$1" install
+find "$1/usr/lib" -name '*.a' -delete

@@ -1,0 +1,6 @@
+export DEBUG=-DNDEBUG INSTALL_USER=root INSTALL_GROUP=root
+./configure --prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --libexecdir=/usr/lib --enable-static=no \
+	--enable-gettext=no --with-systemd-unit-dir=no --with-crond-dir=no --enable-scrub=no
+make
+make DIST_ROOT="$1" install
+[ ! -d "$1/sbin" ] || { mkdir -p "$1/usr/bin"; cp -a "$1/sbin/." "$1/usr/bin/"; rm -r "$1/sbin"; }

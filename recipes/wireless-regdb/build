@@ -1,0 +1,2 @@
+install -D -m 644 -t "$1/usr/lib/firmware" regulatory.db regulatory.db.p7s
+install -D -m 644 -t "$1/usr/share/licenses/wireless-regdb" LICENSE

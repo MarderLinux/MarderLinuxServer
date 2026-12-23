@@ -1,0 +1,3 @@
+./configure $options CFLAGS="$CFLAGS -std=gnu17"
+make
+make DESTDIR="$1" install

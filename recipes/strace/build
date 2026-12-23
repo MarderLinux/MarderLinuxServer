@@ -1,0 +1,3 @@
+./configure $options --enable-mpers=no
+make
+make DESTDIR="$1" install

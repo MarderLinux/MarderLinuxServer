@@ -1,0 +1,29 @@
+make BUILD_TLS=yes USE_SYSTEMD=yes PREFIX=/usr
+make BUILD_TLS=yes USE_SYSTEMD=yes PREFIX="$1/usr" install
+install -D -m 640 valkey.conf "$1/etc/valkey/valkey.conf"
+sed -i -e 's|^dir .*|dir /var/lib/valkey|' -e 's|^pidfile .*|pidfile /run/valkey/valkey.pid|' \
+	-e 's|^# supervised auto|supervised systemd|' "$1/etc/valkey/valkey.conf"
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+echo 'u valkey - "Data store" /var/lib/valkey' > "$1/usr/lib/sysusers.d/valkey.conf"
+printf 'd /var/lib/valkey 0750 valkey valkey\nz /etc/valkey/valkey.conf 0640 root valkey\n' > "$1/usr/lib/tmpfiles.d/valkey.conf"
+cat > "$1/usr/lib/systemd/system/valkey.service" <<'EOF'
+[Unit]
+Description=Data store in memory
+After=network.target
+
+[Service]
+Type=notify
+User=valkey
+Group=valkey
+ExecStart=/usr/bin/valkey-server /etc/valkey/valkey.conf
+RuntimeDirectory=valkey
+Restart=on-failure
+LimitNOFILE=10032
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF

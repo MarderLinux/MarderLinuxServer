@@ -1,0 +1,5 @@
+./configure $options --with-systemdsystemunitdir=/usr/lib/systemd/system --with-initscriptdir=no \
+	--with-libsystemd --with-smartdscriptdir=/usr/share/smartmontools --with-smartdplugindir=/etc/smartd_warning.d \
+	--with-drivedbdir=/usr/share/smartmontools --without-gnupg --without-update-smart-drivedb
+make
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+./configure $options --disable-docs --with-oniguruma=builtin --enable-all-static=no
+make
+make DESTDIR="$1" install

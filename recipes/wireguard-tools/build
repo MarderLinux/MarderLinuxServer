@@ -1,0 +1,2 @@
+make -C src
+make -C src DESTDIR="$1" PREFIX=/usr WITH_BASHCOMPLETION=no WITH_WGQUICK=yes WITH_SYSTEMDUNITS=yes install
