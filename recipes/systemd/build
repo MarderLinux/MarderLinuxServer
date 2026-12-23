@@ -17,3 +17,12 @@ Type=ether
 [Network]
 DHCP=yes
 EOF
+# Only what a normal system needs starts by itself
+cat > "$1/usr/lib/systemd/system-preset/85-moth.preset" <<'EOF'
+disable systemd-report*
+disable systemd-*-metrics.socket
+disable systemd-imds*
+disable systemd-sysupdate*
+disable systemd-ptybrokerd.socket
+EOF
+echo 'disable *' > "$1/usr/lib/systemd/system-preset/99-default.preset"

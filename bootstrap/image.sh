@@ -52,7 +52,7 @@ install_loader "$work/efi" "$root_id"
 truncate -s ${efi_size}M "$work/efi.img"
 mkfs.fat -F 32 -n MOTH-EFI "$work/efi.img" >/dev/null
 mkdir "$work/mnt"
-mount -o loop "$work/efi.img" "$work/mnt"
+mount -t vfat -o loop "$work/efi.img" "$work/mnt"
 cp -R "$work/efi/." "$work/mnt/"
 umount "$work/mnt"
 
