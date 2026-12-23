@@ -264,7 +264,6 @@ apr-util
 apache
 ripgrep
 fd
-mariadb
 python-systemd
 fail2ban
 squashfs-tools
@@ -537,4 +536,5 @@ libppd
 cups-filters
 print-manager
 moth-plasma
+mariadb
 nodejs

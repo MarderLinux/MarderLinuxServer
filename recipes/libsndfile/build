@@ -1,3 +1,5 @@
+# It has a type of its own called bool
+export CFLAGS="$CFLAGS -std=gnu17"
 ./configure $options --disable-external-libs --disable-mpeg --disable-sqlite --disable-alsa --disable-full-suite
 make
 make DESTDIR="$1" install
