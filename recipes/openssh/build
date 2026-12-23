@@ -15,6 +15,7 @@ UsePAM yes
 Subsystem sftp internal-sftp
 EOF
 for kind in auth account password session; do echo "$kind include system-auth"; done > "$1/etc/pam.d/sshd"
+echo "session optional pam_env.so envfile=/etc/locale.conf" >> "$1/etc/pam.d/sshd"
 cat > "$1/usr/lib/systemd/system/sshd.service" <<'EOF'
 [Unit]
 Description=Remote login
