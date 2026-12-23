@@ -1,6 +1,6 @@
 # Design
 
-This document records the decisions behind MothLinuxServer and Moth OS. It describes the goal. The [roadmap](../README.md#roadmap) shows how much of it exists.
+This document records the decisions behind MarderLinuxServer and MarderLinuxOS. It describes the goal. The [roadmap](../README.md#roadmap) shows how much of it exists.
 
 ## Goals
 

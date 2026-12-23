@@ -3,16 +3,16 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "MothLinuxServer"
+                "Name": "MarderLinuxServer"
             }
         ],
         "Category": "",
-        "Description": "The look of Moth OS",
-        "Id": "org.mothos.light",
+        "Description": "The look of MarderLinuxOS",
+        "Id": "org.marderlinux.dark",
         "License": "MIT",
-        "Name": "Moth Light",
+        "Name": "Moth Dark",
         "Version": "1.0",
-        "Website": "https://github.com/MothLinuxServer"
+        "Website": "https://github.com/MarderLinux"
     },
     "X-Plasma-APIVersion": "2"
 }

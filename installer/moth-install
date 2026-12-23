@@ -1,5 +1,5 @@
 #!/usr/bin/bash
-# moth-install: text installer for MothLinuxServer and Moth OS
+# moth-install: text installer for MarderLinuxServer and MarderLinuxOS
 set -euo pipefail
 umask 022
 export LC_ALL=C
@@ -8,7 +8,7 @@ usage() {
 	cat <<'EOF'
 usage: moth-install [--answers FILE] [--repository DIR] [--key FILE]
 
-Installs MothLinuxServer or Moth OS on a whole disk and asks for everything it needs.
+Installs MarderLinuxServer or MarderLinuxOS on a whole disk and asks for everything it needs.
 
 FILE contains lines like name=value and answers the questions beforehand:
   system, disk, encrypt, passphrase, hostname, user, password, locale, keymap,
@@ -145,12 +145,12 @@ rm -rf "$work"
 trap - EXIT
 
 available() { awk -F '\t' -v p="$1" 'NR > 1 && $1 == p { found = 1 } END { exit !found }' "$repository/index"; }
-system_name=MothLinuxServer
+system_name=MarderLinuxServer
 kind=server
 desktop=moth-desktop
 ! available moth-plasma || desktop=moth-plasma
 if available "$desktop"; then
-	ask system "System: server (MothLinuxServer) or desktop (Moth OS)" server is_system
+	ask system "System: server (MarderLinuxServer) or desktop (MarderLinuxOS)" server is_system
 	kind=$system
 elif [ -n "$answers" ] && [ "$(given system)" = desktop ]; then
 	die "this medium has no packages for the desktop"
@@ -187,7 +187,7 @@ packages=
 [ -z "$answers" ] || packages=$(given packages)
 firmware=$(firmware_packages /sys/bus/pci/drivers; processor_packages /proc/cpuinfo)
 if [ "$kind" = desktop ]; then
-	system_name="Moth OS"
+	system_name="MarderLinuxOS"
 	packages=${packages:-server $desktop}
 	firmware=$(printf '%s\n' "$firmware" $(hardware_packages /sys/bus/pci/devices) | sort -u)
 fi

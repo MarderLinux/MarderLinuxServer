@@ -51,7 +51,7 @@ Look at all disks with `lsblk`. If it is missing there too, check the cable. In 
 ### The system does not start after an update
 
 1. Turn the computer on and press an arrow key when the menu appears.
-2. Choose **MothLinuxServer (previous kernel)**. This entry exists only after the first kernel update.
+2. Choose **MarderLinuxServer (previous kernel)**. This entry exists only after the first kernel update.
 3. Log in as usual. The previous kernel still has its own drivers, so the network works too.
 4. Look for the reason. This shows the messages of the start before, if they were kept:
 
@@ -283,7 +283,7 @@ Install it with `sudo emperor install man-db man-pages`. Most programs also expl
 
 ## Reporting a problem
 
-Write to <https://github.com/MothLinuxServer/MothLinuxServer/issues>. Say what you did, what you expected and what happened instead. Add the exact message and the output of these commands:
+Write to <https://github.com/MarderLinux/MarderLinuxServer/issues>. Say what you did, what you expected and what happened instead. Add the exact message and the output of these commands:
 
 ```sh
 uname -r

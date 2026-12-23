@@ -3,7 +3,7 @@ meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sy
 	-Dwerror=false -Ddocs=disabled -Dterminfo=disabled -Dgrapheme-clustering=enabled -Dutmp-backend=none
 ninja -C build
 DESTDIR="$1" ninja -C build install
-# The settings of Moth OS come with the package moth-desktop
+# The settings of MarderLinuxOS come with the package moth-desktop
 mkdir -p "$1/usr/share/doc/foot"
 mv "$1/etc/xdg/foot/foot.ini" "$1/usr/share/doc/foot/"
 rmdir "$1/etc/xdg/foot" "$1/etc/xdg"

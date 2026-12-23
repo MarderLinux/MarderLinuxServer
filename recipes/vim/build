@@ -1,5 +1,5 @@
 ./configure --prefix=/usr --with-features=huge --enable-gui=no --without-x --with-tlib=ncursesw --enable-multibyte \
-	--disable-nls --disable-gpm --disable-canberra --disable-libsodium --disable-selinux --with-compiledby=MothLinuxServer
+	--disable-nls --disable-gpm --disable-canberra --disable-libsodium --disable-selinux --with-compiledby=MarderLinuxServer
 make
 make DESTDIR="$1" STRIP=true install
 ln -s vim "$1/usr/bin/vi"

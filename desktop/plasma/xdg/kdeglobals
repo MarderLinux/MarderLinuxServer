@@ -3,9 +3,9 @@ ColorScheme=MothDark
 AccentColor=239,176,74
 
 [KDE]
-LookAndFeelPackage=org.mothos.dark
-DefaultDarkLookAndFeel=org.mothos.dark
-DefaultLightLookAndFeel=org.mothos.light
+LookAndFeelPackage=org.marderlinux.dark
+DefaultDarkLookAndFeel=org.marderlinux.dark
+DefaultLightLookAndFeel=org.marderlinux.light
 SingleClick=false
 
 [Icons]

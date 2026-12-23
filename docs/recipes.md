@@ -57,7 +57,7 @@ echo "$text"
 ```sh
 install -D -m 755 "$recipe/greeting" "$1/usr/bin/greeting"
 mkdir -p "$1/etc"
-echo 'text="Hello from MothLinuxServer"' > "$1/etc/greeting.conf"
+echo 'text="Hello from MarderLinuxServer"' > "$1/etc/greeting.conf"
 ```
 
 Build and install it:

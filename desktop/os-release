@@ -1,6 +1,6 @@
-NAME="Moth OS"
-ID=mothos
-ID_LIKE=mothlinuxserver
-PRETTY_NAME="Moth OS"
-HOME_URL="https://github.com/MothLinuxServer"
-BUG_REPORT_URL="https://github.com/MothLinuxServer/MothLinuxServer/issues"
+NAME="MarderLinuxOS"
+ID=marderlinuxos
+ID_LIKE=marderlinuxserver
+PRETTY_NAME="MarderLinuxOS"
+HOME_URL="https://github.com/MarderLinux"
+BUG_REPORT_URL="https://github.com/MarderLinux/MarderLinuxServer/issues"

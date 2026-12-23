@@ -16,11 +16,11 @@ ln -s /run/lock var/lock
 ln -s /proc/self/mounts etc/mtab
 
 cat > usr/lib/os-release <<'EOF'
-NAME="MothLinuxServer"
-ID=mothlinuxserver
-PRETTY_NAME="MothLinuxServer"
-HOME_URL="https://github.com/MothLinuxServer"
-BUG_REPORT_URL="https://github.com/MothLinuxServer/MothLinuxServer/issues"
+NAME="MarderLinuxServer"
+ID=marderlinuxserver
+PRETTY_NAME="MarderLinuxServer"
+HOME_URL="https://github.com/MarderLinux"
+BUG_REPORT_URL="https://github.com/MarderLinux/MarderLinuxServer/issues"
 EOF
 ln -s ../usr/lib/os-release etc/os-release
 cat > etc/passwd <<'EOF'

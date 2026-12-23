@@ -1,5 +1,5 @@
 #!/bin/sh
-# emperor: package manager of MothLinuxServer and Moth OS
+# emperor: package manager of MarderLinuxServer and MarderLinuxOS
 set -eu
 umask 022
 export LC_ALL=C

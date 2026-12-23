@@ -65,7 +65,7 @@ configure_system() {
 	ln -sf "../usr/share/zoneinfo/$4" "$root/etc/localtime"
 	ln -sf ../run/systemd/resolve/stub-resolv.conf "$root/etc/resolv.conf"
 	: > "$root/etc/machine-id"
-	# This file comes with the desktop and names the system Moth OS
+	# This file comes with the desktop and names the system MarderLinuxOS
 	[ ! -f "$root/usr/share/moth/os-release" ] || ln -sf ../usr/share/moth/os-release "$root/etc/os-release"
 	inside systemd-sysusers
 	inside systemctl preset-all
@@ -100,7 +100,7 @@ install_loader() {
 	cp "$kernel" "$1/moth/linux.efi"
 	printf 'default moth.conf\ntimeout 3\n' > "$1/loader/loader.conf"
 	{
-		echo "title ${title:-MothLinuxServer}"
+		echo "title ${title:-MarderLinuxServer}"
 		echo "linux /moth/linux.efi"
 		[ -z "${3:-}" ] || echo "initrd /moth/initramfs.img"
 		echo "options root=$2 ${3:+moth.crypt=$3 }rootwait ro console=ttyS0,115200 console=tty0"

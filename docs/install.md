@@ -1,4 +1,4 @@
-# Installing MothLinuxServer
+# Installing MarderLinuxServer
 
 > **Status: early development.** There is no public image and no public package repository yet, and the server edition is not finished. Do not use it for data you cannot lose.
 
@@ -26,7 +26,7 @@ A virtual machine is the easiest way to try it. It can use UEFI or BIOS. With UE
 There is no image to download yet. If you have built the packages yourself, the script `bootstrap/image.sh` from the source repository makes an image on a Linux system:
 
 ```sh
-sudo env INSTALLER=1 sh bootstrap/image.sh PACKAGES moth.pem mothlinuxserver.img server installer
+sudo env INSTALLER=1 sh bootstrap/image.sh PACKAGES moth.pem marderlinuxserver.img server installer
 ```
 
 - `PACKAGES` is the directory with the packages and their signed index.
@@ -60,7 +60,7 @@ Do not copy the file onto the stick like a normal file. It has to be written byt
 
    ```sh
    sudo umount /dev/sdX?*
-   sudo dd if=mothlinuxserver.img of=/dev/sdX bs=4M conv=fsync status=progress
+   sudo dd if=marderlinuxserver.img of=/dev/sdX bs=4M conv=fsync status=progress
    ```
 
    The first command may say that something is not mounted. That is fine.
@@ -89,7 +89,7 @@ The value in square brackets is used when you only press Enter. If an answer is 
 
 | Question | Default | What to type |
 | --- | --- | --- |
-| System: server or desktop | `server` | `server` installs MothLinuxServer, `desktop` installs Moth OS with windows. The question only appears when the stick contains the desktop. |
+| System: server or desktop | `server` | `server` installs MarderLinuxServer, `desktop` installs MarderLinuxOS with windows. The question only appears when the stick contains the desktop. |
 | Keyboard | `us` | Layout of your keyboard, for example `us`, `de-latin1` or `fr`. It is active at once. If the installer says that the layout is not known, stop with Ctrl+C and start again with another name. |
 | Disk to install on | none | The name from the list above the question, for example `/dev/sda` or only `sda`. Disks that are in use, such as the stick, are refused. |
 | Encrypt the system (yes or no) | `no` | `yes` encrypts everything except the boot files. The next question is the passphrase, at least 8 characters. |
@@ -122,7 +122,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 **stable** gets fewer, longer-tested updates and suits servers. **rolling** gets new versions as soon as they are tested. The packages on the stick are the same for both. You can change the channel later with `emperor channel`.
 
-### Moth OS
+### MarderLinuxOS
 
 The desktop is new. With KDE Plasma (`moth-plasma`), the computer starts with a login window. With the small desktop (`moth-desktop`), log in on the screen and type `moth-desktop` to start it.
 
@@ -139,7 +139,7 @@ Many WiFi, graphics and sound chips need firmware that is not free software. The
 
 ## First start
 
-1. Wait for the message `MothLinuxServer is installed.`
+1. Wait for the message `MarderLinuxServer is installed.`
 2. Turn the computer off, remove the stick and turn the computer on again:
 
    ```sh
@@ -163,9 +163,9 @@ The installed system does not know any package server. [server.md](server.md#upd
 
 ## The boot menu
 
-At every start a menu is shown for 3 seconds. Then **MothLinuxServer** starts by itself. Press an arrow key to stop the clock, and Enter to start the marked entry.
+At every start a menu is shown for 3 seconds. Then **MarderLinuxServer** starts by itself. Press an arrow key to stop the clock, and Enter to start the marked entry.
 
-After the first kernel update there is a second entry, **MothLinuxServer (previous kernel)**. Use it if the computer does not start any more after an update.
+After the first kernel update there is a second entry, **MarderLinuxServer (previous kernel)**. Use it if the computer does not start any more after an update.
 
 The previous kernel keeps its drivers until the next kernel update, so the network and the firewall work with it as before.
 
