@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building memcached**
+**Building mariadb**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `##########..........` | 263 of 501 |
+| 3. Packages | `##########..........` | 269 of 500 |
 
-Last check: 2026-12-23 15:10 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 15:20 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,9 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 15:12 | apache: find pcre2 without the program which |
+| 23.12. 15:10 | ntfs-3g: build without the support for encrypted files |
+| 23.12. 15:10 | zsh, libblockdev, udisks2: pass all options to configure |
 | 23.12. 15:09 | nmap: build the included libraries statically |
 | 23.12. 15:08 | Remove iperf3, the package iperf contains it already |
 | 23.12. 15:06 | libcap-ng: create the file that automake expects |
@@ -77,9 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 14:17 | Add fail2ban, which locks out computers that guess passwords |
 | 23.12. 14:17 | Describe certificates for HTTPS and MariaDB |
 | 23.12. 14:16 | nfs-utils: stop the helper with the server, correct a path |
-| 23.12. 14:09 | llvm: clang finds the files of gcc |
-| 23.12. 14:08 | Load updates for processors from Intel and AMD at the start |
-| 23.12. 14:04 | Plasma: USB sticks, network menu, file windows, emoji and compressed memory |
 
 ## Screenshots
 
