@@ -1,0 +1,5 @@
+/out/
+/work/
+*.qcow2
+*.iso
+*.key

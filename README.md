@@ -1,0 +1,72 @@
+# MothLinuxServer
+
+An independent Linux distribution for servers and everyday PCs. It is not based on Debian, Arch or any other distribution: every package is built from its original source with our own recipes, and you install it ready-made.
+
+> **Status: early development.** There is nothing to install yet. The [roadmap](#roadmap) shows what works and what comes next.
+
+## Two editions, one base
+
+| | Moth OS | MothLinuxServer |
+| --- | --- | --- |
+| **For** | Desktop PCs and laptops | Servers and home servers |
+| **Interface** | Graphical desktop | Text console and SSH |
+| **Default channel** | rolling | stable |
+| **Installer** | Graphical | Text |
+| **Focus** | Everyday use, gaming, programming | Web, game servers, containers, storage |
+
+Both editions use the same recipes, the same package manager and the same repositories. They differ in the packages they start with and in their default settings.
+
+## What it is built on
+
+| Part | Choice | Why |
+| --- | --- | --- |
+| C library | glibc | Runs existing Linux software, including games and graphics drivers |
+| Init and services | systemd | What desktops and most server software expect |
+| Package manager | emperor | Our own: small, readable, with signed binary packages |
+| File layout | Merged `/usr` | One place for programs and libraries |
+| First platform | 64-bit x86 with UEFI or BIOS | ARM boards such as the Raspberry Pi are planned after that |
+
+[docs/design.md](docs/design.md) explains these decisions.
+
+## Packages
+
+emperor will install packages that are already built, so nobody has to compile anything:
+
+```sh
+emperor update            # get the current package list
+emperor install nginx     # install a package and everything it needs
+emperor upgrade           # bring the whole system up to date
+emperor remove nginx      # remove it again
+```
+
+There are two channels, and you can switch between them:
+
+- **rolling** gets new versions as soon as they are built and tested.
+- **stable** gets fewer, longer-tested updates and security fixes.
+
+## Security
+
+The defaults are meant to be safe: a password is required, the firewall is on, SSH is off and root cannot log in directly. The installer offers disk encryption, and an expert mode for those who want to decide everything themselves.
+
+Drivers and firmware that are not free software are allowed where hardware needs them. They live in separate, clearly marked packages.
+
+## Roadmap
+
+- [ ] **Package manager:** binary packages, dependencies, signatures, repositories
+- [ ] **Toolchain:** our own GCC, binutils and glibc
+- [ ] **Base system:** boots to a login with systemd
+- [ ] **Server edition:** network, SSH, firewall, text installer
+- [ ] **Package repository:** public downloads for both channels
+- [ ] **Desktop edition:** graphics, sound, desktop, graphical installer
+- [ ] **Gaming:** 32-bit libraries, graphics drivers, Steam
+- [ ] **ARM:** Raspberry Pi and other boards
+
+## Origin
+
+MothLinuxServer grew out of [MothLinux](https://github.com/mothlinux2/mothlinux), a small source-based distribution. The name, the moth and the idea of emperor come from there. The two projects are developed separately.
+
+This project is developed with the help of AI.
+
+## License
+
+MIT, see [LICENSE](LICENSE). This covers emperor, the recipes and the documentation. The software that the recipes build keeps its own license.
