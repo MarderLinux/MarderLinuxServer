@@ -2,7 +2,7 @@
 
 ![Progress of the build](progress.png)
 
-**Installed from the medium and started, remote login works**
+**Starts on computers with UEFI and with the old BIOS**
 
 | Stage | Progress | |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `####################` | 84 of 84 |
 
-Last check: 2026-12-23 07:09 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 07:17 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## Screenshots
 
@@ -27,3 +27,9 @@ The installed system after its first start, without failed services:
 Packages of emperor and the rules of the firewall:
 
 ![Packages and firewall](packages.png)
+
+The menu on a computer without UEFI, and the system started this way:
+
+![Menu of GRUB](bios-menu.png)
+
+![System started by the BIOS](bios.png)
