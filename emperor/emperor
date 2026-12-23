@@ -124,7 +124,8 @@ read_installed() {
 }
 
 fetch() {
-	curl -fL --silent --show-error --retry 3 --proto '=https,http,file' -o "$2" "$1"
+	curl -fL --silent --show-error --retry 3 --connect-timeout 30 --speed-limit 1 --speed-time 60 \
+		--proto '=https,http,file' -o "$2" "$1"
 }
 
 signed() {
