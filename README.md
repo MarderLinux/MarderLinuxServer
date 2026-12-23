@@ -16,6 +16,14 @@ Last check: 2026-12-23 12:16 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-23 12:20** Typing the password on the lock screen of Moth OS
+
+![Typing the password on the lock screen of Moth OS](pictures/2026-12-23-1220-lock-typing.png)
+
+**2026-12-23 12:20** Draft: the next lock screen of Moth OS
+
+![Draft: the next lock screen of Moth OS](pictures/2026-12-23-1220-lock-new.png)
+
 **2026-12-23 12:12** A notification in Moth OS
 
 ![A notification in Moth OS](pictures/2026-12-23-1212-notification.png)
@@ -56,20 +64,13 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 ![Design draft D: light mode and the page for updates](pictures/2026-12-23-1047-draft-2-light-updates.png)
 
-**2026-12-23 10:47** Design draft E: the lock screen
-
-![Design draft E: the lock screen](pictures/2026-12-23-1047-draft-1-lock-screen.png)
-
-**2026-12-23 09:43** fastfetch on MothLinuxServer
-
-![fastfetch on MothLinuxServer](pictures/2026-12-23-0943-fastfetch.png)
-
 Older ones are in [pictures](pictures).
 
 ## Latest changes
 
 | Time | Change |
 | --- | --- |
+| 23.12. 12:20 | Moth OS: lock screen with a picture of its own and a visible ring |
 | 23.12. 12:10 | podman: do not pass our SOURCES to its Makefile |
 | 23.12. 11:58 | Moth OS: backgrounds are a package of their own |
 | 23.12. 11:49 | Plasma: add Union and what it needs |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 11:12 | Add recipes for Qt 6, KDE Frameworks and Plasma |
 | 23.12. 11:05 | Containers: firewall rules and documentation |
 | 23.12. 11:03 | Add recipes for X11, LLVM and Mesa |
-| 23.12. 11:02 | Describe PHP, databases, NFS, disks and hardware |
 
 ## Screenshots
 
