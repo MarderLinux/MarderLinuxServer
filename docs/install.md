@@ -4,7 +4,7 @@
 
 This page takes you from an image file to a running server. The installer works with text and the keyboard only.
 
-**The installer erases the whole disk you choose.** It cannot keep another system, shrink a partition or encrypt the disk. Save your data first.
+**The installer erases the whole disk you choose.** It cannot keep another system or shrink a partition. Save your data first.
 
 ## What you need
 
@@ -13,7 +13,7 @@ This page takes you from an image file to a running server. The installer works 
 | Processor | 64-bit Intel or AMD (x86_64) |
 | Start mode | UEFI or the old BIOS mode. An installed disk starts in both. |
 | Secure Boot | Off. The boot files are not signed. |
-| Disk | At least 4 GB, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines. |
+| Disk | At least 4 GB, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines and many RAID controllers of servers, for example HPE Smart Array. Create the RAID volume in the menu of the controller first. |
 | Network | A cable. There is no package for WiFi yet. |
 | USB stick | 8 GB. Everything on it is erased. |
 
