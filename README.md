@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**BIOS-Start fertig und auf main. Jetzt: neue Server-Pakete**
+**Building freetype**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `####################` | 137 of 137 |
+| 3. Packages | `##################..` | 151 of 167 |
 
-Last check: 2026-12-23 10:31 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 10:41 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
