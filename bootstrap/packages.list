@@ -448,7 +448,6 @@ plasma-workspace
 powerdevil
 plasma-pa
 plasma-desktop
-moth-plasma
 hicolor-icon-theme
 desktop-file-utils
 libarchive
@@ -485,3 +484,4 @@ at-spi2-core
 gdk-pixbuf
 gtk3
 firefox
+moth-plasma
