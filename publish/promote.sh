@@ -31,7 +31,7 @@ index=$here/moth-index
 exec 9> "$stable.lock"
 flock -n 9 || die "another promotion is running"
 tmp=$(mktemp -d)
-trap 'rm -rf "$tmp"' EXIT
+trap 'rm -rf "$tmp" "$stable.new"' EXIT
 trap 'exit 1' HUP INT TERM
 
 # An interrupted run may have stopped between the two renames below

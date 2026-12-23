@@ -40,7 +40,7 @@ case $time in ''|*[!0-9]*) die "the index has no valid time" ;; esac
 sed 1d "$directory/index" > "$tmp/packages"
 [ -s "$tmp/packages" ] || die "the index is empty"
 awk -F "$tab" -v arch="$arch" 'NF != 7 || $1 !~ /^[a-z0-9][a-z0-9+._-]*$/ ||
-	$2 !~ /^[A-Za-z0-9+._-]+$/ || ($3 != arch && $3 != "any") ||
+	$2 !~ /^[A-Za-z0-9+._~-]+$/ || ($3 != arch && $3 != "any") ||
 	$4 !~ /^[0-9a-f]+$/ || length($4) != 64 || $5 !~ /^[0-9]+$/ || $6 == "" {
 		print "damaged line in the index: " $0 > "/dev/stderr"; bad = 1 }
 	END { exit bad }' "$tmp/packages" || die "the index is damaged"
