@@ -3,5 +3,8 @@ freetype
 glib
 glibc
 libpng
+libx11
+libxext
+libxrender
 pixman
 zlib
