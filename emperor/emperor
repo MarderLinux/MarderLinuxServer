@@ -5,7 +5,7 @@ umask 022
 export LC_ALL=C
 
 tab=$(printf '\t')
-root= yes= overwrite= unsigned= tmp=
+root= yes= overwrite= unsigned= tmp= staged=
 
 say() { printf '%s\n' "$*"; }
 warn() { printf 'emperor: %s\n' "$*" >&2; }
@@ -46,6 +46,13 @@ lock() {
 	mkdir -p "$db/installed" "$db/pending" "$cache" "$root/usr"
 	exec 9> "$db/lock"
 	flock -n 9 || die "another emperor is running"
+	# A record that was just being exchanged
+	if [ -s "$db/ready/info" ]; then
+		half=$(value name "$db/ready/info")
+		rm -rf "$db/installed/${half:?}"
+		mv "$db/ready" "$db/installed/$half"
+	fi
+	read_installed
 }
 
 confirm() {
@@ -74,7 +81,7 @@ load_settings() {
 	arch=${arch:-$(uname -m)}
 	server=$(setting server | sed "s/{channel}/$channel/g; s/{arch}/$arch/g")
 	tmp=$(mktemp -d)
-	trap 'rm -rf "$tmp"' EXIT
+	trap 'rm -rf "$tmp"; [ -z "$staged" ] || rm -rf "$stages"' EXIT
 	trap 'exit 1' HUP INT TERM
 	: > "$tmp/index"
 	[ ! -f "$db/index" ] || sed 1d "$db/index" > "$tmp/index"
@@ -83,17 +90,20 @@ load_settings() {
 
 # installed: name, version, depends, auto or manual, essential or -
 read_installed() {
-	: > "$tmp/installed"
 	for dir in "$db"/installed/*/; do
 		[ -f "$dir/info" ] || continue
 		reason=manual
 		[ ! -f "$dir/auto" ] || reason=auto
-		awk -v reason="$reason" '
-			{ key = $1; sub(/^[^ ]* */, ""); v[key] = $0 }
-			END { printf "%s\t%s\t%s\t%s\t%s\n", v["name:"], v["version:"],
-				(v["depends:"] == "" ? "-" : v["depends:"]), reason,
-				(v["essential:"] == "" ? "-" : "essential") }' "$dir/info"
-	done >> "$tmp/installed"
+		printf '%s\t%s\n' "$reason" "${dir}info"
+	done | awk -F "$tab" '{
+		reason = $1; file = $2; split("", v)
+		while ((getline line < file) > 0) {
+			key = line; sub(/ .*/, "", key); sub(/^[^ ]* */, "", line); v[key] = line
+		}
+		close(file)
+		printf "%s\t%s\t%s\t%s\t%s\n", v["name:"], v["version:"],
+			(v["depends:"] == "" ? "-" : v["depends:"]), reason,
+			(v["essential:"] == "" ? "-" : "essential") }' > "$tmp/installed"
 }
 
 fetch() {
@@ -121,16 +131,17 @@ cmd_update() {
 	[ "$magic $format" = "moth-index 1" ] || die "unknown index format"
 	[ "$for_channel $for_arch" = "$channel $arch" ] ||
 		die "the index is for $for_channel $for_arch, expected $channel $arch"
-	if [ -f "$db/index" ]; then
-		read -r _ _ old_channel _ old_time < "$db/index"
-		if [ "$old_channel" = "$channel" ] && [ "$time" -lt "$old_time" ]; then
-			die "the server sent an older index than the one already known"
-		fi
-	fi
+	# Every channel remembers its newest index
+	touch "$db/seen"
+	old_time=$(awk -v c="$channel" '$1 == c { print $2 }' "$db/seen")
+	[ "$time" -ge "${old_time:-0}" ] || die "the server sent an older index than the one already known"
 	awk -F "$tab" 'NR > 1 && (NF != 7 || $1 !~ /^[a-z0-9][a-z0-9+._-]*$/ ||
 		$2 !~ /^[A-Za-z0-9+._~-]+$/ || $3 !~ /^[a-z0-9_]+$/ ||
 		$4 !~ /^[0-9a-f]+$/ || length($4) != 64) { exit 1 }' "$tmp/new" ||
 		die "the package index is damaged"
+	awk -v c="$channel" '$1 != c' "$db/seen" > "$db/seen.part"
+	echo "$channel $time" >> "$db/seen.part"
+	mv -f "$db/seen.part" "$db/seen"
 	cp "$tmp/new" "$db/index.part"
 	mv -f "$db/index.part" "$db/index"
 	sed 1d "$db/index" > "$tmp/index"
@@ -224,7 +235,7 @@ cmd_install() {
 
 cmd_upgrade() {
 	lock
-	[ -f "$db/index" ] || die "run emperor update first"
+	[ -s "$db/index" ] || die "run emperor update first"
 	names=$(cut -f 1 "$tmp/installed" | tr '\n' ' ')
 	# shellcheck disable=SC2086
 	resolve $names > "$tmp/plan" || exit 1
@@ -245,9 +256,11 @@ transaction() {
 
 	# Next to the programs, so that every file is replaced in one step
 	rm -rf "$stages"
+	staged=1
 	mkdir -p "$stages" "$tmp/meta"
 	chmod 700 "$stages"
 	: > "$tmp/new"
+	: > "$tmp/before"
 	while IFS=$tab read -r name version parch _; do
 		mkdir "$stages/$name"
 		zstd -dcq "$cache/$name-$version-$parch.moth.tar.zst" |
@@ -255,32 +268,67 @@ transaction() {
 		mv "$stages/$name/.moth" "$tmp/meta/$name"
 		[ "$(value name "$tmp/meta/$name/info") $(value version "$tmp/meta/$name/info")" = \
 			"$name $version" ] || die "$name contains another package"
+		find "$stages/$name" -mindepth 1 \( -type d -printf d -o -type l -printf l -o -type f -printf f \
+			-o -printf x \) -printf '\t/%P\n' | sort > "$tmp/found"
+		[ -z "$(awk -F "$tab" '{ print $1 "\t" $3 }' "$tmp/meta/$name/files" | sort |
+			comm -3 - "$tmp/found")" ] || die "$name: the list of files is wrong"
 		awk -F "$tab" -v n="$name" '{ print n "\t" $1 "\t" $3 }' "$tmp/meta/$name/files" >> "$tmp/new"
+		old=$db/installed/$name
+		[ ! -f "$old/files" ] || cat "$old/files" >> "$tmp/before"
+		case $wanted in
+		*" $name "*) ;;
+		*) if [ ! -d "$old" ] || [ -f "$old/auto" ]; then : > "$tmp/meta/$name/auto"; fi ;;
+		esac
 	done < "$tmp/plan"
 	check_conflicts
 
+	# Programs made for a newer glibc do not start with an older one, so that one comes last
+	cp "$tmp/plan" "$tmp/order"
+	was=$(awk -F "$tab" '$1 == "glibc" { print $2 }' "$tmp/installed")
+	now=$(awk -F "$tab" '$1 == "glibc" { print $2 }' "$tmp/plan")
+	if [ -n "$was" ] && [ -n "$now" ] &&
+		[ "$(printf '%s\n' "$was" "$now" | sort -V | tail -n 1)" = "$was" ]; then
+		tac "$tmp/plan" > "$tmp/order"
+	fi
+
+	# The new files have to be on the disk before they replace the old ones
+	sync
+	while IFS= read -r path; do rm -rf "$root$path"; done < "$tmp/swap"
 	while IFS=$tab read -r name version _; do
 		say "Installing $name $version"
 		commit "$name"
-	done < "$tmp/plan"
+	done < "$tmp/order"
+	sync
+	finish
 	rm -rf "$stages"
+	staged=
 	triggers
 }
 
 all_files() {
 	for dir in "$db"/installed/*/ "$db"/pending/*/; do
-		[ -f "$dir/files" ] || continue
-		owner=${dir%/}
-		awk -F "$tab" -v n="${owner##*/}" '{ print n "\t" $1 "\t" $3 }' "$dir/files"
-	done
+		[ ! -f "${dir}files" ] || printf '%s\n' "$dir"
+	done | awk '{
+		file = $0 "files"; name = $0
+		sub(/\/$/, "", name); sub(/.*\//, "", name)
+		while ((getline line < file) > 0) { split(line, part, "\t"); print name "\t" part[1] "\t" part[3] }
+		close(file) }'
 }
 
+# Files below a directory that belong to no package
+foreign() {
+	cut -f 3 "$tmp/owned" > "$tmp/known"
+	find "$root$1" ! -type d -printf '%P\n' |
+		while IFS= read -r file; do printf '%s\n' "$1/$file"; done | grep -Fvx -f "$tmp/known"
+}
+
+# States: known, unknown, swap (was of another type), below (in a new directory that replaces a link or file)
 check_conflicts() {
 	all_files > "$tmp/owned"
 	awk -F "$tab" '
 		FILENAME == ARGV[1] { ours[$1] = 1; next }
 		FILENAME == ARGV[2] {
-			if ($1 in ours) known[$3] = 1
+			if (($1 in ours) || $1 == "old-modules") known[$3, ($2 == "d")] = 1
 			else { owner[$3] = $1; type[$3] = $2 }
 			next
 		}
@@ -291,16 +339,27 @@ check_conflicts() {
 			}
 			if (!($3 in owner)) {
 				owner[$3] = $1; type[$3] = $2
-				print $2 "\t" (($3 in known) ? "known" : "unknown") "\t" $3
+				state = (($3, ($2 == "d")) in known) ? "known" : "unknown"
+				if (($3, ($2 != "d")) in known) state = "swap"
+				for (up = $3; sub(/\/[^\/]*$/, "", up) && up != "";) if (up in swapped) state = "below"
+				if (state == "swap" && $2 == "d") swapped[$3] = 1
+				print $2 "\t" state "\t" $3
 			}
 		}
 		END { exit bad }' "$tmp/plan" "$tmp/owned" "$tmp/new" > "$tmp/paths" ||
 		die "nothing was changed"
 	bad=
+	: > "$tmp/swap"
 	while IFS=$tab read -r type state path; do
 		target=$root$path
+		case $state:$path in
+		below:*) continue ;;
+		swap:/etc/*) state=known ;;
+		esac
 		if [ "$type" = d ]; then
-			if [ ! -d "$target" ] && { [ -e "$target" ] || [ -L "$target" ]; }; then
+			if [ "$state" = swap ] && { [ -L "$target" ] || [ -f "$target" ]; }; then
+				printf '%s\n' "$path" >> "$tmp/swap"
+			elif [ ! -d "$target" ] && { [ -e "$target" ] || [ -L "$target" ]; }; then
 				warn "$path exists and is not a directory"
 				bad=1
 			elif [ -n "$root" ] && [ -L "$target" ]; then
@@ -309,8 +368,12 @@ check_conflicts() {
 				esac
 			fi
 		elif [ -d "$target" ] && [ ! -L "$target" ]; then
-			warn "$path exists and is a directory"
-			bad=1
+			if [ "$state" = swap ] && [ -z "$(foreign "$path")" ]; then
+				printf '%s\n' "$path" >> "$tmp/swap"
+			else
+				warn "$path exists and is a directory"
+				bad=1
+			fi
 		elif [ "$state" = unknown ] && [ -z "$overwrite" ]; then
 			case $path in /etc/*) continue ;; esac
 			if [ -e "$target" ] || [ -L "$target" ]; then
@@ -322,29 +385,32 @@ check_conflicts() {
 	[ -z "$bad" ] || die "nothing was changed"
 }
 
-checksum() { sha256sum < "$1" | cut -d ' ' -f 1; }
+checksum() {
+	sum=$(sha256sum < "$1") || die "cannot read $1"
+	printf '%s\n' "${sum%% *}"
+}
 
 # Content of a file or link in the form that packages record
 content() {
 	if [ -L "$1" ]; then echo "l:$(readlink "$1")"
-	elif [ -f "$1" ]; then echo "f:$(checksum "$1")"; fi
+	elif [ -f "$1" ]; then sum=$(checksum "$1") || exit 1; echo "f:$sum"; fi
 }
 
+# Puts the new files of a package in place, the old record stays valid
 commit() {
 	pkg=$1
 	new=$tmp/meta/$pkg
 	stage=$stages/$pkg
-	old=$db/installed/$pkg
-	mkdir -p "$db/pending/$pkg"
-	cp "$new/files" "$db/pending/$pkg/files"
+	rm -rf "$db/next"
+	cp -R "$new" "$db/next"
+	rm -rf "$db/pending/$pkg"
+	mv "$db/next" "$db/pending/$pkg"
 	cut -f 3 "$new/files" >> "$db/changed"
-	: > "$tmp/old"
-	[ ! -f "$old/files" ] || cp "$old/files" "$tmp/old"
 
 	# Keep changed settings
 	awk -F "$tab" 'FILENAME == ARGV[1] { was[$3] = $1 ":" $2; next }
 		$1 != "d" && $3 ~ /^\/etc\// { print $1 ":" $2 "\t" (($3 in was) ? was[$3] : "-") "\t" $3 }
-		' "$tmp/old" "$new/files" > "$tmp/etc"
+		' "$tmp/before" "$new/files" > "$tmp/etc"
 	while IFS=$tab read -r new_content old_content path; do
 		now=$(content "$root$path")
 		case $now in
@@ -359,36 +425,62 @@ commit() {
 		fi
 	done < "$tmp/etc"
 
-	awk -F "$tab" '$1 == "d" { print $3 }' "$new/files" | sort | while IFS= read -r path; do
-		[ -d "$root$path" ] || {
-			mkdir -p "$root$path"
-			chown --reference="$stage$path" "$root$path"
+	# A new directory gets its rights before its name
+	awk -F "$tab" 'FILENAME == ARGV[1] { if ($1 == "d") was[$3] = $2; next }
+		$1 == "d" { print $3 "\t" ((($3 in was) && was[$3] != $2) ? "changed" : "-") }
+		' "$tmp/before" "$new/files" | sort > "$tmp/dirs"
+	while IFS=$tab read -r path rights; do
+		if [ ! -d "$root$path" ]; then
+			mkdir "$stage/.new"
+			chown --reference="$stage$path" "$stage/.new"
+			chmod --reference="$stage$path" "$stage/.new"
+			mv -T "$stage/.new" "$root$path"
+		elif [ "$rights" = changed ]; then
 			chmod --reference="$stage$path" "$root$path"
-		}
+		fi
 		find "$stage$path" -mindepth 1 -maxdepth 1 ! -type d -exec mv -f -t "$root$path" {} +
-	done
+	done < "$tmp/dirs"
 	find "$stage" -mindepth 1 -maxdepth 1 ! -type d -exec mv -f -t "$root/" {} +
+	left=$(find "$stage" ! -type d -print -quit)
+	[ -z "$left" ] || die "cannot install all files of $pkg"
+	rm -rf "$stage"
+}
 
-	# Remove what the new version no longer contains
-	if [ -s "$tmp/old" ]; then
-		cut -f 3 "$new/files" > "$tmp/keep"
-		awk -F "$tab" -v n="$pkg" '$1 != n { print $3 }' "$tmp/owned" "$tmp/new" >> "$tmp/keep"
-		awk -F "$tab" 'FILENAME == ARGV[1] { keep[$1] = 1; next } !($3 in keep)' \
-			"$tmp/keep" "$tmp/old" > "$tmp/gone"
-		delete_files "$tmp/gone"
+# Removes what the new versions no longer contain. This comes after all new
+# files, because programs need their old libraries until they are replaced.
+finish() {
+	awk -F "$tab" 'FILENAME == ARGV[1] { ours[$1] = 1; next }
+		FILENAME == ARGV[2] && (($1 in ours) || $1 == "old-modules") { next }
+		{ print $2 "\t" $3 }' "$tmp/plan" "$tmp/owned" "$tmp/new" > "$tmp/keep"
+
+	# The modules of the kernel before stay as long as it is in the boot menu
+	kernel=$(awk -F "$tab" 'FILENAME == ARGV[1] { keep[$2] = 1; next }
+		$3 ~ /^\/usr\/lib\/modules\/[^\/]+\/vmlinuz$/ && !($3 in keep) { split($3, part, "/"); found = part[5] }
+		END { print found }' "$tmp/keep" "$tmp/before")
+	held=$db/pending/old-modules
+	[ -z "$kernel" ] || [ ! -f "$held/files" ] || cat "$held/files" >> "$tmp/before"
+	: > "$tmp/held"
+	awk -F "$tab" -v kernel="$kernel" -v held="$tmp/held" '
+		FILENAME == ARGV[1] { keep[$2] = $1; next }
+		$3 in keep { next }
+		{
+			# Below a former directory that is a link now
+			for (up = $3; sub(/\/[^\/]*$/, "", up) && up != "";) if ((up in keep) && keep[up] != "d") next
+			if (kernel != "" && index($3 "/", "/usr/lib/modules/" kernel "/") == 1) print > held
+			else print
+		}' "$tmp/keep" "$tmp/before" > "$tmp/gone"
+	delete_files "$tmp/gone"
+	if [ -n "$kernel" ]; then
+		mkdir -p "$held"
+		cp "$tmp/held" "$held/files"
 	fi
 
-	reason=
-	case $wanted in
-	*" $pkg "*) ;;
-	*) if [ ! -d "$old" ] || [ -f "$old/auto" ]; then reason=auto; fi ;;
-	esac
-	[ -z "$reason" ] || : > "$new/auto"
-	rm -rf "$db/record"
-	cp -R "$new" "$db/record"
-	rm -rf "$old"
-	mv "$db/record" "$old"
-	rm -rf "$db/pending/$pkg" "$stage"
+	while IFS=$tab read -r name _; do
+		rm -rf "$db/ready"
+		mv "$db/pending/$name" "$db/ready"
+		rm -rf "$db/installed/$name"
+		mv "$db/ready" "$db/installed/$name"
+	done < "$tmp/plan"
 }
 
 delete_files() {
@@ -397,7 +489,8 @@ delete_files() {
 		case $type:$path in
 		d:*) continue ;;
 		?:/etc/*)
-			case $(content "$root$path") in
+			now=$(content "$root$path")
+			case $now in
 			""|"$type:$data") ;;
 			*) warn "keeping $path because it was changed here"; continue ;;
 			esac ;;
@@ -492,7 +585,7 @@ cmd_remove() {
 }
 
 cmd_autoremove() {
-	need_root
+	lock
 	names=$(awk -F "$tab" '
 		{ dep[$1] = $3; if ($4 == "manual" || $5 == "essential") start[$1] = 1 }
 		function visit(n,    list, count, i) {
@@ -551,25 +644,35 @@ cmd_owns() {
 		real_root=$(cd "$root/" && pwd -P)
 		path=/${path#"${real_root%/}/"}
 	fi
-	all_files | awk -F "$tab" -v p="$path" '$3 == p && $2 != "d" { print $1; found = 1; exit }
+	all_files | path=$path awk -F "$tab" '$3 == ENVIRON["path"] && $2 != "d" { print $1; found = 1; exit }
 		END { exit !found }' || die "$path belongs to no package"
 }
 
 cmd_check() {
-	[ $# -gt 0 ] || {
+	if [ $# = 0 ]; then
 		# shellcheck disable=SC2046
 		set -- $(cut -f 1 "$tmp/installed")
-	}
+	else
+		for name; do is_installed "$name" || die "not installed: $name"; done
+	fi
 	for name; do
-		is_installed "$name" || die "not installed: $name"
+		files=$db/installed/$name/files
+		awk -F "$tab" '$1 == "f" { print $3 }' "$files" | while IFS= read -r path; do
+			[ ! -f "$root$path" ] || printf '%s\0' "$root$path"
+		done | xargs -0 -r sha256sum --zero | tr '\0' '\n' > "$tmp/sums"
+		root=$root awk -F "$tab" -v name="$name" '
+			FILENAME == ARGV[1] { sum[substr($0, 67)] = substr($0, 1, 64); next }
+			$1 == "f" {
+				path = ENVIRON["root"] $3
+				if (!(path in sum)) print name ": missing " $3
+				else if (sum[path] != $2) print name ": changed " $3
+			}' "$tmp/sums" "$files"
 		while IFS=$tab read -r type data path; do
 			case $type in
-			f) if [ ! -f "$root$path" ]; then say "$name: missing $path"
-				elif [ "$(checksum "$root$path")" != "$data" ]; then say "$name: changed $path"; fi ;;
 			l) [ "$(readlink "$root$path" || true)" = "$data" ] || say "$name: changed $path" ;;
 			d) [ -d "$root$path" ] || say "$name: missing $path" ;;
 			esac
-		done < "$db/installed/$name/files"
+		done < "$files"
 	done > "$tmp/report"
 	cat "$tmp/report"
 	[ ! -s "$tmp/report" ] || exit 1

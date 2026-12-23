@@ -53,7 +53,7 @@ Look at all disks with `lsblk`. If it is missing there too, check the cable. In 
 
 1. Turn the computer on and press an arrow key when the menu appears.
 2. Choose **MothLinuxServer (previous kernel)**. This entry exists only after the first kernel update.
-3. Log in at the computer itself. With an older kernel the network and the firewall often do not work, because its drivers were replaced by the update.
+3. Log in as usual. The previous kernel still has its own drivers, so the network works too.
 4. Look for the reason. This shows the messages of the start before, if they were kept:
 
    ```sh

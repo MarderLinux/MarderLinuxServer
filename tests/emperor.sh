@@ -259,5 +259,272 @@ ok "package is still there" [ -f "$root/usr/bin/app" ]
 ( exec 9> "$root/var/lib/emperor/lock"; flock -n 9; e remove app ); r=$?
 ok "second emperor has to wait" [ "$r" != 0 ]
 
+# The channel is stable here
+publish() {
+	for p; do build "$p" || return 1; done
+	index stable && e update
+}
+
+# newest VERSION OLDER, both are in the repository
+newest() {
+	rm -f "$repo"/number-*
+	for v; do echo "$v" > "$dir/recipes/number/version"; build number; done
+	index stable
+	[ "$(awk -F '\t' '$1 == "number" { print $2 }' "$repo/index")" = "$1-1" ]
+}
+recipe number 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/number"
+EOF
+for pair in "1.10 1.9" "2.13p1 2.13" "1.9.17p2 1.9.17" "1.9.17p10 1.9.17p9" "10.6p2 10.6p1" \
+	"10.10p1 10.6p2" "3.8a 3.8" "3.9 3.8a" "2026f 2026e" "2027a 2026f" "20260101 20250605" "2.0 2.0~rc1"; do
+	# shellcheck disable=SC2086
+	ok "${pair% *} is newer than ${pair#* }" newest $pair
+done
+rm -f "$repo"/number-*
+echo 1.0 > "$dir/recipes/number/version"
+for release in 9 10; do echo $release > "$dir/recipes/number/release"; build number; done
+index stable
+ok "release 10 is newer than release 9" grep -q "^number$(printf '\t')1.0-10$(printf '\t')" "$repo/index"
+rm -f "$repo"/number-*
+
+recipe names 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/names"
+cd "$1/usr/share/names"
+for name in "a b" " first" "last " "*" "[x]" "-rf" "\$HOME" "it's" "odd\\x2dname"; do echo "$name" > "./$name"; done
+EOF
+ok "build a package with unusual file names" publish names
+ok "install it" e install names
+ok "check it" e check names
+ok "owns with a space at the end" e owns "/usr/share/names/last "
+ok "owns with a backslash" e owns '/usr/share/names/odd\x2dname'
+echo keep > "$root/usr/share/names/neighbour"
+ok "remove it" e remove names
+ok "only its files are gone" [ "$(ls -A "$root/usr/share/names")" = neighbour ]
+rm -rf "$root/usr/share/names"
+
+recipe twins 1.0 "" <<'EOF'
+mkdir -p "$1/usr/bin" "$1/usr/share/twins"
+echo twin > "$1/usr/bin/twin"
+chmod 6755 "$1/usr/bin/twin"
+ln "$1/usr/bin/twin" "$1/usr/share/twins/twin"
+EOF
+publish twins
+ok "install hard links" e install twins
+ok "hard links stay connected" [ "$root/usr/bin/twin" -ef "$root/usr/share/twins/twin" ]
+ok "files belong to root" [ "$(stat -c %u:%g "$root/usr/bin/twin")" = 0:0 ]
+recipe twins 2.0 "" <<'EOF'
+mkdir -p "$1/usr/bin" "$1/usr/share/twins"
+echo twin2 > "$1/usr/bin/twin"
+chmod 4755 "$1/usr/bin/twin"
+ln "$1/usr/bin/twin" "$1/usr/share/twins/twin"
+chmod 700 "$1/usr/share/twins"
+EOF
+publish twins
+ok "upgrade hard links" e upgrade
+ok "hard links are still connected" [ "$root/usr/bin/twin" -ef "$root/usr/share/twins/twin" ]
+ok "new special rights" [ "$(stat -c %a "$root/usr/bin/twin")" = 4755 ]
+ok "new directory rights" [ "$(stat -c %a "$root/usr/share/twins")" = 700 ]
+
+# forge LINE, adds a line to the list of files of a package
+forge() {
+	rm -rf "$dir/forge"; mkdir "$dir/forge"
+	zstd -dcq "$repo"/twins-2.0-*.zst | tar -xpf - -C "$dir/forge"
+	sed -i 's/^name: .*/name: forged/' "$dir/forge/.moth/info"
+	rm -f "$dir/forge/usr/bin/twin"; echo forged > "$dir/forge/usr/bin/forged"
+	mv "$dir/forge/usr/share/twins" "$dir/forge/usr/share/forged"; rm -f "$dir/forge/usr/share/forged/twin"
+	{
+		printf 'd\t755\t/usr\nd\t755\t/usr/bin\nd\t755\t/usr/share\nd\t700\t/usr/share/forged\n'
+		printf 'f\t%s\t/usr/bin/forged\n' "$(sha256sum < "$dir/forge/usr/bin/forged" | cut -d ' ' -f 1)"
+		printf "$1"
+	} > "$dir/forge/.moth/files"
+	tar -cf - -C "$dir/forge" . | zstd -qf -o "$dir/local/forged.moth.tar.zst"
+}
+forge ''
+ok "package with a right list" e --unsigned install "$dir/local/forged.moth.tar.zst"
+e remove forged
+forge 'f\t0\t/usr/share/../../outside\n'
+no "list with .. is refused" e --unsigned install "$dir/local/forged.moth.tar.zst"
+forge 'f\t0\t/usr/share/later-from-user\n'
+no "list with a file that is not in the package is refused" e --unsigned install "$dir/local/forged.moth.tar.zst"
+forge ''; sed -i '/bin\/forged/d' "$dir/forge/.moth/files"
+tar -cf - -C "$dir/forge" . | zstd -qf -o "$dir/local/forged.moth.tar.zst"
+no "file that is not in the list is refused" e --unsigned install "$dir/local/forged.moth.tar.zst"
+ok "nothing of it is installed" [ ! -e "$root/usr/bin/forged" ]
+ok "no stage is left after a refusal" [ ! -e "$root/usr/.emperor" ]
+no "conflict with app" e install clash
+ok "no stage is left after a conflict" [ ! -e "$root/usr/.emperor" ]
+
+recipe shape 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/shape/a" "$1/usr/share/shape/c" "$1/usr/share/shape/f"
+cd "$1/usr/share/shape"
+echo 1 > a/file; ln -s c b; echo 1 > c/file; echo 1 > d; echo 1 > f/x
+EOF
+publish shape; e install shape
+recipe shape 2.0 "" <<'EOF'
+mkdir -p "$1/usr/share/shape/g" "$1/usr/share/shape/b" "$1/usr/share/shape/d"
+cd "$1/usr/share/shape"
+ln -s g a; echo 2 > g/file; echo 2 > b/file; echo 2 > d/new; echo 2 > f
+EOF
+publish shape
+echo foreign > "$root/usr/share/shape/a/mine"
+no "directory with a foreign file does not become a link" e upgrade
+ok "the foreign file is still there" [ -f "$root/usr/share/shape/a/mine" ]
+rm -f "$root/usr/share/shape/a/mine"
+ok "directories, links and files change their type" e upgrade
+ok "directory became a link" [ "$(readlink "$root/usr/share/shape/a")" = g ]
+ok "file behind the new link is there" [ "$(cat "$root/usr/share/shape/g/file")" = 2 ]
+ok "link became a directory" [ ! -L "$root/usr/share/shape/b" ]
+ok "file in the new directory" [ "$(cat "$root/usr/share/shape/b/file")" = 2 ]
+ok "target of the old link is gone" [ ! -e "$root/usr/share/shape/c" ]
+ok "file became a directory" [ -f "$root/usr/share/shape/d/new" ]
+ok "directory became a file" [ -f "$root/usr/share/shape/f" ]
+ok "check after the change of types" e check shape
+e remove shape
+ok "nothing of it is left" [ ! -e "$root/usr/share/shape" ]
+
+recipe give 1.0 "" <<'EOF'
+mkdir -p "$1/etc" "$1/usr/share/give"
+echo 1 > "$1/etc/given.conf"
+echo 1 > "$1/usr/share/give/data"
+EOF
+recipe take 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/take"
+echo 1 > "$1/usr/share/take/data"
+EOF
+publish give take; e install give take
+recipe give 2.0 "" <<'EOF'
+mkdir -p "$1/usr/share/give"
+echo 2 > "$1/usr/share/give/data"
+EOF
+recipe take 2.0 "" <<'EOF'
+mkdir -p "$1/etc" "$1/usr/share/take"
+echo 2 > "$1/etc/given.conf"
+EOF
+publish give take
+ok "a setting moves to another package" e upgrade
+ok "the unchanged setting is updated" [ "$(cat "$root/etc/given.conf")" = 2 ]
+ok "it is not seen as changed" [ ! -e "$root/etc/given.conf.new" ]
+e owns /etc/given.conf
+ok "it belongs to the other package" says "^take$"
+
+recipe changing 1.0 first <<'EOF'
+mkdir -p "$1/usr/share/changing"
+EOF
+for p in first second; do
+	recipe $p 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/$name"
+EOF
+done
+publish first second changing; e install changing
+recipe changing 2.0 second <<'EOF'
+mkdir -p "$1/usr/share/changing"
+EOF
+publish changing
+ok "upgrade with other dependencies" e upgrade
+e list
+ok "the new dependency is marked" says "second 1.0-1 (dependency)"
+e autoremove; e list
+no "the old dependency is removed" says "^first "
+ok "the new dependency stays" says "^second "
+ok "essential package stays" says "^base "
+
+# The name of a new setting is a directory, so the second package cannot be finished
+recipe oldlib 1.0 "" <<'EOF'
+mkdir -p "$1/usr/lib"
+echo 1 > "$1/usr/lib/libold.so.1"
+EOF
+recipe olduser 1.0 oldlib <<'EOF'
+mkdir -p "$1/etc"
+echo 1 > "$1/etc/olduser.conf"
+EOF
+publish oldlib olduser; e install olduser
+recipe oldlib 2.0 "" <<'EOF'
+mkdir -p "$1/usr/lib"
+echo 2 > "$1/usr/lib/libold.so.2"
+EOF
+recipe olduser 2.0 oldlib <<'EOF'
+mkdir -p "$1/etc"
+echo 2 > "$1/etc/olduser.conf"
+EOF
+publish oldlib olduser
+echo mine > "$root/etc/olduser.conf"; mkdir "$root/etc/olduser.conf.new"
+no "upgrade stops in the middle" e upgrade
+ok "old library stays until all programs are new" [ -f "$root/usr/lib/libold.so.1" ]
+ok "no stage is left after an error" [ ! -e "$root/usr/.emperor" ]
+rmdir "$root/etc/olduser.conf.new"
+ok "upgrade can be repeated" e upgrade
+ok "old library is gone now" [ ! -e "$root/usr/lib/libold.so.1" ]
+ok "new library is there" [ -f "$root/usr/lib/libold.so.2" ]
+ok "new setting is next to the changed one" [ "$(cat "$root/etc/olduser.conf.new")" = 2 ]
+ok "no pending record is left" [ -z "$(ls -A "$root/var/lib/emperor/pending")" ]
+
+mv "$root/var/lib/emperor/installed/twins" "$root/var/lib/emperor/ready"
+ok "record that was being exchanged is found" e install twins
+ok "and nothing is installed again" says "Already installed"
+
+for v in 1.0 2.0; do
+	recipe glibc $v "" <<'EOF'
+mkdir -p "$1/usr/share/glibc"
+echo $version > "$1/usr/share/glibc/version"
+EOF
+	recipe early $v glibc <<'EOF'
+mkdir -p "$1/usr/share/early"
+EOF
+	build glibc; build early
+	if [ $v = 1.0 ]; then index stable; e update; e install early; fi
+done
+index stable; e update
+last() { [ "$(sed -n 's/^Installing \([^ ]*\) .*/\1/p' "$dir/out" | tail -n 1)" = "$1" ]; }
+ok "upgrade glibc" e upgrade
+ok "a newer glibc comes first" last early
+rm -f "$repo"/glibc-2.0-* "$repo"/early-2.0-*
+index stable; e update
+ok "go back to an older glibc" e upgrade
+ok "an older glibc comes last" last glibc
+ok "the older glibc is installed" [ "$(cat "$root/usr/share/glibc/version")" = 1.0 ]
+
+for v in 1.1 1.2; do
+	recipe kernel $v "" <<'EOF'
+mkdir -p "$1/usr/lib/modules/$version/kernel"
+echo "$version" > "$1/usr/lib/modules/$version/vmlinuz"
+echo "$version" > "$1/usr/lib/modules/$version/kernel/net.ko"
+EOF
+	publish kernel
+	ok "upgrade the kernel to $v" e upgrade
+	ok "kernel $v is started" [ "$(cat "$root/boot/moth/linux.efi")" = $v ]
+	[ $v != 1.1 ] || ok "modules of the fallback kernel 1.0 stay" [ -f "$root/usr/lib/modules/1.0/vmlinuz" ]
+done
+ok "modules of the fallback kernel 1.1 stay" [ -f "$root/usr/lib/modules/1.1/kernel/net.ko" ]
+ok "modules of the kernel before it are gone" [ ! -e "$root/usr/lib/modules/1.0" ]
+rm -f "$repo"/kernel-1.2-*
+index stable; e update
+ok "go back to the fallback kernel" e upgrade
+ok "its modules are there" [ -f "$root/usr/lib/modules/1.1/kernel/net.ko" ]
+
+# The shell reads the script while the package replaces it
+recipe self 1.0 "" <<'EOF'
+install -D -m 755 "$recipe/script" "$1/usr/bin/self"
+EOF
+cp "$top/emperor/emperor" "$dir/recipes/self/script"
+publish self; e install self
+echo 2.0 > "$dir/recipes/self/version"
+yes 'exit 99' | head -n 5000 > "$dir/recipes/self/script"
+publish self
+ok "emperor replaces itself" sh -c 'sh "$1/usr/bin/self" --root "$1" -y upgrade > "$2" 2>&1 < /dev/null' - "$root" "$dir/out"
+ok "the new script is there" grep -q "exit 99" "$root/usr/bin/self"
+ok "nothing left after replacing itself" e upgrade
+ok "and says so" says "up to date"
+
+cp "$repo/index" "$dir/index.old"; cp "$repo/index.sig" "$dir/index.old.sig"
+sleep 1; index stable; e update
+e channel rolling; index rolling
+ok "update from the first channel again" e update
+e channel stable
+cp "$dir/index.old" "$repo/index"; cp "$dir/index.old.sig" "$repo/index.sig"
+no "older index is refused after two changes of the channel" e update
+index stable
+: > "$root/var/lib/emperor/index"
+ok "an empty index after a power loss is replaced" e update
+
 echo "$passed passed, $failed failed"
 [ "$failed" = 0 ]

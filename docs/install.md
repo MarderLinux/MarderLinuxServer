@@ -145,7 +145,7 @@ At every start a menu is shown for 3 seconds. Then **MothLinuxServer** starts by
 
 After the first kernel update there is a second entry, **MothLinuxServer (previous kernel)**. Use it if the computer does not start any more after an update.
 
-The previous kernel is only meant for repairs. An update to a new kernel version removes the drivers that belonged to the old one. The disk, the keyboard and the login still work, but most network cards and the firewall do not.
+The previous kernel keeps its drivers until the next kernel update, so the network and the firewall work with it as before.
 
 Only one previous kernel is kept. [troubleshooting.md](troubleshooting.md#the-system-does-not-start-after-an-update) shows how to use it.
 

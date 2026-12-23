@@ -27,8 +27,10 @@ for file in *.moth.tar.zst; do
 		"${depends:--}" "$(value about | tr '\t' ' ')"
 done > "$tmp/all"
 
-# Keep the newest version of each package
-sort -t "$(printf '\t')" -k 1,1 -k 2,2Vr "$tmp/all" |
+# Keep the newest version of each package. Version and release are compared
+# one after the other, because 1.0-2 would come after 1.0p1-1 otherwise.
+awk -F '\t' '{ v = r = $2; sub(/-[^-]*$/, "", v); sub(/.*-/, "", r); print v "\t" r "\t" $0 }' "$tmp/all" |
+	sort -t "$(printf '\t')" -k 3,3 -k 1,1Vr -k 2,2Vr | cut -f 3- |
 	awk -F '\t' '!seen[$1]++' > "$tmp/packages"
 [ -s "$tmp/packages" ] || { echo "moth-index: no packages for $3 in $1" >&2; exit 1; }
 { echo "moth-index 1 $2 $3 $(date +%s)"; cat "$tmp/packages"; } > "$tmp/index"
