@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `#################...` | 166 of 187 |
 
-Last check: 2026-12-23 11:04 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 11:34 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -60,16 +60,16 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 | Time | Change |
 | --- | --- |
+| 23.12. 11:14 | Add the look of Moth OS for Plasma |
+| 23.12. 11:12 | Correct the build order |
+| 23.12. 11:12 | Add recipes for Qt 6, KDE Frameworks and Plasma |
+| 23.12. 11:05 | Containers: firewall rules and documentation |
 | 23.12. 11:03 | Add recipes for X11, LLVM and Mesa |
 | 23.12. 11:02 | Describe PHP, databases, NFS, disks and hardware |
 | 23.12. 10:57 | Readable theme and the same prompt in every shell |
 | 23.12. 10:55 | Describe the desktop |
 | 23.12. 10:53 | Moth OS: search, lock screen, screenshots, notifications, WiFi and sound |
 | 23.12. 10:51 | Copy the desktop files for the build |
-| 23.12. 10:50 | Add recipes for WiFi, sound, Bluetooth and small desktop programs |
-| 23.12. 10:00 | Installer: choose between server and desktop, find the firmware |
-| 23.12. 09:58 | Call the system Moth OS when the desktop is installed |
-| 23.12. 09:54 | Build the WiFi rules before the firmware |
 
 ## Screenshots
 
