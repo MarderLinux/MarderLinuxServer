@@ -8,3 +8,6 @@ cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -
 	-DCLANG_DEFAULT_PIE_ON_LINUX=ON -DCLANG_CONFIG_FILE_SYSTEM_DIR=/etc/clang -DLLVM_PARALLEL_LINK_JOBS=1
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install
+# Tells clang where to find the files of gcc
+mkdir -p "$1/etc/clang"
+echo "--gcc-triple=$(gcc -dumpmachine)" > "$1/etc/clang/x86_64-pc-linux-gnu.cfg"
