@@ -1,0 +1,6 @@
+tar -xf "$SOURCES/aardvark-dns-v$version-vendor.tar.gz" --no-same-owner
+mkdir -p .cargo
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "vendor"\n' > .cargo/config.toml
+export CARGO_HOME="$PWD/../cargo"
+cargo build --release --frozen
+install -D -m 755 target/release/aardvark-dns "$1/usr/lib/podman/aardvark-dns"

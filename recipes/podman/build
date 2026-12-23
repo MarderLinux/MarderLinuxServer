@@ -1,0 +1,28 @@
+export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOFLAGS="-mod=vendor -trimpath" HOME="$PWD/.."
+set -- "$1" PREFIX=/usr ETCDIR=/etc LIBEXECDIR=/usr/lib LIBEXECPODMAN=/usr/lib/podman \
+	BUILDTAGS="seccomp systemd libsqlite3 exclude_graphdriver_btrfs containers_image_openpgp"
+stage=$1
+shift
+make "$@" podman rootlessport quadlet
+make "$@" DESTDIR="$stage" install.bin install.systemd install.completions
+mkdir -p "$stage/etc/containers/registries.conf.d"
+echo '{ "default": [ { "type": "insecureAcceptAnything" } ] }' > "$stage/etc/containers/policy.json"
+cat > "$stage/etc/containers/registries.conf" <<'EOF'
+# Where short names such as "nginx" are looked for
+unqualified-search-registries = ["docker.io"]
+EOF
+# The firewall blocks forwarded connections, containers of root need some of them
+mkdir -p "$stage/etc/nftables.d" "$stage/usr/lib/systemd/system/nftables.service.d"
+cat > "$stage/etc/nftables.d/podman.nft" <<'EOF'
+# Containers may open connections and ask for names
+add rule inet filter forward iifname "podman*" accept
+add rule inet filter input iifname "podman*" meta l4proto { tcp, udp } th dport 53 accept
+# From outside, only answers and published ports are let through
+add rule inet filter forward oifname "podman*" ct state established,related accept
+add rule inet filter forward oifname "podman*" ct status dnat accept
+EOF
+# Loading the firewall again removes the rules of running containers
+cat > "$stage/usr/lib/systemd/system/nftables.service.d/podman.conf" <<'EOF'
+[Service]
+ExecReload=-/usr/bin/podman network reload --all
+EOF

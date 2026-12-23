@@ -205,6 +205,15 @@ installer
 base
 server
 development
+go
+rust
+crun
+conmon
+catatonit
+passt
+aardvark-dns
+netavark
+podman
 xcb-util
 xcb-util-keysyms
 xcb-util-wm

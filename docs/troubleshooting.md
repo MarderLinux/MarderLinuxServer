@@ -271,7 +271,7 @@ The system contains `en_US.UTF-8`, `de_DE.UTF-8` and `C.UTF-8`. Set one of them 
 
 ### The command `man` is missing
 
-There is no package for it yet. Most programs explain themselves with `--help`.
+Install it with `sudo emperor install man-db man-pages`. Most programs also explain themselves with `--help`.
 
 ## Reporting a problem
 

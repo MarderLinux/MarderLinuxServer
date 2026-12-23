@@ -1,0 +1,3 @@
+./configure $options --disable-criu
+make
+make DESTDIR="$1" install
