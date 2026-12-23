@@ -1,3 +1,5 @@
+# The code before the kernel only works with the flags of GRUB
+unset CFLAGS CXXFLAGS
 ./configure --prefix=/usr --target=i386 --with-platform=pc --disable-werror --disable-nls \
 	--disable-efiemu --disable-grub-mkfont --disable-grub-mount --disable-device-mapper --disable-libzfs
 make
