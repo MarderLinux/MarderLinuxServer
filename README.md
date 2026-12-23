@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building kwallet**
+**Building kio**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `###############.....` | 435 of 570 |
+| 3. Packages | `###############.....` | 445 of 570 |
 
-Last check: 2026-12-23 23:06 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 23:16 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
