@@ -1,6 +1,6 @@
 # Using Moth OS
 
-This is the small first desktop of Moth OS. It has windows, a program search, WiFi, sound and Bluetooth. KDE Plasma is planned as the full desktop.
+This is the small first desktop of Moth OS. It has windows, a program search, WiFi, sound and Bluetooth. KDE Plasma as the full desktop is in progress.
 
 Log in on the screen and type:
 
@@ -17,7 +17,7 @@ A right click on the background opens the menu.
 | Super + Space, Super + D | Search and start programs |
 | Super + Enter | Terminal |
 | Super + Left, Super + Right | Window on one half of the screen |
-| Super + Up | Window on the full screen and back |
+| Super + Up | Maximize the window and back |
 | Super + Q | Close the window |
 | Super + L | Lock the screen |
 | Print | Picture of the screen |
@@ -66,7 +66,7 @@ Then type `power on`, `scan on`, and with the address that appears `pair ADDRESS
 wlr-randr --output HDMI-A-1 --mode 1920x1080 --scale 1.25
 ```
 
-This lasts until you log out. To keep it, add the command to `~/.config/labwc/autostart`.
+This lasts until you log out. To keep it, copy `/etc/xdg/labwc/autostart` to `~/.config/labwc/autostart` and add the command at the end. Your file replaces the one of the system, so the lines that are there have to stay.
 
 ## Your own settings
 

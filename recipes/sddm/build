@@ -3,3 +3,6 @@ cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -
 	-DBUILD_WITH_QT6=ON -DBUILD_MAN_PAGES=OFF -DCMAKE_INSTALL_LIBEXECDIR=lib/sddm -DDBUS_CONFIG_DIR=/usr/share/dbus-1/system.d -DDBUS_CONFIG_FILENAME=sddm_org.freedesktop.DisplayManager.conf -DNO_SYSTEMD=OFF -DUID_MIN=1000 -DUID_MAX=60000
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install
+# Upstream names files of other distributions
+sed -i 's/system-local-login$/system-auth/; s/system-login$/system-auth/' $(find "$1" -path '*pam.d/sddm*' -type f)
+! grep -rl 'system-.*login' $(find "$1" -name pam.d)

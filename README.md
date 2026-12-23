@@ -11,7 +11,7 @@ An independent Linux distribution for servers and everyday PCs. It is not based 
 | **For** | Desktop PCs and laptops | Servers and home servers |
 | **Interface** | Graphical desktop | Text console and SSH |
 | **Default channel** | rolling | stable |
-| **Installer** | Graphical | Text |
+| **Installer** | Text, graphical planned | Text |
 | **Focus** | Everyday use, gaming, programming | Web, game servers, containers, storage |
 
 Both editions use the same recipes, the same package manager and the same repositories. They differ in the packages they start with and in their default settings.

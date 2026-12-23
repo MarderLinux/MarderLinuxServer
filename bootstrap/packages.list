@@ -200,7 +200,6 @@ swaylock
 swayidle
 wlr-randr
 moth-backgrounds
-moth-desktop
 installer
 base
 server
@@ -252,6 +251,7 @@ lcms2
 libei
 duktape
 polkit
+moth-desktop
 shared-mime-info
 libogg
 libvorbis

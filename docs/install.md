@@ -14,7 +14,7 @@ This page takes you from an image file to a running server. The installer works 
 | Start mode | UEFI or the old BIOS mode. An installed disk starts in both. |
 | Secure Boot | Off. The boot files are not signed. |
 | Disk | At least 4 GB, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines and many RAID controllers of servers, for example HPE Smart Array. Create the RAID volume in the menu of the controller first. |
-| Network | A cable. There is no package for WiFi yet. |
+| Network | A cable during the installation. The desktop supports [WiFi](desktop.md#wifi) afterwards. |
 | USB stick | 8 GB. Everything on it is erased. |
 
 The installer takes all packages from the stick, so it does not need the internet.
@@ -126,7 +126,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 The desktop is new and still small: windows, a menu with a right click on the background, and a terminal. Log in and type `moth-desktop` to start it.
 
-Many WiFi, graphics and sound chips need firmware that is not free software. For the desktop the installer looks at your hardware and adds only the packages that it needs. It names each of them, and it also says when one is not on the stick.
+Many WiFi, graphics and sound chips need firmware that is not free software. The installer looks at your hardware and adds only the packages that it needs: for network cards in both systems, for graphics, WiFi and sound with the desktop. It names each of them, and it also says when one is not on the stick.
 
 ## What the installer sets up
 
