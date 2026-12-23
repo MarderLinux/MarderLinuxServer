@@ -1,0 +1,10 @@
+cmake
+extra-cmake-modules
+gettext
+ninja
+pkgconf
+plasma-wayland-protocols
+python
+vulkan-headers
+wayland-protocols
+xwayland

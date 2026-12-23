@@ -1,0 +1,3 @@
+./configure $options --disable-external-libs --disable-mpeg --disable-sqlite --disable-alsa --disable-full-suite
+make
+make DESTDIR="$1" install

@@ -1,0 +1,4 @@
+mkdir -p "$1/usr/share/sounds/freedesktop"
+cp index.theme "$1/usr/share/sounds/freedesktop/"
+cp -R stereo "$1/usr/share/sounds/freedesktop/"
+rm -f "$1"/usr/share/sounds/freedesktop/stereo/Makefile*

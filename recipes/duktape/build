@@ -1,0 +1,4 @@
+make -f Makefile.sharedlibrary INSTALL_PREFIX=/usr
+mkdir -p "$1/usr/lib/pkgconfig" "$1/usr/include"
+make -f Makefile.sharedlibrary INSTALL_PREFIX="$1/usr" install
+sed "s|$1||g" -i "$1/usr/lib/pkgconfig/duktape.pc"

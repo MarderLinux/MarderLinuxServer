@@ -1,0 +1,7 @@
+bzip2
+gcc-libs
+glibc
+icu
+xz
+zlib
+zstd

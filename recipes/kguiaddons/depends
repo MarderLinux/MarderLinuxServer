@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+libx11
+qt6-base
+wayland

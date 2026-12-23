@@ -1,0 +1,5 @@
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SYSCONFDIR=/etc -DCMAKE_SKIP_INSTALL_RPATH=ON \
+	-Djbig=OFF -Dlibdeflate=OFF -Dlerc=OFF -Dwebp=OFF -Dtiff-tests=OFF -Dtiff-docs=OFF -Dtiff-contrib=OFF
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

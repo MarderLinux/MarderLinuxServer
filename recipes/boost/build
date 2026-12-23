@@ -1,0 +1,3 @@
+./bootstrap.sh --prefix=/usr --with-icu --with-python=
+./b2 -j "$JOBS" --prefix="$1/usr" --libdir="$1/usr/lib" --without-python --without-mpi --without-graph_parallel \
+	variant=release debug-symbols=off threading=multi runtime-link=shared link=shared toolset=gcc cxxflags="$CXXFLAGS" linkflags="$LDFLAGS" install

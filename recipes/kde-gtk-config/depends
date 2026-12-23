@@ -1,0 +1,13 @@
+bash
+gcc-libs
+glib
+glibc
+kcolorscheme
+kconfig
+kcoreaddons
+kdbusaddons
+kdecoration
+kguiaddons
+kwindowsystem
+qt6-base
+qt6-svg

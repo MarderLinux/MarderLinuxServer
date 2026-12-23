@@ -1,0 +1,9 @@
+gcc-libs
+glibc
+karchive
+kcolorscheme
+kconfig
+kcoreaddons
+kguiaddons
+qt6-base
+qt6-svg

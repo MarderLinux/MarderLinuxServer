@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+kcoreaddons
+kwindowsystem
+polkit-qt
+qt6-base

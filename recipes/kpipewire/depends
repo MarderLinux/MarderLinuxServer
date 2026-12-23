@@ -1,0 +1,11 @@
+gcc-libs
+glibc
+kcoreaddons
+ki18n
+libdrm
+libepoxy
+libva
+mesa
+pipewire
+qt6-base
+qt6-declarative

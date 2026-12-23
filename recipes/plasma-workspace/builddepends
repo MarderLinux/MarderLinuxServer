@@ -1,0 +1,9 @@
+baloo
+cmake
+extra-cmake-modules
+gettext
+ninja
+pkgconf
+plasma-wayland-protocols
+python
+qcoro

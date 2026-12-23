@@ -1,0 +1,13 @@
+gcc-libs
+glibc
+kconfig
+kcoreaddons
+kcrash
+kdbusaddons
+kfilemetadata
+ki18n
+kidletime
+kio
+lmdb
+qt6-base
+solid

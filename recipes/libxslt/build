@@ -1,0 +1,3 @@
+./configure $options --without-python --without-crypto
+make
+make DESTDIR="$1" install

@@ -1,0 +1,5 @@
+# Newer compilers refuse an old test in configure
+sed -i 's/void g(){}/void g(int,t1 const*,t1,t2,t1 const*,int){}/' configure
+./configure $options --enable-cxx --enable-fat
+make
+make DESTDIR="$1" install

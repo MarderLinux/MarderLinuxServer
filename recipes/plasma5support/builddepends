@@ -1,0 +1,8 @@
+cmake
+extra-cmake-modules
+gettext
+ninja
+pkgconf
+plasma-activities
+python
+qt6-tools

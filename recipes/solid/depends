@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+qt6-base
+systemd-libs
+upower
+util-linux

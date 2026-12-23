@@ -1,0 +1,10 @@
+cmake
+git
+libxrandr
+ninja
+perl
+pkgconf
+python
+qt6-declarative
+qt6-shadertools
+vulkan-headers

@@ -1,0 +1,8 @@
+gcc-libs
+glibc
+karchive
+kcodecs
+kconfig
+kcoreaddons
+ki18n
+qt6-base

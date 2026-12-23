@@ -1,0 +1,9 @@
+cmake
+git
+llvm
+ninja
+perl
+pkgconf
+python
+qt6-declarative
+vulkan-headers

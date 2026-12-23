@@ -1,0 +1,11 @@
+cd libraries/liblmdb
+make prefix=/usr XCFLAGS="$CFLAGS"
+make prefix=/usr DESTDIR="$1" install
+rm -f "$1/usr/lib/liblmdb.a"
+mkdir -p "$1/usr/lib/pkgconfig"
+cat > "$1/usr/lib/pkgconfig/lmdb.pc" <<EOF
+Name: lmdb
+Description: Small and fast database
+Version: $version
+Libs: -llmdb
+EOF

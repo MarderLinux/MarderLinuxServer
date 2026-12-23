@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+libpulse
+pipewire
+qt6-base

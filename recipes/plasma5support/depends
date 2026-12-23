@@ -1,0 +1,17 @@
+gcc-libs
+glibc
+kconfig
+kcoreaddons
+kguiaddons
+kholidays
+ki18n
+kidletime
+kio
+kjobwidgets
+knotifications
+kservice
+kunitconversion
+libksysguard
+qt6-base
+qt6-declarative
+solid

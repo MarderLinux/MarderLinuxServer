@@ -1,0 +1,11 @@
+gcc-libs
+glibc
+kconfig
+kcoreaddons
+kcrash
+kglobalaccel
+ki18n
+kio
+kservice
+kxmlgui
+qt6-base

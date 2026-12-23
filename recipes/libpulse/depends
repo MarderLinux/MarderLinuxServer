@@ -1,0 +1,5 @@
+dbus
+glib
+glibc
+libsndfile
+systemd-libs

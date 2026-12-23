@@ -1,0 +1,9 @@
+gcc-libs
+glibc
+kconfig
+kcoreaddons
+kglobalaccel
+kio
+kjobwidgets
+kservice
+qt6-base
