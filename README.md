@@ -44,11 +44,17 @@ There are two channels, and you can switch between them:
 - **rolling** gets new versions as soon as they are built and tested.
 - **stable** gets fewer, longer-tested updates and security fixes.
 
-[docs/emperor.md](docs/emperor.md) describes emperor and how packages are built.
+[docs/emperor.md](docs/emperor.md) describes emperor, and [docs/recipes.md](docs/recipes.md) how packages are built.
+
+## Handbook
+
+- [Installation](docs/install.md)
+- [Running a server](docs/server.md): updates, users, network, SSH, firewall, web server, backup
+- [Troubleshooting](docs/troubleshooting.md)
 
 ## Security
 
-The defaults are meant to be safe: a password is required, the firewall is on, SSH is off and root cannot log in directly. The installer offers disk encryption, and an expert mode for those who want to decide everything themselves.
+The defaults are meant to be safe: a password is required, the firewall is on, SSH is off and root cannot log in directly. Disk encryption and an expert mode for those who want to decide everything themselves are planned.
 
 Drivers and firmware that are not free software are allowed where hardware needs them. They live in separate, clearly marked packages.
 

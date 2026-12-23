@@ -18,7 +18,7 @@ ln -s /proc/self/mounts etc/mtab
 cat > usr/lib/os-release <<'EOF'
 NAME="MothLinuxServer"
 ID=mothlinuxserver
-PRETTY_NAME="MothLinuxServer (rolling)"
+PRETTY_NAME="MothLinuxServer"
 HOME_URL="https://github.com/MothLinuxServer"
 BUG_REPORT_URL="https://github.com/MothLinuxServer/MothLinuxServer/issues"
 EOF

@@ -1,0 +1,189 @@
+# Installing MothLinuxServer
+
+> **Status: early development.** There is no public image and no public package repository yet, and the server edition is not finished. Do not use it for data you cannot lose.
+
+This page takes you from an image file to a running server. The installer works with text and the keyboard only.
+
+**The installer erases the whole disk you choose.** It cannot keep another system, shrink a partition or encrypt the disk. Save your data first.
+
+## What you need
+
+| | |
+| --- | --- |
+| Processor | 64-bit Intel or AMD (x86_64) |
+| Start mode | UEFI. The installed system cannot start in the old BIOS mode. |
+| Secure Boot | Off. The boot files are not signed. |
+| Disk | At least 4 GB, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines. |
+| Network | A cable. There is no package for WiFi yet. |
+| USB stick | 8 GB. Everything on it is erased. |
+
+The installer takes all packages from the stick, so it does not need the internet.
+
+A virtual machine is the easiest way to try it. Set the machine to UEFI and turn Secure Boot off.
+
+## Getting an image
+
+There is no image to download yet. If you have built the packages yourself, the script `bootstrap/image.sh` from the source repository makes an image on a Linux system:
+
+```sh
+sudo env INSTALLER=1 sh bootstrap/image.sh PACKAGES moth.pem mothlinuxserver.img server installer
+```
+
+- `PACKAGES` is the directory with the packages and their signed index.
+- `moth.pem` is the public key that belongs to it. The name must end with `.pem`.
+- `INSTALLER=1` copies the packages into the image, where the installer looks for them.
+- `server installer` are the packages the stick itself runs with.
+
+The image is 4 GiB. If the packages need more room, add for example `SIZE=8192` (in MiB) after `env`.
+
+## Writing the image to a stick
+
+Do not copy the file onto the stick like a normal file. It has to be written byte by byte.
+
+### On Windows
+
+1. Install [Rufus](https://rufus.ie) or [balenaEtcher](https://etcher.balena.io).
+2. Plug in the stick and close all windows that show it.
+3. Choose the image file and the stick. Check the size, so that you do not pick another disk.
+4. Start. If Rufus asks for a mode, choose **DD**.
+5. Windows may offer to format the stick afterwards. Say no.
+
+### On Linux
+
+1. Plug in the stick and find its name:
+
+   ```sh
+   lsblk -dpo NAME,SIZE,MODEL
+   ```
+
+2. Write the image. Replace `/dev/sdX` with the name of the stick, without a number at the end. **The wrong name destroys another disk.**
+
+   ```sh
+   sudo umount /dev/sdX?*
+   sudo dd if=mothlinuxserver.img of=/dev/sdX bs=4M conv=fsync status=progress
+   ```
+
+   The first command may say that something is not mounted. That is fine.
+
+3. When `dd` is finished, remove the stick.
+
+## Starting from the stick
+
+1. Plug in the stick and turn the computer on.
+2. Open the boot menu of the computer. The key is often F8, F11, F12 or Esc.
+3. Choose the stick. If it appears twice, take the entry with **UEFI**.
+4. Log in as `moth`. The password is `moth` too, unless the image was made with another one.
+5. Start the installer:
+
+   ```sh
+   sudo moth-install
+   ```
+
+   `sudo` asks for the password of `moth` again. You do not see anything while you type a password. This is normal.
+
+Until you change it, the keyboard has the US layout.
+
+## The questions
+
+The value in square brackets is used when you only press Enter. If an answer is not possible, the installer says why and asks again.
+
+| Question | Default | What to type |
+| --- | --- | --- |
+| Keyboard | `us` | Layout of your keyboard, for example `us`, `de-latin1` or `fr`. It is active at once. If the installer says that the layout is not known, stop with Ctrl+C and start again with another name. |
+| Disk to install on | none | The name from the list above the question, for example `/dev/sda` or only `sda`. Disks that are in use, such as the stick, are refused. |
+| Name of this computer | `moth` | Small letters, digits and hyphens. |
+| Your user name | none | Small letters, digits, hyphens and underscores, at most 31 characters. It cannot begin with a digit. |
+| Password for NAME | none | At least 8 characters. You type it twice. |
+| Language | `en_US.UTF-8` | `en_US.UTF-8`, `de_DE.UTF-8` or `C.UTF-8`. |
+| Time zone | `UTC` | A region and city, for example `Europe/Berlin` or `America/New_York`. |
+| Channel (rolling or stable) | `stable` | Where updates come from later, see below. |
+| Allow remote login with SSH (yes or no) | `no` | `yes` turns SSH on. You can also do this later. |
+| Type /dev/... to continue | none | The name of the disk once more. Anything else stops the installer. |
+
+Nothing on the disk changes before the last question. The installer shows once more what is on the disk. After you confirm, everything on it is deleted.
+
+### Which channel
+
+**stable** gets fewer, longer-tested updates and suits servers. **rolling** gets new versions as soon as they are tested. The packages on the stick are the same for both. You can change the channel later with `emperor channel`.
+
+## What the installer sets up
+
+- One partition of 1 GiB for the boot files (`/boot`) and one ext4 partition for everything else. There is no swap.
+- The package `server`: the base system and OpenSSH.
+- Your user, who may use `sudo`. The user `root` has no usable password.
+- Automatic network settings (DHCP) on every wired connection.
+- A firewall that blocks incoming connections. Ping and port 22 for SSH are open. As long as SSH is off, nothing answers on port 22.
+- The clock is set through the internet.
+
+## First start
+
+1. Wait for the message `MothLinuxServer is installed.`
+2. Turn the computer off, remove the stick and turn the computer on again:
+
+   ```sh
+   sudo poweroff
+   ```
+
+3. Log in with your own user name and password.
+4. Look for the address of the computer:
+
+   ```sh
+   ip address
+   ```
+
+5. Check that all services have started. The list should be empty:
+
+   ```sh
+   systemctl --failed
+   ```
+
+The installed system does not know any package server. [server.md](server.md#updates) explains how to enter one, and how to go on from here.
+
+## The boot menu
+
+At every start a menu is shown for 3 seconds. Then **MothLinuxServer** starts by itself. Press an arrow key to stop the clock, and Enter to start the marked entry.
+
+After the first kernel update there is a second entry, **MothLinuxServer (previous kernel)**. Use it if the computer does not start any more after an update.
+
+The previous kernel is only meant for repairs. An update to a new kernel version removes the drivers that belonged to the old one. The disk, the keyboard and the login still work, but most network cards and the firewall do not.
+
+Only one previous kernel is kept. [troubleshooting.md](troubleshooting.md#the-system-does-not-start-after-an-update) shows how to use it.
+
+## Installing without questions
+
+You can write the answers into a file. This is useful for several machines or for tests.
+
+```
+keymap=us
+disk=/dev/sda
+hostname=moth
+user=anna
+password=a-long-password
+locale=en_US.UTF-8
+timezone=Europe/Berlin
+channel=stable
+ssh=yes
+packages=server
+confirm=/dev/sda
+```
+
+```sh
+sudo moth-install --answers answers.txt
+```
+
+- Write `name=value` without spaces around `=` and without quotes.
+- Better use a name from `/dev/disk/by-id` for `disk`. Names such as `/dev/sda` can belong to another disk after a restart.
+- `disk`, `user`, `password` and `confirm` are required. The others have the defaults from the table above.
+- `confirm` must name the same disk as `disk`.
+- `packages` exists only here. It is a list with spaces between the names, and the default is `server`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
+- **The installer erases the disk without asking again.** Wrong answers stop it before that, but a package that is not on the stick is only noticed after the disk was erased.
+- `firmware=any` turns off the check for UEFI. The installed system still needs UEFI to start.
+- The file contains your password as plain text. Delete it afterwards.
+
+## Other options
+
+| Option | Meaning |
+| --- | --- |
+| `--repository DIR` | Take the packages from this directory instead of `/usr/share/moth/repository` |
+| `--key FILE` | Check the packages with this public key. The name must end with `.pem`. Without the option the installer uses the key in `/etc/emperor/keys`, if there is exactly one. |
+| `--help` | Show a short help |

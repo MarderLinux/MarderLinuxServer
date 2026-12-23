@@ -29,10 +29,20 @@ table inet filter {
 		type filter hook forward priority filter; policy drop;
 	}
 }
-
-include "/etc/nftables.d/*.nft"
 EOF
 mkdir "$1/etc/nftables.d"
+mkdir -p "$1/usr/lib/nftables"
+cat > "$1/usr/lib/nftables/load" <<'EOF'
+#!/usr/bin/sh
+# Loads the closed firewall first, so a mistake in one file cannot open all ports
+nft -f /etc/nftables.conf || exit 1
+result=0
+for file in /etc/nftables.d/*.nft; do
+	[ ! -f "$file" ] || nft -f "$file" || result=1
+done
+exit $result
+EOF
+chmod 755 "$1/usr/lib/nftables/load"
 cat > "$1/usr/lib/systemd/system/nftables.service" <<'EOF'
 [Unit]
 Description=Firewall
@@ -44,8 +54,8 @@ After=systemd-modules-load.service local-fs.target
 [Service]
 Type=oneshot
 RemainAfterExit=yes
-ExecStart=/usr/bin/nft -f /etc/nftables.conf
-ExecReload=/usr/bin/nft -f /etc/nftables.conf
+ExecStart=/usr/lib/nftables/load
+ExecReload=/usr/lib/nftables/load
 
 [Install]
 WantedBy=sysinit.target
