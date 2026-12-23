@@ -237,9 +237,8 @@ cmd_install() {
 	done
 	# shellcheck disable=SC2086
 	resolve $names > "$tmp/plan" || exit 1
+	if [ -s "$tmp/plan" ]; then transaction "$names"; else triggers; say "Already installed."; fi
 	for name in $names; do rm -f "$db/installed/$name/auto"; done
-	if [ ! -s "$tmp/plan" ]; then triggers; say "Already installed."; return; fi
-	transaction "$names"
 }
 
 cmd_upgrade() {
@@ -270,6 +269,7 @@ transaction() {
 	chmod 700 "$stages"
 	: > "$tmp/new"
 	: > "$tmp/before"
+	: > "$tmp/half"
 	while IFS=$tab read -r name version parch _; do
 		mkdir "$stages/$name"
 		zstd -dcq "$cache/$name-$version-$parch.moth.tar.zst" |
@@ -284,6 +284,7 @@ transaction() {
 		awk -F "$tab" -v n="$name" '{ print n "\t" $1 "\t" $3 }' "$tmp/meta/$name/files" >> "$tmp/new"
 		old=$db/installed/$name
 		[ ! -f "$old/files" ] || cat "$old/files" >> "$tmp/before"
+		[ ! -f "$db/pending/$name/files" ] || cat "$db/pending/$name/files" >> "$tmp/half"
 		case $wanted in
 		*" $name "*) ;;
 		*) if [ ! -d "$old" ] || [ -f "$old/auto" ]; then : > "$tmp/meta/$name/auto"; fi ;;
@@ -418,12 +419,14 @@ commit() {
 
 	# Keep changed settings
 	awk -F "$tab" 'FILENAME == ARGV[1] { was[$3] = $1 ":" $2; next }
-		$1 != "d" && $3 ~ /^\/etc\// { print $1 ":" $2 "\t" (($3 in was) ? was[$3] : "-") "\t" $3 }
-		' "$tmp/before" "$new/files" > "$tmp/etc"
-	while IFS=$tab read -r new_content old_content path; do
+		FILENAME == ARGV[2] { half[$3] = $1 ":" $2; next }
+		$1 != "d" && $3 ~ /^\/etc\// {
+			print $1 ":" $2 "\t" (($3 in was) ? was[$3] : "-") "\t" (($3 in half) ? half[$3] : "-") "\t" $3
+		}' "$tmp/before" "$tmp/half" "$new/files" > "$tmp/etc"
+	while IFS=$tab read -r new_content old_content half_content path; do
 		now=$(content "$root$path")
 		case $now in
-		"$new_content"|"$old_content") continue ;;
+		"$new_content"|"$old_content"|"$half_content") continue ;;
 		"") [ "$old_content" != - ] || continue ;;
 		esac
 		if [ "$new_content" = "$old_content" ]; then
@@ -468,6 +471,7 @@ finish() {
 		END { print found }' "$tmp/keep" "$tmp/before")
 	held=$db/pending/old-modules
 	[ -z "$kernel" ] || [ ! -f "$held/files" ] || cat "$held/files" >> "$tmp/before"
+	cat "$tmp/half" >> "$tmp/before"
 	: > "$tmp/held"
 	awk -F "$tab" -v kernel="$kernel" -v held="$tmp/held" '
 		FILENAME == ARGV[1] { keep[$2] = $1; next }
@@ -499,7 +503,15 @@ finish() {
 
 delete_files() {
 	cut -f 3 "$1" >> "$db/changed"
+	real_root=$(cd "$root/" && pwd -P)
 	while IFS=$tab read -r type data path; do
+		if [ -n "$root" ] && [ "$type" != d ]; then
+			real=$(cd "$root${path%/*}/" 2>/dev/null && pwd -P) || continue
+			case $real/ in
+			"${real_root%/}"/*) ;;
+			*) warn "keeping $path because its directory is outside of $root"; continue ;;
+			esac
+		fi
 		case $type:$path in
 		d:*) continue ;;
 		?:/etc/*)
@@ -510,7 +522,8 @@ delete_files() {
 			esac ;;
 		esac
 		printf '%s\0' "$root$path"
-	done < "$1" | xargs -0 -r rm -f
+	done < "$1" > "$tmp/delete"
+	xargs -0 -r rm -f < "$tmp/delete"
 	awk -F "$tab" '$1 == "d" { print $3 }' "$1" | sort -r | while IFS= read -r path; do
 		[ -L "$root$path" ] || rmdir "$root$path" 2>/dev/null || true
 	done
@@ -721,7 +734,7 @@ main() {
 	while [ $# -gt 0 ]; do
 		case $1 in
 		-y|--yes) yes=1 ;;
-		--root) [ $# -gt 1 ] || die "--root needs a directory"; root=${2%/}; shift ;;
+		--root) [ -n "${2:-}" ] || die "--root needs a directory"; root=${2%/}; shift ;;
 		--overwrite) overwrite=1 ;;
 		--unsigned) unsigned=1 ;;
 		-h|--help) usage; exit 0 ;;

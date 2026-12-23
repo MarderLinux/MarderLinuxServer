@@ -199,6 +199,8 @@ ok "the new kernel is started" [ "$(cat "$root/boot/moth/linux.efi")" = new ]
 ok "the old kernel is kept" [ "$(cat "$root/boot/moth/previous.efi")" = old ]
 ok "the old kernel is in the menu" grep -q '^linux /moth/previous.efi' "$root/boot/loader/entries/moth-previous.conf"
 
+if sh "$top/emperor/emperor" -y --root "" remove app > "$dir/out" 2>&1; then r=1; else r=0; fi
+result $r "an empty name for --root is refused"
 no "essential package stays" e remove base
 no "needed package stays" e remove lib
 ok "remove" e remove app
@@ -464,6 +466,47 @@ ok "old library is gone now" [ ! -e "$root/usr/lib/libold.so.1" ]
 ok "new library is there" [ -f "$root/usr/lib/libold.so.2" ]
 ok "new setting is next to the changed one" [ "$(cat "$root/etc/olduser.conf.new")" = 2 ]
 ok "no pending record is left" [ -z "$(ls -A "$root/var/lib/emperor/pending")" ]
+
+# Version 2 was interrupted, then version 3 comes
+recipe skip 1.0 "" <<'EOF'
+mkdir -p "$1/etc" "$1/usr/share/skip"
+echo 1 > "$1/etc/skip.conf"
+echo 1 > "$1/usr/share/skip/one"
+EOF
+publish skip; e install skip
+mkdir -p "$root/var/lib/emperor/pending/skip"
+echo 2 > "$root/etc/skip.conf"; echo 2 > "$root/usr/share/skip/two"
+printf 'f\t%s\t/etc/skip.conf\nf\t0\t/usr/share/skip/two\nd\t755\t/usr/share/skip\n' \
+	"$(sha256sum < "$root/etc/skip.conf" | cut -d ' ' -f 1)" > "$root/var/lib/emperor/pending/skip/files"
+recipe skip 3.0 "" <<'EOF'
+mkdir -p "$1/etc" "$1/usr/share/skip"
+echo 3 > "$1/etc/skip.conf"
+echo 3 > "$1/usr/share/skip/three"
+EOF
+publish skip
+ok "upgrade past an interrupted version" e upgrade
+ok "only files of the newest version are there" [ "$(ls "$root/usr/share/skip")" = three ]
+ok "its setting is not seen as changed" [ "$(cat "$root/etc/skip.conf")" = 3 ]
+ok "no second setting is left" [ ! -e "$root/etc/skip.conf.new" ]
+mv "$root/usr/share/skip" "$dir/skip"; ln -s "$dir/skip" "$root/usr/share/skip"
+ok "remove a package whose directory leads out of the root" e remove skip
+ok "nothing is deleted outside" [ -f "$dir/skip/three" ]
+rm -f "$root/usr/share/skip"
+
+# No to the question must not change the mark of a dependency
+recipe need 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/need"
+EOF
+recipe user 1.0 need <<'EOF'
+mkdir -p "$1/usr/share/user"
+EOF
+publish need user; e install user
+sh "$top/emperor/emperor" --root "$root" install need first > "$dir/out" 2>&1 < /dev/null
+e list
+ok "no keeps the mark of a dependency" says "need 1.0-1 (dependency)"
+e install need; e list
+ok "asking for it removes the mark" says "^need 1.0-1$"
+e remove user need
 
 mv "$root/var/lib/emperor/installed/twins" "$root/var/lib/emperor/ready"
 ok "record that was being exchanged is found" e install twins
