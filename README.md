@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**BIOS-Start fertig und auf main. Jetzt: neue Server-Pakete**
+**Building linux**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `####################` | 166 of 166 |
+| 3. Packages | `#################...` | 166 of 187 |
 
-Last check: 2026-12-23 10:52 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 11:04 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -60,6 +60,8 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 | Time | Change |
 | --- | --- |
+| 23.12. 11:03 | Add recipes for X11, LLVM and Mesa |
+| 23.12. 11:02 | Describe PHP, databases, NFS, disks and hardware |
 | 23.12. 10:57 | Readable theme and the same prompt in every shell |
 | 23.12. 10:55 | Describe the desktop |
 | 23.12. 10:53 | Moth OS: search, lock screen, screenshots, notifications, WiFi and sound |
@@ -68,8 +70,6 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 | 23.12. 10:00 | Installer: choose between server and desktop, find the firmware |
 | 23.12. 09:58 | Call the system Moth OS when the desktop is installed |
 | 23.12. 09:54 | Build the WiFi rules before the firmware |
-| 23.12. 09:53 | Add firmware for sound of Intel laptops and the rules for WiFi |
-| 23.12. 09:52 | Split the firmware into packages for each kind of device |
 
 ## Screenshots
 
