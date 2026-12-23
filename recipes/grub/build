@@ -1,5 +1,7 @@
-# The code before the kernel only works with the flags of GRUB
+# GRUB chooses its own flags for code that runs without a kernel
 unset CFLAGS CXXFLAGS
+# With --image-base new linkers put the ELF header in front of the start address
+export ax_cv_check_ldflags___Wl___image_base_0x400000=no
 ./configure --prefix=/usr --target=i386 --with-platform=pc --disable-werror --disable-nls \
 	--disable-efiemu --disable-grub-mkfont --disable-grub-mount --disable-device-mapper --disable-libzfs
 make
