@@ -1,0 +1,22 @@
+{
+	"logo": {
+		"type": "file",
+		"source": "/usr/share/moth/logo.txt",
+		"color": { "1": "38;2;255;226;168", "2": "38;2;141;123;192", "3": "38;2;239;176;74" },
+		"padding": { "top": 1, "left": 1, "right": 3 }
+	},
+	"display": {
+		"disableLinewrap": true,
+		"color": { "keys": "38;2;239;176;74", "title": "38;2;255;226;168" }
+	},
+	"modules": [
+		"title", "separator", "os", "host", "kernel", "uptime",
+		{
+			"type": "command",
+			"key": "Packages",
+			"text": "ls /var/lib/emperor/installed | wc -l",
+			"format": "{result} (emperor)"
+		},
+		"shell", "terminal", "cpu", "gpu", "memory", "swap", "disk", "localip", "break", "colors"
+	]
+}
