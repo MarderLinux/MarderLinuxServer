@@ -1,0 +1,7 @@
+# Draws with the processor, so it works without a driver for the graphics card
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dwerror=false -Drenderers= -Dallocators= -Dbackends=drm,libinput -Dxwayland=disabled \
+	-Dexamples=false -Dcolor-management=disabled -Dlibliftoff=disabled -Dsession=enabled
+ninja -C build
+DESTDIR="$1" ninja -C build install

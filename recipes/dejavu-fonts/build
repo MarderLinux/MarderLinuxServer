@@ -1,0 +1,6 @@
+mkdir -p "$1/usr/share/fonts/dejavu" "$1/usr/share/fontconfig/conf.avail" "$1/etc/fonts/conf.d"
+cp ttf/*.ttf "$1/usr/share/fonts/dejavu/"
+cp fontconfig/*.conf "$1/usr/share/fontconfig/conf.avail/"
+for file in fontconfig/*.conf; do
+	ln -s "/usr/share/fontconfig/conf.avail/${file##*/}" "$1/etc/fonts/conf.d/${file##*/}"
+done

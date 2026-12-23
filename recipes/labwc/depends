@@ -1,0 +1,11 @@
+cairo
+glib
+glibc
+libinput
+libpng
+libxkbcommon
+libxml2
+pango
+pixman
+wayland
+wlroots

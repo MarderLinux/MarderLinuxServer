@@ -1,0 +1,9 @@
+glibc
+libdisplay-info
+libdrm
+libinput
+libxkbcommon
+pixman
+seatd
+systemd-libs
+wayland

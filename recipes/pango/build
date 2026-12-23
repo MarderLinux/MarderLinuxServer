@@ -1,0 +1,6 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dintrospection=disabled -Dxft=disabled -Dlibthai=disabled -Dsysprof=disabled -Dman-pages=false \
+	-Ddocumentation=false -Dbuild-testsuite=false -Dbuild-examples=false -Dcairo=enabled -Dfontconfig=enabled -Dfreetype=enabled
+ninja -C build
+DESTDIR="$1" ninja -C build install
