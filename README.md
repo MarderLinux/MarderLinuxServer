@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building knewstuff**
+**Building bluedevil**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `################....` | 458 of 570 |
+| 3. Packages | `################....` | 460 of 570 |
 
-Last check: 2026-12-24 00:17 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 00:27 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,8 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 00:27 | fastfetch: show the marten |
+| 24.12. 00:26 | Rename the editions to MarderLinuxServer and MarderLinuxOS |
 | 23.12. 23:03 | Start the small desktop on computers with a graphics card, let the installer ask again after a wrong disk name |
 | 23.12. 21:35 | installer: reserve the user name uuidd |
 | 23.12. 21:33 | image.sh: write ISO images that also start from sticks with Ventoy |
@@ -78,8 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 21:15 | zxing-cpp: leave out the interface for C, it needs stb |
 | 23.12. 21:14 | zxing-cpp: new package, prison and spectacle need it to read barcodes |
 | 23.12. 19:27 | Correct the handbook and shorten descriptions |
-| 23.12. 19:27 | plasma: keep the default favorites in the start menu |
-| 23.12. 19:27 | publish: allow ~ in versions, remove what a failed promotion leaves |
 
 ## Screenshots
 
