@@ -17,16 +17,22 @@ unmount_system() {
 	done
 }
 
-# install_packages REPOSITORY KEY CHANNEL PACKAGE...
+# use_repository ROOT REPOSITORY KEY, fails when the packages are not signed with the key
+use_repository() {
+	read -r _ _ media_channel _ < "$2/index"
+	mkdir -p "$1/etc/emperor/keys"
+	cp "$3" "$1/etc/emperor/keys/"
+	printf 'channel=%s\nserver=file://%s\n' "$media_channel" "$2" > "$1/etc/emperor/emperor.conf"
+	sh "$emperor" --root "$1" update
+}
+
+# install_packages REPOSITORY KEY CHANNEL PACKAGE..., the channel is for later updates
 install_packages() {
-	repository=$1 key=$2 channel=$3
+	use_repository "$root" "$1" "$2"
+	later_channel=$3
 	shift 3
-	mkdir -p "$root/etc/emperor/keys"
-	cp "$key" "$root/etc/emperor/keys/"
-	printf 'channel=%s\nserver=file://%s\n' "$channel" "$repository" > "$root/etc/emperor/emperor.conf"
-	sh "$emperor" --root "$root" update
 	sh "$emperor" --root "$root" -y install "$@"
-	echo "channel=$channel" > "$root/etc/emperor/emperor.conf"
+	echo "channel=$later_channel" > "$root/etc/emperor/emperor.conf"
 	rm -rf "$root/var/cache/emperor" "$root/etc/emperor/emperor.conf.new"
 }
 
