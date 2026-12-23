@@ -26,3 +26,5 @@ disable systemd-sysupdate*
 disable systemd-ptybrokerd.socket
 EOF
 echo 'disable *' > "$1/usr/lib/systemd/system-preset/99-default.preset"
+# There are no tools for quotas
+rm -f "$1"/usr/lib/systemd/system/quotaon*.service

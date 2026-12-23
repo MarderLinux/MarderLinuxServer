@@ -1,4 +1,5 @@
 glibc
+libxcrypt
 openssl
 pcre2
 zlib

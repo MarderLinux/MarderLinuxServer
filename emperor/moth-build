@@ -50,6 +50,10 @@ for url in $(list "$recipe/sources"); do
 	sum=$(sed -n "${number}p" "$work/checksums")
 	if [ ! -f "$file" ]; then
 		curl -fsSL --retry 3 --proto '=https' -o "$file.part" "$url" || die "$name: cannot fetch $url"
+		echo "$sum  $file.part" | sha256sum -c --status - || {
+			rm -f "$file.part"
+			die "$name: wrong checksum: $url"
+		}
 		mv "$file.part" "$file"
 	fi
 	echo "$sum  $file" | sha256sum -c --status - || die "$name: wrong checksum: $file"
@@ -59,15 +63,21 @@ case $first in
 *.tar.*|*.tgz) tar -xf "$first" --no-same-owner -C "$work/build" --strip-components=1 ;;
 esac
 
-export SOURCES JOBS name version recipe="$recipe"
 export MAKEFLAGS="-j$JOBS" CFLAGS="${CFLAGS--O2 -pipe}" CXXFLAGS="${CXXFLAGS--O2 -pipe}"
 export SOURCE_DATE_EPOCH=1
-export options="--prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --libexecdir=/usr/lib \
+options="--prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --libexecdir=/usr/lib \
 --sysconfdir=/etc --localstatedir=/var --disable-static"
 stage=$work/stage
-( cd "$work/build" && sh -e "$recipe/build" "$stage" ) || die "$name: build failed"
+# The recipe knows these names. The programs it starts do not, many Makefiles use the same ones
+# shellcheck disable=SC2016
+( cd "$work/build" && sh -e -c '
+	unset SOURCES WORK JOBS name version recipe options
+	SOURCES=$2 JOBS=$3 name=$4 version=$5 recipe=$6 options=$7
+	set -- "$1"
+	. "$recipe/build"
+' "$recipe/build" "$stage" "$SOURCES" "$JOBS" "$name" "$version" "$recipe" "$options" ) || die "$name: build failed"
 
-find "$stage/usr/lib" -name '*.la' -type f -delete 2>/dev/null || true
+find "$stage/usr/lib" -name '*.la' ! -type d -delete 2>/dev/null || true
 rm -f "$stage/usr/share/info/dir"
 if [ ! -f "$recipe/nostrip" ]; then
 	find "$stage" -type f \( -perm -100 -o -name '*.so*' \) | while IFS= read -r file; do

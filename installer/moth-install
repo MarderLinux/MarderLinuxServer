@@ -78,7 +78,8 @@ is_host() { [[ $1 =~ ^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$ ]] || bad "Use small l
 is_user() {
 	[[ $1 =~ ^[a-z_][a-z0-9_-]{0,30}$ ]] || bad "Use small letters, digits, hyphens and underscores." || return 1
 	case $1 in root|bin|daemon|nobody|sshd|systemd*|messagebus|wheel|tty|disk|kmem|audio|video|input|kvm|render|\
-	users|adm|lp|tape|cdrom|dialout|utmp|sgx|clock|nginx) bad "This name is reserved." ;; esac
+	users|adm|lp|tape|cdrom|dialout|utmp|sgx|clock|nogroup|nginx|php|postgres|valkey|dnsmasq|empower|polkitd|\
+	sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers) bad "This name is reserved." ;; esac
 }
 is_zone() { [[ $1 != *..* && -f /usr/share/zoneinfo/$1 ]] || bad "Example: Europe/Berlin"; }
 is_keymap() { [[ $1 =~ ^[a-zA-Z0-9_.-]+$ ]] || bad "Examples: us, de-latin1, fr"; }
@@ -95,7 +96,10 @@ is_disk() {
 	local used
 	used=$(lsblk -nro MOUNTPOINTS "$1") && [ -z "$(printf %s "$used" | tr -d '[:space:]')" ] &&
 		wipefs -qan "$1" >/dev/null 2>&1 || bad "$1 is in use." || return 1
-	[ "$(lsblk -bdnro SIZE "$1")" -ge 4000000000 ] || bad "$1 is smaller than 4 GB."
+	[ "$(lsblk -bdnro SIZE "$1")" -ge 4000000000 ] || bad "$1 is smaller than 4 GB." || return 1
+	# The BIOS cannot start disks with sectors of 4096 bytes
+	[ -d /sys/firmware/efi ] || [ "$(blockdev --getss "$1")" = 512 ] ||
+		bad "This computer has started with the BIOS, and the BIOS cannot start $1. Turn on UEFI or use another disk."
 }
 full_name() { case $1 in /*|"") echo "$1" ;; *) echo "/dev/$1" ;; esac; }
 is_disk_name() { is_disk "$(full_name "$1")"; }

@@ -144,6 +144,7 @@ check_system() {
 	mountpoint -q "$mnt/boot" || { ! mountpoint -q "$mnt" || umount "$mnt"; return; }
 
 	ok "ids are different" [ "$root_id" != "$efi_id" ]
+	ok "the home directory is private" [ "$(stat -c %a "$mnt/home/$2")" = 700 ]
 	cat "$mnt/etc/fstab" > "$dir/out"
 	ok "fstab names the system partition" [ "$(source_of /)" = "PARTUUID=${root_id:-none}" ]
 	ok "fstab names the EFI partition" [ "$(source_of /boot)" = "PARTUUID=${efi_id:-none}" ]
@@ -201,7 +202,18 @@ refused "a short password" "at least 8 characters" password=1234567
 refused "a bad host name" "answer for hostname" hostname=Bad_Name
 refused "a host name with a hyphen at the end" "answer for hostname" hostname=moth-
 refused "the user name root" "answer for user" user=root
+refused "a user name that a package needs" "This name is reserved" user=postgres
 refused "an unknown time zone" "answer for timezone" timezone=Nowhere/None
+# Names that packages create must not be free for users
+for name in $(sed -n 's/^[ug]!* *\([^ ]*\) .*/\1/p' /usr/lib/sysusers.d/*.conf | sort -u); do
+	case $name in systemd*) continue ;; esac
+	no "the name $name is reserved" sh -c "sed -n '/^is_user()/,/^}/p' '$top/installer/moth-install' > '$dir/check' &&
+		bash -c 'bad() { return 1; }; . \"\$1\"; is_user \"\$2\"' - '$dir/check' '$name'"
+done
+if [ ! -d /sys/firmware/efi ] && losetup --sector-size 4096 "$disk" 2>/dev/null; then
+	refused "a disk that the BIOS cannot start" "the BIOS cannot start $disk"
+	losetup --sector-size 512 "$disk"
+fi
 
 try hostname=moth-one user=first locale=de_DE.UTF-8 keymap=de-latin1 timezone=Europe/Berlin ssh=yes
 r=$?
