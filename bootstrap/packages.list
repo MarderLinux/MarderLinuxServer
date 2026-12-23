@@ -415,6 +415,8 @@ kpty
 openjpeg2
 exiv2
 poppler
+utfcpp
+taglib
 kfilemetadata
 kpackage
 syndication
