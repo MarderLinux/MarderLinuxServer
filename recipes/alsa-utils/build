@@ -1,0 +1,4 @@
+./configure $options --disable-alsaconf --disable-bat --disable-xmlto --disable-rst2man \
+	--with-systemdsystemunitdir=/usr/lib/systemd/system --with-udev-rules-dir=/usr/lib/udev/rules.d
+make
+make DESTDIR="$1" install

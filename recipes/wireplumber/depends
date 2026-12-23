@@ -1,0 +1,5 @@
+glib
+glibc
+lua
+pipewire
+systemd-libs

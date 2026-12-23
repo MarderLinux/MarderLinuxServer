@@ -1,0 +1,4 @@
+mkdir -p "$1/usr/share/alsa"
+cp -R ucm2 "$1/usr/share/alsa/"
+[ ! -d ucm ] || cp -R ucm "$1/usr/share/alsa/"
+install -D -m 644 LICENSE "$1/usr/share/licenses/alsa-ucm-conf/LICENSE"

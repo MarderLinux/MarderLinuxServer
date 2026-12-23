@@ -1,0 +1,12 @@
+make linux-readline MYCFLAGS="$CFLAGS -fPIC" MYLDFLAGS="${LDFLAGS:-}"
+make install INSTALL_TOP="$1/usr" INSTALL_MAN="$1/usr/share/man/man1"
+mkdir -p "$1/usr/lib/pkgconfig"
+cat > "$1/usr/lib/pkgconfig/lua.pc" <<EOF
+Name: Lua
+Description: Small programming language
+Version: $version
+Libs: -llua -lm -ldl
+Cflags: -I/usr/include
+EOF
+ln -s lua.pc "$1/usr/lib/pkgconfig/lua5.5.pc"
+ln -s lua.pc "$1/usr/lib/pkgconfig/lua-5.5.pc"

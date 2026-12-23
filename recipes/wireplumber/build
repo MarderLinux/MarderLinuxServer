@@ -1,0 +1,8 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dauto_features=disabled -Dintrospection=disabled -Ddoc=disabled -Dtests=false -Ddbus-tests=false \
+	-Dsystem-lua=true -Dsystem-lua-version=5.5 -Delogind=disabled -Dsystemd=enabled
+ninja -C build
+DESTDIR="$1" ninja -C build install
+mkdir -p "$1/usr/lib/systemd/user/pipewire.service.wants"
+ln -s ../wireplumber.service "$1/usr/lib/systemd/user/pipewire.service.wants/"

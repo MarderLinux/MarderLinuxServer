@@ -1,0 +1,6 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dpam=enabled -Dgdk-pixbuf=disabled -Dman-pages=disabled -Dfish-completions=false -Dzsh-completions=false
+ninja -C build
+DESTDIR="$1" ninja -C build install
+printf 'auth include system-auth\naccount include system-auth\n' > "$1/etc/pam.d/swaylock"

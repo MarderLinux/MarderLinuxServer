@@ -1,0 +1,3 @@
+./configure $options --disable-tester --disable-tools
+make
+make DESTDIR="$1" install

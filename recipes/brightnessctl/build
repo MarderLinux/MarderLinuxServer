@@ -1,0 +1,2 @@
+make ENABLE_SYSTEMD=1
+make ENABLE_SYSTEMD=1 DESTDIR="$1" install
