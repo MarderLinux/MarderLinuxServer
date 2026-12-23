@@ -1,0 +1,85 @@
+# Using Moth OS
+
+This is the small first desktop of Moth OS. It has windows, a program search, WiFi, sound and Bluetooth. KDE Plasma is planned as the full desktop.
+
+Log in on the screen and type:
+
+```sh
+moth-desktop
+```
+
+A right click on the background opens the menu.
+
+## Keys
+
+| Key | Action |
+| --- | --- |
+| Super + Space, Super + D | Search and start programs |
+| Super + Enter | Terminal |
+| Super + Left, Super + Right | Window on one half of the screen |
+| Super + Up | Window on the full screen and back |
+| Super + Q | Close the window |
+| Super + L | Lock the screen |
+| Print | Picture of the screen |
+| Super + Shift + S | Picture of a part of the screen |
+
+Pictures of the screen are saved in `Pictures` in your home directory and can be pasted right away. The keys for volume and brightness work as printed on the keyboard.
+
+The screen locks after ten minutes and before the computer sleeps.
+
+## WiFi
+
+```sh
+iwctl device list
+iwctl station wlan0 scan
+iwctl station wlan0 get-networks
+iwctl station wlan0 connect "Name of the network"
+```
+
+Use the name from the first command instead of `wlan0`. The password is asked once, after that the computer connects by itself. `iwctl` alone starts an interactive mode with help.
+
+If no device is shown, the firmware may be missing. `sudo emperor install firmware-wireless firmware-wireless-intel` adds it for most cards.
+
+## Sound
+
+```sh
+wpctl status
+wpctl set-default NUMBER
+wpctl set-volume @DEFAULT_AUDIO_SINK@ 50%
+```
+
+The first command lists all devices with their numbers, the second one selects the device for playback.
+
+## Bluetooth
+
+```sh
+bluetoothctl
+```
+
+Then type `power on`, `scan on`, and with the address that appears `pair ADDRESS`, `trust ADDRESS` and `connect ADDRESS`. Headphones appear in `wpctl status` afterwards.
+
+## Screens
+
+`wlr-randr` lists the screens and their modes. For example:
+
+```sh
+wlr-randr --output HDMI-A-1 --mode 1920x1080 --scale 1.25
+```
+
+This lasts until you log out. To keep it, add the command to `~/.config/labwc/autostart`.
+
+## Your own settings
+
+Copy a file to your home directory and change it there. Updates do not touch it.
+
+| Settings | From | To |
+| --- | --- | --- |
+| Keys, window frames | `/etc/xdg/labwc/rc.xml` | `~/.config/labwc/rc.xml` |
+| Menu | `/etc/xdg/labwc/menu.xml` | `~/.config/labwc/menu.xml` |
+| Programs at the start, background | `/etc/xdg/labwc/autostart` | `~/.config/labwc/autostart` |
+| Terminal | `/etc/xdg/foot/foot.ini` | `~/.config/foot/foot.ini` |
+| Search | `/etc/xdg/fuzzel/fuzzel.ini` | `~/.config/fuzzel/fuzzel.ini` |
+| Notifications | `/etc/xdg/mako/config` | `~/.config/mako/config` |
+| Lock screen | `/etc/swaylock/config` | `~/.config/swaylock/config` |
+
+`labwc --reconfigure` loads the settings of the windows again without logging out.

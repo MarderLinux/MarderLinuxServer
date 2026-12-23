@@ -50,6 +50,7 @@ There are two channels, and you can switch between them:
 
 - [Installation](docs/install.md)
 - [Running a server](docs/server.md): updates, users, network, SSH, firewall, web server, backup
+- [Using Moth OS](docs/desktop.md): keys, WiFi, sound, Bluetooth, own settings
 - [Troubleshooting](docs/troubleshooting.md)
 
 ## Security
