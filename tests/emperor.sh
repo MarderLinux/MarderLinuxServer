@@ -91,7 +91,23 @@ cp "$dir/index.old" "$repo/index"; cp "$dir/index.old.sig" "$repo/index.sig"
 no "older index is refused" e update
 echo "x" >> "$repo/index"
 no "changed index is refused" e update
+recipe whole 2.0 half <<'EOF'
+mkdir -p "$1/usr/bin" "$1/usr/lib"
+echo whole > "$1/usr/bin/whole"
+echo half > "$1/usr/lib/libhalf.so.1"
+EOF
+mkdir "$dir/recipes/half"
+echo whole > "$dir/recipes/half/part-of"
+echo "Part of whole" > "$dir/recipes/half/about"
+echo 'usr/lib/lib*.so.*' > "$dir/recipes/half/paths"
+ok "build a package with a part" build whole
+no "a part cannot be built alone" build half
 index; e update
+ok "install a package with its part" e install whole
+ok "part is installed" [ "$(cat "$root/usr/lib/libhalf.so.1")" = half ]
+e files whole
+no "file is only in the part" says libhalf
+ok "remove both" e remove whole half
 
 no "unknown package" e install nothing
 ok "search on an empty system" e search "package lib"

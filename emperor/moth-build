@@ -18,6 +18,7 @@ output=$(cd "$2" && pwd)
 name=${recipe##*/}
 tab=$(printf '\t')
 
+[ ! -f "$recipe/part-of" ] || die "$name is built together with $(cat "$recipe/part-of")"
 for file in version release about build; do
 	[ -s "$recipe/$file" ] || die "$name: $file is missing"
 done
@@ -34,7 +35,7 @@ mkdir -p "$SOURCES" "$WORK"
 SOURCES=$(cd "$SOURCES" && pwd)
 work=$(cd "$WORK" && pwd)/$name
 rm -rf "$work"
-mkdir -p "$work/build" "$work/stage" "$work/package/.moth"
+mkdir -p "$work/build" "$work/stage" "$work/meta"
 
 list() { [ ! -f "$1" ] || sed '/^[[:space:]]*$/d' "$1"; }
 
@@ -61,6 +62,8 @@ esac
 export SOURCES JOBS name version recipe="$recipe"
 export MAKEFLAGS="-j$JOBS" CFLAGS="${CFLAGS--O2 -pipe}" CXXFLAGS="${CXXFLAGS--O2 -pipe}"
 export SOURCE_DATE_EPOCH=1
+export options="--prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --libexecdir=/usr/lib \
+--sysconfdir=/etc --localstatedir=/var --disable-static"
 stage=$work/stage
 ( cd "$work/build" && sh -e "$recipe/build" "$stage" ) || die "$name: build failed"
 
@@ -75,39 +78,64 @@ if [ ! -f "$recipe/nostrip" ]; then
 	find "$stage" -type f -name '*.a' -exec "${STRIP:-strip}" --strip-debug {} + 2>/dev/null || true
 fi
 
-[ -n "$(ls -A "$stage")" ] || [ -f "$recipe/empty" ] || die "$name: the package is empty"
-if [ "$name" != filesystem ]; then
-	for dir in bin sbin lib lib64 usr/sbin usr/lib64 usr/local usr/share/info/dir; do
-		[ ! -e "$stage/$dir" ] && [ ! -L "$stage/$dir" ] || die "$name: files in /$dir are not allowed"
-	done
-fi
-[ -z "$(find "$stage" -name "*[$tab
-]*")" ] || die "$name: file name with tab or line break"
+# package NAME RECIPE STAGE
+package() {
+	stage=$3
+	meta=$work/meta/$1
+	mkdir "$meta"
+	[ -n "$(ls -A "$stage")" ] || [ -f "$2/empty" ] || die "$1: the package is empty"
+	if [ "$1" != filesystem ]; then
+		for dir in bin sbin lib lib64 usr/sbin usr/lib64 usr/local; do
+			[ ! -e "$stage/$dir" ] && [ ! -L "$stage/$dir" ] || die "$1: files in /$dir are not allowed"
+		done
+	fi
+	[ -z "$(find "$stage" -name "*[$tab
+]*")" ] || die "$1: file name with tab or line break"
 
-(
-	cd "$stage"
-	find . -mindepth 1 -type d -printf 'd\t%m\t/%P\n'
-	find . -mindepth 1 -type l -printf 'l\t%l\t/%P\n'
-	find . -mindepth 1 -type f -exec sha256sum {} + |
-		sed "s/^\([0-9a-f]*\)  \./f$tab\1$tab/"
-) | sort -t "$tab" -k 3 > "$work/package/.moth/files"
-kinds=$(find "$stage" -mindepth 1 | wc -l)
-[ "$kinds" = "$(wc -l < "$work/package/.moth/files")" ] || die "$name: unsupported file type"
+	(
+		cd "$stage"
+		find . -mindepth 1 -type d -printf 'd\t%m\t/%P\n'
+		find . -mindepth 1 -type l -printf 'l\t%l\t/%P\n'
+		find . -mindepth 1 -type f -exec sha256sum {} + |
+			sed "s/^\([0-9a-f]*\)  \./f$tab\1$tab/"
+	) | sort -t "$tab" -k 3 > "$meta/files"
+	[ "$(find "$stage" -mindepth 1 | wc -l)" = "$(wc -l < "$meta/files")" ] ||
+		die "$1: unsupported file type"
 
-{
-	echo "name: $name"
-	echo "version: $version-$release"
-	echo "arch: $arch"
-	echo "depends: $(list "$recipe/depends" | tr '\n' ' ' | sed 's/ $//')"
-	echo "about: $(head -n 1 "$recipe/about")"
-	echo "size: $(du -sb "$stage" | cut -f 1)"
-	[ ! -f "$recipe/essential" ] || echo "essential: yes"
-} | sed '/^depends: $/d' > "$work/package/.moth/info"
+	{
+		echo "name: $1"
+		echo "version: $version-$release"
+		echo "arch: $arch"
+		echo "depends: $(list "$2/depends" | tr '\n' ' ' | sed 's/ $//')"
+		echo "about: $(head -n 1 "$2/about")"
+		echo "size: $(du -sb "$stage" | cut -f 1)"
+		[ ! -f "$2/essential" ] || echo "essential: yes"
+	} | sed '/^depends: $/d' > "$meta/info"
 
-file=$output/$name-$version-$release-$arch.moth.tar.zst
-mv "$work/package/.moth" "$stage/.moth"
-tar -cf - -C "$stage" --sort=name --mtime=@1 --owner=0 --group=0 --numeric-owner . |
-	zstd -q -T0 -12 -f -o "$file.part"
-mv -f "$file.part" "$file"
+	file=$output/$1-$version-$release-$arch.moth.tar.zst
+	mv "$meta" "$stage/.moth"
+	tar -cf - -C "$stage" --sort=name --mtime=@1 --owner=0 --group=0 --numeric-owner . |
+		zstd -q -T0 -12 -f -o "$file.part"
+	mv -f "$file.part" "$file"
+	echo "$file"
+}
+
+# Parts get the files that match their list of paths
+for file in "${recipe%/*}"/*/part-of; do
+	[ -f "$file" ] && [ "$(cat "$file")" = "$name" ] || continue
+	dir=${file%/part-of}
+	part=${dir##*/}
+	[ -s "$dir/about" ] && [ -s "$dir/paths" ] || die "$part: about or paths is missing"
+	mkdir -p "$work/parts/$part"
+	list "$dir/paths" | ( cd "$work/stage" && while read -r pattern; do
+		# shellcheck disable=SC2086
+		ls -d $pattern 2>/dev/null || true
+	done ) > "$work/moved"
+	while read -r path; do
+		mkdir -p "$work/parts/$part/$(dirname "$path")"
+		mv "$work/stage/$path" "$work/parts/$part/$path"
+	done < "$work/moved"
+	package "$part" "$dir" "$work/parts/$part"
+done
+package "$name" "$recipe" "$work/stage"
 [ -n "${KEEP:-}" ] || rm -rf "$work"
-echo "$file"

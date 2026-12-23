@@ -52,7 +52,7 @@ moth-build recipes/NAME OUTPUT
 moth-index OUTPUT rolling x86_64 PRIVATE_KEY
 ```
 
-The `build` script starts in the unpacked first source with `sh -e` and installs into `$1`. It can use `$SOURCES` (all downloads), `$recipe` (directory of the recipe), `$version` and `$JOBS`.
+The `build` script starts in the unpacked first source with `sh -e` and installs into `$1`. It can use `$SOURCES` (all downloads), `$recipe` (directory of the recipe), `$version`, `$JOBS` and `$options` (the usual arguments for `configure`).
 
 Besides the [normal files](design.md#packages) a recipe can contain:
 
@@ -62,6 +62,8 @@ Besides the [normal files](design.md#packages) a recipe can contain:
 | `nostrip` | Debugging information stays in the programs |
 | `empty` | The package only has dependencies |
 | `arch` | Processor type if it differs from the building machine, `any` for all |
+
+One build can produce several packages. A part has its own directory with `about`, `depends`, `part-of` (the recipe that builds it) and `paths` (the files it gets, one pattern per line). `gcc-libs` for example is a part of `gcc`.
 
 The same recipe and the same tools give the same archive.
 
