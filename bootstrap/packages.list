@@ -36,8 +36,8 @@ libidn2
 nghttp2
 curl
 libxcrypt
-util-linux
 readline
+util-linux
 sqlite
 gdbm
 python
@@ -177,6 +177,7 @@ dejavu-fonts
 glib
 fribidi
 harfbuzz
+lzo
 cairo
 pango
 utf8proc
@@ -235,7 +236,6 @@ libxcvt
 brotli
 icu
 boost
-lzo
 lz4
 postgresql
 attr

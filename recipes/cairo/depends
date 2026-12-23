@@ -6,5 +6,6 @@ libpng
 libx11
 libxext
 libxrender
+lzo
 pixman
 zlib

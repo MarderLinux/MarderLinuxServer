@@ -1,5 +1,7 @@
-glibc
 file
+glibc
 libxcrypt
 ncurses
+readline
+systemd-libs
 zlib

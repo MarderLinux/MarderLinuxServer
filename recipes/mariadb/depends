@@ -1,6 +1,7 @@
 bash
 bzip2
 coreutils
+curl
 gcc-libs
 glibc
 libaio

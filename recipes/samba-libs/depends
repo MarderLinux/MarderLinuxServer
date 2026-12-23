@@ -1,10 +1,12 @@
 acl
 attr
+dbus
 glibc
 gnutls
 icu
 jemalloc
 libcap
+libtirpc
 liburing
 libxcrypt
 lmdb

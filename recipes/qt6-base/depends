@@ -15,6 +15,7 @@ libinput
 libjpeg-turbo
 libpng
 libsm
+liburing
 libx11
 libxcb
 libxkbcommon

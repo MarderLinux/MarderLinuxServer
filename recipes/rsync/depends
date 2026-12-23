@@ -1,5 +1,6 @@
 acl
 glibc
 openssl
+popt
 zlib
 zstd
