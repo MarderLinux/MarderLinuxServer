@@ -1,0 +1,6 @@
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SYSCONFDIR=/etc -DCMAKE_SKIP_INSTALL_RPATH=ON \
+	-DBUILD_TESTING=OFF
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install
+rm -f "$1/usr/lib/libuv.a"

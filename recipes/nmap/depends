@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+libpcap
+openssl
+pcre2
+zlib

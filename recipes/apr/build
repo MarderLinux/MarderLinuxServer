@@ -1,0 +1,3 @@
+./configure $options --with-installbuilddir=/usr/share/apr-1/build --with-devrandom=/dev/urandom
+make
+make DESTDIR="$1" install

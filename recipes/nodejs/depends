@@ -1,0 +1,8 @@
+brotli
+gcc-libs
+glibc
+icu
+libuv
+openssl
+zlib
+zstd

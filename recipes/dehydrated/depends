@@ -1,0 +1,7 @@
+bash
+coreutils
+curl
+diffutils
+grep
+openssl
+sed

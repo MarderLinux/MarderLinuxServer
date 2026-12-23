@@ -1,0 +1,24 @@
+./configure $options --enable-seccomp --enable-tls
+make
+make DESTDIR="$1" install
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d"
+echo 'u memcached - "Data store in memory" /' > "$1/usr/lib/sysusers.d/memcached.conf"
+cat > "$1/usr/lib/systemd/system/memcached.service" <<'EOF'
+[Unit]
+Description=Data store in memory for websites
+After=network.target
+
+[Service]
+User=memcached
+Environment=OPTIONS="-l 127.0.0.1,::1 -m 64 -c 1024"
+EnvironmentFile=-/etc/memcached.conf
+ExecStart=/usr/bin/memcached $OPTIONS
+Restart=on-failure
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF

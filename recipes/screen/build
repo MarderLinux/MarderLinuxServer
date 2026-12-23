@@ -1,0 +1,10 @@
+./configure $options --with-pty-group=5 --with-system_screenrc=/etc/screenrc --enable-pam
+make
+make DESTDIR="$1" install
+rm -f "$1/usr/bin/screen"
+mv "$1/usr/bin/screen-$version" "$1/usr/bin/screen"
+# It needs no more rights than its user
+chmod 755 "$1/usr/bin/screen"
+install -D -m 644 etc/etcscreenrc "$1/etc/screenrc"
+mkdir -p "$1/etc/pam.d"
+printf 'auth include system-auth\n' > "$1/etc/pam.d/screen"

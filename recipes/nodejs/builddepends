@@ -1,0 +1,5 @@
+linux-headers
+ninja
+pkgconf
+python
+rust

@@ -1,0 +1,6 @@
+# The archive has no directory of its own
+rm -rf ./*
+tar -xf "$SOURCES/7z2606-src.tar.xz" --no-same-owner
+make -C CPP/7zip/Bundles/Alone2 -f makefile.gcc CFLAGS_WARN_WALL=-Wall DISABLE_RAR=1
+install -D -m 755 CPP/7zip/Bundles/Alone2/_o/7zz "$1/usr/bin/7zz"
+ln -s 7zz "$1/usr/bin/7z"

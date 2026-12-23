@@ -1,0 +1,54 @@
+make TARGET=linux-glibc USE_OPENSSL=1 USE_PCRE2=1 USE_PCRE2_JIT=1 USE_ZLIB=1 USE_LIBCRYPT=1
+make TARGET=linux-glibc USE_OPENSSL=1 USE_PCRE2=1 USE_PCRE2_JIT=1 USE_ZLIB=1 USE_LIBCRYPT=1 PREFIX=/usr SBINDIR=/usr/bin \
+	DOCDIR=/usr/share/doc/haproxy DESTDIR="$1" install
+mkdir -p "$1/etc/haproxy" "$1/etc/nftables.d" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+echo 'add element inet filter open_tcp { 80, 443 }' > "$1/etc/nftables.d/haproxy.nft"
+echo 'u haproxy - "Load balancer" /var/lib/haproxy' > "$1/usr/lib/sysusers.d/haproxy.conf"
+echo 'd /var/lib/haproxy 0750 root haproxy' > "$1/usr/lib/tmpfiles.d/haproxy.conf"
+cat > "$1/etc/haproxy/haproxy.cfg" <<'EOF'
+global
+	user haproxy
+	group haproxy
+	chroot /var/lib/haproxy
+	log stdout format short daemon
+	stats socket /run/haproxy/admin.sock mode 600 level admin
+
+defaults
+	mode http
+	log global
+	option httplog
+	timeout connect 5s
+	timeout client 30s
+	timeout server 30s
+
+# Example: two servers behind one address
+#frontend web
+#	bind :80
+#	default_backend servers
+#backend servers
+#	server one 192.168.1.11:80 check
+#	server two 192.168.1.12:80 check
+EOF
+cat > "$1/usr/lib/systemd/system/haproxy.service" <<'EOF'
+[Unit]
+Description=Load balancer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+ExecStartPre=/usr/bin/haproxy -c -q -f /etc/haproxy/haproxy.cfg
+ExecStart=/usr/bin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy/haproxy.pid
+ExecReload=/usr/bin/haproxy -c -q -f /etc/haproxy/haproxy.cfg
+ExecReload=/usr/bin/kill -USR2 $MAINPID
+KillMode=mixed
+RuntimeDirectory=haproxy
+Restart=on-failure
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF

@@ -1,0 +1,6 @@
+cjson
+gcc-libs
+glibc
+openssl
+sqlite
+systemd-libs

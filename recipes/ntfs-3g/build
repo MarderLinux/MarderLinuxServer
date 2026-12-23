@@ -1,0 +1,4 @@
+./autogen.sh
+./configure $options --disable-ldconfig --with-fuse=internal --enable-extras
+make rootbindir=/usr/bin rootsbindir=/usr/bin rootlibdir=/usr/lib
+make rootbindir=/usr/bin rootsbindir=/usr/bin rootlibdir=/usr/lib DESTDIR="$1" install

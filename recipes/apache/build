@@ -1,0 +1,37 @@
+./configure --prefix=/usr --sbindir=/usr/bin --libexecdir=/usr/lib/httpd/modules --sysconfdir=/etc/httpd --datadir=/usr/share/httpd \
+	--localstatedir=/var --with-apr=/usr --with-apr-util=/usr --with-pcre=/usr/bin/pcre2-config --enable-so --enable-ssl \
+	--enable-mods-shared=most --enable-mpms-shared=all --with-mpm=event --disable-http2 --disable-md --disable-ldap --disable-lua
+make
+make DESTDIR="$1" install
+rm -rf "$1/var" "$1/usr/logs" "$1/etc/httpd/original" "$1/usr/share/httpd/manual"
+sed -i -e 's|^User .*|User http|' -e 's|^Group .*|Group http|' -e 's|^ErrorLog .*|ErrorLog "/var/log/httpd/error.log"|' \
+	-e 's|CustomLog "logs/access_log"|CustomLog "/var/log/httpd/access.log"|' "$1/etc/httpd/httpd.conf"
+mkdir -p "$1/etc/httpd/conf.d" "$1/etc/nftables.d" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+printf 'ServerTokens Prod\nServerSignature Off\nTraceEnable Off\nPidFile /run/httpd/httpd.pid\nDefaultRuntimeDir /run/httpd\nServerName localhost\nIncludeOptional conf.d/*.conf\n' \
+	>> "$1/etc/httpd/httpd.conf"
+sed -i 's|^IncludeOptional conf.d|IncludeOptional /etc/httpd/conf.d|' "$1/etc/httpd/httpd.conf"
+echo 'add element inet filter open_tcp { 80, 443 }' > "$1/etc/nftables.d/apache.nft"
+echo 'u http - "Web server" /usr/share/httpd/htdocs' > "$1/usr/lib/sysusers.d/apache.conf"
+echo 'd /var/log/httpd 0750 root http' > "$1/usr/lib/tmpfiles.d/apache.conf"
+cat > "$1/usr/lib/systemd/system/httpd.service" <<'EOF'
+[Unit]
+Description=Apache web server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStartPre=/usr/bin/httpd -t
+ExecStart=/usr/bin/httpd -DFOREGROUND
+ExecReload=/usr/bin/httpd -k graceful
+KillSignal=SIGWINCH
+KillMode=mixed
+RuntimeDirectory=httpd
+Restart=on-failure
+PrivateTmp=yes
+ProtectHome=read-only
+ProtectSystem=full
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF

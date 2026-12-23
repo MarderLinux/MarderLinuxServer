@@ -1,0 +1,6 @@
+echo "$version" > .tarball-version
+autoreconf -fi
+./configure $options --without-gtk --without-jansson
+make
+make DESTDIR="$1" install
+chmod 755 "$1/usr/bin/mtr-packet"

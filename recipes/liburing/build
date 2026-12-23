@@ -1,0 +1,4 @@
+./configure --prefix=/usr --libdir=/usr/lib --libdevdir=/usr/lib --mandir=/usr/share/man
+make
+make DESTDIR="$1" install
+rm -f "$1"/usr/lib/*.a

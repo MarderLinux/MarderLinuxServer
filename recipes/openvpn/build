@@ -1,0 +1,6 @@
+./configure $options --enable-systemd --enable-plugins --disable-unit-tests SYSTEMD_UNIT_DIR=/usr/lib/systemd/system TMPFILES_DIR=/usr/lib/tmpfiles.d
+make
+make DESTDIR="$1" install
+mkdir -p "$1/usr/lib/sysusers.d" "$1/etc/openvpn/client" "$1/etc/openvpn/server"
+echo 'u openvpn - "VPN" /' > "$1/usr/lib/sysusers.d/openvpn.conf"
+chmod 750 "$1/etc/openvpn/client" "$1/etc/openvpn/server"

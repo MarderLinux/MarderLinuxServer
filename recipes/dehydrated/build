@@ -1,0 +1,32 @@
+install -D -m 755 dehydrated "$1/usr/bin/dehydrated"
+install -D -m 644 docs/examples/config "$1/etc/dehydrated/config"
+: > "$1/etc/dehydrated/domains.txt"
+printf '\n# Changes of this system\nBASEDIR=/var/lib/dehydrated\nDOMAINS_TXT=/etc/dehydrated/domains.txt\nWELLKNOWN=/var/lib/dehydrated/acme\n' \
+	>> "$1/etc/dehydrated/config"
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/tmpfiles.d"
+printf 'd /var/lib/dehydrated 0711 root root\nd /var/lib/dehydrated/acme 0755 root root\n' > "$1/usr/lib/tmpfiles.d/dehydrated.conf"
+cat > "$1/usr/lib/systemd/system/dehydrated.service" <<'EOF'
+[Unit]
+Description=Renew certificates
+After=network-online.target
+Wants=network-online.target
+ConditionFileNotEmpty=/etc/dehydrated/domains.txt
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/dehydrated --cron
+PrivateTmp=yes
+ProtectHome=yes
+EOF
+cat > "$1/usr/lib/systemd/system/dehydrated.timer" <<'EOF'
+[Unit]
+Description=Renew certificates every day
+
+[Timer]
+OnCalendar=daily
+RandomizedDelaySec=6h
+Persistent=yes
+
+[Install]
+WantedBy=timers.target
+EOF

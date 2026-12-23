@@ -1,0 +1,11 @@
+mkdir vendor cargo
+while read -r url; do
+	name=${url##*/}
+	case $name in *.crate) ;; *) continue ;; esac
+	tar -xf "$SOURCES/$name" -C vendor --no-same-owner
+	printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor/${name%.crate}/.cargo-checksum.json"
+done < "$recipe/sources"
+export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "%s"\n' "$PWD/vendor" > cargo/config.toml
+cargo build --release --frozen --no-default-features --features completions
+install -D -m 755 target/release/fd "$1/usr/bin/fd"

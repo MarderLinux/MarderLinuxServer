@@ -1,0 +1,14 @@
+bash
+coreutils
+gcc-libs
+glibc
+libxcrypt
+libxml2
+ncurses
+openssl
+pam
+pcre2
+systemd-libs
+xz
+zlib
+zstd

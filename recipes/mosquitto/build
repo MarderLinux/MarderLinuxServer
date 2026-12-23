@@ -1,0 +1,32 @@
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SYSCONFDIR=/etc -DCMAKE_SKIP_INSTALL_RPATH=ON \
+	-DWITH_SYSTEMD=ON -DWITH_WEBSOCKETS=OFF -DWITH_DOCS=OFF -DWITH_TESTS=OFF -DWITH_LIB_CPP=OFF -DWITH_STATIC_LIBRARIES=OFF -DWITH_HTTP_API=OFF -DWITH_CTRL_SHELL=OFF -DWITH_LTO=OFF -DCMAKE_INSTALL_SBINDIR=bin
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install
+mkdir -p "$1/etc/mosquitto" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+rm -f "$1"/etc/mosquitto/*.example
+printf '# Without a listener only this computer can connect\npersistence true\npersistence_location /var/lib/mosquitto/\nlog_dest stderr\n' \
+	> "$1/etc/mosquitto/mosquitto.conf"
+echo 'u mosquitto - "Message server" /var/lib/mosquitto' > "$1/usr/lib/sysusers.d/mosquitto.conf"
+echo 'd /var/lib/mosquitto 0750 mosquitto mosquitto' > "$1/usr/lib/tmpfiles.d/mosquitto.conf"
+cat > "$1/usr/lib/systemd/system/mosquitto.service" <<'EOF'
+[Unit]
+Description=Message server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+NotifyAccess=main
+User=mosquitto
+ExecStart=/usr/bin/mosquitto -c /etc/mosquitto/mosquitto.conf
+ExecReload=/usr/bin/kill -HUP $MAINPID
+Restart=on-failure
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF

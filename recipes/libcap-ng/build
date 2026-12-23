@@ -1,0 +1,5 @@
+mkdir -p m4
+autoreconf -fi
+./configure $options --without-python --without-python3
+make
+make DESTDIR="$1" install

@@ -1,0 +1,11 @@
+apr
+apr-util
+brotli
+expat
+gcc-libs
+glibc
+libxcrypt
+libxml2
+openssl
+pcre2
+zlib

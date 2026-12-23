@@ -1,0 +1,8 @@
+glibc
+libcap-ng
+libnl
+lz4
+lzo
+openssl
+pam
+systemd-libs

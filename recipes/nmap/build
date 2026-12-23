@@ -1,0 +1,4 @@
+./configure $options --without-zenmap --without-ndiff --with-libpcap=/usr --with-libpcre=/usr --with-libz=/usr \
+	--with-openssl=/usr --with-liblua=included --with-libssh2=included
+make
+make DESTDIR="$1" install

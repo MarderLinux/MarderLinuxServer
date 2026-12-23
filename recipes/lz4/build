@@ -1,0 +1,2 @@
+make PREFIX=/usr BUILD_STATIC=no
+make PREFIX=/usr BUILD_STATIC=no DESTDIR="$1" install

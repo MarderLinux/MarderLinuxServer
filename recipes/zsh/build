@@ -1,0 +1,7 @@
+./configure $options --enable-etcdir=/etc/zsh --enable-cap --enable-gdbm --enable-pcre --enable-multibyte --enable-function-subdirs \
+make
+make DESTDIR="$1" install
+	--with-tcsetpgrp --with-term-lib=ncursesw
+rm -f "$1"/usr/bin/zsh-*
+mkdir -p "$1/etc/zsh"
+echo "emulate sh -c '. /etc/profile'" > "$1/etc/zsh/zprofile"

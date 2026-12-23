@@ -1,0 +1,44 @@
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SYSCONFDIR=/etc -DCMAKE_SKIP_INSTALL_RPATH=ON \
+	-DWITH_SSL=system -DWITH_PCRE=system -DWITH_ZLIB=system -DWITH_LIBFMT=system -DWITH_SYSTEMD=yes -DWITH_JEMALLOC=no \
+	-DWITH_UNIT_TESTS=OFF -DWITH_WSREP=OFF -DWITH_READLINE=ON -DWITH_EMBEDDED_SERVER=OFF -DPLUGIN_MROONGA=NO -DPLUGIN_ROCKSDB=NO \
+	-DPLUGIN_COLUMNSTORE=NO -DPLUGIN_OQGRAPH=NO -DPLUGIN_S3=NO -DPLUGIN_CONNECT=NO \
+	-DINSTALL_SBINDIR=bin -DINSTALL_SCRIPTDIR=bin -DINSTALL_SYSCONFDIR=/etc \
+	-DINSTALL_SYSCONF2DIR=/etc/my.cnf.d -DINSTALL_UNITDIR=/usr/lib/systemd/system -DINSTALL_SYSTEMD_UNITDIR=/usr/lib/systemd/system \
+	-DINSTALL_PLUGINDIR=lib/mysql/plugin -DINSTALL_MYSQLSHAREDIR=share/mysql -DINSTALL_SUPPORTFILESDIR=share/mysql \
+	-DINSTALL_MYSQLTESTDIR= -DINSTALL_SQLBENCHDIR= -DMYSQL_DATADIR=/var/lib/mysql -DMYSQL_UNIX_ADDR=/run/mysqld/mysqld.sock \
+	-DDEFAULT_CHARSET=utf8mb4 -DDEFAULT_COLLATION=utf8mb4_uca1400_ai_ci
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install
+rm -rf "$1/usr/mysql-test" "$1/usr/sql-bench" "$1/var" "$1"/usr/lib/systemd/system/m* "$1"/etc/logrotate.d "$1"/etc/init.d
+find "$1/usr/lib" -name '*.a' -delete
+mkdir -p "$1/etc/my.cnf.d" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+printf '[client-server]\nsocket=/run/mysqld/mysqld.sock\n\n!includedir /etc/my.cnf.d\n' > "$1/etc/my.cnf"
+printf '[mariadbd]\n# Only programs on this computer can connect. Other computers need another address and an open port\nbind-address=127.0.0.1\n' \
+	> "$1/etc/my.cnf.d/server.cnf"
+echo 'u mysql - "Database server" /var/lib/mysql' > "$1/usr/lib/sysusers.d/mariadb.conf"
+echo 'd /var/lib/mysql 0700 mysql mysql' > "$1/usr/lib/tmpfiles.d/mariadb.conf"
+cat > "$1/usr/lib/systemd/system/mariadb.service" <<'EOF'
+[Unit]
+Description=Database server
+After=network.target
+
+[Service]
+Type=notify
+User=mysql
+Group=mysql
+ExecStartPre=/usr/bin/bash -c '[ -d /var/lib/mysql/mysql ] || mariadb-install-db --user=mysql --datadir=/var/lib/mysql --skip-test-db'
+ExecStart=/usr/bin/mariadbd
+ExecReload=/usr/bin/kill -HUP $MAINPID
+RuntimeDirectory=mysqld
+TimeoutSec=infinity
+LimitNOFILE=32768
+Restart=on-failure
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF

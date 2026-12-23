@@ -1,0 +1,3 @@
+./configure $options --with-apr=/usr --with-openssl=/usr --with-crypto --with-gdbm=/usr --without-pgsql --without-sqlite3 --without-mysql
+make
+make DESTDIR="$1" install

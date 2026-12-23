@@ -1,0 +1,10 @@
+bison
+boost
+cmake
+flex
+fmt
+linux-headers
+ninja
+perl
+pkgconf
+systemd
