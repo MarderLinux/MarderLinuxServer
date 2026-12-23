@@ -56,6 +56,7 @@ chmod 4755 "$1/usr/bin/app"
 chmod 700 "$1/usr/share/app/private"
 echo 1 > "$1/etc/app/a.conf"
 echo 1 > "$1/etc/app/b.conf"
+ln -s one "$1/etc/app/link"
 EOF
 recipe clash 1.0 "" <<'EOF'
 mkdir -p "$1/usr/bin"
@@ -77,6 +78,8 @@ first=$(sha256sum "$repo"/app-*.zst)
 build app
 ok "building twice gives the same package" [ "$first" = "$(sha256sum "$repo"/app-*.zst)" ]
 ok "write the index" index
+if sh "$top/emperor/moth-index" "$repo" rolling other "$dir/key" > "$dir/out" 2>&1; then r=1; else r=0; fi
+result $r "an empty index is refused"
 
 no "upgrade before update" e upgrade
 ok "update" e update
@@ -95,6 +98,7 @@ recipe whole 2.0 half <<'EOF'
 mkdir -p "$1/usr/bin" "$1/usr/lib"
 echo whole > "$1/usr/bin/whole"
 echo half > "$1/usr/lib/libhalf.so.1"
+echo odd > "$1/usr/lib/odd\\x2dname"
 EOF
 mkdir "$dir/recipes/half"
 echo whole > "$dir/recipes/half/part-of"
@@ -105,7 +109,9 @@ no "a part cannot be built alone" build half
 index; e update
 ok "install a package with its part" e install whole
 ok "part is installed" [ "$(cat "$root/usr/lib/libhalf.so.1")" = half ]
+ok "backslash in a file name" e check whole
 e files whole
+ok "backslash is listed" says "odd"
 no "file is only in the part" says libhalf
 ok "remove both" e remove whole half
 
@@ -123,7 +129,7 @@ ok "link is installed" [ "$(readlink "$root/usr/lib/lib/link")" = data ]
 ok "special rights are kept" [ "$(stat -c %a "$root/usr/bin/app")" = 4755 ]
 ok "directory rights are kept" [ "$(stat -c %a "$root/usr/share/app/private")" = 700 ]
 ok "no leftovers in the root" [ ! -e "$root/.moth" ]
-ok "stage is empty" [ ! -e "$root/var/lib/emperor/stage" ]
+ok "stage is empty" [ ! -e "$root/usr/.emperor" ]
 ok "check finds no change" e check
 ok "install again does nothing" e install app
 ok "install again says so" says "Already installed"
@@ -144,6 +150,7 @@ ok "conflict names both packages" says "belongs to app and clash"
 ok "file is unchanged after a conflict" grep -q app "$root/usr/bin/app"
 
 echo mine > "$root/etc/app/a.conf"
+ln -sfn mine "$root/etc/app/link"
 recipe lib 1.1 base <<'EOF'
 mkdir -p "$1/usr/lib/lib"
 echo two > "$1/usr/lib/lib/data"
@@ -153,6 +160,7 @@ mkdir -p "$1/usr/bin" "$1/etc/app" "$1/usr/lib/lib"
 echo app2 > "$1/usr/bin/app"
 echo 2 > "$1/etc/app/a.conf"
 echo 2 > "$1/etc/app/b.conf"
+ln -s two "$1/etc/app/link"
 echo moved > "$1/usr/lib/lib/old file"
 EOF
 build lib; build app; index
@@ -165,10 +173,22 @@ ok "old link is gone" [ ! -L "$root/usr/lib/lib/link" ]
 ok "old directory is gone" [ ! -d "$root/usr/share/app" ]
 ok "changed setting is kept" [ "$(cat "$root/etc/app/a.conf")" = mine ]
 ok "new setting is next to it" [ "$(cat "$root/etc/app/a.conf.new")" = 2 ]
+ok "changed link is kept" [ "$(readlink "$root/etc/app/link")" = mine ]
+ok "new link is next to it" [ "$(readlink "$root/etc/app/link.new")" = two ]
 ok "unchanged setting is updated" [ "$(cat "$root/etc/app/b.conf")" = 2 ]
 ok "nothing left to upgrade" e upgrade
 no "check reports the changed setting" e check app
 ok "check names the file" says "changed /etc/app/a.conf"
+
+mkdir -p "$root/boot/EFI/BOOT"; echo old > "$root/boot/EFI/BOOT/BOOTX64.EFI"
+recipe kernel 1.0 "" <<'EOF'
+mkdir -p "$1/usr/lib/modules/1.0/kernel"
+echo new > "$1/usr/lib/modules/1.0/vmlinuz"
+EOF
+build kernel; index; e update
+ok "install a kernel" e install kernel
+ok "the firmware gets the new kernel" [ "$(cat "$root/boot/EFI/BOOT/BOOTX64.EFI")" = new ]
+ok "the old kernel is kept" [ "$(cat "$root/boot/EFI/moth/previous.efi")" = old ]
 
 no "essential package stays" e remove base
 no "needed package stays" e remove lib
@@ -191,6 +211,31 @@ zstd -dcq "$repo"/app-1.1-*.zst | tar -xOf - ./.moth/files > "$root/var/lib/empe
 echo half > "$root/usr/bin/app"
 ok "interrupted installation can be repeated" e install app
 ok "interrupted installation is complete" [ "$(cat "$root/usr/bin/app")" = app2 ]
+
+mkdir -p "$root/var/lib/emperor/pending/app" "$root/usr/share/later"
+printf "f\t0\t/usr/share/later/file\nd\t755\t/usr/share/later\n" > "$root/var/lib/emperor/pending/app/files"
+echo later > "$root/usr/share/later/file"
+ok "remove after an interrupted upgrade" e remove app
+ok "files of the interrupted upgrade are gone" [ ! -e "$root/usr/share/later" ]
+ok "its record is gone" [ ! -e "$root/var/lib/emperor/pending/app" ]
+
+printf "#!/bin/sh\necho run >> /ran\n" > "$root/usr/bin/ldconfig"
+chmod 755 "$root/usr/bin/ldconfig"
+mkdir -p "$root/bin"; cp /bin/busybox "$root/bin/sh"; cp -R /lib "$root/lib"
+echo /usr/lib/libx.so.1 > "$root/var/lib/emperor/changed"
+e install base
+ok "work left by an interruption is done" [ -s "$root/ran" ]
+ok "and only once" [ ! -e "$root/var/lib/emperor/changed" ]
+ln -s "$dir/outside" "$root/usr/share/app"; mkdir "$dir/outside"
+recipe outside 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/app"
+echo out > "$1/usr/share/app/file"
+EOF
+build outside; index; e update
+no "link out of the root is refused" e install outside
+ok "nothing is written outside" [ ! -e "$dir/outside/file" ]
+rm -f "$root/usr/share/app"
+e install app
 
 e remove app; e clean
 file=$(ls "$repo"/app-1.1-*.zst)

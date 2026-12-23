@@ -42,8 +42,8 @@ server=https://example.org/{channel}/{arch}
 - An index for another channel or processor type, or one older than the known one, is refused.
 - All packages are unpacked and checked for conflicts before the first file of the system changes.
 - Each file is replaced in one step, so a program is either old or new. An interrupted installation is completed by running the same command again.
-- Files in `/etc` that were changed on the machine stay as they are.
-- Packages contain no scripts of their own. emperor itself updates the library cache, system users, temporary files, kernel modules and systemd when a package touches them.
+- Files and links in `/etc` that were changed on the machine stay as they are.
+- Packages contain no scripts of their own. emperor itself updates the library cache, system users, temporary files, kernel modules and systemd when a package touches them. If the firmware starts the kernel directly from `/boot/EFI/BOOT`, a new kernel is copied there and the previous one is kept as `/boot/EFI/moth/previous.efi`.
 
 ## Building packages
 

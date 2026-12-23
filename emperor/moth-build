@@ -5,7 +5,7 @@
 #
 # SOURCES keeps downloads, WORK is used for building, JOBS sets the number of
 # parallel jobs.
-set -eu
+set -euo pipefail
 umask 022
 export LC_ALL=C
 
@@ -35,9 +35,9 @@ mkdir -p "$SOURCES" "$WORK"
 SOURCES=$(cd "$SOURCES" && pwd)
 work=$(cd "$WORK" && pwd)/$name
 rm -rf "$work"
-mkdir -p "$work/build" "$work/stage" "$work/meta"
+mkdir -p "$work/build" "$work/stage" "$work/meta" "$work/output"
 
-list() { [ ! -f "$1" ] || sed '/^[[:space:]]*$/d' "$1"; }
+list() { [ ! -f "$1" ] || awk NF "$1"; }
 
 [ "$(list "$recipe/sources" | wc -l)" = "$(list "$recipe/checksums" | wc -l)" ] ||
 	die "$name: every source needs a checksum"
@@ -85,7 +85,7 @@ package() {
 	mkdir "$meta"
 	[ -n "$(ls -A "$stage")" ] || [ -f "$2/empty" ] || die "$1: the package is empty"
 	if [ "$1" != filesystem ]; then
-		for dir in bin sbin lib lib64 usr/sbin usr/lib64 usr/local; do
+		for dir in bin sbin lib lib64 usr/sbin usr/lib64 usr/local var/run var/lock; do
 			[ ! -e "$stage/$dir" ] && [ ! -L "$stage/$dir" ] || die "$1: files in /$dir are not allowed"
 		done
 	fi
@@ -96,7 +96,7 @@ package() {
 		cd "$stage"
 		find . -mindepth 1 -type d -printf 'd\t%m\t/%P\n'
 		find . -mindepth 1 -type l -printf 'l\t%l\t/%P\n'
-		find . -mindepth 1 -type f -exec sha256sum {} + |
+		find . -mindepth 1 -type f -exec sha256sum --zero {} + | tr '\0' '\n' |
 			sed "s/^\([0-9a-f]*\)  \./f$tab\1$tab/"
 	) | sort -t "$tab" -k 3 > "$meta/files"
 	[ "$(find "$stage" -mindepth 1 | wc -l)" = "$(wc -l < "$meta/files")" ] ||
@@ -112,12 +112,10 @@ package() {
 		[ ! -f "$2/essential" ] || echo "essential: yes"
 	} | sed '/^depends: $/d' > "$meta/info"
 
-	file=$output/$1-$version-$release-$arch.moth.tar.zst
+	file=$work/output/$1-$version-$release-$arch.moth.tar.zst
 	mv "$meta" "$stage/.moth"
 	tar -cf - -C "$stage" --sort=name --mtime=@1 --owner=0 --group=0 --numeric-owner . |
-		zstd -q -T0 -12 -f -o "$file.part"
-	mv -f "$file.part" "$file"
-	echo "$file"
+		zstd -q -T0 -12 -f -o "$file"
 }
 
 # Parts get the files that match their list of paths
@@ -138,4 +136,13 @@ for file in "${recipe%/*}"/*/part-of; do
 	package "$part" "$dir" "$work/parts/$part"
 done
 package "$name" "$recipe" "$work/stage"
+
+# Publish all packages of this build together
+for file in "$work/output/"*; do
+	cp "$file" "$output/${file##*/}.part"
+done
+for file in "$work/output/"*; do
+	mv -f "$output/${file##*/}.part" "$output/${file##*/}"
+	echo "$output/${file##*/}"
+done
 [ -n "${KEEP:-}" ] || rm -rf "$work"
