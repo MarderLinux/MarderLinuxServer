@@ -136,6 +136,7 @@ ipmitool
 socat
 lm-sensors
 python-packaging
+libpciaccess
 libdrm
 wayland
 wayland-protocols
