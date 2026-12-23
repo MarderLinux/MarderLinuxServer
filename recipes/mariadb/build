@@ -27,7 +27,7 @@ After=network.target
 Type=notify
 User=mysql
 Group=mysql
-ExecStartPre=/usr/bin/bash -c '[ -d /var/lib/mysql/mysql ] || mariadb-install-db --user=mysql --datadir=/var/lib/mysql --skip-test-db'
+ExecStartPre=/usr/bin/bash -c '[ -d /var/lib/mysql/mysql ] || mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql --skip-test-db'
 ExecStart=/usr/bin/mariadbd
 ExecReload=/usr/bin/kill -HUP $MAINPID
 RuntimeDirectory=mysqld
