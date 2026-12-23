@@ -1,0 +1,10 @@
+make defconfig
+./scripts/kconfig/merge_config.sh -m .config "$recipe/config"
+make olddefconfig
+make KBUILD_BUILD_USER=moth KBUILD_BUILD_HOST=moth KBUILD_BUILD_TIMESTAMP='1970-01-01' \
+	bzImage modules
+make INSTALL_MOD_PATH="$1/usr" INSTALL_MOD_STRIP=1 DEPMOD=true modules_install
+release=$(make -s kernelrelease)
+rm -f "$1/usr/lib/modules/$release/build"
+install -m 644 arch/x86/boot/bzImage "$1/usr/lib/modules/$release/vmlinuz"
+install -m 644 .config "$1/usr/lib/modules/$release/config"
