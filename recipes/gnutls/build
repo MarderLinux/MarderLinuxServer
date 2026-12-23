@@ -1,0 +1,4 @@
+./configure $options --without-p11-kit --without-idn --without-tpm --without-tpm2 --disable-libdane --disable-doc --disable-tests \
+	--with-default-trust-store-file=/etc/ssl/certs/ca-certificates.crt
+make
+make DESTDIR="$1" install

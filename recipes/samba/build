@@ -1,0 +1,53 @@
+./configure --prefix=/usr --enable-fhs --sysconfdir=/etc --localstatedir=/var --bindir=/usr/bin --sbindir=/usr/bin --libdir=/usr/lib \
+	--libexecdir=/usr/lib --with-modulesdir=/usr/lib/samba --with-privatelibdir=/usr/lib/samba --with-configdir=/etc/samba \
+	--with-piddir=/run/samba --with-sockets-dir=/run/samba --with-lockdir=/var/lib/samba/lock --with-statedir=/var/lib/samba \
+	--with-privatedir=/var/lib/samba/private --with-cachedir=/var/cache/samba --with-logfilebase=/var/log/samba \
+	--without-ad-dc --without-ads --without-ldap --without-winbind --without-json --without-libarchive --disable-python \
+	--disable-cups --disable-iprint --disable-avahi --disable-glusterfs --disable-cephfs --disable-spotlight --disable-wsp --with-systemd
+make
+make DESTDIR="$1" install
+rm -rf "$1/var" "$1/run"
+mkdir -p "$1/etc/samba" "$1/etc/pam.d" "$1/etc/nftables.d" "$1/usr/lib/systemd/system" "$1/usr/lib/tmpfiles.d"
+cat > "$1/etc/samba/smb.conf" <<'EOF'
+# See /usr/share/man/man5/smb.conf.5. Check it with testparm
+[global]
+	workgroup = WORKGROUP
+	server role = standalone server
+	server min protocol = SMB3_00
+	map to guest = Never
+	disable netbios = yes
+	smb ports = 445
+	load printers = no
+	printing = bsd
+	printcap name = /dev/null
+	disable spoolss = yes
+	logging = systemd
+
+# A shared directory:
+#[files]
+#	path = /srv/files
+#	read only = no
+#	valid users = you
+EOF
+for kind in auth account session; do echo "$kind include system-auth"; done > "$1/etc/pam.d/samba"
+echo 'add element inet filter open_tcp { 445 }' > "$1/etc/nftables.d/samba.nft"
+printf 'd /var/lib/samba 0755 root root\nd /var/lib/samba/private 0700 root root\nd /var/lib/samba/lock 0755 root root\nd /var/cache/samba 0755 root root\nd /var/log/samba 0750 root root\n' \
+	> "$1/usr/lib/tmpfiles.d/samba.conf"
+cat > "$1/usr/lib/systemd/system/smb.service" <<'EOF'
+[Unit]
+Description=Shared directories for Windows, Linux and macOS
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+ExecStartPre=/usr/bin/testparm --suppress-prompt /etc/samba/smb.conf
+ExecStart=/usr/bin/smbd --foreground --no-process-group
+ExecReload=/usr/bin/kill -HUP $MAINPID
+Restart=on-failure
+LimitNOFILE=16384
+RuntimeDirectory=samba
+
+[Install]
+WantedBy=multi-user.target
+EOF

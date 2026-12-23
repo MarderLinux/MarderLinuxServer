@@ -1,0 +1,10 @@
+bison
+docbook-xsl
+flex
+libtirpc
+libxslt
+perl
+perl-parse-yapp
+pkgconf
+python
+rpcsvc-proto

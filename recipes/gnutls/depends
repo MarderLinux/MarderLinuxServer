@@ -1,0 +1,10 @@
+brotli
+ca-certificates
+gcc-libs
+glibc
+gmp
+libtasn1
+libunistring
+nettle
+zlib
+zstd

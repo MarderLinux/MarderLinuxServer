@@ -1,0 +1,3 @@
+./configure $options --enable-shared --disable-documentation
+make
+make DESTDIR="$1" install
