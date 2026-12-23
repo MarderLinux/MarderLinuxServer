@@ -25,7 +25,7 @@ cat > "$1/etc/nsswitch.conf" <<'EOF'
 passwd: files systemd
 group: files systemd
 shadow: files systemd
-hosts: mymachines resolve [!UNAVAIL=return] files myhostname dns
+hosts: mymachines mdns_minimal [NOTFOUND=return] resolve [!UNAVAIL=return] files myhostname dns
 networks: files
 protocols: files
 services: files

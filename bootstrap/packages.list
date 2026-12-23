@@ -270,6 +270,12 @@ yaml-cpp
 lmdb
 bind
 cifs-utils
+libunistring
+libtasn1
+gmp
+nettle
+gnutls
+perl-parse-yapp
 llvm
 python-mako
 python-yaml
@@ -302,7 +308,6 @@ libsndfile
 libpulse
 sound-theme-freedesktop
 libcanberra
-gmp
 mpfr
 libqalculate
 libice
@@ -329,6 +334,7 @@ qt6-base
 extra-cmake-modules
 perl-uri
 docbook-xsl
+samba
 libgcrypt
 networkmanager
 qt6-shadertools
@@ -518,5 +524,14 @@ purpose
 kquickimageeditor
 spectacle
 kio-extras
+libdaemon
+avahi
+nss-mdns
+qpdf
+cups
+libcupsfilters
+libppd
+cups-filters
+print-manager
 moth-plasma
 nodejs

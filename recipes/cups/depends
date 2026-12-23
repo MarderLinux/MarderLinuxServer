@@ -1,0 +1,12 @@
+acl
+avahi
+dbus
+gcc-libs
+glibc
+libusb
+libxcrypt
+openssl
+pam
+systemd
+systemd-libs
+zlib

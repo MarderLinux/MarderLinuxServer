@@ -5,6 +5,8 @@ bluedevil
 bluez
 breeze
 breeze-icons
+cups
+cups-filters
 dejavu-fonts
 dolphin
 ffmpegthumbs
@@ -27,6 +29,7 @@ moth-backgrounds
 mpv
 networkmanager
 noto-emoji
+nss-mdns
 okular
 partitionmanager
 pipewire
@@ -38,6 +41,7 @@ plasma-systemmonitor
 plasma-workspace
 polkit-kde-agent
 powerdevil
+print-manager
 sddm
 spectacle
 systemsettings

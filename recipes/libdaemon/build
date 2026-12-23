@@ -1,0 +1,3 @@
+./configure $options --disable-examples --disable-lynx
+make
+make DESTDIR="$1" install

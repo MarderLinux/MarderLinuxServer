@@ -1,0 +1,13 @@
+# Replaces a macro of GObject introspection
+echo 'AC_DEFUN([GOBJECT_INTROSPECTION_CHECK], [AM_CONDITIONAL([HAVE_INTROSPECTION], [false])])' > common/no-introspection.m4
+ACLOCAL_PATH=$PWD/common autoreconf -fi -I common
+./configure $options --with-distro=none --disable-glib --disable-gobject --disable-libevent --disable-qt3 --disable-qt4 --disable-qt5 --disable-gtk \
+	--disable-gtk3 --disable-python --disable-mono --disable-monodoc --disable-doxygen-doc --disable-xmltoman --disable-manpages --disable-autoipd \
+	--disable-introspection --with-avahi-user=avahi --with-avahi-group=avahi --with-avahi-priv-access-group=wheel \
+	--with-systemdsystemunitdir=/usr/lib/systemd/system
+make
+make DESTDIR="$1" install
+rm -rf "$1/run" "$1/var" "$1"/etc/avahi/services/*
+mkdir -p "$1/usr/lib/sysusers.d" "$1/etc/nftables.d"
+echo 'u avahi - "Finds devices in the local network" /' > "$1/usr/lib/sysusers.d/avahi.conf"
+echo 'add element inet filter open_udp { 5353 }' > "$1/etc/nftables.d/avahi.nft"

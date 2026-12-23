@@ -1,0 +1,6 @@
+cmake
+extra-cmake-modules
+gettext
+kdoctools
+ninja
+python

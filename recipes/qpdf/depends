@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+libjpeg-turbo
+openssl
+zlib
