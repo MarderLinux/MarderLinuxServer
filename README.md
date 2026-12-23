@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building ell**
+**Der erste Moth-OS-Desktop laeuft. Jetzt: WLAN, Ton und Programmsuche, danach Grafiktreiber**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `#################...` | 166 of 187 |
+| 3. Packages | `####################` | 187 of 187 |
 
-Last check: 2026-12-23 11:44 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 11:55 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -60,6 +60,8 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 | Time | Change |
 | --- | --- |
+| 23.12. 11:49 | Plasma: add Union and what it needs |
+| 23.12. 11:47 | Plasma: add NetworkManager, KWallet, manuals and 3D for Qt |
 | 23.12. 11:14 | Add the look of Moth OS for Plasma |
 | 23.12. 11:12 | Correct the build order |
 | 23.12. 11:12 | Add recipes for Qt 6, KDE Frameworks and Plasma |
@@ -68,8 +70,6 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 | 23.12. 11:02 | Describe PHP, databases, NFS, disks and hardware |
 | 23.12. 10:57 | Readable theme and the same prompt in every shell |
 | 23.12. 10:55 | Describe the desktop |
-| 23.12. 10:53 | Moth OS: search, lock screen, screenshots, notifications, WiFi and sound |
-| 23.12. 10:51 | Copy the desktop files for the build |
 
 ## Screenshots
 
