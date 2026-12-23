@@ -45,6 +45,8 @@ configure_system() {
 	ln -sf "../usr/share/zoneinfo/$4" "$root/etc/localtime"
 	ln -sf ../run/systemd/resolve/stub-resolv.conf "$root/etc/resolv.conf"
 	: > "$root/etc/machine-id"
+	# With the desktop the system is called Moth OS
+	[ ! -f "$root/usr/share/moth/os-release" ] || ln -sf ../usr/share/moth/os-release "$root/etc/os-release"
 	inside systemd-sysusers
 	inside systemctl preset-all
 	inside systemctl enable systemd-networkd systemd-resolved systemd-timesyncd nftables getty@tty1
@@ -70,12 +72,13 @@ install_loader() {
 	kernel=
 	for file in "$root"/usr/lib/modules/*/vmlinuz; do kernel=$file; done
 	[ -f "$kernel" ] || die "no kernel in the new system"
+	title=$(sed -n 's/^NAME="\(.*\)"$/\1/p' "$root/etc/os-release" 2>/dev/null) || true
 	mkdir -p "$1/EFI/BOOT" "$1/loader/entries" "$1/moth"
 	cp "$root/usr/lib/systemd/boot/efi/systemd-bootx64.efi" "$1/EFI/BOOT/BOOTX64.EFI"
 	cp "$kernel" "$1/moth/linux.efi"
 	printf 'default moth.conf\ntimeout 3\n' > "$1/loader/loader.conf"
 	{
-		echo "title MothLinuxServer"
+		echo "title ${title:-MothLinuxServer}"
 		echo "linux /moth/linux.efi"
 		[ -z "${3:-}" ] || echo "initrd /moth/initramfs.img"
 		echo "options root=$2 ${3:+moth.crypt=$3 }rootwait rw console=ttyS0,115200 console=tty0"
