@@ -393,6 +393,7 @@ kitemmodels
 sonnet
 syntax-highlighting
 kuserfeedback
+zxing-cpp
 prison
 layer-shell-qt
 libkscreen
