@@ -49,7 +49,7 @@ There are two channels, and you can switch between them:
 ## Handbook
 
 - [Installation](docs/install.md)
-- [Running a server](docs/server.md): updates, users, network, SSH, firewall, web server, backup
+- [Running a server](docs/server.md): updates, users, network, SSH, firewall, web server, databases, shared directories, disks, backup
 - [Troubleshooting](docs/troubleshooting.md)
 
 ## Security
@@ -64,6 +64,8 @@ Drivers and firmware that are not free software are allowed where hardware needs
 - [x] **Toolchain:** our own GCC, binutils and glibc
 - [x] **Base system:** boots to a login with systemd
 - [x] **Server edition:** network, SSH, firewall, text installer
+- [x] **Server programs:** nginx, PHP, PostgreSQL, Valkey, NFS, RAID, LVM, disk encryption
+- [ ] **Containers:** Podman
 - [ ] **Package repository:** public downloads for both channels
 - [ ] **Desktop edition:** graphics, sound, desktop, graphical installer
 - [ ] **Gaming:** 32-bit libraries, graphics drivers, Steam
