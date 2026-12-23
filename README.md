@@ -2,7 +2,7 @@
 
 **The build machine is not running.**
 
-Last check: 2026-12-23 16:33 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 17:04 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -62,6 +62,8 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 16:35 | sddm: build with the current CMake |
+| 23.12. 16:34 | qrencode, accountsservice: build with the current tools |
 | 23.12. 16:24 | mesa: name elfutils, which its drivers need |
 | 23.12. 16:21 | libsndfile, sound-theme-freedesktop: build with the current tools |
 | 23.12. 16:12 | Name libraries that programs of these packages need |
@@ -70,8 +72,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 16:04 | libdrm: support old Intel graphics, add libpciaccess |
 | 23.12. 16:04 | mesa: leave out the Vulkan driver for guests, its protocol is a separate download |
 | 23.12. 15:56 | Add talloc for cifs-utils and samba |
-| 23.12. 15:55 | Add which |
-| 23.12. 15:55 | squashfs-tools: install the programs and manuals directly |
 
 ## Screenshots
 
