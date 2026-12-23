@@ -72,6 +72,8 @@ echo wrong > "$1/lib/wrong"
 EOF
 
 ok "list on an empty system" e list
+ok "history on an empty system" e history
+ok "and it says so" says "Nothing is recorded"
 for p in base lib app clash broken; do ok "build $p" build $p; done
 no "build refuses files in /lib" build wrong
 first=$(sha256sum "$repo"/app-*.zst)
@@ -116,6 +118,11 @@ no "file is only in the part" says libhalf
 ok "remove both" e remove whole half
 
 no "unknown package" e install nothing
+ok "history of the part" e history half
+ok "history knows the installation" says "^[-0-9]* [:0-9]* installed half 2.0-1$"
+ok "history knows the removal" says "^[-0-9]* [:0-9]* removed half 2.0-1$"
+no "history shows only this package" says whole
+no "history of an unknown package" e history nothing
 ok "search on an empty system" e search "package lib"
 ok "install the first package" e install clash
 ok "install shows the version" says "clash 1.0-1"
@@ -481,6 +488,9 @@ rm -f "$repo"/glibc-2.0-* "$repo"/early-2.0-*
 index stable; e update
 ok "go back to an older glibc" e upgrade
 ok "an older glibc comes last" last glibc
+e history glibc
+ok "history shows the way there" says "changed glibc 1.0-1 -> 2.0-1$"
+ok "history shows the way back" says "changed glibc 2.0-1 -> 1.0-1$"
 ok "the older glibc is installed" [ "$(cat "$root/usr/share/glibc/version")" = 1.0 ]
 
 for v in 1.1 1.2; do

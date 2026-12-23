@@ -26,6 +26,7 @@ usage: emperor [options] command [arguments]
   files NAME           list the files of an installed package
   owns PATH            show which package a file belongs to
   check [NAME...]      compare installed files with their checksums
+  history [NAME]       show what was installed, changed and removed, and when
   channel [NAME]       show or change the channel (rolling, stable)
   clean                delete downloaded packages
 
@@ -65,6 +66,14 @@ confirm() {
 	*) say "Nothing was changed."; exit 1 ;;
 	esac
 }
+
+# note TEXT writes a line into the history
+note() {
+	mkdir -p "$root/var/log"
+	printf '%s %s\n' "$(date '+%Y-%m-%d %H:%M')" "$*" >> "$root/var/log/emperor.log"
+}
+
+installed_version() { awk -F "$tab" -v n="$1" '$1 == n { print $2 }' "$tmp/installed"; }
 
 setting() {
 	[ ! -f "$conf" ] || sed -n "s/^$1=//p" "$conf" | tail -n 1
@@ -475,11 +484,16 @@ finish() {
 		cp "$tmp/held" "$held/files"
 	fi
 
-	while IFS=$tab read -r name _; do
+	while IFS=$tab read -r name version _; do
 		rm -rf "$db/ready"
 		mv "$db/pending/$name" "$db/ready"
 		rm -rf "$db/installed/$name"
 		mv "$db/ready" "$db/installed/$name"
+		was=$(installed_version "$name")
+		if [ -z "$was" ]; then note "installed $name $version"
+		elif [ "$was" = "$version" ]; then note "reinstalled $name $version"
+		else note "changed $name $was -> $version"
+		fi
 	done < "$tmp/plan"
 }
 
@@ -581,6 +595,7 @@ cmd_remove() {
 		say "Removing $name"
 		delete_files "$tmp/gone"
 		rm -rf "$db/installed/$name" "$db/pending/$name"
+		note "removed $name $(installed_version "$name")"
 	done
 	triggers
 }
@@ -691,6 +706,12 @@ cmd_channel() {
 	say "Channel is now $1. Run emperor update and emperor upgrade."
 }
 
+cmd_history() {
+	[ -s "$root/var/log/emperor.log" ] || { say "Nothing is recorded yet."; return; }
+	awk -v name="${1:-}" 'name == "" || $4 == name { print; found = 1 } END { exit !found }' \
+		"$root/var/log/emperor.log" || die "nothing is recorded about $1"
+}
+
 cmd_clean() {
 	lock
 	rm -f "$cache"/*.moth.tar.zst "$cache"/*.part
@@ -713,7 +734,7 @@ main() {
 	command=$1
 	shift
 	case $command in
-	update|upgrade|install|remove|autoremove|list|search|info|files|owns|check|channel|clean) ;;
+	update|upgrade|install|remove|autoremove|list|search|info|files|owns|check|history|channel|clean) ;;
 	help) usage; exit 0 ;;
 	*) die "unknown command: $command" ;;
 	esac

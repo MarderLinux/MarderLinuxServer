@@ -1,0 +1,14 @@
+[Unit]
+Description=Upgrade all packages
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=2h
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/emperor update
+ExecStart=/usr/bin/emperor -y upgrade
+Restart=on-failure
+RestartSec=10min
+Nice=10

@@ -18,6 +18,7 @@ emperor remove NAME
 emperor autoremove         # remove dependencies nobody needs any more
 emperor search TEXT
 emperor check              # find changed or missing files
+emperor history            # what was changed, and when
 emperor channel stable     # follow another channel
 ```
 

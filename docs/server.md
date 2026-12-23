@@ -48,6 +48,23 @@ After an upgrade:
 
   Compare both with `diff OLD NEW`, take over what you need and delete the `.new` file.
 
+### Updates by themselves
+
+This is off at first. Turn it on, and the computer gets all updates every night between 4 and 5 o'clock:
+
+```sh
+sudo systemctl enable --now emperor-upgrade.timer
+```
+
+If the computer was off at that time, it catches up after the next start. It never restarts by itself, so the notes above still apply. See what happened:
+
+```sh
+emperor history
+sudo journalctl -u emperor-upgrade
+```
+
+Turn it off again with `sudo systemctl disable --now emperor-upgrade.timer`.
+
 ### More commands
 
 | Command | What it does |
@@ -61,6 +78,7 @@ After an upgrade:
 | `emperor files NAME` | List the files of a package |
 | `emperor owns PATH` | Show which package a file belongs to |
 | `sudo emperor check` | Compare all files with the packages |
+| `emperor history` | Show what was installed, changed and removed, and when. With a name only for this package |
 | `sudo emperor clean` | Delete downloaded packages, which otherwise stay on the disk |
 | `sudo emperor channel stable` | Follow another channel, `rolling` or `stable` |
 
