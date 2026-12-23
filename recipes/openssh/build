@@ -2,7 +2,10 @@
 	--with-privsep-user=sshd --with-pid-dir=/run --with-default-path=/usr/bin --disable-strip
 make
 make DESTDIR="$1" install-nokeys
-mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/etc/pam.d" "$1/etc/ssh/sshd_config.d"
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/etc/pam.d" \
+	"$1/etc/ssh/sshd_config.d" "$1/etc/nftables.d" "$1/usr/lib/systemd/system-preset"
+echo 'add element inet filter open_tcp { 22 }' > "$1/etc/nftables.d/ssh.nft"
+echo 'disable sshd.service' > "$1/usr/lib/systemd/system-preset/80-openssh.preset"
 echo 'u sshd - "SSH login" /usr/share/empty.sshd' > "$1/usr/lib/sysusers.d/openssh.conf"
 cat > "$1/etc/ssh/sshd_config" <<'EOF'
 Include /etc/ssh/sshd_config.d/*.conf

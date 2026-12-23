@@ -19,4 +19,5 @@ for service in login su passwd chpasswd newusers systemd-user other; do
 	done > "$1/etc/pam.d/$service"
 done
 sed -i '1i auth sufficient pam_rootok.so' "$1/etc/pam.d/su"
+for service in chsh chfn; do cp "$1/etc/pam.d/su" "$1/etc/pam.d/$service"; done
 for kind in auth account password session; do echo "$kind required pam_deny.so"; done > "$1/etc/pam.d/other"

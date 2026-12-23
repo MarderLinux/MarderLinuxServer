@@ -12,5 +12,7 @@ cd build
 make
 make DESTDIR="$1" install
 ln -s gcc "$1/usr/bin/cc"
+mkdir -p "$1/usr/lib/bfd-plugins"
+ln -s ../gcc/x86_64-moth-linux-gnu/$version/liblto_plugin.so "$1/usr/lib/bfd-plugins/"
 mkdir -p "$1/usr/share/gdb/auto-load/usr/lib"
 mv "$1"/usr/lib/*gdb.py "$1/usr/share/gdb/auto-load/usr/lib/"

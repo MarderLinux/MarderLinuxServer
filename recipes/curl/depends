@@ -1,3 +1,4 @@
+ca-certificates
 glibc
 openssl
 zlib

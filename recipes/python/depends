@@ -7,3 +7,4 @@ zlib
 xz
 zstd
 ncurses
+util-linux

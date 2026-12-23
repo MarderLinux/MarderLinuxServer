@@ -7,6 +7,14 @@ cat > "$1/etc/nftables.conf" <<'EOF'
 flush ruleset
 
 table inet filter {
+	set open_tcp {
+		type inet_service
+		flags interval
+	}
+	set open_udp {
+		type inet_service
+		flags interval
+	}
 	chain input {
 		type filter hook input priority filter; policy drop;
 		ct state established,related accept
@@ -14,12 +22,17 @@ table inet filter {
 		iif lo accept
 		meta l4proto { icmp, ipv6-icmp } accept
 		udp dport 546 ip6 saddr fe80::/10 accept
+		tcp dport @open_tcp accept
+		udp dport @open_udp accept
 	}
 	chain forward {
 		type filter hook forward priority filter; policy drop;
 	}
 }
+
+include "/etc/nftables.d/*.nft"
 EOF
+mkdir "$1/etc/nftables.d"
 cat > "$1/usr/lib/systemd/system/nftables.service" <<'EOF'
 [Unit]
 Description=Firewall

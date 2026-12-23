@@ -1,6 +1,10 @@
 mkdir build
 cd build
-echo "rootsbindir=/usr/bin" > configparms
+cat > configparms <<EOF
+slibdir=/usr/lib
+rtlddir=/usr/lib
+rootsbindir=/usr/bin
+EOF
 ../configure --prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --libexecdir=/usr/lib \
 	--sysconfdir=/etc --localstatedir=/var --enable-kernel=5.10 --disable-nscd \
 	--disable-werror --enable-stack-protector=strong --enable-bind-now \
@@ -9,11 +13,10 @@ make
 make install_root="$1" install
 sed -i '/RTLDLIST=/s@/usr@@g' "$1/usr/bin/ldd"
 mkdir -p "$1/usr/lib/locale" "$1/etc"
-for locale in en_US de_DE; do
+for locale in C en_US de_DE; do
 	I18NPATH=../localedata ./elf/ld.so --library-path .:./elf ./locale/localedef \
-		--prefix="$1" -i $locale -f UTF-8 $locale.UTF-8 || true
+		--prefix="$1" -i $locale -f UTF-8 $locale.UTF-8
 done
-"$1/usr/bin/true" 2>/dev/null || true
 echo '/usr/lib32' > "$1/etc/ld.so.conf"
 cat > "$1/etc/nsswitch.conf" <<'EOF'
 passwd: files systemd

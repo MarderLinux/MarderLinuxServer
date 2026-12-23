@@ -7,7 +7,7 @@ CONFIG_IKCONFIG_PROC=y
 
 # Start
 CONFIG_CMDLINE_BOOL=y
-CONFIG_CMDLINE="root=PARTLABEL=moth-root rootwait rw"
+CONFIG_CMDLINE="root=PARTLABEL=moth-root rootwait rw console=ttyS0,115200 console=tty0"
 CONFIG_EFI=y
 CONFIG_EFI_STUB=y
 CONFIG_EFI_PARTITION=y
