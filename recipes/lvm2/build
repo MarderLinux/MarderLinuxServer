@@ -1,3 +1,5 @@
+# The Makefiles use this name themselves
+unset SOURCES
 ./configure $options --with-usrlibdir=/usr/lib --with-usrsbindir=/usr/bin --with-udevdir=/usr/lib/udev/rules.d \
 	--with-systemdsystemunitdir=/usr/lib/systemd/system --with-tmpfilesdir=/usr/lib/tmpfiles.d \
 	--with-default-dm-run-dir=/run --with-default-run-dir=/run/lvm --with-default-pid-dir=/run \
