@@ -6,6 +6,7 @@ gcc-libs
 glibc
 libxcrypt
 libxml2
+logrotate
 openssl
 pcre2
 zlib

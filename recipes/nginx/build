@@ -60,3 +60,13 @@ NoNewPrivileges=yes
 [Install]
 WantedBy=multi-user.target
 EOF
+mkdir -p "$1/etc/logrotate.d"
+cat > "$1/etc/logrotate.d/nginx" <<'EOF'
+/var/log/nginx/*.log {
+	create 0640 root nginx
+	sharedscripts
+	postrotate
+		systemctl kill --kill-whom=main --signal=USR1 nginx.service 2>/dev/null || true
+	endscript
+}
+EOF

@@ -35,3 +35,13 @@ NoNewPrivileges=yes
 [Install]
 WantedBy=multi-user.target
 EOF
+mkdir -p "$1/etc/logrotate.d"
+cat > "$1/etc/logrotate.d/apache" <<'EOF'
+/var/log/httpd/*.log {
+	create 0640 root http
+	sharedscripts
+	postrotate
+		systemctl try-reload-or-restart httpd.service 2>/dev/null || true
+	endscript
+}
+EOF

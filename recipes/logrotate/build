@@ -1,0 +1,18 @@
+./configure $options --with-state-file-path=/var/lib/logrotate/status --without-acl --without-selinux
+make
+make DESTDIR="$1" install
+mkdir -p "$1/etc/logrotate.d" "$1/usr/lib/systemd/system/timers.target.wants"
+cat > "$1/etc/logrotate.conf" <<'EOF'
+# Every program has a file of its own in /etc/logrotate.d
+weekly
+rotate 8
+create
+compress
+delaycompress
+missingok
+notifempty
+include /etc/logrotate.d
+EOF
+sed -e 's|/usr/sbin/|/usr/bin/|' -e '/^Type=oneshot/a StateDirectory=logrotate' examples/logrotate.service > "$1/usr/lib/systemd/system/logrotate.service"
+install -m 644 examples/logrotate.timer "$1/usr/lib/systemd/system/logrotate.timer"
+ln -s ../logrotate.timer "$1/usr/lib/systemd/system/timers.target.wants/logrotate.timer"
