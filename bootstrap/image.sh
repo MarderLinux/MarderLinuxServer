@@ -37,8 +37,12 @@ configure_system moth C.UTF-8 us UTC
 printf '%s\n' "$password" | add_user moth
 printf 'root:%s\n' "$password" | inside chpasswd
 if [ "${INSTALLER:-0}" = 1 ]; then
-	mkdir -p "$root/usr/share/moth"
-	cp -R "$repo" "$root/usr/share/moth/repository"
+	# Older versions of the packages stay in the repository
+	mkdir -p "$root/usr/share/moth/repository"
+	cp "$repo/index" "$repo/index.sig" "$root/usr/share/moth/repository/"
+	awk -F '\t' 'NR > 1 { print $1 "-" $2 "-" $3 ".moth.tar.zst" }' "$repo/index" | while IFS= read -r file; do
+		cp "$repo/$file" "$root/usr/share/moth/repository/" || exit 1
+	done
 	# Volumes of an old system on the disk must not be opened, or the disk is in use
 	mkdir -p "$root/etc/lvm"
 	printf 'activation {\n\tauto_activation_volume_list = []\n}\n' > "$root/etc/lvm/lvmlocal.conf"
