@@ -2,7 +2,7 @@
 
 ![Progress of the build](progress.png)
 
-**Building **
+**Building linux**
 
 | Stage | Progress | |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `#########...........` | 236 of 507 |
 
-Last check: 2026-12-23 14:14 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 14:24 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,9 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 14:17 | Add fail2ban, which locks out computers that guess passwords |
+| 23.12. 14:17 | Describe certificates for HTTPS and MariaDB |
+| 23.12. 14:16 | nfs-utils: stop the helper with the server, correct a path |
 | 23.12. 14:09 | llvm: clang finds the files of gcc |
 | 23.12. 14:08 | Load updates for processors from Intel and AMD at the start |
 | 23.12. 14:04 | Plasma: USB sticks, network menu, file windows, emoji and compressed memory |
@@ -77,9 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 13:57 | emperor: keep the lists of file types, programs and settings up to date |
 | 23.12. 13:56 | Programs for every day: Firefox, Kate, Okular, Gwenview, Ark, mpv and others |
 | 23.12. 13:47 | iwd: remove a rule for a missing group, describe NetworkManager |
-| 23.12. 13:46 | More programs for servers: MariaDB, Apache, HAProxy, Mosquitto, OpenVPN, Node.js, nmap and others |
-| 23.12. 13:39 | emperor, installer: raise the release |
-| 23.12. 13:39 | systemd: leave out a service that needs a newer kernel, describe the variables of recipes |
 
 ## Screenshots
 
