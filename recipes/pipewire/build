@@ -12,3 +12,7 @@ DESTDIR="$1" ninja -C build install
 mkdir -p "$1/etc/alsa/conf.d" "$1/usr/lib/systemd/user/sockets.target.wants"
 ln -s /usr/share/alsa/alsa.conf.d/50-pipewire.conf /usr/share/alsa/alsa.conf.d/99-pipewire-default.conf "$1/etc/alsa/conf.d/"
 ln -s ../pipewire.socket ../pipewire-pulse.socket "$1/usr/lib/systemd/user/sockets.target.wants/"
+# Members of the group may use real-time priority, so sound does not stutter under load
+mkdir -p "$1/etc/security/limits.d" "$1/usr/lib/sysusers.d"
+echo 'g pipewire -' > "$1/usr/lib/sysusers.d/pipewire.conf"
+printf '@pipewire - rtprio 95\n@pipewire - nice -19\n@pipewire - memlock 4194304\n' > "$1/etc/security/limits.d/25-pipewire.conf"

@@ -2,11 +2,19 @@
 # Starts the desktop on the screen where you are logged in
 export XDG_CURRENT_DESKTOP=labwc:wlroots XDG_SESSION_TYPE=wayland
 if [ -z "${XKB_DEFAULT_LAYOUT:-}" ] && [ -f /etc/vconsole.conf ]; then
-	keymap=$(sed -n 's/^KEYMAP=//p' /etc/vconsole.conf | tail -n 1 | tr -d "\"'")
-	case $keymap in
-	uk) XKB_DEFAULT_LAYOUT=gb ;;
-	*) XKB_DEFAULT_LAYOUT=${keymap%%[-_.]*} ;;
-	esac
-	export XKB_DEFAULT_LAYOUT
+	value() { sed -n "s/^$1=//p" /etc/vconsole.conf | tail -n 1 | tr -d "\"'"; }
+	for name in LAYOUT MODEL VARIANT OPTIONS; do
+		setting=$(value "XKB$name")
+		[ -z "$setting" ] || export "XKB_DEFAULT_$name=$setting"
+	done
+	# Without these settings, the name of the console keyboard is close enough
+	if [ -z "${XKB_DEFAULT_LAYOUT:-}" ]; then
+		keymap=$(value KEYMAP)
+		case $keymap in
+		uk) XKB_DEFAULT_LAYOUT=gb ;;
+		*) XKB_DEFAULT_LAYOUT=${keymap%%[-_.]*} ;;
+		esac
+		export XKB_DEFAULT_LAYOUT
+	fi
 fi
 exec labwc "$@"

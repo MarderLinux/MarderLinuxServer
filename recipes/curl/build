@@ -1,4 +1,4 @@
-./configure $options --with-openssl --with-zstd --without-libpsl --without-libidn2 \
-	--without-brotli --without-nghttp2 --with-ca-path=/etc/ssl/certs
+./configure $options --with-openssl --with-zstd --without-libpsl --with-libidn2 \
+	--without-brotli --with-nghttp2 --with-ca-path=/etc/ssl/certs
 make
 make DESTDIR="$1" install

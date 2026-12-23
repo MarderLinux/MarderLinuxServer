@@ -1,0 +1,3 @@
+./configure $options --disable-mtpz --with-udev=/usr/lib/udev
+make
+make DESTDIR="$1" install

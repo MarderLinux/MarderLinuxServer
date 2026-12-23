@@ -1,6 +1,10 @@
 ./configure $options --bindir=/usr/bin --runstatedir=/run --disable-chfn-chsh \
 	--disable-login --disable-nologin --disable-su --disable-setpriv --disable-runuser \
 	--disable-pylibmount --disable-liblastlog2 --without-python --disable-makeinstall-chown \
-	ADJTIME_PATH=/var/lib/hwclock/adjtime
+	--with-systemdsystemunitdir=/usr/lib/systemd/system ADJTIME_PATH=/etc/adjtime
 make usrsbin_execdir=/usr/bin
 make usrsbin_execdir=/usr/bin DESTDIR="$1" install
+# Tells SSDs once a week about free blocks
+test -f "$1/usr/lib/systemd/system/fstrim.timer"
+mkdir -p "$1/usr/lib/systemd/system-preset"
+echo 'enable fstrim.timer' > "$1/usr/lib/systemd/system-preset/80-util-linux.preset"

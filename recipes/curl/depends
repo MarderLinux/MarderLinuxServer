@@ -1,5 +1,7 @@
 ca-certificates
 glibc
+libidn2
+nghttp2
 openssl
 zlib
 zstd

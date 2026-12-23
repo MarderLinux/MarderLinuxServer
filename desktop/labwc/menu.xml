@@ -8,7 +8,7 @@
     <item label="Load settings again"><action name="Reconfigure"/></item>
     <item label="Lock"><action name="Execute" command="swaylock -f"/></item>
     <item label="Log out"><action name="Exit"/></item>
-    <item label="Restart"><action name="Execute" command="systemctl reboot"/></item>
-    <item label="Shut down"><action name="Execute" command="systemctl poweroff"/></item>
+    <item label="Restart"><action name="Execute" command="foot systemctl reboot"/></item>
+    <item label="Shut down"><action name="Execute" command="foot systemctl poweroff"/></item>
   </menu>
 </openbox_menu>

@@ -44,6 +44,9 @@ echo '/usr/bin/bash' > etc/shells
 echo '/usr/bin/sh' >> etc/shells
 cat > etc/profile <<'EOF'
 export PATH=/usr/bin
+if [ -z "${LANG:-}" ] && [ -r /etc/locale.conf ]; then
+	set -a; . /etc/locale.conf; set +a
+fi
 export LANG=${LANG:-C.UTF-8}
 umask 022
 if [ -n "$BASH_VERSION" ]; then

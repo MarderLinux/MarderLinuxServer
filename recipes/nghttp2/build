@@ -1,0 +1,3 @@
+./configure $options --enable-lib-only
+make
+make DESTDIR="$1" install

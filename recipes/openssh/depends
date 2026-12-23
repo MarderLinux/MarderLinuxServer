@@ -1,5 +1,6 @@
 glibc
+libfido2
+libxcrypt
 openssl
 pam
 zlib
-libxcrypt

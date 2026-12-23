@@ -5,12 +5,15 @@ kcmutils
 kconfig
 kcoreaddons
 kdbusaddons
+kdnssd
+kdsoap-ws-discovery-client
 ki18n
 kio
 knotifications
 kservice
 kwidgetsaddons
 libkexiv2
+libmtp
 libssh
 libtirpc
 libxcursor
@@ -19,5 +22,6 @@ plasma-activities-stats
 qcoro
 qt6-base
 qt6-svg
+samba-libs
 solid
 syntax-highlighting

@@ -12,6 +12,7 @@ ncurses
 pam
 popt
 readline
+samba-libs
 systemd-libs
 talloc
 zlib

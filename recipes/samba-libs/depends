@@ -1,0 +1,17 @@
+acl
+attr
+glibc
+gnutls
+icu
+jemalloc
+libcap
+liburing
+libxcrypt
+lmdb
+ncurses
+pam
+popt
+readline
+systemd-libs
+talloc
+zlib

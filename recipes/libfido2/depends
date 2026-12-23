@@ -1,0 +1,5 @@
+glibc
+libcbor
+openssl
+systemd-libs
+zlib
