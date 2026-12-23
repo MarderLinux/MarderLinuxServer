@@ -1,0 +1,586 @@
+#!/bin/sh
+# emperor: package manager of MothLinuxServer and Moth OS
+set -eu
+umask 022
+export LC_ALL=C
+
+tab=$(printf '\t')
+root= yes= overwrite= unsigned= tmp=
+
+say() { printf '%s\n' "$*"; }
+warn() { printf 'emperor: %s\n' "$*" >&2; }
+die() { warn "$*"; exit 1; }
+
+usage() {
+	cat <<'EOF'
+usage: emperor [options] command [arguments]
+
+  update               fetch the current package index
+  upgrade              bring all packages to the state of the channel
+  install NAME...      install packages with everything they need
+  remove NAME...       remove packages
+  autoremove           remove dependencies that nothing needs any more
+  list                 list installed packages
+  search TEXT          search names and descriptions
+  info NAME            show details of a package
+  files NAME           list the files of an installed package
+  owns PATH            show which package a file belongs to
+  check [NAME...]      compare installed files with their checksums
+  channel [NAME]       show or change the channel (rolling, stable)
+  clean                delete downloaded packages
+
+options:
+  -y, --yes            do not ask
+  --root DIR           work on the system in DIR
+  --overwrite          replace files that belong to no package
+  --unsigned           allow installing local package files
+EOF
+}
+
+need_root() {
+	[ "$(id -u)" = 0 ] || die "this needs root rights"
+}
+
+lock() {
+	need_root
+	mkdir -p "$db/installed" "$db/pending" "$cache"
+	exec 9> "$db/lock"
+	flock -n 9 || die "another emperor is running"
+}
+
+confirm() {
+	[ -z "$yes" ] || return 0
+	printf 'Continue? [y/N] '
+	answer=
+	read -r answer || true
+	case $answer in
+	y|Y|yes) ;;
+	*) say "Nothing was changed."; exit 1 ;;
+	esac
+}
+
+setting() {
+	[ ! -f "$conf" ] || sed -n "s/^$1=//p" "$conf" | tail -n 1
+}
+
+load_settings() {
+	conf=$root/etc/emperor/emperor.conf
+	db=$root/var/lib/emperor
+	cache=$root/var/cache/emperor
+	channel=$(setting channel)
+	channel=${channel:-rolling}
+	arch=$(setting arch)
+	arch=${arch:-$(uname -m)}
+	server=$(setting server | sed "s/{channel}/$channel/g; s/{arch}/$arch/g")
+	tmp=$(mktemp -d)
+	trap 'rm -rf "$tmp"' EXIT
+	trap 'exit 1' HUP INT TERM
+	: > "$tmp/index"
+	[ ! -f "$db/index" ] || sed 1d "$db/index" > "$tmp/index"
+	read_installed
+}
+
+# installed: name, version, depends, auto or manual, essential or -
+read_installed() {
+	: > "$tmp/installed"
+	for dir in "$db"/installed/*/; do
+		[ -f "$dir/info" ] || continue
+		reason=manual
+		[ ! -f "$dir/auto" ] || reason=auto
+		awk -v reason="$reason" '
+			{ key = $1; sub(/^[^ ]* */, ""); v[key] = $0 }
+			END { printf "%s\t%s\t%s\t%s\t%s\n", v["name:"], v["version:"],
+				(v["depends:"] == "" ? "-" : v["depends:"]), reason,
+				(v["essential:"] == "" ? "-" : "essential") }' "$dir/info"
+	done >> "$tmp/installed"
+}
+
+fetch() {
+	curl -fL --silent --show-error --retry 3 --proto '=https,http,file' -o "$2" "$1"
+}
+
+signed() {
+	for key in "$root"/etc/emperor/keys/*.pem; do
+		[ -f "$key" ] || continue
+		if openssl pkeyutl -verify -pubin -inkey "$key" -rawin \
+			-in "$1" -sigfile "$2" >/dev/null 2>&1; then
+			return 0
+		fi
+	done
+	return 1
+}
+
+cmd_update() {
+	lock
+	[ -n "$server" ] || die "no server is set in $conf"
+	fetch "$server/index" "$tmp/new" || die "cannot fetch the package index"
+	fetch "$server/index.sig" "$tmp/new.sig" || die "cannot fetch the signature of the index"
+	signed "$tmp/new" "$tmp/new.sig" || die "the signature of the package index is not valid"
+	read -r magic format for_channel for_arch time < "$tmp/new"
+	[ "$magic $format" = "moth-index 1" ] || die "unknown index format"
+	[ "$for_channel $for_arch" = "$channel $arch" ] ||
+		die "the index is for $for_channel $for_arch, expected $channel $arch"
+	if [ -f "$db/index" ]; then
+		read -r _ _ old_channel _ old_time < "$db/index"
+		if [ "$old_channel" = "$channel" ] && [ "$time" -lt "$old_time" ]; then
+			die "the server sent an older index than the one already known"
+		fi
+	fi
+	awk -F "$tab" 'NR > 1 && (NF != 7 || $1 !~ /^[a-z0-9][a-z0-9+._-]*$/ ||
+		$2 !~ /^[A-Za-z0-9+._~-]+$/ || $3 !~ /^[a-z0-9_]+$/ ||
+		$4 !~ /^[0-9a-f]+$/ || length($4) != 64) { exit 1 }' "$tmp/new" ||
+		die "the package index is damaged"
+	cp "$tmp/new" "$db/index.part"
+	mv -f "$db/index.part" "$db/index"
+	sed 1d "$db/index" > "$tmp/index"
+	say "$(($(wc -l < "$tmp/index"))) packages available in $channel."
+	pending=$(outdated | wc -l)
+	[ "$pending" = 0 ] || say "$((pending)) packages can be upgraded."
+}
+
+outdated() {
+	awk -F "$tab" 'FILENAME == ARGV[1] { if (!($1 in v)) v[$1] = $2; next }
+		$1 in v && v[$1] != $2 { print $1 }' "$tmp/index" "$tmp/installed"
+}
+
+# Prints the packages to install, dependencies first.
+resolve() {
+	awk -F "$tab" -v wanted="$*" '
+		FILENAME == ARGV[1] {
+			if (!($1 in ver)) { ver[$1] = $2; line[$1] = $0; dep[$1] = $6 }
+			next
+		}
+		{ have[$1] = $2; if (!($1 in dep)) dep[$1] = $3 }
+		function visit(n, by,    list, count, i) {
+			if (n in seen) return
+			seen[n] = 1
+			if (!(n in ver) && !(n in have)) {
+				print "emperor: package not found: " n (by ? " (needed by " by ")" : "") > "/dev/stderr"
+				failed = 1
+				return
+			}
+			count = split(dep[n], list, " ")
+			for (i = 1; i <= count; i++) if (list[i] != "-") visit(list[i], n)
+			if (n in ver && have[n] != ver[n]) print line[n]
+		}
+		END {
+			count = split(wanted, names, " ")
+			for (i = 1; i <= count; i++) visit(names[i], "")
+			exit failed
+		}' "$tmp/index" "$tmp/installed"
+}
+
+obtain() {
+	file=$cache/$1-$2-$3.moth.tar.zst
+	if [ -f "$file" ] && echo "$4  $file" | sha256sum -c --status -; then return; fi
+	say "Fetching $1 $2"
+	fetch "$server/$1-$2-$3.moth.tar.zst" "$file.part" || die "cannot fetch $1"
+	echo "$4  $file.part" | sha256sum -c --status - || {
+		rm -f "$file.part"
+		die "wrong checksum: $1"
+	}
+	mv -f "$file.part" "$file"
+}
+
+# Adds a local package file to the index of this run.
+use_local() {
+	[ -n "$unsigned" ] || die "$1 is not signed, add --unsigned to install it anyway"
+	[ -f "$1" ] || die "file not found: $1"
+	zstd -dcq "$1" | tar -xOf - ./.moth/info > "$tmp/info" || die "not a package: $1"
+	local_name=$(value name "$tmp/info")
+	local_version=$(value version "$tmp/info")
+	local_arch=$(value arch "$tmp/info")
+	local_depends=$(value depends "$tmp/info")
+	case $local_name$local_version$local_arch in
+	''|*[!A-Za-z0-9+._~-]*) die "not a package: $1" ;;
+	esac
+	local_file=$cache/$local_name-$local_version-$local_arch.moth.tar.zst
+	[ "$1" -ef "$local_file" ] || cp "$1" "$local_file"
+	printf '%s\t%s\t%s\t%s\t0\t%s\tlocal file\n' "$local_name" "$local_version" "$local_arch" \
+		"$(sha256sum < "$local_file" | cut -d ' ' -f 1)" "${local_depends:--}" > "$tmp/index.new"
+	cat "$tmp/index" >> "$tmp/index.new"
+	mv "$tmp/index.new" "$tmp/index"
+}
+
+value() { sed -n "s/^$1: //p" "$2"; }
+
+cmd_install() {
+	[ $# -gt 0 ] || die "which package?"
+	lock
+	names=
+	for arg; do
+		case $arg in
+		*/*|*.moth.tar.zst) use_local "$arg"; names="$names $local_name" ;;
+		*) names="$names $arg" ;;
+		esac
+	done
+	# shellcheck disable=SC2086
+	resolve $names > "$tmp/plan" || exit 1
+	for name in $names; do rm -f "$db/installed/$name/auto"; done
+	if [ ! -s "$tmp/plan" ]; then say "Already installed."; return; fi
+	transaction "$names"
+}
+
+cmd_upgrade() {
+	lock
+	[ -f "$db/index" ] || die "run emperor update first"
+	names=$(cut -f 1 "$tmp/installed" | tr '\n' ' ')
+	# shellcheck disable=SC2086
+	resolve $names > "$tmp/plan" || exit 1
+	if [ ! -s "$tmp/plan" ]; then say "Everything is up to date."; return; fi
+	transaction ""
+}
+
+transaction() {
+	wanted=" $1 "
+	awk -F "$tab" 'FILENAME == ARGV[1] { have[$1] = $2; next }
+		{ print "  " $1 " " (($1 in have) ? have[$1] " -> " : "") $2; size += $5; count++ }
+		END { printf "%d packages, %.1f MB to fetch at most\n", count, size / 1000000 }
+		' "$tmp/installed" "$tmp/plan"
+	confirm
+	while IFS=$tab read -r name version parch sum _; do
+		obtain "$name" "$version" "$parch" "$sum"
+	done < "$tmp/plan"
+
+	rm -rf "$db/stage"
+	mkdir -p "$db/stage" "$tmp/meta"
+	: > "$tmp/new"
+	while IFS=$tab read -r name version parch _; do
+		mkdir "$db/stage/$name"
+		zstd -dcq "$cache/$name-$version-$parch.moth.tar.zst" |
+			tar -xpf - --numeric-owner -C "$db/stage/$name" || die "cannot unpack $name"
+		mv "$db/stage/$name/.moth" "$tmp/meta/$name"
+		[ "$(value name "$tmp/meta/$name/info") $(value version "$tmp/meta/$name/info")" = \
+			"$name $version" ] || die "$name contains another package"
+		awk -F "$tab" -v n="$name" '{ print n "\t" $1 "\t" $3 }' "$tmp/meta/$name/files" >> "$tmp/new"
+	done < "$tmp/plan"
+	check_conflicts
+
+	: > "$tmp/changed"
+	while IFS=$tab read -r name version _; do
+		say "Installing $name $version"
+		commit "$name"
+	done < "$tmp/plan"
+	rm -rf "$db/stage"
+	triggers
+}
+
+all_files() {
+	for dir in "$db"/installed/*/ "$db"/pending/*/; do
+		[ -f "$dir/files" ] || continue
+		owner=${dir%/}
+		awk -F "$tab" -v n="${owner##*/}" '{ print n "\t" $1 "\t" $3 }' "$dir/files"
+	done
+}
+
+check_conflicts() {
+	all_files > "$tmp/owned"
+	awk -F "$tab" '
+		FILENAME == ARGV[1] { ours[$1] = 1; next }
+		FILENAME == ARGV[2] {
+			if ($1 in ours) known[$3] = 1
+			else { owner[$3] = $1; type[$3] = $2 }
+			next
+		}
+		{
+			if ($3 in owner && owner[$3] != $1 && ($2 != "d" || type[$3] != "d")) {
+				print "emperor: " $3 " belongs to " owner[$3] " and " $1 > "/dev/stderr"
+				bad = 1
+			}
+			if (!($3 in owner)) {
+				owner[$3] = $1; type[$3] = $2
+				print $2 "\t" (($3 in known) ? "known" : "unknown") "\t" $3
+			}
+		}
+		END { exit bad }' "$tmp/plan" "$tmp/owned" "$tmp/new" > "$tmp/paths" ||
+		die "nothing was changed"
+	bad=
+	while IFS=$tab read -r type state path; do
+		target=$root$path
+		if [ "$type" = d ]; then
+			if [ ! -d "$target" ] && { [ -e "$target" ] || [ -L "$target" ]; }; then
+				warn "$path exists and is not a directory"
+				bad=1
+			fi
+		elif [ -d "$target" ] && [ ! -L "$target" ]; then
+			warn "$path exists and is a directory"
+			bad=1
+		elif [ "$state" = unknown ] && [ -z "$overwrite" ]; then
+			case $path in /etc/*) continue ;; esac
+			if [ -e "$target" ] || [ -L "$target" ]; then
+				warn "$path exists but belongs to no package"
+				bad=1
+			fi
+		fi
+	done < "$tmp/paths"
+	[ -z "$bad" ] || die "nothing was changed"
+}
+
+checksum() { sha256sum < "$1" | cut -d ' ' -f 1; }
+
+commit() {
+	pkg=$1
+	new=$tmp/meta/$pkg
+	stage=$db/stage/$pkg
+	old=$db/installed/$pkg
+	mkdir -p "$db/pending/$pkg"
+	cp "$new/files" "$db/pending/$pkg/files"
+	: > "$tmp/old"
+	[ ! -f "$old/files" ] || cp "$old/files" "$tmp/old"
+
+	# Keep changed settings
+	awk -F "$tab" 'FILENAME == ARGV[1] { sum[$3] = $2; next }
+		$1 == "f" && $3 ~ /^\/etc\// { print $2 "\t" (($3 in sum) ? sum[$3] : "-") "\t" $3 }
+		' "$tmp/old" "$new/files" > "$tmp/etc"
+	while IFS=$tab read -r new_sum old_sum path; do
+		if [ -f "$root$path" ]; then
+			now=$(checksum "$root$path")
+			[ "$now" != "$new_sum" ] && [ "$now" != "$old_sum" ] || continue
+		elif [ ! -L "$root$path" ] && [ "$old_sum" = - ]; then
+			continue
+		fi
+		if [ "$new_sum" = "$old_sum" ]; then
+			rm -f "$stage$path"
+		else
+			mv "$stage$path" "$stage$path.new"
+			warn "$path was changed here, the new version is $path.new"
+		fi
+	done < "$tmp/etc"
+
+	awk -F "$tab" '$1 == "d" { print $3 }' "$new/files" | sort | while IFS= read -r path; do
+		[ -d "$root$path" ] || {
+			mkdir -p "$root$path"
+			chown --reference="$stage$path" "$root$path"
+			chmod --reference="$stage$path" "$root$path"
+		}
+		find "$stage$path" -mindepth 1 -maxdepth 1 ! -type d -exec mv -f -t "$root$path" {} +
+	done
+	find "$stage" -mindepth 1 -maxdepth 1 ! -type d -exec mv -f -t "$root/" {} +
+
+	# Remove what the new version no longer contains
+	if [ -s "$tmp/old" ]; then
+		cut -f 3 "$new/files" > "$tmp/keep"
+		awk -F "$tab" -v n="$pkg" '$1 != n { print $3 }' "$tmp/owned" "$tmp/new" >> "$tmp/keep"
+		awk -F "$tab" 'FILENAME == ARGV[1] { keep[$1] = 1; next } !($3 in keep)' \
+			"$tmp/keep" "$tmp/old" > "$tmp/gone"
+		delete_files "$tmp/gone"
+	fi
+
+	reason=
+	case $wanted in
+	*" $pkg "*) ;;
+	*) if [ ! -d "$old" ] || [ -f "$old/auto" ]; then reason=auto; fi ;;
+	esac
+	[ -z "$reason" ] || : > "$new/auto"
+	rm -rf "$old.part"
+	cp -R "$new" "$old.part"
+	rm -rf "$old"
+	mv "$old.part" "$old"
+	rm -rf "$db/pending/$pkg" "$stage"
+	cut -f 3 "$new/files" >> "$tmp/changed"
+}
+
+delete_files() {
+	while IFS=$tab read -r type sum path; do
+		case $type:$path in
+		f:/etc/*)
+			if [ -f "$root$path" ] && [ "$(checksum "$root$path")" != "$sum" ]; then
+				warn "keeping $path because it was changed here"
+				continue
+			fi ;;
+		d:*) continue ;;
+		esac
+		printf '%s\0' "$root$path"
+	done < "$1" | xargs -0 -r rm -f
+	awk -F "$tab" '$1 == "d" { print $3 }' "$1" | sort -r | while IFS= read -r path; do
+		[ -L "$root$path" ] || rmdir "$root$path" 2>/dev/null || true
+	done
+	cut -f 3 "$1" >> "$tmp/changed"
+}
+
+inside() {
+	if [ -z "$root" ]; then "$@"; else chroot "$root" "$@"; fi
+}
+
+trigger() {
+	pattern=$1
+	shift
+	grep -q "$pattern" "$tmp/changed" || return 0
+	[ -x "$root/usr/bin/$1" ] || return 0
+	inside "/usr/bin/$@" || warn "$1 failed"
+}
+
+triggers() {
+	trigger '^/usr/lib\(32\)\{0,1\}/[^/]*\.so' ldconfig
+	trigger '^/usr/lib/sysusers\.d/' systemd-sysusers
+	trigger '^/usr/lib/tmpfiles\.d/' systemd-tmpfiles --create
+	kernels=$(sed -n 's|^/usr/lib/modules/\([^/]*\)/kernel$|\1|p' "$tmp/changed" | sort -u)
+	for kernel in $kernels; do
+		[ ! -d "$root/usr/lib/modules/$kernel/kernel" ] || trigger . depmod "$kernel"
+	done
+	if [ -z "$root" ] && [ -d /run/systemd/system ]; then
+		trigger '^/usr/lib/systemd/system/' systemctl daemon-reload
+	fi
+}
+
+is_installed() { cut -f 1 "$tmp/installed" | grep -Fqx -- "$1"; }
+
+cmd_remove() {
+	[ $# -gt 0 ] || die "which package?"
+	lock
+	for name; do is_installed "$name" || die "not installed: $name"; done
+	awk -F "$tab" -v names="$*" '
+		BEGIN { count = split(names, list, " "); for (i = 1; i <= count; i++) gone[list[i]] = 1 }
+		$1 in gone {
+			if ($5 == "essential") { print "emperor: " $1 " is essential" > "/dev/stderr"; bad = 1 }
+			next
+		}
+		{
+			count = split($3, dep, " ")
+			for (i = 1; i <= count; i++) if (dep[i] in gone) {
+				print "emperor: " $1 " needs " dep[i] > "/dev/stderr"; bad = 1
+			}
+		}
+		END { exit bad }' "$tmp/installed" || die "nothing was changed"
+	say "To be removed: $*"
+	confirm
+	: > "$tmp/changed"
+	for name; do
+		all_files | awk -F "$tab" -v n="$name" '$1 != n { print $3 }' > "$tmp/keep"
+		awk -F "$tab" 'FILENAME == ARGV[1] { keep[$1] = 1; next } !($3 in keep)' \
+			"$tmp/keep" "$db/installed/$name/files" > "$tmp/gone"
+		say "Removing $name"
+		delete_files "$tmp/gone"
+		rm -rf "$db/installed/$name"
+	done
+	triggers
+}
+
+cmd_autoremove() {
+	need_root
+	names=$(awk -F "$tab" '
+		{ dep[$1] = $3; if ($4 == "manual" || $5 == "essential") start[$1] = 1 }
+		function visit(n,    list, count, i) {
+			if (n in seen || !(n in dep)) return
+			seen[n] = 1
+			count = split(dep[n], list, " ")
+			for (i = 1; i <= count; i++) visit(list[i])
+		}
+		END { for (n in start) visit(n); for (n in dep) if (!(n in seen)) print n }
+		' "$tmp/installed" | sort | tr '\n' ' ')
+	[ -n "$names" ] || { say "Nothing to remove."; return; }
+	# shellcheck disable=SC2086
+	cmd_remove $names
+}
+
+cmd_list() {
+	awk -F "$tab" '{ print $1 " " $2 ($4 == "auto" ? " (dependency)" : "") }' "$tmp/installed"
+}
+
+cmd_search() {
+	[ $# = 1 ] || die "search for what?"
+	awk -F "$tab" -v text="$1" 'BEGIN { text = tolower(text) }
+		FILENAME == ARGV[1] { have[$1] = 1; next }
+		index(tolower($1 " " $7), text) {
+			print $1 " " $2 (($1 in have) ? " [installed]" : "") "\n    " $7; found = 1
+		}
+		END { exit !found }' "$tmp/installed" "$tmp/index" || die "nothing found"
+}
+
+cmd_info() {
+	[ $# = 1 ] || die "which package?"
+	if [ -f "$db/installed/$1/info" ]; then
+		cat "$db/installed/$1/info"
+		say "installed: yes"
+	fi
+	awk -F "$tab" -v n="$1" -v installed="$(is_installed "$1" && echo 1)" '$1 == n {
+		if (installed) print "available: " $2
+		else print "name: " $1 "\nversion: " $2 "\narch: " $3 "\ndepends: " $6 "\nabout: " $7 "\ninstalled: no"
+		found = 1; exit
+	}
+	END { exit !(found || installed) }' "$tmp/index" || die "package not found: $1"
+}
+
+cmd_files() {
+	[ $# = 1 ] || die "which package?"
+	is_installed "$1" || die "not installed: $1"
+	awk -F "$tab" '$1 != "d" { print $3 }' "$db/installed/$1/files"
+}
+
+cmd_owns() {
+	[ $# = 1 ] || die "which file?"
+	path=$1
+	case $path in /*) ;; *) path=$PWD/$path ;; esac
+	if [ -d "$root$(dirname "$path")" ]; then
+		path=$(cd "$root$(dirname "$path")" && pwd -P)/$(basename "$path")
+		real_root=$(cd "$root/" && pwd -P)
+		path=/${path#"${real_root%/}/"}
+	fi
+	all_files | awk -F "$tab" -v p="$path" '$3 == p && $2 != "d" { print $1; found = 1; exit }
+		END { exit !found }' || die "$path belongs to no package"
+}
+
+cmd_check() {
+	[ $# -gt 0 ] || {
+		# shellcheck disable=SC2046
+		set -- $(cut -f 1 "$tmp/installed")
+	}
+	for name; do
+		is_installed "$name" || die "not installed: $name"
+		while IFS=$tab read -r type data path; do
+			case $type in
+			f) if [ ! -f "$root$path" ]; then say "$name: missing $path"
+				elif [ "$(checksum "$root$path")" != "$data" ]; then say "$name: changed $path"; fi ;;
+			l) [ "$(readlink "$root$path" || true)" = "$data" ] || say "$name: changed $path" ;;
+			d) [ -d "$root$path" ] || say "$name: missing $path" ;;
+			esac
+		done < "$db/installed/$name/files"
+	done > "$tmp/report"
+	cat "$tmp/report"
+	[ ! -s "$tmp/report" ] || exit 1
+	say "All files are as installed."
+}
+
+cmd_channel() {
+	if [ $# = 0 ]; then say "$channel"; return; fi
+	case $1 in rolling|stable) ;; *) die "unknown channel: $1" ;; esac
+	lock
+	mkdir -p "$(dirname "$conf")"
+	[ ! -f "$conf" ] || sed '/^channel=/d' "$conf" > "$tmp/conf"
+	echo "channel=$1" >> "$tmp/conf"
+	cat "$tmp/conf" > "$conf"
+	say "Channel is now $1. Run emperor update and emperor upgrade."
+}
+
+cmd_clean() {
+	lock
+	rm -f "$cache"/*.moth.tar.zst "$cache"/*.part
+}
+
+main() {
+	while [ $# -gt 0 ]; do
+		case $1 in
+		-y|--yes) yes=1 ;;
+		--root) [ $# -gt 1 ] || die "--root needs a directory"; root=${2%/}; shift ;;
+		--overwrite) overwrite=1 ;;
+		--unsigned) unsigned=1 ;;
+		-h|--help) usage; exit 0 ;;
+		-*) die "unknown option: $1" ;;
+		*) break ;;
+		esac
+		shift
+	done
+	[ $# -gt 0 ] || { usage >&2; exit 1; }
+	command=$1
+	shift
+	case $command in
+	update|upgrade|install|remove|autoremove|list|search|info|files|owns|check|channel|clean) ;;
+	help) usage; exit 0 ;;
+	*) die "unknown command: $command" ;;
+	esac
+	load_settings
+	"cmd_$command" "$@"
+}
+
+main "$@"
+exit

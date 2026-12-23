@@ -1,0 +1,113 @@
+#!/bin/sh
+# Builds a package from its recipe.
+#
+#   moth-build RECIPE OUTPUT
+#
+# SOURCES keeps downloads, WORK is used for building, JOBS sets the number of
+# parallel jobs.
+set -eu
+umask 022
+export LC_ALL=C
+
+die() { printf 'moth-build: %s\n' "$*" >&2; exit 1; }
+
+[ $# = 2 ] || die "usage: moth-build RECIPE OUTPUT"
+recipe=$(cd "$1" && pwd)
+mkdir -p "$2"
+output=$(cd "$2" && pwd)
+name=${recipe##*/}
+tab=$(printf '\t')
+
+for file in version release about build; do
+	[ -s "$recipe/$file" ] || die "$name: $file is missing"
+done
+version=$(cat "$recipe/version")
+release=$(cat "$recipe/release")
+arch=$(cat "$recipe/arch" 2>/dev/null || uname -m)
+case $name in [!a-z0-9]*|*[!a-z0-9+._-]*) die "not a valid name: $name" ;; esac
+case $version$release in *[!A-Za-z0-9+._~]*) die "$name: not a valid version" ;; esac
+
+SOURCES=${SOURCES:-/var/cache/moth-build}
+WORK=${WORK:-/var/tmp/moth-build}
+JOBS=${JOBS:-$(nproc)}
+mkdir -p "$SOURCES" "$WORK"
+SOURCES=$(cd "$SOURCES" && pwd)
+work=$(cd "$WORK" && pwd)/$name
+rm -rf "$work"
+mkdir -p "$work/build" "$work/stage" "$work/package/.moth"
+
+list() { [ ! -f "$1" ] || sed '/^[[:space:]]*$/d' "$1"; }
+
+[ "$(list "$recipe/sources" | wc -l)" = "$(list "$recipe/checksums" | wc -l)" ] ||
+	die "$name: every source needs a checksum"
+list "$recipe/checksums" > "$work/checksums"
+first=
+number=0
+for url in $(list "$recipe/sources"); do
+	number=$((number + 1))
+	file=$SOURCES/${url##*/}
+	sum=$(sed -n "${number}p" "$work/checksums")
+	if [ ! -f "$file" ]; then
+		curl -fsSL --retry 3 --proto '=https' -o "$file.part" "$url" || die "$name: cannot fetch $url"
+		mv "$file.part" "$file"
+	fi
+	echo "$sum  $file" | sha256sum -c --status - || die "$name: wrong checksum: $file"
+	[ -n "$first" ] || first=$file
+done
+case $first in
+*.tar.*|*.tgz) tar -xf "$first" --no-same-owner -C "$work/build" --strip-components=1 ;;
+esac
+
+export SOURCES JOBS name version recipe="$recipe"
+export MAKEFLAGS="-j$JOBS" CFLAGS="${CFLAGS--O2 -pipe}" CXXFLAGS="${CXXFLAGS--O2 -pipe}"
+export SOURCE_DATE_EPOCH=1
+stage=$work/stage
+( cd "$work/build" && sh -e "$recipe/build" "$stage" ) || die "$name: build failed"
+
+find "$stage/usr/lib" -name '*.la' -type f -delete 2>/dev/null || true
+rm -f "$stage/usr/share/info/dir"
+if [ ! -f "$recipe/nostrip" ]; then
+	find "$stage" -type f \( -perm -100 -o -name '*.so*' \) | while IFS= read -r file; do
+		case $(od -An -tx1 -N4 "$file" | tr -d ' ') in
+		7f454c46) "${STRIP:-strip}" --strip-unneeded "$file" 2>/dev/null || true ;;
+		esac
+	done
+	find "$stage" -type f -name '*.a' -exec "${STRIP:-strip}" --strip-debug {} + 2>/dev/null || true
+fi
+
+[ -n "$(ls -A "$stage")" ] || [ -f "$recipe/empty" ] || die "$name: the package is empty"
+if [ "$name" != filesystem ]; then
+	for dir in bin sbin lib lib64 usr/sbin usr/lib64 usr/local usr/share/info/dir; do
+		[ ! -e "$stage/$dir" ] && [ ! -L "$stage/$dir" ] || die "$name: files in /$dir are not allowed"
+	done
+fi
+[ -z "$(find "$stage" -name "*[$tab
+]*")" ] || die "$name: file name with tab or line break"
+
+(
+	cd "$stage"
+	find . -mindepth 1 -type d -printf 'd\t%m\t/%P\n'
+	find . -mindepth 1 -type l -printf 'l\t%l\t/%P\n'
+	find . -mindepth 1 -type f -exec sha256sum {} + |
+		sed "s/^\([0-9a-f]*\)  \./f$tab\1$tab/"
+) | sort -t "$tab" -k 3 > "$work/package/.moth/files"
+kinds=$(find "$stage" -mindepth 1 | wc -l)
+[ "$kinds" = "$(wc -l < "$work/package/.moth/files")" ] || die "$name: unsupported file type"
+
+{
+	echo "name: $name"
+	echo "version: $version-$release"
+	echo "arch: $arch"
+	echo "depends: $(list "$recipe/depends" | tr '\n' ' ' | sed 's/ $//')"
+	echo "about: $(head -n 1 "$recipe/about")"
+	echo "size: $(du -sb "$stage" | cut -f 1)"
+	[ ! -f "$recipe/essential" ] || echo "essential: yes"
+} | sed '/^depends: $/d' > "$work/package/.moth/info"
+
+file=$output/$name-$version-$release-$arch.moth.tar.zst
+mv "$work/package/.moth" "$stage/.moth"
+tar -cf - -C "$stage" --sort=name --mtime=@1 --owner=0 --group=0 --numeric-owner . |
+	zstd -q -T0 -12 -f -o "$file.part"
+mv -f "$file.part" "$file"
+[ -n "${KEEP:-}" ] || rm -rf "$work"
+echo "$file"

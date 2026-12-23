@@ -1,0 +1,39 @@
+#!/bin/sh
+# Writes and signs the index of a package directory.
+#
+#   moth-index DIRECTORY CHANNEL ARCH KEY
+set -eu
+umask 022
+export LC_ALL=C
+
+[ $# = 4 ] || { echo "usage: moth-index DIRECTORY CHANNEL ARCH KEY" >&2; exit 1; }
+key=$(cd "$(dirname "$4")" && pwd)/$(basename "$4")
+cd "$1"
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+
+value() { sed -n "s/^$1: //p" "$tmp/info"; }
+
+for file in *.moth.tar.zst; do
+	[ -f "$file" ] || continue
+	zstd -dcq "$file" | tar -xOf - ./.moth/info > "$tmp/info"
+	arch=$(value arch)
+	[ "$arch" = "$3" ] || [ "$arch" = any ] || continue
+	[ "$file" = "$(value name)-$(value version)-$arch.moth.tar.zst" ] ||
+		{ echo "moth-index: wrong file name: $file" >&2; exit 1; }
+	depends=$(value depends)
+	printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$(value name)" "$(value version)" "$arch" \
+		"$(sha256sum "$file" | cut -d ' ' -f 1)" "$(stat -c %s "$file")" \
+		"${depends:--}" "$(value about | tr '\t' ' ')"
+done > "$tmp/all"
+
+# Keep the newest version of each package
+sort -t "$(printf '\t')" -k 1,1 -k 2,2Vr "$tmp/all" |
+	awk -F '\t' '!seen[$1]++' > "$tmp/packages"
+{ echo "moth-index 1 $2 $3 $(date +%s)"; cat "$tmp/packages"; } > "$tmp/index"
+openssl pkeyutl -sign -rawin -inkey "$key" -in "$tmp/index" -out "$tmp/index.sig"
+cp "$tmp/index.sig" index.sig.part
+cp "$tmp/index" index.part
+mv -f index.sig.part index.sig
+mv -f index.part index
+echo "$(($(wc -l < "$tmp/packages"))) packages in the $2 index"

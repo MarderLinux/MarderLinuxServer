@@ -30,7 +30,7 @@ Both editions use the same recipes, the same package manager and the same reposi
 
 ## Packages
 
-emperor will install packages that are already built, so nobody has to compile anything:
+emperor installs packages that are already built, so nobody has to compile anything. It works, but there is no public repository yet:
 
 ```sh
 emperor update            # get the current package list
@@ -44,6 +44,8 @@ There are two channels, and you can switch between them:
 - **rolling** gets new versions as soon as they are built and tested.
 - **stable** gets fewer, longer-tested updates and security fixes.
 
+[docs/emperor.md](docs/emperor.md) describes emperor and how packages are built.
+
 ## Security
 
 The defaults are meant to be safe: a password is required, the firewall is on, SSH is off and root cannot log in directly. The installer offers disk encryption, and an expert mode for those who want to decide everything themselves.
@@ -52,7 +54,7 @@ Drivers and firmware that are not free software are allowed where hardware needs
 
 ## Roadmap
 
-- [ ] **Package manager:** binary packages, dependencies, signatures, repositories
+- [x] **Package manager:** binary packages, dependencies, signatures, repositories
 - [ ] **Toolchain:** our own GCC, binutils and glibc
 - [ ] **Base system:** boots to a login with systemd
 - [ ] **Server edition:** network, SSH, firewall, text installer
