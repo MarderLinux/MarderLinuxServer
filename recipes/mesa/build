@@ -2,7 +2,7 @@ meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sy
 	--buildtype=release --wrap-mode=nodownload \
 	-Dauto_features=enabled -Db_ndebug=true -Dplatforms=x11,wayland -Dvideo-codecs=all_free \
 	-Dgallium-drivers=radeonsi,r600,r300,iris,crocus,i915,nouveau,virgl,svga,llvmpipe,softpipe,zink \
-	-Dvulkan-drivers=amd,intel,intel_hasvk,swrast,virtio -Dvulkan-layers=device-select,overlay \
+	-Dvulkan-drivers=amd,intel,intel_hasvk,swrast -Dvulkan-layers=device-select,overlay \
 	-Dvulkan-loader-rpath= -Dgles1=disabled -Dglx=dri -Dgallium-mediafoundation=disabled -Dmicrosoft-clc=disabled \
 	-Dgallium-d3d12-video=disabled -Dgallium-d3d12-graphics=disabled -Dandroid-libbacktrace=disabled \
 	-Dintel-rt=disabled -Dlibunwind=disabled -Dlmsensors=disabled -Dvalgrind=disabled -Dselinux=false \
