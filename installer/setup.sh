@@ -57,15 +57,15 @@ add_user() {
 	{ printf '%s:' "$1"; cat; } | inside chpasswd
 }
 
-# write_fstab ROOT_PARTUUID EFI_PARTUUID
+# write_fstab ROOT EFI_PARTUUID, ROOT is PARTUUID=... or a device
 write_fstab() {
 	cat > "$root/etc/fstab" <<EOF
-PARTUUID=$1  /      ext4  defaults    0 1
+$1  /      ext4  defaults    0 1
 PARTUUID=$2  /boot  vfat  umask=0077  0 2
 EOF
 }
 
-# install_loader BOOT_DIRECTORY ROOT_PARTUUID
+# install_loader BOOT_DIRECTORY ROOT [UUID], the UUID belongs to an encrypted partition
 install_loader() {
 	kernel=
 	for file in "$root"/usr/lib/modules/*/vmlinuz; do kernel=$file; done
@@ -74,11 +74,12 @@ install_loader() {
 	cp "$root/usr/lib/systemd/boot/efi/systemd-bootx64.efi" "$1/EFI/BOOT/BOOTX64.EFI"
 	cp "$kernel" "$1/moth/linux.efi"
 	printf 'default moth.conf\ntimeout 3\n' > "$1/loader/loader.conf"
-	cat > "$1/loader/entries/moth.conf" <<EOF
-title MothLinuxServer
-linux /moth/linux.efi
-options root=PARTUUID=$2 rootwait rw console=ttyS0,115200 console=tty0
-EOF
+	{
+		echo "title MothLinuxServer"
+		echo "linux /moth/linux.efi"
+		[ -z "${3:-}" ] || echo "initrd /moth/initramfs.img"
+		echo "options root=$2 ${3:+moth.crypt=$3 }rootwait rw console=ttyS0,115200 console=tty0"
+	} > "$1/loader/entries/moth.conf"
 	# GRUB reads the same entries
 	mkdir -p "$1/grub"
 	printf 'set timeout=3\nset default=moth\nblscfg\n' > "$1/grub/grub.cfg"

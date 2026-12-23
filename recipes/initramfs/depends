@@ -1,0 +1,12 @@
+bash
+coreutils
+cryptsetup
+findutils
+gawk
+gcc-libs
+glibc
+gzip
+kbd
+sed
+util-linux
+zstd

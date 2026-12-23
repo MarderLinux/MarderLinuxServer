@@ -12,7 +12,7 @@ top=$(cd "$(dirname "$0")/.." && pwd)
 [ -f "$1/index" ] || stop "no index in $1"
 [ -f "$2" ] || stop "cannot read $2"
 repo=$(cd "$1" && pwd)
-for tool in bash blkid chroot curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl \
+for tool in bash blkid chroot cryptsetup curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl \
 	sfdisk sha256sum truncate wipefs zstd; do
 	command -v "$tool" >/dev/null || stop "$tool is missing"
 done
@@ -35,6 +35,7 @@ cleanup() {
 			umount -R "$place" || umount -l "$place"
 			case $place in /run/moth-install.*) rmdir "$place" 2>/dev/null ;; esac
 		done
+		cryptsetup close moth-test 2>/dev/null
 		losetup -d "$disk"
 	fi
 	if grep -q " $dir/" /proc/mounts; then echo "error: $dir is still in use" >&2
@@ -216,6 +217,48 @@ r=$?
 result $r "install over an old system"
 [ $r != 0 ] || check_system two second en_US.UTF-8 us UTC no
 [ $r != 0 ] || ok "the new system has new ids" [ "$root_id" != "$old_id" ]
+
+# Encrypted system
+passphrase='Moth: secret 5678'
+before=$(state)
+refused "a short passphrase" "the passphrase needs at least 8 characters" encrypt=yes passphrase=1234567
+try encrypt=yes "passphrase=$passphrase"
+r=$?
+result $r "install with encryption"
+if [ $r = 0 ]; then
+	ok "nothing stays mounted" [ -z "$(mounts)" ]
+	no "nothing stays open" ls /dev/mapper/moth-install-*
+	no "the passphrase is not shown" grep -qF -- "$passphrase" "$dir/out"
+	ok "the system partition is encrypted" [ "$(type_of "${disk}p2")" = crypto_LUKS ]
+	no "a wrong passphrase does not open it" sh -c "echo wrong | cryptsetup open --type luks --key-file - ${disk}p2 moth-test 2>/dev/null"
+	printf %s "$passphrase" | cryptsetup open --type luks --key-file - "${disk}p2" moth-test > "$dir/out" 2>&1
+	result $? "the passphrase opens it"
+	mount -o ro /dev/mapper/moth-test "$mnt" && mount -o ro "${disk}p1" "$mnt/boot"
+	cat "$mnt/boot/loader/entries/moth.conf" > "$dir/out"
+	ok "loader names the encrypted partition" says "^options root=/dev/mapper/moth-root moth.crypt=$(cryptsetup luksUUID "${disk}p2") "
+	ok "loader starts the initramfs" says "^initrd /moth/initramfs.img\$"
+	ok "fstab names the opened disk" [ "$(source_of /)" = /dev/mapper/moth-root ]
+	zstd -dc "$mnt/boot/moth/initramfs.img" | cpio -t > "$dir/out" 2>&1 || python3 - "$mnt/boot/moth/initramfs.img" > "$dir/out" <<'EOF'
+import subprocess, sys
+data = subprocess.run(["zstd", "-dc", sys.argv[1]], stdout=subprocess.PIPE, check=True).stdout
+place = 0
+while True:
+    size, length = int(data[place + 54:place + 62], 16), int(data[place + 94:place + 102], 16)
+    name = data[place + 110:place + 109 + length].decode()
+    if name == "TRAILER!!!":
+        break
+    print(name)
+    place = (place + 110 + length + 3) // 4 * 4
+    place = (place + size + 3) // 4 * 4
+EOF
+	for file in init usr/bin/cryptsetup usr/bin/switch_root usr/lib/ld-linux-x86-64.so.2 dev/console; do
+		ok "initramfs contains $file" grep -qx "$file" "$dir/out"
+	done
+	no "the passphrase is not stored" grep -rqF -- "$passphrase" "$mnt/etc" "$mnt/boot"
+	umount "$mnt/boot"
+	umount "$mnt"
+	cryptsetup close moth-test
+fi
 
 echo "$passed passed, $failed failed"
 [ "$failed" = 0 ]

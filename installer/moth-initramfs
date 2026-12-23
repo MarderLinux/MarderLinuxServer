@@ -1,0 +1,188 @@
+#!/usr/bin/bash
+# Builds the initramfs that unlocks an encrypted system disk.
+#
+#   moth-initramfs [OUTPUT]
+#
+# The image contains no kernel modules and fits every kernel that has the
+# drivers for the disk, dm-crypt and the file system built in.
+set -euo pipefail
+umask 022
+export LC_ALL=C
+
+die() { echo "moth-initramfs: $*" >&2; exit 1; }
+
+[ $# -le 1 ] || die "usage: moth-initramfs [OUTPUT]"
+output=${1:-/boot/moth/initramfs.img}
+[ -d "$(dirname "$output")" ] || die "no directory for $output"
+
+work=$(mktemp -d)
+trap 'rm -rf "$work"; rm -f "$output.new"' EXIT
+trap 'exit 1' HUP INT TERM
+stage=$work/stage
+keymaps=/usr/share/keymaps
+
+mkdir -p "$stage"/{dev,etc,proc,run,sys,sysroot,tmp,usr/bin,usr/lib}
+for dir in bin sbin; do ln -s usr/bin "$stage/$dir"; done
+for dir in lib lib64; do ln -s usr/lib "$stage/$dir"; done
+ln -s bin "$stage/usr/sbin"
+ln -s lib "$stage/usr/lib64"
+
+# glibc loads libgcc_s at run time when a thread of Argon2 ends
+files=(/usr/lib/libgcc_s.so.1)
+for program in bash cryptsetup findfs loadkeys mount sleep switch_root; do
+	if [ -x "/usr/bin/$program" ]; then
+		files+=("/usr/bin/$program")
+		cp -L "/usr/bin/$program" "$stage/usr/bin/"
+	elif [ "$program" != loadkeys ]; then
+		die "$program is missing"
+	fi
+done
+[ -f "${files[0]}" ] || die "libgcc_s.so.1 is missing"
+cp -L "${files[0]}" "$stage/usr/lib/"
+ldd "${files[@]}" > "$work/ldd" || die "cannot find the libraries"
+! grep 'not found' "$work/ldd" >&2 || die "libraries are missing"
+awk '!/:$/ { for (i = 1; i <= NF; i++) if ($i ~ /^\//) { print $i; break } }' "$work/ldd" |
+	sort -u > "$work/libraries"
+while IFS= read -r file; do
+	cp -L "$file" "$stage/usr/lib/"
+done < "$work/libraries"
+
+# Copies a keyboard layout and everything it includes, without compression
+add_keymap() {
+	local file target name
+	file=$(find "$keymaps/i386" "$keymaps" \( -name "$1" -o -name "$1.gz" -o -name "$1.map" \
+		-o -name "$1.map.gz" -o -name "$1.inc" -o -name "$1.inc.gz" \) ! -type d -print -quit 2>/dev/null) || true
+	[ -n "$file" ] || return 1
+	target=$stage${file%.gz}
+	[ ! -e "$target" ] || return 0
+	mkdir -p "${target%/*}"
+	case $file in
+	*.gz) gzip -dc < "$file" > "$target" || return 1 ;;
+	*) cp -L "$file" "$target" || return 1 ;;
+	esac
+	for name in $(sed -n 's/^[[:space:]]*include[[:space:]]*"\([^"]*\)".*/\1/p' "$target"); do
+		add_keymap "${name##*/}" || return 1
+	done
+}
+
+keymap=
+[ ! -f /etc/vconsole.conf ] || keymap=$(sed -n 's/^KEYMAP=//p' /etc/vconsole.conf | tail -n 1 | tr -d "\"'")
+if [ -n "$keymap" ] && [ -x "$stage/usr/bin/loadkeys" ]; then
+	if add_keymap "$keymap"; then
+		echo "$keymap" > "$stage/etc/keymap"
+	else
+		echo "moth-initramfs: keyboard layout $keymap not found, using us" >&2
+	fi
+fi
+
+cat > "$stage/init" <<'EOF'
+#!/usr/bin/bash
+PATH=/usr/bin
+mount -t devtmpfs -o nosuid,mode=0755 dev /dev
+mount -t proc -o nosuid,nodev,noexec proc /proc
+mount -t sysfs -o nosuid,nodev,noexec sys /sys
+mount -t tmpfs -o nosuid,nodev,mode=0755 run /run
+exec < /dev/console > /dev/console 2>&1
+
+stop() {
+	echo "$*" >&2
+	read -rp "Press Enter to restart."
+	echo b > /proc/sysrq-trigger
+	while true; do sleep 60; done
+}
+
+# USB disks can take a while to appear
+device() {
+	local count
+	for ((count = 0; count < 60; count++)); do
+		case $1 in
+		/dev/*) if [ -b "$1" ]; then echo "$1"; return; fi ;;
+		*) findfs "$1" 2>/dev/null && return ;;
+		esac
+		sleep 0.5
+	done
+	return 1
+}
+
+root= type= flags= mode=ro crypt= init=/sbin/init
+set -f
+read -r line < /proc/cmdline
+for word in $line; do
+	case $word in
+	root=*) root=${word#root=} ;;
+	rootfstype=*) type=${word#rootfstype=} ;;
+	rootflags=*) flags=${word#rootflags=} ;;
+	moth.crypt=*) crypt=${word#moth.crypt=} ;;
+	init=*) init=${word#init=} ;;
+	ro|rw) mode=$word ;;
+	esac
+done
+[ -n "$root" ] || stop "The option root= is missing."
+
+if [ -n "$crypt" ]; then
+	disk=$(device "UUID=$crypt") || stop "The encrypted disk $crypt was not found."
+	if [ -f /etc/keymap ]; then
+		loadkeys -q "$(< /etc/keymap)" || echo "The keyboard layout is us."
+	fi
+	# Keeps kernel messages out of the question
+	read -r level _ < /proc/sys/kernel/printk
+	echo 1 > /proc/sys/kernel/printk
+	cryptsetup open --type luks --tries 3 "$disk" moth-root || stop "The disk was not unlocked."
+	echo "$level" > /proc/sys/kernel/printk
+fi
+
+disk=$(device "$root") || stop "The system disk $root was not found."
+mount ${type:+-t "$type"} -o "$mode${flags:+,$flags}" "$disk" /sysroot || stop "The system disk cannot be mounted."
+exec switch_root /sysroot "$init" "$@"
+EOF
+chmod 755 "$stage/init"
+
+pad() {
+	case $(($1 % 4)) in
+	1) printf '\0\0\0' ;;
+	2) printf '\0\0' ;;
+	3) printf '\0' ;;
+	esac
+}
+
+# entry NAME MODE SIZE [MAJOR MINOR], writes a header of the cpio format newc
+inode=0
+entry() {
+	local length=$((${#1} + 1))
+	inode=$((inode + 1))
+	printf '070701%08X%08X%08X%08X%08X%08X%08X%08X%08X%08X%08X%08X%08X' \
+		"$inode" "$2" 0 0 1 0 "$3" 0 0 "${4:-0}" "${5:-0}" "$length" 0
+	printf '%s\0' "$1"
+	pad $((110 + length))
+}
+
+archive() {
+	local path target size
+	while IFS= read -r path; do
+		if [ -L "$path" ]; then
+			target=$(readlink "$path")
+			entry "$path" $((8#120777)) "${#target}"
+			printf '%s' "$target"
+			pad "${#target}"
+		elif [ -d "$path" ]; then
+			entry "$path" $((8#040755)) 0
+		else
+			size=$(stat -c %s "$path")
+			if [ -x "$path" ]; then
+				entry "$path" $((8#100755)) "$size"
+			else
+				entry "$path" $((8#100644)) "$size"
+			fi
+			cat "$path"
+			pad "$size"
+		fi
+	done < "$work/list"
+	entry dev/console $((8#020600)) 0 5 1
+	entry 'TRAILER!!!' 0 0
+}
+
+cd "$stage"
+find . -mindepth 1 -printf '%P\n' | sort > "$work/list"
+archive | zstd -q -19 > "$output.new"
+sync "$output.new"
+mv -f "$output.new" "$output"

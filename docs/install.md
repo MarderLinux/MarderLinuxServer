@@ -91,6 +91,7 @@ The value in square brackets is used when you only press Enter. If an answer is 
 | --- | --- | --- |
 | Keyboard | `us` | Layout of your keyboard, for example `us`, `de-latin1` or `fr`. It is active at once. If the installer says that the layout is not known, stop with Ctrl+C and start again with another name. |
 | Disk to install on | none | The name from the list above the question, for example `/dev/sda` or only `sda`. Disks that are in use, such as the stick, are refused. |
+| Encrypt the system (yes or no) | `no` | `yes` encrypts everything except the boot files. The next question is the passphrase, at least 8 characters. |
 | Name of this computer | `moth` | Small letters, digits and hyphens. |
 | Your user name | none | Small letters, digits, hyphens and underscores, at most 31 characters. It cannot begin with a digit. |
 | Password for NAME | none | At least 8 characters. You type it twice. |
@@ -102,13 +103,26 @@ The value in square brackets is used when you only press Enter. If an answer is 
 
 Nothing on the disk changes before the last question. The installer shows once more what is on the disk. After you confirm, everything on it is deleted.
 
+### Encryption
+
+An encrypted disk protects your files when somebody steals the computer or the disk. It does not protect a computer that is running.
+
+- Every start stops at the question `Enter passphrase for ...` and waits. A server in another room needs a screen and keyboard, or a remote console such as iLO or iDRAC.
+- **Nobody can read the disk without the passphrase.** Write it down and keep it in a safe place.
+- The question uses the keyboard layout that you chose during the installation.
+- You can change the passphrase later. Replace `/dev/sda2` with the partition that `lsblk -f` shows as `crypto_LUKS`:
+
+  ```sh
+  sudo cryptsetup luksChangeKey /dev/sda2
+  ```
+
 ### Which channel
 
 **stable** gets fewer, longer-tested updates and suits servers. **rolling** gets new versions as soon as they are tested. The packages on the stick are the same for both. You can change the channel later with `emperor channel`.
 
 ## What the installer sets up
 
-- One partition of 1 GiB for the boot files (`/boot`) and one ext4 partition for everything else. There is no swap.
+- One partition of 1 GiB for the boot files (`/boot`) and one ext4 partition for everything else. There is no swap. A third partition of 1 MiB is only used by computers without UEFI.
 - The package `server`: the base system and OpenSSH.
 - Your user, who may use `sudo`. The user `root` has no usable password.
 - Automatic network settings (DHCP) on every wired connection.
@@ -173,6 +187,7 @@ sudo moth-install --answers answers.txt
 
 - Write `name=value` without spaces around `=` and without quotes.
 - Better use a name from `/dev/disk/by-id` for `disk`. Names such as `/dev/sda` can belong to another disk after a restart.
+- `encrypt=yes` needs `passphrase` too.
 - `disk`, `user`, `password` and `confirm` are required. The others have the defaults from the table above.
 - `confirm` must name the same disk as `disk`.
 - `packages` exists only here. It is a list with spaces between the names, and the default is `server`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.

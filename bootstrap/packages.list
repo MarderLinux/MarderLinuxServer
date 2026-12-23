@@ -78,10 +78,6 @@ tmux
 htop
 git
 linux-firmware
-installer
-base
-server
-development
 cmake
 json-c
 popt
@@ -89,6 +85,7 @@ libaio
 hwdata
 lvm2
 cryptsetup
+initramfs
 mdadm
 inih
 liburcu
@@ -121,3 +118,7 @@ postgresql
 libxml2
 oniguruma
 php
+installer
+base
+server
+development

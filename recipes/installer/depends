@@ -1,5 +1,6 @@
 bash
 coreutils
+cryptsetup
 dosfstools
 e2fsprogs
 emperor

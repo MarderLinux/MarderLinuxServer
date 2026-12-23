@@ -44,11 +44,11 @@ unmount_system
 
 root_id=$(cat /proc/sys/kernel/random/uuid)
 efi_id=$(cat /proc/sys/kernel/random/uuid)
-write_fstab "$root_id" "$efi_id"
+write_fstab "PARTUUID=$root_id" "$efi_id"
 
 efi_size=256
 mkdir -p "$work/efi"
-install_loader "$work/efi" "$root_id"
+install_loader "$work/efi" "PARTUUID=$root_id"
 truncate -s ${efi_size}M "$work/efi.img"
 mkfs.fat -F 32 -n MOTH-EFI "$work/efi.img" >/dev/null
 mkdir "$work/mnt"

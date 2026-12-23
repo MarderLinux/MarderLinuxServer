@@ -54,7 +54,7 @@ There are two channels, and you can switch between them:
 
 ## Security
 
-The defaults are meant to be safe: a password is required, the firewall is on, SSH is off and root cannot log in directly. Disk encryption and an expert mode for those who want to decide everything themselves are planned.
+The defaults are meant to be safe: a password is required, the firewall is on, SSH is off and root cannot log in directly. The installer can encrypt the disk. An expert mode for those who want to decide everything themselves is planned.
 
 Drivers and firmware that are not free software are allowed where hardware needs them. They live in separate, clearly marked packages.
 
