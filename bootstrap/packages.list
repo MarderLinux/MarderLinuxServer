@@ -118,6 +118,7 @@ valkey
 postgresql
 libxml2
 php
+fastfetch
 installer
 base
 server
