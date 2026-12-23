@@ -1,5 +1,6 @@
 glibc
 keyutils
+libcap
 libevent
 libnl
 libtirpc

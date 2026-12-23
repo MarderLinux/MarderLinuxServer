@@ -5,7 +5,7 @@ umask 022
 export LC_ALL=C
 
 tab=$(printf '\t')
-root= yes= overwrite= unsigned= tmp= staged=
+root= yes= overwrite= unsigned= tmp= staged= stale= broken=
 
 say() { printf '%s\n' "$*"; }
 warn() { printf 'emperor: %s\n' "$*" >&2; }
@@ -93,8 +93,16 @@ load_settings() {
 	trap 'rm -rf "$tmp"; [ -z "$staged" ] || rm -rf "$stages"' EXIT
 	trap 'exit 1' HUP INT TERM
 	: > "$tmp/index"
-	[ ! -f "$db/index" ] || sed 1d "$db/index" > "$tmp/index"
+	if [ -s "$db/index" ]; then
+		read -r _ _ for_channel for_arch _ < "$db/index"
+		if [ "$for_channel $for_arch" = "$channel $arch" ]; then sed 1d "$db/index" > "$tmp/index"
+		else stale=1; fi
+	fi
 	read_installed
+}
+
+need_index() {
+	[ -z "$stale" ] || die "the package index is for another channel, run emperor update first"
 }
 
 # installed: name, version, depends, auto or manual, essential or -
@@ -154,6 +162,7 @@ cmd_update() {
 	cp "$tmp/new" "$db/index.part"
 	mv -f "$db/index.part" "$db/index"
 	sed 1d "$db/index" > "$tmp/index"
+	stale=
 	say "$(($(wc -l < "$tmp/index"))) packages available in $channel."
 	pending=$(outdated | wc -l)
 	[ "$pending" = 0 ] || say "$((pending)) packages can be upgraded."
@@ -228,10 +237,12 @@ value() { sed -n "s/^$1: //p" "$2"; }
 cmd_install() {
 	[ $# -gt 0 ] || die "which package?"
 	lock
+	need_index
 	names=
 	for arg; do
 		case $arg in
 		*/*|*.moth.tar.zst) use_local "$arg"; names="$names $local_name" ;;
+		''|*[!a-z0-9+._-]*) die "not the name of a package: '$arg'" ;;
 		*) names="$names $arg" ;;
 		esac
 	done
@@ -244,11 +255,25 @@ cmd_install() {
 cmd_upgrade() {
 	lock
 	[ -s "$db/index" ] || die "run emperor update first"
+	need_index
 	names=$(cut -f 1 "$tmp/installed" | tr '\n' ' ')
+	# Finish packages whose first installation was interrupted
+	manual=
+	for dir in "$db"/pending/*/; do
+		name=${dir%/}
+		name=${name##*/}
+		if ! half_installed "$name" || is_installed "$name"; then continue; fi
+		if ! cut -f 1 "$tmp/index" | grep -Fqx -- "$name"; then
+			warn "$name was not installed completely and is not available any more, emperor remove $name removes the rest"
+			continue
+		fi
+		names="$names $name"
+		[ -f "${dir}auto" ] || manual="$manual $name"
+	done
 	# shellcheck disable=SC2086
 	resolve $names > "$tmp/plan" || exit 1
 	if [ ! -s "$tmp/plan" ]; then triggers; say "Everything is up to date."; return; fi
-	transaction ""
+	transaction "$manual"
 }
 
 transaction() {
@@ -301,7 +326,8 @@ transaction() {
 		tac "$tmp/plan" > "$tmp/order"
 	fi
 
-	# The new files have to be on the disk before they replace the old ones
+	# The records and the new files have to be on the disk before they replace the old ones
+	while IFS=$tab read -r name _; do record "$name"; done < "$tmp/order"
 	sync
 	while IFS= read -r path; do rm -rf "$root$path"; done < "$tmp/swap"
 	while IFS=$tab read -r name version _; do
@@ -406,16 +432,20 @@ content() {
 	elif [ -f "$1" ]; then sum=$(checksum "$1") || exit 1; echo "f:$sum"; fi
 }
 
+# Notes which files a package is going to have
+record() {
+	rm -rf "$db/next"
+	cp -R "$tmp/meta/$1" "$db/next"
+	rm -rf "$db/pending/${1:?}"
+	mv "$db/next" "$db/pending/$1"
+	cut -f 3 "$tmp/meta/$1/files" >> "$db/changed"
+}
+
 # Puts the new files of a package in place, the old record stays valid
 commit() {
 	pkg=$1
 	new=$tmp/meta/$pkg
 	stage=$stages/$pkg
-	rm -rf "$db/next"
-	cp -R "$new" "$db/next"
-	rm -rf "$db/pending/$pkg"
-	mv "$db/next" "$db/pending/$pkg"
-	cut -f 3 "$new/files" >> "$db/changed"
 
 	# Keep changed settings
 	awk -F "$tab" 'FILENAME == ARGV[1] { was[$3] = $1 ":" $2; next }
@@ -538,7 +568,11 @@ trigger() {
 	shift
 	grep -q "$pattern" "$db/changed" || return 0
 	[ -x "$root/usr/bin/$1" ] || return 0
-	inside "/usr/bin/$@" || warn "$1 failed"
+	inside "/usr/bin/$@" && return 0 || code=$?
+	# These two only say that a line could not be carried out
+	case $1:$code in systemd-tmpfiles:65|systemd-tmpfiles:73) return 0 ;; esac
+	warn "$1 failed, the next run of emperor tries it again"
+	broken=1
 }
 
 # The kernel before stays in the boot menu as a fallback
@@ -581,15 +615,22 @@ triggers() {
 	if [ -z "$root" ] && [ -d /run/systemd/system ]; then
 		trigger '^/usr/lib/systemd/system/' systemctl daemon-reload
 	fi
-	rm -f "$db/changed"
+	[ -n "$broken" ] || rm -f "$db/changed"
 }
 
 is_installed() { cut -f 1 "$tmp/installed" | grep -Fqx -- "$1"; }
 
+half_installed() {
+	case $1 in ''|.*|*[!a-z0-9+._-]*|old-modules) return 1 ;; esac
+	[ -f "$db/pending/$1/files" ]
+}
+
 cmd_remove() {
 	[ $# -gt 0 ] || die "which package?"
 	lock
-	for name; do is_installed "$name" || die "not installed: $name"; done
+	for name; do is_installed "$name" || half_installed "$name" || die "not installed: $name"; done
+	# shellcheck disable=SC2046
+	set -- $(printf '%s\n' "$@" | awk '!($0 in seen) { seen[$0] = 1; print }')
 	awk -F "$tab" -v names="$*" '
 		BEGIN { count = split(names, list, " "); for (i = 1; i <= count; i++) gone[list[i]] = 1 }
 		$1 in gone {
@@ -607,16 +648,18 @@ cmd_remove() {
 	confirm
 	for name; do
 		all_files | awk -F "$tab" -v n="$name" '$1 != n { print $3 }' > "$tmp/keep"
-		awk -F "$tab" 'FILENAME == ARGV[1] { keep[$1] = 1; next } !($3 in keep)' \
-			"$tmp/keep" "$db/installed/$name/files" > "$tmp/gone"
-		if [ -f "$db/pending/$name/files" ]; then
+		: > "$tmp/gone"
+		version=$(installed_version "$name")
+		for dir in "$db/installed/$name" "$db/pending/$name"; do
+			[ -f "$dir/files" ] || continue
 			awk -F "$tab" 'FILENAME == ARGV[1] { keep[$1] = 1; next } !($3 in keep)' \
-				"$tmp/keep" "$db/pending/$name/files" >> "$tmp/gone"
-		fi
+				"$tmp/keep" "$dir/files" >> "$tmp/gone"
+			[ -n "$version" ] || [ ! -f "$dir/info" ] || version=$(value version "$dir/info")
+		done
 		say "Removing $name"
 		delete_files "$tmp/gone"
 		rm -rf "$db/installed/$name" "$db/pending/$name"
-		note "removed $name $(installed_version "$name")"
+		note "removed $name $version"
 	done
 	triggers
 }
@@ -644,6 +687,7 @@ cmd_list() {
 
 cmd_search() {
 	[ $# = 1 ] || die "search for what?"
+	need_index
 	awk -F "$tab" -v text="$1" 'BEGIN { text = tolower(text) }
 		FILENAME == ARGV[1] { have[$1] = 1; next }
 		index(tolower($1 " " $7), text) {
@@ -739,17 +783,25 @@ cmd_clean() {
 }
 
 main() {
-	while [ $# -gt 0 ]; do
-		case $1 in
+	left=$# plain=
+	while [ "$left" -gt 0 ]; do
+		arg=$1
+		shift
+		left=$((left - 1))
+		case $plain$arg in
 		-y|--yes) yes=1 ;;
-		--root) [ -n "${2:-}" ] || die "--root needs a directory"; root=${2%/}; shift ;;
+		--root)
+			[ "$left" -gt 0 ] && [ -n "$1" ] || die "--root needs a directory"
+			root=${1%/}
+			shift
+			left=$((left - 1)) ;;
 		--overwrite) overwrite=1 ;;
 		--unsigned) unsigned=1 ;;
 		-h|--help) usage; exit 0 ;;
-		-*) die "unknown option: $1" ;;
-		*) break ;;
+		--) plain=/ ;;
+		-*) die "unknown option: $arg" ;;
+		*) set -- "$@" "$arg" ;;
 		esac
-		shift
 	done
 	[ $# -gt 0 ] || { usage >&2; exit 1; }
 	command=$1
@@ -759,8 +811,13 @@ main() {
 	help) usage; exit 0 ;;
 	*) die "unknown command: $command" ;;
 	esac
+	case $command in
+	update|upgrade|autoremove|list|clean) [ $# = 0 ] || die "$command needs no more words: $*" ;;
+	history|channel) [ $# -le 1 ] || die "$command needs one name at most" ;;
+	esac
 	load_settings
 	"cmd_$command" "$@"
+	[ -z "$broken" ] || exit 1
 }
 
 main "$@"

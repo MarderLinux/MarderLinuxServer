@@ -39,6 +39,7 @@ cat > etc/hosts <<'EOF'
 ::1 localhost
 EOF
 echo moth > etc/hostname
+: > etc/environment
 echo '/usr/bin/bash' > etc/shells
 echo '/usr/bin/sh' >> etc/shells
 cat > etc/profile <<'EOF'

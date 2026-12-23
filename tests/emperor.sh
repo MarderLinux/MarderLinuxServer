@@ -83,6 +83,40 @@ ok "write the index" index
 if sh "$top/emperor/moth-index" "$repo" rolling other "$dir/key" > "$dir/out" 2>&1; then r=1; else r=0; fi
 result $r "an empty index is refused"
 
+recipe names-inside 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/inside"
+echo "$name $version ${options%% *} $JOBS" > "$1/usr/share/inside/recipe"
+sh -c 'echo "${SOURCES-}${WORK-}${JOBS-}${name-}${version-}${recipe-}${options-}."' > "$1/usr/share/inside/programs"
+[ -d "$SOURCES" ] && [ -f "$recipe/build" ] && [ $# = 1 ]
+EOF
+ok "build a package that looks at its variables" build names-inside
+inside() { zstd -dcq "$repo"/names-inside-*.zst | tar -xOf - "./usr/share/inside/$1"; }
+ok "the recipe knows its names" [ "$(inside recipe)" = "names-inside 1.0 --prefix=/usr 1" ]
+ok "the programs it starts do not" [ "$(inside programs)" = . ]
+printf 'false\ntrue\n' > "$dir/recipes/names-inside/build"
+no "a command that fails ends the build" build names-inside
+rm -rf "$dir/recipes/names-inside" "$repo"/names-inside-*
+
+recipe fetched 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/fetched"
+cp "$SOURCES/data" "$1/usr/share/fetched/"
+EOF
+mkdir "$dir/bin"
+cat > "$dir/bin/curl" <<'EOF'
+#!/bin/sh
+while [ "$1" != -o ]; do shift; done
+cat "$CONTENT" > "$2"
+EOF
+chmod 755 "$dir/bin/curl"
+echo good > "$dir/good-data"; echo bad > "$dir/bad-data"
+echo https://example.org/data > "$dir/recipes/fetched/sources"
+sha256sum < "$dir/good-data" | cut -d ' ' -f 1 > "$dir/recipes/fetched/checksums"
+fetched() { PATH="$dir/bin:$PATH" CONTENT="$dir/$1" build fetched; }
+no "a wrong download is refused" fetched bad-data
+ok "and not kept" [ ! -e "$SOURCES/data" ]
+ok "the next try gets the right one" fetched good-data
+rm -rf "$dir/recipes/fetched" "$repo"/fetched-*
+
 no "upgrade before update" e upgrade
 ok "update" e update
 index rolling "$dir/other"
@@ -96,6 +130,11 @@ cp "$dir/index.old" "$repo/index"; cp "$dir/index.old.sig" "$repo/index.sig"
 no "older index is refused" e update
 echo "x" >> "$repo/index"
 no "changed index is refused" e update
+sleep 1; index
+sed 's/Test package app/Test package App/' "$repo/index" > "$dir/index.changed"
+cp "$dir/index.changed" "$repo/index"
+no "a well-formed index with the signature of another one is refused" e update
+ok "because of the signature" says "signature of the package index is not valid"
 recipe whole 2.0 half <<'EOF'
 mkdir -p "$1/usr/bin" "$1/usr/lib"
 echo whole > "$1/usr/bin/whole"
@@ -118,6 +157,19 @@ no "file is only in the part" says libhalf
 ok "remove both" e remove whole half
 
 no "unknown package" e install nothing
+no "an empty name is not a package" e install ""
+ok "and emperor says so" says "not the name of a package"
+no "two names in one word" e install "whole half"
+no "list with an unknown option" e list --other
+no "list with more words" e list whole
+no "update with more words" e update whole
+if sh "$top/emperor/emperor" install whole --root "$root" --yes > "$dir/out" 2>&1 < /dev/null; then r=0; else r=1; fi
+result $r "options after the command"
+no "a word after -- is not an option" e search -- -y
+ok "but a text" says "nothing found"
+ok "a name given twice is removed once" e remove whole whole half
+ok "and only once in the messages" [ "$(grep -c '^Removing whole' "$dir/out")" = 1 ]
+no "nothing is left of it" [ -e "$root/usr/bin/whole" ]
 ok "history of the part" e history half
 ok "history knows the installation" says "^[-0-9]* [:0-9]* installed half 2.0-1$"
 ok "history knows the removal" says "^[-0-9]* [:0-9]* removed half 2.0-1$"
@@ -226,6 +278,30 @@ echo half > "$root/usr/bin/app"
 ok "interrupted installation can be repeated" e install app
 ok "interrupted installation is complete" [ "$(cat "$root/usr/bin/app")" = app2 ]
 
+# half NAME VERSION: like the start of a first installation that was interrupted
+half() {
+	mkdir -p "$root/var/lib/emperor/pending"
+	zstd -dcq "$repo/$1-$2-"*.zst | tar -xf - -C "$dir" ./.moth
+	mv "$dir/.moth" "$root/var/lib/emperor/pending/$1"
+}
+e remove app; e autoremove
+half app 1.1; half lib 1.1
+: > "$root/var/lib/emperor/pending/lib/auto"
+ok "upgrade finishes an interrupted first installation" e upgrade
+ok "the program is there" [ "$(cat "$root/usr/bin/app")" = app2 ]
+e list
+ok "it still counts as wanted" grep -q '^app [^ ]*$' "$dir/out"
+ok "its dependency still counts as one" grep -q '^lib .*(dependency)$' "$dir/out"
+ok "nothing is pending" [ -z "$(ls "$root/var/lib/emperor/pending" | grep -v old-modules)" ]
+half app 1.1; mv "$root/var/lib/emperor/pending/app" "$root/var/lib/emperor/pending/ghost"
+echo ghost > "$root/usr/bin/ghost"
+printf 'f\t0\t/usr/bin/ghost\n' > "$root/var/lib/emperor/pending/ghost/files"
+ok "a package that is gone does not stop the upgrade" e upgrade
+ok "emperor names it" says "ghost was not installed completely"
+ok "it can be removed" e remove ghost
+no "with its files" [ -e "$root/usr/bin/ghost" ]
+no "a path is not a name" e remove ../installed/app
+
 mkdir -p "$root/var/lib/emperor/pending/app" "$root/usr/share/later"
 printf "f\t0\t/usr/share/later/file\nd\t755\t/usr/share/later\n" > "$root/var/lib/emperor/pending/app/files"
 echo later > "$root/usr/share/later/file"
@@ -240,6 +316,19 @@ echo /usr/lib/libx.so.1 > "$root/var/lib/emperor/changed"
 e install base
 ok "work left by an interruption is done" [ -s "$root/ran" ]
 ok "and only once" [ ! -e "$root/var/lib/emperor/changed" ]
+mv "$root/usr/bin/ldconfig" "$dir/ldconfig"
+printf "#!/bin/sh\nexit 1\n" > "$root/usr/bin/ldconfig"; chmod 755 "$root/usr/bin/ldconfig"
+echo /usr/lib/libx.so.1 > "$root/var/lib/emperor/changed"
+no "work that fails is an error" e install base
+ok "emperor names it" says "ldconfig failed"
+ok "and remembers it" [ -s "$root/var/lib/emperor/changed" ]
+mv "$dir/ldconfig" "$root/usr/bin/ldconfig"
+ok "the next run does it" e install base
+ok "and forgets it then" [ ! -e "$root/var/lib/emperor/changed" ]
+printf "#!/bin/sh\nexit 73\n" > "$root/usr/bin/systemd-tmpfiles"; chmod 755 "$root/usr/bin/systemd-tmpfiles"
+echo /usr/lib/tmpfiles.d/x.conf > "$root/var/lib/emperor/changed"
+ok "a line that tmpfiles cannot carry out is no error" e install base
+rm -f "$root/usr/bin/systemd-tmpfiles"
 printf "#!/bin/sh\necho second > /boot/moth/initramfs.img\n" > "$root/usr/bin/moth-initramfs"
 chmod 755 "$root/usr/bin/moth-initramfs"
 echo /usr/bin/other > "$root/var/lib/emperor/changed"
@@ -277,7 +366,12 @@ ok "local file with --unsigned" e --unsigned install "$dir/local/${file##*/}"
 
 index stable
 ok "change the channel" e channel stable
+no "the index of the other channel is not used" e upgrade
+ok "emperor asks for an update" says "run emperor update first"
+no "not for a new package either" e install whole
+ok "removing works without it" e remove app
 ok "update from the other channel" e update
+e install app
 no "unknown channel" e channel other
 if sh "$top/emperor/emperor" --root "$root" remove app > "$dir/out" 2>&1 < /dev/null; then r=1; else r=0; fi
 result $r "no answer means no"

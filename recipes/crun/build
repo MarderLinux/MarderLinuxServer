@@ -1,3 +1,4 @@
 ./configure $options --disable-criu
 make
 make DESTDIR="$1" install
+rm -f "$1/usr/lib/libcrun.a"

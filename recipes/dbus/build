@@ -6,3 +6,4 @@ meson setup build --prefix=/usr --libdir=lib --libexecdir=lib/dbus-1.0 --sysconf
 ninja -C build
 DESTDIR="$1" ninja -C build install
 rm -rf "$1/var"
+rm -rf "$1/run"

@@ -8,3 +8,9 @@ meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sy
 	-Dkernel_firmware_dir=/usr/lib/firmware -Dnft=/usr/bin/nft -Dmodprobe=/usr/bin/modprobe
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install
+# Only one program may manage the network. If NetworkManager is enabled, systemd-networkd does not start
+for unit in systemd-networkd systemd-networkd-wait-online; do
+	mkdir -p "$1/usr/lib/systemd/system/$unit.service.d"
+	printf '[Unit]\nConditionPathExists=!/etc/systemd/system/multi-user.target.wants/NetworkManager.service\n' \
+		> "$1/usr/lib/systemd/system/$unit.service.d/networkmanager.conf"
+done
