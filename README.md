@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Starts on computers with UEFI and with the old BIOS**
+**Building **
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `####################` | 84 of 84 |
+| 3. Packages | `#############.......` | 84 of 124 |
 
-Last check: 2026-12-23 07:47 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 07:57 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## Screenshots
 
