@@ -240,7 +240,6 @@ cjson
 fmt
 7zip
 btop
-iperf3
 mtr
 nmap
 hdparm
