@@ -2,7 +2,7 @@
 
 ![Progress of the build](progress.png)
 
-**Building linux**
+**Building ell**
 
 | Stage | Progress | |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `#################...` | 166 of 187 |
 
-Last check: 2026-12-23 11:34 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 11:44 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
