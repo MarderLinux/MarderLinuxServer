@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `############........` | 363 of 569 |
 
-Last check: 2026-12-23 19:11 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 19:41 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,16 +70,16 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 19:27 | Correct the handbook and shorten descriptions |
+| 23.12. 19:27 | plasma: keep the default favorites in the start menu |
+| 23.12. 19:27 | publish: allow ~ in versions, remove what a failed promotion leaves |
+| 23.12. 19:27 | postgresql: do not create an empty database next to one of another version |
+| 23.12. 19:27 | installer: check the partition table and all dependencies before the disk is erased, keyboard for Plasma |
+| 23.12. 19:27 | emperor: upgrade all packages when an installation needs a newer library, keep file capabilities |
 | 23.12. 19:02 | Name libraries that programs need: liburing for Qt, popt for rsync and others; Qt without drivers for database servers |
 | 23.12. 18:55 | image.sh: copy only current packages to the installation medium |
 | 23.12. 18:48 | steam-devices: game controllers for Steam |
 | 23.12. 18:47 | taglib: the file search reads names and artists of music |
-| 23.12. 18:46 | qt6-multimedia: play video and sound with ffmpeg |
-| 23.12. 18:44 | ostree: build without composefs |
-| 23.12. 18:42 | Installer test: check the password with the library of the login |
-| 23.12. 18:41 | emperor, installer: raise the release, so the last corrections are delivered |
-| 23.12. 18:39 | moth-plasma: sort the list of packages |
-| 23.12. 18:37 | Flatpak with Flathub and the app store Discover for KDE Plasma |
 
 ## Screenshots
 
