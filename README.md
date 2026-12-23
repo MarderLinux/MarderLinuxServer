@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building postgresql**
+**Building samba**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `############........` | 363 of 566 |
+| 3. Packages | `############........` | 363 of 569 |
 
-Last check: 2026-12-23 18:50 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 19:01 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 18:55 | image.sh: copy only current packages to the installation medium |
 | 23.12. 18:48 | steam-devices: game controllers for Steam |
 | 23.12. 18:47 | taglib: the file search reads names and artists of music |
 | 23.12. 18:46 | qt6-multimedia: play video and sound with ffmpeg |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 18:39 | moth-plasma: sort the list of packages |
 | 23.12. 18:37 | Flatpak with Flathub and the app store Discover for KDE Plasma |
 | 23.12. 18:29 | File search: read photos, videos and PDF files; docs: where a failed RAID disk is reported |
-| 23.12. 18:27 | breeze-icons, cairo: build without lxml, support X11 for GTK |
 
 ## Screenshots
 
