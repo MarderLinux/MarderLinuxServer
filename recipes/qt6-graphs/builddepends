@@ -1,0 +1,6 @@
+cmake
+ninja
+perl
+pkgconf
+python
+qt6-shadertools

@@ -1,0 +1,3 @@
+mkdir -p "$1/usr/share/xml/docbook/schema/dtd/4.5"
+python3 -m zipfile -e "$SOURCES/docbook-xml-4.5.zip" "$1/usr/share/xml/docbook/schema/dtd/4.5"
+chmod -R u=rwX,go=rX "$1/usr/share/xml"

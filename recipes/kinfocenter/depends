@@ -19,6 +19,7 @@ libusb
 lm-sensors
 qt6-base
 qt6-declarative
+qt6-graphs
 solid
 systemd-libs
 systemsettings

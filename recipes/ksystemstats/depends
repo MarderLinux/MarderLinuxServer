@@ -6,5 +6,6 @@ ki18n
 kio
 libksysguard
 lm-sensors
+networkmanager-qt
 qt6-base
 solid

@@ -48,6 +48,7 @@ ksystemstats
 ktexteditor
 ktextwidgets
 kuserfeedback
+kwallet
 kwayland
 kwidgetsaddons
 kwin
@@ -67,6 +68,7 @@ libxcrypt
 libxft
 libxtst
 milou
+networkmanager-qt
 ocean-sound-theme
 plasma-activities
 plasma-activities-stats
@@ -82,6 +84,7 @@ qt6-tools
 qt6-virtualkeyboard
 solid
 systemd-libs
+union
 wayland
 xcb-util
 xcb-util-cursor

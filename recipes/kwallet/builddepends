@@ -1,0 +1,9 @@
+cmake
+extra-cmake-modules
+gettext
+kdoctools
+kservice
+ninja
+pkgconf
+python
+qt6-tools

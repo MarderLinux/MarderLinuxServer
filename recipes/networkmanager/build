@@ -1,0 +1,10 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dintrospection=false -Dman=false -Dtests=no -Dselinux=false -Dlibaudit=no -Diwd=true -Dppp=false -Dmodem_manager=false \
+	-Dovs=false -Dnmtui=false -Dnm_cloud_setup=false -Dnbft=false -Dclat=false -Dlibpsl=false -Dcrypto=null -Dqt=false \
+	-Dsession_tracking_consolekit=false -Dsession_tracking=systemd -Dsuspend_resume=systemd -Difupdown=false -Dfirewalld_zone=false \
+	-Dconfig_wifi_backend_default=iwd -Dconfig_dns_rc_manager_default=symlink -Dmore_asserts=no -Dmore_logging=false \
+	-Dsystemdsystemunitdir=/usr/lib/systemd/system -Dudev_dir=/usr/lib/udev -Ddbus_conf_dir=/usr/share/dbus-1/system.d \
+	-Dkernel_firmware_dir=/usr/lib/firmware -Dnft=/usr/bin/nft -Dmodprobe=/usr/bin/modprobe
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

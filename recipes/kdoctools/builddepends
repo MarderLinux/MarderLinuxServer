@@ -1,0 +1,10 @@
+cmake
+extra-cmake-modules
+gettext
+ki18n
+ninja
+perl
+perl-uri
+pkgconf
+python
+qt6-tools

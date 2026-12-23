@@ -1,0 +1,10 @@
+curl
+dbus
+glib
+glibc
+iwd
+libndp
+polkit
+readline
+systemd
+systemd-libs
