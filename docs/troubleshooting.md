@@ -66,7 +66,13 @@ To start the previous kernel every time until the problem is solved, open the fi
 default moth-previous.conf
 ```
 
-Change it back to `default moth.conf` right after the next kernel update, **before you restart**. The update makes the broken kernel the previous one, so the old setting would start it again.
+Older computers that start with BIOS do not read this file. There, change the second line of `/boot/grub/grub.cfg` instead:
+
+```
+set default=moth-previous
+```
+
+Change it back to `default moth.conf`, or to `set default=moth` with BIOS, right after the next kernel update, **before you restart**. The update makes the broken kernel the previous one, so the old setting would start it again.
 
 ### Repairing from the stick
 
