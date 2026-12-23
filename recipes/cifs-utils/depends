@@ -1,3 +1,4 @@
 glibc
 keyutils
 libcap-ng
+talloc

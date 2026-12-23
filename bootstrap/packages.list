@@ -270,6 +270,7 @@ squashfs-tools
 yaml-cpp
 lmdb
 bind
+talloc
 cifs-utils
 libunistring
 libtasn1
