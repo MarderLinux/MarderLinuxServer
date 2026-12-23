@@ -11,7 +11,8 @@ make
 make DESTDIR="$1" install
 rm -rf "$1/run" "$1/var" "$1"/etc/nginx/*.default
 mkdir -p "$1/usr/share/nginx" "$1/etc/nginx/conf.d" "$1/usr/lib/systemd/system" \
-	"$1/usr/lib/systemd/system-preset" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+	"$1/usr/lib/systemd/system-preset" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d" "$1/etc/nftables.d"
+echo 'add element inet filter open_tcp { 80, 443 }' > "$1/etc/nftables.d/nginx.nft"
 mv "$1/etc/nginx/html" "$1/usr/share/nginx/html"
 cat > "$1/etc/nginx/nginx.conf" <<'EOF'
 user nginx;
@@ -37,7 +38,7 @@ server {
 }
 EOF
 echo 'u nginx - "Web server" /var/lib/nginx' > "$1/usr/lib/sysusers.d/nginx.conf"
-printf 'd /var/lib/nginx 0750 nginx nginx\nd /var/log/nginx 0750 nginx nginx\n' > "$1/usr/lib/tmpfiles.d/nginx.conf"
+printf 'd /var/lib/nginx 0750 root nginx\nd /var/log/nginx 0750 root nginx\n' > "$1/usr/lib/tmpfiles.d/nginx.conf"
 echo 'disable nginx.service' > "$1/usr/lib/systemd/system-preset/80-nginx.preset"
 cat > "$1/usr/lib/systemd/system/nginx.service" <<'EOF'
 [Unit]

@@ -1,8 +1,10 @@
 ./configure $options --bindir=/usr/bin --with-libpam --without-selinux --without-libbsd \
 	--with-yescrypt --without-nscd --without-sssd --disable-nls --disable-logind
 make
-make DESTDIR="$1" exec_prefix=/usr install
+make DESTDIR="$1" exec_prefix=/usr usbindir=/usr/bin install
 rm -rf "$1/etc/pam.d"
 rm -f "$1/usr/bin/groups"
-find "$1/usr/share/man" -name groups.1 -delete
+rm -f "$1/usr/share/man/man1/groups.1"
 sed -i 's/^#*ENCRYPT_METHOD.*/ENCRYPT_METHOD YESCRYPT/; s|^MAIL_CHECK_ENAB|#&|; s|^ENV_SUPATH.*|ENV_SUPATH PATH=/usr/bin|; s|^ENV_PATH.*|ENV_PATH PATH=/usr/bin|' "$1/etc/login.defs"
+mkdir -p "$1/etc/default"
+printf 'SHELL=/usr/bin/bash\nCREATE_MAIL_SPOOL=no\n' > "$1/etc/default/useradd"

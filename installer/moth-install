@@ -12,7 +12,8 @@ Installs MothLinuxServer on a whole disk and asks for everything it needs.
 
 FILE contains lines like name=value and answers the questions beforehand:
   disk, hostname, user, password, locale, keymap, timezone, channel, ssh,
-  packages, confirm (must be the same as disk)
+  packages, confirm (must be the same as disk). Names in /dev/disk/by-id
+  always mean the same disk.
 EOF
 }
 
@@ -29,12 +30,12 @@ while [ $# -gt 0 ]; do
 	esac
 done
 
-library=/usr/lib/moth/setup.sh
-emperor=/usr/bin/emperor
+here=$(cd "$(dirname "$0")" && pwd)
+library=$here/setup.sh
+emperor=$here/../emperor/emperor
 if [ ! -f "$library" ]; then
-	here=$(cd "$(dirname "$0")" && pwd)
-	library=$here/setup.sh
-	emperor=$here/../emperor/emperor
+	library=/usr/lib/moth/setup.sh
+	emperor=/usr/bin/emperor
 fi
 # shellcheck source=setup.sh
 . "$library"
@@ -43,7 +44,10 @@ fi
 [ -f "$repository/index" ] || die "no packages in $repository"
 repository=$(cd "$repository" && pwd)
 if [ -z "$key" ]; then
-	for file in /etc/emperor/keys/*.pem; do key=$file; done
+	for file in /etc/emperor/keys/*.pem; do
+		[ -z "$key" ] || die "there are several keys, choose one with --key"
+		key=$file
+	done
 fi
 [ -f "$key" ] || die "no public key for the packages"
 [ -z "$answers" ] || [ -f "$answers" ] || die "cannot read $answers"
@@ -73,21 +77,24 @@ bad() { echo "  $*" >&2; return 1; }
 is_host() { [[ $1 =~ ^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$ ]] || bad "Use small letters, digits and hyphens."; }
 is_user() {
 	[[ $1 =~ ^[a-z_][a-z0-9_-]{0,30}$ ]] || bad "Use small letters, digits, hyphens and underscores." || return 1
-	case $1 in root|bin|daemon|nobody|sshd|systemd*|messagebus) bad "This name is reserved." ;; esac
+	case $1 in root|bin|daemon|nobody|sshd|systemd*|messagebus|wheel|tty|disk|kmem|audio|video|input|kvm|render|\
+	users|adm|lp|tape|cdrom|dialout|utmp|sgx|clock|nginx) bad "This name is reserved." ;; esac
 }
 is_zone() { [[ $1 != *..* && -f /usr/share/zoneinfo/$1 ]] || bad "Example: Europe/Berlin"; }
 is_keymap() { [[ $1 =~ ^[a-zA-Z0-9_.-]+$ ]] || bad "Examples: us, de-latin1, fr"; }
-is_locale() { [[ $1 =~ ^[A-Za-z_]+\.UTF-8$ ]] || bad "Examples: en_US.UTF-8, de_DE.UTF-8"; }
+is_locale() { [[ $1 =~ ^(C|en_US|de_DE)\.UTF-8$ ]] || bad "Type en_US.UTF-8, de_DE.UTF-8 or C.UTF-8."; }
 is_channel() { [[ $1 = rolling || $1 = stable ]] || bad "Type rolling or stable."; }
 is_yes_no() { [[ $1 = yes || $1 = no ]] || bad "Type yes or no."; }
 is_text() { [ -n "$1" ]; }
 
-# A disk is usable when nothing on it is mounted or used as swap
+# Opening the disk alone with wipefs also finds LVM, RAID and encryption, it writes nothing
 is_disk() {
 	[ -n "$1" ] || bad "Type the name of a disk from the list." || return 1
 	[ "$(lsblk -dnro TYPE "$1" 2>/dev/null)" = disk ] || [ "$(lsblk -dnro TYPE "$1" 2>/dev/null)" = loop ] ||
 		bad "$1 is not a disk." || return 1
-	[ -z "$(lsblk -nro MOUNTPOINTS "$1" | tr -d '[:space:]')" ] || bad "$1 is in use." || return 1
+	local used
+	used=$(lsblk -nro MOUNTPOINTS "$1") && [ -z "$(printf %s "$used" | tr -d '[:space:]')" ] &&
+		wipefs -qan "$1" >/dev/null 2>&1 || bad "$1 is in use." || return 1
 	[ "$(lsblk -bdnro SIZE "$1")" -ge 4000000000 ] || bad "$1 is smaller than 4 GB."
 }
 full_name() { case $1 in /*|"") echo "$1" ;; *) echo "/dev/$1" ;; esac; }
@@ -101,9 +108,9 @@ read_password() {
 		return
 	fi
 	while true; do
-		read -rsp "Password for $user: " password; echo
+		IFS= read -rsp "Password for $user: " password; echo
 		[ ${#password} -ge 8 ] || { echo "  Use at least 8 characters."; continue; }
-		read -rsp "Repeat the password: " again; echo
+		IFS= read -rsp "Repeat the password: " again; echo
 		[ "$password" != "$again" ] || return 0
 		echo "  The passwords are different."
 	done
@@ -113,7 +120,12 @@ if [ -z "$answers" ]; then
 	echo "This installs MothLinuxServer. Nothing is changed until you confirm at the end."
 	echo
 fi
-[ -d /sys/firmware/efi ] || [ -n "$answers" ] || die "this computer was not started with UEFI, which the installer needs"
+# A wrong key or a damaged repository has to show up before the disk is erased
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+use_repository "$work" "$repository" "$key" >/dev/null || die "the packages in $repository cannot be used"
+rm -rf "$work"
+trap - EXIT
 
 ask keymap "Keyboard" us is_keymap
 [ -n "$answers" ] || loadkeys "$keymap" 2>/dev/null || echo "  This keyboard layout is not known here."
@@ -123,7 +135,7 @@ if [ -z "$answers" ]; then
 	echo
 fi
 ask disk "Disk to install on" "" is_disk_name
-disk=$(full_name "$disk")
+disk=$(realpath "$(full_name "$disk")")
 ask hostname "Name of this computer" moth is_host
 ask user "Your user name" "" is_user
 read_password
@@ -137,16 +149,14 @@ packages=${packages:-server}
 
 echo
 echo "Everything on $disk will be deleted:"
-lsblk -po NAME,SIZE,FSTYPE,LABEL "$disk"
+lsblk -po NAME,SIZE,FSTYPE,LABEL,MODEL,SERIAL "$disk"
 echo
-same_disk() { [ "$(full_name "$1")" = "$disk" ] || { echo "Nothing was changed." >&2; exit 1; }; }
+same_disk() { [ "$(realpath "$(full_name "$1")" 2>/dev/null)" = "$disk" ] || { echo "Nothing was changed." >&2; exit 1; }; }
 ask confirm "Type $disk to continue" "" same_disk
 
 root=$(mktemp -d /run/moth-install.XXXXXX)
 leave() {
-	unmount_system
-	! mountpoint -q "$root/boot" || umount "$root/boot"
-	! mountpoint -q "$root" || umount "$root"
+	! mountpoint -q "$root" || umount -R "$root" || echo "$root is still mounted" >&2
 	rmdir "$root" 2>/dev/null || true
 }
 trap leave EXIT
@@ -154,13 +164,19 @@ trap 'exit 1' HUP INT TERM
 
 echo "Preparing the disk"
 wipefs -qa "$disk"
-sfdisk -q --wipe always "$disk" <<'EOF'
+sfdisk -q --wipe always --wipe-partitions always "$disk" <<'EOF'
 label: gpt
-size=1GiB, type=uefi, name=moth-efi
-type=linux, name=moth-root
+start=2MiB, size=1GiB, type=uefi, name=moth-efi
+start=1026MiB, type=linux, name=moth-root
+start=1MiB, size=1MiB, type=21686148-6449-6E6F-744E-656564454649, name=moth-bios
 EOF
 udevadm settle 2>/dev/null || true
-part() { lsblk -nrpo NAME,PARTN "$disk" | awk -v n="$1" '$2 == n { print $1 }'; }
+part() {
+	local dir
+	for dir in /sys/class/block/"${disk##*/}"/*/; do
+		[ "$(cat "$dir/partition" 2>/dev/null)" != "$1" ] || echo "/dev/$(basename "$dir")"
+	done
+}
 efi=$(part 1)
 system=$(part 2)
 [ -b "$efi" ] && [ -b "$system" ] || die "the new partitions did not appear"
@@ -180,9 +196,12 @@ configure_system "$hostname" "$locale" "$keymap" "$timezone"
 printf '%s\n' "$password" | add_user "$user"
 inside passwd -l root >/dev/null
 [ "$ssh" = no ] || inside systemctl enable sshd
-system_id=$(blkid -s PARTUUID -o value "$system")
-write_fstab "$system_id" "$(blkid -s PARTUUID -o value "$efi")"
+system_id=$(blkid -c /dev/null -s PARTUUID -o value "$system")
+efi_id=$(blkid -c /dev/null -s PARTUUID -o value "$efi")
+write_fstab "$system_id" "$efi_id"
 install_loader "$root/boot" "$system_id"
+# The BIOS cannot start disks with sectors of 4096 bytes
+[ "$(blockdev --getss "$disk")" != 512 ] || install_bios_loader "$disk"
 sync
 leave
 trap - EXIT

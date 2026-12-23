@@ -1,3 +1,4 @@
+sed -i '/strchr/s/const//' lib/crypt-{sm3,gost}-yescrypt.c
 ./configure $options --enable-hashes=strong,glibc --enable-obsolete-api=no
 make
 make DESTDIR="$1" install

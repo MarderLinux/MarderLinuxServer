@@ -43,7 +43,7 @@ server=https://example.org/{channel}/{arch}
 - All packages are unpacked and checked for conflicts before the first file of the system changes.
 - Each file is replaced in one step, so a program is either old or new. An interrupted installation is completed by running the same command again.
 - Files and links in `/etc` that were changed on the machine stay as they are.
-- Packages contain no scripts of their own. emperor itself updates the library cache, system users, temporary files, kernel modules and systemd when a package touches them. A new kernel is copied to `/boot/moth`, and the previous one stays in the boot menu.
+- Packages contain no scripts of their own. emperor itself updates the library cache, system users, temporary files, kernel modules and systemd when a package touches them. A new kernel is copied to `/boot/moth`, and the previous one stays in the boot menu together with its drivers.
 
 ## Building packages
 

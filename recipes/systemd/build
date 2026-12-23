@@ -4,7 +4,7 @@ meson setup build --prefix=/usr --sbindir=bin --libdir=lib --sysconfdir=/etc --l
 	-Dfirstboot=true -Dsysusers=true -Dtmpfiles=true -Dhomed=disabled -Duserdb=false \
 	-Dresolve=true -Dnetworkd=true -Dtimesyncd=true -Dldconfig=false -Dkernel-install=false \
 	-Dbootloader=enabled -Dukify=disabled -Drpmmacrosdir=no -Dpamconfdir=no -Dnobody-group=nobody \
-	-Ddefault-dnssec=no -Dcreate-log-dirs=false -Ddefault-user-shell=/usr/bin/bash
+	-Ddefault-dnssec=no -Ddefault-llmnr=no -Ddefault-mdns=no -Dcreate-log-dirs=false -Ddefault-user-shell=/usr/bin/bash
 ninja -C build
 DESTDIR="$1" ninja -C build install
 rm -rf "$1/var"
@@ -17,3 +17,12 @@ Type=ether
 [Network]
 DHCP=yes
 EOF
+# Only what a normal system needs starts by itself
+cat > "$1/usr/lib/systemd/system-preset/85-moth.preset" <<'EOF'
+disable systemd-report*
+disable systemd-*-metrics.socket
+disable systemd-imds*
+disable systemd-sysupdate*
+disable systemd-ptybrokerd.socket
+EOF
+echo 'disable *' > "$1/usr/lib/systemd/system-preset/99-default.preset"

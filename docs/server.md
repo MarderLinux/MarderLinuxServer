@@ -1,0 +1,522 @@
+# Running a server
+
+> **Status: early development.** There is no public package repository yet, so installing and updating packages only works with a repository of your own.
+
+This page covers the daily work on an installed system. See [install.md](install.md) for the installation.
+
+Commands that begin with `sudo` change the system. `sudo` asks for your own password. To edit a file, use nano: save with Ctrl+O and Enter, leave with Ctrl+X.
+
+Example values such as `anna` or `192.168.1.50` have to be replaced with your own.
+
+## Updates
+
+The package manager is called emperor. It gets packages from one server, which you enter once. Open the settings:
+
+```sh
+sudo nano /etc/emperor/emperor.conf
+```
+
+Add the line with `server`, so that the file looks like this:
+
+```
+channel=rolling
+server=https://example.org/{channel}/{arch}
+```
+
+emperor replaces `{channel}` and `{arch}` itself. A directory on the same machine works too, for example `server=file:///srv/packages`.
+
+The public key of the repository must be in `/etc/emperor/keys` and its name must end with `.pem`. The key from the installation is already there.
+
+Bring the system up to date:
+
+```sh
+sudo emperor update
+sudo emperor upgrade
+```
+
+`update` only fetches the list of packages. `upgrade` shows what will change and asks before it installs anything.
+
+After an upgrade:
+
+- **Restart the computer after a kernel update** (package `linux`). The drivers of the running kernel are replaced by the update.
+- emperor does not restart services. Restart them yourself, for example `sudo systemctl restart nginx`, or restart the computer with `sudo reboot`.
+- If you changed a file in `/etc`, it stays as it is. The new version is next to it and ends with `.new`. Find such files with:
+
+  ```sh
+  sudo find /etc -name '*.new'
+  ```
+
+  Compare both with `diff OLD NEW`, take over what you need and delete the `.new` file.
+
+### More commands
+
+| Command | What it does |
+| --- | --- |
+| `emperor search TEXT` | Search names and descriptions |
+| `emperor info NAME` | Show details of a package |
+| `emperor list` | List installed packages |
+| `sudo emperor install NAME` | Install a package with everything it needs |
+| `sudo emperor remove NAME` | Remove a package |
+| `sudo emperor autoremove` | Remove packages that were only installed for others and are no longer needed |
+| `emperor files NAME` | List the files of a package |
+| `emperor owns PATH` | Show which package a file belongs to |
+| `sudo emperor check` | Compare all files with the packages |
+| `sudo emperor clean` | Delete downloaded packages, which otherwise stay on the disk |
+| `sudo emperor channel stable` | Follow another channel, `rolling` or `stable` |
+
+Options come before the command: `sudo emperor -y upgrade` does not ask.
+
+After a change of the channel, run `update` and `upgrade`. emperor follows the channel exactly. If the other channel has an older version, it installs the older one.
+
+`emperor check` also lists settings in `/etc` that you or the installer changed. That is normal.
+
+## Users and sudo
+
+The user from the installation is in the group `wheel`. Members of this group may run every command with `sudo`. The user `root` cannot log in with a password. If you need a root shell, type `sudo -i`, and `exit` to leave it.
+
+Add a user:
+
+```sh
+sudo useradd -m -s /usr/bin/bash ben
+sudo passwd ben
+```
+
+Allow this user to use `sudo`. It works from the next login on:
+
+```sh
+sudo usermod -aG wheel ben
+```
+
+Take the right away again:
+
+```sh
+sudo gpasswd -d ben wheel
+```
+
+Change your own password with `passwd`.
+
+Delete a user together with the home directory:
+
+```sh
+sudo userdel -r ben
+```
+
+Rules for `sudo` are in `/etc/sudoers.d`. Always edit them with `visudo`, which refuses files with mistakes:
+
+```sh
+sudo visudo -f /etc/sudoers.d/ben
+```
+
+## Network
+
+The network is managed by systemd-networkd. Wired connections get an address from your router (DHCP) without any settings. See what is connected:
+
+```sh
+networkctl
+ip address
+```
+
+### A fixed address
+
+1. Find the name of the connection in the output of `networkctl`, for example `enp1s0`.
+2. Create a file:
+
+   ```sh
+   sudo mkdir -p /etc/systemd/network
+   sudo nano /etc/systemd/network/20-lan.network
+   ```
+
+3. Enter your own values:
+
+   ```
+   [Match]
+   Name=enp1s0
+
+   [Network]
+   Address=192.168.1.50/24
+   Gateway=192.168.1.1
+   DNS=192.168.1.1
+   ```
+
+   `Address` is the address of this computer with the size of the network, in most homes `/24`. `Gateway` and `DNS` are usually the address of the router. Choose an address that the router does not give to other devices.
+
+4. Use the new settings:
+
+   ```sh
+   sudo networkctl reload
+   ```
+
+   If you are connected through SSH, the connection breaks when the address changes. Connect again with the new address.
+
+5. Check the result:
+
+   ```sh
+   networkctl status enp1s0
+   ping -c 3 192.168.1.1
+   resolvectl query example.org
+   ```
+
+Only the first matching file is used, in the order of the file names. The setting for DHCP is in `/usr/lib/systemd/network/80-moth-ethernet.network`, so a name that begins with `20` comes first. Do not edit files in `/usr`, because updates replace them.
+
+To go back to DHCP, delete your file and run `sudo networkctl reload`.
+
+## SSH
+
+SSH lets you work on the server from another computer. It is off unless you turned it on during the installation. Root can never log in through SSH.
+
+### Turn it on
+
+```sh
+sudo systemctl enable --now sshd
+```
+
+The firewall already allows port 22. Now connect from your own computer:
+
+```sh
+ssh anna@192.168.1.50
+```
+
+At the first connection SSH shows a fingerprint. Compare it with the one of the server:
+
+```sh
+ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub
+```
+
+### Use a key instead of a password
+
+Do this especially when the server can be reached from the internet.
+
+1. **On your own computer**, make a key. Skip this if you already have one:
+
+   ```sh
+   ssh-keygen -t ed25519
+   ```
+
+   The file `id_ed25519` is secret and stays there. Only `id_ed25519.pub` goes to the server.
+
+2. **Copy the public key.** On Linux and macOS:
+
+   ```sh
+   ssh-copy-id anna@192.168.1.50
+   ```
+
+   On Windows in PowerShell:
+
+   ```powershell
+   type $env:USERPROFILE\.ssh\id_ed25519.pub | ssh anna@192.168.1.50 "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
+   ```
+
+3. **Test it.** Log in again. You are no longer asked for the password of the server. If you gave your key a passphrase, SSH asks for that.
+
+4. **Turn off passwords, on the server.** Do this only if step 3 worked. Create the file `/etc/ssh/sshd_config.d/keys.conf`:
+
+   ```sh
+   echo 'PasswordAuthentication no' | sudo tee /etc/ssh/sshd_config.d/keys.conf
+   sudo sshd -t && sudo systemctl reload sshd
+   ```
+
+   `sshd -t` checks the settings. No output means that they are fine.
+
+5. Leave the old connection open and log in once more in a second window. If this does not work, delete `keys.conf` in the first window and run `sudo systemctl reload sshd`.
+
+### Turn it off
+
+```sh
+sudo systemctl disable --now sshd
+```
+
+The firewall still allows port 22, but nothing answers there. To close it as well, put a `#` at the beginning of the line in `/etc/nftables.d/ssh.nft` and run `sudo systemctl reload nftables`.
+
+## Firewall
+
+The firewall blocks every new connection from outside, except ping and the ports in two lists:
+
+| Name | Content |
+| --- | --- |
+| `open_tcp` | Open TCP ports, for example for web and SSH |
+| `open_udp` | Open UDP ports, for example for many games |
+
+Both are in the table `inet filter`. Connections that the server itself opens are always allowed.
+
+Open ports with your own file in `/etc/nftables.d`. The name must end with `.nft`. For example, create `/etc/nftables.d/database.nft`:
+
+```
+add element inet filter open_tcp { 5432 }
+```
+
+An example with UDP and a range of ports:
+
+```
+add element inet filter open_udp { 27015, 30000-30010 }
+```
+
+Use the settings and look whether they were accepted:
+
+```sh
+sudo systemctl reload nftables
+sudo systemctl status nftables
+```
+
+See what is open:
+
+```sh
+sudo nft list set inet filter open_tcp
+sudo nft list set inet filter open_udp
+```
+
+To open a port for one network only, use a rule instead of the list:
+
+```
+add rule inet filter input ip saddr 192.168.1.0/24 tcp dport 5432 accept
+```
+
+To close a port, delete the file or the line and reload the firewall.
+
+If one of your files has a mistake, the ports in it stay closed and the status names the file and the line. The other files still work. **Look at the status after every change**, especially when you are connected through SSH.
+
+Do not edit `/etc/nftables.conf` for this. Your own files in `/etc/nftables.d` are easier to keep during updates.
+
+If the server is behind a router at home, the router also needs port forwarding before anybody can reach it from the internet.
+
+## A website with nginx
+
+1. Install and start the web server. It does not start by itself after the installation:
+
+   ```sh
+   sudo emperor install nginx
+   sudo systemctl enable --now nginx
+   ```
+
+2. The firewall opens ports 80 and 443 with the file `/etc/nftables.d/nginx.nft`, which comes with nginx. Use it once:
+
+   ```sh
+   sudo systemctl reload nftables
+   ```
+
+3. Put your pages into a directory:
+
+   ```sh
+   sudo mkdir -p /srv/www/example
+   echo '<h1>Hello</h1>' | sudo tee /srv/www/example/index.html
+   ```
+
+   nginx runs as the user `nginx`, so everybody must be allowed to read the files. Home directories are not a good place for them.
+
+4. Create `/etc/nginx/conf.d/example.conf`:
+
+   ```nginx
+   server {
+   	listen 80;
+   	listen [::]:80;
+   	server_name example.org www.example.org;
+   	root /srv/www/example;
+   }
+   ```
+
+5. Check and use the settings:
+
+   ```sh
+   sudo nginx -t && sudo systemctl reload nginx
+   ```
+
+nginx uses every file in `/etc/nginx/conf.d` that ends with `.conf`. The file `default.conf` answers all requests that match no `server_name`, for example when you type the address `192.168.1.50` into the browser. If you have no domain, change `root` in `default.conf` to your directory instead.
+
+### HTTPS
+
+nginx can use HTTPS, but there is no package yet that gets certificates for you. If you have a certificate and its key as files, change the site like this:
+
+```nginx
+server {
+	listen 443 ssl;
+	listen [::]:443 ssl;
+	server_name example.org www.example.org;
+	ssl_certificate /etc/nginx/example.crt;
+	ssl_certificate_key /etc/nginx/example.key;
+	root /srv/www/example;
+}
+```
+
+Protect the key with `sudo chmod 600 /etc/nginx/example.key`.
+
+## Services
+
+Programs that run in the background are called services.
+
+| Command | What it does |
+| --- | --- |
+| `systemctl status nginx` | Show whether it runs, with the last messages |
+| `sudo systemctl start nginx` | Start it now |
+| `sudo systemctl stop nginx` | Stop it now |
+| `sudo systemctl restart nginx` | Stop and start it |
+| `sudo systemctl reload nginx` | Read the settings again without a stop |
+| `sudo systemctl enable --now nginx` | Start it now and at every start of the computer |
+| `sudo systemctl disable --now nginx` | Stop it and do not start it any more |
+| `systemctl --failed` | List services with errors |
+| `systemctl list-units --type=service` | List running services |
+
+### A service of your own
+
+As an example, this runs a program that belongs to the user `ben`. Create `/etc/systemd/system/myapp.service`:
+
+```
+[Unit]
+Description=My program
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ben
+WorkingDirectory=/srv/myapp
+ExecStart=/srv/myapp/myapp
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```sh
+sudo systemctl daemon-reload
+sudo systemctl enable --now myapp
+```
+
+## Logs
+
+Services write their messages to one place, the journal.
+
+```sh
+sudo journalctl -b                 # everything since the last start
+sudo journalctl -b -p err          # only errors
+sudo journalctl -u sshd            # one service
+sudo journalctl -u nginx -f        # follow new messages, stop with Ctrl+C
+sudo journalctl --since "1 hour ago"
+```
+
+In the list, the space bar goes forward and `q` ends the program.
+
+`sudo journalctl --list-boots` shows from which starts messages exist. To be sure that they are kept after a restart, and to limit their size, create `/etc/systemd/journald.conf.d/keep.conf`:
+
+```
+[Journal]
+Storage=persistent
+SystemMaxUse=500M
+```
+
+```sh
+sudo systemctl restart systemd-journald
+sudo journalctl --flush
+```
+
+Create the directory first with `sudo mkdir -p /etc/systemd/journald.conf.d`.
+
+nginx writes errors to the journal and every request to `/var/log/nginx/access.log`. Nothing shortens this file by itself. To start a new one:
+
+```sh
+sudo mv /var/log/nginx/access.log /var/log/nginx/access.log.1
+sudo nginx -s reopen
+```
+
+## Backup
+
+The tool for this is rsync. It copies only what has changed.
+
+```sh
+sudo emperor install rsync
+```
+
+What to save:
+
+| Directory | Content |
+| --- | --- |
+| `/etc` | Settings |
+| `/home` and `/root` | Files of the users |
+| `/srv` | Your websites and other data |
+| `/var/lib` | Data of services |
+
+Stop a database before you copy its files, or use its own export. Otherwise the copy may be damaged.
+
+### To a second disk
+
+1. Find the disk with `lsblk -f`. A new disk needs a file system first. **This erases the disk:**
+
+   ```sh
+   sudo mkfs.ext4 -L backup /dev/sdX
+   ```
+
+2. Let the system mount it at every start. Add this line to `/etc/fstab`:
+
+   ```
+   LABEL=backup  /mnt/backup  ext4  defaults,nofail  0 2
+   ```
+
+   ```sh
+   sudo mkdir -p /mnt/backup
+   sudo systemctl daemon-reload
+   sudo mount /mnt/backup
+   ```
+
+3. Copy:
+
+   ```sh
+   sudo rsync -aHR --numeric-ids --delete /etc /home /root /srv /var/lib /mnt/backup/
+   ```
+
+   `--delete` removes files from the backup that you deleted on the server. So this is a copy of today, not an archive of older versions.
+
+### To another computer
+
+rsync must be installed on both sides. Without `--rsync-path` or root rights on the other side, the original owners of the files are not kept, so this is best for data such as websites:
+
+```sh
+rsync -aH --delete /srv/ ben@192.168.1.60:/home/ben/backup-srv/
+```
+
+### Every day by itself
+
+Create `/etc/systemd/system/backup.service`:
+
+```
+[Unit]
+Description=Backup
+ConditionPathIsMountPoint=/mnt/backup
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/rsync -aHR --numeric-ids --delete /etc /home /root /srv /var/lib /mnt/backup/
+SuccessExitStatus=24
+```
+
+The condition makes sure that nothing is written when the disk is missing. The last line accepts that files disappear during the copy.
+
+Create `/etc/systemd/system/backup.timer`:
+
+```
+[Unit]
+Description=Daily backup
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+```
+
+```sh
+sudo systemctl daemon-reload
+sudo systemctl enable --now backup.timer
+sudo systemctl start backup.service
+systemctl list-timers
+sudo journalctl -u backup
+```
+
+### Getting files back
+
+Copy them to another place first and look at them:
+
+```sh
+sudo rsync -aH /mnt/backup/etc/nginx/ /root/nginx-from-backup/
+```
+
+Try this once before you need it. A backup that nobody has tested is only a hope.
+
+Do not copy a whole old `/etc` over a new installation. Files such as `/etc/fstab` belong to the old disk.

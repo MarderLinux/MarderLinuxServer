@@ -2,7 +2,7 @@
 
 An independent Linux distribution for servers and everyday PCs. It is not based on Debian, Arch or any other distribution: every package is built from its original source with our own recipes, and you install it ready-made.
 
-> **Status: early development.** There is nothing to install yet. The [roadmap](#roadmap) shows what works and what comes next.
+> **Status: early development.** The server edition installs and starts in a virtual machine, but there is no public download yet. The [roadmap](#roadmap) shows what works and what comes next.
 
 ## Two editions, one base
 
@@ -44,20 +44,26 @@ There are two channels, and you can switch between them:
 - **rolling** gets new versions as soon as they are built and tested.
 - **stable** gets fewer, longer-tested updates and security fixes.
 
-[docs/emperor.md](docs/emperor.md) describes emperor and how packages are built.
+[docs/emperor.md](docs/emperor.md) describes emperor, [docs/recipes.md](docs/recipes.md) how packages are built, and [docs/repositories.md](docs/repositories.md) how a repository is checked and released.
+
+## Handbook
+
+- [Installation](docs/install.md)
+- [Running a server](docs/server.md): updates, users, network, SSH, firewall, web server, backup
+- [Troubleshooting](docs/troubleshooting.md)
 
 ## Security
 
-The defaults are meant to be safe: a password is required, the firewall is on, SSH is off and root cannot log in directly. The installer offers disk encryption, and an expert mode for those who want to decide everything themselves.
+The defaults are meant to be safe: a password is required, the firewall is on, SSH is off and root cannot log in directly. Disk encryption and an expert mode for those who want to decide everything themselves are planned.
 
 Drivers and firmware that are not free software are allowed where hardware needs them. They live in separate, clearly marked packages.
 
 ## Roadmap
 
 - [x] **Package manager:** binary packages, dependencies, signatures, repositories
-- [ ] **Toolchain:** our own GCC, binutils and glibc
-- [ ] **Base system:** boots to a login with systemd
-- [ ] **Server edition:** network, SSH, firewall, text installer
+- [x] **Toolchain:** our own GCC, binutils and glibc
+- [x] **Base system:** boots to a login with systemd
+- [x] **Server edition:** network, SSH, firewall, text installer
 - [ ] **Package repository:** public downloads for both channels
 - [ ] **Desktop edition:** graphics, sound, desktop, graphical installer
 - [ ] **Gaming:** 32-bit libraries, graphics drivers, Steam

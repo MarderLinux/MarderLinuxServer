@@ -2,5 +2,5 @@
 	--disable-login --disable-nologin --disable-su --disable-setpriv --disable-runuser \
 	--disable-pylibmount --disable-liblastlog2 --without-python --disable-makeinstall-chown \
 	ADJTIME_PATH=/var/lib/hwclock/adjtime
-make
-make DESTDIR="$1" install
+make usrsbin_execdir=/usr/bin
+make usrsbin_execdir=/usr/bin DESTDIR="$1" install

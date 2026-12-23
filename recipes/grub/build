@@ -1,0 +1,12 @@
+# GRUB chooses its own flags for code that runs without a kernel
+unset CFLAGS CXXFLAGS
+# With --image-base new linkers put the ELF header in front of the start address
+export ax_cv_check_ldflags___Wl___image_base_0x400000=no
+./configure --prefix=/usr --target=i386 --with-platform=pc --disable-werror --disable-nls \
+	--disable-efiemu --disable-grub-mkfont --disable-grub-mount --disable-device-mapper --disable-libzfs
+make
+# All modules are part of the image, it only needs grub.cfg from the first partition
+./grub-mkimage -d grub-core -O i386-pc -o core.img -p '(,gpt1)/grub' biosdisk part_gpt part_msdos fat \
+	normal linux blsuki test echo ls cat search configfile reboot halt help minicmd sleep
+install -d "$1/usr/lib/grub/i386-pc"
+install -m 644 grub-core/boot.img core.img "$1/usr/lib/grub/i386-pc"

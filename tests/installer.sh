@@ -1,0 +1,214 @@
+#!/bin/sh
+# Tests moth-install on a loop device. Needs root, no other disk is touched.
+#
+#   tests/installer.sh REPOSITORY PUBLIC_KEY
+set -u
+
+stop() { echo "error: $*" >&2; exit 1; }
+
+[ $# = 2 ] || { echo "usage: installer.sh REPOSITORY PUBLIC_KEY" >&2; exit 1; }
+[ "$(id -u)" = 0 ] || stop "this needs root rights"
+top=$(cd "$(dirname "$0")/.." && pwd)
+[ -f "$1/index" ] || stop "no index in $1"
+[ -f "$2" ] || stop "cannot read $2"
+repo=$(cd "$1" && pwd)
+for tool in bash blkid chroot curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl \
+	sfdisk sha256sum truncate wipefs zstd; do
+	command -v "$tool" >/dev/null || stop "$tool is missing"
+done
+[ -f /usr/share/zoneinfo/Europe/Berlin ] || stop "the time zones are missing"
+
+disk=
+passed=0
+failed=0
+password='Moth: test 1234'
+dir=$(mktemp -d "${TMPDIR:-/var/tmp}/moth-installer.XXXXXX") || exit 1
+dir=$(cd "$dir" && pwd -P)
+mnt=$dir/mnt
+
+mounts() { awk -v d="$disk" '$1 == d || index($1, d "p") == 1 { print $2 }' /proc/mounts; }
+
+cleanup() {
+	trap '' HUP INT TERM
+	if [ -n "$disk" ]; then
+		mounts | sort -r | while read -r place; do
+			umount -R "$place" || umount -l "$place"
+			case $place in /run/moth-install.*) rmdir "$place" 2>/dev/null ;; esac
+		done
+		losetup -d "$disk"
+	fi
+	if grep -q " $dir/" /proc/mounts; then echo "error: $dir is still in use" >&2
+	else rm -rf "$dir"; fi
+}
+trap cleanup EXIT
+trap 'exit 1' HUP INT TERM
+
+result() {
+	if [ "$1" = 0 ]; then passed=$((passed + 1)); echo "ok      $2"
+	else failed=$((failed + 1)); echo "FAILED  $2"; sed 's/^/        /' "$dir/out"; fi
+}
+ok() { text=$1; shift; "$@"; result $? "$text"; }
+no() { text=$1; shift; if "$@"; then result 1 "$text"; else result 0 "$text"; fi; }
+says() { grep -q -- "$1" "$dir/out"; }
+
+mkdir "$mnt"
+: > "$dir/out"
+cp "$2" "$dir/test.pem"
+truncate -s 6G "$dir/disk" || exit 1
+disk=$(losetup -P --find --show "$dir/disk") || { disk=; stop "no loop device"; }
+channel=stable
+
+# The device must still belong to the file of this test
+own_disk() {
+	case $disk in /dev/loop[0-9]*) ;; *) return 1 ;; esac
+	[ "$(cat "/sys/block/${disk##*/}/loop/backing_file")" = "$dir/disk" ]
+}
+
+# try NAME=VALUE... installs with the usual answers, the last value of a name counts
+try() {
+	own_disk || stop "$disk is not the disk of this test"
+	(
+		umask 077
+		printf '%s\n' "disk=$disk" "confirm=$disk" hostname=test user=tester "password=$password" \
+			locale=en_US.UTF-8 keymap=us timezone=UTC "channel=$channel" ssh=no "$@" > "$dir/answers"
+	)
+	bash "$top/installer/moth-install" --answers "$dir/answers" --repository "$repo" \
+		--key "$dir/test.pem" > "$dir/out" 2>&1 < /dev/null
+}
+
+# Start and end of the disk, where every partition table is written
+state() {
+	{
+		dd if="$disk" bs=1M count=16
+		dd if="$disk" bs=1M skip=6128
+	} 2>/dev/null | sha256sum
+}
+unchanged() { [ "$(state)" = "$before" ] && [ -z "$(mounts)" ]; }
+
+# refused TEXT MESSAGE NAME=VALUE...
+refused() {
+	what=$1 message=$2
+	shift 2
+	no "$what is refused" try "$@"
+	ok "$what is named" says "$message"
+	ok "$what changes nothing" unchanged
+}
+
+id_of() { blkid -c /dev/null -s PARTUUID -o value "$1"; }
+type_of() { blkid -c /dev/null -s TYPE -o value "$1"; }
+source_of() { awk -v p="$1" '$1 !~ /^#/ && $2 == p { print $1 }' "$mnt/etc/fstab"; }
+hash_of() { awk -F : -v n="$1" '$1 == n { print $2 }' "$mnt/etc/shadow"; }
+root_locked() { case $(hash_of root) in '!'*|'*'*) ;; *) return 1 ;; esac; }
+has_password() { case $(hash_of "$1") in '$'*) ;; *) return 1 ;; esac; }
+in_wheel() { grep -Eq "^wheel:[^:]*:[^:]*:(.*,)?$1(,.*)?\$" "$mnt/etc/group"; }
+same_kernel() {
+	for kernel in "$mnt"/usr/lib/modules/*/vmlinuz; do
+		cmp -s "$kernel" "$mnt/boot/moth/linux.efi" && return
+	done
+	return 1
+}
+
+number_at() { od -An -t u8 -j "$1" -N 8 "$disk" | tr -d ' '; }
+same_boot() {
+	[ "$(number_at 92)" = 2048 ] && cmp -s -n 92 "$disk" "$mnt/usr/lib/grub/i386-pc/boot.img" &&
+		cmp -s -i 100 -n 340 "$disk" "$mnt/usr/lib/grub/i386-pc/boot.img"
+}
+same_core() {
+	core=$mnt/usr/lib/grub/i386-pc/core.img
+	[ "$(number_at $((2048 * 512 + 500)))" = 2049 ] &&
+		cmp -s -i $((2048 * 512 + 512)):512 -n $(($(wc -c < "$core") - 512)) "$disk" "$core"
+}
+
+# check_system HOSTNAME USER LOCALE KEYMAP TIMEZONE SSH
+check_system() {
+	ok "nothing stays mounted" [ -z "$(mounts)" ]
+	no "the password is not shown" grep -qF -- "$password" "$dir/out"
+
+	sfdisk -d "$disk" > "$dir/out" 2>&1
+	ok "GPT" says "^label: gpt"
+	ok "three partitions" [ "$(grep -c '^/dev/.* : start=' "$dir/out")" = 3 ]
+	ok "type of the EFI partition" says "^${disk}p1 :.*type=C12A7328-F81F-11D2-BA4B-00A0C93EC93B"
+	ok "type of the system partition" says "^${disk}p2 :.*type=0FC63DAF-8483-4772-8E79-3D69D8477DE4"
+	ok "type of the BIOS partition" says "^${disk}p3 : start= *2048, size= *2048, type=21686148-6449-6E6F-744E-656564454649"
+	ok "EFI partition has FAT" [ "$(type_of "${disk}p1")" = vfat ]
+	ok "system partition has ext4" [ "$(type_of "${disk}p2")" = ext4 ]
+	e2fsck -fn "${disk}p2" > "$dir/out" 2>&1
+	result $? "file system has no errors"
+
+	efi_id=$(id_of "${disk}p1")
+	root_id=$(id_of "${disk}p2")
+	mount -t ext4 -o ro "${disk}p2" "$mnt" > "$dir/out" 2>&1 &&
+		mount -t vfat -o ro "${disk}p1" "$mnt/boot" >> "$dir/out" 2>&1
+	result $? "mount the new system"
+	mountpoint -q "$mnt/boot" || { ! mountpoint -q "$mnt" || umount "$mnt"; return; }
+
+	ok "ids are different" [ "$root_id" != "$efi_id" ]
+	cat "$mnt/etc/fstab" > "$dir/out"
+	ok "fstab names the system partition" [ "$(source_of /)" = "PARTUUID=${root_id:-none}" ]
+	ok "fstab names the EFI partition" [ "$(source_of /boot)" = "PARTUUID=${efi_id:-none}" ]
+	cat "$mnt/boot/loader/entries/moth.conf" > "$dir/out"
+	ok "loader starts the system partition" says "^options root=PARTUUID=${root_id:-none} "
+	ok "loader starts the kernel" says "^linux /moth/linux.efi\$"
+	ok "loader uses this entry" grep -q '^default moth.conf$' "$mnt/boot/loader/loader.conf"
+	ok "loader is installed" [ -s "$mnt/boot/EFI/BOOT/BOOTX64.EFI" ]
+	ok "loader for the BIOS has its settings" grep -q '^blscfg$' "$mnt/boot/grub/grub.cfg"
+	ok "loader for the BIOS is in the first sector" same_boot
+	ok "it finds its second part" same_core
+	ok "kernel is the installed one" same_kernel
+
+	: > "$dir/out"
+	ok "host name" [ "$(cat "$mnt/etc/hostname")" = "$1" ]
+	ok "locale" [ "$(cat "$mnt/etc/locale.conf")" = "LANG=$3" ]
+	ok "keyboard" [ "$(cat "$mnt/etc/vconsole.conf")" = "KEYMAP=$4" ]
+	ok "time zone" [ "$(readlink "$mnt/etc/localtime")" = "../usr/share/zoneinfo/$5" ]
+	ok "time zone exists" [ -f "$mnt/usr/share/zoneinfo/$5" ]
+	ok "channel" [ "$(sed -n 's/^channel=//p' "$mnt/etc/emperor/emperor.conf")" = "$channel" ]
+	ok "machine-id exists" [ -f "$mnt/etc/machine-id" ]
+	no "machine-id is empty" [ -s "$mnt/etc/machine-id" ]
+	ok "user is in wheel" in_wheel "$2"
+	ok "user has a password" has_password "$2"
+	ok "user has a home directory" [ -d "$mnt/home/$2" ]
+	ok "root is locked" root_locked
+	no "the password is not stored" grep -rqF -- "$password" "$mnt/etc" "$mnt/var/log"
+	link=$mnt/etc/systemd/system/multi-user.target.wants/sshd.service
+	if [ "$6" = yes ]; then ok "sshd is on" [ -L "$link" ]
+	else no "sshd is off" [ -L "$link" ]; fi
+
+	umount "$mnt/boot"
+	umount "$mnt"
+}
+
+mke2fs -q -F -t ext4 -L old "$disk" || exit 1
+mount -t ext4 "$disk" "$mnt" || exit 1
+no "a mounted disk is refused" try
+ok "a mounted disk is named" says "in use"
+umount "$mnt" || exit 1
+ok "the old file system is still there" [ "$(type_of "$disk")" = ext4 ]
+
+before=$(state)
+refused "a wrong confirmation" "Nothing was changed" confirm=/dev/null
+refused "a missing confirmation" "Nothing was changed" confirm=
+refused "a missing disk" "answer for disk" disk= confirm=
+refused "a short password" "at least 8 characters" password=1234567
+refused "a bad host name" "answer for hostname" hostname=Bad_Name
+refused "a host name with a hyphen at the end" "answer for hostname" hostname=moth-
+refused "the user name root" "answer for user" user=root
+refused "an unknown time zone" "answer for timezone" timezone=Nowhere/None
+
+try hostname=moth-one user=first locale=de_DE.UTF-8 keymap=de-latin1 timezone=Europe/Berlin ssh=yes
+r=$?
+result $r "install over an old file system"
+[ $r != 0 ] || check_system moth-one first de_DE.UTF-8 de-latin1 Europe/Berlin yes
+
+before=$(state)
+[ $r != 0 ] || refused "a partition" "is not a disk" "disk=${disk}p2" "confirm=${disk}p2"
+
+old_id=${root_id:-}
+try hostname=two user=second
+r=$?
+result $r "install over an old system"
+[ $r != 0 ] || check_system two second en_US.UTF-8 us UTC no
+[ $r != 0 ] || ok "the new system has new ids" [ "$root_id" != "$old_id" ]
+
+echo "$passed passed, $failed failed"
+[ "$failed" = 0 ]

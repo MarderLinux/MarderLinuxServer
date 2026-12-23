@@ -17,16 +17,22 @@ unmount_system() {
 	done
 }
 
-# install_packages REPOSITORY KEY CHANNEL PACKAGE...
+# use_repository ROOT REPOSITORY KEY, fails when the packages are not signed with the key
+use_repository() {
+	read -r _ _ media_channel _ < "$2/index"
+	mkdir -p "$1/etc/emperor/keys"
+	cp "$3" "$1/etc/emperor/keys/"
+	printf 'channel=%s\nserver=file://%s\n' "$media_channel" "$2" > "$1/etc/emperor/emperor.conf"
+	sh "$emperor" --root "$1" update
+}
+
+# install_packages REPOSITORY KEY CHANNEL PACKAGE..., the channel is for later updates
 install_packages() {
-	repository=$1 key=$2 channel=$3
+	use_repository "$root" "$1" "$2"
+	later_channel=$3
 	shift 3
-	mkdir -p "$root/etc/emperor/keys"
-	cp "$key" "$root/etc/emperor/keys/"
-	printf 'channel=%s\nserver=file://%s\n' "$channel" "$repository" > "$root/etc/emperor/emperor.conf"
-	sh "$emperor" --root "$root" update
 	sh "$emperor" --root "$root" -y install "$@"
-	echo "channel=$channel" > "$root/etc/emperor/emperor.conf"
+	echo "channel=$later_channel" > "$root/etc/emperor/emperor.conf"
 	rm -rf "$root/var/cache/emperor" "$root/etc/emperor/emperor.conf.new"
 }
 
@@ -73,4 +79,27 @@ title MothLinuxServer
 linux /moth/linux.efi
 options root=PARTUUID=$2 rootwait rw console=ttyS0,115200 console=tty0
 EOF
+	# GRUB reads the same entries
+	mkdir -p "$1/grub"
+	printf 'set timeout=3\nset default=moth\nblscfg\n' > "$1/grub/grub.cfg"
+}
+
+little_endian() {
+	value=$1
+	for _ in 1 2 3 4 5 6 7 8; do
+		printf "\\$(printf %03o $((value % 256)))"
+		value=$((value / 256))
+	done
+}
+
+# install_bios_loader DISK, for computers without UEFI. Needs a partition of 1 MiB at 1 MiB
+install_bios_loader() {
+	files=$root/usr/lib/grub/i386-pc
+	first=2048
+	[ "$(wc -c < "$files/core.img")" -le 1048576 ] || die "the boot loader is too big"
+	dd if="$files/core.img" of="$1" bs=512 seek=$first conv=notrunc status=none
+	# The rest of the image follows its first sector, bytes 440 to 511 belong to the partition table
+	little_endian $((first + 1)) | dd of="$1" bs=1 seek=$((first * 512 + 500)) conv=notrunc status=none
+	dd if="$files/boot.img" of="$1" bs=440 count=1 conv=notrunc status=none
+	little_endian $first | dd of="$1" bs=1 seek=92 conv=notrunc status=none
 }

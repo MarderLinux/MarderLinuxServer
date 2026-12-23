@@ -2,4 +2,5 @@ tar -xf "$SOURCES/tzdata$version.tar.gz" --no-same-owner
 mkdir -p "$1/usr/share/zoneinfo"
 zic -b fat -d "$1/usr/share/zoneinfo" africa antarctica asia australasia europe \
 	northamerica southamerica etcetera backward factory
+make VERSION_DEPS= tzdata.zi
 cp zone1970.tab zone.tab iso3166.tab tzdata.zi "$1/usr/share/zoneinfo/"
