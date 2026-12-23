@@ -1,5 +1,4 @@
 # Added to the default configuration of the processor type
-CONFIG_LOCALVERSION="-moth"
 # CONFIG_LOCALVERSION_AUTO is not set
 CONFIG_DEFAULT_HOSTNAME="moth"
 CONFIG_IKCONFIG=y
