@@ -8,5 +8,8 @@ make
 # All modules are part of the image, it only needs grub.cfg from the first partition
 ./grub-mkimage -d grub-core -O i386-pc -o core.img -p '(,gpt1)/grub' biosdisk part_gpt part_msdos fat \
 	normal linux blsuki test echo ls cat search configfile reboot halt help minicmd sleep
+# The same for ISO images
+./grub-mkimage -d grub-core -O i386-pc-eltorito -o cdcore.img -p /grub biosdisk iso9660 part_gpt part_msdos \
+	normal linux blsuki test echo ls cat search configfile reboot halt help minicmd sleep
 install -d "$1/usr/lib/grub/i386-pc"
-install -m 644 grub-core/boot.img core.img "$1/usr/lib/grub/i386-pc"
+install -m 644 grub-core/boot.img core.img cdcore.img "$1/usr/lib/grub/i386-pc"

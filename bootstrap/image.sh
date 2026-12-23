@@ -6,6 +6,8 @@
 # REPOSITORY holds the packages and their index. SIZE is the size of the image
 # in MiB, PASSWORD the password of root and of the user moth. With INSTALLER=1
 # the image also contains the repository for moth-install. Needs root.
+# An IMAGE with the ending .iso becomes an ISO image, also for sticks with Ventoy.
+# It needs the package initramfs, and mksquashfs and xorriso on this computer.
 set -eu
 umask 022
 
@@ -47,7 +49,42 @@ if [ "${INSTALLER:-0}" = 1 ]; then
 	mkdir -p "$root/etc/lvm"
 	printf 'activation {\n\tauto_activation_volume_list = []\n}\n' > "$root/etc/lvm/lvmlocal.conf"
 fi
+case $image in *.iso) inside moth-initramfs --live /boot/live.img ;; esac
 unmount_system
+
+make_iso() {
+	id=$(cat /proc/sys/kernel/random/uuid)
+	tree=$work/iso
+	mkdir -p "$tree/live"
+	mv "$root/boot/live.img" "$work/live.img"
+	install_loader "$tree" none
+	# Firmware can only read 32 MB of the part for UEFI
+	find "$tree/moth" -type f ! -name linux.efi -delete
+	mv "$work/live.img" "$tree/moth/live.img"
+	{
+		grep '^title ' "$tree/loader/entries/moth.conf"
+		printf 'linux /moth/linux.efi\ninitrd /moth/live.img\n'
+		echo "options moth.medium=$id console=ttyS0,115200 console=tty0"
+	} > "$work/entry"
+	mv "$work/entry" "$tree/loader/entries/moth.conf"
+	truncate -s 31M "$work/efi.img"
+	mkfs.fat -F 16 -n MOTH-EFI "$work/efi.img" >/dev/null
+	mkdir "$work/mnt"
+	mount -t vfat -o loop "$work/efi.img" "$work/mnt"
+	cp -R "$tree/EFI" "$tree/loader" "$tree/moth" "$work/mnt/"
+	umount "$work/mnt"
+	mv "$work/efi.img" "$tree/live/efi.img"
+	cp "$root/usr/lib/grub/i386-pc/cdcore.img" "$tree/grub/"
+	mksquashfs "$root" "$tree/live/system.sfs" -comp zstd -noappend -quiet -no-progress
+	: > "$tree/live/$id"
+	# Tells Ventoy that this system finds its image without help
+	echo "VENTOY COMPATIBLE" > "$tree/ventoy.dat"
+	rm -f "$image"
+	xorriso -as mkisofs -quiet -iso-level 3 -R -V MOTH_INSTALL -o "$image" \
+		-b grub/cdcore.img -no-emul-boot -boot-load-size 4 -boot-info-table \
+		-eltorito-alt-boot -e live/efi.img -no-emul-boot "$tree"
+}
+case $image in *.iso) make_iso; echo "$image is ready"; exit ;; esac
 
 root_id=$(cat /proc/sys/kernel/random/uuid)
 efi_id=$(cat /proc/sys/kernel/random/uuid)

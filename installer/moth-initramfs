@@ -1,7 +1,10 @@
 #!/usr/bin/bash
 # Builds the initramfs that unlocks an encrypted system disk.
 #
-#   moth-initramfs [OUTPUT]
+#   moth-initramfs [--live] [OUTPUT]
+#
+# With --live it starts the system on an ISO image instead. The image can be on a
+# CD, or a file on a USB stick.
 #
 # The image contains no kernel modules and fits every kernel that has the
 # drivers for the disk, dm-crypt and the file system built in.
@@ -11,7 +14,9 @@ export LC_ALL=C
 
 die() { echo "moth-initramfs: $*" >&2; exit 1; }
 
-[ $# -le 1 ] || die "usage: moth-initramfs [OUTPUT]"
+live=
+[ "${1:-}" != --live ] || { live=yes; shift; }
+[ $# -le 1 ] || die "usage: moth-initramfs [--live] [OUTPUT]"
 output=${1:-/boot/moth/initramfs.img}
 [ -d "$(dirname "$output")" ] || die "no directory for $output"
 
@@ -29,7 +34,7 @@ ln -s lib "$stage/usr/lib64"
 
 # glibc loads libgcc_s at run time when a thread of Argon2 ends
 files=(/usr/lib/libgcc_s.so.1)
-for program in bash cryptsetup findfs loadkeys mount sleep switch_root; do
+for program in bash cryptsetup findfs loadkeys mount sleep switch_root ${live:+insmod mkdir umount}; do
 	if [ -x "/usr/bin/$program" ]; then
 		files+=("/usr/bin/$program")
 		cp -L "/usr/bin/$program" "$stage/usr/bin/"
@@ -64,6 +69,18 @@ add_keymap() {
 		add_keymap "${name##*/}" || return 1
 	done
 }
+
+if [ -n "$live" ]; then
+	mkdir "$stage/usr/lib/live"
+	for file in /usr/lib/modules/*/kernel/fs/{exfat/exfat,ntfs3/ntfs3}.ko*; do
+		[ -f "$file" ] || continue
+		name=${file##*/}
+		case $file in
+		*.zst) zstd -dcq "$file" > "$stage/usr/lib/live/${name%.zst}" ;;
+		*) cp "$file" "$stage/usr/lib/live/" ;;
+		esac
+	done
+fi
 
 keymap=
 [ ! -f /etc/vconsole.conf ] || keymap=$(sed -n 's/^KEYMAP=//p' /etc/vconsole.conf | tail -n 1 | tr -d "\"'")
@@ -110,7 +127,7 @@ ask() {
 	done < "/dev/$1" > "/dev/$1" 2>&1
 }
 
-root= type= flags= mode=ro crypt= init=/sbin/init
+root= type= flags= mode=ro crypt= medium= init=/sbin/init
 set -f
 read -r line < /proc/cmdline
 for word in $line; do
@@ -119,10 +136,60 @@ for word in $line; do
 	rootfstype=*) type=${word#rootfstype=} ;;
 	rootflags=*) flags=${word#rootflags=} ;;
 	moth.crypt=*) crypt=${word#moth.crypt=} ;;
+	moth.medium=*) medium=${word#moth.medium=} ;;
 	init=*) init=${word#init=} ;;
 	ro|rw) mode=$word ;;
 	esac
 done
+
+is_medium() {
+	mount -t iso9660 -o "ro$2" "$1" /run/medium 2>/dev/null || return 1
+	[ ! -f "/run/medium/live/$medium" ] || return 0
+	umount /run/medium
+	return 1
+}
+
+# The medium is a CD, a whole disk or a file on a disk
+find_medium() {
+	local count path name seen=" " type file
+	for ((count = 0; count < 120; count++)); do
+		for path in /sys/class/block/*; do
+			name=${path##*/}
+			case $name in loop*|ram*|zram*|dm-*|md*) continue ;; esac
+			case $seen in *" $name "*) continue ;; esac
+			[ -b "/dev/$name" ] && [ "$(< "$path/size")" -gt 0 ] || continue
+			is_medium "/dev/$name" "" && return
+			# Without noload ext4 would write to disks that were not switched off cleanly
+			for type in exfat vfat ntfs3 ext4,noload; do
+				mount -t "${type%,*}" -o "ro${type#"${type%,*}"}" "/dev/$name" /run/stick 2>/dev/null || continue
+				for file in /run/stick/{,*/,*/*/,*/*/*/}*.iso; do
+					is_medium "$file" ,loop && return
+				done
+				umount /run/stick
+				break
+			done
+			seen="$seen$name "
+		done
+		sleep 0.5
+	done
+	return 1
+}
+
+if [ -n "$medium" ]; then
+	set +f
+	shopt -s nullglob nocaseglob
+	mkdir -p /run/medium /run/stick /run/system /run/changes
+	for file in /usr/lib/live/*.ko; do insmod "$file"; done
+	echo "Looking for the installation medium"
+	find_medium || stop "The installation medium was not found."
+	mount -t squashfs -o ro,loop /run/medium/live/system.sfs /run/system || stop "The medium is damaged."
+	# Changes stay in memory
+	mount -t tmpfs -o mode=0755 changes /run/changes
+	mkdir /run/changes/upper /run/changes/work
+	mount -t overlay -o lowerdir=/run/system,upperdir=/run/changes/upper,workdir=/run/changes/work \
+		overlay /sysroot || stop "The system cannot be mounted."
+	exec switch_root /sysroot "$init" "$@"
+fi
 [ -n "$root" ] || stop "The option root= is missing."
 
 if [ -n "$crypt" ]; then
