@@ -1,0 +1,2 @@
+install -D -m 644 -t "$1/usr/lib/udev/rules.d" 60-steam-input.rules 60-steam-vr.rules
+install -D -m 644 LICENSE "$1/usr/share/licenses/steam-devices/LICENSE"
