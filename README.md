@@ -10,4 +10,10 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `####################` | 82 of 82 |
 
-Last check: 2026-12-23 03:58 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 04:04 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+
+## First boot
+
+A real screenshot of the system in a virtual machine: started in 5 seconds, 88 MB of memory in use.
+
+![MothLinuxServer after its first boot](first-boot.png)
