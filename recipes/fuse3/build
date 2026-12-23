@@ -1,0 +1,8 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dexamples=false -Dtests=false -Duseroot=false -Denable-io-uring=false -Dudevrulesdir=/usr/lib/udev/rules.d
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install
+rm -rf "$1/etc/init.d"
+# Normal users mount with it, like with mount itself
+chmod 4755 "$1/usr/bin/fusermount3"

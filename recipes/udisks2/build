@@ -1,0 +1,5 @@
+./configure $options --disable-man --disable-introspection --disable-gtk-doc --disable-smart --with-udevdir=/usr/lib/udev \
+make
+make DESTDIR="$1" install
+	--with-systemdsystemunitdir=/usr/lib/systemd/system --with-tmpfilesdir=/usr/lib/tmpfiles.d
+rm -rf "$1/var" "$1/run"

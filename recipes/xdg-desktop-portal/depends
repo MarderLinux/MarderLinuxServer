@@ -1,0 +1,12 @@
+bubblewrap
+dbus
+fuse3
+gdk-pixbuf
+glib
+glibc
+gst-plugins-base
+gstreamer
+json-glib
+libgudev
+pipewire
+systemd-libs

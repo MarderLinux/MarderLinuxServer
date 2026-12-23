@@ -6,6 +6,6 @@ cp -R "$top/plasma/sddm/theme" "$1/usr/share/sddm/themes/moth"
 cp "$top"/plasma/xdg/* "$1/etc/xdg/"
 install -D -m 644 "$top/plasma/icons/moth-start.svg" "$1/usr/share/icons/hicolor/scalable/apps/moth-start.svg"
 install -D -m 644 "$top/plasma/sddm/moth.conf" "$1/usr/lib/sddm/sddm.conf.d/moth.conf"
-printf 'enable iwd.service\nenable bluetooth.service\nenable sddm.service\n' > "$1/usr/lib/systemd/system-preset/80-moth-plasma.preset"
+printf 'enable NetworkManager.service\nenable iwd.service\nenable bluetooth.service\nenable sddm.service\n' > "$1/usr/lib/systemd/system-preset/80-moth-plasma.preset"
 # The rights of a checkout depend on the umask
 chmod -R u=rwX,go=rX "$1"

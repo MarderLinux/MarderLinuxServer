@@ -1,0 +1,17 @@
+gcc-libs
+glibc
+kauth
+kcmutils
+kconfig
+kcoreaddons
+kdbusaddons
+kdeclarative
+ki18n
+kio
+kirigami
+knotifications
+kservice
+qt6-base
+qt6-declarative
+smartmontools
+solid

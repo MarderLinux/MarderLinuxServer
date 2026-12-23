@@ -1,0 +1,8 @@
+alsa-lib
+glib
+glibc
+gstreamer
+libdrm
+opus
+pango
+zlib

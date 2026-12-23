@@ -1,0 +1,5 @@
+cmake
+extra-cmake-modules
+ninja
+pkgconf
+qt6-base

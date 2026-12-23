@@ -1,0 +1,6 @@
+cmake
+extra-cmake-modules
+modemmanager
+ninja
+pkgconf
+qt6-tools

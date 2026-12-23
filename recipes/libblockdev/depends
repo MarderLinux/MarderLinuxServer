@@ -1,0 +1,11 @@
+cryptsetup
+e2fsprogs
+glib
+glibc
+keyutils
+kmod
+libbytesize
+libnvme
+mdadm
+systemd-libs
+util-linux
