@@ -1,9 +1,10 @@
-image=/usr/share/backgrounds/moth.png
+image=/usr/share/backgrounds/moth-lock.png
 scaling=fill
 font=DejaVu Sans
 indicator-radius=90
+indicator-idle-visible
 inside-color=16131fcc
-ring-color=2a2640
+ring-color=5c4a8c
 key-hl-color=efb04a
 line-color=00000000
 separator-color=00000000
