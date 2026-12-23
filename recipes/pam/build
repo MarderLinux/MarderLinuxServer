@@ -1,0 +1,22 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --sysconfdir=/etc --buildtype=release \
+	-Ddocs=disabled -Dnis=disabled -Dselinux=disabled -Daudit=disabled -Deconf=disabled -Dlogind=disabled \
+	-Delogind=disabled -Dexamples=false -Dxtests=false -Dpam_userdb=disabled
+ninja -C build
+DESTDIR="$1" ninja -C build install
+chmod 4755 "$1/usr/bin/unix_chkpwd"
+mkdir -p "$1/etc/pam.d"
+cat > "$1/etc/pam.d/system-auth" <<'EOF'
+auth     required pam_unix.so
+account  required pam_unix.so
+password required pam_unix.so yescrypt shadow
+session  required pam_limits.so
+session  required pam_unix.so
+-session optional pam_systemd.so
+EOF
+for service in login su passwd chpasswd newusers systemd-user other; do
+	for kind in auth account password session; do
+		echo "$kind include system-auth"
+	done > "$1/etc/pam.d/$service"
+done
+sed -i '1i auth sufficient pam_rootok.so' "$1/etc/pam.d/su"
+for kind in auth account password session; do echo "$kind required pam_deny.so"; done > "$1/etc/pam.d/other"

@@ -1,0 +1,5 @@
+glibc
+zlib
+xz
+zstd
+openssl

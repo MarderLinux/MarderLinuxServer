@@ -1,0 +1,10 @@
+sh Configure -des -Dprefix=/usr -Dvendorprefix=/usr -Duseshrplib -Dusethreads \
+	-Dprivlib=/usr/lib/perl5/core_perl -Darchlib=/usr/lib/perl5/core_perl \
+	-Dsitelib=/usr/lib/perl5/site_perl -Dsitearch=/usr/lib/perl5/site_perl \
+	-Dvendorlib=/usr/lib/perl5/vendor_perl -Dvendorarch=/usr/lib/perl5/vendor_perl \
+	-Dman1dir=/usr/share/man/man1 -Dman3dir=/usr/share/man/man3 -Dscriptdir=/usr/bin
+make
+make DESTDIR="$1" install
+find "$1" -name .packlist -delete
+find "$1/usr/lib/perl5" -type f -name perllocal.pod -delete
+chmod -R u+w "$1"

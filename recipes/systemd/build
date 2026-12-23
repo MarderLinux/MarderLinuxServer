@@ -1,0 +1,19 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release -Dmode=release -Dversion-tag=263 -Dshared-lib-tag=263 -Dsplit-bin=false \
+	-Dman=disabled -Dhtml=disabled -Dtests=false -Dinstall-tests=false -Dtranslations=false \
+	-Dfirstboot=true -Dsysusers=true -Dtmpfiles=true -Dhomed=disabled -Duserdb=false \
+	-Dresolve=true -Dnetworkd=true -Dtimesyncd=true -Dldconfig=false -Dkernel-install=false \
+	-Dbootloader=disabled -Dukify=disabled -Drpmmacrosdir=no -Dpamconfdir=no -Dnobody-group=nobody \
+	-Ddefault-dnssec=no -Dcreate-log-dirs=false -Ddefault-user-shell=/usr/bin/bash
+ninja -C build
+DESTDIR="$1" ninja -C build install
+rm -rf "$1/var"
+mkdir -p "$1/usr/lib/systemd/network"
+cat > "$1/usr/lib/systemd/network/80-moth-ethernet.network" <<'EOF'
+[Match]
+Kind=!*
+Type=ether
+
+[Network]
+DHCP=yes
+EOF

@@ -1,0 +1,4 @@
+./config --prefix=/usr --openssldir=/etc/ssl --libdir=lib shared no-tests
+make
+make DESTDIR="$1" install_sw install_ssldirs
+rm -f "$1/usr/lib/libssl.a" "$1/usr/lib/libcrypto.a" "$1"/etc/ssl/*.dist

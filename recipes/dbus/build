@@ -1,0 +1,8 @@
+meson setup build --prefix=/usr --libdir=lib --libexecdir=lib/dbus-1.0 --sysconfdir=/etc \
+	--localstatedir=/var --buildtype=release -Ddoxygen_docs=disabled -Dxml_docs=disabled \
+	-Dducktype_docs=disabled -Dmodular_tests=disabled -Dinstalled_tests=false -Dx11_autolaunch=disabled \
+	-Dselinux=disabled -Dapparmor=disabled -Dlibaudit=disabled -Dsystemd=enabled -Duser_session=true \
+	-Dsystem_socket=/run/dbus/system_bus_socket -Dsystem_pid_file=/run/dbus/pid -Druntime_dir=/run
+ninja -C build
+DESTDIR="$1" ninja -C build install
+rm -rf "$1/var"

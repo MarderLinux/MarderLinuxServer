@@ -1,0 +1,3 @@
+./configure $options --with-gcc-arch=x86-64
+make
+make DESTDIR="$1" install

@@ -1,0 +1,4 @@
+./configure $options CFLAGS="$CFLAGS -std=gnu17 -D_GNU_SOURCE"
+make
+make DESTDIR="$1" install
+ln -s flex "$1/usr/bin/lex"

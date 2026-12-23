@@ -1,0 +1,4 @@
+./configure $options --enable-utf8
+make
+make DESTDIR="$1" install
+install -D -m 644 doc/sample.nanorc "$1/etc/nanorc"

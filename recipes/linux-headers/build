@@ -1,0 +1,4 @@
+make headers
+find usr/include -type f ! -name '*.h' -delete
+mkdir -p "$1/usr"
+cp -R usr/include "$1/usr/"

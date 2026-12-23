@@ -1,0 +1,5 @@
+usr/lib/libgcc_s.so*
+usr/lib/libstdc++.so*
+usr/lib/libatomic.so*
+usr/lib/libgomp.so*
+usr/lib/libquadmath.so*

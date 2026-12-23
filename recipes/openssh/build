@@ -1,0 +1,29 @@
+./configure $options --sysconfdir=/etc/ssh --with-pam --with-privsep-path=/usr/share/empty.sshd \
+	--with-privsep-user=sshd --with-pid-dir=/run --with-default-path=/usr/bin --disable-strip
+make
+make DESTDIR="$1" install-nokeys
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/etc/pam.d" "$1/etc/ssh/sshd_config.d"
+echo 'u sshd - "SSH login" /usr/share/empty.sshd' > "$1/usr/lib/sysusers.d/openssh.conf"
+cat > "$1/etc/ssh/sshd_config" <<'EOF'
+Include /etc/ssh/sshd_config.d/*.conf
+PermitRootLogin no
+KbdInteractiveAuthentication no
+UsePAM yes
+Subsystem sftp internal-sftp
+EOF
+for kind in auth account password session; do echo "$kind include system-auth"; done > "$1/etc/pam.d/sshd"
+cat > "$1/usr/lib/systemd/system/sshd.service" <<'EOF'
+[Unit]
+Description=Remote login
+After=network.target
+
+[Service]
+ExecStartPre=/usr/bin/ssh-keygen -A
+ExecStart=/usr/bin/sshd -D
+ExecReload=/usr/bin/kill -HUP $MAINPID
+KillMode=process
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+EOF

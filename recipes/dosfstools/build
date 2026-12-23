@@ -1,0 +1,3 @@
+./configure $options --enable-compat-symlinks --without-iconv
+make
+make DESTDIR="$1" install

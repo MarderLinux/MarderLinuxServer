@@ -1,0 +1,3 @@
+./configure $options --without-docbook --without-tests --without-examples
+make
+make DESTDIR="$1" install

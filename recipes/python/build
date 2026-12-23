@@ -1,0 +1,7 @@
+./configure $options --enable-shared --without-static-libpython --with-system-expat \
+	--with-ensurepip=no
+make
+make DESTDIR="$1" install
+ln -sf python3 "$1/usr/bin/python"
+rm -rf "$1"/usr/lib/python3.*/test
+find "$1" -name __pycache__ -type d -prune -exec rm -rf {} +

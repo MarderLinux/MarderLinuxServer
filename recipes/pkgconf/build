@@ -1,0 +1,4 @@
+./configure $options --with-system-libdir=/usr/lib --with-system-includedir=/usr/include
+make
+make DESTDIR="$1" install
+ln -s pkgconf "$1/usr/bin/pkg-config"

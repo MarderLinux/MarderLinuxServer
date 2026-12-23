@@ -1,0 +1,55 @@
+umask 022
+cd "$1"
+mkdir -p boot dev etc home mnt opt proc run srv sys usr/bin usr/lib usr/lib32 usr/include \
+	usr/share/man usr/src var/cache var/lib var/log var/spool var/tmp
+mkdir -m 700 root
+mkdir -m 1777 tmp
+chmod 1777 var/tmp
+ln -s usr/bin bin
+ln -s usr/bin sbin
+ln -s usr/lib lib
+ln -s usr/lib lib64
+ln -s bin usr/sbin
+ln -s lib usr/lib64
+ln -s /run var/run
+ln -s /run/lock var/lock
+ln -s /proc/self/mounts etc/mtab
+
+cat > usr/lib/os-release <<'EOF'
+NAME="MothLinuxServer"
+ID=mothlinuxserver
+PRETTY_NAME="MothLinuxServer (rolling)"
+HOME_URL="https://github.com/MothLinuxServer"
+BUG_REPORT_URL="https://github.com/MothLinuxServer/MothLinuxServer/issues"
+EOF
+ln -s ../usr/lib/os-release etc/os-release
+cat > etc/passwd <<'EOF'
+root:x:0:0:root:/root:/usr/bin/bash
+nobody:x:65534:65534:Nobody:/:/usr/bin/false
+EOF
+cat > etc/group <<'EOF'
+root:x:0:
+tty:x:5:
+nobody:x:65534:
+EOF
+install -m 600 /dev/null etc/shadow
+echo 'root:!:::::::' > etc/shadow
+cat > etc/hosts <<'EOF'
+127.0.0.1 localhost
+::1 localhost
+EOF
+echo moth > etc/hostname
+echo '/usr/bin/bash' > etc/shells
+echo '/usr/bin/sh' >> etc/shells
+cat > etc/profile <<'EOF'
+export PATH=/usr/bin
+export LANG=${LANG:-C.UTF-8}
+umask 022
+if [ -n "$BASH_VERSION" ]; then
+	PS1='\u@\h:\w\$ '
+fi
+for file in /etc/profile.d/*.sh; do
+	[ ! -r "$file" ] || . "$file"
+done
+unset file
+EOF

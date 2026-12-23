@@ -1,0 +1,3 @@
+./configure $options --disable-bzlib --disable-xzlib --disable-zstdlib --disable-lzlib --disable-libseccomp
+make
+make DESTDIR="$1" install

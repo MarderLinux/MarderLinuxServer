@@ -1,0 +1,2 @@
+python3 configure.py --bootstrap
+install -D -m 755 ninja "$1/usr/bin/ninja"

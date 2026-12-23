@@ -1,0 +1,6 @@
+top=$recipe/../..
+install -D -m 755 "$top/emperor/emperor" "$1/usr/bin/emperor"
+install -D -m 755 "$top/emperor/moth-build" "$1/usr/bin/moth-build"
+install -D -m 755 "$top/emperor/moth-index" "$1/usr/bin/moth-index"
+mkdir -p "$1/etc/emperor/keys"
+echo 'channel=rolling' > "$1/etc/emperor/emperor.conf"

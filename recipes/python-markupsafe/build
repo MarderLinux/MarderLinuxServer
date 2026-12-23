@@ -1,0 +1,4 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R src/markupsafe "$1$site/"
+rm -f "$1$site"/markupsafe/*.c "$1$site"/markupsafe/*.pyi

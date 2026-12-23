@@ -1,0 +1,4 @@
+./configure $options --disable-debuginfod --disable-libdebuginfod --program-prefix=eu-
+make
+make DESTDIR="$1" install
+rm -f "$1"/usr/lib/lib*.a

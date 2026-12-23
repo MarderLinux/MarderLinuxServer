@@ -1,0 +1,4 @@
+sed -i 's/extras//' Makefile.in
+./configure $options --without-readline --without-mpfr
+make
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+./configure $options --enable-hashes=strong,glibc --enable-obsolete-api=no
+make
+make DESTDIR="$1" install

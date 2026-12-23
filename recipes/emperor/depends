@@ -1,0 +1,11 @@
+bash
+coreutils
+curl
+findutils
+gawk
+grep
+openssl
+sed
+tar
+util-linux
+zstd

@@ -1,0 +1,16 @@
+for lib in gmp mpfr mpc; do
+	mkdir $lib
+	tar -xf "$SOURCES"/$lib-[0-9]*.tar.* -C $lib --strip-components=1 --no-same-owner
+done
+sed -i '/m64=/s/lib64/lib/' gcc/config/i386/t-linux64
+mkdir build
+cd build
+../configure --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib \
+	--build=x86_64-moth-linux-gnu --enable-languages=c,c++ --enable-default-pie \
+	--enable-default-ssp --enable-host-pie --disable-multilib --disable-bootstrap \
+	--disable-fixincludes --with-system-zlib --without-isl
+make
+make DESTDIR="$1" install
+ln -s gcc "$1/usr/bin/cc"
+mkdir -p "$1/usr/share/gdb/auto-load/usr/lib"
+mv "$1"/usr/lib/*gdb.py "$1/usr/share/gdb/auto-load/usr/lib/"

@@ -1,0 +1,40 @@
+./configure $options --with-mini-gmp --without-cli --disable-man-doc --disable-python
+make
+make DESTDIR="$1" install
+rm -rf "$1/etc"
+mkdir -p "$1/etc" "$1/usr/lib/systemd/system"
+cat > "$1/etc/nftables.conf" <<'EOF'
+flush ruleset
+
+table inet filter {
+	chain input {
+		type filter hook input priority filter; policy drop;
+		ct state established,related accept
+		ct state invalid drop
+		iif lo accept
+		meta l4proto { icmp, ipv6-icmp } accept
+		udp dport 546 ip6 saddr fe80::/10 accept
+	}
+	chain forward {
+		type filter hook forward priority filter; policy drop;
+	}
+}
+EOF
+cat > "$1/usr/lib/systemd/system/nftables.service" <<'EOF'
+[Unit]
+Description=Firewall
+DefaultDependencies=no
+Before=network-pre.target
+Wants=network-pre.target
+After=systemd-modules-load.service local-fs.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/nft -f /etc/nftables.conf
+ExecReload=/usr/bin/nft -f /etc/nftables.conf
+ExecStop=/usr/bin/nft flush ruleset
+
+[Install]
+WantedBy=sysinit.target
+EOF

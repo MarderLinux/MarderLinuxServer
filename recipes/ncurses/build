@@ -1,0 +1,11 @@
+./configure --prefix=/usr --libdir=/usr/lib --mandir=/usr/share/man --with-shared \
+	--without-debug --without-normal --with-cxx-shared --without-cxx-binding --without-ada \
+	--enable-pc-files --with-pkg-config-libdir=/usr/lib/pkgconfig
+make
+make DESTDIR="$1" install
+for lib in ncurses form panel menu; do
+	ln -s lib${lib}w.so "$1/usr/lib/lib$lib.so"
+	ln -s ${lib}w.pc "$1/usr/lib/pkgconfig/$lib.pc"
+done
+ln -s libncursesw.so "$1/usr/lib/libcurses.so"
+sed -e 's/^#if.*XOPEN.*$/#if 1/' -i "$1/usr/include/curses.h"

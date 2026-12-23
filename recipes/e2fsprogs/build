@@ -1,0 +1,8 @@
+mkdir build
+cd build
+../configure --prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --sysconfdir=/etc \
+	--enable-elf-shlibs --disable-libblkid --disable-libuuid --disable-uuidd --disable-fsck --disable-nls
+make
+make DESTDIR="$1" install
+rm -f "$1"/usr/lib/lib*.a
+find "$1" -name '*.info*' -delete

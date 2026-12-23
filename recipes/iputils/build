@@ -1,0 +1,6 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --buildtype=release -DBUILD_MANS=false \
+	-DUSE_IDN=false -DUSE_GETTEXT=false -DNO_SETCAP_OR_SUID=true -DSKIP_TESTS=true
+ninja -C build
+DESTDIR="$1" ninja -C build install
+mkdir -p "$1/usr/lib/sysctl.d"
+echo 'net.ipv4.ping_group_range = 0 2147483647' > "$1/usr/lib/sysctl.d/50-ping.conf"

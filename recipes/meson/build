@@ -1,0 +1,4 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+cp -R mesonbuild "$1$site/"
+install -m 755 meson.py "$1/usr/bin/meson"

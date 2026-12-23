@@ -1,0 +1,9 @@
+glibc
+bzip2
+expat
+libffi
+openssl
+zlib
+xz
+zstd
+ncurses

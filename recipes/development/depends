@@ -1,0 +1,17 @@
+bc
+binutils
+bison
+flex
+gcc
+gettext
+gperf
+linux-headers
+m4
+make
+meson
+ninja
+patch
+perl
+pkgconf
+python
+texinfo

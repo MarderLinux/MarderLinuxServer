@@ -1,0 +1,5 @@
+meson
+ninja
+gperf
+pkgconf
+python-jinja

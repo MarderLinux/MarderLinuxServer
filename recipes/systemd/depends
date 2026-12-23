@@ -1,0 +1,12 @@
+glibc
+gcc-libs
+kmod
+libcap
+libseccomp
+libxcrypt
+openssl
+pam
+systemd-libs
+util-linux
+xz
+zstd

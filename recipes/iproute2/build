@@ -1,0 +1,5 @@
+sed -i 's/ARPD:=y/ARPD:=n/; /^SUBDIRS/s/ man//' Makefile
+rm -f man/man8/arpd.8
+./configure --prefix=/usr --libdir=/usr/lib
+make SBINDIR=/usr/bin
+make SBINDIR=/usr/bin DESTDIR="$1" install

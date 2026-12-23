@@ -1,0 +1,3 @@
+./configure $options --disable-perl-regexp
+make
+make DESTDIR="$1" install

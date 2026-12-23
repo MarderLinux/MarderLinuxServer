@@ -1,0 +1,14 @@
+make -f Makefile-libbz2_so CFLAGS="$CFLAGS -fPIC -D_FILE_OFFSET_BITS=64"
+make clean
+make CFLAGS="$CFLAGS -D_FILE_OFFSET_BITS=64"
+make PREFIX="$1/usr" install
+rm -f "$1/usr/lib/libbz2.a"
+mkdir -p "$1/usr/lib" "$1/usr/share"
+mv "$1/usr/man" "$1/usr/share/man"
+cp -a libbz2.so.1.0* "$1/usr/lib/"
+ln -s libbz2.so.1.0 "$1/usr/lib/libbz2.so"
+install -m 755 bzip2-shared "$1/usr/bin/bzip2"
+for link in bunzip2 bzcat; do ln -sf bzip2 "$1/usr/bin/$link"; done
+for link in bzcmp:bzdiff bzless:bzmore bzegrep:bzgrep bzfgrep:bzgrep; do
+	ln -sf "${link#*:}" "$1/usr/bin/${link%:*}"
+done

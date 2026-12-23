@@ -1,0 +1,10 @@
+mkdir -p "$1/etc/ssl/certs"
+install -m 644 "$SOURCES"/cacert-*.pem "$1/etc/ssl/cert.pem"
+awk '/BEGIN CERTIFICATE/ { n++ } n { print > sprintf("cert%04d.pem", n) }' "$1/etc/ssl/cert.pem"
+for file in cert*.pem; do
+	hash=$(openssl x509 -noout -subject_hash -in "$file")
+	number=0
+	while [ -e "$1/etc/ssl/certs/$hash.$number" ]; do number=$((number + 1)); done
+	openssl x509 -in "$file" -out "$1/etc/ssl/certs/$hash.$number"
+done
+ln -s ../cert.pem "$1/etc/ssl/certs/ca-certificates.crt"

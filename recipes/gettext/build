@@ -1,0 +1,3 @@
+./configure $options --without-emacs --disable-java --disable-csharp
+make
+make DESTDIR="$1" install
