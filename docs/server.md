@@ -404,6 +404,58 @@ sudo systemctl enable --now valkey
 valkey-cli ping
 ```
 
+## Containers
+
+Podman runs containers without a permanent service, and also for normal users:
+
+```sh
+sudo emperor install podman
+podman run --rm docker.io/library/alpine echo hello
+```
+
+A web server in the background that can be reached on port 8080:
+
+```sh
+podman run -d --name web -p 8080:80 -v ~/website:/usr/share/nginx/html:ro docker.io/library/nginx
+podman logs web
+podman stop web
+```
+
+Normal users can only use ports from 1024 on. Containers of a user stop when the user logs out. To keep them running:
+
+```sh
+sudo loginctl enable-linger NAME
+```
+
+### Start with the system
+
+systemd starts containers that are described in a file. For example, `/etc/containers/systemd/web.container`:
+
+```
+[Container]
+Image=docker.io/library/nginx:stable
+PublishPort=8080:80
+Volume=/srv/website:/usr/share/nginx/html:ro
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```sh
+sudo systemctl daemon-reload
+sudo systemctl start web
+sudo journalctl -u web
+```
+
+Files of a normal user belong in `~/.config/containers/systemd`, with `systemctl --user` and `WantedBy=default.target`.
+
+### Containers and the firewall
+
+- **Containers of root:** a port that is published with `-p` can be reached from outside at once. `-p 127.0.0.1:8080:80` offers it only on the server itself.
+- **Containers of a normal user:** the port stays closed until you open it, see [Firewall](#firewall).
+- Use `systemctl reload nftables` after changes, not `restart`. A reload also brings back the rules of running containers.
+
+New versions of an image do not come with `emperor upgrade`. Fetch them with `podman pull` and start the container again.
 ## Shared directories with NFS
 
 NFS shares a directory with other Linux computers in the same network. There is no password: everybody who can use an allowed address gets in. Do not open it to the internet.
