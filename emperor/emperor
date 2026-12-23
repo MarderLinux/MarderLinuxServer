@@ -548,11 +548,13 @@ install_kernel() {
 	[ -f "$boot/linux.efi" ] && [ -f "$1" ] && ! cmp -s "$1" "$boot/linux.efi" || return 0
 	cp "$1" "$boot/linux.new"
 	cp "$boot/linux.efi" "$boot/previous.new"
+	[ ! -f "$boot/initramfs.img" ] || cp "$boot/initramfs.img" "$boot/previous.img.new"
 	sync
+	[ ! -f "$boot/previous.img.new" ] || mv -f "$boot/previous.img.new" "$boot/previous.img"
 	mv -f "$boot/previous.new" "$boot/previous.efi"
 	mv -f "$boot/linux.new" "$boot/linux.efi"
 	[ ! -f "$entries/moth.conf" ] ||
-		sed 's/^title .*/& (previous kernel)/; s|/moth/linux.efi|/moth/previous.efi|' "$entries/moth.conf" \
+		sed 's/^title .*/& (previous kernel)/; s|/moth/linux.efi|/moth/previous.efi|; s|/moth/initramfs.img|/moth/previous.img|' "$entries/moth.conf" \
 			> "$entries/moth-previous.conf"
 	sync
 }
@@ -564,12 +566,18 @@ triggers() {
 	trigger '^/usr/lib/sysusers\.d/' systemd-sysusers
 	trigger '^/usr/lib/udev/hwdb\.d/' systemd-hwdb update
 	trigger '^/usr/lib/tmpfiles\.d/' systemd-tmpfiles --create
-	kernels=$(sed -n 's|^/usr/lib/modules/\([^/]*\)/kernel$|\1|p' "$db/changed" | sort -u)
+	kernels=$(sed -n 's|^/usr/lib/modules/\([^/]*\)/kernel$|\1|p; s|^/usr/lib/modules/\([^/]*\)/.*\.ko[^/]*$|\1|p' \
+		"$db/changed" | sort -u)
 	for kernel in $kernels; do
 		[ -d "$root/usr/lib/modules/$kernel/kernel" ] || continue
 		trigger . depmod "$kernel"
-		install_kernel "$root/usr/lib/modules/$kernel/vmlinuz"
+		! grep -Fqx "/usr/lib/modules/$kernel/vmlinuz" "$db/changed" ||
+			install_kernel "$root/usr/lib/modules/$kernel/vmlinuz"
 	done
+	# Only encrypted systems have an initramfs. It contains these programs and their libraries
+	[ ! -f "$root/boot/moth/initramfs.img" ] ||
+		trigger '^/usr/\(bin/\(bash\|cryptsetup\|findfs\|loadkeys\|mount\|sleep\|switch_root\|moth-initramfs\)$\|lib/[^/]*\.so\)' \
+			moth-initramfs
 	if [ -z "$root" ] && [ -d /run/systemd/system ]; then
 		trigger '^/usr/lib/systemd/system/' systemctl daemon-reload
 	fi

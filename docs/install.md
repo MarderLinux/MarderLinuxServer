@@ -110,6 +110,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 - Every start stops at the question `Enter passphrase for ...` and waits. A server in another room needs a screen and keyboard, or a remote console such as iLO or iDRAC.
 - **Nobody can read the disk without the passphrase.** Write it down and keep it in a safe place.
 - The question uses the keyboard layout that you chose during the installation.
+- Updates renew the program that asks for the passphrase. The entry for the previous kernel keeps the old one, in case the new one does not work.
 - You can change the passphrase later. Replace `/dev/sda2` with the partition that `lsblk -f` shows as `crypto_LUKS`:
 
   ```sh

@@ -188,7 +188,8 @@ no "check reports the changed setting" e check app
 ok "check names the file" says "changed /etc/app/a.conf"
 
 mkdir -p "$root/boot/moth" "$root/boot/loader/entries"; echo old > "$root/boot/moth/linux.efi"
-printf 'title Moth\nlinux /moth/linux.efi\n' > "$root/boot/loader/entries/moth.conf"
+printf 'title Moth\nlinux /moth/linux.efi\ninitrd /moth/initramfs.img\n' > "$root/boot/loader/entries/moth.conf"
+echo first > "$root/boot/moth/initramfs.img"
 recipe kernel 1.0 "" <<'EOF'
 mkdir -p "$1/usr/lib/modules/1.0/kernel"
 echo new > "$1/usr/lib/modules/1.0/vmlinuz"
@@ -198,6 +199,8 @@ ok "install a kernel" e install kernel
 ok "the new kernel is started" [ "$(cat "$root/boot/moth/linux.efi")" = new ]
 ok "the old kernel is kept" [ "$(cat "$root/boot/moth/previous.efi")" = old ]
 ok "the old kernel is in the menu" grep -q '^linux /moth/previous.efi' "$root/boot/loader/entries/moth-previous.conf"
+ok "the old initramfs is kept" [ "$(cat "$root/boot/moth/previous.img")" = first ]
+ok "the old kernel uses it" grep -q '^initrd /moth/previous.img' "$root/boot/loader/entries/moth-previous.conf"
 
 if sh "$top/emperor/emperor" -y --root "" remove app > "$dir/out" 2>&1; then r=1; else r=0; fi
 result $r "an empty name for --root is refused"
@@ -237,6 +240,20 @@ echo /usr/lib/libx.so.1 > "$root/var/lib/emperor/changed"
 e install base
 ok "work left by an interruption is done" [ -s "$root/ran" ]
 ok "and only once" [ ! -e "$root/var/lib/emperor/changed" ]
+printf "#!/bin/sh\necho second > /boot/moth/initramfs.img\n" > "$root/usr/bin/moth-initramfs"
+chmod 755 "$root/usr/bin/moth-initramfs"
+echo /usr/bin/other > "$root/var/lib/emperor/changed"
+e install base
+ok "other programs do not renew the initramfs" [ "$(cat "$root/boot/moth/initramfs.img")" = first ]
+echo /usr/bin/cryptsetup > "$root/var/lib/emperor/changed"
+e install base
+ok "a new cryptsetup renews the initramfs" [ "$(cat "$root/boot/moth/initramfs.img")" = second ]
+ok "the one of the previous kernel stays" [ "$(cat "$root/boot/moth/previous.img")" = first ]
+rm -f "$root/boot/moth/initramfs.img"
+echo /usr/lib/libx.so.1 > "$root/var/lib/emperor/changed"
+e install base
+ok "a system without encryption gets no initramfs" [ ! -e "$root/boot/moth/initramfs.img" ]
+rm -f "$root/usr/bin/moth-initramfs"
 ln -s "$dir/outside" "$root/usr/share/app"; mkdir "$dir/outside"
 recipe outside 1.0 "" <<'EOF'
 mkdir -p "$1/usr/share/app"
