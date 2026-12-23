@@ -119,6 +119,16 @@ postgresql
 libxml2
 php
 fastfetch
+autoconf
+automake
+libtool
+libtirpc
+rpcsvc-proto
+nfs-utils
+lsof
+ipmitool
+socat
+lm-sensors
 installer
 base
 server

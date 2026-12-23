@@ -1,0 +1,6 @@
+glibc
+libevent
+libtirpc
+libxml2
+sqlite
+util-linux

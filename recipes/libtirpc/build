@@ -1,0 +1,3 @@
+./configure $options --disable-gssapi
+make
+make DESTDIR="$1" install

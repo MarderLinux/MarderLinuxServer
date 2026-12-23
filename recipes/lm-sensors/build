@@ -1,0 +1,5 @@
+set -- "$1" PREFIX=/usr SBINDIR=/usr/bin LIBDIR=/usr/lib MANDIR=/usr/share/man ETCDIR=/etc BUILD_STATIC_LIB=0
+stage=$1
+shift
+make "$@"
+make "$@" DESTDIR="$stage" install

@@ -1,0 +1,22 @@
+./configure $options --with-statedir=/var/lib/nfs --with-systemd=/usr/lib/systemd/system --with-statduser=nobody \
+	--with-pluginpath=/usr/lib/libnfsidmap --disable-sbin-override --disable-gss --disable-svcgss --disable-blkmapd \
+	--disable-nfsdctl --disable-ldap --enable-libmount-mount --enable-nfsv4server
+make
+make DESTDIR="$1" install
+# NFS 3 needs rpcbind, only NFS 4 is supported
+( cd "$1/usr/lib/systemd/system" && rm -f nfs-server.service nfs-mountd.service nfs-utils.service nfs-blkmap.service \
+	rpc-statd.service rpc-statd-notify.service )
+rm -rf "$1/var"
+mkdir -p "$1/usr/lib/tmpfiles.d" "$1/etc/exports.d"
+cat > "$1/usr/lib/tmpfiles.d/nfs-utils.conf" <<'EOF'
+d /var/lib/nfs 0755 root root
+d /var/lib/nfs/rpc_pipefs 0555 root root
+d /var/lib/nfs/v4recovery 0755 root root
+f /var/lib/nfs/etab 0644 root root
+f /var/lib/nfs/rmtab 0644 root root
+EOF
+cat > "$1/etc/exports" <<'EOF'
+# Shared directories, see exports(5). Example:
+#/srv/files 192.168.1.0/24(rw)
+EOF
+install -D -m 644 support/nfsidmap/idmapd.conf "$1/etc/idmapd.conf"

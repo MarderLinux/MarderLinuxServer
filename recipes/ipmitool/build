@@ -1,0 +1,11 @@
+autoreconf -fi
+export CFLAGS="$CFLAGS -std=gnu17"
+./configure $options --disable-registry-download --disable-intf-free --disable-intf-imb --disable-intf-lipmi \
+	--disable-intf-bmc
+make
+make DESTDIR="$1" install
+# The complete registry has no fixed version, these are the makers of most servers
+mkdir -p "$1/usr/share/misc" "$1/usr/lib/modules-load.d"
+printf '%s\n  %s\n' 2 IBM 11 Hewlett-Packard 343 "Intel Corporation" 674 "Dell Inc." 10876 "Super Micro Computer Inc." \
+	19046 Lenovo 47196 "Hewlett Packard Enterprise" > "$1/usr/share/misc/enterprise-numbers"
+echo ipmi_devintf > "$1/usr/lib/modules-load.d/ipmitool.conf"
