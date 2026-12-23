@@ -264,6 +264,8 @@ ripgrep
 fd
 mariadb
 nodejs
+python-systemd
+fail2ban
 llvm
 python-mako
 python-yaml

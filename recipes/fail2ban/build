@@ -1,0 +1,42 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin" "$1/etc/fail2ban" "$1/usr/lib/systemd/system" "$1/usr/lib/tmpfiles.d"
+rm -rf fail2ban/tests fail2ban/setup.py
+cp -R fail2ban "$1$site/"
+install -m 755 -t "$1/usr/bin" bin/fail2ban-client bin/fail2ban-regex bin/fail2ban-server
+sed -i '1s|.*|#!/usr/bin/python3|' "$1"/usr/bin/fail2ban-*
+cp -R config/. "$1/etc/fail2ban/"
+rm -f "$1"/etc/fail2ban/paths-[!c]*.conf
+sed -i 's/^before = paths-debian\.conf/before = paths-common.conf/' "$1/etc/fail2ban/jail.conf"
+mkdir -p "$1/etc/fail2ban/jail.d"
+cat > "$1/etc/fail2ban/jail.d/moth.conf" <<'EOF'
+# Own settings belong in /etc/fail2ban/jail.local
+[DEFAULT]
+backend = systemd
+banaction = nftables[type=multiport]
+banaction_allports = nftables[type=allports]
+
+[sshd]
+enabled = true
+EOF
+echo 'd /var/lib/fail2ban 0700 root root' > "$1/usr/lib/tmpfiles.d/fail2ban.conf"
+cat > "$1/usr/lib/systemd/system/fail2ban.service" <<'EOF'
+[Unit]
+Description=Locks out computers that guess passwords
+After=network.target nftables.service
+PartOf=nftables.service
+
+[Service]
+ExecStart=/usr/bin/fail2ban-server -xf start
+ExecStop=/usr/bin/fail2ban-client stop
+ExecReload=/usr/bin/fail2ban-client reload
+Restart=on-failure
+RestartPreventExitStatus=0 255
+RuntimeDirectory=fail2ban
+PrivateTmp=yes
+ProtectHome=read-only
+ProtectSystem=full
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF
