@@ -2,7 +2,7 @@
 
 ![Progress of the build](progress.png)
 
-**Building linux**
+**BIOS-Start fertig und auf main. Jetzt: neue Server-Pakete**
 
 | Stage | Progress | |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `####################` | 137 of 137 |
 
-Last check: 2026-12-23 10:20 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 10:31 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
