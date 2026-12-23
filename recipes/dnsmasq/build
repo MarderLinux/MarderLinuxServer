@@ -1,7 +1,7 @@
 make PREFIX=/usr
 make PREFIX=/usr BINDIR=/usr/bin DESTDIR="$1" install
 mkdir -p "$1/etc/dnsmasq.d" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
-printf '# See /usr/share/doc/dnsmasq/example.conf\nconf-dir=/etc/dnsmasq.d,*.conf\n' > "$1/etc/dnsmasq.conf"
+printf '# See /usr/share/doc/dnsmasq/example.conf\nconf-dir=/etc/dnsmasq.d,*.conf\nbind-dynamic\n' > "$1/etc/dnsmasq.conf"
 install -D -m 644 dnsmasq.conf.example "$1/usr/share/doc/dnsmasq/example.conf"
 echo 'u dnsmasq - "DNS and DHCP server" /var/lib/misc' > "$1/usr/lib/sysusers.d/dnsmasq.conf"
 echo 'd /var/lib/misc 0755 root root' > "$1/usr/lib/tmpfiles.d/dnsmasq.conf"

@@ -1,3 +1,5 @@
 meson setup build --prefix=/usr --buildtype=release
 ninja -C build
 DESTDIR="$1" ninja -C build install
+# Needs Python
+rm -f "$1/usr/bin/lsusb.py" "$1/usr/share/man/man1/lsusb.py.1"
