@@ -1,0 +1,14 @@
+mkdir vendor cargo
+while read -r url; do
+	name=${url##*/}
+	case $name in *.crate) ;; *) continue ;; esac
+	tar -xf "$SOURCES/$name" -C vendor --no-same-owner
+	printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor/${name%.crate}/.cargo-checksum.json"
+done < "$recipe/sources"
+export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "%s"\n' "$PWD/vendor" > cargo/config.toml
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SYSCONFDIR=/etc -DCMAKE_SKIP_INSTALL_RPATH=ON \
+	-DBUILD_TESTING=OFF -DBUILD_DOCS=OFF
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

@@ -406,6 +406,9 @@ plasma5support
 ksystemstats
 kscreen
 kwin
+corrosion
+cxx-rust-cssparser
+union
 plasma-workspace
 powerdevil
 plasma-pa
