@@ -2,7 +2,7 @@
 # Writes and signs the index of a package directory.
 #
 #   moth-index DIRECTORY CHANNEL ARCH KEY
-set -eu
+set -euo pipefail
 umask 022
 export LC_ALL=C
 
@@ -30,6 +30,7 @@ done > "$tmp/all"
 # Keep the newest version of each package
 sort -t "$(printf '\t')" -k 1,1 -k 2,2Vr "$tmp/all" |
 	awk -F '\t' '!seen[$1]++' > "$tmp/packages"
+[ -s "$tmp/packages" ] || { echo "moth-index: no packages for $3 in $1" >&2; exit 1; }
 { echo "moth-index 1 $2 $3 $(date +%s)"; cat "$tmp/packages"; } > "$tmp/index"
 openssl pkeyutl -sign -rawin -inkey "$key" -in "$tmp/index" -out "$tmp/index.sig"
 cp "$tmp/index.sig" index.sig.part

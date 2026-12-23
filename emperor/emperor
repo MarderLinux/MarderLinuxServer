@@ -43,7 +43,7 @@ need_root() {
 
 lock() {
 	need_root
-	mkdir -p "$db/installed" "$db/pending" "$cache"
+	mkdir -p "$db/installed" "$db/pending" "$cache" "$root/usr"
 	exec 9> "$db/lock"
 	flock -n 9 || die "another emperor is running"
 }
@@ -67,6 +67,7 @@ load_settings() {
 	conf=$root/etc/emperor/emperor.conf
 	db=$root/var/lib/emperor
 	cache=$root/var/cache/emperor
+	stages=$root/usr/.emperor
 	channel=$(setting channel)
 	channel=${channel:-rolling}
 	arch=$(setting arch)
@@ -217,7 +218,7 @@ cmd_install() {
 	# shellcheck disable=SC2086
 	resolve $names > "$tmp/plan" || exit 1
 	for name in $names; do rm -f "$db/installed/$name/auto"; done
-	if [ ! -s "$tmp/plan" ]; then say "Already installed."; return; fi
+	if [ ! -s "$tmp/plan" ]; then triggers; say "Already installed."; return; fi
 	transaction "$names"
 }
 
@@ -227,7 +228,7 @@ cmd_upgrade() {
 	names=$(cut -f 1 "$tmp/installed" | tr '\n' ' ')
 	# shellcheck disable=SC2086
 	resolve $names > "$tmp/plan" || exit 1
-	if [ ! -s "$tmp/plan" ]; then say "Everything is up to date."; return; fi
+	if [ ! -s "$tmp/plan" ]; then triggers; say "Everything is up to date."; return; fi
 	transaction ""
 }
 
@@ -242,26 +243,27 @@ transaction() {
 		obtain "$name" "$version" "$parch" "$sum"
 	done < "$tmp/plan"
 
-	rm -rf "$db/stage"
-	mkdir -p "$db/stage" "$tmp/meta"
+	# Next to the programs, so that every file is replaced in one step
+	rm -rf "$stages"
+	mkdir -p "$stages" "$tmp/meta"
+	chmod 700 "$stages"
 	: > "$tmp/new"
 	while IFS=$tab read -r name version parch _; do
-		mkdir "$db/stage/$name"
+		mkdir "$stages/$name"
 		zstd -dcq "$cache/$name-$version-$parch.moth.tar.zst" |
-			tar -xpf - --numeric-owner -C "$db/stage/$name" || die "cannot unpack $name"
-		mv "$db/stage/$name/.moth" "$tmp/meta/$name"
+			tar -xpf - --numeric-owner -C "$stages/$name" || die "cannot unpack $name"
+		mv "$stages/$name/.moth" "$tmp/meta/$name"
 		[ "$(value name "$tmp/meta/$name/info") $(value version "$tmp/meta/$name/info")" = \
 			"$name $version" ] || die "$name contains another package"
 		awk -F "$tab" -v n="$name" '{ print n "\t" $1 "\t" $3 }' "$tmp/meta/$name/files" >> "$tmp/new"
 	done < "$tmp/plan"
 	check_conflicts
 
-	: > "$tmp/changed"
 	while IFS=$tab read -r name version _; do
 		say "Installing $name $version"
 		commit "$name"
 	done < "$tmp/plan"
-	rm -rf "$db/stage"
+	rm -rf "$stages"
 	triggers
 }
 
@@ -301,6 +303,10 @@ check_conflicts() {
 			if [ ! -d "$target" ] && { [ -e "$target" ] || [ -L "$target" ]; }; then
 				warn "$path exists and is not a directory"
 				bad=1
+			elif [ -n "$root" ] && [ -L "$target" ]; then
+				case $(readlink "$target") in
+				/*) warn "$path leads out of $root"; bad=1 ;;
+				esac
 			fi
 		elif [ -d "$target" ] && [ ! -L "$target" ]; then
 			warn "$path exists and is a directory"
@@ -318,28 +324,34 @@ check_conflicts() {
 
 checksum() { sha256sum < "$1" | cut -d ' ' -f 1; }
 
+# Content of a file or link in the form that packages record
+content() {
+	if [ -L "$1" ]; then echo "l:$(readlink "$1")"
+	elif [ -f "$1" ]; then echo "f:$(checksum "$1")"; fi
+}
+
 commit() {
 	pkg=$1
 	new=$tmp/meta/$pkg
-	stage=$db/stage/$pkg
+	stage=$stages/$pkg
 	old=$db/installed/$pkg
 	mkdir -p "$db/pending/$pkg"
 	cp "$new/files" "$db/pending/$pkg/files"
+	cut -f 3 "$new/files" >> "$db/changed"
 	: > "$tmp/old"
 	[ ! -f "$old/files" ] || cp "$old/files" "$tmp/old"
 
 	# Keep changed settings
-	awk -F "$tab" 'FILENAME == ARGV[1] { sum[$3] = $2; next }
-		$1 == "f" && $3 ~ /^\/etc\// { print $2 "\t" (($3 in sum) ? sum[$3] : "-") "\t" $3 }
+	awk -F "$tab" 'FILENAME == ARGV[1] { was[$3] = $1 ":" $2; next }
+		$1 != "d" && $3 ~ /^\/etc\// { print $1 ":" $2 "\t" (($3 in was) ? was[$3] : "-") "\t" $3 }
 		' "$tmp/old" "$new/files" > "$tmp/etc"
-	while IFS=$tab read -r new_sum old_sum path; do
-		if [ -f "$root$path" ]; then
-			now=$(checksum "$root$path")
-			[ "$now" != "$new_sum" ] && [ "$now" != "$old_sum" ] || continue
-		elif [ ! -L "$root$path" ] && [ "$old_sum" = - ]; then
-			continue
-		fi
-		if [ "$new_sum" = "$old_sum" ]; then
+	while IFS=$tab read -r new_content old_content path; do
+		now=$(content "$root$path")
+		case $now in
+		"$new_content"|"$old_content") continue ;;
+		"") [ "$old_content" != - ] || continue ;;
+		esac
+		if [ "$new_content" = "$old_content" ]; then
 			rm -f "$stage$path"
 		else
 			mv "$stage$path" "$stage$path.new"
@@ -372,30 +384,29 @@ commit() {
 	*) if [ ! -d "$old" ] || [ -f "$old/auto" ]; then reason=auto; fi ;;
 	esac
 	[ -z "$reason" ] || : > "$new/auto"
-	rm -rf "$old.part"
-	cp -R "$new" "$old.part"
+	rm -rf "$db/record"
+	cp -R "$new" "$db/record"
 	rm -rf "$old"
-	mv "$old.part" "$old"
+	mv "$db/record" "$old"
 	rm -rf "$db/pending/$pkg" "$stage"
-	cut -f 3 "$new/files" >> "$tmp/changed"
 }
 
 delete_files() {
-	while IFS=$tab read -r type sum path; do
+	cut -f 3 "$1" >> "$db/changed"
+	while IFS=$tab read -r type data path; do
 		case $type:$path in
-		f:/etc/*)
-			if [ -f "$root$path" ] && [ "$(checksum "$root$path")" != "$sum" ]; then
-				warn "keeping $path because it was changed here"
-				continue
-			fi ;;
 		d:*) continue ;;
+		?:/etc/*)
+			case $(content "$root$path") in
+			""|"$type:$data") ;;
+			*) warn "keeping $path because it was changed here"; continue ;;
+			esac ;;
 		esac
 		printf '%s\0' "$root$path"
 	done < "$1" | xargs -0 -r rm -f
 	awk -F "$tab" '$1 == "d" { print $3 }' "$1" | sort -r | while IFS= read -r path; do
 		[ -L "$root$path" ] || rmdir "$root$path" 2>/dev/null || true
 	done
-	cut -f 3 "$1" >> "$tmp/changed"
 }
 
 inside() {
@@ -405,22 +416,40 @@ inside() {
 trigger() {
 	pattern=$1
 	shift
-	grep -q "$pattern" "$tmp/changed" || return 0
+	grep -q "$pattern" "$db/changed" || return 0
 	[ -x "$root/usr/bin/$1" ] || return 0
 	inside "/usr/bin/$@" || warn "$1 failed"
 }
 
+# The firmware starts the kernel directly, the one before stays as a fallback
+install_kernel() {
+	for file in "$root"/boot/EFI/BOOT/BOOT*.EFI; do
+		[ -f "$file" ] && [ -f "$1" ] && ! cmp -s "$1" "$file" || continue
+		mkdir -p "$root/boot/EFI/moth"
+		cp "$file" "$root/boot/EFI/moth/previous.efi"
+		cp "$1" "$file.new"
+		sync
+		mv -f "$file.new" "$file"
+		sync
+	done
+}
+
+# The list of changes stays until all of this is done
 triggers() {
+	[ -s "$db/changed" ] || return 0
 	trigger '^/usr/lib\(32\)\{0,1\}/[^/]*\.so' ldconfig
 	trigger '^/usr/lib/sysusers\.d/' systemd-sysusers
 	trigger '^/usr/lib/tmpfiles\.d/' systemd-tmpfiles --create
-	kernels=$(sed -n 's|^/usr/lib/modules/\([^/]*\)/kernel$|\1|p' "$tmp/changed" | sort -u)
+	kernels=$(sed -n 's|^/usr/lib/modules/\([^/]*\)/kernel$|\1|p' "$db/changed" | sort -u)
 	for kernel in $kernels; do
-		[ ! -d "$root/usr/lib/modules/$kernel/kernel" ] || trigger . depmod "$kernel"
+		[ -d "$root/usr/lib/modules/$kernel/kernel" ] || continue
+		trigger . depmod "$kernel"
+		install_kernel "$root/usr/lib/modules/$kernel/vmlinuz"
 	done
 	if [ -z "$root" ] && [ -d /run/systemd/system ]; then
 		trigger '^/usr/lib/systemd/system/' systemctl daemon-reload
 	fi
+	rm -f "$db/changed"
 }
 
 is_installed() { cut -f 1 "$tmp/installed" | grep -Fqx -- "$1"; }
@@ -444,14 +473,17 @@ cmd_remove() {
 		END { exit bad }' "$tmp/installed" || die "nothing was changed"
 	say "To be removed: $*"
 	confirm
-	: > "$tmp/changed"
 	for name; do
 		all_files | awk -F "$tab" -v n="$name" '$1 != n { print $3 }' > "$tmp/keep"
 		awk -F "$tab" 'FILENAME == ARGV[1] { keep[$1] = 1; next } !($3 in keep)' \
 			"$tmp/keep" "$db/installed/$name/files" > "$tmp/gone"
+		if [ -f "$db/pending/$name/files" ]; then
+			awk -F "$tab" 'FILENAME == ARGV[1] { keep[$1] = 1; next } !($3 in keep)' \
+				"$tmp/keep" "$db/pending/$name/files" >> "$tmp/gone"
+		fi
 		say "Removing $name"
 		delete_files "$tmp/gone"
-		rm -rf "$db/installed/$name"
+		rm -rf "$db/installed/$name" "$db/pending/$name"
 	done
 	triggers
 }
