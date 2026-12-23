@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `###############.....` | 433 of 570 |
 
-Last check: 2026-12-23 22:22 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 22:52 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
