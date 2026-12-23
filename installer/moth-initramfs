@@ -39,7 +39,7 @@ for program in bash cryptsetup findfs loadkeys mount sleep switch_root; do
 done
 [ -f "${files[0]}" ] || die "libgcc_s.so.1 is missing"
 cp -L "${files[0]}" "$stage/usr/lib/"
-ldd "${files[@]}" > "$work/ldd" || die "cannot find the libraries"
+ldd "${files[@]:1}" > "$work/ldd" || die "cannot find the libraries"
 ! grep 'not found' "$work/ldd" >&2 || die "libraries are missing"
 awk '!/:$/ { for (i = 1; i <= NF; i++) if ($i ~ /^\//) { print $i; break } }' "$work/ldd" |
 	sort -u > "$work/libraries"
