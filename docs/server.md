@@ -259,6 +259,31 @@ sudo systemctl disable --now sshd
 
 The firewall still allows port 22, but nothing answers there. To close it as well, put a `#` at the beginning of the line in `/etc/nftables.d/ssh.nft` and run `sudo systemctl reload nftables`.
 
+### Lock out computers that guess passwords
+
+`fail2ban` reads the journal. After five wrong passwords in ten minutes it blocks the other computer for ten minutes:
+
+```sh
+sudo emperor install fail2ban
+sudo systemctl enable --now fail2ban
+sudo fail2ban-client status sshd
+```
+
+The last command shows who is locked out. Let someone in again with their address:
+
+```sh
+sudo fail2ban-client set sshd unbanip 192.0.2.7
+```
+
+Put your own settings into `/etc/fail2ban/jail.local`. This blocks for an hour and never blocks your own network:
+
+```ini
+[DEFAULT]
+bantime = 1h
+ignoreip = 127.0.0.1/8 ::1 192.168.1.0/24
+```
+
+Use them with `sudo systemctl reload fail2ban`. A key instead of a password is still the better protection.
 ## Firewall
 
 The firewall blocks every new connection from outside, except ping and the ports in two lists:
@@ -552,6 +577,37 @@ sudo mount -t nfs4 192.168.1.50:/srv/files /mnt/files
 
 The numbers of the users have to be the same on both sides, because NFS compares numbers and not names. Look at them with `id`.
 
+## Shared directories of Windows and Samba
+
+This opens a directory that another computer shares, for example a NAS:
+
+```sh
+sudo emperor install cifs-utils
+sudo mkdir -p /mnt/nas
+sudo mount -t cifs //192.168.1.20/files /mnt/nas -o username=you,uid=$(id -u),gid=$(id -g)
+```
+
+It asks for the password of the share. Close it with `sudo umount /mnt/nas`.
+
+## Your own name server
+
+`bind` answers questions for names, and `dig` asks them:
+
+```sh
+sudo emperor install bind
+dig example.org
+```
+
+The server itself is off. Turn it on with:
+
+```sh
+sudo systemctl enable --now named
+dig @127.0.0.1 example.org
+```
+
+At first it answers only programs on the same computer. Change `listen-on` and `allow-query` in `/etc/named.conf` for your network, and open port 53 for UDP and TCP in the firewall. Never let the whole internet ask it, or it will be used for attacks on others.
+
+For names in a home network, `dnsmasq` is easier.
 ## Disks
 
 ### Two disks as a mirror
@@ -675,6 +731,11 @@ sudo mv /var/log/nginx/access.log /var/log/nginx/access.log.1
 sudo nginx -s reopen
 ```
 
+### Log files of web servers
+
+nginx and Apache write every visit into files in `/var/log/nginx` and `/var/log/httpd`. `logrotate` starts a new file every week, compresses the old ones and keeps eight of them. It is installed together with the web servers and needs no settings.
+
+To keep more or fewer files, change `rotate` in `/etc/logrotate.conf`. A program of your own gets its own file in `/etc/logrotate.d`.
 ## Backup
 
 The tool for this is rsync. It copies only what has changed.
