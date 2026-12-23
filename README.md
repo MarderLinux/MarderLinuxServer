@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building qt6-tools**
+**Building python**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `#############.......` | 351 of 540 |
+| 3. Packages | `#############.......` | 356 of 542 |
 
-Last check: 2026-12-23 18:02 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-23 18:12 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,8 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 23.12. 18:09 | Plasma: correct the build order, add libsecret, let the lock screen accept passwords |
+| 23.12. 18:02 | docs: sharing directories with Samba, printing, corrections for the firewall, containers and NFS |
 | 23.12. 16:35 | sddm: build with the current CMake |
 | 23.12. 16:34 | qrencode, accountsservice: build with the current tools |
 | 23.12. 16:24 | mesa: name elfutils, which its drivers need |
@@ -78,8 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 16:07 | apache, bind, logrotate: correct the directories they write to |
 | 23.12. 16:07 | mariadb: find the files for the first start |
 | 23.12. 16:04 | libdrm: support old Intel graphics, add libpciaccess |
-| 23.12. 16:04 | mesa: leave out the Vulkan driver for guests, its protocol is a separate download |
-| 23.12. 15:56 | Add talloc for cifs-utils and samba |
 
 ## Screenshots
 
