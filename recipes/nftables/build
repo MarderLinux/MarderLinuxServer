@@ -46,7 +46,6 @@ Type=oneshot
 RemainAfterExit=yes
 ExecStart=/usr/bin/nft -f /etc/nftables.conf
 ExecReload=/usr/bin/nft -f /etc/nftables.conf
-ExecStop=/usr/bin/nft flush ruleset
 
 [Install]
 WantedBy=sysinit.target

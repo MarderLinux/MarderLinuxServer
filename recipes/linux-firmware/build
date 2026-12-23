@@ -1,2 +1,2 @@
 make DESTDIR="$1" FIRMWAREDIR=/usr/lib/firmware install-zst
-install -D -m 644 -t "$1/usr/share/licenses/linux-firmware" WHENCE LICENSE* LICENCE*
+install -D -m 644 -t "$1/usr/share/licenses/linux-firmware" WHENCE LICENSE LICENSES/*
