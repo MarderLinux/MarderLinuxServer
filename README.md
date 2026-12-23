@@ -16,6 +16,18 @@ Last check: 2026-12-23 11:55 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-23 11:57** The lock screen of Moth OS
+
+![The lock screen of Moth OS](pictures/2026-12-23-1157-wave-4-lock.png)
+
+**2026-12-23 11:57** Searching for programs in Moth OS
+
+![Searching for programs in Moth OS](pictures/2026-12-23-1157-wave-3-search.png)
+
+**2026-12-23 11:57** Moth OS with its own window colors, 123 MB of memory in use
+
+![Moth OS with its own window colors, 123 MB of memory in use](pictures/2026-12-23-1157-wave-2-terminal.png)
+
 **2026-12-23 10:56** Moth OS with a terminal and fastfetch: 120 MB of memory in use
 
 ![Moth OS with a terminal and fastfetch: 120 MB of memory in use](pictures/2026-12-23-1056-real-2-terminal.png)
@@ -52,14 +64,13 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 ![An encrypted system refuses a wrong passphrase and asks again](pictures/2026-12-23-0939-passphrase.png)
 
-**2026-12-23 09:09** The background of Moth OS
-
-![The background of Moth OS](pictures/2026-12-23-0909-background.png)
+Older ones are in [pictures](pictures).
 
 ## Latest changes
 
 | Time | Change |
 | --- | --- |
+| 23.12. 11:58 | Moth OS: backgrounds are a package of their own |
 | 23.12. 11:49 | Plasma: add Union and what it needs |
 | 23.12. 11:47 | Plasma: add NetworkManager, KWallet, manuals and 3D for Qt |
 | 23.12. 11:14 | Add the look of Moth OS for Plasma |
@@ -69,7 +80,6 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 | 23.12. 11:03 | Add recipes for X11, LLVM and Mesa |
 | 23.12. 11:02 | Describe PHP, databases, NFS, disks and hardware |
 | 23.12. 10:57 | Readable theme and the same prompt in every shell |
-| 23.12. 10:55 | Describe the desktop |
 
 ## Screenshots
 
