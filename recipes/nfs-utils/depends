@@ -1,5 +1,6 @@
 glibc
 libevent
+libnl
 libtirpc
 libxml2
 sqlite

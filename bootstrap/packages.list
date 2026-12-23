@@ -124,6 +124,7 @@ automake
 libtool
 libtirpc
 rpcsvc-proto
+libnl
 nfs-utils
 lsof
 ipmitool
