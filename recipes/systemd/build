@@ -24,6 +24,7 @@ disable systemd-*-metrics.socket
 disable systemd-imds*
 disable systemd-sysupdate*
 disable systemd-ptybrokerd.socket
+disable systemd-coredumpd.service
 EOF
 echo 'disable *' > "$1/usr/lib/systemd/system-preset/99-default.preset"
 # There are no tools for quotas
