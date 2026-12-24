@@ -1,0 +1,5 @@
+# Programs
+
+Short introductions: how to install a program, how to start it and where its settings are. Every page fits on one screen.
+
+Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced with your own.
