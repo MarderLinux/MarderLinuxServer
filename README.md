@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `###################.` | 573 of 574 |
 
-Last check: 2026-12-24 11:24 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 11:54 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 11:47 | krdp: the desktop of KDE Plasma on another computer through SSH, with freerdp and openh264; marder-view as a package of its own |
 | 24.12. 10:51 | runuser: runuser and setpriv as a package of their own, part of base |
 | 24.12. 10:01 | readme: KDE Plasma runs |
 | 24.12. 09:01 | plasma: preview of the light design |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 07:11 | zram, avahi, networkmanager: start without errors on an installed Plasma |
 | 24.12. 06:51 | foot: only one entry in the program search |
 | 24.12. 06:48 | docs: the packages are online |
-| 24.12. 06:38 | emperor-build: take a source from our copies when the download is gone or has changed |
 
 ## Screenshots
 
