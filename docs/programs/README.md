@@ -77,3 +77,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | Program | |
 | --- | --- |
 | [btrfs-progs](btrfs-progs.md) | Tools for Btrfs file systems |
+| [cryptsetup](cryptsetup.md) | Encrypts disks with LUKS |
