@@ -48,3 +48,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [openvpn](openvpn.md) | Encrypted network between computers |
 | [socat](socat.md) | Connects two data streams |
 | [tcpdump](tcpdump.md) | Shows network packets |
+| [traceroute](traceroute.md) | Shows the way of packets to a server |
