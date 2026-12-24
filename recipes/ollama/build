@@ -1,0 +1,62 @@
+# The modules of Go, their checksums are the ones in go.sum
+rm -rf vendor
+mkdir vendor
+cp "$recipe/modules.txt" vendor/
+python3 - "$SOURCES" "$recipe/sources" <<'EOF'
+import pathlib, sys, zipfile
+for line in open(sys.argv[2]):
+    name = line.strip().rsplit("/", 1)[1]
+    if not name.endswith(".zip"):
+        continue
+    with zipfile.ZipFile(f"{sys.argv[1]}/{name}") as archive:
+        for entry in archive.namelist():
+            module, _, rest = entry.partition("@")
+            target = pathlib.Path("vendor", module, rest.partition("/")[2])
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(archive.read(entry))
+EOF
+# The part that calculates is a changed llama.cpp of the version that Ollama wants
+mkdir ../llama.cpp
+tar -xf "$SOURCES/llama.cpp-b13448.tar.gz" -C ../llama.cpp --strip-components=1
+[ "$(cat LLAMA_CPP_VERSION)" = b13448 ]
+cmake -S llama/server -B ../server -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr \
+	-DFETCHCONTENT_SOURCE_DIR_LLAMA_CPP="$PWD/../llama.cpp" -DFETCHCONTENT_FULLY_DISCONNECTED=ON \
+	-DBUILD_SHARED_LIBS=ON -DGGML_BACKEND_DL=ON -DGGML_NATIVE=OFF -DGGML_CPU_ALL_VARIANTS=ON -DGGML_OPENMP=OFF \
+	-DOLLAMA_RUNNER_DIR= -DOLLAMA_LIB_DIR=lib/ollama -Wno-dev
+cmake --build ../server
+DESTDIR="$1" cmake --install ../server
+[ -x "$1/usr/lib/ollama/llama-server" ]
+unset SOURCES
+export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOFLAGS="-mod=vendor -trimpath" GOTOOLCHAIN=local HOME="$PWD/.."
+go build -o ollama -ldflags "-X github.com/ollama/ollama/version.Version=$version -X github.com/ollama/ollama/server.mode=release" .
+install -D -m 755 ollama "$1/usr/bin/ollama"
+# Only this computer can use the service until you change OLLAMA_HOST
+mkdir -p "$1/etc" "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
+cat > "$1/etc/ollama.conf" <<'EOF'
+OLLAMA_HOST=127.0.0.1:11434
+# How long a model stays in the memory after the last question
+OLLAMA_KEEP_ALIVE=5m
+EOF
+cat > "$1/usr/lib/systemd/system/ollama.service" <<'EOF'
+[Unit]
+Description=Ollama, language models on this computer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/ollama.conf
+Environment=HOME=/var/lib/ollama OLLAMA_MODELS=/var/lib/ollama/models
+ExecStart=/usr/bin/ollama serve
+Restart=on-failure
+RestartSec=5
+DynamicUser=yes
+StateDirectory=ollama
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF
+echo 'disable ollama.service' > "$1/usr/lib/systemd/system-preset/80-ollama.preset"

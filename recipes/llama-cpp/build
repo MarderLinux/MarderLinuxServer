@@ -1,0 +1,43 @@
+# The program chooses the fastest part for the processor when it starts
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DBUILD_SHARED_LIBS=ON -DGGML_NATIVE=OFF -DGGML_BACKEND_DL=ON -DGGML_CPU_ALL_VARIANTS=ON -DGGML_BACKEND_DIR=/usr/lib/llama-cpp \
+	-DLLAMA_BUILD_IS_DEV=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_USE_PREBUILT_UI=OFF \
+	-DLLAMA_OPENSSL=ON -Wno-dev
+cmake --build build
+DESTDIR="$1" cmake --install build
+ls "$1"/usr/lib/llama-cpp/libggml-cpu-*.so
+# Only this computer can use the server until you change HOST
+mkdir -p "$1/etc" "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
+cat > "$1/etc/llama-server.conf" <<'EOF'
+# The model, a file that ends in .gguf
+MODEL=/var/lib/llama-server/model.gguf
+HOST=127.0.0.1
+PORT=8080
+# More settings, see llama-server --help
+OPTIONS=
+EOF
+cat > "$1/usr/lib/systemd/system/llama-server.service" <<'EOF'
+[Unit]
+Description=Server for language models
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/llama-server.conf
+ExecStart=/usr/bin/llama-server --model ${MODEL} --host ${HOST} --port ${PORT} $OPTIONS
+Restart=on-failure
+RestartSec=10
+DynamicUser=yes
+StateDirectory=llama-server
+CacheDirectory=llama-server
+Environment=HOME=/var/lib/llama-server LLAMA_CACHE=/var/cache/llama-server
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF
+echo 'disable llama-server.service' > "$1/usr/lib/systemd/system-preset/80-llama-cpp.preset"

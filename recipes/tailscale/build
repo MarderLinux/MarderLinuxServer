@@ -1,0 +1,38 @@
+# The modules of Go, their checksums are the ones in go.sum
+rm -rf vendor
+mkdir vendor
+cp "$recipe/modules.txt" vendor/
+python3 - "$SOURCES" "$recipe/sources" <<'EOF'
+import pathlib, sys, zipfile
+for line in open(sys.argv[2]):
+    name = line.strip().rsplit("/", 1)[1]
+    if not name.endswith(".zip"):
+        continue
+    with zipfile.ZipFile(f"{sys.argv[1]}/{name}") as archive:
+        for entry in archive.namelist():
+            module, _, rest = entry.partition("@")
+            target = pathlib.Path("vendor", module, rest.partition("/")[2])
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(archive.read(entry))
+EOF
+unset SOURCES
+export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOFLAGS="-mod=vendor -trimpath" GOTOOLCHAIN=local HOME="$PWD/.."
+go build -tags ts_omit_aws,ts_omit_kube -o . \
+	-ldflags "-X tailscale.com/version.shortStamp=$version -X tailscale.com/version.longStamp=$version-MarderLinux" \
+	./cmd/tailscale ./cmd/tailscaled
+install -D -m 755 -t "$1/usr/bin" tailscale tailscaled
+mkdir -p "$1/usr/share/bash-completion/completions" "$1/etc/default" "$1/etc/nftables.d" "$1/usr/lib/systemd/system-preset"
+./tailscale completion bash > "$1/usr/share/bash-completion/completions/tailscale"
+install -D -m 644 cmd/tailscaled/tailscaled.service "$1/usr/lib/systemd/system/tailscaled.service"
+cat > "$1/etc/default/tailscaled" <<'EOF'
+# The port for direct connections, it is also in /etc/nftables.d/tailscale.nft
+PORT=41641
+FLAGS=
+TS_DEBUG_FIREWALL_MODE=nftables
+EOF
+cat > "$1/etc/nftables.d/tailscale.nft" <<'EOF'
+add element inet filter open_udp { 41641 }
+# Remove the # to let your other Tailscale computers use every service of this computer
+#add rule inet filter input iifname "tailscale0" accept
+EOF
+echo 'disable tailscaled.service' > "$1/usr/lib/systemd/system-preset/80-tailscale.preset"
