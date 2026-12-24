@@ -153,6 +153,22 @@ sudo emperor --unsigned install ./linux-firmware-*.zst ./firmware-*.zst ./microc
 
 `--unsigned` skips the check of the signature. Use it only with files whose origin you know.
 
+### The computer finds no WiFi
+
+Most WiFi chips need firmware. Look for a message about it:
+
+```sh
+sudo dmesg | grep -i firmware
+```
+
+If a line ends with `failed with error -2`, the firmware is missing. Connect the computer with a cable, or share the connection of a phone over USB, and install it:
+
+```sh
+sudo emperor update
+sudo emperor install firmware-wireless
+```
+
+Then restart, or unplug a WiFi stick and plug it in again.
 ### Addresses work, names do not
 
 If `ping -c 3 1.1.1.1` works but `ping -c 3 example.org` does not, no name server is set or it does not answer:
