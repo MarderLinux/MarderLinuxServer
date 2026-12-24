@@ -2,3 +2,10 @@ marder-background
 if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/mako/config" ]; then mako; else mako -c /etc/xdg/mako/config; fi >/dev/null 2>&1 &
 # Locks the screen after ten minutes and before the computer sleeps
 swayidle -w timeout 600 'swaylock -f' before-sleep 'swaylock -f' lock 'swaylock -f' >/dev/null 2>&1 &
+# The panel and the window for passwords come with marder-light
+if command -v sfwbar >/dev/null; then
+	panel=${XDG_CONFIG_HOME:-$HOME/.config}/sfwbar/sfwbar.config
+	[ -f "$panel" ] || panel=/etc/xdg/sfwbar/sfwbar.config
+	sfwbar -f "$panel" >/dev/null 2>&1 &
+fi
+[ ! -x /usr/lib/polkit-kde-authentication-agent-1 ] || /usr/lib/polkit-kde-authentication-agent-1 >/dev/null 2>&1 &

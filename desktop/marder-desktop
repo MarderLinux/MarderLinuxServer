@@ -4,8 +4,6 @@ if [ -n "${SSH_CONNECTION:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ] && [ -z "${WLR_
 	echo "marder-desktop: log in at the computer itself, the desktop cannot start over SSH" >&2
 	exit 1
 fi
-# labwc draws with the processor and does not choose that itself when there is a graphics card
-export WLR_RENDERER="${WLR_RENDERER:-pixman}"
 export XDG_CURRENT_DESKTOP=labwc:wlroots XDG_SESSION_TYPE=wayland
 if [ -z "${XKB_DEFAULT_LAYOUT:-}" ] && [ -f /etc/vconsole.conf ]; then
 	value() { sed -n "s/^$1=//p" /etc/vconsole.conf | tail -n 1 | tr -d "\"'"; }
@@ -22,5 +20,16 @@ if [ -z "${XKB_DEFAULT_LAYOUT:-}" ] && [ -f /etc/vconsole.conf ]; then
 		esac
 		export XKB_DEFAULT_LAYOUT
 	fi
+fi
+# With marder-light, the programs of KDE get the colors of the desktop
+if [ -d /usr/share/marder-light/xdg ]; then
+	export XDG_CONFIG_DIRS="/usr/share/marder-light/xdg:${XDG_CONFIG_DIRS:-/etc/xdg}" QT_QPA_PLATFORMTHEME="${QT_QPA_PLATFORMTHEME:-kde}"
+fi
+# Some graphics cards have a driver but cannot draw with it, then the processor does it
+if [ -z "${WLR_RENDERER:-}" ]; then
+	start=$(date +%s)
+	labwc "$@" && exit 0
+	[ $(($(date +%s) - start)) -lt 5 ] || exit 1
+	export WLR_RENDERER=pixman
 fi
 exec labwc "$@"
