@@ -117,6 +117,18 @@ ok "and not kept" [ ! -e "$SOURCES/data" ]
 ok "the next try gets the right one" fetched good-data
 rm -rf "$dir/recipes/fetched" "$repo"/fetched-*
 
+recipe licensed 1.0 "" <<'EOF'
+install -D -m 644 NOTES "$1/usr/share/licensed/NOTES"
+EOF
+mkdir -p "$dir/licensed/licensed-1.0/LICENSES"
+for f in COPYING LICENSE.txt NOTES LICENSES/MIT.txt; do echo "$f" > "$dir/licensed/licensed-1.0/$f"; done
+tar -czf "$SOURCES/licensed-1.0.tar.gz" -C "$dir/licensed" licensed-1.0
+echo https://example.org/licensed-1.0.tar.gz > "$dir/recipes/licensed/sources"
+sha256sum < "$SOURCES/licensed-1.0.tar.gz" | cut -d ' ' -f 1 > "$dir/recipes/licensed/checksums"
+ok "build a package from an archive" build licensed
+ok "it contains the licence texts" [ "$(zstd -dcq "$repo"/licensed-*.zst | tar -t | sed -n 's|^./usr/share/licenses/licensed/||p' | tr '\n' ' ')" = " COPYING LICENSE.txt MIT.txt " ]
+rm -rf "$dir/recipes/licensed" "$repo"/licensed-*
+
 no "upgrade before update" e upgrade
 ok "update" e update
 index rolling "$dir/other"

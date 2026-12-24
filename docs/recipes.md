@@ -157,6 +157,7 @@ It can use:
 - All files belong to root. The rights, for example 755, are kept.
 - Two packages cannot contain the same file.
 - `emperor-build` removes debugging information, `.la` files in `/usr/lib` and the file `/usr/share/info/dir`.
+- `emperor-build` copies the licence texts from the top of the first source (`COPYING`, `LICENSE`, `LICENSES/` and similar names) to `/usr/share/licenses/NAME`. If the recipe creates this directory itself, its content is used.
 - Changed settings in `/etc` survive updates by themselves. The recipe has nothing to do for that.
 
 ### Users, directories and services

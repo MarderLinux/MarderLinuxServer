@@ -35,7 +35,7 @@ mkdir -p "$SOURCES" "$WORK"
 SOURCES=$(cd "$SOURCES" && pwd)
 work=$(cd "$WORK" && pwd)/$name
 rm -rf "$work"
-mkdir -p "$work/build" "$work/stage" "$work/meta" "$work/output"
+mkdir -p "$work/build" "$work/stage" "$work/meta" "$work/output" "$work/licenses"
 
 list() { [ ! -f "$1" ] || awk NF "$1"; }
 
@@ -62,6 +62,12 @@ done
 case $first in
 *.tar.*|*.tgz) tar -xf "$first" --no-same-owner -C "$work/build" --strip-components=1 ;;
 esac
+# The licence texts of the source belong into every package
+{
+	find "$work/build" -maxdepth 1 -type f \
+		-iregex '.*/\(copying\|licen[cs]es?\|copyright\|notice\|unlicense\|patents\)\([._-][^/]*\)?'
+	[ ! -d "$work/build/LICENSES" ] || find "$work/build/LICENSES" -maxdepth 1 -type f
+} | while IFS= read -r file; do install -m 644 "$file" "$work/licenses/"; done
 
 export MAKEFLAGS="-j$JOBS" CFLAGS="${CFLAGS--O2 -pipe}" CXXFLAGS="${CXXFLAGS--O2 -pipe}"
 export SOURCE_DATE_EPOCH=1
@@ -106,6 +112,10 @@ package() {
 		for dir in bin sbin lib lib64 usr/sbin usr/lib64 usr/local var/run var/lock; do
 			[ ! -e "$stage/$dir" ] && [ ! -L "$stage/$dir" ] || die "$1: files in /$dir are not allowed"
 		done
+	fi
+	if [ -n "$(ls -A "$work/licenses")" ] && [ ! -d "$stage/usr/share/licenses/$1" ]; then
+		mkdir -p "$stage/usr/share/licenses/$1"
+		cp "$work/licenses/"* "$stage/usr/share/licenses/$1/"
 	fi
 	[ -z "$(find "$stage" -name "*[$tab
 ]*")" ] || die "$1: file name with tab or line break"
