@@ -83,3 +83,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [ipmitool](ipmitool.md) | Controls the remote management of servers |
 | [lm-sensors](lm-sensors.md) | Shows temperatures, fans and voltages |
 | [lvm2](lvm2.md) | Logical volumes that span several disks |
+| [mdadm](mdadm.md) | Manages software RAID |
