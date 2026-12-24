@@ -18,3 +18,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [screen](screen.md) | Keeps programs running when the connection ends |
 | [strace](strace.md) | Shows the system calls of a program |
 | [tmux](tmux.md) | Several terminals in one window |
+| [vim](vim.md) | Text editor |
