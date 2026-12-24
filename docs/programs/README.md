@@ -64,3 +64,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [memcached](memcached.md) | Data store in memory for websites |
 | [mosquitto](mosquitto.md) | Messages between devices of a smart home (MQTT) |
 | [nfs-utils](nfs-utils.md) | Shares directories in the network with NFS 4 |
+| [nginx](nginx.md) | Web server |
