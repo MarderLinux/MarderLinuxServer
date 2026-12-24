@@ -42,6 +42,7 @@ echo marder > etc/hostname
 : > etc/environment
 echo '/usr/bin/bash' > etc/shells
 echo '/usr/bin/sh' >> etc/shells
+echo '/usr/bin/zsh' >> etc/shells
 cat > etc/profile <<'EOF'
 export PATH=/usr/bin
 if [ -z "${LANG:-}" ] && [ -r /etc/locale.conf ]; then
