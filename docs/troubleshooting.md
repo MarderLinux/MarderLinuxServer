@@ -281,6 +281,14 @@ The system contains `en_US.UTF-8`, `de_DE.UTF-8` and `C.UTF-8`. Set one of them 
 
 Install it with `sudo emperor install man-db man-pages`. Most programs also explain themselves with `--help`.
 
+## A program says that python3 or perl is missing
+
+Some packages contain a few extra tools written in Python or Perl, for example `mariadb-dumpslow`, `nfsdclnts` and `routel`. The packages do not install these languages, because most systems never use the tools. Install what the message names:
+
+```sh
+sudo emperor install python   # or perl
+```
+
 ## Reporting a problem
 
 Write to <https://github.com/MarderLinux/MarderLinuxServer/issues>. Say what you did, what you expected and what happened instead. Add the exact message and the output of these commands:
