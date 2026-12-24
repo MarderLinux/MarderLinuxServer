@@ -1,0 +1,42 @@
+#compdef emperor
+# Completion of emperor for zsh
+local db=/var/lib/emperor state
+local -a commands names
+commands=(
+	'update:fetch the current package index'
+	'upgrade:bring all packages to the state of the channel'
+	'install:install packages with everything they need'
+	'remove:remove packages'
+	'autoremove:remove dependencies that nothing needs any more'
+	'list:list installed packages'
+	'search:search names and descriptions'
+	'info:show details of a package'
+	'files:list the files of an installed package'
+	'owns:show which package a file belongs to'
+	'check:compare installed files with their checksums'
+	'history:show what was installed, changed and removed'
+	'channel:show or change the channel'
+	'clean:delete downloaded packages'
+)
+_arguments -S \
+	'(-y --yes)'{-y,--yes}'[do not ask]' \
+	'--root[work on the system in a directory]:directory:_files -/' \
+	'--overwrite[replace files that belong to no package]' \
+	'--unsigned[allow installing local package files]' \
+	'--help[show all commands]' \
+	'--version[show the version]' \
+	'1:command:->command' '*::name:->name' && return
+case $state in
+command) _describe command commands ;;
+name)
+	case $words[1] in
+	install|info)
+		[[ ! -r $db/index ]] || names=(${(f)"$(sed 1d $db/index | cut -f 1)"})
+		_describe package names
+		[[ $words[1] = info ]] || _files -g '*.emperor.tar.zst' ;;
+	remove|files|check|history)
+		names=($db/installed/*(N:t))
+		_describe package names ;;
+	owns) _files ;;
+	esac ;;
+esac
