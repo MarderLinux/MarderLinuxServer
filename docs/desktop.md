@@ -2,6 +2,13 @@
 
 MarderLinuxOS has two desktops. **KDE Plasma** (package `marder-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished.
 
+## First steps in Plasma
+
+- The marten at the bottom left opens the start menu. Type there to search for programs, files and settings.
+- The dark design is active at first. System Settings under Colors & Themes also has **Marder Light**.
+- Right-click the desktop and choose Desktop and Wallpaper to change the picture. Ten pictures of martens are included.
+- The clock and the symbols for network, sound and brightness are at the bottom right.
+
 ## More programs
 
 Plasma contains the app store **Discover**. It installs programs from [Flathub](https://flathub.org), for example Steam, Discord, Spotify or LibreOffice. In a terminal the same works with:
