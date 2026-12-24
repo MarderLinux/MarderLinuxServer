@@ -112,3 +112,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [lua](lua.md) | Small programming language |
 | [make](make.md) | Build tool |
 | [meson](meson.md) | Build tool |
+| [perl](perl.md) | Programming language |
