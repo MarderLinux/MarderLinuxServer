@@ -1,6 +1,6 @@
 # Using MarderLinuxOS
 
-MarderLinuxOS has two desktops. **KDE Plasma** (package `marder-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished.
+MarderLinuxOS has two desktops. **KDE Plasma** (package `marder-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished. With an open terminal it uses about 750 MB of memory.
 
 ## First steps in Plasma
 
