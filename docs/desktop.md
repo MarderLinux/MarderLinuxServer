@@ -17,6 +17,7 @@ These programs come from Flathub. Each one runs in a sandbox. What it may use is
 Discover does not update the system itself, that is still `sudo emperor upgrade`.
 
 ## The small desktop
+
 The rest of this page is about the **small desktop** (package `marder-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. If you have Plasma, add it with `sudo emperor install marder-desktop`. Log in on the screen and type:
 
 ```sh
@@ -83,6 +84,23 @@ wlr-randr --output HDMI-A-1 --mode 1920x1080 --scale 1.25
 
 This lasts until you log out. To keep it, copy `/etc/xdg/labwc/autostart` to `~/.config/labwc/autostart` and add the command at the end. Your file replaces the one of the system, so the lines that are there have to stay.
 
+## Seeing the desktop from another computer
+
+This works for the small desktop. It has to run already, and SSH must be on (`sudo systemctl enable --now sshd`). Install the program once on the computer that you want to see:
+
+```sh
+sudo emperor install wayvnc
+```
+
+On the other computer, type this with your user name and the address. `1000` is the number that `id -u` shows for your user:
+
+```sh
+ssh -t -L 5900:/run/user/1000/marder-view USER@ADDRESS marder-view
+```
+
+Leave it open and connect a VNC viewer, for example [TigerVNC](https://tigervnc.org), to `localhost:5900`. You see the desktop and can use it with mouse and keyboard. Ctrl+C ends it.
+
+The picture only goes through SSH. Nothing else can connect to it from the network.
 ## Printing
 
 In Plasma, open System Settings and then Printers. The small desktop does not contain printing, so install it first:

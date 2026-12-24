@@ -512,6 +512,9 @@ mpv
 at-spi2-core
 gdk-pixbuf
 swaybg
+aml
+neatvnc
+wayvnc
 marder-desktop
 gtk3
 firefox

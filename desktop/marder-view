@@ -1,0 +1,25 @@
+#!/usr/bin/sh
+# Shows the running small desktop to a VNC viewer on another computer, only through SSH:
+#   ssh -t -L 5900:/run/user/1000/marder-view USER@COMPUTER marder-view
+# Nothing listens in the network, and other users of this computer cannot connect.
+set -eu
+command -v wayvnc >/dev/null || { echo "marder-view: first type: sudo emperor install wayvnc" >&2; exit 1; }
+dir=/run/user/$(id -u)
+screen=
+for file in "$dir"/wayland-*; do
+	[ ! -S "$file" ] || screen=${file##*/}
+done
+[ -n "$screen" ] || { echo "marder-view: you have no running desktop on this computer" >&2; exit 1; }
+value() { sed -n "s/^$1=//p" /etc/vconsole.conf 2>/dev/null | tail -n 1 | tr -d "\"'"; }
+layout=$(value XKBLAYOUT)
+if [ -z "$layout" ]; then
+	layout=$(value KEYMAP)
+	layout=${layout%%[-_.]*}
+fi
+socket=$dir/marder-view
+rm -f "$socket"
+trap 'rm -f "$socket"' EXIT
+trap 'exit 1' HUP INT TERM
+export XDG_RUNTIME_DIR="$dir" WAYLAND_DISPLAY="$screen"
+echo "The desktop is ready for your VNC viewer. Ctrl+C ends it."
+wayvnc --keyboard="${layout:-us}" "unix:$socket"
