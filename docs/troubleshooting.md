@@ -15,7 +15,15 @@ df -h                       # free space
 - Choose the stick in the boot menu of the computer. If it appears twice, take the entry with UEFI.
 - Turn off Secure Boot in the settings of the computer.
 - If the computer has UEFI, turn off legacy mode, also called CSM.
-- Write the image again. On Windows use the mode **DD** in Rufus. A copied file does not work.
+- Write the image again. On Windows use the mode **DD** in Rufus. A copied file only works on a stick with [Ventoy](install.md#using-a-stick-with-ventoy), and only the `.iso`.
+
+### Read errors while the stick starts
+
+The copy on the stick is not complete or the stick is worn out. Compare the checksum of the file on the stick with the one of the original, copy it again and eject the stick before you pull it out. On Windows, this shows the checksum:
+
+```powershell
+Get-FileHash F:\marderlinux.iso
+```
 
 ### Messages of the installer
 
@@ -112,6 +120,14 @@ Open the installed system from the stick as described above. After `chroot`, typ
 This happens when an important part of the start fails, often because of a mistake in `/etc/fstab`. The user `root` has no password, so you cannot log in there. Open the system from the stick and correct the file. For additional disks, use the option `nofail` in `/etc/fstab`, so that a missing disk does not stop the start.
 
 It also happens when the file system of `/` has errors that the start cannot repair. Then start from the stick, do not mount the disk, and run `e2fsck -f` with its partition, for example `e2fsck -f /dev/sda2`. On an encrypted system, open the disk first and use `/dev/mapper/marder-root`.
+
+### The screen stays black after the login
+
+Wait a minute. On a slow computer or without a driver for the graphics card, Plasma needs that long for its first start, and its splash screen may not appear. If nothing comes, press Ctrl+Alt+F3, log in there and look for errors:
+
+```sh
+journalctl --user -b -p err
+```
 
 ## Network
 

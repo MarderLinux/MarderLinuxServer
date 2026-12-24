@@ -1,6 +1,26 @@
 # Using MarderLinuxOS
 
-MarderLinuxOS has two desktops. **KDE Plasma** (package `marder-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished.
+MarderLinuxOS has two desktops. **KDE Plasma** (package `marder-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished. With an open terminal it uses about 750 MB of memory.
+
+## First steps in Plasma
+
+- The marten at the bottom left opens the start menu. Type there to search for programs, files and settings.
+- The dark design is active at first. System Settings under Colors & Themes also has **Marder Light**.
+- Right-click the desktop and choose Desktop and Wallpaper to change the picture. Ten pictures of martens are included.
+- The clock and the symbols for network, sound and brightness are at the bottom right.
+
+Useful keys:
+
+| Key | Action |
+| --- | --- |
+| Super | Start menu |
+| Super + E | File manager |
+| Super + L | Lock the screen |
+| Super + arrow keys | Window on one half of the screen |
+| Alt + Tab | Switch between windows |
+| Print | Picture of the screen |
+
+All keys are in System Settings under Keyboard, and you can change them there.
 
 ## More programs
 
@@ -119,6 +139,7 @@ ssh -t -L 5900:/run/user/1000/marder-view USER@ADDRESS marder-view
 Leave it open and connect a VNC viewer, for example [TigerVNC](https://tigervnc.org), to `localhost:5900`.
 
 With both desktops you can use mouse and keyboard, and Ctrl+C in the SSH window ends it.
+
 ## Printing
 
 In Plasma, open System Settings and then Printers. The small desktop does not contain printing, so install it first:

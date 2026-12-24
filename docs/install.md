@@ -1,8 +1,8 @@
-# Installing MarderLinuxServer
+# Installing MarderLinux
 
-> **Status: early development.** There is no public image yet, and the server edition is not finished. Do not use it for data you cannot lose.
+> **Status: early development.** There is no public image yet, and neither edition is finished. Do not use it for data you cannot lose.
 
-This page takes you from an image file to a running server. The installer works with text and the keyboard only.
+This page takes you from an image file to a running server or desktop. The same image contains both editions. The installer works with text and the keyboard only.
 
 **The installer erases the whole disk you choose.** It cannot keep another system or shrink a partition. Save your data first.
 
@@ -14,6 +14,7 @@ This page takes you from an image file to a running server. The installer works 
 | Start mode | UEFI or the old BIOS mode. An installed disk starts in both. |
 | Secure Boot | Off. The boot files are not signed. |
 | Disk | At least 4 GB for a server and 16 GB with the desktop, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines and many RAID controllers of servers, for example HPE Smart Array. Create the RAID volume in the menu of the controller first. |
+| Memory | 2 GB for the server, better 4 GB or more for KDE Plasma. |
 | Network | Not needed for the installation. Afterwards the server needs a cable, the desktop also supports [WiFi](desktop.md#wifi). |
 | USB stick | 8 GB. Everything on it is erased, except with [Ventoy](#using-a-stick-with-ventoy). |
 
