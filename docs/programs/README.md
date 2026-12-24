@@ -15,3 +15,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [lsof](lsof.md) | Lists open files and connections |
 | [man-db](man-db.md) | Shows manual pages |
 | [nano](nano.md) | Text editor |
+| [screen](screen.md) | Keeps programs running when the connection ends |
