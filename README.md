@@ -2,7 +2,7 @@
 
 An independent Linux distribution for servers and everyday PCs. Every package is built from its original source with our own recipes. You install finished packages and do not have to compile anything.
 
-> **Status: early development.** The server edition installs and starts in a virtual machine, but there is no public download yet. The [roadmap](#roadmap) shows what works and what comes next.
+> **Status: early development.** Both editions install and start in virtual machines, with UEFI and with the old BIOS. The small desktop also runs on a first real computer. There is no public download yet. The [roadmap](#roadmap) shows what works and what comes next.
 
 ## Two editions, one base
 
@@ -66,9 +66,11 @@ Drivers and firmware that are not free software are allowed where hardware needs
 - [x] Base system: boots to a login with systemd
 - [x] Server edition: network, SSH, firewall, text installer
 - [x] Server programs: nginx, PHP, PostgreSQL, Valkey, NFS, RAID, LVM, disk encryption
-- [ ] Containers: Podman
+- [x] Containers: Podman
 - [ ] Package repository: public downloads for both channels
-- [ ] Desktop edition: graphics, sound, desktop, graphical installer
+- [x] Small desktop for old computers: windows, WiFi, sound, Bluetooth
+- [ ] KDE Plasma: all packages are built, tests are running
+- [ ] Graphical installer
 - [ ] Gaming: 32-bit libraries, graphics drivers, Steam
 - [ ] ARM: Raspberry Pi and other boards
 
