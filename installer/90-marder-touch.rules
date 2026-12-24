@@ -1,0 +1,2 @@
+# The installer shows a keyboard on every touchscreen
+ACTION=="add", SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_INPUT_TOUCHSCREEN}=="1", TAG+="systemd", ENV{SYSTEMD_WANTS}+="buffyboard.service"

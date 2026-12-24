@@ -100,6 +100,8 @@ install_loader() {
 	title=$(sed -n 's/^NAME="\(.*\)"$/\1/p' "$root/etc/os-release" 2>/dev/null) || true
 	mkdir -p "$1/EFI/BOOT" "$1/loader/entries" "$1/marder"
 	cp "$root/usr/lib/systemd/boot/efi/systemd-bootx64.efi" "$1/EFI/BOOT/BOOTX64.EFI"
+	# For firmware with 32 bits
+	[ ! -f "$root/usr/lib/grub/i386-efi/bootia32.efi" ] || cp "$root/usr/lib/grub/i386-efi/bootia32.efi" "$1/EFI/BOOT/BOOTIA32.EFI"
 	cp "$kernel" "$1/marder/linux.efi"
 	printf 'default marder.conf\ntimeout 3\n' > "$1/loader/loader.conf"
 	{
@@ -150,7 +152,7 @@ hardware_packages() {
 	done | sort -u
 }
 
-# usb_packages DEVICES, names the firmware for WiFi and Bluetooth adapters in the USB ports
+# usb_packages DEVICES, names the firmware for WiFi and Bluetooth adapters on USB, or SDIO as in tablets
 usb_packages() {
 	for alias in "$1"/*/modalias; do
 		[ -r "$alias" ] || continue
@@ -162,6 +164,13 @@ usb_packages() {
 			*/net/wireless/*|*/bluetooth/*) echo firmware-wireless ;;
 			esac
 		done
+	done | sort -u
+}
+
+# tablet_packages DEVICES, names the firmware for the sound of Atom processors
+tablet_packages() {
+	for device in "$1"/80860F28:* "$1"/808622A8:*; do
+		[ ! -e "$device" ] || echo firmware-sound-intel
 	done | sort -u
 }
 

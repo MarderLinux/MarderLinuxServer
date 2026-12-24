@@ -205,7 +205,7 @@ firmware=$(firmware_packages /sys/bus/pci/drivers; processor_packages /proc/cpui
 if [ "$kind" = desktop ]; then
 	system_name="MarderLinuxOS"
 	packages=${packages:-server $desktop}
-	firmware=$(printf '%s\n' "$firmware" $(hardware_packages /sys/bus/pci/devices) $(usb_packages /sys/bus/usb/devices) | sort -u)
+	firmware=$(printf '%s\n' "$firmware" $(hardware_packages /sys/bus/pci/devices) $(usb_packages /sys/bus/usb/devices) $(usb_packages /sys/bus/sdio/devices) $(tablet_packages /sys/bus/acpi/devices) | sort -u)
 fi
 packages=${packages:-server}
 [ "$ssh" = no ] || packages="$packages openssh"

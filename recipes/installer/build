@@ -1,3 +1,4 @@
 top=$recipe/../..
 install -D -m 755 "$top/installer/marder-install" "$1/usr/bin/marder-install"
 install -D -m 644 "$top/installer/setup.sh" "$1/usr/lib/marder/setup.sh"
+install -D -m 644 "$top/installer/90-marder-touch.rules" "$1/usr/lib/udev/rules.d/90-marder-touch.rules"
