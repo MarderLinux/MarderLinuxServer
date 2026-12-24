@@ -641,6 +641,17 @@ install_kernel() {
 	sync
 }
 
+# The computer starts a copy of the boot loader. Another one with the same name is left alone
+install_boot_loader() {
+	new=$root/usr/lib/systemd/boot/efi/systemd-bootx64.efi
+	old=$root/boot/EFI/BOOT/BOOTX64.EFI
+	[ -f "$new" ] && [ -f "$old" ] && ! cmp -s "$new" "$old" || return 0
+	grep -qa '#### LoaderInfo: systemd-boot' "$old" || return 0
+	cp "$new" "$old.new"
+	sync
+	mv -f "$old.new" "$old"
+	sync
+}
 # The list of changes stays until all of this is done
 triggers() {
 	[ -s "$db/changed" ] || return 0
@@ -662,6 +673,7 @@ triggers() {
 			install_kernel "$root/usr/lib/modules/$kernel/vmlinuz"
 		fi
 	done
+	! grep -Fqx /usr/lib/systemd/boot/efi/systemd-bootx64.efi "$db/changed" || install_boot_loader
 	# Only encrypted systems have an initramfs. It contains these programs and their libraries
 	[ ! -f "$root/boot/marder/initramfs.img" ] ||
 		trigger '^/usr/\(bin/\(bash\|cryptsetup\|findfs\|loadkeys\|mount\|sleep\|switch_root\|marder-initramfs\)$\|lib/[^/]*\.so\)' \

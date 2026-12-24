@@ -374,6 +374,22 @@ echo /usr/lib/libx.so.1 > "$root/var/lib/emperor/changed"
 e install base
 ok "a system without encryption gets no initramfs" [ ! -e "$root/boot/marder/initramfs.img" ]
 rm -f "$root/usr/bin/marder-initramfs"
+loader=$root/usr/lib/systemd/boot/efi; mkdir -p "$loader" "$root/boot/EFI/BOOT"
+started=$root/boot/EFI/BOOT/BOOTX64.EFI
+echo '#### LoaderInfo: systemd-boot 2 ####' > "$loader/systemd-bootx64.efi"
+echo '#### LoaderInfo: systemd-boot 1 ####' > "$started"
+renew() { echo "$1" > "$root/var/lib/emperor/changed"; e install base; }
+renew /usr/bin/other
+ok "the boot loader stays when it did not change" grep -q 'boot 1' "$started"
+renew /usr/lib/systemd/boot/efi/systemd-bootx64.efi
+ok "a new boot loader is copied" cmp "$loader/systemd-bootx64.efi" "$started"
+echo "other loader" > "$started"
+renew /usr/lib/systemd/boot/efi/systemd-bootx64.efi
+ok "another boot loader is left alone" grep -q other "$started"
+rm "$started"
+renew /usr/lib/systemd/boot/efi/systemd-bootx64.efi
+ok "nothing is added where there is none" [ ! -e "$started" ]
+rm -r "$loader" "$root/boot/EFI"
 ln -s "$dir/outside" "$root/usr/share/app"; mkdir "$dir/outside"
 recipe outside 1.0 "" <<'EOF'
 mkdir -p "$1/usr/share/app"
