@@ -71,7 +71,7 @@ make_iso() {
 	mkfs.fat -F 16 -n MARDER-EFI "$work/efi.img" >/dev/null
 	mkdir "$work/mnt"
 	mount -t vfat -o loop "$work/efi.img" "$work/mnt"
-	cp -R "$tree/EFI" "$tree/loader" "$tree/marder" "$work/mnt/"
+	cp -R "$tree/EFI" "$tree/loader" "$tree/marder" "$tree/grub" "$work/mnt/"
 	umount "$work/mnt"
 	mv "$work/efi.img" "$tree/live/efi.img"
 	cp "$root/usr/lib/grub/i386-pc/cdcore.img" "$tree/grub/"

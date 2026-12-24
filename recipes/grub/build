@@ -2,6 +2,7 @@
 unset CFLAGS CXXFLAGS
 # With --image-base new linkers put the ELF header in front of the start address
 export ax_cv_check_ldflags___Wl___image_base_0x400000=no
+cp -a . ../efi
 ./configure --prefix=/usr --target=i386 --with-platform=pc --disable-werror --disable-nls \
 	--disable-efiemu --disable-grub-mkfont --disable-grub-mount --disable-device-mapper --disable-libzfs
 make
@@ -13,3 +14,11 @@ make
 	normal linux blsuki test echo ls cat search configfile reboot halt help minicmd sleep
 install -d "$1/usr/lib/grub/i386-pc"
 install -m 644 grub-core/boot.img core.img cdcore.img "$1/usr/lib/grub/i386-pc"
+# Some tablets have a processor with 64 bits and firmware with 32 bits
+cd ../efi
+./configure --prefix=/usr --target=i386 --with-platform=efi --disable-werror --disable-nls \
+	--disable-efiemu --disable-grub-mkfont --disable-grub-mount --disable-device-mapper --disable-libzfs
+make
+./grub-mkimage -d grub-core -O i386-efi -o bootia32.efi -p /grub part_gpt part_msdos fat iso9660 \
+	normal linux blsuki test echo ls cat search configfile reboot halt help minicmd sleep efi_gop efi_uga video gfxterm
+install -D -m 644 bootia32.efi "$1/usr/lib/grub/i386-efi/bootia32.efi"
