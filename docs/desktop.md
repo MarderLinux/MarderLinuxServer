@@ -58,7 +58,7 @@ Both launchers need a Microsoft account that owns Minecraft. Together, the four 
 
 The programs start in a new installation, and OBS records. Playing itself depends on the graphics card: AMD and Intel work with the drivers that are included. For NVIDIA there is only the free driver nouveau so far, which is much slower with many cards.
 
-The launchers need X11. Plasma supports it, the small desktop does not.
+The launchers need X11. Plasma supports it. On the small desktop, add it with `sudo emperor install xwayland` and start the desktop again.
 ## The small desktop
 
 The rest of this page is about the **small desktop** (package `marder-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. If you have Plasma, add it with `sudo emperor install marder-desktop`. Log in on the screen and type:
