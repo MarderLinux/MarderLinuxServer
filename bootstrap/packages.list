@@ -578,6 +578,7 @@ flatpak-kcm
 discover
 steam-devices
 marder-plasma
+xdg-desktop-portal-wlr
 marder-light
 mariadb
 nodejs

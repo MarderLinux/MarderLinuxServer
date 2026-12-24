@@ -21,6 +21,7 @@ udisks2
 vulkan-loader
 xdg-desktop-portal
 xdg-desktop-portal-kde
+xdg-desktop-portal-wlr
 xdg-user-dirs
 xdg-utils
 xwayland
