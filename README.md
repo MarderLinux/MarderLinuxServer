@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building firefox**
+**Building plasma-nm**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `##################..` | 520 of 574 |
+| 3. Packages | `##################..` | 535 of 574 |
 
-Last check: 2026-12-24 04:14 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 04:25 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
