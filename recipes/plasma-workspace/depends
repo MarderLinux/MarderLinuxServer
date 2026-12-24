@@ -1,4 +1,5 @@
 accountsservice
+baloo
 bash
 dbus
 fontconfig
@@ -21,6 +22,7 @@ kdbusaddons
 kde-cli-tools
 kdeclarative
 kded
+kfilemetadata
 kglobalaccel
 kguiaddons
 kholidays

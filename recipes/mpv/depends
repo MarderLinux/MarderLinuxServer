@@ -1,4 +1,5 @@
 alsa-lib
+curl
 ffmpeg
 glibc
 hicolor-icon-theme
@@ -14,6 +15,7 @@ libpulse
 libva
 libxkbcommon
 lua52
+mesa
 pipewire
 vulkan-loader
 wayland

@@ -4,5 +4,6 @@ libx11
 libxcb
 libxfixes
 qt6-base
+qt6-declarative
 wayland
 xcb-util-keysyms

@@ -1,3 +1,5 @@
 gcc-libs
 glibc
+karchive
+openjpeg2
 qt6-base

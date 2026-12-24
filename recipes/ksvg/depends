@@ -5,5 +5,6 @@ kcolorscheme
 kconfig
 kcoreaddons
 kguiaddons
+kirigami
 qt6-base
 qt6-svg

@@ -118,6 +118,8 @@ parted
 wget
 dnsmasq
 bash-completion
+attr
+acl
 vim
 groff
 libpipeline
@@ -211,8 +213,6 @@ wlr-randr
 marder-backgrounds
 installer
 linux
-attr
-acl
 base
 server
 development
@@ -364,9 +364,9 @@ libvpx
 libunibreak
 libass
 ffmpeg
-qt6-multimedia
 qt6-sensors
 qt6-quick3d
+qt6-multimedia
 qca
 networkmanager-qt
 qt6-location

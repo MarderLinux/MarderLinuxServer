@@ -1,4 +1,4 @@
-./configure --prefix=/usr --with-features=huge --enable-gui=no --without-x --with-tlib=ncursesw --enable-multibyte \
+./configure --prefix=/usr --with-features=huge --enable-gui=no --without-x --with-wayland=no --enable-pixman=no --with-tlib=ncursesw --enable-multibyte \
 	--disable-nls --disable-gpm --disable-canberra --disable-libsodium --disable-selinux --with-compiledby=MarderLinuxServer
 make
 make DESTDIR="$1" STRIP=true install

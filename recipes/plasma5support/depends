@@ -12,6 +12,9 @@ knotifications
 kservice
 kunitconversion
 libksysguard
+networkmanager
+networkmanager-qt
+plasma-activities
 qt6-base
 qt6-declarative
 solid
