@@ -1,8 +1,8 @@
-# Installing MarderLinuxServer
+# Installing MarderLinux
 
 > **Status: early development.** There is no public image yet, and the server edition is not finished. Do not use it for data you cannot lose.
 
-This page takes you from an image file to a running server. The installer works with text and the keyboard only.
+This page takes you from an image file to a running server or desktop. The same image contains both editions. The installer works with text and the keyboard only.
 
 **The installer erases the whole disk you choose.** It cannot keep another system or shrink a partition. Save your data first.
 
