@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `###################.` | 573 of 574 |
 
-Last check: 2026-12-24 06:48 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 07:19 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,16 +70,16 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 07:13 | recipes: name every library that a package uses, with a test that finds missing ones; vim: no parts of a desktop |
+| 24.12. 07:11 | zram, avahi, networkmanager: start without errors on an installed Plasma |
+| 24.12. 06:51 | foot: only one entry in the program search |
+| 24.12. 06:48 | docs: the packages are online |
 | 24.12. 06:38 | emperor-build: take a source from our copies when the download is gone or has changed |
 | 24.12. 06:26 | plasma: login screen in our colours, nothing covers the login any more |
 | 24.12. 05:52 | base: access lists, so that users reach their game controllers, cameras and the log |
 | 24.12. 05:27 | readme: what works now |
 | 24.12. 04:49 | gnupg: without its manual; appstream: the archive has one more directory |
 | 24.12. 04:47 | libassuan: correct the header, gnupg could not be built |
-| 24.12. 02:49 | installed systems know the address of the updates and the keys of the distribution |
-| 24.12. 02:05 | firmware-wireless: cards from Marvell, as in older Surface devices |
-| 24.12. 02:00 | docs: licence texts in recipes |
-| 24.12. 02:00 | recipes: name hidden licence texts, our own packages carry our licence |
 
 ## Screenshots
 
