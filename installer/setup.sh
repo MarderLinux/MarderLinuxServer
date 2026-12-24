@@ -150,6 +150,21 @@ hardware_packages() {
 	done | sort -u
 }
 
+# usb_packages DEVICES, names the firmware for WiFi and Bluetooth adapters in the USB ports
+usb_packages() {
+	for alias in "$1"/*/modalias; do
+		[ -r "$alias" ] || continue
+		read -r alias < "$alias"
+		# Bluetooth of Intel belongs to a WiFi card that is found on the PCI bus
+		case $alias in usb:v8087*) continue ;; esac
+		for module in $(modprobe -qR "$alias"); do
+			case $(modinfo -F filename "$module" 2>/dev/null) in
+			*/net/wireless/*|*/bluetooth/*) echo firmware-wireless ;;
+			esac
+		done
+	done | sort -u
+}
+
 little_endian() {
 	value=$1
 	for _ in 1 2 3 4 5 6 7 8; do

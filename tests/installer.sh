@@ -206,6 +206,21 @@ rm -r "$dir/drivers/bnx2"
 mkdir -p "$dir/drivers/r8169/0000:04:00.0"
 ok "firmware for Realtek network cards" [ "$(firmware_for)" = firmware-network ]
 
+# The answers of modprobe and modinfo do not depend on the kernel of this computer
+usb_for() {
+	sh -c '. "$1/installer/setup.sh"
+		modprobe() { case $2 in *p5370*) echo rt2800usb ;; usb:*icE0*) echo btusb ;; *) echo usbhid ;; esac; }
+		modinfo() { case $3 in rt2800usb) d=net/wireless ;; btusb) d=bluetooth ;; *) d=hid ;; esac; echo "/kernel/drivers/$d/$3.ko"; }
+		usb_packages "$2"' sh "$top" "$dir/usb"
+}
+mkdir -p "$dir/usb/1-1:1.0" "$dir/usb/1-2:1.0" "$dir/usb/usb1"
+echo usb:v046DpC31Cd0110dc00dsc00dp00ic03isc01ip01in00 > "$dir/usb/1-1:1.0/modalias"
+echo usb:v8087p0A2Bd0010dcE0dsc01dp01icE0isc01ip01in00 > "$dir/usb/1-2:1.0/modalias"
+ok "no firmware for a keyboard and Bluetooth of Intel" [ -z "$(usb_for)" ]
+mkdir "$dir/usb/1-3:1.0"
+echo usb:v148Fp5370d0101dc00dsc00dp00icFFiscFFipFFin00 > "$dir/usb/1-3:1.0/modalias"
+ok "firmware for a WiFi stick" [ "$(usb_for)" = firmware-wireless ]
+
 # device NUMBER CLASS VENDOR
 device() {
 	mkdir -p "$dir/devices/$1"
@@ -288,6 +303,11 @@ if grep -Eq '^marder-(desktop|plasma)[[:space:]]' "$repo/index"; then
 	refused "the desktop on a small disk" "smaller than 16 GB" system=desktop
 else
 	refused "a desktop without its packages" "no packages for the desktop" system=desktop
+fi
+if grep -q '^marder-light[[:space:]]' "$repo/index"; then
+	refused "the light desktop on a small disk" "smaller than 16 GB" system=light
+else
+	refused "the light desktop without its packages" "no packages for the" system=light
 fi
 refused "a package that is not there" "not on this medium, nothing was changed: not-there" "packages=server not-there"
 refused "an unknown keyboard" "answer for keymap" keymap=de-latin

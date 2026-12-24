@@ -92,7 +92,7 @@ is_keymap() {
 is_locale() { [[ $1 =~ ^(C|en_US|de_DE)\.UTF-8$ ]] || bad "Type en_US.UTF-8, de_DE.UTF-8 or C.UTF-8."; }
 is_channel() { [[ $1 = rolling || $1 = stable ]] || bad "Type rolling or stable."; }
 is_yes_no() { [[ $1 = yes || $1 = no ]] || bad "Type yes or no."; }
-is_system() { [[ $1 = server || $1 = desktop ]] || bad "Type server or desktop."; }
+is_system() { [[ $1 = server || $1 = desktop || $1 = light ]] || bad "Type server, desktop or light."; }
 is_text() { [ -n "$1" ]; }
 
 # Opening the disk alone with wipefs also finds LVM, RAID and encryption, it writes nothing
@@ -152,10 +152,23 @@ system_name=MarderLinuxServer
 kind=server
 desktop=marder-desktop
 ! available marder-plasma || desktop=marder-plasma
-if available "$desktop"; then
-	ask system "System: server (MarderLinuxServer) or desktop (MarderLinuxOS)" server is_system
+if available marder-light && available marder-plasma; then
+	if [ -z "$answers" ]; then
+		echo "server   MarderLinuxServer, without a desktop"
+		echo "desktop  MarderLinuxOS with KDE Plasma, for computers with 4 GB of memory or more"
+		echo "light    MarderLinuxOS with a small desktop, for computers with little memory"
+	fi
+	ask system "System" server is_system
 	kind=$system
-elif [ -n "$answers" ] && [ "$(given system)" = desktop ]; then
+	if [ "$kind" = light ]; then
+		kind=desktop
+		desktop=marder-light
+	fi
+elif available "$desktop"; then
+	ask system "System: server (MarderLinuxServer) or desktop (MarderLinuxOS)" server is_system
+	[ "$system" != light ] || die "this medium has no packages for the light desktop"
+	kind=$system
+elif [ -n "$answers" ] && [ "$(given system)" != server ] && [ -n "$(given system)" ]; then
 	die "this medium has no packages for the desktop"
 fi
 ask keymap "Keyboard" us is_keymap
@@ -192,7 +205,7 @@ firmware=$(firmware_packages /sys/bus/pci/drivers; processor_packages /proc/cpui
 if [ "$kind" = desktop ]; then
 	system_name="MarderLinuxOS"
 	packages=${packages:-server $desktop}
-	firmware=$(printf '%s\n' "$firmware" $(hardware_packages /sys/bus/pci/devices) | sort -u)
+	firmware=$(printf '%s\n' "$firmware" $(hardware_packages /sys/bus/pci/devices) $(usb_packages /sys/bus/usb/devices) | sort -u)
 fi
 packages=${packages:-server}
 [ "$ssh" = no ] || packages="$packages openssh"
