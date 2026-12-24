@@ -33,9 +33,9 @@ Rectangle {
     Rectangle {
         anchors.fill: parent
         gradient: Gradient {
-            GradientStop { position: 0.0; color: "#800a0714" }
-            GradientStop { position: 0.45; color: "#140a0714" }
-            GradientStop { position: 1.0; color: "#b80a0714" }
+            GradientStop { position: 0.0; color: "#80120b07" }
+            GradientStop { position: 0.45; color: "#14120b07" }
+            GradientStop { position: 1.0; color: "#b8120b07" }
         }
     }
 
@@ -57,7 +57,7 @@ Rectangle {
         font.pixelSize: 16
         background: Rectangle {
             radius: 24
-            color: "#d91a1626"
+            color: "#d9241810"
             border.width: parent.activeFocus ? 2 : 1
             border.color: root.failed ? "#e8697d" : parent.activeFocus ? "#f0982f" : "#33ffeccc"
         }
@@ -71,7 +71,9 @@ Rectangle {
 
         Field {
             id: user
-            text: userModel.lastUser
+            // The only user of a new computer does not have to type the name
+            text: userModel.lastUser !== "" ? userModel.lastUser
+                : userModel.count === 1 ? userModel.data(userModel.index(0, 0), Qt.UserRole + 1) : ""
             placeholderText: qsTr("User")
             onAccepted: password.forceActiveFocus()
         }
@@ -97,22 +99,84 @@ Rectangle {
         }
     }
 
+    component Small: Button {
+        id: small
+        implicitHeight: 38
+        leftPadding: 18
+        rightPadding: 18
+        font.pixelSize: 14
+        background: Rectangle {
+            radius: 19
+            color: small.down ? "#5a3a1f" : small.hovered ? "#e63a2718" : "#d9241810"
+            border.width: small.activeFocus ? 2 : 1
+            border.color: small.activeFocus ? "#f0982f" : "#33ffeccc"
+        }
+        contentItem: Text {
+            text: small.text
+            color: "#f7ecdc"
+            font: small.font
+            horizontalAlignment: Text.AlignHCenter
+            verticalAlignment: Text.AlignVCenter
+        }
+    }
+
+    // At the top, so that the row never covers the login on small screens
     Row {
         anchors.right: parent.right
-        anchors.bottom: parent.bottom
-        anchors.margins: root.height * 0.05
-        spacing: 12
+        anchors.top: parent.top
+        anchors.margins: root.height * 0.035
+        spacing: 10
 
         ComboBox {
             id: session
-            width: 230
+            width: 210
+            implicitHeight: 38
+            leftPadding: 18
+            font.pixelSize: 14
             model: sessionModel
             textRole: "name"
             currentIndex: sessionModel.lastIndex
+            background: Rectangle {
+                radius: 19
+                color: session.hovered ? "#e63a2718" : "#d9241810"
+                border.width: session.activeFocus ? 2 : 1
+                border.color: session.activeFocus ? "#f0982f" : "#33ffeccc"
+            }
+            contentItem: Text {
+                text: session.displayText
+                color: "#f7ecdc"
+                font: session.font
+                elide: Text.ElideRight
+                verticalAlignment: Text.AlignVCenter
+            }
+            indicator: Text {
+                x: session.width - width - 16
+                anchors.verticalCenter: parent.verticalCenter
+                text: "\u25be"
+                color: "#f0982f"
+                font.pixelSize: 14
+            }
+            delegate: ItemDelegate {
+                id: entry
+                required property int index
+                required property string name
+                width: session.width
+                height: 38
+                highlighted: session.highlightedIndex === index
+                background: Rectangle { color: entry.highlighted ? "#5a3a1f" : "transparent" }
+                contentItem: Text {
+                    text: entry.name
+                    color: "#f7ecdc"
+                    font: session.font
+                    elide: Text.ElideRight
+                    verticalAlignment: Text.AlignVCenter
+                }
+            }
+            popup.background: Rectangle { color: "#f2241810"; border.color: "#33ffeccc" }
         }
-        Button { text: qsTr("Sleep"); visible: sddm.canSuspend; onClicked: sddm.suspend() }
-        Button { text: qsTr("Restart"); visible: sddm.canReboot; onClicked: sddm.reboot() }
-        Button { text: qsTr("Shut down"); visible: sddm.canPowerOff; onClicked: sddm.powerOff() }
+        Small { text: qsTr("Sleep"); visible: sddm.canSuspend; onClicked: sddm.suspend() }
+        Small { text: qsTr("Restart"); visible: sddm.canReboot; onClicked: sddm.reboot() }
+        Small { text: qsTr("Shut down"); visible: sddm.canPowerOff; onClicked: sddm.powerOff() }
     }
 
     Component.onCompleted: (user.text === "" ? user : password).forceActiveFocus()
