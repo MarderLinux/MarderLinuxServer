@@ -1,3 +1,6 @@
+# Services for sharing the screen and for choosing files wait for this
+dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE XDG_CONFIG_DIRS QT_QPA_PLATFORMTHEME >/dev/null 2>&1
+systemctl --user start marder-session.target >/dev/null 2>&1
 marder-background
 if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/mako/config" ]; then mako; else mako -c /etc/xdg/mako/config; fi >/dev/null 2>&1 &
 # Locks the screen after ten minutes and before the computer sleeps

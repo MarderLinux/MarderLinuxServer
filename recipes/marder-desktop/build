@@ -9,6 +9,7 @@ install -m 644 "$top/foot.ini" "$1/etc/xdg/foot/foot.ini"
 install -D -m 644 "$top/fuzzel.ini" "$1/etc/xdg/fuzzel/fuzzel.ini"
 install -D -m 644 "$top/mako" "$1/etc/xdg/mako/config"
 install -D -m 644 "$top/swaylock" "$1/etc/swaylock/config"
+install -D -m 644 "$top/marder-session.target" "$1/usr/lib/systemd/user/marder-session.target"
 mkdir -p "$1/usr/lib/systemd/system-preset"
 printf 'enable iwd.service\nenable bluetooth.service\n' > "$1/usr/lib/systemd/system-preset/80-marder-desktop.preset"
 # Sorted after Plasma, so the login window offers Plasma first
