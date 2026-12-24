@@ -1,0 +1,9 @@
+# Same source as util-linux, which is built before pam
+./configure $options --disable-all-programs --enable-runuser --enable-setpriv --without-python --without-systemd
+make runuser setpriv
+install -D -m 755 -t "$1/usr/bin" runuser setpriv
+install -D -m 644 -t "$1/usr/share/man/man1" login-utils/runuser.1 sys-utils/setpriv.1
+install -D -m 644 -t "$1/usr/share/bash-completion/completions" bash-completion/setpriv
+mkdir -p "$1/etc/pam.d"
+printf 'auth sufficient pam_rootok.so\nsession required pam_limits.so\nsession required pam_unix.so\n' > "$1/etc/pam.d/runuser"
+printf 'auth sufficient pam_rootok.so\nsession include system-auth\n' > "$1/etc/pam.d/runuser-l"

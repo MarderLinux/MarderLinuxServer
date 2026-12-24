@@ -27,6 +27,7 @@ nano
 nftables
 pam
 procps
+runuser
 sed
 shadow
 sudo

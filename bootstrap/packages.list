@@ -213,6 +213,8 @@ wlr-randr
 marder-backgrounds
 installer
 linux
+libcap-ng
+runuser
 base
 server
 development
@@ -241,7 +243,6 @@ boost
 lz4
 postgresql
 rsync
-libcap-ng
 liburing
 jemalloc
 libuv
