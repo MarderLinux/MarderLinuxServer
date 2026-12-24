@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `###################.` | 573 of 574 |
 
-Last check: 2026-12-24 09:52 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 10:22 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 10:01 | readme: KDE Plasma runs |
 | 24.12. 09:01 | plasma: preview of the light design |
 | 24.12. 09:00 | plasma: warm colours in the light design |
 | 24.12. 08:29 | plasma: terminal, splash screen and preview in our colours, fastfetch; discover finds its libraries |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 06:48 | docs: the packages are online |
 | 24.12. 06:38 | emperor-build: take a source from our copies when the download is gone or has changed |
 | 24.12. 06:26 | plasma: login screen in our colours, nothing covers the login any more |
-| 24.12. 05:52 | base: access lists, so that users reach their game controllers, cameras and the log |
 
 ## Screenshots
 
