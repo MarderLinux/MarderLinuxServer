@@ -15,7 +15,7 @@ df -h                       # free space
 - Choose the stick in the boot menu of the computer. If it appears twice, take the entry with UEFI.
 - Turn off Secure Boot in the settings of the computer.
 - If the computer has UEFI, turn off legacy mode, also called CSM.
-- Write the image again. On Windows use the mode **DD** in Rufus. A copied file does not work.
+- Write the image again. On Windows use the mode **DD** in Rufus. A copied file only works on a stick with [Ventoy](install.md#using-a-stick-with-ventoy), and only the `.iso`.
 
 ### Messages of the installer
 
