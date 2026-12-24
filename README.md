@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building linux-firmware**
+**Building plasma5support**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `################....` | 477 of 574 |
+| 3. Packages | `################....` | 478 of 573 |
 
-Last check: 2026-12-24 02:11 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 02:21 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
