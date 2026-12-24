@@ -1,0 +1,27 @@
+rm -rf lvgl
+mkdir lvgl
+tar -xf "$SOURCES"/lvgl-ceadda8a468b7d5fa6ba973bd82cf610166278d8.tar.gz -C lvgl --strip-components=1
+cd buffyboard
+# The console clears the whole screen from time to time, so the keyboard draws itself again every second
+sed -i '/^static void terminal_resize_timer_cb(.*) {/a\    lv_obj_invalidate(lv_screen_active());' main.c
+grep -A 1 '^static void terminal_resize_timer_cb(.*) {' main.c | grep -q lv_obj_invalidate
+meson setup build --prefix=/usr --buildtype=release --wrap-mode=nodownload
+ninja -C build
+DESTDIR="$1" ninja -C build install
+printf '[theme]\ndefault=breezy-dark\n' > ../buffyboard.conf
+install -D -m 644 ../buffyboard.conf "$1/etc/buffyboard.conf"
+mkdir -p "$1/usr/lib/systemd/system"
+cat > "$1/usr/lib/systemd/system/buffyboard.service" <<'EOF'
+[Unit]
+Description=Keyboard on the touchscreen for the text console
+StartLimitIntervalSec=0
+
+[Service]
+ExecStartPre=-/usr/bin/modprobe uinput
+ExecStart=/usr/bin/buffyboard
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
+EOF

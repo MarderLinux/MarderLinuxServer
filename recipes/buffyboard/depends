@@ -1,0 +1,5 @@
+glibc
+inih
+libinput
+libxkbcommon
+systemd-libs
