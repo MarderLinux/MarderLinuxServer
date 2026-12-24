@@ -26,3 +26,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | Program | |
 | --- | --- |
 | [7zip](7zip.md) | Packs and unpacks 7z, zip and many other archives |
+| [curl](curl.md) | Transfers files over the network |
