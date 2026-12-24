@@ -121,6 +121,7 @@ ssh -t -L 5900:/run/user/1000/marder-view USER@ADDRESS marder-view
 Leave it open and connect a VNC viewer, for example [TigerVNC](https://tigervnc.org), to `localhost:5900`. You see the desktop and can use it with mouse and keyboard. Ctrl+C ends it.
 
 The picture only goes through SSH. Nothing else can connect to it from the network.
+
 ## Printing
 
 In Plasma, open System Settings and then Printers. The small desktop does not contain printing, so install it first:
