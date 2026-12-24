@@ -96,3 +96,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | Program | |
 | --- | --- |
 | [exiv2](exiv2.md) | Reads the details of photos |
+| [ffmpeg](ffmpeg.md) | Plays, records and converts almost every video and sound |
