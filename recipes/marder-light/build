@@ -10,6 +10,13 @@ install -D -m 644 "$top/plasma/color-schemes/MarderDark.colors" "$1/usr/share/ma
 printf '\n[Icons]\nTheme=breeze-dark\n\n[KDE]\nwidgetStyle=Breeze\n' >> "$1/usr/share/marder-light/xdg/kdeglobals"
 grep -q '^ColorScheme=' "$1/usr/share/marder-light/xdg/kdeglobals"
 install -d "$1/usr/lib/systemd/system-preset"
-echo 'enable sddm.service' > "$1/usr/lib/systemd/system-preset/80-marder-light.preset"
+printf 'enable sddm.service\nenable avahi-daemon.service\n' > "$1/usr/lib/systemd/system-preset/80-marder-light.preset"
+mkdir -p "$1/usr/lib/systemd/coredump.conf.d" "$1/etc/nftables.d"
+printf '[Coredump]\nProcessSizeMax=256M\nExternalSizeMax=256M\n' > "$1/usr/lib/systemd/coredump.conf.d/50-marder-light.conf"
+# Finds printers and other computers of the local network by name
+cat > "$1/etc/nftables.d/marder-light-mdns.nft" <<'EOF'
+add rule inet filter input ip daddr 224.0.0.251 udp dport 5353 accept
+add rule inet filter input ip6 daddr ff02::fb udp dport 5353 accept
+EOF
 # The rights of a checkout depend on the umask
 chmod -R u=rwX,go=rX "$1"

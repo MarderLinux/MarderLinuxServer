@@ -10,6 +10,7 @@ layer-shell-qt
 marder-desktop
 mpv
 noto-emoji
+nss-mdns
 plasma-integration
 polkit-kde-agent
 python
