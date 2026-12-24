@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building print-manager**
+**Building mariadb**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `###################.` | 555 of 574 |
+| 3. Packages | `###################.` | 573 of 574 |
 
-Last check: 2026-12-24 04:45 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 04:55 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,8 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 04:49 | gnupg: without its manual; appstream: the archive has one more directory |
+| 24.12. 04:47 | libassuan: correct the header, gnupg could not be built |
 | 24.12. 02:49 | installed systems know the address of the updates and the keys of the distribution |
 | 24.12. 02:05 | firmware-wireless: cards from Marvell, as in older Surface devices |
 | 24.12. 02:00 | docs: licence texts in recipes |
@@ -78,8 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 01:46 | emperor-build: directories of a part keep their rights |
 | 24.12. 01:44 | desktop: marder-view shows the small desktop on another computer through SSH |
 | 24.12. 01:42 | docs: ISO images and sticks with Ventoy |
-| 24.12. 01:40 | readme: the old names are gone |
-| 24.12. 01:39 | installer: offer to turn the computer off before the medium is removed |
 
 ## Screenshots
 
