@@ -1,0 +1,10 @@
+cairo
+fontconfig
+freetype
+gcc-libs
+gdk-pixbuf
+glib
+glibc
+harfbuzz
+libxml2
+pango
