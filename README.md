@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `################....` | 470 of 570 |
 
-Last check: 2026-12-24 00:48 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 01:18 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 00:58 | Replace the moth with ten marten backgrounds and brown colors, marder-background changes them |
 | 24.12. 00:41 | Add a draft of the background with the marten |
 | 24.12. 00:39 | qt6-base: build with cups, xdg-desktop-portal-kde needs it for printing |
 | 24.12. 00:27 | Use the new name MarderLinux |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 23.12. 21:35 | installer: reserve the user name uuidd |
 | 23.12. 21:33 | image.sh: write ISO images that also start from sticks with Ventoy |
 | 23.12. 21:33 | tests: unknown keyboards, missing dependencies on the medium and capabilities without a program |
-| 23.12. 21:25 | docbook-xsl: install the file VERSION, kdoctools looks for it |
 
 ## Screenshots
 
