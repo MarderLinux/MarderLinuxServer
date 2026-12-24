@@ -1,5 +1,8 @@
 # Steps shared by the installer and the image script
 
+# Where installed systems get their updates
+online='https://github.com/MarderLinux/packages/releases/download/{channel}-{arch}'
+
 die() { echo "error: $*" >&2; exit 1; }
 
 inside() { chroot "$root" /usr/bin/env -i PATH=/usr/bin LC_ALL=C "$@"; }
@@ -32,7 +35,7 @@ install_packages() {
 	later_channel=$3
 	shift 3
 	sh "$emperor" --root "$root" -y install "$@"
-	echo "channel=$later_channel" > "$root/etc/emperor/emperor.conf"
+	printf 'channel=%s\nserver=%s\n' "$later_channel" "$online" > "$root/etc/emperor/emperor.conf"
 	rm -rf "$root/var/cache/emperor" "$root/etc/emperor/emperor.conf.new"
 }
 

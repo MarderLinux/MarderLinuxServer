@@ -176,6 +176,9 @@ check_system() {
 	ok "time zone" [ "$(readlink "$mnt/etc/localtime")" = "../usr/share/zoneinfo/$5" ]
 	ok "time zone exists" [ -f "$mnt/usr/share/zoneinfo/$5" ]
 	ok "channel" [ "$(sed -n 's/^channel=//p' "$mnt/etc/emperor/emperor.conf")" = "$channel" ]
+	ok "address of the updates" grep -qx 'server=https://github.com/MarderLinux/packages/releases/download/{channel}-{arch}' "$mnt/etc/emperor/emperor.conf"
+	ok "keys of the distribution" [ -s "$mnt/etc/emperor/keys/marder.pem" -a -s "$mnt/etc/emperor/keys/marder-spare.pem" ]
+	no "no setting is there twice" ls "$mnt"/etc/emperor/keys/*.new "$mnt"/etc/emperor/*.new
 	ok "machine-id exists" [ -f "$mnt/etc/machine-id" ]
 	no "machine-id is empty" [ -s "$mnt/etc/machine-id" ]
 	ok "user is in wheel" in_wheel "$2"

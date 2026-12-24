@@ -44,9 +44,12 @@ fi
 [ -f "$repository/index" ] || die "no packages in $repository"
 repository=$(cd "$repository" && pwd)
 if [ -z "$key" ]; then
+	# The medium can have several keys, one of them belongs to its packages
 	for file in /etc/emperor/keys/*.pem; do
-		[ -z "$key" ] || die "there are several keys, choose one with --key"
+		openssl pkeyutl -verify -rawin -pubin -inkey "$file" -in "$repository/index" \
+			-sigfile "$repository/index.sig" >/dev/null 2>&1 || continue
 		key=$file
+		break
 	done
 fi
 [ -f "$key" ] || die "no public key for the packages"

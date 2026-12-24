@@ -225,5 +225,5 @@ sudo marder-install --answers answers.txt
 | Option | Meaning |
 | --- | --- |
 | `--repository DIR` | Take the packages from this directory instead of `/usr/share/marder/repository` |
-| `--key FILE` | Check the packages with this public key. The name must end with `.pem`. Without the option the installer uses the key in `/etc/emperor/keys`, if there is exactly one. |
+| `--key FILE` | Check the packages with this public key. The name must end with `.pem`. Without the option the installer looks for the right one in `/etc/emperor/keys`. |
 | `--help` | Show a short help |

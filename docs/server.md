@@ -10,23 +10,20 @@ Example values such as `anna` or `192.168.1.50` have to be replaced with your ow
 
 ## Updates
 
-The package manager is called emperor. It gets packages from one server, which you enter once. Open the settings:
+The package manager is called emperor. The address of the packages and the public keys are set during the installation. **There are no public packages yet**, so `emperor update` cannot fetch anything until then.
+
+To use another repository, open the settings:
 
 ```sh
 sudo nano /etc/emperor/emperor.conf
 ```
-
-Add the line with `server`, so that the file looks like this:
 
 ```
 channel=rolling
 server=https://example.org/{channel}/{arch}
 ```
 
-emperor replaces `{channel}` and `{arch}` itself. A directory on the same machine works too, for example `server=file:///srv/packages`.
-
-The public key of the repository must be in `/etc/emperor/keys` and its name must end with `.pem`. The key from the installation is already there.
-
+emperor replaces `{channel}` and `{arch}` itself. A directory on the same machine works too, for example `server=file:///srv/packages`. The public key of the repository must be in `/etc/emperor/keys` and its name must end with `.pem`.
 Bring the system up to date:
 
 ```sh

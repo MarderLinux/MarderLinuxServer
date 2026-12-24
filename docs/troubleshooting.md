@@ -23,13 +23,12 @@ df -h                       # free space
 | --- | --- |
 | `this needs root rights` | Start it with `sudo marder-install`. |
 | `no packages in /usr/share/marder/repository` | The image was made without `INSTALLER=1`. Use another image or name the directory with `--repository`. |
-| `no public key for the packages` | Name the key with `--key FILE`. |
+| `no public key for the packages` | None of the keys in `/etc/emperor/keys` belongs to the packages. Name the right one with `--key FILE`. |
 | `/dev/... is in use` | Something on this disk is mounted, or a volume of an old system (LVM) is open: close it with `sudo vgchange -an` and start again. This is also the answer when you choose the stick itself. |
 | `/dev/... is smaller than 4 GB` | Choose a larger disk. The desktop needs 16 GB. |
 | `/dev/... is not a disk` | Type the name of the whole disk, `/dev/sda` and not `/dev/sda1`. |
 | `the packages in ... cannot be used` | The image is damaged or the key does not belong to the packages. The disk was not changed. Write the image again. |
 | `damaged packages on this medium` | The stick or the image on it is damaged. The disk was not changed. Compare the checksum of the image, write it again or use another stick. |
-| `there are several keys` | Name the right one with `--key FILE`. |
 | `answer for ... is not usable` | Correct this line in the answers file. |
 | `Nothing was changed.` | The name at the last question was not the chosen disk. Start again. |
 
