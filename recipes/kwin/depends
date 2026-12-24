@@ -2,6 +2,7 @@ aurorae
 breeze
 gcc-libs
 glibc
+hwdata
 kauth
 kcmutils
 kcolorscheme

@@ -3,3 +3,5 @@
 make
 make DESTDIR="$1" install
 rm -rf "$1/var"
+mkdir -p "$1/usr/lib/systemd/system-preset"
+echo "enable man-db.timer" > "$1/usr/lib/systemd/system-preset/80-man-db.preset"
