@@ -1,3 +1,5 @@
+# A typing error in the header stops the programs that use it
+sed -i 's/^#defined /#define /' src/assuan.h.in
 ./configure $options --disable-doc
 make
 make DESTDIR="$1" install
