@@ -111,7 +111,7 @@ The value in square brackets is used when you only press Enter. If an answer is 
 
 | Question | Default | What to type |
 | --- | --- | --- |
-| System: server or desktop | `server` | `server` installs MarderLinuxServer, `desktop` installs MarderLinuxOS with windows. The question only appears when the stick contains the desktop. |
+| System | `server` | `server` installs MarderLinuxServer, `desktop` installs MarderLinuxOS with KDE Plasma, `light` installs MarderLinuxOS with a small desktop that needs much less memory. The question only appears when the stick contains the desktops. |
 | Keyboard | `us` | Layout of your keyboard, for example `us`, `de-latin1` or `fr`. It is active at once. If the installer says that the layout is not known, stop with Ctrl+C and start again with another name. |
 | Disk to install on | none | The name from the list above the question, for example `/dev/sda` or only `sda`. Disks that are in use, such as the stick, are refused. |
 | Encrypt the system (yes or no) | `no` | `yes` encrypts everything except the boot files. The next question is the passphrase, at least 8 characters. |
@@ -147,7 +147,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 ### MarderLinuxOS
 
-The desktop is new. With KDE Plasma (`marder-plasma`), the computer starts with a login window. With the small desktop (`marder-desktop`), log in on the screen and type `marder-desktop` to start it.
+The desktops are new. With `desktop` and with `light`, the computer starts with a login window. If you add the small desktop to a server with `sudo emperor install marder-desktop`, log in on the screen and type `marder-desktop` to start it.
 
 Many WiFi, graphics and sound chips need firmware that is not free software. The installer looks at your hardware and adds only the packages that it needs: for network cards from Broadcom (NetXtreme II) and Realtek in both systems, for graphics, WiFi and sound with the desktop. It also adds the updates that Intel and AMD publish for your processor (`microcode-intel` or `microcode-amd`). It names each of them, and it also says when one is not on the stick.
 
@@ -217,7 +217,7 @@ sudo marder-install --answers answers.txt
 - `encrypt=yes` needs `passphrase` too.
 - `disk`, `user`, `password` and `confirm` are required. The others have the defaults from the table above.
 - `confirm` must name the same disk as `disk`.
-- `packages` exists only here. It is a list with spaces between the names, and the default is `server`, or `server` with the package of the desktop (`marder-plasma` or `marder-desktop`) with `system=desktop`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
+- `packages` exists only here. It is a list with spaces between the names, and the default is `server`, or `server` with `marder-plasma` for `system=desktop` and with `marder-light` for `system=light`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
 - **The installer erases the disk without asking again.** Wrong answers, damaged packages and names of packages that are not on the stick stop it before that.
 - The file contains your password as plain text. Delete it afterwards.
 

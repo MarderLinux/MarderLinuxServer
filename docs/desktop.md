@@ -1,6 +1,9 @@
 # Using MarderLinuxOS
 
-MarderLinuxOS has two desktops. **KDE Plasma** (package `marder-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished. With an open terminal it uses about 750 MB of memory.
+MarderLinuxOS has two desktops. Both start with a login window, and both are new and not finished.
+
+- **KDE Plasma** (package `marder-plasma`, `desktop` in the installer) is the full one. All settings are in System Settings. With an open terminal it uses about 750 MB of memory.
+- The **light desktop** (package `marder-light`, `light` in the installer) is for old computers and for everybody who wants more memory for programs.
 
 ## First steps in Plasma
 
@@ -65,9 +68,20 @@ If a game is slow, press F3 in Minecraft and look for the name of your graphics 
 If Minecraft closes shortly after you join one certain server, the resource pack of that server may contain effects that the driver cannot handle. This happens with Intel graphics from about 2013 to 2015. Try an older version of Minecraft that the server also accepts. For example, HugoSMP brings such effects for Minecraft 1.21.6 and newer, and 1.21.5 works there without them.
 The launchers need X11. Plasma supports it. On the small desktop, add it with `sudo emperor install xwayland` and start the desktop again.
 
+## The light desktop
+
+The panel at the bottom has the start menu with the marten, a search, the file manager, the open windows, the network, the clock and a menu to lock, restart or shut down. A right click on the background opens a menu too.
+
+It comes with Firefox, the file manager Dolphin, the editor Kate, a program for pictures, mpv for videos and Discover for more programs. The panel, the windows, the background and the messages together need less than 100 MB of memory. X11 programs such as the Minecraft launchers work.
+
+Not ready yet: other programs cannot record or share the screen, so use Plasma for OBS and for sharing the screen in Discord.
+
+To change the panel, copy `/etc/xdg/sfwbar/sfwbar.config` to `~/.config/sfwbar/sfwbar.config` and edit your copy.
+
+The keys and the sections about WiFi, sound, Bluetooth and screens below are for the light and the small desktop.
 ## The small desktop
 
-The rest of this page is about the **small desktop** (package `marder-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. If you have Plasma, add it with `sudo emperor install marder-desktop`. Log in on the screen and type:
+The **small desktop** (package `marder-desktop`) is the light desktop without the panel, the login window and most of the programs. If you have Plasma, add it with `sudo emperor install marder-desktop`. Log in on the screen and type:
 
 ```sh
 marder-desktop
