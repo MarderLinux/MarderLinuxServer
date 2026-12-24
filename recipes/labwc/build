@@ -1,6 +1,7 @@
+# Programs for X11 also need the package xwayland. It is large, so everybody can add it or not
 meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
 	--buildtype=release --wrap-mode=nodownload \
-	-Dwerror=false -Dxwayland=disabled -Dsvg=disabled -Dicon=disabled -Dman-pages=disabled
+	-Dwerror=false -Dxwayland=enabled -Dsvg=disabled -Dicon=disabled -Dman-pages=disabled
 ninja -C build
 DESTDIR="$1" ninja -C build install
 # marder-desktop has its own entry with the right keyboard

@@ -3,9 +3,11 @@ glib
 glibc
 libinput
 libpng
+libxcb
 libxkbcommon
 libxml2
 pango
 pixman
 wayland
 wlroots
+xcb-util-wm

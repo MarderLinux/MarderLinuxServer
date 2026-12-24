@@ -2,8 +2,10 @@ glibc
 libdisplay-info
 libdrm
 libinput
+libxcb
 libxkbcommon
 pixman
 seatd
 systemd-libs
 wayland
+xcb-util-wm

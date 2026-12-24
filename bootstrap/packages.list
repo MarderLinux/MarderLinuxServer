@@ -183,8 +183,6 @@ lzo
 cairo
 pango
 utf8proc
-wlroots
-labwc
 tllist
 fcft
 foot
@@ -299,6 +297,8 @@ libva
 mesa
 libepoxy
 xwayland
+wlroots
+labwc
 double-conversion
 md4c
 libjpeg-turbo
