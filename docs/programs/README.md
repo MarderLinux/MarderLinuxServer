@@ -11,3 +11,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [bc](bc.md) | Calculator |
 | [btop](btop.md) | Shows processor, memory, disks, network and programs |
 | [fastfetch](fastfetch.md) | Shows the system and its logo |
+| [htop](htop.md) | Shows running processes |
