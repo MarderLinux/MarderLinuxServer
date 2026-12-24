@@ -69,3 +69,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [php](php.md) | Language for web pages |
 | [podman](podman.md) | Runs containers, also without root |
 | [postgresql](postgresql.md) | Database server |
+| [samba](samba.md) | Shares directories with Windows, Linux and macOS |
