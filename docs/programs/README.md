@@ -85,3 +85,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [lvm2](lvm2.md) | Logical volumes that span several disks |
 | [mdadm](mdadm.md) | Manages software RAID |
 | [ntfs-3g](ntfs-3g.md) | Disks of Windows: check, repair and create NTFS |
+| [nvme-cli](nvme-cli.md) | State, updates and settings of NVMe disks |
