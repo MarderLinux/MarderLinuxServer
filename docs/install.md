@@ -1,6 +1,6 @@
 # Installing MarderLinux
 
-> **Status: early development.** There is no public image yet, and the server edition is not finished. Do not use it for data you cannot lose.
+> **Status: early development.** There is no public image yet, and neither edition is finished. Do not use it for data you cannot lose.
 
 This page takes you from an image file to a running server or desktop. The same image contains both editions. The installer works with text and the keyboard only.
 
