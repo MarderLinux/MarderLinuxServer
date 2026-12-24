@@ -16,6 +16,26 @@ Last check: 2026-12-24 08:20 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-24 08:26** The lock screen.
+
+![The lock screen.](pictures/2026-12-24-0826-plasma-5-lock.png)
+
+**2026-12-24 08:26** The system settings.
+
+![The system settings.](pictures/2026-12-24-0826-plasma-4-settings.png)
+
+**2026-12-24 08:26** The file manager Dolphin.
+
+![The file manager Dolphin.](pictures/2026-12-24-0826-plasma-3-files.png)
+
+**2026-12-24 08:26** The start menu of KDE Plasma.
+
+![The start menu of KDE Plasma.](pictures/2026-12-24-0826-plasma-2-menu.png)
+
+**2026-12-24 08:26** The desktop of MarderLinuxOS with KDE Plasma.
+
+![The desktop of MarderLinuxOS with KDE Plasma.](pictures/2026-12-24-0826-plasma-1-desktop.png)
+
 **2026-12-24 06:21** The login screen of MarderLinuxOS with KDE Plasma, first try.
 
 ![The login screen of MarderLinuxOS with KDE Plasma, first try.](pictures/2026-12-24-0621-plasma-login.png)
@@ -43,26 +63,6 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 **2026-12-23 12:20** Draft: the next lock screen of Moth OS
 
 ![Draft: the next lock screen of Moth OS](pictures/2026-12-23-1220-lock-new.png)
-
-**2026-12-23 12:12** A notification in Moth OS
-
-![A notification in Moth OS](pictures/2026-12-23-1212-notification.png)
-
-**2026-12-23 11:57** The lock screen of Moth OS
-
-![The lock screen of Moth OS](pictures/2026-12-23-1157-wave-4-lock.png)
-
-**2026-12-23 11:57** Searching for programs in Moth OS
-
-![Searching for programs in Moth OS](pictures/2026-12-23-1157-wave-3-search.png)
-
-**2026-12-23 11:57** Moth OS with its own window colors, 123 MB of memory in use
-
-![Moth OS with its own window colors, 123 MB of memory in use](pictures/2026-12-23-1157-wave-2-terminal.png)
-
-**2026-12-23 10:56** Moth OS with a terminal and fastfetch: 120 MB of memory in use
-
-![Moth OS with a terminal and fastfetch: 120 MB of memory in use](pictures/2026-12-23-1056-real-2-terminal.png)
 
 Older ones are in [pictures](pictures).
 
