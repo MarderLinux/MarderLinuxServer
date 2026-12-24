@@ -59,3 +59,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [cifs-utils](cifs-utils.md) | Mounts shared directories of Windows and Samba |
 | [dehydrated](dehydrated.md) | Gets free certificates for HTTPS from Let's Encrypt |
 | [fail2ban](fail2ban.md) | Locks out computers that guess passwords |
+| [haproxy](haproxy.md) | Shares connections between several servers |
