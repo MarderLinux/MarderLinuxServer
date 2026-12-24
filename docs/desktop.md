@@ -137,14 +137,13 @@ You have to be logged in on the desktop already, and SSH must be on (`sudo syste
 ssh -t -L 3390:127.0.0.1:3390 USER@ADDRESS marder-view
 ```
 
-Leave it open and connect a program for remote desktops (RDP) to `127.0.0.1:3390`. Log in with your user name and your password for the computer that you want to see. On Linux, for example:
+It shows a password that is only valid until you end it. Leave it open and connect a program for remote desktops (RDP) to `127.0.0.1:3390`. Log in with your user name and that password. On Linux, for example:
 
 ```sh
-xfreerdp3 /v:127.0.0.1:3390 /u:USER /sec:tls
+xfreerdp3 /v:127.0.0.1:3390 /u:USER
 ```
 
-On Windows, start the program that is already there with `mstsc /v:127.0.0.1:3390 /prompt`. This has not been tested yet. A warning about the certificate is normal, because it is made new every time.
-
+On Windows, start the program that is already there with `mstsc /v:127.0.0.1:3390 /prompt`. A warning about the certificate is normal, because it is made new every time.
 System Settings also has a page called Remote Desktop. It opens the desktop without SSH and is off. The firewall blocks it until you open its port.
 
 **The small desktop:** install the program once on the computer that you want to see:

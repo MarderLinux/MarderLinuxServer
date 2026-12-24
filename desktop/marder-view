@@ -21,11 +21,14 @@ if pgrep -u "$(id -u)" -x kwin_wayland >/dev/null; then
 	trap 'rm -rf "$settings"' EXIT
 	openssl req -x509 -newkey rsa:2048 -nodes -days 30 -subj "/CN=$(uname -n)" \
 		-keyout "$settings/key.pem" -out "$settings/cert.pem" 2>/dev/null
-	printf '[General]\nSystemUserEnabled=true\n' > "$settings/krdpserverrc"
+	# Remote desktop programs only log in reliably with a password of the server itself
+	code=$(openssl rand -hex 40 | tr -dc '2-9a-f' | cut -c 1-10)
+	[ ${#code} = 10 ] || die "could not make a code"
 	echo "The desktop is ready for your RDP program at 127.0.0.1:3390. Ctrl+C ends it."
-	echo "Log in as $(id -un) with your password for this computer."
-	XDG_CONFIG_HOME="$settings" DBUS_SESSION_BUS_ADDRESS="unix:path=$dir/bus" QT_QPA_PLATFORM=wayland \
-		krdpserver --plasma --address 127.0.0.1 --port 3390 --certificate "$settings/cert.pem" --certificate-key "$settings/key.pem"
+	echo "User: $(id -un)"
+	echo "Password for this time: $code"
+	KRDP_PASSWORD="$code" XDG_CONFIG_HOME="$settings" DBUS_SESSION_BUS_ADDRESS="unix:path=$dir/bus" QT_QPA_PLATFORM=wayland \
+		krdpserver --plasma --address 127.0.0.1 --port 3390 --username "$(id -un)" --certificate "$settings/cert.pem" --certificate-key "$settings/key.pem"
 	exit
 fi
 
