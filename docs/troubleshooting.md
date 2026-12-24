@@ -129,6 +129,9 @@ Wait a minute. On a slow computer or without a driver for the graphics card, Pla
 journalctl --user -b -p err
 ```
 
+### The screen turns black for a moment every few minutes
+
+Some monitors do not handle their highest refresh rate well, especially with an adapter or a long cable. In Plasma, open System Settings, then Display & Monitor, and choose 60 Hz. If it still happens, try another cable.
 ## Network
 
 ### No connection
