@@ -34,3 +34,9 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [sqlite](sqlite.md) | Small SQL database |
 | [tree](tree.md) | Shows directories as a tree |
 | [wget](wget.md) | Downloads files |
+
+## Network
+
+| Program | |
+| --- | --- |
+| [bind](bind.md) | Name server, and dig to ask name servers |
