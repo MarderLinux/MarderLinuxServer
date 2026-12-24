@@ -9,8 +9,9 @@ meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sy
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install
 # Only one program may manage the network. If NetworkManager is enabled, systemd-networkd does not start
-for unit in systemd-networkd systemd-networkd-wait-online; do
-	mkdir -p "$1/usr/lib/systemd/system/$unit.service.d"
+for unit in systemd-networkd.service systemd-networkd-wait-online.service systemd-networkd-persistent-storage.service \
+	systemd-networkd.socket systemd-networkd-varlink.socket systemd-networkd-varlink-metrics.socket systemd-networkd-resolve-hook.socket; do
+	mkdir -p "$1/usr/lib/systemd/system/$unit.d"
 	printf '[Unit]\nConditionPathExists=!/etc/systemd/system/multi-user.target.wants/NetworkManager.service\n' \
-		> "$1/usr/lib/systemd/system/$unit.service.d/networkmanager.conf"
+		> "$1/usr/lib/systemd/system/$unit.d/networkmanager.conf"
 done

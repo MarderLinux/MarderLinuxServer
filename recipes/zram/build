@@ -8,7 +8,7 @@ case ${1:-} in
 start)
 	[ ! -s "$state" ] || exit 0
 	modprobe zram num_devices=0
-	size=$(awk '/^MemTotal:/ { half = int($2 / 2); print half > 4194304 ? 4194304 : half }' /proc/meminfo)
+	size=$(awk '/^MemTotal:/ { half = int($2 / 2); print (half > 4194304 ? 4194304 : half) }' /proc/meminfo)
 	device=$(zramctl --find --size "${size}KiB" --algorithm zstd)
 	mkswap -q "$device"
 	swapon --priority 100 --discard "$device"
