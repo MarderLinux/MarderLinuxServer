@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building dolphin**
+**Building konsole**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `################....` | 475 of 570 |
+| 3. Packages | `################....` | 477 of 570 |
 
-Last check: 2026-12-24 01:50 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 02:00 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,9 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 02:00 | docs: licence texts in recipes |
+| 24.12. 02:00 | recipes: name hidden licence texts, our own packages carry our licence |
+| 24.12. 01:52 | emperor: renew the boot loader after an update |
 | 24.12. 01:46 | emperor-build: directories of a part keep their rights |
 | 24.12. 01:44 | desktop: marder-view shows the small desktop on another computer through SSH |
 | 24.12. 01:42 | docs: ISO images and sticks with Ventoy |
@@ -77,9 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 01:39 | installer: offer to turn the computer off before the medium is removed |
 | 24.12. 01:38 | bluez: send files over Bluetooth, with libical; pipewire: rights of flatpak programs |
 | 24.12. 01:37 | emperor-build: put the licence texts of the source into every package |
-| 24.12. 01:35 | rename the remaining commands, packages and paths to marder; packages use the format of emperor |
-| 24.12. 01:25 | docs: put the note about Python and Perl under other questions |
-| 24.12. 01:25 | docs: extra tools that need Python or Perl |
 
 ## Screenshots
 
