@@ -71,3 +71,9 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [postgresql](postgresql.md) | Database server |
 | [samba](samba.md) | Shares directories with Windows, Linux and macOS |
 | [valkey](valkey.md) | Fast store for data in memory, compatible with Redis |
+
+## Disks and hardware
+
+| Program | |
+| --- | --- |
+| [btrfs-progs](btrfs-progs.md) | Tools for Btrfs file systems |
