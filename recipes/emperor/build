@@ -5,3 +5,8 @@ install -D -m 755 "$top/emperor/emperor-index" "$1/usr/bin/emperor-index"
 install -D -m 644 -t "$1/etc/emperor/keys" "$top/emperor/keys/"*.pem
 echo 'channel=rolling' > "$1/etc/emperor/emperor.conf"
 install -D -m 644 -t "$1/usr/lib/systemd/system" "$top/emperor/emperor-upgrade.service" "$top/emperor/emperor-upgrade.timer"
+install -D -m 644 -t "$1/usr/share/man/man1" "$top/emperor/man/"*.1
+install -D -m 644 -t "$1/usr/share/man/man8" "$top/emperor/man/"*.8
+install -D -m 644 "$top/emperor/completion/emperor.bash" "$1/usr/share/bash-completion/completions/emperor"
+install -D -m 644 -t "$1/usr/share/zsh/site-functions" "$top/emperor/completion/_emperor"
+install -D -m 644 -t "$1/usr/share/fish/vendor_completions.d" "$top/emperor/completion/emperor.fish"
