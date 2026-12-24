@@ -99,3 +99,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [ffmpeg](ffmpeg.md) | Plays, records and converts almost every video and sound |
 | [mpv](mpv.md) | Plays videos and music |
 | [poppler](poppler.md) | Shows PDF files |
+| [qpdf](qpdf.md) | Changes and checks PDF files |
