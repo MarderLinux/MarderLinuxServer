@@ -90,3 +90,9 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [smartmontools](smartmontools.md) | Watches the health of disks |
 | [squashfs-tools](squashfs-tools.md) | Packs directories into compressed read-only images |
 | [xfsprogs](xfsprogs.md) | Tools for XFS file systems |
+
+## Media and documents
+
+| Program | |
+| --- | --- |
+| [exiv2](exiv2.md) | Reads the details of photos |
