@@ -38,6 +38,27 @@ Programs for the terminal come from our own packages. [Programs](programs/README
 
 Discover does not update the system itself, that is still `sudo emperor upgrade`.
 
+## Minecraft, OBS and Discord
+
+These programs come from Flathub too. Search for them in Discover, or install them all in a terminal:
+
+```sh
+flatpak install flathub org.prismlauncher.PrismLauncher gg.norisk.NoRiskClientLauncherV3
+flatpak install flathub com.obsproject.Studio com.discordapp.Discord
+```
+
+| Program | For |
+| --- | --- |
+| Prism Launcher | Minecraft Java Edition, with or without mods. It downloads the right Java by itself. |
+| NoRisk Client | Minecraft with the mods of NoRisk |
+| OBS Studio | Recording and streaming. Choose **Screen Capture (PipeWire)** as the source, then Plasma asks what OBS may see. |
+| Discord | Voice, chat and screen sharing |
+
+Both launchers need a Microsoft account that owns Minecraft. Together, the four programs and their libraries use about 6 GB.
+
+The programs start in a new installation, and OBS records. Playing itself depends on the graphics card: AMD and Intel work with the drivers that are included. For NVIDIA there is only the free driver nouveau so far, which is much slower with many cards.
+
+The launchers need X11. Plasma supports it, the small desktop does not.
 ## The small desktop
 
 The rest of this page is about the **small desktop** (package `marder-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. If you have Plasma, add it with `sudo emperor install marder-desktop`. Log in on the screen and type:
