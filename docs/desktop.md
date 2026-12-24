@@ -74,7 +74,7 @@ The panel at the bottom has the start menu with the marten, a search, the file m
 
 It comes with Firefox, the file manager Dolphin, the editor Kate, a program for pictures, mpv for videos and Discover for more programs. The panel, the windows, the background and the messages together need less than 100 MB of memory. X11 programs such as the Minecraft launchers work.
 
-Not ready yet: other programs cannot record or share the screen, so use Plasma for OBS and for sharing the screen in Discord.
+When a program such as OBS or Discord wants to record or share the screen, a list opens. Choose the screen or the window there, or press Esc to refuse.
 
 To change the panel, copy `/etc/xdg/sfwbar/sfwbar.config` to `~/.config/sfwbar/sfwbar.config` and edit your copy.
 
