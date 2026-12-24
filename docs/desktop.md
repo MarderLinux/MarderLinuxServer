@@ -34,6 +34,8 @@ flatpak update
 
 These programs come from Flathub. Each one runs in a sandbox. What it may use is in System Settings under Application Permissions.
 
+Programs for the terminal come from our own packages. [Programs](programs/README.md) has a short page for each of them.
+
 Discover does not update the system itself, that is still `sudo emperor upgrade`.
 
 ## The small desktop
