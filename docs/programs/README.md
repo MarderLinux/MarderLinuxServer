@@ -66,3 +66,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [nfs-utils](nfs-utils.md) | Shares directories in the network with NFS 4 |
 | [nginx](nginx.md) | Web server |
 | [openssh](openssh.md) | Remote login |
+| [php](php.md) | Language for web pages |
