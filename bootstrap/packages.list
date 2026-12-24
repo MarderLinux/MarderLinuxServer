@@ -520,6 +520,9 @@ wayvnc
 marder-view
 marder-desktop
 gtk3
+librsvg
+gtk-layer-shell
+sfwbar
 firefox
 zram
 json-glib
@@ -575,5 +578,6 @@ flatpak-kcm
 discover
 steam-devices
 marder-plasma
+marder-light
 mariadb
 nodejs
