@@ -3,6 +3,7 @@
 ROOT is a system in which all packages are installed, such as the one of bootstrap/packages.sh.
 """
 import os, struct, sys, collections
+if len(sys.argv) != 2: sys.exit('usage: libraries.py ROOT, "" for the running system')
 root = sys.argv[1]; db = f"{root}/var/lib/emperor/installed"
 def elf(path):
     """Returns (NEEDED, SONAME, RUNPATH) of a 64-bit file"""
