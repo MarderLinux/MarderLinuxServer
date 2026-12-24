@@ -69,7 +69,7 @@ Drivers and firmware that are not free software are allowed where hardware needs
 - [x] Containers: Podman
 - [x] Package repository: public downloads for both channels
 - [x] Small desktop for old computers: windows, WiFi, sound, Bluetooth
-- [ ] KDE Plasma: all packages are built, tests are running
+- [x] KDE Plasma: file manager, terminal, Firefox, settings, app store (tested in virtual machines)
 - [ ] Graphical installer
 - [ ] Gaming: 32-bit libraries, graphics drivers, Steam
 - [ ] ARM: Raspberry Pi and other boards
