@@ -14,3 +14,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [htop](htop.md) | Shows running processes |
 | [lsof](lsof.md) | Lists open files and connections |
 | [man-db](man-db.md) | Shows manual pages |
+| [nano](nano.md) | Text editor |
