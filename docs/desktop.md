@@ -58,7 +58,13 @@ Both launchers need a Microsoft account that owns Minecraft. Together, the four 
 
 The programs start in a new installation, and OBS records. Playing itself depends on the graphics card: AMD and Intel work with the drivers that are included. For NVIDIA there is only the free driver nouveau so far, which is much slower with many cards.
 
+Playing works on real hardware: Minecraft 26.3, 1.21.11 and 1.21.5 use the graphics chip of a computer from 2014 (Intel HD 4400).
+
+If a game is slow, press F3 in Minecraft and look for the name of your graphics card. `llvmpipe` means that the processor draws everything. Then update the system (`sudo emperor update`, `sudo emperor upgrade`) and restart. On an old computer it also helps to set the render distance to 8, to turn off shaders and to minimize the launcher while you play.
+
+If Minecraft closes shortly after you join one certain server, the resource pack of that server may contain effects that the driver cannot handle. This happens with Intel graphics from about 2013 to 2015. Try an older version of Minecraft that the server also accepts. For example, HugoSMP brings such effects for Minecraft 1.21.6 and newer, and 1.21.5 works there without them.
 The launchers need X11. Plasma supports it. On the small desktop, add it with `sudo emperor install xwayland` and start the desktop again.
+
 ## The small desktop
 
 The rest of this page is about the **small desktop** (package `marder-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. If you have Plasma, add it with `sudo emperor install marder-desktop`. Log in on the screen and type:
