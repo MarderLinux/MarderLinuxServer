@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `###################.` | 573 of 574 |
 
-Last check: 2026-12-24 08:20 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 08:51 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 08:29 | plasma: terminal, splash screen and preview in our colours, fastfetch; discover finds its libraries |
 | 24.12. 07:13 | recipes: name every library that a package uses, with a test that finds missing ones; vim: no parts of a desktop |
 | 24.12. 07:11 | zram, avahi, networkmanager: start without errors on an installed Plasma |
 | 24.12. 06:51 | foot: only one entry in the program search |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 05:52 | base: access lists, so that users reach their game controllers, cameras and the log |
 | 24.12. 05:27 | readme: what works now |
 | 24.12. 04:49 | gnupg: without its manual; appstream: the archive has one more directory |
-| 24.12. 04:47 | libassuan: correct the header, gnupg could not be built |
 
 ## Screenshots
 
