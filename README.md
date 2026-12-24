@@ -2,7 +2,7 @@
 
 ![Progress of the build](progress.png)
 
-**Building qt6-base**
+**Building fastfetch**
 
 | Stage | Progress | |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `################....` | 470 of 570 |
 
-Last check: 2026-12-24 01:18 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 01:30 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,16 +70,16 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 01:25 | docs: put the note about Python and Perl under other questions |
+| 24.12. 01:25 | docs: extra tools that need Python or Perl |
+| 24.12. 01:23 | php: let Apache use the socket; man-db: refresh the search index; kwin: names of monitors |
+| 24.12. 01:20 | plasma: a marten on the start button |
 | 24.12. 00:58 | Replace the moth with ten marten backgrounds and brown colors, marder-background changes them |
 | 24.12. 00:41 | Add a draft of the background with the marten |
 | 24.12. 00:39 | qt6-base: build with cups, xdg-desktop-portal-kde needs it for printing |
 | 24.12. 00:27 | Use the new name MarderLinux |
 | 24.12. 00:27 | fastfetch: show the marten |
 | 24.12. 00:26 | Rename the editions to MarderLinuxServer and MarderLinuxOS |
-| 23.12. 23:03 | Start the small desktop on computers with a graphics card, let the installer ask again after a wrong disk name |
-| 23.12. 21:35 | installer: reserve the user name uuidd |
-| 23.12. 21:33 | image.sh: write ISO images that also start from sticks with Ventoy |
-| 23.12. 21:33 | tests: unknown keyboards, missing dependencies on the medium and capabilities without a program |
 
 ## Screenshots
 
