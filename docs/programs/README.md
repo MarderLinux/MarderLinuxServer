@@ -114,3 +114,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [meson](meson.md) | Build tool |
 | [perl](perl.md) | Programming language |
 | [python](python.md) | Programming language |
+| [rust](rust.md) | Compiler for Rust, made by the Rust project |
