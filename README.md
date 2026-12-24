@@ -16,6 +16,10 @@ Last check: 2026-12-24 06:17 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-24 06:21** The login screen of MarderLinuxOS with KDE Plasma, first try.
+
+![The login screen of MarderLinuxOS with KDE Plasma, first try.](pictures/2026-12-24-0621-plasma-login.png)
+
 **2026-12-24 05:51** Program search and a notification on the small desktop.
 
 ![Program search and a notification on the small desktop.](pictures/2026-12-24-0551-small-desktop-search.png)
@@ -59,10 +63,6 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 **2026-12-23 10:56** Moth OS with a terminal and fastfetch: 120 MB of memory in use
 
 ![Moth OS with a terminal and fastfetch: 120 MB of memory in use](pictures/2026-12-23-1056-real-2-terminal.png)
-
-**2026-12-23 10:56** The first real desktop of Moth OS, running in a virtual machine
-
-![The first real desktop of Moth OS, running in a virtual machine](pictures/2026-12-23-1056-real-1-desktop.png)
 
 Older ones are in [pictures](pictures).
 
