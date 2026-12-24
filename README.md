@@ -16,6 +16,18 @@ Last check: 2026-12-24 08:51 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-24 09:01** The light design.
+
+![The light design.](pictures/2026-12-24-0901-plasma-8-light.png)
+
+**2026-12-24 09:01** The splash screen while KDE Plasma starts.
+
+![The splash screen while KDE Plasma starts.](pictures/2026-12-24-0901-plasma-7-splash.png)
+
+**2026-12-24 09:01** The terminal of MarderLinuxOS with fastfetch.
+
+![The terminal of MarderLinuxOS with fastfetch.](pictures/2026-12-24-0901-plasma-6-terminal.png)
+
 **2026-12-24 08:26** The lock screen.
 
 ![The lock screen.](pictures/2026-12-24-0826-plasma-5-lock.png)
@@ -52,24 +64,14 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 ![The small desktop of MarderLinuxOS with fastfetch.](pictures/2026-12-24-0551-small-desktop.png)
 
-**2026-12-24 00:41** Draft of the new background with the marten
-
-![Draft of the new background with the marten](pictures/2026-12-24-0041-marten-background-draft.png)
-
-**2026-12-23 12:20** Typing the password on the lock screen of Moth OS
-
-![Typing the password on the lock screen of Moth OS](pictures/2026-12-23-1220-lock-typing.png)
-
-**2026-12-23 12:20** Draft: the next lock screen of Moth OS
-
-![Draft: the next lock screen of Moth OS](pictures/2026-12-23-1220-lock-new.png)
-
 Older ones are in [pictures](pictures).
 
 ## Latest changes
 
 | Time | Change |
 | --- | --- |
+| 24.12. 09:01 | plasma: preview of the light design |
+| 24.12. 09:00 | plasma: warm colours in the light design |
 | 24.12. 08:29 | plasma: terminal, splash screen and preview in our colours, fastfetch; discover finds its libraries |
 | 24.12. 07:13 | recipes: name every library that a package uses, with a test that finds missing ones; vim: no parts of a desktop |
 | 24.12. 07:11 | zram, avahi, networkmanager: start without errors on an installed Plasma |
@@ -78,8 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 06:38 | emperor-build: take a source from our copies when the download is gone or has changed |
 | 24.12. 06:26 | plasma: login screen in our colours, nothing covers the login any more |
 | 24.12. 05:52 | base: access lists, so that users reach their game controllers, cameras and the log |
-| 24.12. 05:27 | readme: what works now |
-| 24.12. 04:49 | gnupg: without its manual; appstream: the archive has one more directory |
 
 ## Screenshots
 
