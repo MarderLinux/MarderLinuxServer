@@ -1,0 +1,7 @@
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SYSCONFDIR=/etc -DCMAKE_SKIP_INSTALL_RPATH=ON \
+	-DBUILD_TESTING=OFF -DKDE_INSTALL_LIBEXECDIR=lib -DBUILD_EXAMPLES=OFF
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install
+# Nobody can look at the desktop before the user turns it on
+grep -qx 'disable app-org.kde.krdpserver.service' "$1/usr/lib/systemd/user-preset/00-krdp.preset"

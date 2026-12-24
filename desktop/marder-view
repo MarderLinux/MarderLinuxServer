@@ -1,15 +1,35 @@
 #!/usr/bin/sh
-# Shows the running small desktop to a VNC viewer on another computer, only through SSH:
-#   ssh -t -L 5900:/run/user/1000/marder-view USER@COMPUTER marder-view
-# Nothing listens in the network, and other users of this computer cannot connect.
+# Shows your running desktop on another computer, only through SSH.
+#   KDE Plasma:    ssh -t -L 3390:127.0.0.1:3390 USER@COMPUTER marder-view
+#   Small desktop: ssh -t -L 5900:/run/user/1000/marder-view USER@COMPUTER marder-view
+# Nothing can connect from the network.
 set -eu
-command -v wayvnc >/dev/null || { echo "marder-view: first type: sudo emperor install wayvnc" >&2; exit 1; }
+die() { echo "marder-view: $*" >&2; exit 1; }
 dir=/run/user/$(id -u)
 screen=
 for file in "$dir"/wayland-*; do
 	[ ! -S "$file" ] || screen=${file##*/}
 done
-[ -n "$screen" ] || { echo "marder-view: you have no running desktop on this computer" >&2; exit 1; }
+[ -n "$screen" ] || die "you have no running desktop on this computer"
+export XDG_RUNTIME_DIR="$dir" WAYLAND_DISPLAY="$screen"
+trap 'exit 1' HUP INT TERM
+
+if pgrep -u "$(id -u)" -x kwin_wayland >/dev/null; then
+	command -v krdpserver >/dev/null || die "first type: sudo emperor install krdp"
+	umask 077
+	settings=$(mktemp -d "$dir/marder-view.XXXXXX")
+	trap 'rm -rf "$settings"' EXIT
+	openssl req -x509 -newkey rsa:2048 -nodes -days 30 -subj "/CN=$(uname -n)" \
+		-keyout "$settings/key.pem" -out "$settings/cert.pem" 2>/dev/null
+	printf '[General]\nSystemUserEnabled=true\n' > "$settings/krdpserverrc"
+	echo "The desktop is ready for your RDP program at 127.0.0.1:3390. Ctrl+C ends it."
+	echo "Log in as $(id -un) with your password for this computer."
+	XDG_CONFIG_HOME="$settings" DBUS_SESSION_BUS_ADDRESS="unix:path=$dir/bus" QT_QPA_PLATFORM=wayland \
+		krdpserver --plasma --address 127.0.0.1 --port 3390 --certificate "$settings/cert.pem" --certificate-key "$settings/key.pem"
+	exit
+fi
+
+command -v wayvnc >/dev/null || die "first type: sudo emperor install wayvnc"
 value() { sed -n "s/^$1=//p" /etc/vconsole.conf 2>/dev/null | tail -n 1 | tr -d "\"'"; }
 layout=$(value XKBLAYOUT)
 if [ -z "$layout" ]; then
@@ -19,7 +39,5 @@ fi
 socket=$dir/marder-view
 rm -f "$socket"
 trap 'rm -f "$socket"' EXIT
-trap 'exit 1' HUP INT TERM
-export XDG_RUNTIME_DIR="$dir" WAYLAND_DISPLAY="$screen"
 echo "The desktop is ready for your VNC viewer. Ctrl+C ends it."
 wayvnc --keyboard="${layout:-us}" "unix:$socket"

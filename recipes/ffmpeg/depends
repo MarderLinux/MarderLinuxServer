@@ -13,6 +13,7 @@ libpulse
 libva
 libvpx
 libwebp
+openh264
 openssl
 opus
 xz

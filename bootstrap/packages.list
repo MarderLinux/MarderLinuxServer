@@ -364,6 +364,7 @@ opus
 libvpx
 libunibreak
 libass
+openh264
 ffmpeg
 qt6-sensors
 qt6-quick3d
@@ -516,6 +517,7 @@ swaybg
 aml
 neatvnc
 wayvnc
+marder-view
 marder-desktop
 gtk3
 firefox
@@ -531,6 +533,8 @@ gstreamer
 gst-plugins-base
 xdg-desktop-portal
 qtkeychain
+freerdp
+krdp
 modemmanager
 modemmanager-qt
 plasma-nm

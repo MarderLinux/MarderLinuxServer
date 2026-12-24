@@ -86,21 +86,39 @@ This lasts until you log out. To keep it, copy `/etc/xdg/labwc/autostart` to `~/
 
 ## Seeing the desktop from another computer
 
-This works for the small desktop. It has to run already, and SSH must be on (`sudo systemctl enable --now sshd`). Install the program once on the computer that you want to see:
+You have to be logged in on the desktop already, and SSH must be on (`sudo systemctl enable --now sshd`). The picture only goes through SSH. Nothing else can connect to it from the network.
+
+**KDE Plasma:** on the other computer, type this with your user name and the address:
+
+```sh
+ssh -t -L 3390:127.0.0.1:3390 USER@ADDRESS marder-view
+```
+
+Leave it open and connect a program for remote desktops (RDP) to `127.0.0.1:3390`. Log in with your user name and your password for the computer that you want to see. On Linux, for example:
+
+```sh
+xfreerdp3 /v:127.0.0.1:3390 /u:USER /sec:tls
+```
+
+On Windows, start the program that is already there with `mstsc /v:127.0.0.1:3390 /prompt`. This has not been tested yet. A warning about the certificate is normal, because it is made new every time.
+
+System Settings also has a page called Remote Desktop. It opens the desktop without SSH and is off. The firewall blocks it until you open its port.
+
+**The small desktop:** install the program once on the computer that you want to see:
 
 ```sh
 sudo emperor install wayvnc
 ```
 
-On the other computer, type this with your user name and the address. `1000` is the number that `id -u` shows for your user:
+On the other computer, type this. `1000` is the number that `id -u` shows for your user:
 
 ```sh
 ssh -t -L 5900:/run/user/1000/marder-view USER@ADDRESS marder-view
 ```
 
-Leave it open and connect a VNC viewer, for example [TigerVNC](https://tigervnc.org), to `localhost:5900`. You see the desktop and can use it with mouse and keyboard. Ctrl+C ends it.
+Leave it open and connect a VNC viewer, for example [TigerVNC](https://tigervnc.org), to `localhost:5900`.
 
-The picture only goes through SSH. Nothing else can connect to it from the network.
+With both desktops you can use mouse and keyboard, and Ctrl+C in the SSH window ends it.
 ## Printing
 
 In Plasma, open System Settings and then Printers. The small desktop does not contain printing, so install it first:
