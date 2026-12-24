@@ -1,0 +1,8 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dpulse=enabled -Diwd=enabled -Dnm=enabled -Dbluez=enabled -Dncenter=enabled -Dnetwork=enabled -Dxkb=enabled \
+	-Dalsa=disabled -Dmpd=disabled -Dbsdctl=disabled -Dbuild-docs=disabled
+ninja -C build
+DESTDIR="$1" ninja -C build install
+# The weather would tell a server on the internet where the computer is
+rm -rf "$1/usr/share/sfwbar/icons/weather" "$1/usr/share/sfwbar/weather.widget"

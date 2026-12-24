@@ -1,0 +1,9 @@
+glib
+glibc
+gtk-layer-shell
+gtk3
+json-c
+libpulse
+librsvg
+libxkbcommon
+wayland
