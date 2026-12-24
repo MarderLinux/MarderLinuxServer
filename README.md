@@ -16,6 +16,18 @@ Last check: 2026-12-24 05:47 (Germany). While the build runs, this page changes 
 
 Real pictures of the system in a virtual machine and drawings for its look, newest first.
 
+**2026-12-24 05:51** Program search and a notification on the small desktop.
+
+![Program search and a notification on the small desktop.](pictures/2026-12-24-0551-small-desktop-search.png)
+
+**2026-12-24 05:51** Another background, chosen with marder-background Pixel.
+
+![Another background, chosen with marder-background Pixel.](pictures/2026-12-24-0551-small-desktop-pixel.png)
+
+**2026-12-24 05:51** The small desktop of MarderLinuxOS with fastfetch.
+
+![The small desktop of MarderLinuxOS with fastfetch.](pictures/2026-12-24-0551-small-desktop.png)
+
 **2026-12-24 00:41** Draft of the new background with the marten
 
 ![Draft of the new background with the marten](pictures/2026-12-24-0041-marten-background-draft.png)
@@ -52,24 +64,13 @@ Real pictures of the system in a virtual machine and drawings for its look, newe
 
 ![The first real desktop of Moth OS, running in a virtual machine](pictures/2026-12-23-1056-real-1-desktop.png)
 
-**2026-12-23 10:47** Design draft A: one floating bar with the start menu
-
-![Design draft A: one floating bar with the start menu](pictures/2026-12-23-1047-draft-5-floating-bar.png)
-
-**2026-12-23 10:47** Design draft B: three islands with the calendar and the focus timer
-
-![Design draft B: three islands with the calendar and the focus timer](pictures/2026-12-23-1047-draft-4-three-islands.png)
-
-**2026-12-23 10:47** Design draft C: a dock on the side and the search
-
-![Design draft C: a dock on the side and the search](pictures/2026-12-23-1047-draft-3-side-dock.png)
-
 Older ones are in [pictures](pictures).
 
 ## Latest changes
 
 | Time | Change |
 | --- | --- |
+| 24.12. 05:52 | base: access lists, so that users reach their game controllers, cameras and the log |
 | 24.12. 05:27 | readme: what works now |
 | 24.12. 04:49 | gnupg: without its manual; appstream: the archive has one more directory |
 | 24.12. 04:47 | libassuan: correct the header, gnupg could not be built |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 02:00 | recipes: name hidden licence texts, our own packages carry our licence |
 | 24.12. 01:52 | emperor: renew the boot loader after an update |
 | 24.12. 01:46 | emperor-build: directories of a part keep their rights |
-| 24.12. 01:44 | desktop: marder-view shows the small desktop on another computer through SSH |
 
 ## Screenshots
 
