@@ -33,3 +33,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [rsync](rsync.md) | Copies and synchronises files |
 | [sqlite](sqlite.md) | Small SQL database |
 | [tree](tree.md) | Shows directories as a tree |
+| [wget](wget.md) | Downloads files |
