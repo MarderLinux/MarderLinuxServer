@@ -211,6 +211,8 @@ wlr-randr
 marder-backgrounds
 installer
 linux
+attr
+acl
 base
 server
 development
@@ -238,8 +240,6 @@ brotli
 boost
 lz4
 postgresql
-attr
-acl
 rsync
 libcap-ng
 liburing
