@@ -111,6 +111,7 @@ These are optional:
 | `checksums` | SHA-256 of every source, one per line in the same order |
 | `depends` | Packages needed to run it, one name per line. emperor installs them too. |
 | `builddepends` | Packages needed only to build it, one name per line. This is information for people. `emperor-build` does not install or check them. |
+| `licenses` | Files of the source with a licence text that has another name or is deeper in the source, one path per line. |
 | `arch` | `any` if the package works on every processor. Without the file, it is the type of the machine that builds. |
 | `essential` | The package cannot be removed. The file can be empty. |
 | `nostrip` | Debugging information stays in the programs. The file can be empty. Needed for example for kernels and firmware. |
@@ -157,7 +158,7 @@ It can use:
 - All files belong to root. The rights, for example 755, are kept.
 - Two packages cannot contain the same file.
 - `emperor-build` removes debugging information, `.la` files in `/usr/lib` and the file `/usr/share/info/dir`.
-- `emperor-build` copies the licence texts from the top of the first source (`COPYING`, `LICENSE`, `LICENSES/` and similar names) to `/usr/share/licenses/NAME`. If the recipe creates this directory itself, its content is used.
+- `emperor-build` copies the licence texts from the top of the first source (`COPYING`, `LICENSE`, `LICENSES/` and similar names) to `/usr/share/licenses/NAME`. The file `licenses` names more of them. A package without a source gets the file `LICENSE` from beside the directory of the recipes. If the recipe creates the directory itself, its content is used.
 - Changed settings in `/etc` survive updates by themselves. The recipe has nothing to do for that.
 
 ### Users, directories and services
