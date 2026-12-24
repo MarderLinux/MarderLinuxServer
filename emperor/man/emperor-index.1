@@ -1,0 +1,27 @@
+.TH EMPEROR-INDEX 1 "" "emperor" "User commands"
+.SH NAME
+emperor\-index \- write and sign the index of a repository
+.SH SYNOPSIS
+.B emperor\-index
+.I DIRECTORY CHANNEL ARCH KEY
+.SH DESCRIPTION
+Writes the files
+.B index
+and
+.B index.sig
+into
+.IR DIRECTORY .
+The directory is a repository afterwards and can be copied to any web server.
+If it contains several versions of a package, the newest one is used.
+.PP
+.I KEY
+is a private Ed25519 key. Keep it secret: whoever has it can give any package to the computers that trust it.
+.SH EXAMPLES
+.nf
+openssl genpkey \-algorithm ed25519 \-out my.key
+openssl pkey \-in my.key \-pubout \-out my.pem
+emperor\-index packages stable x86_64 my.key
+.fi
+.SH SEE ALSO
+.BR emperor\-build (1),
+.BR emperor (8)

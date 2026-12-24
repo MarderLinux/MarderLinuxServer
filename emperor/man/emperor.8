@@ -1,0 +1,118 @@
+.TH EMPEROR 8 "" "emperor" "System administration"
+.SH NAME
+emperor \- install, upgrade and remove packages
+.SH SYNOPSIS
+.B emperor
+.RI [ options ]
+.I command
+.RI [ arguments ]
+.SH DESCRIPTION
+.B emperor
+installs signed binary packages with their dependencies.
+The index of a repository is signed and contains the checksum of every package.
+Nothing is unpacked before both are verified.
+Commands that change the system need root rights.
+.SH COMMANDS
+.TP
+.B update
+Fetch the current package index.
+.TP
+.B upgrade
+Bring all packages to the state of the channel.
+If the channel contains an older version than the one installed, the older version is installed.
+.TP
+.BI install " NAME" ...
+Install packages with everything they need.
+With
+.B \-\-unsigned
+a name can also be the path of a package file.
+.TP
+.BI remove " NAME" ...
+Remove packages.
+Essential packages and packages that others need stay.
+.TP
+.B autoremove
+Remove dependencies that nothing needs any more.
+.TP
+.B list
+List installed packages.
+.TP
+.BI search " TEXT"
+Search names and descriptions.
+.TP
+.BI info " NAME"
+Show details of a package.
+.TP
+.BI files " NAME"
+List the files of an installed package.
+.TP
+.BI owns " PATH"
+Show which package a file belongs to.
+.TP
+.BR check " [\fINAME\fR...]"
+Compare installed files with their checksums.
+Settings that were changed on the machine are listed too.
+.TP
+.BR history " [\fINAME\fR]"
+Show what was installed, changed and removed, and when.
+.TP
+.BR channel " [\fINAME\fR]"
+Show or change the channel.
+Run
+.B update
+and
+.B upgrade
+afterwards.
+.TP
+.B clean
+Delete downloaded packages.
+.SH OPTIONS
+.TP
+.BR \-y ", " \-\-yes
+Do not ask.
+.TP
+.BI \-\-root " DIR"
+Work on the system in
+.IR DIR .
+.TP
+.B \-\-overwrite
+Replace files that belong to no package.
+.TP
+.B \-\-unsigned
+Allow installing local package files.
+Use it only with files whose origin you know.
+.SH FILES
+.TP
+.I /etc/emperor/emperor.conf
+The settings
+.B channel=
+and
+.BR server= .
+In the address,
+.B {channel}
+and
+.B {arch}
+are replaced.
+.TP
+.I /etc/emperor/keys/*.pem
+Public keys. The index has to be signed with one of them.
+.TP
+.I /etc/*.new
+The new version of a setting that was changed on the machine. Your file stays as it is.
+.TP
+.I /var/log/emperor.log
+What
+.B emperor history
+shows.
+.SH EXIT STATUS
+0 if everything worked, 1 otherwise.
+.SH EXAMPLES
+.nf
+emperor update
+emperor upgrade
+emperor install nginx
+emperor owns /usr/bin/ls
+.fi
+.SH SEE ALSO
+.BR emperor\-build (1),
+.BR emperor\-index (1)

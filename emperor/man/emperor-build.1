@@ -1,0 +1,47 @@
+.TH EMPEROR-BUILD 1 "" "emperor" "User commands"
+.SH NAME
+emperor\-build \- build a package from a recipe
+.SH SYNOPSIS
+.B emperor\-build
+.I RECIPE OUTPUT
+.SH DESCRIPTION
+Builds the recipe in the directory
+.I RECIPE
+and writes the finished package into the directory
+.IR OUTPUT .
+A recipe is a directory with small files, such as
+.BR version ,
+.BR release ,
+.BR sources ,
+.BR checksums ,
+.B depends
+and the script
+.BR build .
+Sources are only used if their SHA-256 checksum is right.
+.SH ENVIRONMENT
+.TP
+.B SOURCES
+Directory that keeps the downloads.
+.TP
+.B WORK
+Directory for building.
+.TP
+.B JOBS
+Number of parallel jobs.
+.TP
+.B OPTIONS
+Replaces the arguments that a recipe gives to configure as
+.BR $options .
+.TP
+.B REFUSED
+Replaces the list of directories that packages may not contain.
+.TP
+.B MIRROR
+Address with copies of the sources, for downloads that have disappeared or changed.
+.SH EXAMPLES
+.nf
+JOBS=4 emperor\-build recipes/nano packages
+.fi
+.SH SEE ALSO
+.BR emperor\-index (1),
+.BR emperor (8)
