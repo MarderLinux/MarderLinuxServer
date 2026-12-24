@@ -36,20 +36,32 @@ inside() {
 		SOURCES=/build/sources WORK=/build/work "$@"
 }
 
+# Copies of all sources, for downloads that have disappeared or changed
+mirror=https://github.com/MarderLinux/packages/releases/download/sources
+
+# fetch CHECKSUM URL FILE
+fetch() {
+	curl -fsSL --retry 3 --proto '=https' -o "$3" "$2" && [ "$(sha256sum "$3" | cut -d ' ' -f 1)" = "$1" ]
+}
+
 while read -r name; do
 	recipe=$here/../recipes/$name
 	version=$(cat "$recipe/version")-$(cat "$recipe/release")
 	set -- "$root/build/packages/$name-$version-"*.emperor.tar.zst
 	if [ ! -f "$1" ]; then
 		if [ -f "$recipe/sources" ]; then
-			while read -r url; do
+			paste -d ' ' "$recipe/checksums" "$recipe/sources" | while read -r sum url; do
 				file=${url##*/}
 				[ -f "$top/src/$file" ] || {
-					curl -fsSL --retry 3 --proto '=https' -o "$top/src/$file.part" "$url"
+					copy=$(printf '%s' "$sum" | cut -c 1-12)-$(printf '%s' "$file" | tr -c 'A-Za-z0-9._-' _)
+					fetch "$sum" "$url" "$top/src/$file.part" || fetch "$sum" "$mirror/$copy" "$top/src/$file.part" || {
+						echo "error: cannot fetch $url or it has changed" >&2
+						exit 1
+					}
 					mv "$top/src/$file.part" "$top/src/$file"
 				}
 				[ -f "$root/build/sources/$file" ] || cp "$top/src/$file" "$root/build/sources/$file"
-			done < "$recipe/sources"
+			done
 		fi
 		echo "$(date +%H:%M) $name $version"
 		inside /usr/bin/bash /build/repo/emperor/emperor-build "/build/repo/recipes/$name" /build/packages \

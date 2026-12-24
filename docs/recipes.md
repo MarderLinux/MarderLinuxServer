@@ -221,9 +221,16 @@ These variables change how it works:
 | --- | --- | --- |
 | `SOURCES` | Directory for downloads | `/var/cache/emperor-build` |
 | `WORK` | Directory for building | `/var/tmp/emperor-build` |
+| `MIRROR` | Address with copies of the sources, used when a download is missing or has changed | Not set |
 | `JOBS` | Number of parallel jobs | Number of processors |
 | `KEEP` | Any value keeps the build directory | Not set, it is deleted after success |
 | `CFLAGS`, `CXXFLAGS` | Arguments for the compiler | `-O2 -pipe` |
+
+We keep a copy of every source, because some servers delete or repack their archives. The checksum in the recipe still has to match:
+
+```sh
+export MIRROR=https://github.com/MarderLinux/packages/releases/download/sources
+```
 
 You do not need root rights if you may write to all these directories. Set `SOURCES` for that, as in the first example.
 

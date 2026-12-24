@@ -105,15 +105,25 @@ mkdir "$dir/bin"
 cat > "$dir/bin/curl" <<'EOF'
 #!/bin/sh
 while [ "$1" != -o ]; do shift; done
+case $3 in https://mirror.example/*) echo "$3" >> "$ASKED"; [ -f "${MIRRORED:-}" ] || exit 22; CONTENT=$MIRRORED ;; esac
 cat "$CONTENT" > "$2"
 EOF
 chmod 755 "$dir/bin/curl"
 echo good > "$dir/good-data"; echo bad > "$dir/bad-data"
 echo https://example.org/data > "$dir/recipes/fetched/sources"
 sha256sum < "$dir/good-data" | cut -d ' ' -f 1 > "$dir/recipes/fetched/checksums"
-fetched() { PATH="$dir/bin:$PATH" CONTENT="$dir/$1" build fetched; }
+fetched() { PATH="$dir/bin:$PATH" CONTENT="$dir/$1" ASKED="$dir/asked" build fetched; }
 no "a wrong download is refused" fetched bad-data
 ok "and not kept" [ ! -e "$SOURCES/data" ]
+export MIRROR=https://mirror.example/sources
+no "a mirror without the file does not help" fetched bad-data
+MIRRORED=$dir/bad-data; export MIRRORED
+no "a wrong copy is refused too" fetched bad-data
+ok "and not kept" [ ! -e "$SOURCES/data" ]
+MIRRORED=$dir/good-data
+ok "a changed source comes from the mirror" fetched bad-data
+ok "its name begins with the checksum" grep -qx "$MIRROR/$(cut -c 1-12 "$dir/recipes/fetched/checksums")-data" "$dir/asked"
+unset MIRROR MIRRORED; rm "$SOURCES/data"
 ok "the next try gets the right one" fetched good-data
 rm -rf "$dir/recipes/fetched" "$repo"/fetched-*
 

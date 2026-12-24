@@ -4,7 +4,8 @@
 #   emperor-build RECIPE OUTPUT
 #
 # SOURCES keeps downloads, WORK is used for building, JOBS sets the number of
-# parallel jobs.
+# parallel jobs. MIRROR is an address with copies of the sources, for downloads
+# that have disappeared or changed.
 set -euo pipefail
 umask 022
 export LC_ALL=C
@@ -42,6 +43,14 @@ list() { [ ! -f "$1" ] || awk NF "$1"; }
 [ "$(list "$recipe/sources" | wc -l)" = "$(list "$recipe/checksums" | wc -l)" ] ||
 	die "$name: every source needs a checksum"
 list "$recipe/checksums" > "$work/checksums"
+
+# fetch URL FILE CHECKSUM
+fetch() {
+	rm -f "$2"
+	curl -fsSL --retry 3 --proto '=https' -o "$2" "$1" || return 1
+	echo "$3  $2" | sha256sum -c --status - || { rm -f "$2"; return 2; }
+}
+
 first=
 number=0
 for url in $(list "$recipe/sources"); do
@@ -49,12 +58,18 @@ for url in $(list "$recipe/sources"); do
 	file=$SOURCES/${url##*/}
 	sum=$(sed -n "${number}p" "$work/checksums")
 	if [ ! -f "$file" ]; then
-		curl -fsSL --retry 3 --proto '=https' -o "$file.part" "$url" || die "$name: cannot fetch $url"
-		echo "$sum  $file.part" | sha256sum -c --status - || {
-			rm -f "$file.part"
-			die "$name: wrong checksum: $url"
-		}
-		mv "$file.part" "$file"
+		result=0
+		fetch "$url" "$file.part" "$sum" || result=$?
+		if [ "$result" != 0 ] && [ -n "${MIRROR:-}" ]; then
+			# The names there begin with a part of the checksum
+			copy=$(printf '%s' "$sum" | cut -c 1-12)-$(printf '%s' "${url##*/}" | tr -c 'A-Za-z0-9._-' _)
+			! fetch "$MIRROR/$copy" "$file.part" "$sum" || result=0
+		fi
+		case $result in
+			0) mv "$file.part" "$file" ;;
+			2) die "$name: wrong checksum: $url" ;;
+			*) die "$name: cannot fetch $url" ;;
+		esac
 	fi
 	echo "$sum  $file" | sha256sum -c --status - || die "$name: wrong checksum: $file"
 	[ -n "$first" ] || first=$file
@@ -80,7 +95,7 @@ stage=$work/stage
 # The recipe knows these names. The programs it starts do not, many Makefiles use the same ones
 # shellcheck disable=SC2016
 ( cd "$work/build" && sh -e -c '
-	unset SOURCES WORK JOBS name version recipe options
+	unset SOURCES WORK JOBS MIRROR name version recipe options
 	SOURCES=$2 JOBS=$3 name=$4 version=$5 recipe=$6 options=$7
 	set -- "$1"
 	. "$recipe/build"
