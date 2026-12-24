@@ -80,3 +80,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [cryptsetup](cryptsetup.md) | Encrypts disks with LUKS |
 | [exfatprogs](exfatprogs.md) | Creates and checks exFAT on USB sticks and memory cards |
 | [hdparm](hdparm.md) | Settings and tests of disks |
+| [ipmitool](ipmitool.md) | Controls the remote management of servers |
