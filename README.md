@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building nodejs**
+**Neu dabei: App-Store Discover mit Flathub (Steam, Spotify, Discord). KDE-Bibliotheken und Plasma werden gebaut**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `###################.` | 573 of 574 |
+| 3. Packages | `####################` | 576 of 576 |
 
-Last check: 2026-12-24 12:54 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 13:04 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
