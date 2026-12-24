@@ -1,7 +1,7 @@
 #!/usr/bin/sh
 # Starts the desktop on the screen where you are logged in
 if [ -n "${SSH_CONNECTION:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ] && [ -z "${WLR_BACKENDS:-}" ]; then
-	echo "moth-desktop: log in at the computer itself, the desktop cannot start over SSH" >&2
+	echo "marder-desktop: log in at the computer itself, the desktop cannot start over SSH" >&2
 	exit 1
 fi
 # labwc draws with the processor and does not choose that itself when there is a graphics card

@@ -1,7 +1,7 @@
 top=$recipe/../../desktop
 mkdir -p "$1/usr/bin" "$1/usr/share/themes" "$1/etc/xdg/labwc" "$1/etc/xdg/foot"
-install -m 755 "$top/moth-desktop" "$top/moth-screenshot" "$top/marder-background" "$1/usr/bin/"
-cp -R "$top/themes/Moth" "$1/usr/share/themes/"
+install -m 755 "$top/marder-desktop" "$top/marder-screenshot" "$top/marder-background" "$1/usr/bin/"
+cp -R "$top/themes/Marder" "$1/usr/share/themes/"
 # The rights of a checkout depend on the umask
 chmod -R u=rwX,go=rX "$1/usr/share/themes"
 install -m 644 "$top"/labwc/* "$1/etc/xdg/labwc/"
@@ -10,6 +10,6 @@ install -D -m 644 "$top/fuzzel.ini" "$1/etc/xdg/fuzzel/fuzzel.ini"
 install -D -m 644 "$top/mako" "$1/etc/xdg/mako/config"
 install -D -m 644 "$top/swaylock" "$1/etc/swaylock/config"
 mkdir -p "$1/usr/lib/systemd/system-preset"
-printf 'enable iwd.service\nenable bluetooth.service\n' > "$1/usr/lib/systemd/system-preset/80-moth-desktop.preset"
+printf 'enable iwd.service\nenable bluetooth.service\n' > "$1/usr/lib/systemd/system-preset/80-marder-desktop.preset"
 # Sorted after Plasma, so the login window offers Plasma first
-install -D -m 644 "$top/zz-moth-desktop.desktop" "$1/usr/share/wayland-sessions/zz-moth-desktop.desktop"
+install -D -m 644 "$top/zz-marder-desktop.desktop" "$1/usr/share/wayland-sessions/zz-marder-desktop.desktop"

@@ -29,8 +29,8 @@ recipe() {
 	printf '%s\n' $3 > "$dir/recipes/$1/depends"
 	cat > "$dir/recipes/$1/build"
 }
-build() { sh "$top/emperor/moth-build" "$dir/recipes/$1" "$repo" > "$dir/out" 2>&1; }
-index() { sh "$top/emperor/moth-index" "$repo" "${1:-rolling}" "$(uname -m)" "${2:-$dir/key}" > "$dir/out" 2>&1; }
+build() { sh "$top/emperor/emperor-build" "$dir/recipes/$1" "$repo" > "$dir/out" 2>&1; }
+index() { sh "$top/emperor/emperor-index" "$repo" "${1:-rolling}" "$(uname -m)" "${2:-$dir/key}" > "$dir/out" 2>&1; }
 
 mkdir -p "$repo" "$root/etc/emperor/keys"
 openssl genpkey -algorithm ed25519 -out "$dir/key" 2>/dev/null
@@ -80,7 +80,7 @@ first=$(sha256sum "$repo"/app-*.zst)
 ok "build app again" build app
 ok "building twice gives the same package" [ "$first" = "$(sha256sum "$repo"/app-*.zst)" ]
 ok "write the index" index
-if sh "$top/emperor/moth-index" "$repo" rolling other "$dir/key" > "$dir/out" 2>&1; then r=1; else r=0; fi
+if sh "$top/emperor/emperor-index" "$repo" rolling other "$dir/key" > "$dir/out" 2>&1; then r=1; else r=0; fi
 result $r "an empty index is refused"
 
 recipe names-inside 1.0 "" <<'EOF'
@@ -187,7 +187,7 @@ ok "dependency is installed" [ -f "$root/usr/lib/lib/data" ]
 ok "link is installed" [ "$(readlink "$root/usr/lib/lib/link")" = data ]
 ok "special rights are kept" [ "$(stat -c %a "$root/usr/bin/app")" = 4755 ]
 ok "directory rights are kept" [ "$(stat -c %a "$root/usr/share/app/private")" = 700 ]
-ok "no leftovers in the root" [ ! -e "$root/.moth" ]
+ok "no leftovers in the root" [ ! -e "$root/.emperor" ]
 ok "stage is empty" [ ! -e "$root/usr/.emperor" ]
 ok "check finds no change" e check
 ok "install again does nothing" e install app
@@ -239,20 +239,20 @@ ok "nothing left to upgrade" e upgrade
 no "check reports the changed setting" e check app
 ok "check names the file" says "changed /etc/app/a.conf"
 
-mkdir -p "$root/boot/moth" "$root/boot/loader/entries"; echo old > "$root/boot/moth/linux.efi"
-printf 'title Moth\nlinux /moth/linux.efi\ninitrd /moth/initramfs.img\n' > "$root/boot/loader/entries/moth.conf"
-echo first > "$root/boot/moth/initramfs.img"
+mkdir -p "$root/boot/marder" "$root/boot/loader/entries"; echo old > "$root/boot/marder/linux.efi"
+printf 'title Marder\nlinux /marder/linux.efi\ninitrd /marder/initramfs.img\n' > "$root/boot/loader/entries/marder.conf"
+echo first > "$root/boot/marder/initramfs.img"
 recipe kernel 1.0 "" <<'EOF'
 mkdir -p "$1/usr/lib/modules/1.0/kernel"
 echo new > "$1/usr/lib/modules/1.0/vmlinuz"
 EOF
 build kernel; index; e update
 ok "install a kernel" e install kernel
-ok "the new kernel is started" [ "$(cat "$root/boot/moth/linux.efi")" = new ]
-ok "the old kernel is kept" [ "$(cat "$root/boot/moth/previous.efi")" = old ]
-ok "the old kernel is in the menu" grep -q '^linux /moth/previous.efi' "$root/boot/loader/entries/moth-previous.conf"
-ok "the old initramfs is kept" [ "$(cat "$root/boot/moth/previous.img")" = first ]
-ok "the old kernel uses it" grep -q '^initrd /moth/previous.img' "$root/boot/loader/entries/moth-previous.conf"
+ok "the new kernel is started" [ "$(cat "$root/boot/marder/linux.efi")" = new ]
+ok "the old kernel is kept" [ "$(cat "$root/boot/marder/previous.efi")" = old ]
+ok "the old kernel is in the menu" grep -q '^linux /marder/previous.efi' "$root/boot/loader/entries/marder-previous.conf"
+ok "the old initramfs is kept" [ "$(cat "$root/boot/marder/previous.img")" = first ]
+ok "the old kernel uses it" grep -q '^initrd /marder/previous.img' "$root/boot/loader/entries/marder-previous.conf"
 
 if sh "$top/emperor/emperor" -y --root "" remove app > "$dir/out" 2>&1; then r=1; else r=0; fi
 says "root needs a directory" || r=1
@@ -276,7 +276,7 @@ ok "setting from before is kept" [ "$(cat "$root/etc/app/a.conf")" = mine ]
 
 e remove app
 mkdir -p "$root/var/lib/emperor/pending/app"
-zstd -dcq "$repo"/app-1.1-*.zst | tar -xOf - ./.moth/files > "$root/var/lib/emperor/pending/app/files"
+zstd -dcq "$repo"/app-1.1-*.zst | tar -xOf - ./.emperor/files > "$root/var/lib/emperor/pending/app/files"
 echo half > "$root/usr/bin/app"
 ok "interrupted installation can be repeated" e install app
 ok "interrupted installation is complete" [ "$(cat "$root/usr/bin/app")" = app2 ]
@@ -284,8 +284,8 @@ ok "interrupted installation is complete" [ "$(cat "$root/usr/bin/app")" = app2 
 # half NAME VERSION: like the start of a first installation that was interrupted
 half() {
 	mkdir -p "$root/var/lib/emperor/pending"
-	zstd -dcq "$repo/$1-$2-"*.zst | tar -xf - -C "$dir" ./.moth
-	mv "$dir/.moth" "$root/var/lib/emperor/pending/$1"
+	zstd -dcq "$repo/$1-$2-"*.zst | tar -xf - -C "$dir" ./.emperor
+	mv "$dir/.emperor" "$root/var/lib/emperor/pending/$1"
 }
 e remove app; e autoremove
 half app 1.1; half lib 1.1
@@ -345,20 +345,20 @@ echo /usr/share/glib-2.0/schemas/x.gschema.xml > "$root/var/lib/emperor/changed"
 e install base
 ok "settings" grep -qx "glib-compile-schemas /usr/share/glib-2.0/schemas" "$root/desktop"
 rm -f "$root/desktop" "$root/usr/bin/update-mime-database" "$root/usr/bin/glib-compile-schemas" "$root/usr/bin/update-desktop-database"
-printf "#!/bin/sh\necho second > /boot/moth/initramfs.img\n" > "$root/usr/bin/moth-initramfs"
-chmod 755 "$root/usr/bin/moth-initramfs"
+printf "#!/bin/sh\necho second > /boot/marder/initramfs.img\n" > "$root/usr/bin/marder-initramfs"
+chmod 755 "$root/usr/bin/marder-initramfs"
 echo /usr/bin/other > "$root/var/lib/emperor/changed"
 e install base
-ok "other programs do not renew the initramfs" [ "$(cat "$root/boot/moth/initramfs.img")" = first ]
+ok "other programs do not renew the initramfs" [ "$(cat "$root/boot/marder/initramfs.img")" = first ]
 echo /usr/bin/cryptsetup > "$root/var/lib/emperor/changed"
 e install base
-ok "a new cryptsetup renews the initramfs" [ "$(cat "$root/boot/moth/initramfs.img")" = second ]
-ok "the one of the previous kernel stays" [ "$(cat "$root/boot/moth/previous.img")" = first ]
-rm -f "$root/boot/moth/initramfs.img"
+ok "a new cryptsetup renews the initramfs" [ "$(cat "$root/boot/marder/initramfs.img")" = second ]
+ok "the one of the previous kernel stays" [ "$(cat "$root/boot/marder/previous.img")" = first ]
+rm -f "$root/boot/marder/initramfs.img"
 echo /usr/lib/libx.so.1 > "$root/var/lib/emperor/changed"
 e install base
-ok "a system without encryption gets no initramfs" [ ! -e "$root/boot/moth/initramfs.img" ]
-rm -f "$root/usr/bin/moth-initramfs"
+ok "a system without encryption gets no initramfs" [ ! -e "$root/boot/marder/initramfs.img" ]
+rm -f "$root/usr/bin/marder-initramfs"
 ln -s "$dir/outside" "$root/usr/share/app"; mkdir "$dir/outside"
 recipe outside 1.0 "" <<'EOF'
 mkdir -p "$1/usr/share/app"
@@ -467,26 +467,26 @@ ok "new directory rights" [ "$(stat -c %a "$root/usr/share/twins")" = 700 ]
 forge() {
 	rm -rf "$dir/forge"; mkdir "$dir/forge"
 	zstd -dcq "$repo"/twins-2.0-*.zst | tar -xpf - -C "$dir/forge"
-	sed -i 's/^name: .*/name: forged/' "$dir/forge/.moth/info"
+	sed -i 's/^name: .*/name: forged/' "$dir/forge/.emperor/info"
 	rm -f "$dir/forge/usr/bin/twin"; echo forged > "$dir/forge/usr/bin/forged"
 	mv "$dir/forge/usr/share/twins" "$dir/forge/usr/share/forged"; rm -f "$dir/forge/usr/share/forged/twin"
 	{
 		printf 'd\t755\t/usr\nd\t755\t/usr/bin\nd\t755\t/usr/share\nd\t700\t/usr/share/forged\n'
 		printf 'f\t%s\t/usr/bin/forged\n' "$(sha256sum < "$dir/forge/usr/bin/forged" | cut -d ' ' -f 1)"
 		printf "$1"
-	} > "$dir/forge/.moth/files"
-	tar -cf - -C "$dir/forge" . | zstd -qf -o "$dir/local/forged.moth.tar.zst"
+	} > "$dir/forge/.emperor/files"
+	tar -cf - -C "$dir/forge" . | zstd -qf -o "$dir/local/forged.emperor.tar.zst"
 }
 forge ''
-ok "package with a right list" e --unsigned install "$dir/local/forged.moth.tar.zst"
+ok "package with a right list" e --unsigned install "$dir/local/forged.emperor.tar.zst"
 e remove forged
 forge 'f\t0\t/usr/share/../../outside\n'
-no "list with .. is refused" e --unsigned install "$dir/local/forged.moth.tar.zst"
+no "list with .. is refused" e --unsigned install "$dir/local/forged.emperor.tar.zst"
 forge 'f\t0\t/usr/share/later-from-user\n'
-no "list with a file that is not in the package is refused" e --unsigned install "$dir/local/forged.moth.tar.zst"
-forge ''; sed -i '/bin\/forged/d' "$dir/forge/.moth/files"
-tar -cf - -C "$dir/forge" . | zstd -qf -o "$dir/local/forged.moth.tar.zst"
-no "file that is not in the list is refused" e --unsigned install "$dir/local/forged.moth.tar.zst"
+no "list with a file that is not in the package is refused" e --unsigned install "$dir/local/forged.emperor.tar.zst"
+forge ''; sed -i '/bin\/forged/d' "$dir/forge/.emperor/files"
+tar -cf - -C "$dir/forge" . | zstd -qf -o "$dir/local/forged.emperor.tar.zst"
+no "file that is not in the list is refused" e --unsigned install "$dir/local/forged.emperor.tar.zst"
 ok "nothing of it is installed" [ ! -e "$root/usr/bin/forged" ]
 ok "no stage is left after a refusal" [ ! -e "$root/usr/.emperor" ]
 no "conflict with app" e install clash
@@ -694,7 +694,7 @@ echo "$version" > "$1/usr/lib/modules/$version/kernel/net.ko"
 EOF
 	publish kernel
 	ok "upgrade the kernel to $v" e upgrade
-	ok "kernel $v is started" [ "$(cat "$root/boot/moth/linux.efi")" = $v ]
+	ok "kernel $v is started" [ "$(cat "$root/boot/marder/linux.efi")" = $v ]
 	[ $v != 1.1 ] || ok "modules of the fallback kernel 1.0 stay" [ -f "$root/usr/lib/modules/1.0/vmlinuz" ]
 done
 ok "modules of the fallback kernel 1.1 stay" [ -f "$root/usr/lib/modules/1.1/kernel/net.ko" ]

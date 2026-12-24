@@ -10,7 +10,7 @@ make DESTDIR="$1" install
 sed -i '/<policy group="netdev">/,/<\/policy>/d' "$1/usr/share/dbus-1/system.d/iwd-dbus.conf"
 mkdir -p "$1/etc/iwd"
 printf '[General]\nEnableNetworkConfiguration=false\n' > "$1/etc/iwd/main.conf"
-cat > "$1/usr/lib/systemd/network/80-moth-wifi.network" <<'EOF'
+cat > "$1/usr/lib/systemd/network/80-marder-wifi.network" <<'EOF'
 [Match]
 Type=wlan
 WLANInterfaceType=station

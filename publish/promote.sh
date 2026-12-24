@@ -20,9 +20,9 @@ shift 4
 here=$(cd "$(dirname "$0")" && pwd)
 check=$here/repo-check.sh
 [ -f "$check" ] || die "file not found: $check"
-index=$here/moth-index
-[ -f "$index" ] || index=$here/../emperor/moth-index
-[ -f "$index" ] || index=$(command -v moth-index) || die "moth-index is missing"
+index=$here/emperor-index
+[ -f "$index" ] || index=$here/../emperor/emperor-index
+[ -f "$index" ] || index=$(command -v emperor-index) || die "emperor-index is missing"
 [ -f "$key" ] || die "file not found: $key"
 [ -d "$rolling" ] || die "directory not found: $rolling"
 [ -n "$stable" ] || die "no directory for stable"
@@ -62,7 +62,7 @@ awk -F "$tab" -v names="$*" '
 		count = split(dep[name], list, " ")
 		for (i = 1; i <= count; i++) if (list[i] != "-") visit(list[i])
 	}
-	{ entry = $1 "-" $2 "-" $3 ".moth.tar.zst\t" $4 }
+	{ entry = $1 "-" $2 "-" $3 ".emperor.tar.zst\t" $4 }
 	FILENAME == ARGV[1] { from_rolling[$1] = entry; dep[$1] = $6; next }
 	{ from_stable[$1] = entry }
 	END {

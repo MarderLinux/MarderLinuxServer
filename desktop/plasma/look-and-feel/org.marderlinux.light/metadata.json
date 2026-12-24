@@ -10,7 +10,7 @@
         "Description": "The look of MarderLinuxOS",
         "Id": "org.marderlinux.light",
         "License": "MIT",
-        "Name": "Moth Light",
+        "Name": "Marder Light",
         "Version": "1.0",
         "Website": "https://github.com/MarderLinux"
     },

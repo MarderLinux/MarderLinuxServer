@@ -74,7 +74,7 @@ Drivers and firmware that are not free software are allowed where hardware needs
 
 ## Origin
 
-MarderLinuxServer grew out of [MothLinux](https://github.com/mothlinux2/mothlinux), a small source-based distribution. The idea of emperor comes from there. The two projects are developed separately. Until December 2026 this one was called MothLinuxServer and Moth OS, and commands and packages still start with `moth`.
+MarderLinuxServer grew out of [MothLinux](https://github.com/mothlinux2/mothlinux), a small source-based distribution. The idea of emperor comes from there. The two projects are developed separately. Until December 2026 this one was called MothLinuxServer and Marder OS, and commands and packages still start with `marder`.
 
 This project is developed with the help of AI.
 

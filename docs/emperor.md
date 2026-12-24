@@ -5,8 +5,8 @@ emperor installs finished packages. It consists of three shell scripts in [`empe
 | Script | Task |
 | --- | --- |
 | `emperor` | Installs, upgrades and removes packages |
-| `moth-build` | Builds a package from a recipe |
-| `moth-index` | Writes and signs the index of a repository |
+| `emperor-build` | Builds a package from a recipe |
+| `emperor-index` | Writes and signs the index of a repository |
 
 ## Using it
 
@@ -44,13 +44,13 @@ server=https://example.org/{channel}/{arch}
 - All packages are unpacked and checked for conflicts before the first file of the system changes.
 - Each file is replaced in one step, so a program is either old or new. An interrupted installation is completed by running the same command again, or by `emperor upgrade`.
 - Files and links in `/etc` that were changed on the machine stay as they are.
-- Packages contain no scripts of their own. emperor itself updates the library cache, system users, temporary files, kernel modules and systemd when a package touches them. A new kernel is copied to `/boot/moth`, and the previous one stays in the boot menu together with its drivers.
+- Packages contain no scripts of their own. emperor itself updates the library cache, system users, temporary files, kernel modules and systemd when a package touches them. A new kernel is copied to `/boot/marder`, and the previous one stays in the boot menu together with its drivers.
 
 ## Building packages
 
 ```sh
-moth-build recipes/NAME OUTPUT
-moth-index OUTPUT rolling x86_64 PRIVATE_KEY
+emperor-build recipes/NAME OUTPUT
+emperor-index OUTPUT rolling x86_64 PRIVATE_KEY
 ```
 
 The `build` script starts in the unpacked first source with `sh -e` and installs into `$1`. It can use `$SOURCES` (all downloads), `$recipe` (directory of the recipe), `$version`, `$JOBS` and `$options` (the usual arguments for `configure`). The programs it starts do not see these names, because many Makefiles use the same ones.
@@ -71,8 +71,8 @@ The same recipe and the same tools give the same archive.
 A new signing key:
 
 ```sh
-openssl genpkey -algorithm ed25519 -out moth.key
-openssl pkey -in moth.key -pubout -out moth.pem
+openssl genpkey -algorithm ed25519 -out marder.key
+openssl pkey -in marder.key -pubout -out marder.pem
 ```
 
 ## Tests

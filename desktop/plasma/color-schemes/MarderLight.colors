@@ -111,8 +111,8 @@ ForegroundPositive=35,128,91
 ForegroundVisited=150,78,20
 
 [General]
-ColorScheme=MothLight
-Name=Moth Light
+ColorScheme=MarderLight
+Name=Marder Light
 shadeSortColumn=true
 
 [KDE]

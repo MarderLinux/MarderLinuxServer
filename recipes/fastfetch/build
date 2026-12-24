@@ -4,4 +4,4 @@ cmake -S . -B build -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMA
 cmake --build build
 DESTDIR="$1" cmake --install build
 install -D -m 644 "$recipe/config.jsonc" "$1/etc/fastfetch/config.jsonc"
-install -D -m 644 "$recipe/logo.txt" "$1/usr/share/moth/logo.txt"
+install -D -m 644 "$recipe/logo.txt" "$1/usr/share/marder/logo.txt"

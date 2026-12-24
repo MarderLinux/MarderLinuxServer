@@ -111,8 +111,8 @@ ForegroundPositive=127,214,176
 ForegroundVisited=200,140,90
 
 [General]
-ColorScheme=MothDark
-Name=Moth Dark
+ColorScheme=MarderDark
+Name=Marder Dark
 shadeSortColumn=true
 
 [KDE]

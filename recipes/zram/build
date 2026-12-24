@@ -1,9 +1,9 @@
-mkdir -p "$1/usr/lib/moth" "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
-cat > "$1/usr/lib/moth/zram" <<'EOF'
+mkdir -p "$1/usr/lib/marder" "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
+cat > "$1/usr/lib/marder/zram" <<'EOF'
 #!/bin/sh
 # Half of the memory, but not more than 4 GiB
 set -eu
-state=/run/moth-zram
+state=/run/marder-zram
 case ${1:-} in
 start)
 	[ ! -s "$state" ] || exit 0
@@ -22,9 +22,9 @@ stop)
 *) echo "usage: zram start|stop" >&2; exit 1 ;;
 esac
 EOF
-chmod 755 "$1/usr/lib/moth/zram"
-echo 'enable moth-zram.service' > "$1/usr/lib/systemd/system-preset/80-zram.preset"
-cat > "$1/usr/lib/systemd/system/moth-zram.service" <<'EOF'
+chmod 755 "$1/usr/lib/marder/zram"
+echo 'enable marder-zram.service' > "$1/usr/lib/systemd/system-preset/80-zram.preset"
+cat > "$1/usr/lib/systemd/system/marder-zram.service" <<'EOF'
 [Unit]
 Description=Compressed swap in memory
 ConditionVirtualization=!container
@@ -32,8 +32,8 @@ ConditionVirtualization=!container
 [Service]
 Type=oneshot
 RemainAfterExit=yes
-ExecStart=/usr/lib/moth/zram start
-ExecStop=/usr/lib/moth/zram stop
+ExecStart=/usr/lib/marder/zram start
+ExecStop=/usr/lib/marder/zram stop
 
 [Install]
 WantedBy=multi-user.target

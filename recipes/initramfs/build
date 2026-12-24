@@ -1,2 +1,2 @@
 top=$recipe/../..
-install -D -m 755 "$top/installer/moth-initramfs" "$1/usr/bin/moth-initramfs"
+install -D -m 755 "$top/installer/marder-initramfs" "$1/usr/bin/marder-initramfs"

@@ -1,4 +1,4 @@
-LSOF_HOST=moth LSOF_LOGNAME=moth LSOF_USER=moth LSOF_SYSINFO=Linux LSOF_VSTR=6.18 ./Configure -n linux
+LSOF_HOST=marder LSOF_LOGNAME=marder LSOF_USER=marder LSOF_SYSINFO=Linux LSOF_VSTR=6.18 ./Configure -n linux
 make
 install -D -m 755 lsof "$1/usr/bin/lsof"
 soelim < Lsof.8 > lsof.man

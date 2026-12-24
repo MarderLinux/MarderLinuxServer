@@ -176,7 +176,7 @@ ip address
    resolvectl query example.org
    ```
 
-Only the first matching file is used, in the order of the file names. The setting for DHCP is in `/usr/lib/systemd/network/80-moth-ethernet.network`, so a name that begins with `20` comes first. Do not edit files in `/usr`, because updates replace them.
+Only the first matching file is used, in the order of the file names. The setting for DHCP is in `/usr/lib/systemd/network/80-marder-ethernet.network`, so a name that begins with `20` comes first. Do not edit files in `/usr`, because updates replace them.
 
 To go back to DHCP, delete your file and run `sudo networkctl reload`.
 

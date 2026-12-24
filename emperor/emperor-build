@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds a package from its recipe.
 #
-#   moth-build RECIPE OUTPUT
+#   emperor-build RECIPE OUTPUT
 #
 # SOURCES keeps downloads, WORK is used for building, JOBS sets the number of
 # parallel jobs.
@@ -9,9 +9,9 @@ set -euo pipefail
 umask 022
 export LC_ALL=C
 
-die() { printf 'moth-build: %s\n' "$*" >&2; exit 1; }
+die() { printf 'emperor-build: %s\n' "$*" >&2; exit 1; }
 
-[ $# = 2 ] || die "usage: moth-build RECIPE OUTPUT"
+[ $# = 2 ] || die "usage: emperor-build RECIPE OUTPUT"
 recipe=$(cd "$1" && pwd)
 mkdir -p "$2"
 output=$(cd "$2" && pwd)
@@ -28,8 +28,8 @@ arch=$(cat "$recipe/arch" 2>/dev/null || uname -m)
 case $name in [!a-z0-9]*|*[!a-z0-9+._-]*) die "not a valid name: $name" ;; esac
 case $version$release in *[!A-Za-z0-9+._~]*) die "$name: not a valid version" ;; esac
 
-SOURCES=${SOURCES:-/var/cache/moth-build}
-WORK=${WORK:-/var/tmp/moth-build}
+SOURCES=${SOURCES:-/var/cache/emperor-build}
+WORK=${WORK:-/var/tmp/emperor-build}
 JOBS=${JOBS:-$(nproc)}
 mkdir -p "$SOURCES" "$WORK"
 SOURCES=$(cd "$SOURCES" && pwd)
@@ -130,8 +130,8 @@ package() {
 		[ ! -f "$2/essential" ] || echo "essential: yes"
 	} | sed '/^depends: $/d' > "$meta/info"
 
-	file=$work/output/$1-$version-$release-$arch.moth.tar.zst
-	mv "$meta" "$stage/.moth"
+	file=$work/output/$1-$version-$release-$arch.emperor.tar.zst
+	mv "$meta" "$stage/.emperor"
 	xattrs=
 	[ ! -s "$caps" ] || xattrs='--xattrs --xattrs-include=security.capability --pax-option=delete=atime,delete=ctime'
 	# shellcheck disable=SC2086

@@ -39,7 +39,7 @@ inside() {
 while read -r name; do
 	recipe=$here/../recipes/$name
 	version=$(cat "$recipe/version")-$(cat "$recipe/release")
-	set -- "$root/build/packages/$name-$version-"*.moth.tar.zst
+	set -- "$root/build/packages/$name-$version-"*.emperor.tar.zst
 	if [ ! -f "$1" ]; then
 		if [ -f "$recipe/sources" ]; then
 			while read -r url; do
@@ -52,7 +52,7 @@ while read -r name; do
 			done < "$recipe/sources"
 		fi
 		echo "$(date +%H:%M) $name $version"
-		inside /usr/bin/bash /build/repo/emperor/moth-build "/build/repo/recipes/$name" /build/packages \
+		inside /usr/bin/bash /build/repo/emperor/emperor-build "/build/repo/recipes/$name" /build/packages \
 			> "$root/build/log/$name.log" 2>&1 < /dev/null || {
 			tail -n 25 "$root/build/log/$name.log"
 			echo "error: $name failed, see $root/build/log/$name.log"
@@ -64,9 +64,9 @@ while read -r name; do
 	for part in "$here"/../recipes/*/part-of; do
 		[ "$(cat "$part")" = "$name" ] || continue
 		part=${part%/part-of}
-		files="$files $(cd "$root" && ls build/packages/"${part##*/}-$version-"*.moth.tar.zst)"
+		files="$files $(cd "$root" && ls build/packages/"${part##*/}-$version-"*.emperor.tar.zst)"
 	done
-	files="$files $(cd "$root" && ls build/packages/"$name-$version-"*.moth.tar.zst)"
+	files="$files $(cd "$root" && ls build/packages/"$name-$version-"*.emperor.tar.zst)"
 	# shellcheck disable=SC2086
 	inside /usr/bin/bash /build/repo/emperor/emperor -y --unsigned --overwrite install $files \
 		>> "$root/build/log/$name.log" 2>&1 < /dev/null || {

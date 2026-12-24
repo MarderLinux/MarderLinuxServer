@@ -13,7 +13,7 @@ tab=$(printf '\t')
 die() { printf 'repo-check: %s\n' "$*" >&2; exit 1; }
 problem() { printf 'repo-check: %s\n' "$*" >&2; echo x >> "$tmp/problems"; }
 problems() { while IFS= read -r line; do problem "$line"; done; }
-value() { sed -n "s/^$1: //p" "$tmp/meta/.moth/info"; }
+value() { sed -n "s/^$1: //p" "$tmp/meta/.emperor/info"; }
 
 [ $# = 4 ] || [ $# = 5 ] ||
 	{ echo "usage: repo-check.sh DIRECTORY CHANNEL ARCH PUBLIC_KEY [RECIPES]" >&2; exit 1; }
@@ -31,7 +31,7 @@ trap 'exit 1' HUP INT TERM
 openssl pkeyutl -verify -pubin -inkey "$key" -rawin -in "$directory/index" \
 	-sigfile "$directory/index.sig" >/dev/null 2>&1 || die "the signature of the index is not valid"
 read -r magic format for_channel for_arch time < "$directory/index"
-[ "$magic $format" = "moth-index 1" ] || die "unknown index format"
+[ "$magic $format" = "emperor-index 1" ] || die "unknown index format"
 [ "$for_channel $for_arch" = "$channel $arch" ] ||
 	die "the index is for $for_channel $for_arch, expected $channel $arch"
 case $time in ''|*[!0-9]*) die "the index has no valid time" ;; esac
@@ -57,13 +57,13 @@ awk -F "$tab" '
 
 # Directories and links are leftovers too
 { echo index; echo index.sig
-	awk -F "$tab" '{ print $1 "-" $2 "-" $3 ".moth.tar.zst" }' "$tmp/packages"; } | sort > "$tmp/expected"
+	awk -F "$tab" '{ print $1 "-" $2 "-" $3 ".emperor.tar.zst" }' "$tmp/packages"; } | sort > "$tmp/expected"
 find "$directory/" -mindepth 1 -maxdepth 1 -type f -printf '%f\n' | sort > "$tmp/present"
 comm -13 "$tmp/expected" "$tmp/present" | sed 's/$/ is not in the index/' | problems
 find "$directory/" -mindepth 1 -maxdepth 1 ! -type f -printf '%f is not a file\n' | problems
 
 while IFS=$tab read -r name version package_arch sum size depends about; do
-	file=$name-$version-$package_arch.moth.tar.zst
+	file=$name-$version-$package_arch.emperor.tar.zst
 	path=$directory/$file
 	[ -f "$path" ] || { problem "$file is missing"; continue; }
 	[ "$(stat -c %s "$path")" = "$size" ] || problem "$file has the wrong size"
@@ -73,8 +73,8 @@ while IFS=$tab read -r name version package_arch sum size depends about; do
 
 	rm -rf "$tmp/meta"
 	mkdir "$tmp/meta"
-	zstd -dcq "$path" | tar -xf - -C "$tmp/meta" ./.moth/info ./.moth/files 2>/dev/null &&
-		[ -f "$tmp/meta/.moth/info" ] && [ -f "$tmp/meta/.moth/files" ] ||
+	zstd -dcq "$path" | tar -xf - -C "$tmp/meta" ./.emperor/info ./.emperor/files 2>/dev/null &&
+		[ -f "$tmp/meta/.emperor/info" ] && [ -f "$tmp/meta/.emperor/files" ] ||
 		{ problem "$file is not a package"; continue; }
 	[ "$(value name) $(value version) $(value arch)" = "$name $version $package_arch" ] ||
 		problem "$file contains another package"
@@ -83,10 +83,10 @@ while IFS=$tab read -r name version package_arch sum size depends about; do
 	[ "$(value about | tr '\t' ' ')" = "$about" ] || problem "$file has another description than the index"
 
 	zstd -dcq "$path" | tar --quoting-style=literal -tf - |
-		sed 's|/$||; s|^\.||; /^$/d; /^\/\.moth$/d; /^\/\.moth\//d' | sort > "$tmp/content"
-	cut -f 3 "$tmp/meta/.moth/files" | sort > "$tmp/recorded"
+		sed 's|/$||; s|^\.||; /^$/d; /^\/\.emperor$/d; /^\/\.emperor\//d' | sort > "$tmp/content"
+	cut -f 3 "$tmp/meta/.emperor/files" | sort > "$tmp/recorded"
 	cmp -s "$tmp/content" "$tmp/recorded" || problem "$file does not contain exactly the files it lists"
-	awk -F "$tab" -v name="$name" '{ print name "\t" $1 "\t" $3 }' "$tmp/meta/.moth/files" >> "$tmp/files"
+	awk -F "$tab" -v name="$name" '{ print name "\t" $1 "\t" $3 }' "$tmp/meta/.emperor/files" >> "$tmp/files"
 done < "$tmp/packages"
 
 awk -F "$tab" '

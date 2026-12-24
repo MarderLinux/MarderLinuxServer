@@ -1,7 +1,7 @@
 #!/usr/bin/bash
 # Puts the updates for the processor on the boot partition.
 #
-#   moth-microcode [BOOT_DIRECTORY [ROOT]]
+#   marder-microcode [BOOT_DIRECTORY [ROOT]]
 #
 # The boot loader hands the image to the kernel, which loads the part for its
 # processor before anything else starts.
@@ -9,15 +9,15 @@ set -euo pipefail
 umask 022
 export LC_ALL=C
 
-die() { echo "moth-microcode: $*" >&2; exit 1; }
+die() { echo "marder-microcode: $*" >&2; exit 1; }
 
-[ $# -le 2 ] || die "usage: moth-microcode [BOOT_DIRECTORY [ROOT]]"
+[ $# -le 2 ] || die "usage: marder-microcode [BOOT_DIRECTORY [ROOT]]"
 boot=${1:-/boot}
 firmware=${2:-}/usr/lib/firmware
 # The installer calls this again as soon as there is a boot loader
-[ -d "$boot/moth" ] || exit 0
+[ -d "$boot/marder" ] || exit 0
 
-output=$boot/moth/microcode.img
+output=$boot/marder/microcode.img
 work=$(mktemp -d)
 trap 'rm -rf "$work"; rm -f "$output.new"' EXIT
 trap 'exit 1' HUP INT TERM
@@ -67,8 +67,8 @@ mv -f "$output.new" "$output"
 
 # It has to be the first image of each entry
 for file in "$boot"/loader/entries/*.conf; do
-	grep -q '^linux /moth/' "$file" && ! grep -q '^initrd /moth/microcode.img$' "$file" || continue
-	sed '/^linux /a initrd /moth/microcode.img' "$file" > "$file.new"
+	grep -q '^linux /marder/' "$file" && ! grep -q '^initrd /marder/microcode.img$' "$file" || continue
+	sed '/^linux /a initrd /marder/microcode.img' "$file" > "$file.new"
 	sync "$file.new"
 	mv -f "$file.new" "$file"
 done

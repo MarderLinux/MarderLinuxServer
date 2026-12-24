@@ -66,7 +66,7 @@ configure_system() {
 	ln -sf ../run/systemd/resolve/stub-resolv.conf "$root/etc/resolv.conf"
 	: > "$root/etc/machine-id"
 	# This file comes with the desktop and names the system MarderLinuxOS
-	[ ! -f "$root/usr/share/moth/os-release" ] || ln -sf ../usr/share/moth/os-release "$root/etc/os-release"
+	[ ! -f "$root/usr/share/marder/os-release" ] || ln -sf ../usr/share/marder/os-release "$root/etc/os-release"
 	inside systemd-sysusers
 	inside systemctl preset-all
 	inside systemctl enable systemd-networkd systemd-resolved systemd-timesyncd nftables getty@tty1
@@ -95,20 +95,20 @@ install_loader() {
 	for file in "$root"/usr/lib/modules/*/vmlinuz; do kernel=$file; done
 	[ -f "$kernel" ] || die "no kernel in the new system"
 	title=$(sed -n 's/^NAME="\(.*\)"$/\1/p' "$root/etc/os-release" 2>/dev/null) || true
-	mkdir -p "$1/EFI/BOOT" "$1/loader/entries" "$1/moth"
+	mkdir -p "$1/EFI/BOOT" "$1/loader/entries" "$1/marder"
 	cp "$root/usr/lib/systemd/boot/efi/systemd-bootx64.efi" "$1/EFI/BOOT/BOOTX64.EFI"
-	cp "$kernel" "$1/moth/linux.efi"
-	printf 'default moth.conf\ntimeout 3\n' > "$1/loader/loader.conf"
+	cp "$kernel" "$1/marder/linux.efi"
+	printf 'default marder.conf\ntimeout 3\n' > "$1/loader/loader.conf"
 	{
 		echo "title ${title:-MarderLinuxServer}"
-		echo "linux /moth/linux.efi"
-		[ -z "${3:-}" ] || echo "initrd /moth/initramfs.img"
-		echo "options root=$2 ${3:+moth.crypt=$3 }rootwait ro console=ttyS0,115200 console=tty0"
-	} > "$1/loader/entries/moth.conf"
+		echo "linux /marder/linux.efi"
+		[ -z "${3:-}" ] || echo "initrd /marder/initramfs.img"
+		echo "options root=$2 ${3:+marder.crypt=$3 }rootwait ro console=ttyS0,115200 console=tty0"
+	} > "$1/loader/entries/marder.conf"
 	# GRUB reads the same entries
 	mkdir -p "$1/grub"
-	printf 'set timeout=3\nset default=moth\nblscfg\n' > "$1/grub/grub.cfg"
-	[ ! -f "$root/usr/bin/moth-microcode" ] || bash "$root/usr/bin/moth-microcode" "$1" "$root"
+	printf 'set timeout=3\nset default=marder\nblscfg\n' > "$1/grub/grub.cfg"
+	[ ! -f "$root/usr/bin/marder-microcode" ] || bash "$root/usr/bin/marder-microcode" "$1" "$root"
 }
 
 # processor_packages CPUINFO, names the updates for the processor. In a virtual machine the host loads them

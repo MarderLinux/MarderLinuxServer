@@ -1,7 +1,7 @@
 {
 	"logo": {
 		"type": "file",
-		"source": "/usr/share/moth/logo.txt",
+		"source": "/usr/share/marder/logo.txt",
 		"color": { "1": "38;2;150;98;62", "2": "38;2;236;214;180", "3": "38;2;196;150;108", "4": "38;2;126;80;52", "5": "38;2;240;140;44", "6": "38;2;110;70;50" },
 		"padding": { "top": 1, "left": 1, "right": 3 }
 	},

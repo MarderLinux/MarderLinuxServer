@@ -9,7 +9,7 @@ ninja -C build
 DESTDIR="$1" ninja -C build install
 rm -rf "$1/var"
 mkdir -p "$1/usr/lib/systemd/network"
-cat > "$1/usr/lib/systemd/network/80-moth-ethernet.network" <<'EOF'
+cat > "$1/usr/lib/systemd/network/80-marder-ethernet.network" <<'EOF'
 [Match]
 Kind=!*
 Type=ether
@@ -18,7 +18,7 @@ Type=ether
 DHCP=yes
 EOF
 # Only what a normal system needs starts by itself
-cat > "$1/usr/lib/systemd/system-preset/85-moth.preset" <<'EOF'
+cat > "$1/usr/lib/systemd/system-preset/85-marder.preset" <<'EOF'
 disable systemd-report*
 disable systemd-*-metrics.socket
 disable systemd-imds*

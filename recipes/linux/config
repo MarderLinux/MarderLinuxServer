@@ -1,6 +1,6 @@
 # Added to the default configuration of the processor type
 # CONFIG_LOCALVERSION_AUTO is not set
-CONFIG_DEFAULT_HOSTNAME="moth"
+CONFIG_DEFAULT_HOSTNAME="marder"
 CONFIG_IKCONFIG=y
 CONFIG_IKCONFIG_PROC=y
 

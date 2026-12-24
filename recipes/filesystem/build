@@ -38,7 +38,7 @@ cat > etc/hosts <<'EOF'
 127.0.0.1 localhost
 ::1 localhost
 EOF
-echo moth > etc/hostname
+echo marder > etc/hostname
 : > etc/environment
 echo '/usr/bin/bash' > etc/shells
 echo '/usr/bin/sh' >> etc/shells

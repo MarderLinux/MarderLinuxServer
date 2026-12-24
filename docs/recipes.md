@@ -4,8 +4,8 @@ A recipe describes how a package is made. It is a directory with small text file
 
 | Tool | Task |
 | --- | --- |
-| `moth-build` | Builds a package from a recipe |
-| `moth-index` | Writes and signs the list of all packages in a directory |
+| `emperor-build` | Builds a package from a recipe |
+| `emperor-index` | Writes and signs the list of all packages in a directory |
 | `emperor` | Installs the finished packages |
 
 All three are in the package `emperor`. The compiler and other build tools come with `sudo emperor install development`.
@@ -64,8 +64,8 @@ Build and install it:
 
 ```sh
 export SOURCES=$HOME/build/sources WORK=$HOME/build/work
-moth-build recipes/greeting packages
-sudo emperor --unsigned install packages/greeting-1.0-1-any.moth.tar.zst
+emperor-build recipes/greeting packages
+sudo emperor --unsigned install packages/greeting-1.0-1-any.emperor.tar.zst
 greeting
 ```
 
@@ -110,7 +110,7 @@ These are optional:
 | `sources` | Addresses of the downloads, one per line. Only `https` works. |
 | `checksums` | SHA-256 of every source, one per line in the same order |
 | `depends` | Packages needed to run it, one name per line. emperor installs them too. |
-| `builddepends` | Packages needed only to build it, one name per line. This is information for people. `moth-build` does not install or check them. |
+| `builddepends` | Packages needed only to build it, one name per line. This is information for people. `emperor-build` does not install or check them. |
 | `arch` | `any` if the package works on every processor. Without the file, it is the type of the machine that builds. |
 | `essential` | The package cannot be removed. The file can be empty. |
 | `nostrip` | Debugging information stays in the programs. The file can be empty. Needed for example for kernels and firmware. |
@@ -152,11 +152,11 @@ It can use:
 ## Rules for the content
 
 - Programs go to `/usr/bin`, libraries to `/usr/lib`, settings to `/etc`.
-- Nothing may be in `/bin`, `/sbin`, `/lib`, `/lib64`, `/usr/sbin`, `/usr/lib64`, `/usr/local`, `/var/run` or `/var/lock`. `moth-build` refuses such packages. Only `filesystem` is an exception.
+- Nothing may be in `/bin`, `/sbin`, `/lib`, `/lib64`, `/usr/sbin`, `/usr/lib64`, `/usr/local`, `/var/run` or `/var/lock`. `emperor-build` refuses such packages. Only `filesystem` is an exception.
 - Only files, directories and links are possible. File names cannot contain tabs or line breaks.
 - All files belong to root. The rights, for example 755, are kept.
 - Two packages cannot contain the same file.
-- `moth-build` removes debugging information, `.la` files in `/usr/lib` and the file `/usr/share/info/dir`.
+- `emperor-build` removes debugging information, `.la` files in `/usr/lib` and the file `/usr/share/info/dir`.
 - Changed settings in `/etc` survive updates by themselves. The recipe has nothing to do for that.
 
 ### Users, directories and services
@@ -203,22 +203,22 @@ usr/lib/libquadmath.so*
 - A directory moves with everything in it.
 - A pattern without a match is not an error, but a part without any file is.
 - If the main package needs the part, write the part into its `depends`.
-- Build the main recipe. `moth-build recipes/gcc-libs packages` only says that it is built together with `gcc`.
+- Build the main recipe. `emperor-build recipes/gcc-libs packages` only says that it is built together with `gcc`.
 
-## moth-build
+## emperor-build
 
 ```sh
-moth-build RECIPE OUTPUT
+emperor-build RECIPE OUTPUT
 ```
 
-`RECIPE` is the directory of the recipe, `OUTPUT` the directory for the finished packages. A package is called `NAME-VERSION-RELEASE-ARCH.moth.tar.zst`.
+`RECIPE` is the directory of the recipe, `OUTPUT` the directory for the finished packages. A package is called `NAME-VERSION-RELEASE-ARCH.emperor.tar.zst`.
 
 These variables change how it works:
 
 | Variable | Meaning | Default |
 | --- | --- | --- |
-| `SOURCES` | Directory for downloads | `/var/cache/moth-build` |
-| `WORK` | Directory for building | `/var/tmp/moth-build` |
+| `SOURCES` | Directory for downloads | `/var/cache/emperor-build` |
+| `WORK` | Directory for building | `/var/tmp/emperor-build` |
 | `JOBS` | Number of parallel jobs | Number of processors |
 | `KEEP` | Any value keeps the build directory | Not set, it is deleted after success |
 | `CFLAGS`, `CXXFLAGS` | Arguments for the compiler | `-O2 -pipe` |
@@ -229,7 +229,7 @@ Build only recipes that you trust. The script runs with all your rights and is n
 
 If a build fails, the directory `WORK/NAME` stays. The source is in `build` and the installed files are in `stage`. The next build of the same recipe deletes it.
 
-On another Linux system, start the tool with bash: `bash emperor/moth-build ...`.
+On another Linux system, start the tool with bash: `bash emperor/emperor-build ...`.
 
 ### The checksum of a new source
 
@@ -248,21 +248,21 @@ Only the long number goes into `checksums`.
 
 Without one of these, emperor sees the same version and does not install the new package.
 
-## moth-index
+## emperor-index
 
 `emperor update` needs a signed list of all packages. Create a key pair once:
 
 ```sh
-openssl genpkey -algorithm ed25519 -out moth.key
-openssl pkey -in moth.key -pubout -out moth.pem
+openssl genpkey -algorithm ed25519 -out marder.key
+openssl pkey -in marder.key -pubout -out marder.pem
 ```
 
-`moth.key` is secret. Whoever has it can give your machines any package. `moth.pem` is public.
+`marder.key` is secret. Whoever has it can give your machines any package. `marder.pem` is public.
 
 Write the index after every change of the packages:
 
 ```sh
-moth-index packages rolling x86_64 moth.key
+emperor-index packages rolling x86_64 marder.key
 ```
 
 The arguments are the directory, the channel (`rolling` or `stable`), the processor type and the secret key. The tool writes the files `index` and `index.sig` into the directory. If there are several versions of a package, only the newest is in the index. Packages for other processors are left out, and those with `any` are included.
@@ -272,7 +272,7 @@ The arguments are the directory, the channel (`rolling` or `stable`), the proces
 Put the public key on the machine:
 
 ```sh
-sudo cp moth.pem /etc/emperor/keys/
+sudo cp marder.pem /etc/emperor/keys/
 ```
 
 Write the place into `/etc/emperor/emperor.conf`. The directory can be on the same machine or on a web server:

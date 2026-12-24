@@ -1,5 +1,5 @@
 [Desktop Entry]
 Name=MarderLinuxOS (small desktop)
-Exec=moth-desktop
+Exec=marder-desktop
 Type=Application
 DesktopNames=labwc;wlroots

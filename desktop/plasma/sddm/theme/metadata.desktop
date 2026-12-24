@@ -1,5 +1,5 @@
 [SddmGreeterTheme]
-Name=Moth
+Name=Marder
 Description=Login screen of MarderLinuxOS
 Author=MarderLinuxServer
 License=MIT
@@ -8,6 +8,6 @@ Version=1.0
 Website=https://github.com/MarderLinux
 MainScript=Main.qml
 ConfigFile=theme.conf
-Theme-Id=moth
+Theme-Id=marder
 Theme-API=2.0
 QtVersion=6

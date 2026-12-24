@@ -206,7 +206,7 @@ brightnessctl
 swaylock
 swayidle
 wlr-randr
-moth-backgrounds
+marder-backgrounds
 installer
 linux
 base
@@ -511,7 +511,7 @@ mpv
 at-spi2-core
 gdk-pixbuf
 swaybg
-moth-desktop
+marder-desktop
 gtk3
 firefox
 zram
@@ -565,6 +565,6 @@ flatpak
 flatpak-kcm
 discover
 steam-devices
-moth-plasma
+marder-plasma
 mariadb
 nodejs

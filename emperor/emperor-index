@@ -1,28 +1,28 @@
 #!/bin/sh
 # Writes and signs the index of a package directory.
 #
-#   moth-index DIRECTORY CHANNEL ARCH KEY
+#   emperor-index DIRECTORY CHANNEL ARCH KEY
 set -euo pipefail
 umask 022
 export LC_ALL=C
 
-[ $# = 4 ] || { echo "usage: moth-index DIRECTORY CHANNEL ARCH KEY" >&2; exit 1; }
+[ $# = 4 ] || { echo "usage: emperor-index DIRECTORY CHANNEL ARCH KEY" >&2; exit 1; }
 key=$(cd "$(dirname "$4")" && pwd)/$(basename "$4")
 cd "$1"
 exec 9< .
-flock -n 9 || { echo "moth-index: another run is writing the index of $1" >&2; exit 1; }
+flock -n 9 || { echo "emperor-index: another run is writing the index of $1" >&2; exit 1; }
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 
 value() { sed -n "s/^$1: //p" "$tmp/info"; }
 
-for file in *.moth.tar.zst; do
+for file in *.emperor.tar.zst; do
 	[ -f "$file" ] || continue
-	zstd -dcq "$file" | tar -xOf - ./.moth/info > "$tmp/info"
+	zstd -dcq "$file" | tar -xOf - ./.emperor/info > "$tmp/info"
 	arch=$(value arch)
 	[ "$arch" = "$3" ] || [ "$arch" = any ] || continue
-	[ "$file" = "$(value name)-$(value version)-$arch.moth.tar.zst" ] ||
-		{ echo "moth-index: wrong file name: $file" >&2; exit 1; }
+	[ "$file" = "$(value name)-$(value version)-$arch.emperor.tar.zst" ] ||
+		{ echo "emperor-index: wrong file name: $file" >&2; exit 1; }
 	depends=$(value depends)
 	printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$(value name)" "$(value version)" "$arch" \
 		"$(sha256sum "$file" | cut -d ' ' -f 1)" "$(stat -c %s "$file")" \
@@ -34,8 +34,8 @@ done > "$tmp/all"
 awk -F '\t' '{ v = r = $2; sub(/-[^-]*$/, "", v); sub(/.*-/, "", r); print v "\t" r "\t" $0 }' "$tmp/all" |
 	sort -t "$(printf '\t')" -k 3,3 -k 1,1Vr -k 2,2Vr | cut -f 3- |
 	awk -F '\t' '!seen[$1]++' > "$tmp/packages"
-[ -s "$tmp/packages" ] || { echo "moth-index: no packages for $3 in $1" >&2; exit 1; }
-{ echo "moth-index 1 $2 $3 $(date +%s)"; cat "$tmp/packages"; } > "$tmp/index"
+[ -s "$tmp/packages" ] || { echo "emperor-index: no packages for $3 in $1" >&2; exit 1; }
+{ echo "emperor-index 1 $2 $3 $(date +%s)"; cat "$tmp/packages"; } > "$tmp/index"
 openssl pkeyutl -sign -rawin -inkey "$key" -in "$tmp/index" -out "$tmp/index.sig"
 cp "$tmp/index.sig" index.sig.part
 cp "$tmp/index" index.part

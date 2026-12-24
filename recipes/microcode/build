@@ -1,2 +1,2 @@
 top=$recipe/../..
-install -D -m 755 "$top/installer/moth-microcode" "$1/usr/bin/moth-microcode"
+install -D -m 755 "$top/installer/marder-microcode" "$1/usr/bin/marder-microcode"

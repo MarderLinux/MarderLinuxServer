@@ -9,4 +9,4 @@ for file in "$top"/wallpapers/*.jpg; do
 	printf '{ "KPlugin": { "Id": "Marder-%s", "Name": "Marder %s", "License": "MIT" } }\n' "$name" "$name" > "$dir/metadata.json"
 	ln -s "../../../../backgrounds/marder/$name.jpg" "$dir/contents/images/1920x1080.jpg"
 done
-install -D -m 644 "$top/os-release" "$1/usr/share/moth/os-release"
+install -D -m 644 "$top/os-release" "$1/usr/share/marder/os-release"

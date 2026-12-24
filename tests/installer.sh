@@ -1,5 +1,5 @@
 #!/bin/sh
-# Tests moth-install on a loop device. Needs root, no other disk is touched.
+# Tests marder-install on a loop device. Needs root, no other disk is touched.
 #
 #   tests/installer.sh REPOSITORY PUBLIC_KEY
 set -u
@@ -21,8 +21,8 @@ done
 disk=
 passed=0
 failed=0
-password='Moth: test 1234'
-dir=$(mktemp -d "${TMPDIR:-/var/tmp}/moth-installer.XXXXXX") || exit 1
+password='Marder: test 1234'
+dir=$(mktemp -d "${TMPDIR:-/var/tmp}/marder-installer.XXXXXX") || exit 1
 dir=$(cd "$dir" && pwd -P)
 mnt=$dir/mnt
 
@@ -33,9 +33,9 @@ cleanup() {
 	if [ -n "$disk" ]; then
 		mounts | sort -r | while read -r place; do
 			umount -R "$place" || umount -l "$place"
-			case $place in /run/moth-install.*) rmdir "$place" 2>/dev/null ;; esac
+			case $place in /run/marder-install.*) rmdir "$place" 2>/dev/null ;; esac
 		done
-		cryptsetup close moth-test 2>/dev/null
+		cryptsetup close marder-test 2>/dev/null
 		losetup -d "$disk"
 	fi
 	if grep -q " $dir/" /proc/mounts; then echo "error: $dir is still in use" >&2
@@ -73,7 +73,7 @@ try() {
 		printf '%s\n' "disk=$disk" "confirm=$disk" hostname=test user=tester "password=$password" \
 			locale=en_US.UTF-8 keymap=us timezone=UTC "channel=$channel" ssh=no "$@" > "$dir/answers"
 	)
-	bash "$top/installer/moth-install" --answers "$dir/answers" --repository "$repo" \
+	bash "$top/installer/marder-install" --answers "$dir/answers" --repository "$repo" \
 		--key "$dir/test.pem" > "$dir/out" 2>&1 < /dev/null
 }
 
@@ -113,7 +113,7 @@ has_password() { case $(hash_of "$1") in '$'*) ;; *) return 1 ;; esac; }
 in_wheel() { grep -Eq "^wheel:[^:]*:[^:]*:(.*,)?$1(,.*)?\$" "$mnt/etc/group"; }
 same_kernel() {
 	for kernel in "$mnt"/usr/lib/modules/*/vmlinuz; do
-		cmp -s "$kernel" "$mnt/boot/moth/linux.efi" && return
+		cmp -s "$kernel" "$mnt/boot/marder/linux.efi" && return
 	done
 	return 1
 }
@@ -157,10 +157,10 @@ check_system() {
 	cat "$mnt/etc/fstab" > "$dir/out"
 	ok "fstab names the system partition" [ "$(source_of /)" = "PARTUUID=${root_id:-none}" ]
 	ok "fstab names the EFI partition" [ "$(source_of /boot)" = "PARTUUID=${efi_id:-none}" ]
-	cat "$mnt/boot/loader/entries/moth.conf" > "$dir/out"
+	cat "$mnt/boot/loader/entries/marder.conf" > "$dir/out"
 	ok "loader starts the system partition" says "^options root=PARTUUID=${root_id:-none} "
-	ok "loader starts the kernel" says "^linux /moth/linux.efi\$"
-	ok "loader uses this entry" grep -q '^default moth.conf$' "$mnt/boot/loader/loader.conf"
+	ok "loader starts the kernel" says "^linux /marder/linux.efi\$"
+	ok "loader uses this entry" grep -q '^default marder.conf$' "$mnt/boot/loader/loader.conf"
 	ok "loader is installed" [ -s "$mnt/boot/EFI/BOOT/BOOTX64.EFI" ]
 	ok "loader for the BIOS has its settings" grep -q '^blscfg$' "$mnt/boot/grub/grub.cfg"
 	ok "loader for the BIOS is in the first sector" same_boot
@@ -230,23 +230,23 @@ printf 'vendor_id\t: AuthenticAMD\nflags\t\t: fpu hypervisor vme\n' > "$dir/cpui
 ok "no updates in a virtual machine" [ -z "$(processor_for)" ]
 
 code=$dir/microcode
-microcode() { bash "$top/installer/moth-microcode" "$code/boot" "$code/root" > "$dir/out" 2>&1; }
+microcode() { bash "$top/installer/marder-microcode" "$code/boot" "$code/root" > "$dir/out" 2>&1; }
 mkdir -p "$code/boot" "$code/root/usr/lib/firmware/intel-ucode" "$code/root/usr/lib/firmware/amd-ucode"
 ok "without a boot loader nothing happens" microcode
-no "no image yet" [ -e "$code/boot/moth" ]
-mkdir -p "$code/boot/moth" "$code/boot/loader/entries"
-printf 'title Test\nlinux /moth/linux.efi\ninitrd /moth/initramfs.img\noptions quiet\n' > "$code/boot/loader/entries/moth.conf"
+no "no image yet" [ -e "$code/boot/marder" ]
+mkdir -p "$code/boot/marder" "$code/boot/loader/entries"
+printf 'title Test\nlinux /marder/linux.efi\ninitrd /marder/initramfs.img\noptions quiet\n' > "$code/boot/loader/entries/marder.conf"
 ok "without updates nothing changes" microcode
-no "no entry for a missing image" grep -q microcode "$code/boot/loader/entries/moth.conf"
+no "no entry for a missing image" grep -q microcode "$code/boot/loader/entries/marder.conf"
 printf one > "$code/root/usr/lib/firmware/intel-ucode/06-01-01"
 printf three > "$code/root/usr/lib/firmware/intel-ucode/06-01-02"
 printf amd > "$code/root/usr/lib/firmware/amd-ucode/microcode_amd.bin"
 ok "the image with the updates is made" microcode
 ok "a second time too" microcode
-cat "$code/boot/loader/entries/moth.conf" > "$dir/out"
-ok "it is loaded once and first" [ "$(grep '^initrd' "$dir/out" | tr '\n' ' ')" = "initrd /moth/microcode.img initrd /moth/initramfs.img " ]
+cat "$code/boot/loader/entries/marder.conf" > "$dir/out"
+ok "it is loaded once and first" [ "$(grep '^initrd' "$dir/out" | tr '\n' ' ')" = "initrd /marder/microcode.img initrd /marder/initramfs.img " ]
 mkdir "$code/files"
-python3 - "$code/boot/moth/microcode.img" "$code/files" > "$dir/out" 2>&1 <<'EOF'
+python3 - "$code/boot/marder/microcode.img" "$code/files" > "$dir/out" 2>&1 <<'EOF'
 import os, sys
 data, place = open(sys.argv[1], "rb").read(), 0
 while True:
@@ -277,11 +277,11 @@ refused "a missing confirmation" "Nothing was changed" confirm=
 refused "a missing disk" "answer for disk" disk= confirm=
 refused "a short password" "at least 8 characters" password=1234567
 refused "a bad host name" "answer for hostname" hostname=Bad_Name
-refused "a host name with a hyphen at the end" "answer for hostname" hostname=moth-
+refused "a host name with a hyphen at the end" "answer for hostname" hostname=marder-
 refused "the user name root" "answer for user" user=root
 refused "a user name that a package needs" "This name is reserved" user=postgres
 refused "an unknown time zone" "answer for timezone" timezone=Nowhere/None
-if grep -Eq '^moth-(desktop|plasma)[[:space:]]' "$repo/index"; then
+if grep -Eq '^marder-(desktop|plasma)[[:space:]]' "$repo/index"; then
 	refused "the desktop on a small disk" "smaller than 16 GB" system=desktop
 else
 	refused "a desktop without its packages" "no packages for the desktop" system=desktop
@@ -293,16 +293,16 @@ repo=$dir/incomplete
 mkdir "$repo" && ln -s "$good"/* "$repo/" && rm "$repo/index" "$repo/index.sig" || exit 1
 cp "$good/index.sig" "$repo/"
 awk -F "\t" 'BEGIN { OFS = FS } NR > 1 && $1 == "bash" { $6 = $6 " not-there" } { print }' "$good/index" > "$repo/index"
-missing=$(awk '/^missing=/, /repository\/index/' "$top/installer/moth-install")
+missing=$(awk '/^missing=/, /repository\/index/' "$top/installer/marder-install")
 ok "a missing dependency is found" [ "$(packages=bash repository=$repo sh -c "$missing"'; echo $missing')" = not-there ]
 ok "a complete medium has all dependencies" [ -z "$(packages=server repository=$good sh -c "$missing"'; echo $missing')" ]
 repo=$dir/damaged
-first=$(cd "$good" && ls ./*.moth.tar.zst | head -n 1)
+first=$(cd "$good" && ls ./*.emperor.tar.zst | head -n 1)
 mkdir "$repo" && ln -s "$good"/* "$repo/" && rm "$repo/$first" && echo damaged > "$repo/$first" || exit 1
 refused "a damaged package" "damaged packages on this medium"
 repo=$good
 # Names that packages create must not be free for users
-sed -n '/^is_user()/,/^}/p' "$top/installer/moth-install" > "$dir/check"
+sed -n '/^is_user()/,/^}/p' "$top/installer/marder-install" > "$dir/check"
 name_ok() { bash -c 'bad() { return 1; }; . "$1"; is_user "$2"' - "$dir/check" "$1" > "$dir/out" 2>&1; }
 ok "an ordinary name is free" name_ok tester
 names=$({ sed -n 's/^[ug]!* *\([^ ]*\) .*/\1/p' /usr/lib/sysusers.d/*.conf
@@ -318,10 +318,10 @@ if [ ! -d /sys/firmware/efi ] && losetup --sector-size 4096 "$disk" 2>/dev/null;
 else echo "SKIPPED a disk that the BIOS cannot start"
 fi
 
-try hostname=moth-one user=first locale=de_DE.UTF-8 keymap=de-latin1 timezone=Europe/Berlin ssh=yes
+try hostname=marder-one user=first locale=de_DE.UTF-8 keymap=de-latin1 timezone=Europe/Berlin ssh=yes
 r=$?
 result $r "install over an old file system"
-[ $r != 0 ] || check_system moth-one first de_DE.UTF-8 de-latin1 Europe/Berlin yes
+[ $r != 0 ] || check_system marder-one first de_DE.UTF-8 de-latin1 Europe/Berlin yes
 
 before=$(state)
 [ $r != 0 ] || refused "a partition" "is not a disk" "disk=${disk}p2" "confirm=${disk}p2"
@@ -334,7 +334,7 @@ result $r "install over an old system"
 [ $r != 0 ] || ok "the new system has new ids" [ "$root_id" != "$old_id" ]
 
 # Encrypted system
-passphrase='Moth: secret 5678'
+passphrase='Marder: secret 5678'
 before=$(state)
 refused "a short passphrase" "the passphrase needs at least 8 characters" encrypt=yes passphrase=1234567
 try encrypt=yes "passphrase=$passphrase"
@@ -342,18 +342,18 @@ r=$?
 result $r "install with encryption"
 if [ $r = 0 ]; then
 	ok "nothing stays mounted" [ -z "$(mounts)" ]
-	no "nothing stays open" ls /dev/mapper/moth-install-*
+	no "nothing stays open" ls /dev/mapper/marder-install-*
 	no "the passphrase is not shown" grep -qF -- "$passphrase" "$dir/out"
 	ok "the system partition is encrypted" [ "$(type_of "${disk}p2")" = crypto_LUKS ]
-	no "a wrong passphrase does not open it" sh -c "echo wrong | cryptsetup open --type luks --key-file - ${disk}p2 moth-test 2>/dev/null"
-	printf %s "$passphrase" | cryptsetup open --type luks --key-file - "${disk}p2" moth-test > "$dir/out" 2>&1
+	no "a wrong passphrase does not open it" sh -c "echo wrong | cryptsetup open --type luks --key-file - ${disk}p2 marder-test 2>/dev/null"
+	printf %s "$passphrase" | cryptsetup open --type luks --key-file - "${disk}p2" marder-test > "$dir/out" 2>&1
 	result $? "the passphrase opens it"
-	mount -o ro /dev/mapper/moth-test "$mnt" && mount -o ro "${disk}p1" "$mnt/boot"
-	cat "$mnt/boot/loader/entries/moth.conf" > "$dir/out"
-	ok "loader names the encrypted partition" says "^options root=/dev/mapper/moth-root moth.crypt=$(cryptsetup luksUUID "${disk}p2") "
-	ok "loader starts the initramfs" says "^initrd /moth/initramfs.img\$"
-	ok "fstab names the opened disk" [ "$(source_of /)" = /dev/mapper/moth-root ]
-	zstd -dc "$mnt/boot/moth/initramfs.img" | cpio -t > "$dir/out" 2>&1 || python3 - "$mnt/boot/moth/initramfs.img" > "$dir/out" <<'EOF'
+	mount -o ro /dev/mapper/marder-test "$mnt" && mount -o ro "${disk}p1" "$mnt/boot"
+	cat "$mnt/boot/loader/entries/marder.conf" > "$dir/out"
+	ok "loader names the encrypted partition" says "^options root=/dev/mapper/marder-root marder.crypt=$(cryptsetup luksUUID "${disk}p2") "
+	ok "loader starts the initramfs" says "^initrd /marder/initramfs.img\$"
+	ok "fstab names the opened disk" [ "$(source_of /)" = /dev/mapper/marder-root ]
+	zstd -dc "$mnt/boot/marder/initramfs.img" | cpio -t > "$dir/out" 2>&1 || python3 - "$mnt/boot/marder/initramfs.img" > "$dir/out" <<'EOF'
 import subprocess, sys
 data = subprocess.run(["zstd", "-dc", sys.argv[1]], stdout=subprocess.PIPE, check=True).stdout
 place = 0
@@ -372,7 +372,7 @@ EOF
 	no "the passphrase is not stored" grep -rqF -- "$passphrase" "$mnt/etc" "$mnt/boot"
 	umount "$mnt/boot"
 	umount "$mnt"
-	cryptsetup close moth-test
+	cryptsetup close marder-test
 fi
 
 echo "$passed passed, $failed failed"

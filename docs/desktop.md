@@ -1,6 +1,6 @@
 # Using MarderLinuxOS
 
-MarderLinuxOS has two desktops. **KDE Plasma** (package `moth-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished.
+MarderLinuxOS has two desktops. **KDE Plasma** (package `marder-plasma`) is the full one: the computer starts with a login window, and all settings are in System Settings. It is new and not finished.
 
 ## More programs
 
@@ -17,10 +17,10 @@ These programs come from Flathub. Each one runs in a sandbox. What it may use is
 Discover does not update the system itself, that is still `sudo emperor upgrade`.
 
 ## The small desktop
-The rest of this page is about the **small desktop** (package `moth-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. If you have Plasma, add it with `sudo emperor install moth-desktop`. Log in on the screen and type:
+The rest of this page is about the **small desktop** (package `marder-desktop`) for old computers. It has windows, a program search, WiFi, sound and Bluetooth. If you have Plasma, add it with `sudo emperor install marder-desktop`. Log in on the screen and type:
 
 ```sh
-moth-desktop
+marder-desktop
 ```
 
 A right click on the background opens the menu.

@@ -1,12 +1,12 @@
 #!/usr/bin/bash
-# moth-install: text installer for MarderLinuxServer and MarderLinuxOS
+# marder-install: text installer for MarderLinuxServer and MarderLinuxOS
 set -euo pipefail
 umask 022
 export LC_ALL=C
 
 usage() {
 	cat <<'EOF'
-usage: moth-install [--answers FILE] [--repository DIR] [--key FILE]
+usage: marder-install [--answers FILE] [--repository DIR] [--key FILE]
 
 Installs MarderLinuxServer or MarderLinuxOS on a whole disk and asks for everything it needs.
 
@@ -17,7 +17,7 @@ FILE contains lines like name=value and answers the questions beforehand:
 EOF
 }
 
-repository=/usr/share/moth/repository
+repository=/usr/share/marder/repository
 key=
 answers=
 while [ $# -gt 0 ]; do
@@ -34,7 +34,7 @@ here=$(cd "$(dirname "$0")" && pwd)
 library=$here/setup.sh
 emperor=$here/../emperor/emperor
 if [ ! -f "$library" ]; then
-	library=/usr/lib/moth/setup.sh
+	library=/usr/lib/marder/setup.sh
 	emperor=/usr/bin/emperor
 fi
 # shellcheck source=setup.sh
@@ -147,8 +147,8 @@ trap - EXIT
 available() { awk -F '\t' -v p="$1" 'NR > 1 && $1 == p { found = 1 } END { exit !found }' "$repository/index"; }
 system_name=MarderLinuxServer
 kind=server
-desktop=moth-desktop
-! available moth-plasma || desktop=moth-plasma
+desktop=marder-desktop
+! available marder-plasma || desktop=marder-plasma
 if available "$desktop"; then
 	ask system "System: server (MarderLinuxServer) or desktop (MarderLinuxOS)" server is_system
 	kind=$system
@@ -174,7 +174,7 @@ if [ "$encrypt" = yes ]; then
 	fi
 	read_secret passphrase "Passphrase for the disk"
 fi
-ask hostname "Name of this computer" moth is_host
+ask hostname "Name of this computer" marder is_host
 ask user "Your user name" "" is_user
 read_secret password "Password for $user"
 ask locale "Language" en_US.UTF-8 is_locale
@@ -215,16 +215,16 @@ missing=$(awk -F '\t' -v wanted="$packages" '
 	END { count = split(wanted, names, " "); for (i = 1; i <= count; i++) visit(names[i]) }' "$repository/index")
 [ -z "$missing" ] || die "not on this medium, nothing was changed:" $missing
 echo "Checking the packages on this medium, this can take some minutes"
-damaged=$(cd "$repository" && awk -F '\t' 'NR > 1 { print $4 "  " $1 "-" $2 "-" $3 ".moth.tar.zst" }' index |
+damaged=$(cd "$repository" && awk -F '\t' 'NR > 1 { print $4 "  " $1 "-" $2 "-" $3 ".emperor.tar.zst" }' index |
 	sha256sum -c --quiet - 2>/dev/null) || die "damaged packages on this medium, nothing was changed: $(echo $damaged)"
 
 # RAID controllers can report large blocks, without first-lba sfdisk then refuses the first partition
 layout='label: gpt
 first-lba: 34
 grain: 1MiB
-start=2MiB, size=1GiB, type=uefi, name=moth-efi
-start=1026MiB, type=linux, name=moth-root
-start=1MiB, size=1MiB, type=21686148-6449-6E6F-744E-656564454649, name=moth-bios'
+start=2MiB, size=1GiB, type=uefi, name=marder-efi
+start=1026MiB, type=linux, name=marder-root
+start=1MiB, size=1MiB, type=21686148-6449-6E6F-744E-656564454649, name=marder-bios'
 echo "$layout" | sfdisk -q --no-act "$disk" >/dev/null || die "$disk cannot be partitioned, nothing was changed"
 
 echo
@@ -241,7 +241,7 @@ same_disk() {
 }
 ask confirm "Type $disk to continue or no to stop" "" same_disk
 
-root=$(mktemp -d /run/moth-install.XXXXXX)
+root=$(mktemp -d /run/marder-install.XXXXXX)
 mapped=
 leave() {
 	! mountpoint -q "$root" || umount -R "$root" || echo "$root is still mounted" >&2
@@ -265,16 +265,16 @@ part() {
 efi=$(part 1)
 system=$(part 2)
 [ -b "$efi" ] && [ -b "$system" ] || die "the new partitions did not appear"
-mkfs.fat -F 32 -n MOTH-EFI "$efi" >/dev/null
+mkfs.fat -F 32 -n MARDER-EFI "$efi" >/dev/null
 filesystem=$system
 if [ "$encrypt" = yes ]; then
 	echo "Encrypting the disk"
-	printf %s "$passphrase" | cryptsetup luksFormat --batch-mode --type luks2 --label moth-crypt --key-file - "$system"
-	printf %s "$passphrase" | cryptsetup open --type luks --key-file - "$system" "moth-install-$$"
-	mapped=moth-install-$$
+	printf %s "$passphrase" | cryptsetup luksFormat --batch-mode --type luks2 --label marder-crypt --key-file - "$system"
+	printf %s "$passphrase" | cryptsetup open --type luks --key-file - "$system" "marder-install-$$"
+	mapped=marder-install-$$
 	filesystem=/dev/mapper/$mapped
 fi
-mke2fs -q -F -t ext4 -L moth-root "$filesystem"
+mke2fs -q -F -t ext4 -L marder-root "$filesystem"
 mount "$filesystem" "$root"
 mkdir "$root/boot"
 mount -o umask=0077 "$efi" "$root/boot"
@@ -292,9 +292,9 @@ inside passwd -l root >/dev/null
 system_id=$(blkid -c /dev/null -s PARTUUID -o value "$system")
 efi_id=$(blkid -c /dev/null -s PARTUUID -o value "$efi")
 if [ "$encrypt" = yes ]; then
-	write_fstab /dev/mapper/moth-root "$efi_id"
-	install_loader "$root/boot" /dev/mapper/moth-root "$(cryptsetup luksUUID "$system")"
-	inside moth-initramfs /boot/moth/initramfs.img
+	write_fstab /dev/mapper/marder-root "$efi_id"
+	install_loader "$root/boot" /dev/mapper/marder-root "$(cryptsetup luksUUID "$system")"
+	inside marder-initramfs /boot/marder/initramfs.img
 else
 	write_fstab "PARTUUID=$system_id" "$efi_id"
 	install_loader "$root/boot" "PARTUUID=$system_id"

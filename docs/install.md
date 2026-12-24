@@ -26,11 +26,11 @@ A virtual machine is the easiest way to try it. It can use UEFI or BIOS. With UE
 There is no image to download yet. If you have built the packages yourself, the script `bootstrap/image.sh` from the source repository makes an image on a Linux system:
 
 ```sh
-sudo env INSTALLER=1 sh bootstrap/image.sh PACKAGES moth.pem marderlinuxserver.img server installer
+sudo env INSTALLER=1 sh bootstrap/image.sh PACKAGES marder.pem marderlinuxserver.img server installer
 ```
 
 - `PACKAGES` is the directory with the packages and their signed index.
-- `moth.pem` is the public key that belongs to it. The name must end with `.pem`.
+- `marder.pem` is the public key that belongs to it. The name must end with `.pem`.
 - `INSTALLER=1` copies the packages into the image, where the installer looks for them.
 - `server installer` are the packages the stick itself runs with.
 
@@ -72,14 +72,14 @@ Do not copy the file onto the stick like a normal file. It has to be written byt
 1. Plug in the stick and turn the computer on.
 2. Open the boot menu of the computer. The key is often F8, F11, F12 or Esc.
 3. Choose the stick. If it appears twice, take the entry with **UEFI**. Computers without UEFI show it once.
-4. Log in as `moth`. The password is `moth` too, unless the image was made with another one.
+4. Log in as `marder`. The password is `marder` too, unless the image was made with another one.
 5. Start the installer:
 
    ```sh
-   sudo moth-install
+   sudo marder-install
    ```
 
-   `sudo` asks for the password of `moth` again. You do not see anything while you type a password. This is normal.
+   `sudo` asks for the password of `marder` again. You do not see anything while you type a password. This is normal.
 
 Until you change it, the keyboard has the US layout.
 
@@ -93,7 +93,7 @@ The value in square brackets is used when you only press Enter. If an answer is 
 | Keyboard | `us` | Layout of your keyboard, for example `us`, `de-latin1` or `fr`. It is active at once. If the installer says that the layout is not known, stop with Ctrl+C and start again with another name. |
 | Disk to install on | none | The name from the list above the question, for example `/dev/sda` or only `sda`. Disks that are in use, such as the stick, are refused. |
 | Encrypt the system (yes or no) | `no` | `yes` encrypts everything except the boot files. The next question is the passphrase, at least 8 characters. |
-| Name of this computer | `moth` | Small letters, digits and hyphens. |
+| Name of this computer | `marder` | Small letters, digits and hyphens. |
 | Your user name | none | Small letters, digits, hyphens and underscores, at most 31 characters. It cannot begin with a digit. |
 | Password for NAME | none | At least 8 characters. You type it twice. |
 | Language | `en_US.UTF-8` | `en_US.UTF-8`, `de_DE.UTF-8` or `C.UTF-8`. |
@@ -110,7 +110,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 - Every start stops at the question `Enter passphrase for ...` and waits. The question appears on the screen and on the first serial port with 115200 baud, and you can answer on either. A server in another room needs one of them, or a remote console such as iLO or iDRAC.
 - **Nobody can read the disk without the passphrase.** Write it down and keep it in a safe place.
-- The question uses the keyboard layout that you chose during the installation. If you change it later with `localectl`, run `sudo moth-initramfs` afterwards.
+- The question uses the keyboard layout that you chose during the installation. If you change it later with `localectl`, run `sudo marder-initramfs` afterwards.
 - Updates renew the program that asks for the passphrase. The entry for the previous kernel keeps the old one, in case the new one does not work.
 - You can change the passphrase later. Replace `/dev/sda2` with the partition that `lsblk -f` shows as `crypto_LUKS`:
 
@@ -124,7 +124,7 @@ An encrypted disk protects your files when somebody steals the computer or the d
 
 ### MarderLinuxOS
 
-The desktop is new. With KDE Plasma (`moth-plasma`), the computer starts with a login window. With the small desktop (`moth-desktop`), log in on the screen and type `moth-desktop` to start it.
+The desktop is new. With KDE Plasma (`marder-plasma`), the computer starts with a login window. With the small desktop (`marder-desktop`), log in on the screen and type `marder-desktop` to start it.
 
 Many WiFi, graphics and sound chips need firmware that is not free software. The installer looks at your hardware and adds only the packages that it needs: for network cards from Broadcom (NetXtreme II) and Realtek in both systems, for graphics, WiFi and sound with the desktop. It also adds the updates that Intel and AMD publish for your processor (`microcode-intel` or `microcode-amd`). It names each of them, and it also says when one is not on the stick.
 
@@ -179,7 +179,7 @@ You can write the answers into a file. This is useful for several machines or fo
 system=server
 keymap=us
 disk=/dev/sda
-hostname=moth
+hostname=marder
 user=anna
 password=a-long-password
 locale=en_US.UTF-8
@@ -191,7 +191,7 @@ confirm=/dev/sda
 ```
 
 ```sh
-sudo moth-install --answers answers.txt
+sudo marder-install --answers answers.txt
 ```
 
 - Write `name=value` without spaces around `=` and without quotes.
@@ -199,7 +199,7 @@ sudo moth-install --answers answers.txt
 - `encrypt=yes` needs `passphrase` too.
 - `disk`, `user`, `password` and `confirm` are required. The others have the defaults from the table above.
 - `confirm` must name the same disk as `disk`.
-- `packages` exists only here. It is a list with spaces between the names, and the default is `server`, or `server` with the package of the desktop (`moth-plasma` or `moth-desktop`) with `system=desktop`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
+- `packages` exists only here. It is a list with spaces between the names, and the default is `server`, or `server` with the package of the desktop (`marder-plasma` or `marder-desktop`) with `system=desktop`. All of them must be on the stick. For example, `packages=server linux-firmware` adds firmware that some network cards need.
 - **The installer erases the disk without asking again.** Wrong answers, damaged packages and names of packages that are not on the stick stop it before that.
 - The file contains your password as plain text. Delete it afterwards.
 
@@ -207,6 +207,6 @@ sudo moth-install --answers answers.txt
 
 | Option | Meaning |
 | --- | --- |
-| `--repository DIR` | Take the packages from this directory instead of `/usr/share/moth/repository` |
+| `--repository DIR` | Take the packages from this directory instead of `/usr/share/marder/repository` |
 | `--key FILE` | Check the packages with this public key. The name must end with `.pem`. Without the option the installer uses the key in `/etc/emperor/keys`, if there is exactly one. |
 | `--help` | Show a short help |

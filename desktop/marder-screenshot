@@ -1,7 +1,7 @@
 #!/usr/bin/sh
 # Takes a picture of the screen, saves it and copies it
 #
-#   moth-screenshot [part]
+#   marder-screenshot [part]
 set -eu
 dir=${XDG_PICTURES_DIR:-$HOME/Pictures}
 mkdir -p "$dir"

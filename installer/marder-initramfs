@@ -1,7 +1,7 @@
 #!/usr/bin/bash
 # Builds the initramfs that unlocks an encrypted system disk.
 #
-#   moth-initramfs [--live] [OUTPUT]
+#   marder-initramfs [--live] [OUTPUT]
 #
 # With --live it starts the system on an ISO image instead. The image can be on a
 # CD, or a file on a USB stick.
@@ -12,12 +12,12 @@ set -euo pipefail
 umask 022
 export LC_ALL=C
 
-die() { echo "moth-initramfs: $*" >&2; exit 1; }
+die() { echo "marder-initramfs: $*" >&2; exit 1; }
 
 live=
 [ "${1:-}" != --live ] || { live=yes; shift; }
-[ $# -le 1 ] || die "usage: moth-initramfs [--live] [OUTPUT]"
-output=${1:-/boot/moth/initramfs.img}
+[ $# -le 1 ] || die "usage: marder-initramfs [--live] [OUTPUT]"
+output=${1:-/boot/marder/initramfs.img}
 [ -d "$(dirname "$output")" ] || die "no directory for $output"
 
 work=$(mktemp -d)
@@ -88,7 +88,7 @@ if [ -n "$keymap" ] && [ -x "$stage/usr/bin/loadkeys" ]; then
 	if add_keymap "$keymap"; then
 		echo "$keymap" > "$stage/etc/keymap"
 	else
-		echo "moth-initramfs: keyboard layout $keymap not found, using us" >&2
+		echo "marder-initramfs: keyboard layout $keymap not found, using us" >&2
 	fi
 fi
 
@@ -122,7 +122,7 @@ device() {
 }
 
 ask() {
-	until cryptsetup open --type luks --tries 3 "$disk" moth-root || [ -b /dev/mapper/moth-root ]; do
+	until cryptsetup open --type luks --tries 3 "$disk" marder-root || [ -b /dev/mapper/marder-root ]; do
 		sleep 2
 	done < "/dev/$1" > "/dev/$1" 2>&1
 }
@@ -135,8 +135,8 @@ for word in $line; do
 	root=*) root=${word#root=} ;;
 	rootfstype=*) type=${word#rootfstype=} ;;
 	rootflags=*) flags=${word#rootflags=} ;;
-	moth.crypt=*) crypt=${word#moth.crypt=} ;;
-	moth.medium=*) medium=${word#moth.medium=} ;;
+	marder.crypt=*) crypt=${word#marder.crypt=} ;;
+	marder.medium=*) medium=${word#marder.medium=} ;;
 	init=*) init=${word#init=} ;;
 	ro|rw) mode=$word ;;
 	esac
@@ -204,7 +204,7 @@ if [ -n "$crypt" ]; then
 	read -r consoles < /sys/class/tty/console/active || consoles=console
 	set -m
 	for console in $consoles; do ask "$console" & done
-	until [ -b /dev/mapper/moth-root ]; do sleep 0.5; done
+	until [ -b /dev/mapper/marder-root ]; do sleep 0.5; done
 	# cryptsetup is ready with its disk before the others are stopped
 	sleep 0.5
 	for job in $(jobs -p); do kill -KILL -- "-$job"; done 2>/dev/null

@@ -21,8 +21,8 @@ df -h                       # free space
 
 | Message | What to do |
 | --- | --- |
-| `this needs root rights` | Start it with `sudo moth-install`. |
-| `no packages in /usr/share/moth/repository` | The image was made without `INSTALLER=1`. Use another image or name the directory with `--repository`. |
+| `this needs root rights` | Start it with `sudo marder-install`. |
+| `no packages in /usr/share/marder/repository` | The image was made without `INSTALLER=1`. Use another image or name the directory with `--repository`. |
 | `no public key for the packages` | Name the key with `--key FILE`. |
 | `/dev/... is in use` | Something on this disk is mounted, or a volume of an old system (LVM) is open: close it with `sudo vgchange -an` and start again. This is also the answer when you choose the stick itself. |
 | `/dev/... is smaller than 4 GB` | Choose a larger disk. The desktop needs 16 GB. |
@@ -62,16 +62,16 @@ Look at all disks with `lsblk`. If it is missing there too, check the cable. In 
 To start the previous kernel every time until the problem is solved, open the file `/boot/loader/loader.conf` with `sudo nano` and change the first line:
 
 ```
-default moth-previous.conf
+default marder-previous.conf
 ```
 
 Older computers that start with BIOS do not read this file. There, change the second line of `/boot/grub/grub.cfg` instead:
 
 ```
-set default=moth-previous
+set default=marder-previous
 ```
 
-Change it back to `default moth.conf`, or to `set default=moth` with BIOS, right after the next kernel update, **before you restart**. The update makes the broken kernel the previous one, so the old setting would start it again.
+Change it back to `default marder.conf`, or to `set default=marder` with BIOS, right after the next kernel update, **before you restart**. The update makes the broken kernel the previous one, so the old setting would start it again.
 
 ### Repairing from the stick
 
@@ -85,13 +85,13 @@ for dir in dev proc sys; do sudo mount --bind /$dir /mnt/$dir; done
 sudo chroot /mnt
 ```
 
-Replace `/dev/sda2` with the partition that has the label `moth-root`, and `/dev/sda1` with the one that has the label `MOTH-EFI`. On NVMe disks they are called `/dev/nvme0n1p2` and `/dev/nvme0n1p1`. If you see each label twice, one of them is on the stick. Check the size.
+Replace `/dev/sda2` with the partition that has the label `marder-root`, and `/dev/sda1` with the one that has the label `MARDER-EFI`. On NVMe disks they are called `/dev/nvme0n1p2` and `/dev/nvme0n1p1`. If you see each label twice, one of them is on the stick. Check the size.
 
-If you encrypted the disk, there is no label `moth-root` yet. Open the partition that `lsblk` shows as `crypto_LUKS` with your passphrase first:
+If you encrypted the disk, there is no label `marder-root` yet. Open the partition that `lsblk` shows as `crypto_LUKS` with your passphrase first:
 
 ```sh
-sudo cryptsetup open /dev/sda2 moth-root
-sudo mount /dev/mapper/moth-root /mnt
+sudo cryptsetup open /dev/sda2 marder-root
+sudo mount /dev/mapper/marder-root /mnt
 ```
 
 The second line replaces the first `mount` above. The other commands stay the same.
@@ -112,7 +112,7 @@ Open the installed system from the stick as described above. After `chroot`, typ
 
 This happens when an important part of the start fails, often because of a mistake in `/etc/fstab`. The user `root` has no password, so you cannot log in there. Open the system from the stick and correct the file. For additional disks, use the option `nofail` in `/etc/fstab`, so that a missing disk does not stop the start.
 
-It also happens when the file system of `/` has errors that the start cannot repair. Then start from the stick, do not mount the disk, and run `e2fsck -f` with its partition, for example `e2fsck -f /dev/sda2`. On an encrypted system, open the disk first and use `/dev/mapper/moth-root`.
+It also happens when the file system of `/` has errors that the start cannot repair. Then start from the stick, do not mount the disk, and run `e2fsck -f` with its partition, for example `e2fsck -f /dev/sda2`. On an encrypted system, open the disk first and use `/dev/mapper/marder-root`.
 
 ## Network
 
@@ -129,10 +129,10 @@ sudo journalctl -b -u systemd-networkd
 - **`configuring` for a long time:** no router answers with an address. Check the cable and the router, or set a [fixed address](server.md#a-fixed-address).
 - **WiFi:** the desktop supports it, see [WiFi](desktop.md#wifi). The server edition does not set it up.
 
-On a stick with the installer the packages are in `/usr/share/moth/repository`. Packages from files are installed like this, all in one command because they need each other:
+On a stick with the installer the packages are in `/usr/share/marder/repository`. Packages from files are installed like this, all in one command because they need each other:
 
 ```sh
-cd /usr/share/moth/repository
+cd /usr/share/marder/repository
 sudo emperor --unsigned install ./linux-firmware-*.zst ./firmware-*.zst ./microcode*.zst ./wireless-regdb-*.zst
 ```
 
@@ -151,7 +151,7 @@ With a fixed address, check the line `DNS=` in your file in `/etc/systemd/networ
 ### My own network file is ignored
 
 - The file must be in `/etc/systemd/network` and end with `.network`.
-- Its name must come before `80-moth-ethernet.network`, for example `20-lan.network`.
+- Its name must come before `80-marder-ethernet.network`, for example `20-lan.network`.
 - `Name=` must be the name that `networkctl` shows.
 - Run `sudo networkctl reload` after every change.
 
