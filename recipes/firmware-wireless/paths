@@ -18,6 +18,9 @@ usr/lib/firmware/mediatek/BT*
 usr/lib/firmware/mediatek/mt76*
 usr/lib/firmware/mediatek/mt791*
 usr/lib/firmware/mediatek/mt792*
+usr/lib/firmware/mrvl/pcie*
+usr/lib/firmware/mrvl/sd*
+usr/lib/firmware/mrvl/usb*
 usr/lib/firmware/mt76*
 usr/lib/firmware/qca
 usr/lib/firmware/rt2*
