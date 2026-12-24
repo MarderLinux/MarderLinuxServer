@@ -2,15 +2,15 @@
 
 ![Progress of the build](progress.png)
 
-**Building kinfocenter**
+**Building dolphin**
 
 | Stage | Progress | |
 | --- | --- | --- |
 | 1. Compiler and C library | `####################` | 7 of 7 |
 | 2. Temporary system | `####################` | 34 of 34 |
-| 3. Packages | `################....` | 472 of 570 |
+| 3. Packages | `################....` | 475 of 570 |
 
-Last check: 2026-12-24 01:40 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 01:50 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,9 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 01:46 | emperor-build: directories of a part keep their rights |
+| 24.12. 01:44 | desktop: marder-view shows the small desktop on another computer through SSH |
+| 24.12. 01:42 | docs: ISO images and sticks with Ventoy |
 | 24.12. 01:40 | readme: the old names are gone |
 | 24.12. 01:39 | installer: offer to turn the computer off before the medium is removed |
 | 24.12. 01:38 | bluez: send files over Bluetooth, with libical; pipewire: rights of flatpak programs |
@@ -77,9 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 01:35 | rename the remaining commands, packages and paths to marder; packages use the format of emperor |
 | 24.12. 01:25 | docs: put the note about Python and Perl under other questions |
 | 24.12. 01:25 | docs: extra tools that need Python or Perl |
-| 24.12. 01:23 | php: let Apache use the socket; man-db: refresh the search index; kwin: names of monitors |
-| 24.12. 01:20 | plasma: a marten on the start button |
-| 24.12. 00:58 | Replace the moth with ten marten backgrounds and brown colors, marder-background changes them |
 
 ## Screenshots
 
