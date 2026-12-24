@@ -121,6 +121,14 @@ This happens when an important part of the start fails, often because of a mista
 
 It also happens when the file system of `/` has errors that the start cannot repair. Then start from the stick, do not mount the disk, and run `e2fsck -f` with its partition, for example `e2fsck -f /dev/sda2`. On an encrypted system, open the disk first and use `/dev/mapper/marder-root`.
 
+### The screen stays black after the login
+
+Wait a minute. On a slow computer or without a driver for the graphics card, Plasma needs that long for its first start, and its splash screen may not appear. If nothing comes, press Ctrl+Alt+F3, log in there and look for errors:
+
+```sh
+journalctl --user -b -p err
+```
+
 ## Network
 
 ### No connection
