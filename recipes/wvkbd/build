@@ -1,0 +1,2 @@
+make LAYOUT=mobintl wvkbd-mobintl
+install -D -m 755 wvkbd-mobintl "$1/usr/bin/wvkbd-mobintl"

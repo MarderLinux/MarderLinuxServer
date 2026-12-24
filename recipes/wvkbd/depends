@@ -1,0 +1,7 @@
+cairo
+fontconfig
+glib
+glibc
+libxkbcommon
+pango
+wayland
