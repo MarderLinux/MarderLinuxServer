@@ -15,7 +15,7 @@ This page takes you from an image file to a running server. The installer works 
 | Secure Boot | Off. The boot files are not signed. |
 | Disk | At least 4 GB for a server and 16 GB with the desktop, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines and many RAID controllers of servers, for example HPE Smart Array. Create the RAID volume in the menu of the controller first. |
 | Network | Not needed for the installation. Afterwards the server needs a cable, the desktop also supports [WiFi](desktop.md#wifi). |
-| USB stick | 8 GB. Everything on it is erased. |
+| USB stick | 8 GB. Everything on it is erased, except with [Ventoy](#using-a-stick-with-ventoy). |
 
 The installer takes all packages from the stick, so it does not need the internet.
 
@@ -35,6 +35,27 @@ sudo env INSTALLER=1 sh bootstrap/image.sh PACKAGES marder.pem marderlinuxserver
 - `server installer` are the packages the stick itself runs with.
 
 The image is 4 GiB. If the packages need more room, add for example `SIZE=8192` (in MiB) after `env`.
+
+A name that ends with `.iso` makes an ISO image instead. It needs `initramfs` as one more package for the stick, and `mksquashfs` and `xorriso` on your computer:
+
+```sh
+sudo env INSTALLER=1 sh bootstrap/image.sh PACKAGES marder.pem marderlinux.iso server installer initramfs
+```
+
+| Image | Use it for |
+| --- | --- |
+| `.img` | A stick of its own, written as described below |
+| `.iso` | A stick with [Ventoy](https://www.ventoy.net), the CD drive of a virtual machine, or the virtual CD drive of a remote console such as iLO |
+
+## Using a stick with Ventoy
+
+A stick with Ventoy can hold several ISO images, and your other files on it stay.
+
+1. Copy the `.iso` file onto the stick like a normal file.
+2. Eject the stick in your system before you pull it out. A copy that is not complete fails with read errors later.
+3. Start the computer from the stick, choose the ISO in the menu and then **Boot in normal mode**.
+
+Leave the stick plugged in until the computer is off. The system runs from it, also during the installation. Continue with [Starting from the stick](#starting-from-the-stick) at step 4.
 
 ## Writing the image to a stick
 
