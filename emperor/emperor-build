@@ -162,6 +162,11 @@ for file in "${recipe%/*}"/*/part-of; do
 	done ) > "$work/moved"
 	while read -r path; do
 		mkdir -p "$work/parts/$part/$(dirname "$path")"
+		parent=$(dirname "$path")
+		while [ "$parent" != . ]; do
+			chmod --reference="$work/stage/$parent" "$work/parts/$part/$parent"
+			parent=$(dirname "$parent")
+		done
 		[ ! -e "$work/parts/$part/$path" ] || die "$part: write $path before the files in it, or leave them out"
 		mv "$work/stage/$path" "$work/parts/$part/$path"
 	done < "$work/moved"
