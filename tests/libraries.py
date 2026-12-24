@@ -39,16 +39,16 @@ def closure(p):
         if x in seen: continue
         seen.add(x); todo += depends.get(x, [])
     return seen
-owner = collections.defaultdict(set); needs = {}
+owner = collections.defaultdict(set); places = collections.defaultdict(set); needs = {}; paths = {}
 for p in packages:
     for f in files[p]:
         full = root + f
-        if "/lib" in f and ".so" in f: owner[os.path.basename(f)].add(p)
+        if "/lib" in f and ".so" in f: owner[os.path.basename(f)].add(p); places[os.path.basename(f)].add(os.path.dirname(f))
         if os.path.islink(full) or not os.path.isfile(full): continue
         try: r = elf(full)
         except (OSError, struct.error, ValueError, StopIteration): continue
         if r:
-            needs[(p, f)] = r[0]
+            needs[(p, f)] = r[0]; paths[f] = [os.path.normpath(d.replace("$ORIGIN", os.path.dirname(f)).replace("${ORIGIN}", os.path.dirname(f))) for d in r[2].split(":") if d]
             if r[1]: owner[r[1]].add(p)
 print(len(packages), "packages,", len(needs), "programs and libraries, dependencies read:", sum(map(len, depends.values())))
 bad = collections.defaultdict(set)
@@ -56,6 +56,19 @@ for (p, f), libs in needs.items():
     c = closure(p)
     for l in libs:
         if not owner[l] & c: bad[(p, l, ",".join(sorted(owner[l])) or "NOBODY")].add(f)
+# The loader looks in /usr/lib, in the directories of ld.so.conf and in those that the program names itself
+standard = {"/usr/lib"}
+for conf in [f"{root}/etc/ld.so.conf"] + sorted(os.path.join(f"{root}/etc/ld.so.conf.d", c) for c in (os.listdir(f"{root}/etc/ld.so.conf.d") if os.path.isdir(f"{root}/etc/ld.so.conf.d") else [])):
+    if os.path.isfile(conf): standard |= {l.strip() for l in open(conf) if l.startswith("/")}
+lost = collections.defaultdict(set)
+for (p, f), libs in needs.items():
+    for l in libs:
+        if places[l] and not places[l] & (standard | set(paths[f])): lost[(p, l, ",".join(sorted(places[l])))].add(f)
+for (p, l, d), fs in sorted(lost.items()):
+    # A program loads such a library before its plugins, only programs themselves have to find it
+    programs = sorted(f for f in fs if ".so" not in os.path.basename(f))
+    print(f"{p}: {l} is in {d}, {len(fs)} files do not look there, {len(programs)} of them programs: {(programs or sorted(fs))[0]}")
+    if programs: bad[(p, l, "another directory")] |= set(programs)
 for (p, l, o), fs in sorted(bad.items()): print(f"{p}: {l} (in {o}) needed by {len(fs)}: {sorted(fs)[0]}")
 print(len(bad), "problems")
 sys.exit(bool(bad))

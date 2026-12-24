@@ -2,6 +2,10 @@ top=$recipe/../../desktop
 mkdir -p "$1/usr/share/plasma" "$1/usr/share/sddm/themes" "$1/etc/xdg" "$1/usr/lib/systemd/system-preset"
 cp -R "$top/plasma/color-schemes" "$1/usr/share/"
 cp -R "$top/plasma/look-and-feel" "$1/usr/share/plasma/"
+cp -R "$top/plasma/konsole" "$1/usr/share/"
+for look in dark light; do
+	install -D -m 644 "$top/plasma/icons/marder-start.svg" "$1/usr/share/plasma/look-and-feel/org.marderlinux.$look/contents/splash/images/marder.svg"
+done
 cp -R "$top/plasma/sddm/theme" "$1/usr/share/sddm/themes/marder"
 cp "$top"/plasma/xdg/* "$1/etc/xdg/"
 install -D -m 644 "$top/plasma/icons/marder-start.svg" "$1/usr/share/icons/hicolor/scalable/apps/marder-start.svg"
