@@ -306,4 +306,10 @@ leave
 trap - EXIT
 
 echo
-echo "$system_name is installed. Remove the installation medium and restart."
+echo "$system_name is installed."
+if [ -z "$answers" ]; then
+	# The running system still reads from the medium
+	ask off "Turn the computer off, so that you can remove the installation medium (yes or no)" yes is_yes_no
+	[ "$off" = no ] || { systemctl poweroff; exit; }
+fi
+echo "Turn the computer off before you remove the installation medium."

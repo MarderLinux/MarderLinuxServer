@@ -101,6 +101,7 @@ The value in square brackets is used when you only press Enter. If an answer is 
 | Channel (rolling or stable) | `stable`, for the desktop `rolling` | Where updates come from later, see below. |
 | Allow remote login with SSH (yes or no) | `no` | `yes` turns SSH on. You can also do this later. |
 | Type /dev/... to continue or no to stop | none | The name of the disk once more, for example `sda`. After any other name the installer asks again, and `no` stops it. |
+| Turn the computer off (yes or no) | `yes` | Appears after the installation. Remove the stick when the computer is off. |
 
 Nothing on the disk changes before the last question. The installer shows once more what is on the disk. After you confirm, everything on it is deleted.
 
@@ -140,13 +141,8 @@ Many WiFi, graphics and sound chips need firmware that is not free software. The
 ## First start
 
 1. Wait for the message `MarderLinuxServer is installed.`
-2. Turn the computer off, remove the stick and turn the computer on again:
-
-   ```sh
-   sudo poweroff
-   ```
-
-3. Log in with your own user name and password.
+2. Press Enter to turn the computer off. Remove the stick only when it is off, because the running system still reads from it. If you answered `no`, type `sudo poweroff` later.
+3. Turn the computer on again. Log in with your own user name and password.
 4. Look for the address of the computer:
 
    ```sh
