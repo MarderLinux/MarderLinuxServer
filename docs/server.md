@@ -1,6 +1,6 @@
 # Running a server
 
-> **Status: early development.** There is no public package repository yet, so installing and updating packages only works with a repository of your own.
+> **Status: early development.** Do not use it for data you cannot lose.
 
 This page covers the daily work on an installed system. See [install.md](install.md) for the installation.
 
@@ -10,7 +10,7 @@ Example values such as `anna` or `192.168.1.50` have to be replaced with your ow
 
 ## Updates
 
-The package manager is called emperor. The address of the packages and the public keys are set during the installation. **There are no public packages yet**, so `emperor update` cannot fetch anything until then.
+The package manager is called emperor. The address of the packages and the public keys are set during the installation. The packages come from [MarderLinux/packages](https://github.com/MarderLinux/packages).
 
 To use another repository, open the settings:
 
@@ -24,6 +24,7 @@ server=https://example.org/{channel}/{arch}
 ```
 
 emperor replaces `{channel}` and `{arch}` itself. A directory on the same machine works too, for example `server=file:///srv/packages`. The public key of the repository must be in `/etc/emperor/keys` and its name must end with `.pem`.
+
 Bring the system up to date:
 
 ```sh

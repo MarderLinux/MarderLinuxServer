@@ -2,7 +2,7 @@
 
 An independent Linux distribution for servers and everyday PCs. Every package is built from its original source with our own recipes. You install finished packages and do not have to compile anything.
 
-> **Status: early development.** Both editions install and start in virtual machines, with UEFI and with the old BIOS. The small desktop also runs on a first real computer. There is no public download yet. The [roadmap](#roadmap) shows what works and what comes next.
+> **Status: early development.** Both editions install and start in virtual machines, with UEFI and with the old BIOS. The small desktop also runs on a first real computer. The first packages are [online](https://github.com/MarderLinux/packages), an installation image is not public yet. The [roadmap](#roadmap) shows what works and what comes next.
 
 ## Two editions, one base
 
@@ -30,7 +30,7 @@ Both editions use the same recipes, the same package manager and the same reposi
 
 ## Packages
 
-emperor installs packages that are already built, so nobody has to compile anything. It works, but there is no public repository yet:
+emperor installs packages that are already built, so nobody has to compile anything. The packages come from [MarderLinux/packages](https://github.com/MarderLinux/packages):
 
 ```sh
 emperor update            # get the current package list
@@ -67,7 +67,7 @@ Drivers and firmware that are not free software are allowed where hardware needs
 - [x] Server edition: network, SSH, firewall, text installer
 - [x] Server programs: nginx, PHP, PostgreSQL, Valkey, NFS, RAID, LVM, disk encryption
 - [x] Containers: Podman
-- [ ] Package repository: public downloads for both channels
+- [x] Package repository: public downloads for both channels
 - [x] Small desktop for old computers: windows, WiFi, sound, Bluetooth
 - [ ] KDE Plasma: all packages are built, tests are running
 - [ ] Graphical installer
