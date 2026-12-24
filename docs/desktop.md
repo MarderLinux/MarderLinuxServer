@@ -9,6 +9,19 @@ MarderLinuxOS has two desktops. **KDE Plasma** (package `marder-plasma`) is the 
 - Right-click the desktop and choose Desktop and Wallpaper to change the picture. Ten pictures of martens are included.
 - The clock and the symbols for network, sound and brightness are at the bottom right.
 
+Useful keys:
+
+| Key | Action |
+| --- | --- |
+| Super | Start menu |
+| Super + E | File manager |
+| Super + L | Lock the screen |
+| Super + arrow keys | Window on one half of the screen |
+| Alt + Tab | Switch between windows |
+| Print | Picture of the screen |
+
+All keys are in System Settings under Keyboard, and you can change them there.
+
 ## More programs
 
 Plasma contains the app store **Discover**. It installs programs from [Flathub](https://flathub.org), for example Steam, Discord, Spotify or LibreOffice. In a terminal the same works with:
