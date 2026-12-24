@@ -2,7 +2,7 @@
 
 ![Progress of the build](progress.png)
 
-**Building linux**
+**Building firefox**
 
 | Stage | Progress | |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `##################..` | 520 of 574 |
 
-Last check: 2026-12-24 03:52 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 04:14 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
