@@ -4,6 +4,7 @@ libdrm
 libinput
 libxcb
 libxkbcommon
+mesa
 pixman
 seatd
 systemd-libs
