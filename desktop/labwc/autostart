@@ -4,11 +4,18 @@ systemctl --user start marder-session.target >/dev/null 2>&1
 marder-background
 if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/mako/config" ]; then mako; else mako -c /etc/xdg/mako/config; fi >/dev/null 2>&1 &
 # Locks the screen after ten minutes and before the computer sleeps
-swayidle -w timeout 600 'swaylock -f' before-sleep 'swaylock -f' lock 'swaylock -f' >/dev/null 2>&1 &
+swayidle -w timeout 600 'marder-lock' before-sleep 'marder-lock' lock 'marder-lock' >/dev/null 2>&1 &
 # The panel and the window for passwords come with marder-light
 if command -v sfwbar >/dev/null; then
 	panel=${XDG_CONFIG_HOME:-$HOME/.config}/sfwbar/sfwbar.config
-	[ -f "$panel" ] || panel=/etc/xdg/sfwbar/sfwbar.config
+	if [ ! -f "$panel" ]; then
+		panel=/etc/xdg/sfwbar/sfwbar.config
+		if marder-keyboard touch 2>/dev/null; then
+			sed '/the button of marder-keyboard is here/r /usr/share/marder-light/keyboard.config' "$panel" > "$XDG_RUNTIME_DIR/marder-panel.config" &&
+				panel=$XDG_RUNTIME_DIR/marder-panel.config
+		fi
+	fi
 	sfwbar -f "$panel" >/dev/null 2>&1 &
 fi
 [ ! -x /usr/lib/polkit-kde-authentication-agent-1 ] || /usr/lib/polkit-kde-authentication-agent-1 >/dev/null 2>&1 &
+marder-keyboard ready 2>/dev/null

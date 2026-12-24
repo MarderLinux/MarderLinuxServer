@@ -18,7 +18,7 @@
       <item label="Ribbon"><action name="Execute" command="marder-background Ribbon"/></item>
     </menu>
     <item label="Load settings again"><action name="Reconfigure"/></item>
-    <item label="Lock"><action name="Execute" command="swaylock -f"/></item>
+    <item label="Lock"><action name="Execute" command="marder-lock"/></item>
     <item label="Log out"><action name="Exit"/></item>
     <item label="Restart"><action name="Execute" command="foot systemctl reboot"/></item>
     <item label="Shut down"><action name="Execute" command="foot systemctl poweroff"/></item>
