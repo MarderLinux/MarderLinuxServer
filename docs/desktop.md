@@ -76,6 +76,8 @@ It comes with Firefox, the file manager Dolphin, the editor Kate, a program for 
 
 When a program such as OBS or Discord wants to record or share the screen, a list opens. Choose the screen or the window there, or press Esc to refuse.
 
+On a computer with a touchscreen, the login window has a keyboard on the screen. In the desktop, the button with the keyboard in the panel shows and hides it, and so does the command `marder-keyboard`. Hold a letter for its accents. Locking the screen shows the login window there, your programs stay open.
+
 To change the panel, copy `/etc/xdg/sfwbar/sfwbar.config` to `~/.config/sfwbar/sfwbar.config` and edit your copy.
 
 The keys and the sections about WiFi, sound, Bluetooth and screens below are for the light and the small desktop.
