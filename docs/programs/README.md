@@ -31,3 +31,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [jq](jq.md) | Reads and changes JSON |
 | [ripgrep](ripgrep.md) | Searches text in many files, very fast |
 | [rsync](rsync.md) | Copies and synchronises files |
+| [sqlite](sqlite.md) | Small SQL database |
