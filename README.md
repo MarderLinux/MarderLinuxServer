@@ -10,7 +10,7 @@
 | 2. Temporary system | `####################` | 34 of 34 |
 | 3. Packages | `###################.` | 573 of 574 |
 
-Last check: 2026-12-24 05:16 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
+Last check: 2026-12-24 05:47 (Germany). While the build runs, this page changes at least every 30 minutes. If it is older than an hour, the build computer is off or the watcher has stopped.
 
 ## New pictures
 
@@ -70,6 +70,7 @@ Older ones are in [pictures](pictures).
 
 | Time | Change |
 | --- | --- |
+| 24.12. 05:27 | readme: what works now |
 | 24.12. 04:49 | gnupg: without its manual; appstream: the archive has one more directory |
 | 24.12. 04:47 | libassuan: correct the header, gnupg could not be built |
 | 24.12. 02:49 | installed systems know the address of the updates and the keys of the distribution |
@@ -79,7 +80,6 @@ Older ones are in [pictures](pictures).
 | 24.12. 01:52 | emperor: renew the boot loader after an update |
 | 24.12. 01:46 | emperor-build: directories of a part keep their rights |
 | 24.12. 01:44 | desktop: marder-view shows the small desktop on another computer through SSH |
-| 24.12. 01:42 | docs: ISO images and sticks with Ventoy |
 
 ## Screenshots
 
