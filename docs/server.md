@@ -6,6 +6,8 @@ This page covers the daily work on an installed system. See [install.md](install
 
 Commands that begin with `sudo` change the system. `sudo` asks for your own password. To edit a file, use nano: save with Ctrl+O and Enter, leave with Ctrl+X.
 
+[Programs](programs/README.md) has a short page for every important program.
+
 Example values such as `anna` or `192.168.1.50` have to be replaced with your own.
 
 ## Updates
