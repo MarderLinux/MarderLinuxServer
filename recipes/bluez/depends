@@ -1,5 +1,6 @@
 dbus
 glib
 glibc
+libical
 readline
 systemd-libs

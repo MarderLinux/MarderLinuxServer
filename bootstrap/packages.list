@@ -194,6 +194,8 @@ alsa-lib
 alsa-utils
 lua
 sbc
+icu
+libical
 bluez
 pipewire
 wireplumber
@@ -233,7 +235,6 @@ libfontenc
 libxfont2
 libxcvt
 brotli
-icu
 boost
 lz4
 postgresql

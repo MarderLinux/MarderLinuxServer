@@ -3,7 +3,7 @@ meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sy
 	-Dauto_features=disabled -Dexamples=disabled -Dtests=disabled \
 	-Dsession-managers= -Dalsa=enabled -Dpipewire-alsa=enabled -Dv4l2=enabled -Dudev=enabled \
 	-Dbluez5=enabled -Dbluez5-backend-ofono=disabled -Dbluez5-backend-hsphfpd=disabled \
-	-Dlibsystemd=enabled -Dlogind=enabled -Dsystemd-user-service=enabled -Dreadline=enabled -Dflatpak=disabled \
+	-Dlibsystemd=enabled -Dlogind=enabled -Dsystemd-user-service=enabled -Dreadline=enabled -Dflatpak=enabled \
 	-Djack-devel=true -Dlibjack-path=/usr/lib -Dlibv4l2-path=/usr/lib/pipewire/v4l2 -Drlimits-install=false \
 	-Dudevrulesdir=/usr/lib/udev/rules.d
 ninja -C build
