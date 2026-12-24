@@ -122,3 +122,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | --- | --- |
 | [brightnessctl](brightnessctl.md) | Changes the brightness of the screen |
 | [flatpak](flatpak.md) | Programs from Flathub, each in a sandbox of its own |
+| [wl-clipboard](wl-clipboard.md) | Copy and paste in the terminal |
