@@ -17,6 +17,14 @@ df -h                       # free space
 - If the computer has UEFI, turn off legacy mode, also called CSM.
 - Write the image again. On Windows use the mode **DD** in Rufus. A copied file only works on a stick with [Ventoy](install.md#using-a-stick-with-ventoy), and only the `.iso`.
 
+### Read errors while the stick starts
+
+The copy on the stick is not complete or the stick is worn out. Compare the checksum of the file on the stick with the one of the original, copy it again and eject the stick before you pull it out. On Windows, this shows the checksum:
+
+```powershell
+Get-FileHash F:\marderlinux.iso
+```
+
 ### Messages of the installer
 
 | Message | What to do |
