@@ -46,3 +46,4 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [mtr](mtr.md) | Shows every step to a server and its delay |
 | [nmap](nmap.md) | Finds computers and open ports in your network |
 | [openvpn](openvpn.md) | Encrypted network between computers |
+| [socat](socat.md) | Connects two data streams |
