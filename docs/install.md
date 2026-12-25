@@ -2,7 +2,7 @@
 
 > **Status: early development.** There is no public image yet, and neither edition is finished. Do not use it for data you cannot lose.
 
-This page takes you from an image file to a running server or desktop. The same image contains both editions. The installer works with text and the keyboard only.
+This page takes you from an image file to a running server or desktop. The same image contains both editions. The installer works with text. On a computer with a touchscreen, it shows a keyboard on the screen.
 
 **The installer erases the whole disk you choose.** It cannot keep another system or shrink a partition. Save your data first.
 
@@ -104,6 +104,8 @@ Do not copy the file onto the stick like a normal file. It has to be written byt
    `sudo` asks for the password of `marder` again. You do not see anything while you type a password. This is normal.
 
 Until you change it, the keyboard has the US layout.
+
+The keyboard on the screen always has the US layout. If you choose another layout on a computer with a touchscreen, the installer asks whether you type on the screen, and then keeps the keys as they are labelled. Do not encrypt the system if the computer has no other keyboard: the question for the passphrase at the start has no keyboard on the screen.
 
 ## The questions
 
