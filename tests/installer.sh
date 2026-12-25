@@ -236,6 +236,11 @@ mkdir "$dir/usb/mmc0:0001:1"
 echo sdio:c07v024CdB723 > "$dir/usb/mmc0:0001:1/modalias"
 ok "firmware for the WiFi of a tablet" [ "$(usb_for)" = firmware-wireless ]
 
+tablet_for() { sh -c '. "$1/installer/setup.sh"; tablet_packages "$2"' sh "$top" "$dir/acpi" | tr '\n' ' '; }
+mkdir -p "$dir/acpi/PNP0C0A:00"
+ok "no firmware for the sound of other computers" [ -z "$(tablet_for)" ]
+mkdir "$dir/acpi/80860F28:00"
+ok "firmware for the sound of a tablet" [ "$(tablet_for)" = "firmware-sound firmware-sound-intel " ]
 # device NUMBER CLASS VENDOR
 device() {
 	mkdir -p "$dir/devices/$1"

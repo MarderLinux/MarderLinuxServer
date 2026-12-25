@@ -258,7 +258,7 @@ usb_packages() {
 # tablet_packages DEVICES, names the firmware for the sound of Atom processors
 tablet_packages() {
 	for device in "$1"/80860F28:* "$1"/808622A8:*; do
-		[ ! -e "$device" ] || echo firmware-sound-intel
+		[ ! -e "$device" ] || printf 'firmware-sound\nfirmware-sound-intel\n'
 	done | sort -u
 }
 
