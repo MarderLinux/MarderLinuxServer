@@ -172,7 +172,12 @@ elif [ -n "$answers" ] && [ "$(given system)" != server ] && [ -n "$(given syste
 	die "this medium has no packages for the desktop"
 fi
 ask keymap "Keyboard" us is_keymap
-[ -n "$answers" ] || loadkeys "$keymap" 2>/dev/null || echo "  This keyboard layout is not known here."
+# The keyboard on the screen always sends the keys of an English keyboard
+typing=no
+if [ -z "$answers" ] && [ "$keymap" != us ] && systemctl -q is-active buffyboard 2>/dev/null; then
+	ask typing "Do you type on the screen (yes or no)" yes is_yes_no
+fi
+[ -n "$answers" ] || [ "$typing" = yes ] || loadkeys "$keymap" 2>/dev/null || echo "  This keyboard layout is not known here."
 if [ -z "$answers" ]; then
 	echo
 	lsblk -dpo NAME,SIZE,MODEL -e 7,11
