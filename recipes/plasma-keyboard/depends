@@ -12,4 +12,5 @@ qt6-base
 qt6-declarative
 qt6-virtualkeyboard
 qt6-wayland
+systemd
 wayland
