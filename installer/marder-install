@@ -185,6 +185,10 @@ if [ -z "$answers" ]; then
 fi
 ask disk "Disk to install on" "" is_disk_name
 disk=$(realpath "$(full_name "$disk")")
+if [ -z "$answers" ] && systemctl -q is-active buffyboard 2>/dev/null; then
+	echo "An encrypted system asks for its passphrase at every start. That needs a real keyboard,"
+	echo "there is none on the screen at that time."
+fi
 ask encrypt "Encrypt the system (yes or no)" no is_yes_no
 passphrase=
 if [ "$encrypt" = yes ]; then
