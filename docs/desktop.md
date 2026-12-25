@@ -10,6 +10,7 @@ MarderLinuxOS has two desktops. Both start with a login window, and both are new
 - The marten at the bottom left opens the start menu. Type there to search for programs, files and settings.
 - The dark design is active at first. System Settings under Colors & Themes also has **Marder Light**.
 - Right-click the desktop and choose Desktop and Wallpaper to change the picture. Ten pictures of martens are included.
+- On a touchscreen, tap a text field and a keyboard appears, also in the login window. Hold a key for its second character. System Settings under Keyboard, On-Screen Keyboard, has the languages.
 - The clock and the symbols for network, sound and brightness are at the bottom right.
 
 Useful keys:
