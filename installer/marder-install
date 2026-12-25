@@ -148,6 +148,24 @@ rm -rf "$work"
 trap - EXIT
 
 available() { awk -F '\t' -v p="$1" 'NR > 1 && $1 == p { found = 1 } END { exit !found }' "$repository/index"; }
+# The question for the passphrase at the start only knows touchscreens whose driver is part of the kernel
+touch_at_start() {
+	local event path module
+	available unl0kr && [ -c /dev/fb0 ] || return 1
+	for event in /sys/class/input/event*; do
+		udevadm info -q property -p "$event" 2>/dev/null | grep -qx ID_INPUT_TOUCHSCREEN=1 || continue
+		path=$(realpath "$event/device")
+		while [ -n "$path" ]; do
+			if [ -e "$path/driver/module" ]; then
+				module=$(realpath "$path/driver/module")
+				! grep -q "^${module##*/} " /proc/modules || continue 2
+			fi
+			path=${path%/*}
+		done
+		return 0
+	done
+	return 1
+}
 system_name=MarderLinuxServer
 kind=server
 desktop=marder-desktop
@@ -185,7 +203,10 @@ if [ -z "$answers" ]; then
 fi
 ask disk "Disk to install on" "" is_disk_name
 disk=$(realpath "$(full_name "$disk")")
-if [ -z "$answers" ] && systemctl -q is-active buffyboard 2>/dev/null; then
+touch=
+if touch_at_start; then
+	touch=yes
+elif [ -z "$answers" ] && systemctl -q is-active buffyboard 2>/dev/null; then
 	echo "An encrypted system asks for its passphrase at every start. That needs a real keyboard,"
 	echo "there is none on the screen at that time."
 fi
@@ -226,7 +247,7 @@ for package in $firmware; do
 		echo "Your hardware needs the package $package, but it is not on this medium."
 	fi
 done
-[ "$encrypt" = no ] || packages="$packages initramfs"
+[ "$encrypt" = no ] || packages="$packages initramfs${touch:+ unl0kr}"
 # A damaged medium has to show up before the disk is erased
 missing=$(awk -F '\t' -v wanted="$packages" '
 	NR > 1 { depends[$1] = $6 }

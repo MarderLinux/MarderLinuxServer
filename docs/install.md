@@ -105,7 +105,7 @@ Do not copy the file onto the stick like a normal file. It has to be written byt
 
 Until you change it, the keyboard has the US layout.
 
-The keyboard on the screen always has the US layout. If you choose another layout on a computer with a touchscreen, the installer asks whether you type on the screen, and then keeps the keys as they are labelled. Do not encrypt the system if the computer has no other keyboard: the question for the passphrase at the start has no keyboard on the screen.
+The keyboard on the screen always has the US layout. If you choose another layout on a computer with a touchscreen, the installer asks whether you type on the screen, and then keeps the keys as they are labelled. If you encrypt the system, the question for the passphrase at the start has a keyboard on the screen as well. That works with the touchscreens whose driver is part of the kernel. For all others the installer warns you before you choose, and then you need a real keyboard at every start.
 
 ## The questions
 

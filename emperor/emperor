@@ -676,7 +676,7 @@ triggers() {
 	! grep -Fqx /usr/lib/systemd/boot/efi/systemd-bootx64.efi "$db/changed" || install_boot_loader
 	# Only encrypted systems have an initramfs. It contains these programs and their libraries
 	[ ! -f "$root/boot/marder/initramfs.img" ] ||
-		trigger '^/usr/\(bin/\(bash\|cryptsetup\|findfs\|loadkeys\|mount\|sleep\|switch_root\|marder-initramfs\)$\|lib/[^/]*\.so\)' \
+		trigger '^/usr/\(bin/\(bash\|cryptsetup\|findfs\|loadkeys\|mount\|sleep\|switch_root\|udevadm\|unl0kr\|marder-initramfs\)$\|lib/[^/]*\.so\)' \
 			marder-initramfs
 	trigger '^/usr/lib/firmware/\(intel\|amd\)-ucode/' marder-microcode
 	if [ -z "$root" ] && [ -d /run/systemd/system ]; then

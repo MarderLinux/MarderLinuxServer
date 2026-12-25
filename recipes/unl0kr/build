@@ -1,0 +1,31 @@
+rm -rf lvgl
+mkdir lvgl
+tar -xf "$SOURCES"/lvgl-ceadda8a468b7d5fa6ba973bd82cf610166278d8.tar.gz -C lvgl --strip-components=1
+cd unl0kr
+# The field says when the passphrase before was wrong
+sed -i 's|lv_textarea_set_placeholder_text(textarea, "Enter password...")|lv_textarea_set_placeholder_text(textarea, atoi(getenv("CRYPTTAB_TRIED") ? getenv("CRYPTTAB_TRIED") : "0") > 0 ? "Wrong, try again" : "Passphrase of the disk")|' main.c
+grep -q 'Wrong, try again' main.c
+grep -q '^#include <stdlib.h>' main.c
+# A real keyboard has the layout from XKB_DEFAULT_LAYOUT instead of always us
+sed -i 's|\.layout = "us"|.layout = NULL|' lv_conf.h
+grep -q '\.layout = NULL' lv_conf.h
+# The manual needs another program
+sed -i '/^scdoc = /,$d' meson.build
+meson setup build --prefix=/usr --sysconfdir=/etc --buildtype=release --wrap-mode=nodownload -Dwith-drm=disabled
+ninja -C build
+DESTDIR="$1" ninja -C build install
+cat > "$1/etc/unl0kr.conf" <<'EOF'
+# Run marder-initramfs after a change
+[general]
+animations=false
+backend=fbdev
+
+[keyboard]
+# Some tablets report a keyboard that does not exist
+autohide=false
+popovers=true
+
+[theme]
+default=breezy-dark
+alternate=breezy-light
+EOF

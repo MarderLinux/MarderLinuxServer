@@ -32,9 +32,13 @@ for dir in lib lib64; do ln -s usr/lib "$stage/$dir"; done
 ln -s bin "$stage/usr/sbin"
 ln -s lib "$stage/usr/lib64"
 
+# On a touchscreen the question for the passphrase has a keyboard
+touch=
+[ -n "$live" ] || [ ! -x /usr/bin/unl0kr ] || touch="unl0kr udevadm"
+
 # glibc loads libgcc_s at run time when a thread of Argon2 ends
 files=(/usr/lib/libgcc_s.so.1)
-for program in bash cryptsetup findfs loadkeys mount sleep switch_root ${live:+insmod mkdir umount}; do
+for program in bash cryptsetup findfs loadkeys mount sleep switch_root ${live:+insmod mkdir umount} $touch; do
 	if [ -x "/usr/bin/$program" ]; then
 		files+=("/usr/bin/$program")
 		cp -L "/usr/bin/$program" "$stage/usr/bin/"
@@ -92,6 +96,23 @@ if [ -n "$keymap" ] && [ -x "$stage/usr/bin/loadkeys" ]; then
 	fi
 fi
 
+if [ -n "$touch" ]; then
+	ln -s udevadm "$stage/usr/bin/systemd-udevd"
+	mkdir -p "$stage/usr/lib/udev/rules.d" "$stage/usr/share/X11" "$stage/etc/unl0kr.conf.d"
+	echo 'SUBSYSTEM=="input", ACTION!="remove", IMPORT{builtin}="input_id"' > "$stage/usr/lib/udev/rules.d/60-input.rules"
+	cp -rL /usr/share/X11/xkb "$stage/usr/share/X11/xkb"
+	rm -f "$stage"/usr/share/X11/xkb/rules/*.{lst,xml}
+	[ ! -d /usr/share/libinput ] || cp -rL /usr/share/libinput "$stage/usr/share/libinput"
+	[ ! -f /etc/unl0kr.conf ] || cp -L /etc/unl0kr.conf "$stage/etc/"
+	# A real keyboard works there too, in the layout of the system
+	layout=$(sed -n 's/^XKBLAYOUT=//p' /etc/vconsole.conf 2>/dev/null | tail -n 1 | tr -d "\"'") || true
+	layout=${layout:-${keymap%%[-_]*}}
+	layout=${layout%%,*}
+	[ -f "/usr/share/X11/xkb/symbols/$layout" ] || layout=us
+	echo "$layout" > "$stage/etc/layout"
+	case $layout in de|es|fr) printf '[keyboard]\nlayout=%s\n' "$layout" > "$stage/etc/unl0kr.conf.d/layout.conf" ;; esac
+fi
+
 cat > "$stage/init" <<'EOF'
 #!/usr/bin/bash
 PATH=/usr/bin
@@ -121,9 +142,40 @@ device() {
 	return 1
 }
 
+# cryptsetup creates the device itself, udevd has no rules for it here
 ask() {
-	until cryptsetup open --type luks --tries 3 "$disk" marder-root || [ -b /dev/mapper/marder-root ]; do
+	until DM_DISABLE_UDEV=1 cryptsetup open --type luks --tries 3 "$disk" marder-root || [ -b /dev/mapper/marder-root ]; do
 		sleep 2
+	done < "/dev/$1" > "/dev/$1" 2>&1
+}
+
+# Touchscreens can take a moment to appear
+touchscreen() {
+	local count file
+	[ -x /usr/bin/unl0kr ] && [ -c /dev/fb0 ] || return 1
+	systemd-udevd --daemon --resolve-names=never 2>/dev/null || return 1
+	udevadm trigger --action=add --subsystem-match=input
+	set +f
+	for ((count = 0; count < 10; count++)); do
+		udevadm settle --timeout=5
+		for file in /run/udev/data/c13:*; do
+			[ -f "$file" ] && [[ $(< "$file") = *ID_INPUT_TOUCHSCREEN=1* ]] && { set -f; return 0; }
+		done
+		sleep 0.5
+	done
+	set -f
+	return 1
+}
+
+ask_touch() {
+	local passphrase tried=0
+	until [ -b /dev/mapper/marder-root ]; do
+		# Without a usable screen the text console asks
+		passphrase=$(XKB_DEFAULT_LAYOUT=$(< /etc/layout) CRYPTTAB_TRIED=$tried unl0kr 2>/dev/null) || { ask "$1"; return; }
+		[ -n "$passphrase" ] || continue
+		echo "Checking the passphrase"
+		printf %s "$passphrase" | DM_DISABLE_UDEV=1 cryptsetup open --type luks --key-file - "$disk" marder-root && return
+		tried=$((tried + 1))
 	done < "/dev/$1" > "/dev/$1" 2>&1
 }
 
@@ -202,14 +254,27 @@ if [ -n "$crypt" ]; then
 	echo 1 > /proc/sys/kernel/printk
 	# Every console asks, so a server without a screen can be unlocked too
 	read -r consoles < /sys/class/tty/console/active || consoles=console
+	touch=
+	! touchscreen || touch=yes
 	set -m
-	for console in $consoles; do ask "$console" & done
+	for console in $consoles; do
+		case $touch$console in
+		yestty[01]) ask_touch "$console" & ;;
+		*) ask "$console" & ;;
+		esac
+	done
 	until [ -b /dev/mapper/marder-root ]; do sleep 0.5; done
 	# cryptsetup is ready with its disk before the others are stopped
 	sleep 0.5
+	# The keyboard on the screen gives the console back when it ends by itself
+	[ -z "$touch" ] || { for job in $(jobs -p); do kill -TERM -- "-$job"; done 2>/dev/null; sleep 0.5; }
 	for job in $(jobs -p); do kill -KILL -- "-$job"; done 2>/dev/null
 	wait 2>/dev/null
 	set +m
+	if [ -x /usr/bin/udevadm ]; then
+		udevadm control --exit --timeout=5
+		udevadm info --cleanup-db
+	fi 2>/dev/null
 	echo "$level" > /proc/sys/kernel/printk
 fi
 
