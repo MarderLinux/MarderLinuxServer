@@ -681,6 +681,8 @@ triggers() {
 	trigger '^/usr/lib/firmware/\(intel\|amd\)-ucode/' marder-microcode
 	if [ -z "$root" ] && [ -d /run/systemd/system ]; then
 		trigger '^/usr/lib/systemd/system/' systemctl daemon-reload
+		# A new service is not allowed to use its name on the bus before this
+		! systemctl -q is-active dbus 2>/dev/null || trigger '^/\(etc\|usr/share\)/dbus-1/system\.d/' systemctl reload dbus
 	fi
 	[ -n "$broken" ] || rm -f "$db/changed"
 }
