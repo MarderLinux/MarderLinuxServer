@@ -24,7 +24,10 @@ cmake -S llama/server -B ../server -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_I
 	-DBUILD_SHARED_LIBS=ON -DGGML_BACKEND_DL=ON -DGGML_NATIVE=OFF -DGGML_CPU_ALL_VARIANTS=ON -DGGML_OPENMP=OFF \
 	-DOLLAMA_RUNNER_DIR= -DOLLAMA_LIB_DIR=lib/ollama -Wno-dev
 cmake --build ../server
-DESTDIR="$1" cmake --install ../server
+# Everything outside of this directory belongs to the package llama-cpp
+DESTDIR="$PWD/../parts" cmake --install ../server
+mkdir -p "$1/usr/lib"
+mv ../parts/usr/lib/ollama "$1/usr/lib/ollama"
 [ -x "$1/usr/lib/ollama/llama-server" ]
 unset SOURCES
 export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOFLAGS="-mod=vendor -trimpath" GOTOOLCHAIN=local HOME="$PWD/.."
