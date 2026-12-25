@@ -20,5 +20,5 @@ cd ../efi
 	--disable-efiemu --disable-grub-mkfont --disable-grub-mount --disable-device-mapper --disable-libzfs
 make
 ./grub-mkimage -d grub-core -O i386-efi -o bootia32.efi -p /grub part_gpt part_msdos fat iso9660 \
-	normal linux blsuki test echo ls cat search configfile reboot halt help minicmd sleep efi_gop efi_uga video gfxterm
+	normal linux blsuki test echo ls cat search configfile reboot halt help minicmd sleep efi_gop video gfxterm
 install -D -m 644 bootia32.efi "$1/usr/lib/grub/i386-efi/bootia32.efi"

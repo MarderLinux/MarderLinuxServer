@@ -1,3 +1,5 @@
+# Tablets with 32-bit firmware and 4 GB of memory crashed at every second start
+patch -Np1 -i "$recipe/efi32-kaslr.patch"
 make defconfig
 ./scripts/kconfig/merge_config.sh -m .config "$recipe/config"
 # Every release needs its own directory for modules, the kernel before stays usable

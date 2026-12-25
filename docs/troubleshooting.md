@@ -111,6 +111,19 @@ sudo umount -R /mnt
 sudo reboot
 ```
 
+### A tablet asks for the passphrase, but there are no keys on the screen
+
+The start asks with text when it finds no touchscreen. Connect a USB keyboard, enter the passphrase and look at the system:
+
+```sh
+emperor list | grep unl0kr
+```
+
+- **No line appears:** the program with the keys is missing, because the system is older or was installed without a touchscreen. `sudo emperor install unl0kr` adds it, and the next start uses it.
+- **A line appears:** the driver of your touchscreen is a module, and the start only knows drivers that are part of the kernel. Keep the USB keyboard for the start. After the login the touchscreen works as usual.
+
+The keys have the layout of the system. Another one can be chosen in the list at the top left.
+
 ### I forgot my password
 
 Open the installed system from the stick as described above. After `chroot`, type `passwd` and your user name, for example `passwd anna`. If you do not remember the name, look into `/home`.
@@ -243,6 +256,7 @@ sudo systemctl restart nftables
 | `this needs root rights` | Use `sudo`. |
 | `no server is set in /etc/emperor/emperor.conf` | Add a line with `server=`, see [server.md](server.md#updates). |
 | `cannot fetch the package index` | Check the network and the address in `server=`. |
+| `The index and its signature do not belong together` | New packages are being published right now. emperor tries again by itself, you only have to wait. |
 | `the signature of the package index is not valid` | The public key of this repository is missing in `/etc/emperor/keys`, or the index was changed. Do not go around this. |
 | `the index is for ..., expected ...` | The server offers another channel or processor type. Check `emperor channel` and the address. |
 | `the server sent an older index than the one already known` | The server is not up to date. Try again later. |

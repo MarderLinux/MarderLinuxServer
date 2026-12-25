@@ -1,0 +1,29 @@
+Keep the kernel at its usual address when the firmware has 32 bits and the processor 64
+
+--- a/arch/x86/boot/compressed/kaslr.c
++++ b/arch/x86/boot/compressed/kaslr.c
+@@ -871,6 +871,12 @@
+ 		return;
+ 	}
+ 
++	/* Calls to firmware with 32 bits can crash when the kernel is at a random address */
++	if (IS_ENABLED(CONFIG_EFI_MIXED) &&
++	    !strncmp((char *)&boot_params_ptr->efi_info.efi_loader_signature,
++		     EFI32_LOADER_SIGNATURE, 4))
++		return;
++
+ 	boot_params_ptr->hdr.loadflags |= KASLR_FLAG;
+ 
+ 	if (IS_ENABLED(CONFIG_X86_32))
+--- a/drivers/firmware/efi/libstub/x86-stub.c
++++ b/drivers/firmware/efi/libstub/x86-stub.c
+@@ -746,7 +746,8 @@
+ 	alloc_size = ALIGN(max_t(unsigned long, output_len, kernel_total_size),
+ 			   MIN_KERNEL_ALIGN);
+ 
+-	if (IS_ENABLED(CONFIG_RANDOMIZE_BASE) && !efi_nokaslr) {
++	/* Calls to firmware with 32 bits can crash when the kernel is at a random address */
++	if (IS_ENABLED(CONFIG_RANDOMIZE_BASE) && !efi_nokaslr && efi_is_64bit()) {
+ 		u64 range = KERNEL_IMAGE_SIZE - LOAD_PHYSICAL_ADDR - kernel_total_size;
+ 		static const efi_char16_t ami[] = L"American Megatrends";
+ 
