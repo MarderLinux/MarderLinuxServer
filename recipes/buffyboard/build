@@ -5,6 +5,9 @@ cd buffyboard
 # The console clears the whole screen from time to time, so the keyboard draws itself again every second
 sed -i '/^static void terminal_resize_timer_cb(.*) {/a\    lv_obj_invalidate(lv_screen_active());' main.c
 grep -A 1 '^static void terminal_resize_timer_cb(.*) {' main.c | grep -q lv_obj_invalidate
+# On a wide screen the keyboard covers the lower half, not the lower third
+sed -i 's|bb_terminal_init(2.0f / 3.0f)|bb_terminal_init(1.0f / 2.0f)|' main.c
+grep -q 'bb_terminal_init(1.0f / 2.0f)' main.c
 meson setup build --prefix=/usr --buildtype=release --wrap-mode=nodownload
 ninja -C build
 DESTDIR="$1" ninja -C build install
