@@ -1,2 +1,6 @@
+# The label of this key is made of characters that most fonts do not have
+awk '/^static struct key / { special = /special/ } /NextLayer/ { gsub(/"[^"]*"/, special ? "\"⌨\"" : "\"123\"") } { print }' layout.mobintl.h > layout.new
+grep -q '{"123", "123", 1.0, NextLayer' layout.new
+mv layout.new layout.mobintl.h
 make LAYOUT=mobintl wvkbd-mobintl
 install -D -m 755 wvkbd-mobintl "$1/usr/bin/wvkbd-mobintl"
