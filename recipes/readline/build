@@ -1,3 +1,7 @@
+# The corrections of the authors since 8.3
+for file in "$SOURCES"/readline83-0*; do
+	patch -Np0 -i "$file"
+done
 ./configure $options --with-curses
 make SHLIB_LIBS=-lncursesw
 make SHLIB_LIBS=-lncursesw DESTDIR="$1" install

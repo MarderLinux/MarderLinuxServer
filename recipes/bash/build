@@ -1,3 +1,7 @@
+# The corrections of the authors since 5.3
+for file in "$SOURCES"/bash53-0*; do
+	patch -Np0 -i "$file"
+done
 # Interactive shells that are not login shells read this file
 sed -i 's|^/\* #define SYS_BASHRC .*|#define SYS_BASHRC "/etc/bash.bashrc"|' config-top.h
 grep -q '^#define SYS_BASHRC' config-top.h

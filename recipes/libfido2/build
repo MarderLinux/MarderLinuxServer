@@ -3,3 +3,6 @@ cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -
 	-DBUILD_EXAMPLES=OFF -DBUILD_MANPAGES=OFF -DBUILD_STATIC_LIBS=OFF -DBUILD_TESTS=OFF -DUDEV_RULES_DIR=/usr/lib/udev/rules.d
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install
+# The rules already give the keys to the user at the screen, the group does not exist here
+sed -i 's/, GROUP="plugdev"//' "$1/usr/lib/udev/rules.d/70-u2f.rules"
+! grep -q plugdev "$1/usr/lib/udev/rules.d/70-u2f.rules"
