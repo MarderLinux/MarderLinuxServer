@@ -79,6 +79,8 @@ When a program such as OBS or Discord wants to record or share the screen, a lis
 
 On a computer with a touchscreen, the login window has a keyboard on the screen. In the desktop, the button with the keyboard in the panel shows and hides it, and so does the command `marder-keyboard`. Hold a letter for its accents. Locking the screen shows the login window there, your programs stay open.
 
+A tablet with a sensor for its position turns the picture when you turn it. The button next to the keyboard in the panel keeps the picture as it is, tap it again to let it turn. The command is `marder-rotate`. In Plasma, the setting is in System Settings under Display & Monitor.
+
 To change the panel, copy `/etc/xdg/sfwbar/sfwbar.config` to `~/.config/sfwbar/sfwbar.config` and edit your copy.
 
 The keys and the sections about WiFi, sound, Bluetooth and screens below are for the light and the small desktop.

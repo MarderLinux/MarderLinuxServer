@@ -5,13 +5,19 @@ marder-background
 if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/mako/config" ]; then mako; else mako -c /etc/xdg/mako/config; fi >/dev/null 2>&1 &
 # Locks the screen after ten minutes and before the computer sleeps
 swayidle -w timeout 600 'marder-lock' before-sleep 'marder-lock' lock 'marder-lock' >/dev/null 2>&1 &
+# Tablets and convertible laptops have a touchscreen and a sensor for the position
+rotate=
+if ls /sys/bus/iio/devices/*/in_accel_x_raw >/dev/null 2>&1 && marder-keyboard touch 2>/dev/null; then
+	marder-rotate run >/dev/null 2>&1 &
+	rotate=/usr/share/marder-light/rotate.config
+fi
 # The panel and the window for passwords come with marder-light
 if command -v sfwbar >/dev/null; then
 	panel=${XDG_CONFIG_HOME:-$HOME/.config}/sfwbar/sfwbar.config
 	if [ ! -f "$panel" ]; then
 		panel=/etc/xdg/sfwbar/sfwbar.config
 		if marder-keyboard touch 2>/dev/null; then
-			sed '/the button of marder-keyboard is here/r /usr/share/marder-light/keyboard.config' "$panel" > "$XDG_RUNTIME_DIR/marder-panel.config" &&
+			sed -e '/the button of marder-keyboard is here/r /usr/share/marder-light/keyboard.config' ${rotate:+-e "/the button of marder-keyboard is here/r $rotate"} "$panel" > "$XDG_RUNTIME_DIR/marder-panel.config" &&
 				panel=$XDG_RUNTIME_DIR/marder-panel.config
 		fi
 	fi

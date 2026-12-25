@@ -25,6 +25,12 @@ fi
 if [ -d /usr/share/marder-light/xdg ]; then
 	export XDG_CONFIG_DIRS="/usr/share/marder-light/xdg:${XDG_CONFIG_DIRS:-/etc/xdg}" QT_QPA_PLATFORMTHEME="${QT_QPA_PLATFORMTHEME:-kde}"
 fi
+# On a turned screen, a finger only hits the right place if the touchscreen belongs to that screen
+if [ -n "${XDG_RUNTIME_DIR:-}" ] && marder-keyboard touch 2>/dev/null && screen=$(marder-rotate screen); then
+	mkdir -p "$XDG_RUNTIME_DIR/marder/labwc"
+	sed "s,^</labwc_config>,  <touch mapToOutput=\"$screen\"/>\n&," /etc/xdg/labwc/rc.xml > "$XDG_RUNTIME_DIR/marder/labwc/rc.xml" &&
+		export XDG_CONFIG_DIRS="$XDG_RUNTIME_DIR/marder:${XDG_CONFIG_DIRS:-/etc/xdg}"
+fi
 # Some graphics cards have a driver but cannot draw with it, then the processor does it
 if [ -z "${WLR_RENDERER:-}" ]; then
 	start=$(date +%s)

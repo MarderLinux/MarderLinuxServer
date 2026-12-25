@@ -1,0 +1,52 @@
+#!/usr/bin/sh
+# Turns the picture when you turn a tablet.
+#   marder-rotate           keep the picture as it is, or let it turn again
+#   marder-rotate run       wait for the sensor and turn the picture
+#   marder-rotate screen    print the name of the screen that belongs to the computer
+drm=${MARDER_DRM:-/sys/class/drm}
+lock=${XDG_RUNTIME_DIR:-/tmp}/marder-rotate.lock
+last=${XDG_RUNTIME_DIR:-/tmp}/marder-rotate.last
+connected() {
+	for screen in "$@"; do
+		[ "$(cat "$screen/status" 2>/dev/null)" != connected ] || basename "$screen" | sed 's/^card[0-9]*-//'
+	done
+}
+screen() {
+	name=$(connected "$drm"/card*-eDP-* "$drm"/card*-DSI-* "$drm"/card*-LVDS-* | head -n 1)
+	# Without a screen of its own, only a single one is certain
+	[ -n "$name" ] || name=$(connected "$drm"/card*-*)
+	[ -n "$name" ] && [ "$(echo "$name" | wc -l)" -eq 1 ] && echo "$name"
+}
+turn() {
+	case $1 in
+	normal) angle=normal ;;
+	left-up) angle=90 ;;
+	bottom-up) angle=180 ;;
+	right-up) angle=270 ;;
+	*) return ;;
+	esac
+	echo "$angle" > "$last"
+	[ -e "$lock" ] || wlr-randr --output "$name" --transform "$angle"
+}
+case ${1:-} in
+screen) screen ;;
+run)
+	name=$(screen) || exit 1
+	rm -f "$lock" "$last"
+	monitor-sensor --accel | sed -nu 's/.*Accelerometer orientation changed: //p; s/.*Has accelerometer (orientation: \([a-z-]*\).*/\1/p' |
+		while read -r side; do turn "$side"; done
+	;;
+'')
+	if [ -e "$lock" ]; then
+		rm "$lock"
+		message='The screen turns with the tablet'
+		[ ! -s "$last" ] || wlr-randr --output "$(screen)" --transform "$(cat "$last")"
+	else
+		: > "$lock"
+		message='The screen stays as it is'
+	fi
+	busctl --user call org.freedesktop.Notifications /org/freedesktop/Notifications org.freedesktop.Notifications \
+		Notify 'susssasa{sv}i' marder-rotate 0 '' "$message" '' 0 0 3000 >/dev/null
+	;;
+*) sed -n '2,5s/^# *//p' "$0"; exit 1 ;;
+esac

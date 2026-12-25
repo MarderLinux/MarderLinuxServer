@@ -520,6 +520,7 @@ aml
 neatvnc
 wayvnc
 marder-view
+iio-sensor-proxy
 marder-desktop
 gtk3
 librsvg
