@@ -49,6 +49,7 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [socat](socat.md) | Connects two data streams |
 | [tcpdump](tcpdump.md) | Shows network packets |
 | [traceroute](traceroute.md) | Shows the way of packets to a server |
+| [tailscale](../ai.md#tailscale) | Private network between your computers |
 | [wireguard-tools](wireguard-tools.md) | Fast and simple VPN |
 
 ## Server
@@ -100,6 +101,13 @@ Example values such as `ben`, `192.168.1.50` or `/dev/sdX` have to be replaced w
 | [mpv](mpv.md) | Plays videos and music |
 | [poppler](poppler.md) | Shows PDF files |
 | [qpdf](qpdf.md) | Changes and checks PDF files |
+
+## Language models
+
+| Program | |
+| --- | --- |
+| [llama-cpp](../ai.md#llamacpp) | Runs one model file with all settings |
+| [ollama](../ai.md#ollama) | Downloads models by name, chat in the terminal |
 
 ## Programming
 
