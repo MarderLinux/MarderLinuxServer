@@ -486,6 +486,7 @@ union
 plasma-workspace
 powerdevil
 plasma-pa
+plasma-keyboard
 plasma-desktop
 hicolor-icon-theme
 desktop-file-utils

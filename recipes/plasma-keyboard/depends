@@ -1,0 +1,15 @@
+gcc-libs
+glibc
+kcmutils
+kconfig
+kcoreaddons
+kcrash
+ki18n
+kirigami
+libplasma
+libxkbcommon
+qt6-base
+qt6-declarative
+qt6-virtualkeyboard
+qt6-wayland
+wayland
