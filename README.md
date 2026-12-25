@@ -51,6 +51,7 @@ There are two channels, and you can switch between them:
 - [Installation](docs/install.md)
 - [Running a server](docs/server.md): updates, users, network, SSH, firewall, web server, databases, containers, shared directories, disks, backup
 - [Using MarderLinuxOS](docs/desktop.md): keys, WiFi, sound, Bluetooth, own settings
+- [Language models](docs/ai.md) with Ollama or llama.cpp, without the internet
 - [Programs](docs/programs/README.md): one short page for each of 80 programs
 - [Troubleshooting](docs/troubleshooting.md)
 
