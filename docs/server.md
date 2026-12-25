@@ -136,6 +136,18 @@ networkctl
 ip address
 ```
 
+### Find the server by its name
+
+With Avahi, the other computers at home find the server by its name, for example `ssh ben@marder.local`. You do not need its address then.
+
+```sh
+sudo emperor install avahi
+sudo systemctl enable --now avahi-daemon
+sudo systemctl restart nftables
+```
+
+The name is the one from the installation. `hostnamectl` shows it, `sudo hostnamectl hostname NAME` changes it.
+
 ### A fixed address
 
 1. Find the name of the connection in the output of `networkctl`, for example `enp1s0`.
