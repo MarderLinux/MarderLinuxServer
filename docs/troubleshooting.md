@@ -111,6 +111,19 @@ sudo umount -R /mnt
 sudo reboot
 ```
 
+### A computer from HP says `Boot Device Not Found` after the installation
+
+Many computers from HP only start a built-in disk with the file name of Windows. The installer takes care of this since version 1.0-26. On a system that was installed before, start from the stick, log in and find the first partition of the disk with `lsblk`, it has 1 GB. Here it is `/dev/mmcblk2p1`:
+
+```sh
+sudo mount /dev/mmcblk2p1 /mnt
+sudo mkdir -p /mnt/EFI/Microsoft/Boot
+[ "$(cat /sys/firmware/efi/fw_platform_size)" = 32 ] && file=BOOTIA32.EFI || file=BOOTX64.EFI
+sudo cp /mnt/EFI/BOOT/$file /mnt/EFI/Microsoft/Boot/bootmgfw.efi
+sudo umount /mnt
+```
+
+Turn the computer off, remove the stick and start again.
 ### A tablet asks for the passphrase, but there are no keys on the screen
 
 The start asks with text when it finds no touchscreen. Connect a USB keyboard, enter the passphrase and look at the system:

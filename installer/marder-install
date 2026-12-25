@@ -345,6 +345,14 @@ else
 	write_fstab "PARTUUID=$system_id" "$efi_id"
 	install_loader "$root/boot" "PARTUUID=$system_id"
 fi
+hp_loader "$root/boot" /sys/class/dmi/id/sys_vendor /sys/firmware/efi/fw_platform_size
+# Some firmware forgets a disk that is not in its own start menu
+if [ "$(lsblk -dnro TYPE "$disk")" = disk ] && [ -d /sys/firmware/efi ]; then
+	loader=BOOTX64.EFI
+	[ "$(cat /sys/firmware/efi/fw_platform_size 2>/dev/null)" != 32 ] || loader=BOOTIA32.EFI
+	boot_entry MarderLinux "$(blockdev --getss "$disk")" "$efi_id" "/sys/class/block/${efi##*/}" "\\EFI\\BOOT\\$loader" /sys/firmware/efi/efivars ||
+		echo "The firmware took no entry for the start menu, usually it finds the disk without one."
+fi
 # The BIOS cannot start disks with sectors of 4096 bytes
 [ "$(blockdev --getss "$disk")" != 512 ] || install_bios_loader "$disk"
 sync

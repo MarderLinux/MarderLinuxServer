@@ -114,5 +114,5 @@ start=1MiB, size=1MiB, type=21686148-6449-6E6F-744E-656564454649, name=marder-bi
 EOF
 dd if="$work/efi.img" of="$image" bs=1M seek=2 conv=notrunc,sparse status=none
 dd if="$work/root.img" of="$image" bs=1M seek=$((efi_size + 2)) conv=notrunc,sparse status=none
-install_bios_loader "$image"
+install_bios_loader "$image" /none
 echo "$image is ready"

@@ -116,6 +116,94 @@ install_loader() {
 	[ ! -f "$root/usr/bin/marder-microcode" ] || bash "$root/usr/bin/marder-microcode" "$1" "$root"
 }
 
+# hp_loader BOOT_DIRECTORY VENDOR SIZE, computers from HP only start a built-in disk that looks like Windows
+hp_loader() {
+	case $(cat "$2" 2>/dev/null) in HP|HP\ *|Hewlett-Packard*) ;; *) return 0 ;; esac
+	case $(cat "$3" 2>/dev/null) in
+	64) file=$1/EFI/BOOT/BOOTX64.EFI ;;
+	32) file=$1/EFI/BOOT/BOOTIA32.EFI ;;
+	*) return 0 ;;
+	esac
+	[ -f "$file" ] || return 0
+	mkdir -p "$1/EFI/Microsoft/Boot"
+	cp "$file" "$1/EFI/Microsoft/Boot/bootmgfw.efi"
+	# The menu would show this copy as Windows
+	echo "auto-entries no" >> "$1/loader/loader.conf"
+}
+
+# number VALUE BYTES, writes a number for the firmware
+number() {
+	value=$1
+	left=$2
+	while [ "$left" -gt 0 ]; do
+		printf "\\$(printf %03o $((value % 256)))"
+		value=$((value / 256))
+		left=$((left - 1))
+	done
+}
+
+# wide TEXT, writes a text with two bytes for every letter
+wide() {
+	for code in $(printf %s "$1" | od -An -v -tu1) 0; do number "$code" 2; done
+}
+
+# boot_entry NAME SECTOR PARTUUID SYSTEM FILE VARIABLES, puts a loader first in the start menu of the firmware.
+# SYSTEM is the directory of the partition in /sys
+boot_entry() {
+	[ -d "$6" ] && [ ${#3} = 36 ] || return 1
+	vendor=8be4df61-93ca-11d2-aa0d-00e098032b8c
+	entry=$(mktemp -d) || return 1
+	{
+		number 0x0104 2
+		number 42 2
+		number "$(cat "$4/partition")" 4
+		number $(($(cat "$4/start") * 512 / $2)) 8
+		number $(($(cat "$4/size") * 512 / $2)) 8
+		for at in 7 5 3 1 12 10 17 15 20 22 25 27 29 31 33 35; do
+			number "0x$(echo "$3" | cut -c "$at-$((at + 1))")" 1
+		done
+		number 0x0202 2
+		wide "$5" > "$entry/path"
+		number 0x0404 2
+		number $(($(wc -c < "$entry/path") + 4)) 2
+		cat "$entry/path"
+		number 0xff7f 2
+		number 4 2
+	} > "$entry/device"
+	{
+		number 7 4
+		number 1 4
+		number "$(wc -c < "$entry/device")" 2
+		wide "$1"
+		cat "$entry/device"
+	} > "$entry/new"
+	free=
+	slot=0
+	while [ "$slot" -lt 256 ]; do
+		name=$(printf %04X "$slot")
+		if [ ! -e "$6/Boot$name-$vendor" ]; then free=${free:-$slot}
+		elif cmp -s "$entry/new" "$6/Boot$name-$vendor"; then free=$slot; break; fi
+		slot=$((slot + 1))
+	done
+	name=$(printf %04X "${free:-0}")
+	{
+		number 7 4
+		number "${free:-0}" 2
+		if [ -f "$6/BootOrder-$vendor" ]; then
+			for slot in $(od -An -v -tu2 -j4 "$6/BootOrder-$vendor"); do
+				[ "$slot" = "${free:-0}" ] || number "$slot" 2
+			done
+		fi
+	} > "$entry/order"
+	# The firmware wants every variable in one piece
+	[ -n "$free" ] &&
+		{ cmp -s "$entry/new" "$6/Boot$name-$vendor" || dd if="$entry/new" of="$6/Boot$name-$vendor" bs=64k status=none 2>/dev/null; } &&
+		cmp -s "$entry/new" "$6/Boot$name-$vendor" &&
+		dd if="$entry/order" of="$6/BootOrder-$vendor" bs=64k status=none 2>/dev/null
+	state=$?
+	rm -rf "$entry"
+	return $state
+}
 # processor_packages CPUINFO, names the updates for the processor. In a virtual machine the host loads them
 processor_packages() {
 	if grep -q '^flags.* hypervisor' "$1"; then return; fi
@@ -161,7 +249,7 @@ usb_packages() {
 		case $alias in usb:v8087*) continue ;; esac
 		for module in $(modprobe -qR "$alias"); do
 			case $(modinfo -F filename "$module" 2>/dev/null) in
-			*/net/wireless/*|*/bluetooth/*) echo firmware-wireless ;;
+			*/net/wireless/*|*/bluetooth/*|*/staging/rtl*) echo firmware-wireless ;;
 			esac
 		done
 	done | sort -u
@@ -182,7 +270,7 @@ little_endian() {
 	done
 }
 
-# install_bios_loader DISK, for computers without UEFI. Needs a partition of 1 MiB at 1 MiB
+# install_bios_loader DISK [UEFI], for computers without UEFI, that directory only exists after a start with UEFI. Needs a partition of 1 MiB at 1 MiB
 install_bios_loader() {
 	files=$root/usr/lib/grub/i386-pc
 	first=2048
@@ -192,6 +280,6 @@ install_bios_loader() {
 	little_endian $((first + 1)) | dd of="$1" bs=1 seek=$((first * 512 + 500)) conv=notrunc status=none
 	dd if="$files/boot.img" of="$1" bs=440 count=1 conv=notrunc status=none
 	little_endian $first | dd of="$1" bs=1 seek=92 conv=notrunc status=none
-	# Some old computers only start disks with an active partition
-	printf '\200' | dd of="$1" bs=1 seek=446 conv=notrunc status=none
+	# Some old computers only start disks with an active partition, some with UEFI ignore such disks
+	[ -d "${2:-/sys/firmware/efi}" ] || printf '\200' | dd of="$1" bs=1 seek=446 conv=notrunc status=none
 }

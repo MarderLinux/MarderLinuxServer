@@ -118,6 +118,12 @@ same_kernel() {
 	return 1
 }
 
+active_at() { od -An -t x1 -j 446 -N 1 "$1" | tr -d ' '; }
+bios_disk() {
+	rm -f "$dir/bios"
+	truncate -s 4M "$dir/bios"
+	bash -euc '. "$1/installer/setup.sh"; root=$2; install_bios_loader "$3" "$4"' sh "$top" "$mnt" "$dir/bios" "$1" > "$dir/out" 2>&1
+}
 number_at() { od -An -t u8 -j "$1" -N 8 "$disk" | tr -d ' '; }
 same_boot() {
 	[ "$(number_at 92)" = 2048 ] && cmp -s -n 92 "$disk" "$mnt/usr/lib/grub/i386-pc/boot.img" &&
@@ -165,7 +171,12 @@ check_system() {
 	ok "loader for the BIOS has its settings" grep -q '^blscfg$' "$mnt/boot/grub/grub.cfg"
 	ok "loader for the BIOS is in the first sector" same_boot
 	ok "it finds its second part" same_core
-	ok "old computers see an active partition" [ "$(od -An -t x1 -j 446 -N 1 "$disk" | tr -d ' ')" = 80 ]
+	if [ -d /sys/firmware/efi ]; then active=00; else active=80; fi
+	ok "only old computers see an active partition" [ "$(active_at "$disk")" = $active ]
+	ok "disk for a computer without UEFI" bios_disk /none
+	ok "has an active partition" [ "$(active_at "$dir/bios")" = 80 ]
+	ok "disk for a computer with UEFI" bios_disk /sys
+	ok "has no active partition" [ "$(active_at "$dir/bios")" = 00 ]
 	ok "kernel is the installed one" same_kernel
 
 	: > "$dir/out"
@@ -209,8 +220,8 @@ ok "firmware for Realtek network cards" [ "$(firmware_for)" = firmware-network ]
 # The answers of modprobe and modinfo do not depend on the kernel of this computer
 usb_for() {
 	sh -c '. "$1/installer/setup.sh"
-		modprobe() { case $2 in *p5370*) echo rt2800usb ;; usb:*icE0*) echo btusb ;; *) echo usbhid ;; esac; }
-		modinfo() { case $3 in rt2800usb) d=net/wireless ;; btusb) d=bluetooth ;; *) d=hid ;; esac; echo "/kernel/drivers/$d/$3.ko"; }
+		modprobe() { case $2 in *p5370*) echo rt2800usb ;; sdio:*dB723*) echo r8723bs ;; usb:*icE0*) echo btusb ;; *) echo usbhid ;; esac; }
+		modinfo() { case $3 in rt2800usb) d=net/wireless ;; r8723bs) d=staging/rtl8723bs ;; btusb) d=bluetooth ;; *) d=hid ;; esac; echo "/kernel/drivers/$d/$3.ko"; }
 		usb_packages "$2"' sh "$top" "$dir/usb"
 }
 mkdir -p "$dir/usb/1-1:1.0" "$dir/usb/1-2:1.0" "$dir/usb/usb1"
@@ -220,6 +231,10 @@ ok "no firmware for a keyboard and Bluetooth of Intel" [ -z "$(usb_for)" ]
 mkdir "$dir/usb/1-3:1.0"
 echo usb:v148Fp5370d0101dc00dsc00dp00icFFiscFFipFFin00 > "$dir/usb/1-3:1.0/modalias"
 ok "firmware for a WiFi stick" [ "$(usb_for)" = firmware-wireless ]
+rm -rf "$dir/usb/1-3:1.0"
+mkdir "$dir/usb/mmc0:0001:1"
+echo sdio:c07v024CdB723 > "$dir/usb/mmc0:0001:1/modalias"
+ok "firmware for the WiFi of a tablet" [ "$(usb_for)" = firmware-wireless ]
 
 # device NUMBER CLASS VENDOR
 device() {
@@ -247,6 +262,50 @@ ok "updates for processors from AMD" [ "$(processor_for)" = microcode-amd ]
 printf 'vendor_id\t: AuthenticAMD\nflags\t\t: fpu hypervisor vme\n' > "$dir/cpuinfo"
 ok "no updates in a virtual machine" [ -z "$(processor_for)" ]
 
+# The start menu of the firmware, in a directory instead of the real one
+menu=$dir/menu
+vendor=8be4df61-93ca-11d2-aa0d-00e098032b8c
+mkdir -p "$menu/part" "$menu/vars"
+echo 1 > "$menu/part/partition"
+echo 4096 > "$menu/part/start"
+echo 2097152 > "$menu/part/size"
+printf '\007\0\0\0\001\040\002\040' > "$menu/vars/BootOrder-$vendor"
+echo other > "$menu/vars/Boot0000-$vendor"
+menu_entry() {
+	bash -euc '. "$1/installer/setup.sh"; boot_entry Test 512 00112233-4455-6677-8899-aabbccddeeff "$2/part" "\\A" "$2/vars"' sh "$top" "$menu" > "$dir/out" 2>&1
+}
+hex() { od -An -v -tx1 "$menu/vars/$1-$vendor" | tr -d ' \n'; }
+ok "entry for the start menu" menu_entry
+ok "names the partition and the loader" [ "$(hex Boot0001)" = "0700000001000000380054006500730074000000$(
+	)04012a00010000000010000000000000000020000000000033221100554477668899aabbccddeeff0202$(
+	)04040a005c00410000007fff0400" ]
+ok "the entry is the first one" [ "$(hex BootOrder)" = 07000000010001200220 ]
+ok "the same entry again" menu_entry
+no "needs no second one" [ -e "$menu/vars/Boot0002-$vendor" ]
+ok "the order stays" [ "$(hex BootOrder)" = 07000000010001200220 ]
+# Computers from HP look for the name that Windows uses
+hp=$dir/hp
+hp_boot() {
+	rm -rf "$hp"
+	mkdir -p "$hp/EFI/BOOT" "$hp/loader"
+	echo 64 > "$hp/EFI/BOOT/BOOTX64.EFI"
+	echo 32 > "$hp/EFI/BOOT/BOOTIA32.EFI"
+	printf 'default marder.conf\ntimeout 3\n' > "$hp/loader/loader.conf"
+	echo "$1" > "$hp/vendor"
+	[ -z "$2" ] || echo "$2" > "$hp/size"
+	bash -euc '. "$1/installer/setup.sh"; hp_loader "$2" "$2/vendor" "$2/size"' sh "$top" "$hp" > "$dir/out" 2>&1
+}
+windows=$hp/EFI/Microsoft/Boot/bootmgfw.efi
+ok "HP with 32-bit firmware" hp_boot Hewlett-Packard 32
+ok "gets the loader with 32 bits" cmp -s "$windows" "$hp/EFI/BOOT/BOOTIA32.EFI"
+ok "the copy is not in the menu" grep -q '^auto-entries no$' "$hp/loader/loader.conf"
+ok "HP with 64-bit firmware" hp_boot HP 64
+ok "gets the loader with 64 bits" cmp -s "$windows" "$hp/EFI/BOOT/BOOTX64.EFI"
+ok "HP that started with the BIOS" hp_boot HP ""
+no "needs no copy" [ -e "$hp/EFI/Microsoft" ]
+ok "computer from somebody else" hp_boot "HPE Example" 64
+no "gets no copy" [ -e "$hp/EFI/Microsoft" ]
+no "keeps its menu" grep -q auto-entries "$hp/loader/loader.conf"
 code=$dir/microcode
 microcode() { bash "$top/installer/marder-microcode" "$code/boot" "$code/root" > "$dir/out" 2>&1; }
 mkdir -p "$code/boot" "$code/root/usr/lib/firmware/intel-ucode" "$code/root/usr/lib/firmware/amd-ucode"
