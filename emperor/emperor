@@ -142,9 +142,21 @@ signed() {
 cmd_update() {
 	lock
 	[ -n "$server" ] || die "no server is set in $conf"
-	fetch "$server/index" "$tmp/new" || die "cannot fetch the package index"
-	fetch "$server/index.sig" "$tmp/new.sig" || die "cannot fetch the signature of the index"
-	signed "$tmp/new" "$tmp/new.sig" || die "the signature of the package index is not valid"
+	tries=1
+	# A server in the network can have two versions for a moment while it gets new packages
+	case $server in http*) tries=4 ;; esac
+	while true; do
+		fetch "$server/index" "$tmp/new" || die "cannot fetch the package index"
+		problem="cannot fetch the signature of the index"
+		if fetch "$server/index.sig" "$tmp/new.sig"; then
+			! signed "$tmp/new" "$tmp/new.sig" || break
+			problem="the signature of the package index is not valid"
+		fi
+		tries=$((tries - 1))
+		[ "$tries" -gt 0 ] || die "$problem"
+		say "The index and its signature do not belong together, maybe the server is being updated. Trying again in 30 seconds."
+		sleep "${EMPEROR_WAIT:-30}"
+	done
 	read -r magic format for_channel for_arch time < "$tmp/new"
 	[ "$magic $format" = "emperor-index 1" ] || die "unknown index format"
 	[ "$for_channel $for_arch" = "$channel $arch" ] ||

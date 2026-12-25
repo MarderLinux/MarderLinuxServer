@@ -165,6 +165,34 @@ sed 's/Test package app/Test package App/' "$repo/index" > "$dir/index.changed"
 cp "$dir/index.changed" "$repo/index"
 no "a well-formed index with the signature of another one is refused" e update
 ok "because of the signature" says "signature of the package index is not valid"
+# A server that still has the signature of the index before for COUNT requests
+mkdir "$dir/mixed"
+cat > "$dir/mixed/curl" <<'EOF'
+#!/bin/sh
+for last; do :; done
+while [ "$1" != -o ]; do shift; done
+file=${last#http://mixed.example/}
+if [ "$file" = index.sig ] && [ "$(cat "$MIXED/count")" -gt 0 ]; then
+	echo $(($(cat "$MIXED/count") - 1)) > "$MIXED/count"
+	file=index.old.sig
+	[ -z "${GONE:-}" ] || exit 22
+fi
+cp "$MIXED/$file" "$2"
+EOF
+chmod 755 "$dir/mixed/curl"
+sleep 1; index
+cp "$repo/index" "$repo/index.sig" "$dir/index.old.sig" "$dir/mixed/"
+cp "$root/etc/emperor/emperor.conf" "$dir/emperor.conf"
+printf 'channel=rolling\nserver=http://mixed.example\n' > "$root/etc/emperor/emperor.conf"
+mixed() { echo "$1" > "$dir/mixed/count"; PATH=$dir/mixed:$PATH MIXED=$dir/mixed EMPEROR_WAIT=0 e update; }
+ok "a server that is being updated gets another try" mixed 2
+ok "and says why" says "do not belong together"
+export GONE=yes
+ok "also when the signature is missing for a moment" mixed 2
+unset GONE
+no "a signature that stays wrong is refused" mixed 9
+ok "with the reason" says "signature of the package index is not valid"
+mv "$dir/emperor.conf" "$root/etc/emperor/emperor.conf"
 recipe whole 2.0 half <<'EOF'
 mkdir -p "$1/usr/bin" "$1/usr/lib"
 echo whole > "$1/usr/bin/whole"
