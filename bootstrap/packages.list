@@ -116,6 +116,7 @@ oniguruma
 jq
 parted
 wget
+aria2
 dnsmasq
 bash-completion
 attr

@@ -1,0 +1,5 @@
+./configure $options --disable-nls --with-openssl --without-gnutls --without-libgcrypt \
+	--without-libnettle --without-libgmp --without-libssh2 --without-sqlite3 --without-libxml2 \
+	--without-libcares --with-ca-bundle=/etc/ssl/cert.pem
+make
+make DESTDIR="$1" install
