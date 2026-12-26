@@ -1,0 +1,4 @@
+status: ok
+version: 0.52.25-1
+package: newt-0.52.25-1-x86_64.emperor.tar.zst, 107119 bytes, 81 files
+program: /usr/bin/whiptail --version gives 0: whiptail (newt): 0.52.25

@@ -1,0 +1,4 @@
+status: ok
+version: 2.3.3-1
+package: slang-2.3.3-1-x86_64.emperor.tar.zst, 983277 bytes, 155 files
+program: /usr/bin/slsh --version gives 0: slsh version 0.9.4-0; S-Lang version: 2.3.3

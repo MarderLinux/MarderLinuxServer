@@ -1,5 +1,5 @@
-commit ace71633f8eff41c256cc7d3e6e9741be4f1d145
-ok 82, failed 0
+commit 66353563ed091b3ebc9dfe1e4766f6c83d3aa14a
+ok 87, failed 0
 
 ok abduco 0.6-1 
 ok acpi 1.8-1 
@@ -50,10 +50,14 @@ ok multitail 7.1.6-3
 ok ncdu 1.22-1 
 ok neovim 0.12.2-2 
 ok nethogs 0.8.8-1 
+ok newt 0.52.25-1 
 ok nload 0.7.4-1 
 ok nnn 5.2-1 
 ok parallel 20261022-4 
 ok pass 1.7.4-2 
+ok perl-io-tty 1.20-1 
+ok perl-ipc-run 20260402.0-1 
+ok perl-timedate 2.40-1 
 ok pigz 2.8-2 
 ok plocate 1.1.25-5 
 ok powertop 2.15-2 
@@ -69,6 +73,7 @@ ok rdfind 1.8.0-2
 ok rename 2.02-2 
 ok rlwrap 0.48-2 
 ok sl 5.02-1 
+ok slang 2.3.3-1 
 ok stow 2.4.1-1 
 ok stress-ng 0.22.03-5 
 ok sysbench 1.0.20-1 
