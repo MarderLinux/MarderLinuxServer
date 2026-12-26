@@ -1,5 +1,6 @@
 status: ok
-version: 3.3.11-2
-package: fftw-3.3.11-2-x86_64.emperor.tar.zst, 714786 bytes, 19 files
+version: 3.3.11-3
+package: fftw-3.3.11-3-x86_64.emperor.tar.zst, 4871356 bytes, 26 files
 program: /usr/bin/fftw-wisdom --version gives 0: fftw-wisdom tool for FFTW version 3.3.11.
 program: /usr/bin/fftw-wisdom-to-conf --version gives 0: /usr/bin/fftw-wisdom-to-conf: line 16: cat: command not found
+program: /usr/bin/fftwf-wisdom --version gives 0: fftw-wisdom tool for FFTW version 3.3.11.
