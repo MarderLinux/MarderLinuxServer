@@ -1,124 +1,15 @@
-status: failed
-version: 3.5.30-1
-failed at: test in a clean system
-
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvmcvt /build/work/djvulibre/stage/usr/bin/djvmcvt
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvudump /build/work/djvulibre/stage/usr/bin/djvudump
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvups /build/work/djvulibre/stage/usr/bin/djvups
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvuextract /build/work/djvulibre/stage/usr/bin/djvuextract
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvumake /build/work/djvulibre/stage/usr/bin/djvumake
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvused /build/work/djvulibre/stage/usr/bin/djvused
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvutxt /build/work/djvulibre/stage/usr/bin/djvutxt
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvuserve /build/work/djvulibre/stage/usr/bin/djvuserve
-make[2]: Leaving directory '/build/work/djvulibre/build/tools'
-make[1]: Leaving directory '/build/work/djvulibre/build/tools'
-Making install in share
-make[1]: Entering directory '/build/work/djvulibre/build/share'
-make[2]: Entering directory '/build/work/djvulibre/build/share'
-make[2]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/djvu/pubtext'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/djvu/osi/cs'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/djvu/osi/de'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/djvu/osi/en'
- /usr/bin/install -c -m 644 djvu/pubtext/DjVuMessages.dtd djvu/pubtext/DjVuOCR.dtd djvu/pubtext/DjVuXML-s.dtd '/build/work/djvulibre/stage/usr/share/djvu/pubtext'
- /usr/bin/install -c -m 644 djvu/osi/de/libdjvu++.xml djvu/osi/de/messages.xml '/build/work/djvulibre/stage/usr/share/djvu/osi/de'
- /usr/bin/install -c -m 644 djvu/osi/cs/messages.xml '/build/work/djvulibre/stage/usr/share/djvu/osi/cs'
- /usr/bin/install -c -m 644 djvu/osi/en/djvutools-reference.xml djvu/osi/en/libdjvu++.xml djvu/osi/en/messages.xml '/build/work/djvulibre/stage/usr/share/djvu/osi/en'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/djvu/osi/fr'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/djvu/osi/ja'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/djvu/osi'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/djvu/osi/zh'
- /usr/bin/install -c -m 644 djvu/osi/languages.xml '/build/work/djvulibre/stage/usr/share/djvu/osi'
- /usr/bin/install -c -m 644 djvu/osi/ja/libdjvu++.xml djvu/osi/ja/messages.xml '/build/work/djvulibre/stage/usr/share/djvu/osi/ja'
- /usr/bin/install -c -m 644 djvu/osi/fr/libdjvu++.xml djvu/osi/fr/messages.xml '/build/work/djvulibre/stage/usr/share/djvu/osi/fr'
- /usr/bin/install -c -m 644 djvu/osi/zh/libdjvu++.xml djvu/osi/zh/messages.xml '/build/work/djvulibre/stage/usr/share/djvu/osi/zh'
-make[2]: Leaving directory '/build/work/djvulibre/build/share'
-make[1]: Leaving directory '/build/work/djvulibre/build/share'
-Making install in xmltools
-make[1]: Entering directory '/build/work/djvulibre/build/xmltools'
-make[2]: Entering directory '/build/work/djvulibre/build/xmltools'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/man/man1'
-  /bin/sh ../libtool   --mode=install /usr/bin/install -c djvutoxml djvuxmlparser '/build/work/djvulibre/stage/usr/bin'
- /usr/bin/install -c -m 644 djvutoxml.1 djvuxmlparser.1 djvuxml.1 '/build/work/djvulibre/stage/usr/share/man/man1'
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvutoxml /build/work/djvulibre/stage/usr/bin/djvutoxml
-libtool: warning: '../libdjvu/libdjvulibre.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/djvuxmlparser /build/work/djvulibre/stage/usr/bin/djvuxmlparser
-make[2]: Leaving directory '/build/work/djvulibre/build/xmltools'
-make[1]: Leaving directory '/build/work/djvulibre/build/xmltools'
-Making install in desktopfiles
-make[1]: Entering directory '/build/work/djvulibre/build/desktopfiles'
-make[2]: Entering directory '/build/work/djvulibre/build/desktopfiles'
-make[2]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/128x128/mimetypes'
- /usr/bin/install -c -m 644  128x128/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/128x128/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/32x32/mimetypes'
- /usr/bin/install -c -m 644  32x32/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/32x32/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/20x20/mimetypes'
- /usr/bin/install -c -m 644  20x20/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/20x20/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/16x16/mimetypes'
- /usr/bin/install -c -m 644  16x16/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/16x16/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/64x64/mimetypes'
- /usr/bin/install -c -m 644  64x64/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/64x64/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/48x48/mimetypes'
- /usr/bin/install -c -m 644  48x48/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/48x48/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/24x24/mimetypes'
- /usr/bin/install -c -m 644  24x24/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/24x24/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/96x96/mimetypes'
- /usr/bin/install -c -m 644  96x96/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/96x96/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/72x72/mimetypes'
- /usr/bin/install -c -m 644  72x72/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/72x72/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/22x22/mimetypes'
- /usr/bin/install -c -m 644  22x22/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/22x22/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/256x256/mimetypes'
- /usr/bin/install -c -m 644  256x256/mimetypes/image-vnd.djvu.png '/build/work/djvulibre/stage/usr/share/icons/hicolor/256x256/mimetypes'
- /usr/bin/mkdir -p '/build/work/djvulibre/stage/usr/share/icons/hicolor/scalable/mimetypes'
- /usr/bin/install -c -m 644  scalable/mimetypes/image-vnd.djvu.svgz '/build/work/djvulibre/stage/usr/share/icons/hicolor/scalable/mimetypes'
-make  install-data-hook
-make[3]: Entering directory '/build/work/djvulibre/build/desktopfiles'
-echo "*** You must still update various caches with:" ; \
-echo "*** # update-mime-database /usr/share/mime" ; \
-echo "*** # update-icon-caches /usr/share/icons/hicolor" 
-*** You must still update various caches with:
-*** # update-mime-database /usr/share/mime
-*** # update-icon-caches /usr/share/icons/hicolor
-make[3]: Leaving directory '/build/work/djvulibre/build/desktopfiles'
-make[2]: Leaving directory '/build/work/djvulibre/build/desktopfiles'
-make[1]: Leaving directory '/build/work/djvulibre/build/desktopfiles'
-make[1]: Entering directory '/build/work/djvulibre/build'
-make[2]: Entering directory '/build/work/djvulibre/build'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/djvulibre/build'
-make[1]: Leaving directory '/build/work/djvulibre/build'
-/build/output/djvulibre-3.5.30-1-x86_64.emperor.tar.zst
-== test in a clean system
-  gcc-libs 16.2.0-1
-  libjpeg-turbo 3.2.2-1
-  xz 5.8.5-1
-  zlib 1.4-1
-  zstd 1.6.0-1
-  libtiff 4.7.2-1
-  djvulibre 3.5.30-1
-7 packages, 3.5 MB to fetch at most
-Installing gcc-libs 16.2.0-1
-Installing libjpeg-turbo 3.2.2-1
-Installing xz 5.8.5-1
-Installing zlib 1.4-1
-Installing zstd 1.6.0-1
-Installing libtiff 4.7.2-1
-Installing djvulibre 3.5.30-1
-Installed without conflicts.
-missing program: /usr/bin/any2djvu needs /bin/bash
-missing program: /usr/bin/djvudigital needs /bin/sh
-Add the packages with these files to depends.
+status: ok
+version: 3.5.30-2
+package: djvulibre-3.5.30-2-x86_64.emperor.tar.zst, 1260517 bytes, 74 files
+program: /usr/bin/any2djvu --version gives 2: /usr/bin/any2djvu: illegal option -- -
+program: /usr/bin/bzz --version gives 1: BZZ --- DjVuLibre-3.5.29
+program: /usr/bin/c44 --version gives 1: C44 --- DjVuLibre-3.5.29
+program: /usr/bin/cjb2 --version gives 10: CJB2 --- DjVuLibre-3.5.29
+program: /usr/bin/cpaldjvu --version gives 10: CPALDJVU --- DjVuLibre-3.5.29
+program: /usr/bin/csepdjvu --version gives 10: CSEPDJVU --- DjVuLibre-3.5.29
+program: /usr/bin/ddjvu --version gives 10: ddjvu: Invalid option '--version'. Try 'ddjvu --help'.
+program: /usr/bin/djvm --version gives 1: DJVM --- DjVuLibre-3.5.29
+program: /usr/bin/djvmcvt --version gives 1: DJVMCVT --- DjVuLibre-3.5.29
+program: /usr/bin/djvudigital --version gives 124: /usr/bin/djvudigital: line 62: awk: command not found
+program: /usr/bin/djvudump --version gives 1: *** [1-11711] Failed to open '--version': No such file or directory.
+program: /usr/bin/djvuextract --version gives 1: DJVUEXTRACT --- DjVuLibre-3.5.29

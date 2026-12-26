@@ -1,124 +1,124 @@
 status: failed
-version: 5.9.5.2-1
-failed at: build
+version: 5.9.5.2-2
+failed at: test in a clean system
 
-rm -f /build/work/net-snmp/stage/usr/bin/snmptop
-ln -s snmpps /build/work/net-snmp/stage/usr/bin/snmptop
-libtool: install: /usr/bin/install -c -m 644 ./snmp_perl_trapd.pl /build/work/net-snmp/stage/usr/share/snmp/snmp_perl_trapd.pl
-install:  installed snmp_perl_trapd.pl in /build/work/net-snmp/stage/usr/share/snmp
-libtool: link: gcc -O2 -pipe -DNETSNMP_ENABLE_IPV6 -fno-strict-aliasing -DNETSNMP_REMOVE_U64 -Werror=declaration-after-statement -O2 -pipe -Ulinux -Dlinux=linux -o .libs/agentxtrap .libs/agentxtrap.o  ../agent/.libs/libnetsnmpmibs.so /build/work/net-snmp/build/agent/.libs/libnetsnmpagent.so ../agent/.libs/libnetsnmpagent.so /build/work/net-snmp/build/snmplib/.libs/libnetsnmp.so ../snmplib/.libs/li
-libtool: relink: gcc -shared  -fPIC -DPIC  .libs/snmptrapd_handlers.o .libs/snmptrapd_log.o .libs/snmptrapd_auth.o .libs/snmptrapd_sql.o   -L/build/work/net-snmp/build/agent/.libs -L/build/work/net-snmp/build/snmplib/.libs -L/build/work/net-snmp/stage/usr/lib -L/usr/lib -lnetsnmpmibs -lnetsnmpagent -lnetsnmp -lm -lssl -lcrypto  -O2 -O2 -Wl,-no-undefined   -Wl,-soname -Wl,libnetsnmptrapd.so.45 -o .
-libtool: link: gcc -O2 -pipe -DNETSNMP_ENABLE_IPV6 -fno-strict-aliasing -DNETSNMP_REMOVE_U64 -Werror=declaration-after-statement -O2 -pipe -Ulinux -Dlinux=linux -o .libs/snmptrapd .libs/snmptrapd.o  ./.libs/libnetsnmptrapd.so /build/work/net-snmp/build/agent/.libs/libnetsnmpmibs.so ../agent/.libs/libnetsnmpmibs.so /build/work/net-snmp/build/agent/.libs/libnetsnmpagent.so ../agent/.libs/libnetsnmpa
-libtool: install: /usr/bin/install -c .libs/libnetsnmptrapd.so.45.0.0T /build/work/net-snmp/stage/usr/lib/libnetsnmptrapd.so.45.0.0
-libtool: install: (cd /build/work/net-snmp/stage/usr/lib && { ln -s -f libnetsnmptrapd.so.45.0.0 libnetsnmptrapd.so.45 || { rm -f libnetsnmptrapd.so.45 && ln -s libnetsnmptrapd.so.45.0.0 libnetsnmptrapd.so.45; }; })
-libtool: install: (cd /build/work/net-snmp/stage/usr/lib && { ln -s -f libnetsnmptrapd.so.45.0.0 libnetsnmptrapd.so || { rm -f libnetsnmptrapd.so && ln -s libnetsnmptrapd.so.45.0.0 libnetsnmptrapd.so; }; })
-libtool: install: /usr/bin/install -c .libs/libnetsnmptrapd.lai /build/work/net-snmp/stage/usr/lib/libnetsnmptrapd.la
-libtool: warning: remember to run 'libtool --finish /usr/lib'
-installing libnetsnmptrapd.la in /build/work/net-snmp/stage/usr/lib
-/usr/bin/ld: .libs/snmptrapd.o: in function `parse_config_ignoreAuthFailure':
-snmptrapd.c:(.text+0x1d4): undefined reference to `dropauth'
-/usr/bin/ld: .libs/snmptrapd.o: in function `snmptrapd_add_session':
-snmptrapd.c:(.text+0x2bf): undefined reference to `snmp_input'
-/usr/bin/ld: .libs/snmptrapd.o: in function `parse_config_doNotLogTraps':
-snmptrapd.c:(.text+0x36a): undefined reference to `SyslogTrap'
-/usr/bin/ld: .libs/snmptrapd.o: in function `snmptrapd_main_loop':
-snmptrapd.c:(.text+0x92b): undefined reference to `parse_format'
-/usr/bin/ld: .libs/snmptrapd.o: in function `main':
-snmptrapd.c:(.text.startup+0x78): undefined reference to `snmptrapd_register_configs'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0x49e): undefined reference to `dropauth'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0x611): undefined reference to `SyslogTrap'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0x7af): undefined reference to `print_handler'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0x7b9): undefined reference to `netsnmp_add_global_traphandler'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0x7fa): undefined reference to `init_netsnmp_trapd_auth'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0x82d): undefined reference to `parse_format'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0x9db): undefined reference to `syslog_handler'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0x9e5): undefined reference to `netsnmp_add_global_traphandler'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0xab0): undefined reference to `init_netsnmp_trapd_auth'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0xcb1): undefined reference to `notification_handler'
-/usr/bin/ld: snmptrapd.c:(.text.startup+0xcbb): undefined reference to `netsnmp_add_global_traphandler'
-collect2: error: ld returned 1 exit status
-libtool: finish: PATH="/usr/bin:/sbin" ldconfig -n /build/work/net-snmp/stage/usr/lib
-make[1]: *** [Makefile:314: snmptrapd] Error 1
-make[1]: *** Waiting for unfinished jobs....
-----------------------------------------------------------------------
-Libraries have been installed in:
-   /build/work/net-snmp/stage/usr/lib
-
-If you ever happen to want to link against installed libraries
-in a given directory, LIBDIR, you must either use libtool, and
-specify the full pathname of the library, or use the '-LLIBDIR'
-flag during linking and do at least one of the following:
-   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
-     during execution
-   - add LIBDIR to the 'LD_RUN_PATH' environment variable
-     during linking
-   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
-   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
-
-See any operating system documentation about shared libraries for
-more information, such as the ld(1) and ld.so(8) manual pages.
-----------------------------------------------------------------------
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpget /build/work/net-snmp/stage/usr/bin/snmpget
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpgetnext /build/work/net-snmp/stage/usr/bin/snmpgetnext
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpset /build/work/net-snmp/stage/usr/bin/snmpset
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpwalk /build/work/net-snmp/stage/usr/bin/snmpwalk
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpbulkwalk /build/work/net-snmp/stage/usr/bin/snmpbulkwalk
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmptable /build/work/net-snmp/stage/usr/bin/snmptable
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmptrap /build/work/net-snmp/stage/usr/bin/snmptrap
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpbulkget /build/work/net-snmp/stage/usr/bin/snmpbulkget
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmptranslate /build/work/net-snmp/stage/usr/bin/snmptranslate
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpstatus /build/work/net-snmp/stage/usr/bin/snmpstatus
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpdelta /build/work/net-snmp/stage/usr/bin/snmpdelta
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmptest /build/work/net-snmp/stage/usr/bin/snmptest
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpdf /build/work/net-snmp/stage/usr/bin/snmpdf
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpps /build/work/net-snmp/stage/usr/bin/snmpps
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpping /build/work/net-snmp/stage/usr/bin/snmpping
-libtool: warning: '../agent/libnetsnmpmibs.la' has not been installed in '/usr/lib'
-libtool: warning: '/build/work/net-snmp/build/agent/libnetsnmpagent.la' has not been installed in '/usr/lib'
-libtool: warning: '../agent/libnetsnmpagent.la' has not been installed in '/usr/lib'
-libtool: warning: '/build/work/net-snmp/build/snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/agentxtrap /build/work/net-snmp/stage/usr/bin/agentxtrap
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpvacm /build/work/net-snmp/stage/usr/bin/snmpvacm
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/snmpusm /build/work/net-snmp/stage/usr/bin/snmpusm
-libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/encode_keychange /build/work/net-snmp/stage/usr/bin/encode_keychange
-installing snmpget in /build/work/net-snmp/stage/usr/bin
-installing snmpgetnext in /build/work/net-snmp/stage/usr/bin
-installing snmpset in /build/work/net-snmp/stage/usr/bin
-installing snmpwalk in /build/work/net-snmp/stage/usr/bin
-installing snmpbulkwalk in /build/work/net-snmp/stage/usr/bin
-installing snmptable in /build/work/net-snmp/stage/usr/bin
-installing snmptrap in /build/work/net-snmp/stage/usr/bin
-installing snmpbulkget in /build/work/net-snmp/stage/usr/bin
-installing snmptranslate in /build/work/net-snmp/stage/usr/bin
-installing snmpstatus in /build/work/net-snmp/stage/usr/bin
-installing snmpdelta in /build/work/net-snmp/stage/usr/bin
-installing snmptest in /build/work/net-snmp/stage/usr/bin
-installing snmpdf in /build/work/net-snmp/stage/usr/bin
-installing snmpps in /build/work/net-snmp/stage/usr/bin
-installing snmpping in /build/work/net-snmp/stage/usr/bin
-installing agentxtrap in /build/work/net-snmp/stage/usr/bin
-installing snmpvacm in /build/work/net-snmp/stage/usr/bin
-installing snmpusm in /build/work/net-snmp/stage/usr/bin
-installing encode_keychange in /build/work/net-snmp/stage/usr/bin
-make[1]: Leaving directory '/build/work/net-snmp/build/apps'
-make: *** [Makefile:990: installsubdirs] Error 1
-emperor-build: net-snmp: build failed
+install: installed IANA-LANGUAGE-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./IANA-ADDRESS-FAMILY-NUMBERS-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IANA-ADDRESS-FAMILY-NUMBERS-MIB.txt
+install: installed IANA-ADDRESS-FAMILY-NUMBERS-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-TC.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-TC.txt
+install: installed NET-SNMP-TC.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-MIB.txt
+install: installed NET-SNMP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-AGENT-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-AGENT-MIB.txt
+install: installed NET-SNMP-AGENT-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-EXAMPLES-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-EXAMPLES-MIB.txt
+install: installed NET-SNMP-EXAMPLES-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-EXTEND-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-EXTEND-MIB.txt
+install: installed NET-SNMP-EXTEND-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-PASS-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-PASS-MIB.txt
+install: installed NET-SNMP-PASS-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UCD-SNMP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-SNMP-MIB.txt
+install: installed UCD-SNMP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UCD-DEMO-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DEMO-MIB.txt
+install: installed UCD-DEMO-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UCD-IPFWACC-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-IPFWACC-MIB.txt
+install: installed UCD-IPFWACC-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UCD-DLMOD-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DLMOD-MIB.txt
+install: installed UCD-DLMOD-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UCD-DISKIO-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DISKIO-MIB.txt
+install: installed UCD-DISKIO-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMPv2-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMPv2-MIB.txt
+install: installed SNMPv2-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./IF-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IF-MIB.txt
+install: installed IF-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./IP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IP-MIB.txt
+install: installed IP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./TCP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/TCP-MIB.txt
+install: installed TCP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UDP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UDP-MIB.txt
+install: installed UDP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./HOST-RESOURCES-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/HOST-RESOURCES-MIB.txt
+install: installed HOST-RESOURCES-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NOTIFICATION-LOG-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NOTIFICATION-LOG-MIB.txt
+install: installed NOTIFICATION-LOG-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./DISMAN-EVENT-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/DISMAN-EVENT-MIB.txt
+install: installed DISMAN-EVENT-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./DISMAN-SCHEDULE-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/DISMAN-SCHEDULE-MIB.txt
+install: installed DISMAN-SCHEDULE-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UCD-SNMP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-SNMP-MIB.txt
+install: installed UCD-SNMP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UCD-DEMO-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DEMO-MIB.txt
+install: installed UCD-DEMO-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMP-TARGET-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-TARGET-MIB.txt
+install: installed SNMP-TARGET-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-AGENT-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-AGENT-MIB.txt
+install: installed NET-SNMP-AGENT-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./DISMAN-EVENT-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/DISMAN-EVENT-MIB.txt
+install: installed DISMAN-EVENT-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./HOST-RESOURCES-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/HOST-RESOURCES-MIB.txt
+install: installed HOST-RESOURCES-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./HOST-RESOURCES-TYPES.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/HOST-RESOURCES-TYPES.txt
+install: installed HOST-RESOURCES-TYPES.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMP-FRAMEWORK-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-FRAMEWORK-MIB.txt
+install: installed SNMP-FRAMEWORK-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMP-MPD-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-MPD-MIB.txt
+install: installed SNMP-MPD-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMP-USER-BASED-SM-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-USER-BASED-SM-MIB.txt
+install: installed SNMP-USER-BASED-SM-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMP-USER-BASED-SM-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-USER-BASED-SM-MIB.txt
+install: installed SNMP-USER-BASED-SM-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMP-VIEW-BASED-ACM-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-VIEW-BASED-ACM-MIB.txt
+install: installed SNMP-VIEW-BASED-ACM-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMP-COMMUNITY-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-COMMUNITY-MIB.txt
+install: installed SNMP-COMMUNITY-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./IF-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IF-MIB.txt
+install: installed IF-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./IP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IP-MIB.txt
+install: installed IP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./IP-FORWARD-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IP-FORWARD-MIB.txt
+install: installed IP-FORWARD-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./TCP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/TCP-MIB.txt
+install: installed TCP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UDP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UDP-MIB.txt
+install: installed UDP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-PASS-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-PASS-MIB.txt
+install: installed NET-SNMP-PASS-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-EXTEND-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-EXTEND-MIB.txt
+install: installed NET-SNMP-EXTEND-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./UCD-DLMOD-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DLMOD-MIB.txt
+install: installed UCD-DLMOD-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMP-NOTIFICATION-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-NOTIFICATION-MIB.txt
+install: installed SNMP-NOTIFICATION-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./SNMPv2-TM.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMPv2-TM.txt
+install: installed SNMPv2-TM.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-VACM-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-VACM-MIB.txt
+install: installed NET-SNMP-VACM-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+libtool: install: /usr/bin/install -c -m 644 ./DISMAN-SCHEDULE-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/DISMAN-SCHEDULE-MIB.txt
+install: installed DISMAN-SCHEDULE-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
+make[1]: Leaving directory '/build/work/net-snmp/build/mibs'
+/build/output/net-snmp-5.9.5.2-2-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  openssl 3.5.10-1
+  net-snmp 5.9.5.2-2
+3 packages, 4.8 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing openssl 3.5.10-1
+Installing net-snmp 5.9.5.2-2
+Installed without conflicts.
+missing program: /usr/bin/checkbandwidth needs /usr/bin/perl
+missing program: /usr/bin/fixproc needs /usr/bin/perl
+missing program: /usr/bin/ipf-mod.pl needs /usr/bin/perl
+missing program: /usr/bin/mib2c needs /usr/bin/perl
+missing program: /usr/bin/mib2c-update needs /bin/sh
+missing program: /usr/bin/net-snmp-cert needs /usr/bin/perl
+missing program: /usr/bin/net-snmp-config needs /bin/sh
+missing program: /usr/bin/net-snmp-create-v3-user needs /bin/sh
+missing program: /usr/bin/snmp-bridge-mib needs /usr/bin/perl
+missing program: /usr/bin/snmpcheck needs /usr/bin/perl
+missing program: /usr/bin/snmpconf needs /usr/bin/perl
+missing library: /usr/bin/snmpps
+/usr/bin/snmpps: error while loading shared libraries: libncursesw.so.6: cannot open shared object file: No such file or directory
+missing program: /usr/bin/tkmib needs /usr/bin/perl
+missing program: /usr/bin/traptoemail needs /usr/bin/perl
+Add the packages with these files to depends.
