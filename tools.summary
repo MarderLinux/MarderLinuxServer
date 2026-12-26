@@ -1,7 +1,6 @@
-commit 980387ba63cabc601aa7b868da726c0f6c9eacb8
-ok 81, failed 1
+commit 5f02b6c192228a811633ad6bc61a397091aac02b
+ok 82, failed 0
 
-failed neovim 0.12.2-1 failed at: test in a clean system
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
@@ -49,6 +48,7 @@ ok mc 4.8.33-2
 ok msgpack-c 7.0.2-1 
 ok multitail 7.1.6-3 
 ok ncdu 1.22-1 
+ok neovim 0.12.2-2 
 ok nethogs 0.8.8-1 
 ok nload 0.7.4-1 
 ok nnn 5.2-1 
