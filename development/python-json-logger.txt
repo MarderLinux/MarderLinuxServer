@@ -1,0 +1,3 @@
+status: ok
+version: 4.2.0-1
+package: python-json-logger-4.2.0-1-any.emperor.tar.zst, 12479 bytes, 19 files

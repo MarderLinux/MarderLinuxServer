@@ -1,0 +1,3 @@
+status: ok
+version: 2026.12.2-1
+package: python-rpds-py-2026.12.2-1-x86_64.emperor.tar.zst, 292995 bytes, 9 files
