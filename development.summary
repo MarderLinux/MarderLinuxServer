@@ -1,8 +1,7 @@
-commit af70d167276459231fbb061c5f9b4d11174c2b73
-ok 139, failed 2
+commit dbf2474dc23b6d24129bd9b8695d0232199189a4
+ok 146, failed 1
 
-failed python-pandas 3.1.2-2 failed at: build
-failed python-pygame 2.6.1-1 failed at: build
+failed python-pygame 2.6.1-2 failed at: build
 ok ccache 4.13.6-2 
 ok chrpath 0.18-1 
 ok doxygen 1.18.0-1 
@@ -37,6 +36,7 @@ ok python-click 8.4.2-1
 ok python-click-didyoumean 0.3.1-1 
 ok python-click-plugins 1.1.1.2-1 
 ok python-click-repl 0.4.1-1 
+ok python-comm 0.2.3-1 
 ok python-contourpy 1.4.0-2 
 ok python-cppy 1.3.1-2 
 ok python-cryptography 50.0.0-2 
@@ -65,6 +65,8 @@ ok python-ipython-pygments-lexers 1.1.1-1
 ok python-itsdangerous 2.2.0-1 
 ok python-jedi 0.20.2-1 
 ok python-jmespath 1.1.0-1 
+ok python-jupyter-core 5.9.1-1 
+ok python-jupyterlab-pygments 0.3.0-1 
 ok python-kiwisolver 1.5.1-1 
 ok python-kombu 5.7.0-1 
 ok python-lxml 6.2.1-2 
@@ -74,12 +76,15 @@ ok python-matplotlib-inline 0.2.2-1
 ok python-mdurl 0.1.2-1 
 ok python-mpmath 1.4.1-1 
 ok python-multidict 7.3.0-2 
+ok python-nest-asyncio 1.6.0-1 
 ok python-numpy 2.5.5-2 
 ok python-opentelemetry-api 1.46.2-2 
+ok python-pandas 3.1.2-3 
 ok python-parso 0.8.7-1 
 ok python-pexpect 4.9.0-1 
 ok python-pillow 13.0.0-3 
 ok python-pip 26.2.1-1 
+ok python-platformdirs 4.12.0-1 
 ok python-pluggy 1.6.0-1 
 ok python-prompt-toolkit 3.0.52-1 
 ok python-propcache 0.5.4-1 
@@ -121,6 +126,7 @@ ok python-sqlparse 0.5.3-1
 ok python-stack-data 0.6.3-1 
 ok python-starlette 1.10.0-1 
 ok python-sympy 1.14.0-1 
+ok python-tornado 6.6-1 
 ok python-tqdm 4.70.2-2 
 ok python-traitlets 5.16.1-1 
 ok python-typing-extensions 4.16.0-1 

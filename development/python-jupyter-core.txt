@@ -1,0 +1,4 @@
+status: ok
+version: 5.9.1-1
+package: python-jupyter-core-5.9.1-1-any.emperor.tar.zst, 24060 bytes, 13 files
+program: /usr/bin/jupyter --version gives 0: Selected Jupyter core packages...

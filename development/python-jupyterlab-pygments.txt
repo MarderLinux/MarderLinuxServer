@@ -1,0 +1,3 @@
+status: ok
+version: 0.3.0-1
+package: python-jupyterlab-pygments-0.3.0-1-any.emperor.tar.zst, 3252 bytes, 4 files

@@ -1,5 +1,5 @@
 status: failed
-version: 2.6.1-1
+version: 2.6.1-2
 failed at: build
 
 == check of the recipe
@@ -7,19 +7,6 @@ failed at: build
 Already installed.
 == sources
 == build
-
-Error compiling Cython file:
-------------------------------------------------------------
-...
-    cdef public object image
-    cdef public Rect rect
-    cdef dict __dict__
-
-    def __cinit__(self):
-        self.__dict__ = {}
-            ^
-------------------------------------------------------------
-src_c/cython/pygame/_sprite.pyx:148:12: Illegal use of special attribute __dict__
 Compiling Cython files
 Compiling src_c/cython/pygame/_sprite.pyx because it changed.
 Compiling src_c/cython/pygame/pypm.pyx because it changed.
@@ -29,11 +16,77 @@ Compiling src_c/cython/pygame/_sdl2/audio.pyx because it changed.
 Compiling src_c/cython/pygame/_sdl2/controller.pyx because it changed.
 Compiling src_c/cython/pygame/_sdl2/sdl2.pyx because it changed.
 [1/7] Cythonizing src_c/cython/pygame/_sprite.pyx
+[2/7] Cythonizing src_c/cython/pygame/pypm.pyx
+[3/7] Cythonizing src_c/cython/pygame/_sdl2/video.pyx
+[4/7] Cythonizing src_c/cython/pygame/_sdl2/mixer.pyx
+[5/7] Cythonizing src_c/cython/pygame/_sdl2/audio.pyx
+[6/7] Cythonizing src_c/cython/pygame/_sdl2/controller.pyx
+[7/7] Cythonizing src_c/cython/pygame/_sdl2/sdl2.pyx
+
+
+WARNING, No "Setup" File Exists, Running "buildconfig/config.py"
+Using UNIX configuration...
+
+/bin/sh: line 1: dpkg-architecture: command not found
+
+Hunting dependencies...
+SDL     : found 2.32.76
+FONT    : found
+IMAGE   : found
+MIXER   : found
+PNG     : found
+JPEG    : found
+SCRAP   : found
+PORTMIDI: not found
+PORTMIDI portmidi.h libportmidi.so ['/usr/include', '/usr/include/SDL2', '/usr/local/include', '/usr/local/include/SDL2', '/usr/X11R6/include', '/usr/include/SDL2'] ['/usr/lib', '/usr/lib64', '/usr/X11R6/lib', '/usr/lib/x86_64-moth-linux-gnu', '/usr/local/lib', '/usr/local/lib64', '/usr/local/X11R6/lib', '/usr/local/lib/x86_64-moth-linux-gnu', '/usr/lib']
+PORTTIME: not found
+PORTTIME porttime.h libportmidi.so ['/usr/include', '/usr/include/SDL2', '/usr/local/include', '/usr/local/include/SDL2', '/usr/X11R6/include', '/usr/include/SDL2'] ['/usr/lib', '/usr/lib64', '/usr/X11R6/lib', '/usr/lib/x86_64-moth-linux-gnu', '/usr/local/lib', '/usr/local/lib64', '/usr/local/X11R6/lib', '/usr/local/lib/x86_64-moth-linux-gnu', '/usr/lib']
+FREETYPE: found 26.7.20
+
+If you get compiler errors during install, double-check
+the compiler flags in the "Setup" file.
+
+
+Continuing With "setup.py"
+
+---
+For help with compilation see:
+    https://www.pygame.org/wiki/Compilation
+To contribute to pygame development see:
+    https://www.pygame.org/contribute.html
+---
+
 Traceback (most recent call last):
-  File "/build/work/python-pygame/build/setup.py", line 324, in <module>
-    cythonize_one(**kwargs)
-    ~~~~~~~~~~~~~^^^^^^^^^^
-  File "/usr/lib/python3.14/site-packages/Cython/Build/Dependencies.py", line 1265, in cythonize_one
-    raise CompileError(None, pyx_file)
-Cython.Compiler.Errors.CompileError: src_c/cython/pygame/_sprite.pyx
+  File "/usr/lib/python3.14/site-packages/setuptools/config/setupcfg.py", line 287, in __setitem__
+    current_value = getattr(target_obj, option_name)
+AttributeError: 'Distribution' object has no attribute 'entry_points'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/build/work/python-pygame/build/setup.py", line 991, in <module>
+    setup(**PACKAGEDATA)
+    ~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/setuptools/_distutils/core.py", line 142, in setup
+    dist.parse_config_files()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/setuptools/dist.py", line 758, in parse_config_files
+    setupcfg.parse_configuration(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, self.command_options, ignore_option_errors=ignore_option_errors
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/setuptools/config/setupcfg.py", line 177, in parse_configuration
+    options.parse()
+    ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/setuptools/config/setupcfg.py", line 504, in parse
+    section_parser_method(section_options)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/setuptools/config/setupcfg.py", line 719, in parse_section_entry_points
+    self['entry_points'] = parsed
+    ~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/setuptools/config/setupcfg.py", line 289, in __setitem__
+    raise KeyError(option_name) from e
+KeyError: 'entry_points'
 emperor-build: python-pygame: build failed
