@@ -1,0 +1,4 @@
+patch -p1 < "$SOURCES/be.patch"
+cmake -S . -B build-cmake -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_PREFIX_PATH=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF -DUNSAFE_TREAT_WARNINGS_AS_ERRORS=OFF -DFETCHCONTENT_FULLY_DISCONNECTED=ON
+cmake --build build-cmake -j "$JOBS"
+DESTDIR="$1" cmake --install build-cmake
