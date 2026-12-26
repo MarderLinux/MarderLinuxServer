@@ -9,3 +9,4 @@ systemd-libs
 libyaml
 gnutls
 libevent
+python-ply

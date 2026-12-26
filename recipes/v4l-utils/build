@@ -1,3 +1,8 @@
 meson setup build --prefix=/usr --libdir=lib --sbindir=bin --buildtype=release --wrap-mode=nodownload -Dqv4l2=disabled -Dqvidcap=disabled -Dbpf=disabled -Dgconv=disabled -Dv4l2-tracer=disabled -Ddoxygen-doc=disabled -Djpeg=enabled -Dlibdvbv5=enabled -Dudevdir=/usr/lib/udev -Dsystemdsystemunitdir=/usr/lib/systemd/system
 meson compile -C build -j "$JOBS"
 DESTDIR="$1" meson install -C build --no-rebuild
+if [ -d "$1/usr/sbin" ]; then
+    mkdir -p "$1/usr/bin"
+    mv "$1/usr/sbin/"* "$1/usr/bin/"
+    rmdir "$1/usr/sbin"
+fi
