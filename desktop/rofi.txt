@@ -1,0 +1,124 @@
+status: failed
+version: 2.0.0-1
+failed at: test in a clean system
+
+Installing /build/work/rofi/build/themes/Monokai.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/Paper.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/android_notification.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/arthur.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/blue.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/c64.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/dmenu.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/docu.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/glue_pro_blue.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/gruvbox-common.rasinc to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/gruvbox-dark-hard.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/gruvbox-dark-soft.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/gruvbox-dark.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/gruvbox-light-hard.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/gruvbox-light-soft.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/gruvbox-light.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/lb.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/paper-float.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/purple.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/sidebar.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/sidebar-v2.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/solarized.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/solarized_alternate.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/fancy.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/fancy2.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/iggy.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/material.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/iggy.jpg to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/themes/fullscreen-preview.rasi to /build/work/rofi/stage/usr/share/rofi/themes
+Installing /build/work/rofi/build/build/meson-private/rofi.pc to /build/work/rofi/stage/usr/lib/pkgconfig
+/build/output/rofi-2.0.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  expat 2.11.0-1
+  libpng 1.6.59-2
+  freetype 2.15.0-1
+  fontconfig 2.18.4-1
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libxrender 0.9.13-1
+  lzo 2.10-1
+  pixman 0.46.4-1
+  cairo 1.18.6-3
+  fribidi 1.0.18-1
+  harfbuzz 15.2.0-1
+  pango 1.59.0-1
+  libjpeg-turbo 3.2.2-1
+  libtiff 4.7.2-1
+  libxml2 2.15.4-1
+  shared-mime-info 2.5.1-1
+  gdk-pixbuf 2.44.8-1
+  xkeyboard-config 2.49-1
+  libxkbcommon 1.13.3-2
+  wayland 1.26.0-1
+  rofi 2.0.0-1
+41 packages, 28.3 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing expat 2.11.0-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing fontconfig 2.18.4-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxrender 0.9.13-1
+Installing lzo 2.10-1
+Installing pixman 0.46.4-1
+Installing cairo 1.18.6-3
+Installing fribidi 1.0.18-1
+Installing harfbuzz 15.2.0-1
+Installing pango 1.59.0-1
+Installing libjpeg-turbo 3.2.2-1
+Installing libtiff 4.7.2-1
+Installing libxml2 2.15.4-1
+Installing shared-mime-info 2.5.1-1
+Installing gdk-pixbuf 2.44.8-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing wayland 1.26.0-1
+Installing rofi 2.0.0-1
+No schema files found: doing nothing.
+Installed without conflicts.
+missing program: /usr/bin/rofi-sensible-terminal needs /usr/bin/bash
+missing program: /usr/bin/rofi-theme-selector needs /usr/bin/bash
+Add the packages with these files to depends.

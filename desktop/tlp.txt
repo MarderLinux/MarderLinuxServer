@@ -1,0 +1,7 @@
+status: ok
+version: 1.11.0-1
+package: tlp-1.11.0-1-any.emperor.tar.zst, 108586 bytes, 57 files
+program: /usr/bin/bluetooth --version gives 0: TLP version 1.11.0
+program: /usr/bin/run-on-ac --version gives 2: Error: "--version" not found.
+program: /usr/bin/tlp --version gives 0: TLP version 1.11.0
+program: /usr/bin/tlp-stat --version gives 0: TLP version 1.11.0

@@ -1,0 +1,124 @@
+status: failed
+version: 7.1.2.38-1
+failed at: test in a clean system
+
+/usr/bin/install -c -m 644 ./www/image/patterns/verticalsaw.png /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/image/patterns
+/usr/bin/install -c -m 644 ./www/command-line-options/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/command-line-options
+/usr/bin/install -c -m 644 ./www/composite/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/composite
+/usr/bin/install -c -m 644 ./www/convex-hull/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/convex-hull
+/usr/bin/install -c -m 644 ./www/opencl/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/opencl
+/usr/bin/install -c -m 644 ./www/license/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/license
+/usr/bin/install -c -m 644 ./www/support/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/support
+/usr/bin/install -c -m 644 ./www/cipher/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/cipher
+/usr/bin/install -c -m 644 ./www/high-dynamic-range/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/high-dynamic-range
+libtool: install: /usr/bin/install -c MagickWand/.libs/libMagickWand-7.Q16HDRI.so.10.0.3T /build/work/imagemagick/stage/usr/lib/libMagickWand-7.Q16HDRI.so.10.0.3
+/usr/bin/install -c -m 644 ./www/develop/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/develop
+/usr/bin/install -c -m 644 ./www/download/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/download
+libtool: install: (cd /build/work/imagemagick/stage/usr/lib && { ln -s -f libMagickWand-7.Q16HDRI.so.10.0.3 libMagickWand-7.Q16HDRI.so.10 || { rm -f libMagickWand-7.Q16HDRI.so.10 && ln -s libMagickWand-7.Q16HDRI.so.10.0.3 libMagickWand-7.Q16HDRI.so.10; }; })
+/usr/bin/install -c -m 644 ./www/jp2/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/jp2
+/usr/bin/install -c -m 644 ./www/magick/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/magick
+libtool: install: (cd /build/work/imagemagick/stage/usr/lib && { ln -s -f libMagickWand-7.Q16HDRI.so.10.0.3 libMagickWand-7.Q16HDRI.so || { rm -f libMagickWand-7.Q16HDRI.so && ln -s libMagickWand-7.Q16HDRI.so.10.0.3 libMagickWand-7.Q16HDRI.so; }; })
+/usr/bin/install -c -m 644 ./www/fx/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/fx
+/usr/bin/install -c -m 644 ./www/color-management/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/color-management
+libtool: install: /usr/bin/install -c MagickWand/.libs/libMagickWand-7.Q16HDRI.lai /build/work/imagemagick/stage/usr/lib/libMagickWand-7.Q16HDRI.la
+/usr/bin/install -c -m 644 ./www/magick-wand/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/magick-wand
+/usr/bin/install -c -m 644 ./www/montage/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/montage
+/usr/bin/install -c -m 644 ./www/porting/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/porting
+/usr/bin/install -c -m 644 ./www/miff/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/miff
+libtool: warning: relinking 'Magick++/lib/libMagick++-7.Q16HDRI.la'
+/usr/bin/install -c -m 644 ./www/news/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/news
+libtool: install: (cd /build/work/imagemagick/build; /bin/sh "/build/work/imagemagick/build/libtool"  --silent --tag CXX --mode=relink g++ -O2 -pipe -pthread -no-undefined -version-info 5:0:0 -o Magick++/lib/libMagick++-7.Q16HDRI.la -rpath /usr/lib Magick++/lib/libMagick___7_Q16HDRI_la-Blob.lo Magick++/lib/libMagick___7_Q16HDRI_la-BlobRef.lo Magick++/lib/libMagick___7_Q16HDRI_la-CoderInfo.lo Magic
+/usr/bin/install -c -m 644 ./www/webp/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/webp
+/usr/bin/install -c -m 644 ./www/command-line-tools/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/command-line-tools
+/usr/bin/install -c -m 644 ./www/source/analyze.c /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/source
+/usr/bin/install -c -m 644 ./www/source/delegates.xml /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/source
+/usr/bin/install -c -m 644 ./www/source/examples.perl /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/source
+/usr/bin/install -c -m 644 ./www/source/mgk.c /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/source
+/usr/bin/install -c -m 644 ./www/source/policy-limited.xml /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/source
+/usr/bin/install -c -m 644 ./www/source/policy-open.xml /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/source
+/usr/bin/install -c -m 644 ./www/source/policy-secure.xml /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/source
+/usr/bin/install -c -m 644 ./www/source/policy-websafe.xml /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/source
+/usr/bin/install -c -m 644 ./www/defines/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/defines
+/usr/bin/install -c -m 644 ./www/escape/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/escape
+/usr/bin/install -c -m 644 ./www/vpat/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/vpat
+/usr/bin/install -c -m 644 ./www/mogrify/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/mogrify
+/usr/bin/install -c -m 644 ./www/resources/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/resources
+/usr/bin/install -c -m 644 ./www/clahe/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/clahe
+/usr/bin/install -c -m 644 ./www/identify/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/identify
+/usr/bin/install -c -m 644 ./www/sitemap/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/sitemap
+/usr/bin/install -c -m 644 ./www/changelog/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/changelog
+/usr/bin/install -c -m 644 ./www/compose/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/compose
+/usr/bin/install -c -m 644 ./www/export/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/export
+/usr/bin/install -c -m 644 ./www/import/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/import
+/usr/bin/install -c -m 644 ./www/security-policy/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/security-policy
+/usr/bin/install -c -m 644 ./www/content-provenance-authenticity/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/content-provenance-authenticity
+/usr/bin/install -c -m 644 ./www/connected-components/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/connected-components
+/usr/bin/install -c -m 644 ./www/display/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/display
+/usr/bin/install -c -m 644 ./www/command-line-processing/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/command-line-processing
+/usr/bin/install -c -m 644 ./www/quantize/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/quantize
+/usr/bin/install -c -m 644 ./www/examples/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/examples
+/usr/bin/install -c -m 644 ./www/mirror/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/mirror
+/usr/bin/install -c -m 644 ./www/multispectral-imagery/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/multispectral-imagery
+/usr/bin/install -c -m 644 ./www/animate/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/animate
+/usr/bin/install -c -m 644 ./www/search/index4840.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/search
+/usr/bin/install -c -m 644 ./www/history/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/history
+/usr/bin/install -c -m 644 ./www/conjure/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/conjure
+/usr/bin/install -c -m 644 ./www/magick-cache/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/magick-cache
+/usr/bin/install -c -m 644 ./www/privacy-policy/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/privacy-policy
+/usr/bin/install -c -m 644 ./www/color-thresholding/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/color-thresholding
+/usr/bin/install -c -m 644 ./www/magick-core/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/magick-core
+/usr/bin/install -c -m 644 ./www/install-source/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/install-source
+/usr/bin/install -c -m 644 ./www/architecture/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/architecture
+/usr/bin/install -c -m 644 ./www/perl-magick/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/perl-magick
+/usr/bin/install -c -m 644 ./www/openmp/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/openmp
+/usr/bin/install -c -m 644 ./www/color/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/color
+/usr/bin/install -c -m 644 ./www/gradient/index.html /build/work/imagemagick/stage/usr/share/doc/ImageMagick-7/www/gradient
+libtool: install: /usr/bin/install -c Magick++/lib/.libs/libMagick++-7.Q16HDRI.so.5.0.0T /build/work/imagemagick/stage/usr/lib/libMagick++-7.Q16HDRI.so.5.0.0
+libtool: install: (cd /build/work/imagemagick/stage/usr/lib && { ln -s -f libMagick++-7.Q16HDRI.so.5.0.0 libMagick++-7.Q16HDRI.so.5 || { rm -f libMagick++-7.Q16HDRI.so.5 && ln -s libMagick++-7.Q16HDRI.so.5.0.0 libMagick++-7.Q16HDRI.so.5; }; })
+libtool: install: (cd /build/work/imagemagick/stage/usr/lib && { ln -s -f libMagick++-7.Q16HDRI.so.5.0.0 libMagick++-7.Q16HDRI.so || { rm -f libMagick++-7.Q16HDRI.so && ln -s libMagick++-7.Q16HDRI.so.5.0.0 libMagick++-7.Q16HDRI.so; }; })
+libtool: install: /usr/bin/install -c Magick++/lib/.libs/libMagick++-7.Q16HDRI.lai /build/work/imagemagick/stage/usr/lib/libMagick++-7.Q16HDRI.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+ /usr/bin/mkdir -p '/build/work/imagemagick/stage/usr/bin'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c utilities/magick '/build/work/imagemagick/stage/usr/bin'
+libtool: warning: 'MagickCore/libMagickCore-7.Q16HDRI.la' has not been installed in '/usr/lib'
+libtool: warning: 'MagickWand/libMagickWand-7.Q16HDRI.la' has not been installed in '/usr/lib'
+libtool: warning: '/build/work/imagemagick/build/MagickCore/libMagickCore-7.Q16HDRI.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c utilities/.libs/magick /build/work/imagemagick/stage/usr/bin/magick
+make[2]: Leaving directory '/build/work/imagemagick/build'
+make[1]: Leaving directory '/build/work/imagemagick/build'
+/build/output/imagemagick-7.1.2.38-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  libjpeg-turbo 3.2.2-1
+  zlib 1.4-1
+  libpng 1.6.59-2
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  libtiff 4.7.2-1
+  libwebp 1.6.0-2
+  ncurses 6.6-1
+  readline 8.3-2
+  libxml2 2.15.4-1
+  bzip2 1.0.8-1
+  freetype 2.15.0-1
+  imagemagick 7.1.2.38-1
+14 packages, 7.0 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing libjpeg-turbo 3.2.2-1
+Installing zlib 1.4-1
+Installing libpng 1.6.59-2
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing libtiff 4.7.2-1
+Installing libwebp 1.6.0-2
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing libxml2 2.15.4-1
+Installing bzip2 1.0.8-1
+Installing freetype 2.15.0-1
+Installing imagemagick 7.1.2.38-1
+Installed without conflicts.
+missing program: /usr/bin/Magick++-config needs /bin/sh
+missing program: /usr/bin/MagickCore-config needs /bin/sh
+missing program: /usr/bin/MagickWand-config needs /bin/sh
+Add the packages with these files to depends.
