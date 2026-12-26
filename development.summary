@@ -1,5 +1,5 @@
-commit 9d82e0a816a280ea80bd31cfd350a1365a2f8d18
-ok 48, failed 1
+commit 1d6029354a4a9828eb5ff3224b99ebeccd3f07cf
+ok 57, failed 1
 
 failed gdb 16.3-2 failed at: installation for the next recipes
 ok ccache 4.13.6-2 
@@ -11,10 +11,13 @@ ok python-asgiref 3.12.1-1
 ok python-attrs 26.1.0-1 
 ok python-beautifulsoup4 4.15.0-1 
 ok python-blinker 1.9.0-1 
+ok python-boto3 1.43.91-1 
+ok python-botocore 1.43.91-1 
 ok python-build 1.6.1-2 
 ok python-certifi 2026.11.20-1 
 ok python-charset-normalizer 3.5.3-1 
 ok python-click 8.4.2-1 
+ok python-dateutil 2.9.0.post0-1 
 ok python-django 5.2.20-1 
 ok python-flask 3.1.3-1 
 ok python-gunicorn 26.0.0-1 
@@ -24,11 +27,13 @@ ok python-httpx 0.29.0-1
 ok python-idna 3.22-1 
 ok python-iniconfig 2.3.0-1 
 ok python-itsdangerous 2.2.0-1 
+ok python-jmespath 1.1.0-1 
 ok python-markdown-it-py 3.0.0-1 
 ok python-mdurl 0.1.2-1 
 ok python-mpmath 1.4.1-1 
 ok python-pip 26.2.1-1 
 ok python-pluggy 1.6.0-1 
+ok python-psycopg 3.3.6-1 
 ok python-pygments 2.21.1-1 
 ok python-pyproject-hooks 1.2.0-1 
 ok python-pyserial 3.5-1 
@@ -36,15 +41,19 @@ ok python-pytest 9.1.1-1
 ok python-redis 8.2.1-1 
 ok python-requests 2.34.2-1 
 ok python-rich 15.0.0-1 
+ok python-s3transfer 0.16.0-1 
 ok python-setuptools 84.0.0-1 
+ok python-six 1.17.0-1 
 ok python-sniffio 1.3.1-1 
 ok python-soupsieve 2.7-1 
+ok python-sqlalchemy 2.0.54-1 
 ok python-sqlparse 0.5.3-1 
 ok python-starlette 1.10.0-1 
 ok python-sympy 1.14.0-1 
 ok python-tqdm 4.70.2-2 
 ok python-typing-extensions 4.16.0-1 
 ok python-urllib3 2.8.1-1 
+ok python-uvicorn 0.58.0-1 
 ok python-werkzeug 3.1.8-1 
 ok python-wheel 0.48.0-1 
 ok ruby 4.0.10-1 

@@ -1,0 +1,3 @@
+status: ok
+version: 0.16.0-1
+package: python-s3transfer-0.16.0-1-any.emperor.tar.zst, 62812 bytes, 19 files

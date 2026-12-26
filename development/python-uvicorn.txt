@@ -1,0 +1,4 @@
+status: ok
+version: 0.58.0-1
+package: python-uvicorn-0.58.0-1-any.emperor.tar.zst, 54266 bytes, 50 files
+program: /usr/bin/uvicorn --version gives 0: Running uvicorn 0.58.0 with CPython 3.14.11 on Linux
