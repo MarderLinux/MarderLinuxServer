@@ -1,0 +1,9 @@
+python3 -m zipfile -e "$SOURCES/JetBrainsMono-2.304.zip" .
+mkdir -p "$1/usr/share/fonts/TTF/jetbrains-mono" "$1/usr/share/licenses/jetbrains-mono"
+for font in fonts/ttf/JetBrainsMono-*.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/TTF/jetbrains-mono/"
+done
+license=$(find . -maxdepth 3 -type f \( -iname 'OFL.txt' -o -iname 'LICENSE.txt' -o -iname 'LICENSE' -o -iname 'LICENSE.md' \) -print -quit)
+if [ -n "$license" ]; then
+    install -m 644 "$license" "$1/usr/share/licenses/jetbrains-mono/LICENSE"
+fi

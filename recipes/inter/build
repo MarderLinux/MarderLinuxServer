@@ -1,0 +1,9 @@
+python3 -m zipfile -e "$SOURCES/Inter-4.1.zip" .
+mkdir -p "$1/usr/share/fonts/TTF/inter" "$1/usr/share/licenses/inter"
+for font in InterVariable*.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/TTF/inter/"
+done
+license=$(find . -maxdepth 3 -type f \( -iname 'OFL.txt' -o -iname 'LICENSE.txt' -o -iname 'LICENSE' -o -iname 'LICENSE.md' \) -print -quit)
+if [ -n "$license" ]; then
+    install -m 644 "$license" "$1/usr/share/licenses/inter/LICENSE"
+fi

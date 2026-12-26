@@ -1,0 +1,4 @@
+mkdir -p "$1/usr/share/fonts/TTF/liberation-fonts" "$1/usr/share/licenses/liberation-fonts"
+for font in *.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/TTF/liberation-fonts/"
+done
