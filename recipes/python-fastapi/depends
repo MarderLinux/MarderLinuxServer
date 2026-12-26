@@ -1,0 +1,8 @@
+python
+python-starlette
+python-anyio
+python-pydantic
+python-typing-extensions
+python-typing-inspection
+python-annotated-doc
+python-opentelemetry-api
