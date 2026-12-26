@@ -1,0 +1,21 @@
+status: failed
+version: 0.8.2-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+cannot fetch https://download.drobilla.net/zix-0.8.2.tar.xz

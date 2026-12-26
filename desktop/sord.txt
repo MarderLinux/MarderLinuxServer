@@ -1,0 +1,7 @@
+status: failed
+version: 0.16.22-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+serd is not installed

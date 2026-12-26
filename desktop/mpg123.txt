@@ -1,0 +1,7 @@
+status: ok
+version: 1.33.7-1
+package: mpg123-1.33.7-1-x86_64.emperor.tar.zst, 519243 bytes, 19 files
+program: /usr/bin/mpg123 --version gives 0: mpg123 1.33.7
+program: /usr/bin/mpg123-id3dump --version gives 1: /usr/bin/mpg123-id3dump: Unknown option "version".
+program: /usr/bin/mpg123-strip --version gives 1: /usr/bin/mpg123-strip: Unknown option "version".
+program: /usr/bin/out123 --version gives 0: out123 1.33.7

@@ -1,29 +1,31 @@
-commit ff866cca662d77e7a88366290b8bc0497aa0db70
-ok 122, failed 2
+commit c672c176db31ab64261fc8089cc96a594c89a30f
+ok 123, failed 7
 
-failed lv2 1.18.10-1 failed at: test in a clean system
+failed audacity 3.7.8-1 failed at: packages for building
+failed lilv 0.28.0-1 failed at: packages for building
+failed lv2 1.18.10-1 failed at: sources
+failed sord 0.16.22-1 failed at: packages for building
+failed sratom 0.6.22-1 failed at: packages for building
 failed wxwidgets 3.2.9-1 failed at: test in a clean system
-ok atkmm 2.28.5-1 
+failed zix 0.8.2-1 failed at: sources
 ok autoconf-archive 2026.11.11-1 
 ok bcg729 1.1.2-1 
 ok c-ares 1.34.9-1 
 ok cairomm 1.18.1-1 
-ok cairomm1 1.14.6-1 
 ok dunst 1.13.2-1 
 ok espeak-ng 1.52.0-3 
 ok exo 4.20.0-2 
 ok fira-code 6.2-1 
+ok flac 1.5.0-1 
 ok flameshot 15.0.0-2 
 ok fltk 1.3.11-3 
 ok font-util 1.4.2-1 
 ok garcon 4.20.0-2 
 ok ghostscript 10.08.0-3 
 ok glibmm 2.90.0-1 
-ok glibmm2 2.66.10-1 
 ok graphene 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
 ok gtk4 4.24.2-2 
-ok gtkmm3 3.24.11-1 
 ok gtkmm4 4.24.0-1 
 ok hack 3.003-1 
 ok help2man 1.49.3-1 
@@ -56,7 +58,6 @@ ok libnotify 0.8.9-1
 ok libpaper 2.2.8-1 
 ok libscfg 0.2.0-1 
 ok libsigc++ 3.8.1-1 
-ok libsigc++2 2.12.2-1 
 ok libsonic 0.2.0_p20260314-1 
 ok libudfread 1.2.0-1 
 ok libvncserver 0.9.15-2 
@@ -67,11 +68,12 @@ ok libxfce4util 4.20.1-2
 ok libxfce4windowing 4.20.6-2 
 ok libxpm 3.5.20-1 
 ok libxres 1.2.3-1 
+ok mpg123 1.33.7-1 
 ok ncmpcpp 0.10.1-2 
 ok nlohmann-json 3.12.0-1 
 ok openjpeg 2.5.4-1 
+ok opusfile 0.12-1 
 ok pangomm 2.56.2-1 
-ok pangomm1 2.46.5-1 
 ok pavucontrol 6.2-1 
 ok pcaudiolib 1.3-2 
 ok perl-class-inspector 1.36-1 
@@ -80,13 +82,17 @@ ok perl-file-sharedir-install 0.14-1
 ok perl-inc-latest 0.500-1 
 ok perl-xml-parser 2.59-2 
 ok playerctl 2.4.1-1 
+ok portaudio 19.7.0-2 
 ok portmidi 2.0.4-1 
+ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
 ok sane-backends 1.4.0-2 
 ok scdoc 1.11.5-1 
+ok serd 0.32.10-1 
 ok snappy 1.2.2-1 
 ok soundtouch 2.4.1-1 
+ok soxr 0.1.3-1 
 ok speex 1.2.1-1 
 ok speexdsp 1.2.1-1 
 ok sway 1.12-2 
