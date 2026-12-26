@@ -1,9 +1,10 @@
 glibc
 libigloo
-rhash
+rhash-libs
 libxml2
 libxslt
 libvorbis
 libogg
 openssl
 curl
+libxcrypt
