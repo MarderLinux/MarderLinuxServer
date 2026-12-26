@@ -1,0 +1,15 @@
+status: ok
+version: 2.2.0-1
+package: hdf5-2.2.0-1-x86_64.emperor.tar.zst, 5555047 bytes, 147 files
+program: /usr/bin/h5c++ --version gives 127: /usr/bin/h5c++: line 48: dirname: command not found
+program: /usr/bin/h5cc --version gives 127: /usr/bin/h5cc: line 48: dirname: command not found
+program: /usr/bin/h5clear --version gives 0: h5clear: Version 2.2.0
+program: /usr/bin/h5copy --version gives 0: h5copy: Version 2.2.0
+program: /usr/bin/h5debug --version gives 1: cannot open file
+program: /usr/bin/h5delete --version gives 1: Unable to delete storage at: --version
+program: /usr/bin/h5diff --version gives 0: h5diff: Version 2.2.0
+program: /usr/bin/h5dump --version gives 0: h5dump: Version 2.2.0
+program: /usr/bin/h5format_convert --version gives 0: h5format_convert: Version 2.2.0
+program: /usr/bin/h5import --version gives 1: Illegal argument: --version.
+program: /usr/bin/h5jam --version gives 1: /usr/bin/h5jam: unknown option "version"
+program: /usr/bin/h5ls --version gives 0: h5ls: Version 2.2.0

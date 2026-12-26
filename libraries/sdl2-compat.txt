@@ -1,0 +1,7 @@
+status: failed
+version: 2.32.76-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+sdl3 is not installed
