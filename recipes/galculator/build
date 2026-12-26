@@ -1,0 +1,6 @@
+patch -p1 < "$SOURCES/gcc-10.patch"
+autoreconf -fi
+export CFLAGS="${CFLAGS:-} -std=gnu17"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" appdatadir=/usr/share/metainfo install

@@ -1,0 +1,6 @@
+meson
+ninja
+vala
+gettext
+itstool
+desktop-file-utils

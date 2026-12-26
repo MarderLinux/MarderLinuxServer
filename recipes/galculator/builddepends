@@ -1,0 +1,8 @@
+patch
+autoconf
+automake
+libtool
+intltool
+gtk3
+flex
+bison

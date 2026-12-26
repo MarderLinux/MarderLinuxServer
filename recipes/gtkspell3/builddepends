@@ -1,0 +1,6 @@
+autoconf
+automake
+libtool
+intltool
+gtk3
+enchant2

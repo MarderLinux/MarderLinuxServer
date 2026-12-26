@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --disable-gtk-doc --disable-introspection
+make -j "$JOBS"
+make DESTDIR="$1" install

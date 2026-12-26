@@ -1,0 +1,3 @@
+./configure $options --disable-html
+make -j "$JOBS"
+make DESTDIR="$1" install
