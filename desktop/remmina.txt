@@ -1,21 +1,7 @@
 status: failed
-version: 1.4.43-1
+version: 1.4.43-2
 failed at: build
 
--- Looking for __x86_64__ - found
--- Performing Test Wno-unused-result
--- Performing Test Wno-unused-result - Success
--- Performing Test Wno-unused-but-set-variable
--- Performing Test Wno-unused-but-set-variable - Success
--- Performing Test Wno-deprecated-declarations
--- Performing Test Wno-deprecated-declarations - Success
--- Performing Test Wimplicit-function-declaration
--- Performing Test Wimplicit-function-declaration - Success
--- Performing Test Wredundant-decls
--- Performing Test Wredundant-decls - Success
--- Looking for include file sys/socket.h
--- Looking for include file sys/socket.h - found
--- Looking for include file arpa/inet.h
 -- Looking for include file arpa/inet.h - found
 -- Looking for include file netinet/in.h
 -- Looking for include file netinet/in.h - found
@@ -109,15 +95,29 @@ suppress it.
 -- Using FreeRDP3
 -- Found ZLIB: /usr/lib/libz.so (found version "1.4")
 -- Enabling RDP plugin
--- Finding suggested package Cups.
---   Disable this using "-DWITH_CUPS=OFF".
+-- Disabling X2Go plugin.
+-- Finding suggested package LIBVNCSERVER.
+--   Disable this using "-DWITH_LIBVNCSERVER=OFF".
+-- Checking for module 'libvncserver'
+--   Found libvncserver, version 0.9.15
+-- Checking for module 'libvncclient'
+--   Found libvncclient, version 0.9.15
+-- Found LIBVNCSERVER: /usr/lib/libvncserver.so
+-- Disabling GVNC plugin.
+-- Disabling WWW plugin.
+-- Disabling Python Wrapper plugin.
+-- Finding suggested package Libsecret.
+--   Disable this using "-DWITH_LIBSECRET=OFF".
+-- Checking for module 'libsecret-1'
+--   Package 'libsecret-1' not found
 CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
-  Could NOT find Cups (missing: CUPS_LIBRARIES CUPS_INCLUDE_DIR)
+  Could NOT find Libsecret (missing: LIBSECRET_INCLUDE_DIRS
+  LIBSECRET_LIBRARIES)
 Call Stack (most recent call first):
   /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
-  /usr/share/cmake/Modules/FindCups.cmake:136 (find_package_handle_standard_args)
+  cmake/FindLibsecret.cmake:61 (FIND_PACKAGE_HANDLE_STANDARD_ARGS)
   cmake/FindOptionalPackage.cmake:37 (find_package)
-  plugins/rdp/CMakeLists.txt:39 (find_suggested_package)
+  plugins/secret/CMakeLists.txt:35 (find_suggested_package)
 
 
 -- Configuring incomplete, errors occurred!

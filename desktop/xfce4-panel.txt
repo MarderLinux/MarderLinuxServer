@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-libxfce4util is not installed
+libxfce4windowing is not installed

@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-libxfce4util is not installed
+libwnck3 is not installed
