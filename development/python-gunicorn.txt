@@ -1,0 +1,4 @@
+status: ok
+version: 26.0.0-1
+package: python-gunicorn-26.0.0-1-any.emperor.tar.zst, 155687 bytes, 70 files
+program: /usr/bin/gunicorn --version gives 0: gunicorn (version 26.0.0)

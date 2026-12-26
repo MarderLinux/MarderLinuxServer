@@ -1,5 +1,5 @@
-commit 3d792506edb0fcd51f8b60556e1e5f734cf00172
-ok 36, failed 0
+commit c8a10aa3ae01aca188adba17fcf2a20cba252749
+ok 42, failed 0
 
 ok patchelf 0.19.3-1 
 ok python-anyio 4.16.0-1 
@@ -13,24 +13,30 @@ ok python-charset-normalizer 3.5.3-1
 ok python-click 8.4.2-1 
 ok python-django 5.2.20-1 
 ok python-flask 3.1.3-1 
+ok python-gunicorn 26.0.0-1 
 ok python-h11 0.16.0-1 
 ok python-httpcore 1.0.9-1 
 ok python-httpx 0.29.0-1 
 ok python-idna 3.22-1 
+ok python-iniconfig 2.3.0-1 
 ok python-itsdangerous 2.2.0-1 
 ok python-markdown-it-py 3.0.0-1 
 ok python-mdurl 0.1.2-1 
 ok python-mpmath 1.4.1-1 
 ok python-pip 26.2.1-1 
+ok python-pluggy 1.6.0-1 
 ok python-pygments 2.21.1-1 
 ok python-pyproject-hooks 1.2.0-1 
 ok python-pyserial 3.5-1 
+ok python-pytest 9.1.1-1 
+ok python-redis 8.2.1-1 
 ok python-requests 2.34.2-1 
 ok python-rich 15.0.0-1 
 ok python-setuptools 84.0.0-1 
 ok python-sniffio 1.3.1-1 
 ok python-soupsieve 2.7-1 
 ok python-sqlparse 0.5.3-1 
+ok python-starlette 1.10.0-1 
 ok python-sympy 1.14.0-1 
 ok python-tqdm 4.70.2-2 
 ok python-typing-extensions 4.16.0-1 

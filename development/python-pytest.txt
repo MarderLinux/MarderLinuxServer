@@ -1,0 +1,4 @@
+status: ok
+version: 9.1.1-1
+package: python-pytest-9.1.1-1-any.emperor.tar.zst, 298693 bytes, 85 files
+program: /usr/bin/pytest --version gives 1: Traceback (most recent call last):

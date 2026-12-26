@@ -1,0 +1,3 @@
+status: ok
+version: 8.2.1-1
+package: python-redis-8.2.1-1-any.emperor.tar.zst, 500619 bytes, 124 files
