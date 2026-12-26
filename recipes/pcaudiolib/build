@@ -1,3 +1,4 @@
+touch NEWS AUTHORS ChangeLog
 autoreconf -fi
 ./configure $options
 make
