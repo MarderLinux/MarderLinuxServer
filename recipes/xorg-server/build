@@ -1,0 +1,3 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --buildtype=release --wrap-mode=nodownload -Dxorg=true -Dglamor=true -Dsystemd_logind=true -Dsystemd_notify=true -Ddocs=false -Ddevel-docs=false -Ddocs-pdf=false -Dxdmcp=false -Dxdm-auth-1=false
+meson compile -C build
+DESTDIR="$1" meson install -C build
