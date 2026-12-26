@@ -1,0 +1,4 @@
+sh common/list_af_names.sh > parser/base_af_names.h
+make -C parser
+install -Dm755 parser/apparmor_parser "$1/usr/bin/apparmor_parser"
+install -Dm644 parser/parser.conf "$1/etc/apparmor/parser.conf"

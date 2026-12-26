@@ -1,0 +1,1 @@
+make -C utils install DESTDIR="$1" BINDIR="$1/usr/bin" CONFDIR="$1/etc/apparmor" PYPREFIX=/usr
