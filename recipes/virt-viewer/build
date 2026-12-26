@@ -1,3 +1,9 @@
+python3 - <<'PY'
+from pathlib import Path
+p = Path("data/meson.build")
+lines = p.read_text().splitlines(keepends=True)
+p.write_text("".join(line for line in lines if line.strip() not in ("desktop,", "mimetypes,", "metainfo,")))
+PY
 meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dvnc=enabled -Dspice=disabled
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install

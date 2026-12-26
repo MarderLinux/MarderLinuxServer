@@ -1,6 +1,11 @@
 meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload --auto-features=disabled -Dno_git=true -Dsystem=true -Dinit_script=systemd -Dunitdir=/usr/lib/systemd/system -Dsysusersdir=/usr/lib/sysusers.d -Drunstatedir=/run -Ddriver_remote=enabled -Ddriver_libvirtd=enabled -Dlibvirtd=enabled -Ddriver_qemu=enabled -Dcapng=enabled -Dlibnl=enabled -Dpciaccess=enabled -Dnumactl=enabled -Dlibiscsi=enabled -Dlibssh=enabled -Djson_c=enabled -Dqemu_user=libvirt-qemu -Dqemu_group=libvirt-qemu
 meson compile -C build
 DESTDIR="$1" meson install -C build
+mkdir -p build/docs
+python3 scripts/apibuild.py "$PWD/docs" "$PWD/build/docs"
+for file in build/docs/libvirt*-api.xml; do
+    install -Dm644 "$file" "$1/usr/share/libvirt/api/${file##*/}"
+done
 rm -rf "$1/var" "$1/run"
 mkdir -p "$1/usr/lib/sysusers.d" "$1/usr/lib/systemd/system-preset"
 echo 'u libvirt-qemu - "Virtual machine processes"' > "$1/usr/lib/sysusers.d/libvirt-qemu.conf"

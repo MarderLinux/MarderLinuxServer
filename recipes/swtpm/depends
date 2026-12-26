@@ -1,0 +1,7 @@
+glibc
+libtpms
+openssl
+gnutls
+json-glib
+libseccomp
+libtasn1
