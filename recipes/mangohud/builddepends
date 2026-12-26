@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+python
+python-mako
+vulkan-headers
+wayland-protocols

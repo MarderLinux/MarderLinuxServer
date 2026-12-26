@@ -1,0 +1,4 @@
+sed -i 's|\${ORIGIN}/libMangoHud_opengl\.so|/usr/lib/libMangoHud_opengl.so|g' src/gl/shim.c
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dappend_libdir_mangohud=false -Dimgui:glfw=enabled -Dimgui:opengl=enabled -Dimgui:sdl2=enabled -Dimgui:vulkan=enabled -Dmangoapp=true -Dmangohudctl=true -Dtests=disabled -Dwith_dbus=enabled -Dwith_wayland=enabled -Dwith_xnvctrl=disabled -Dwith_nvml=disabled -Ddynamic_string_tokens=false
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

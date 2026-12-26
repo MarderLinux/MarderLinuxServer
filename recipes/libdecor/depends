@@ -1,0 +1,6 @@
+glibc
+wayland
+cairo
+pango
+libxkbcommon
+dbus
