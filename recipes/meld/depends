@@ -1,0 +1,9 @@
+glibc
+python
+python-pycairo
+python-pygobject
+gtk3
+gtk3-introspection
+gtksourceview4
+dconf
+gsettings-desktop-schemas

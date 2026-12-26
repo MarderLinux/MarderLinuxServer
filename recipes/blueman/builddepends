@@ -1,0 +1,14 @@
+meson
+ninja
+pkgconf
+python
+gettext
+glibc
+python
+python-pycairo
+python-pygobject
+gtk3
+gtk3-introspection
+bluez
+dbus
+polkit

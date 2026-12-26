@@ -1,0 +1,5 @@
+glibc
+glib
+gtk3
+gtk3-introspection
+libxml2
