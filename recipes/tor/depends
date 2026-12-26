@@ -3,3 +3,6 @@ libevent
 openssl
 zlib
 libseccomp
+bash
+libcap
+systemd-libs

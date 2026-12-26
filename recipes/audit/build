@@ -5,3 +5,4 @@ make DESTDIR="$1" install
 mkdir -p "$1/usr/lib/systemd/system-preset"
 echo 'disable auditd.service' > "$1/usr/lib/systemd/system-preset/80-auditd.preset"
 rm -rf "$1/var" "$1/run" 
+rm -rf "$1/usr/lib/initscripts"
