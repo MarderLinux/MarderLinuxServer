@@ -1,0 +1,8 @@
+qt6-base
+qt6-tools
+mbedtls3
+hidapi
+libusb
+pkgconf
+python
+make

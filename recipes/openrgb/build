@@ -1,0 +1,18 @@
+python3 - <<'PY'
+from pathlib import Path
+p = Path("OpenRGB.pro")
+s = p.read_text()
+lines = s.splitlines()
+for i, line in enumerate(lines):
+    if " = $$system(" in line and line.split("=")[0].strip() in {"SHORTHASH", "COMMITS", "GIT_COMMIT_ID", "GIT_COMMIT_DATE"}:
+        lines[i] = line.split("=")[0] + "= 0"
+if "GIT_BRANCH          = $$system" in s:
+    lines = [line.split("=")[0] + "= release" if line.strip().startswith("GIT_BRANCH") else line for line in lines]
+p.write_text("\n".join(lines) + "\n")
+PY
+/usr/lib/qt6/bin/qmake OpenRGB.pro PREFIX=/usr
+make -j"$JOBS"
+make INSTALL_ROOT="$1" install
+mkdir -p "$1/usr/lib/udev/rules.d" "$1/usr/lib/systemd/system-preset"
+QT_QPA_PLATFORM=offscreen ./openrgb --generate-udev-rules "$1" /usr/lib/udev/rules.d/60-openrgb.rules
+echo 'disable openrgb.service' > "$1/usr/lib/systemd/system-preset/80-openrgb.preset"

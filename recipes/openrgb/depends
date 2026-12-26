@@ -1,0 +1,6 @@
+qt6-base
+mbedtls3
+hidapi
+libusb
+glibc
+gcc-libs

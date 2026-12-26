@@ -1,0 +1,3 @@
+usr/lib/systemd/system/openrgb.service
+usr/lib/tmpfiles.d/openrgb.conf
+usr/lib/systemd/system-preset/80-openrgb.preset
