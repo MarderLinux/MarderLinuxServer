@@ -1,7 +1,7 @@
 status: failed
-version: 0.1.5-1
+version: 0.1.5-2
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-librevenge is not installed
+libwpg is not installed

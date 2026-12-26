@@ -1,7 +1,6 @@
-status: failed
-version: 0.10.3-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-librevenge is not installed
+status: ok
+version: 0.10.3-2
+package: libwpd-0.10.3-2-x86_64.emperor.tar.zst, 284716 bytes, 9 files
+program: /usr/bin/wpd2html --version gives 0: wpd2html 0.10.3
+program: /usr/bin/wpd2raw --version gives 0: wpd2raw 0.10.3
+program: /usr/bin/wpd2text --version gives 0: wpd2text 0.10.3

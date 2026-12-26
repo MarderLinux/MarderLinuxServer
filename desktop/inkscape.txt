@@ -1,6 +1,7 @@
 status: failed
-version: 1.4.2-1
-failed at: check of the recipe
+version: 1.4.2-2
+failed at: packages for building
 
 == check of the recipe
-inkscape: there is no recipe gsl in depends
+== packages for building
+libcdr is not installed

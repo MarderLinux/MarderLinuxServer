@@ -1,7 +1,0 @@
-status: failed
-version: 3.24.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-pygobject is not installed
