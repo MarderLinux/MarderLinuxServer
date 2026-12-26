@@ -1,4 +1,4 @@
 status: ok
-version: 3.3.39.1-1
-package: inxi-3.3.39.1-1-x86_64.emperor.tar.zst, 396197 bytes, 3 files
-program: /usr/bin/inxi --version gives 127: chroot: failed to run command '/usr/bin/inxi': No such file or directory (os error 2)
+version: 3.3.39.1-2
+package: inxi-3.3.39.1-2-x86_64.emperor.tar.zst, 396204 bytes, 3 files
+program: /usr/bin/inxi --version gives 0: Can't exec "/bin/sh": No such file or directory at /usr/bin/inxi line 425.

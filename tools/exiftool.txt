@@ -1,4 +1,4 @@
 status: ok
-version: 13.68-1
-package: exiftool-13.68-1-x86_64.emperor.tar.zst, 5448456 bytes, 462 files
-program: /usr/bin/exiftool --version gives 127: chroot: failed to run command '/usr/bin/exiftool': No such file or directory (os error 2)
+version: 13.68-2
+package: exiftool-13.68-2-x86_64.emperor.tar.zst, 5448461 bytes, 462 files
+program: /usr/bin/exiftool --version gives 0: NAME

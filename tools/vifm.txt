@@ -1,7 +1,7 @@
 status: ok
-version: 0.14.5-3
-package: vifm-0.14.5-3-x86_64.emperor.tar.zst, 1117323 bytes, 56 files
+version: 0.14.5-4
+package: vifm-0.14.5-4-x86_64.emperor.tar.zst, 1117327 bytes, 56 files
 program: /usr/bin/vifm --version gives 0: Version: 0.14.5
-program: /usr/bin/vifm-convert-dircolors --version gives 127: chroot: failed to run command '/usr/bin/vifm-convert-dircolors': No such file or directory (os error 2)
-program: /usr/bin/vifm-pause --version gives 127: Press return ...
+program: /usr/bin/vifm-convert-dircolors --version gives 1: Unknown option: version
+program: /usr/bin/vifm-pause --version gives 1: Press return ...
 program: /usr/bin/vifm-screen-split --version gives 141: /usr/bin/vifm-screen-split: line 3: eval: --: invalid option

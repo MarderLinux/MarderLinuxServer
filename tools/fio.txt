@@ -1,15 +1,15 @@
 status: ok
-version: 3.43-2
-package: fio-3.43-2-x86_64.emperor.tar.zst, 568185 bytes, 20 files
+version: 3.43-3
+package: fio-3.43-3-x86_64.emperor.tar.zst, 568199 bytes, 20 files
 program: /usr/bin/fio --version gives 0: fio-3.43
 program: /usr/bin/fio-btrace2fio --version gives 1: /usr/bin/fio-btrace2fio: invalid option -- '-'
 program: /usr/bin/fio-dedupe --version gives 1: /usr/bin/fio-dedupe: invalid option -- '-'
 program: /usr/bin/fio-genzipf --version gives 1: /usr/bin/fio-genzipf: invalid option -- '-'
-program: /usr/bin/fio-histo-log-pctiles.py --version gives 127: chroot: failed to run command '/usr/bin/fio-histo-log-pctiles.py': No such file or directory (os error 2)
+program: /usr/bin/fio-histo-log-pctiles.py --version gives 2: usage: fio-histo-log-pctiles.py [-h] [--fio-version {2,3}]
 program: /usr/bin/fio-verify-state --version gives 1: open --version: No such file or directory
-program: /usr/bin/fio2gnuplot --version gives 127: chroot: failed to run command '/usr/bin/fio2gnuplot': No such file or directory (os error 2)
+program: /usr/bin/fio2gnuplot --version gives 1: Traceback (most recent call last):
 program: /usr/bin/fio_generate_plots --version gives 1: You need gnuplot installed to generate graphs
-program: /usr/bin/fio_jsonplus_clat2csv --version gives 127: chroot: failed to run command '/usr/bin/fio_jsonplus_clat2csv': No such file or directory (os error 2)
-program: /usr/bin/fiologparser.py --version gives 127: chroot: failed to run command '/usr/bin/fiologparser.py': No such file or directory (os error 2)
-program: /usr/bin/fiologparser_hist.py --version gives 127: chroot: failed to run command '/usr/bin/fiologparser_hist.py': No such file or directory (os error 2)
-program: /usr/bin/genfio --version gives 127: /usr/bin/genfio: line 25: mktemp: command not found
+program: /usr/bin/fio_jsonplus_clat2csv --version gives 1: Traceback (most recent call last):
+program: /usr/bin/fiologparser.py --version gives 2: usage: fiologparser.py [-h] [-i INTERVAL] [-d DIVISOR] [-f] [-A] [-a] [-s]
+program: /usr/bin/fiologparser_hist.py --version gives 1: Traceback (most recent call last):
+program: /usr/bin/genfio --version gives 141: /usr/bin/genfio: illegal option -- -
