@@ -13,3 +13,4 @@ libxcursor
 libxi
 libxext
 libxfixes
+systemd-libs
