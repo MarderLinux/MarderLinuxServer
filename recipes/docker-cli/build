@@ -1,0 +1,5 @@
+export GOPROXY=off GOTOOLCHAIN=local CGO_ENABLED=1 GOCACHE="$PWD/../go-cache" GOPATH="$PWD/../go-path"
+cp vendor.mod go.mod
+cp vendor.sum go.sum
+go build -p 2 -mod=vendor -ldflags "-X github.com/docker/cli/cli/version.Version=$version" -o docker ./cmd/docker
+install -Dm755 docker "$1/usr/bin/docker"

@@ -1,0 +1,11 @@
+glibc
+libseccomp
+btrfs-progs
+lvm2
+containerd
+runc
+docker-proxy
+docker-init
+docker-cli
+iptables
+ca-certificates

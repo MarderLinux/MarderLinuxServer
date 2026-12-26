@@ -1,0 +1,5 @@
+go
+libseccomp
+btrfs-progs
+lvm2
+pkgconf
