@@ -1,0 +1,4 @@
+status: ok
+version: 3.0.0-1
+package: nudoku-3.0.0-1-x86_64.emperor.tar.zst, 28360 bytes, 8 files
+program: /usr/bin/nudoku --version gives 1: /usr/bin/nudoku: invalid option -- '-'

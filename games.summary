@@ -1,7 +1,10 @@
-commit e198c019a1d8c966b4291326ed7f7f79c51619d5
-ok 50, failed 0
+commit de11dee92518269e3abcf6f88ef7b8e703cb108d
+ok 53, failed 2
 
+failed nethack 5.0.0-4 failed at: build
+failed xboard 4.9.1-1 failed at: build
 ok angband 4.2.5-2 
+ok bastet 0.43.2-1 
 ok bsd-games 3.3-2 
 ok dolphin-emu 2606a-4 
 ok dosbox-staging 0.82.2-1 
@@ -27,6 +30,8 @@ ok libretro-mgba 0.10.5-3
 ok libsamplerate 0.2.2-1 
 ok libspng 0.7.4-1 
 ok libvdpau 1.5-1 
+ok libxaw 1.0.16-1 
+ok libxpm 3.5.20-1 
 ok libxpresent 1.0.2-3 
 ok libxv 1.0.13-1 
 ok libxvmc 1.0.15-1 
@@ -34,8 +39,8 @@ ok mangohud 0.8.4-2
 ok mgba 0.10.5-2 
 ok miniupnpc 2.3.5-1 
 ok mpg123 1.33.7-1 
-ok nethack 5.0.0-3 
 ok nlohmann-json 3.12.0-1 
+ok nudoku 3.0.0-1 
 ok openal-soft 1.25.2-2 
 ok opusfile 0.12-1 
 ok portaudio 19.7.0-2 
