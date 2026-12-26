@@ -1,0 +1,3 @@
+./configure $options --without-x --without-pcre --without-onig --without-png --without-z
+make -j "$JOBS"
+make DESTDIR="$1" install
