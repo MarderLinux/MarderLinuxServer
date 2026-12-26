@@ -1,3 +1,4 @@
+tar -xf "$SOURCES/plocate-$version.tar.gz"
 meson setup build --prefix=/usr -Dinstall_cron=false -Dinstall_systemd=false -Dlocategroup=locate
 meson compile -C build
 DESTDIR="$1" meson install -C build

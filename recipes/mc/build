@@ -1,3 +1,4 @@
 ./configure $options --with-screen=ncurses --disable-vfs --disable-nls
 make
 make DESTDIR="$1" install
+sed -i "1s|^#!/bin/sh|#!/usr/bin/bash|" "$1/etc/mc/edit.indent.rc" "$1"/usr/lib/mc/ext.d/*.sh
