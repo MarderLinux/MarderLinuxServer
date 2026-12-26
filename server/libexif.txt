@@ -1,0 +1,3 @@
+status: ok
+version: 0.6.26-1
+package: libexif-0.6.26-1-x86_64.emperor.tar.zst, 630279 bytes, 53 files

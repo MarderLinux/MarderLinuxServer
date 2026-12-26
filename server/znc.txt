@@ -1,0 +1,124 @@
+status: failed
+version: 1.10.3-1
+failed at: build
+
+-- Installing: /build/work/znc/stage/usr/lib64/znc/alias.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/autoattach.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/autocycle.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/autoop.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/autoreply.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/autovoice.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/awaynick.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/awaystore.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/block_motd.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/blockuser.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/bouncedcc.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/buffextras.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/cert.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/certauth.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/chansaver.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/clearbufferonmsg.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/clientnotify.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/controlpanel.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/corecaps.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/crypt.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/ctcpflood.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/dcc.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/disconkick.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/fail2ban.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/flooddetach.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/identfile.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/imapauth.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/keepnick.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/kickrejoin.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/lastseen.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/listsockets.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/log.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/missingmotd.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/modules_online.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/nickserv.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/notes.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/notify_connect.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/perform.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/raw.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/route_replies.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/sample.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/samplewebapi.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/sasl.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/saslplainauth.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/savebuff.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/schat.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/send_raw.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/shell.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/simple_away.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/stickychan.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/stripcontrols.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/watch.so
+-- Installing: /build/work/znc/stage/usr/lib64/znc/webadmin.so
+-- Installing: /build/work/znc/stage/usr/share/znc/modules
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/certauth
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/certauth/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/certauth/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/lastseen
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/lastseen/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/lastseen/tmpl/lastseen_WebadminUser.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/lastseen/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/q
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/q/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/q/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/perform
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/perform/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/perform/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/notes
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/notes/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/notes/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/notes/files
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/notes/files/trash.gif
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/sasl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/sasl/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/sasl/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/blockuser
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/blockuser/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/blockuser/tmpl/blockuser_WebadminUser.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/add_edit_user.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/del_user.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/del_network.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/add_edit_network.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/listusers.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/traffic.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/settings.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/encoding_settings.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/tmpl/add_edit_chan.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/files
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/files/webadmin.css
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/webadmin/files/webadmin.js
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/listsockets
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/listsockets/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/listsockets/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/samplewebapi
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/samplewebapi/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/samplewebapi/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/send_raw
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/send_raw/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/send_raw/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/send_raw/files
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/send_raw/files/select.js
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/stickychan
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/stickychan/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/stickychan/tmpl/stickychan_WebadminChan.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/stickychan/tmpl/index.tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/cert
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/cert/tmpl
+-- Installing: /build/work/znc/stage/usr/share/znc/modules/cert/tmpl/index.tmpl
+
+******************************************************************
+ ZNC was successfully installed.
+ You can use '/usr/bin/znc --makeconf'
+ to generate a config file.
+
+ If you need help with using ZNC, please visit our wiki at:
+   http://znc.in
+emperor-build: znc: files in /usr/lib64 are not allowed
