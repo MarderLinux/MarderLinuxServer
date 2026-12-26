@@ -1,7 +1,6 @@
-commit 12563f50a908743cd7bcce0aa15c9263cd34b6f7
-ok 23, failed 1
+commit d4799f794aa086647d229c39179090fbfbab585f
+ok 24, failed 0
 
-failed mangohud 0.8.4-1 failed at: test in a clean system
 ok angband 4.2.5-1 
 ok bsd-games 3.3-2 
 ok dosbox-staging 0.82.2-1 
@@ -15,6 +14,7 @@ ok libliftoff 0.5.0-1
 ok libretro-mgba 0.10.5-3 
 ok libxv 1.0.13-1 
 ok libxvmc 1.0.15-1 
+ok mangohud 0.8.4-2 
 ok mgba 0.10.5-2 
 ok nethack 5.0.0-3 
 ok nlohmann-json 3.12.0-1 
