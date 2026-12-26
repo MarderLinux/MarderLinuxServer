@@ -1,5 +1,5 @@
-gcc $CFLAGS -fPIC -shared -Wl,-soname,libsonic.so.0 -o libsonic.so.0.2.0 sonic.c -lm
-install -D -m 755 libsonic.so.0.2.0 "$1/usr/lib/libsonic.so.0.2.0"
-ln -s libsonic.so.0.2.0 "$1/usr/lib/libsonic.so.0"
+gcc $CFLAGS -fPIC -shared -pthread -Wl,-soname,libsonic.so.0 -o libsonic.so.0.3.0 sonic.c wave.c -lm
+install -D -m 755 libsonic.so.0.3.0 "$1/usr/lib/libsonic.so.0.3.0"
+ln -s libsonic.so.0.3.0 "$1/usr/lib/libsonic.so.0"
 ln -s libsonic.so.0 "$1/usr/lib/libsonic.so"
 install -D -m 644 sonic.h "$1/usr/include/sonic.h"
