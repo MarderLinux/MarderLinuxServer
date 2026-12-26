@@ -1,0 +1,12 @@
+[Unit]
+Description=Icecast streaming server
+After=network.target
+
+[Service]
+Type=simple
+User=icecast
+Group=icecast
+ExecStart=/usr/bin/icecast -c /etc/icecast.xml
+
+[Install]
+WantedBy=multi-user.target

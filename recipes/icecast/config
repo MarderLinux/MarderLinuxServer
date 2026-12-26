@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<icecast>
+  <location>Local</location>
+  <admin>root@localhost</admin>
+  <hostname>localhost</hostname>
+  <listen-socket><port>8000</port><bind-address>127.0.0.1</bind-address></listen-socket>
+  <paths><basedir>/usr/share/icecast</basedir><logdir>/var/log/icecast</logdir><webroot>/usr/share/icecast/web</webroot><adminroot>/usr/share/icecast/admin</adminroot></paths>
+</icecast>
