@@ -1,0 +1,10 @@
+cmake
+ninja
+gtk3
+expat
+libjpeg-turbo
+libpng
+libtiff
+xz
+zlib
+pcre2

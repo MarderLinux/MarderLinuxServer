@@ -1,0 +1,12 @@
+glibc
+gtk3
+glib
+expat
+libjpeg-turbo
+libpng
+libtiff
+xz
+zlib
+pcre2
+bash
+coreutils
