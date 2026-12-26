@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 2.21.3-5
-package: python-jupyter-server-2.21.3-5-x86_64.emperor.tar.zst, 287024 bytes, 132 files
-program: /usr/bin/jupyter-server --version gives 0: 2.21.3
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-argon2-cffi is not installed

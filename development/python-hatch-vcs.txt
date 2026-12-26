@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 0.5.0-1
-package: python-hatch-vcs-0.5.0-1-any.emperor.tar.zst, 7476 bytes, 15 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-hatchling is not installed

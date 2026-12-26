@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 4.0.0-1
-package: python-dateutil-4.0.0-1-any.emperor.tar.zst, 81228 bytes, 29 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-hatch-vcs is not installed

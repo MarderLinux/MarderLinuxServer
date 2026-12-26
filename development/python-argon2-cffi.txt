@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 25.1.0-1
-package: python-argon2-cffi-25.1.0-1-x86_64.emperor.tar.zst, 12351 bytes, 16 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-argon2-cffi-bindings is not installed

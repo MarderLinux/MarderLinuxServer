@@ -1,5 +1,7 @@
-status: ok
+status: failed
 version: 7.18.0-1
-package: python-nbconvert-7.18.0-1-x86_64.emperor.tar.zst, 197672 bytes, 139 files
-program: /usr/bin/jupyter-dejavu --version gives 0: 7.18.0
-program: /usr/bin/jupyter-nbconvert --version gives 0: 7.18.0
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-jupyter-core is not installed

@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 4.12.0-2
-package: python-platformdirs-4.12.0-2-any.emperor.tar.zst, 26046 bytes, 21 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-hatchling is not installed
