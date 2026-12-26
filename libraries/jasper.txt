@@ -1,0 +1,50 @@
+status: failed
+version: 4.2.9-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libjpeg-turbo 3.2.2-1
+  cmake 4.5.2-1
+2 packages, 22.9 MB to fetch at most
+Fetching libjpeg-turbo 3.2.2-1
+Fetching cmake 4.5.2-1
+Installing libjpeg-turbo 3.2.2-1
+Installing cmake 4.5.2-1
+== sources
+== build
+Software version: 4.2.9
+Shared library ABI version: 7
+Shared library build version: 7.0.0
+CMAKE_VERSION: 4.5.2
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+CMAKE_C_COMPILER_ID: GNU
+CMAKE_C_COMPILER_VERISON: 16.2.0
+CMake Error at build/cmake/modules/InSourceBuild.cmake:27 (message):
+  The use of an in-source build has been detected (i.e., the binary directory
+  specified to CMake is located in or under the source directory).  This can
+  potentially trash the source tree.  In fact, if you are seeing this
+  message, you may have already partially trashed the source tree.  The use
+  of an in-source build is not officially supported and is therefore
+  disallowed by default.  If you like to live dangerously and would like to
+  override this default behavior, this can be accomplished via the CMake
+  option ALLOW_IN_SOURCE_BUILD.
+
+  CMake source directory: /build/work/jasper/build
+
+  CMake binary directory: /build/work/jasper/build/build
+
+  CMake binary directory root: /build/work/jasper/build/build
+
+Call Stack (most recent call first):
+  build/cmake/modules/InSourceBuild.cmake:49 (prevent_in_source_build)
+  CMakeLists.txt:66 (include)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: jasper: build failed

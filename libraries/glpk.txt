@@ -1,0 +1,4 @@
+status: ok
+version: 5.0-1
+package: glpk-5.0-1-x86_64.emperor.tar.zst, 516400 bytes, 4 files
+program: /usr/bin/glpsol --version gives 0: GLPSOL--GLPK LP/MIP Solver 5.0
