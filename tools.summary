@@ -1,9 +1,8 @@
-commit e0640339fa6ce4f7ea348c2ba95f96cabb469ee4
-ok 19, failed 3
+commit 2d33a2e54f42fa66b6cf7721e8500b4e538219b0
+ok 20, failed 2
 
-failed colordiff 1.0.22-1 failed at: build
+failed colordiff 1.0.22-2 failed at: test in a clean system
 failed parallel 20261022-1 failed at: test in a clean system
-failed pv 1.12.7-1 failed at: test in a clean system
 ok bmon 5.0-1 
 ok confuse 3.4-1 
 ok cowsay 3.04-1 
@@ -18,6 +17,7 @@ ok nload 0.7.4-1
 ok nnn 5.2-1 
 ok pigz 2.8-1 
 ok progress 0.17-1 
+ok pv 1.12.7-2 
 ok pwgen 2.08-1 
 ok sl 5.02-1 
 ok stow 2.4.1-1 
