@@ -3,3 +3,4 @@ cd unix
 make -j "$JOBS"
 make INSTALL_ROOT="$1" install
 ln -sf tclsh8.6 "$1/usr/bin/tclsh"
+install -m 644 ../generic/tclInt*.h ../generic/tclPort.h ../generic/tclOOInt*.h ../unix/tclUnixPort.h "$1/usr/include/"
