@@ -1,0 +1,3 @@
+status: ok
+version: 1.15.0-1
+package: librelp-1.15.0-1-x86_64.emperor.tar.zst, 51930 bytes, 6 files

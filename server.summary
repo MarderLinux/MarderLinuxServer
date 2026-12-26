@@ -1,8 +1,8 @@
-commit 66a56976f115c9bc8c7f0375449f490d7ba6345c
-ok 171, failed 6
+commit cb40107c2f57c249077996235421ba76596c5aa2
+ok 174, failed 6
 
-failed cyrus-sasl 2.1.28-2 failed at: test in a clean system
-failed drogon 1.9.4-2 failed at: test in a clean system
+failed drogon 1.9.4-3 failed at: test in a clean system
+failed libcoap 4.3.5b-1 failed at: build
 failed libisoburn 1.5.8-3 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed sshuttle 1.3.2-1 failed at: packages for building
@@ -35,6 +35,7 @@ ok civetweb 1.16-3
 ok cjose 0.6.2.4-1 
 ok containerd 2.4.4-1 
 ok cronie 1.8.0-1 
+ok cyrus-sasl 2.1.28-3 
 ok ddclient 4.0.0-1 
 ok dhcpcd 10.5.3-3 
 ok docker 29.10.2-2 
@@ -80,9 +81,11 @@ ok libnfs 7.0.0-1
 ok libnsl 2.0.1-1 
 ok libosinfo 1.12.0-2 
 ok libpsl 0.21.5-4 
+ok librelp 1.15.0-1 
 ok librsync 2.3.4-2 
 ok libslirp 4.9.8-1 
 ok libsoup3 3.6.6-1 
+ok libstrophe 0.14.0-1 
 ok libtpms 0.10.3-1 
 ok libtraceevent 1.9.1-2 
 ok libusb-compat 0.1.9-2 
