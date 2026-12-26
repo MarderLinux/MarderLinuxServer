@@ -1,0 +1,15 @@
+export PIP_NO_INDEX=1
+export BORG_LIBLZ4_PREFIX=/usr/include BORG_LIBZSTD_PREFIX=/usr/include BORG_LIBXXHASH_PREFIX=/usr/include BORG_OPENSSL_PREFIX=/usr/include/openssl BORG_LIBACL_PREFIX=/usr/include
+sed -i 's/<=1.2.1/<=1.2.4/g' pyproject.toml
+sed -i 's/<= (1, 2, 1)/<= (1, 2, 4)/g' src/borg/helpers/msgpack.py
+python3 setup.py build
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("platlib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+for lib in build/lib.*; do cp -a "$lib/." "$1$site/"; done
+cat > "$1/usr/bin/borg" <<'EOF'
+#!/usr/bin/python3
+from borg.archiver import main
+main()
+EOF
+chmod 755 "$1/usr/bin/borg"
+install -Dm644 docs/man/borg.1 "$1/usr/share/man/man1/borg.1"

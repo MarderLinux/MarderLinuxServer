@@ -1,0 +1,8 @@
+python
+python-msgpack
+python-packaging
+openssl
+lz4
+zstd
+xxhash
+acl
