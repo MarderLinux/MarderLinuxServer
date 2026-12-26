@@ -1,0 +1,3 @@
+./configure $options --with-libmagic --without-X11 --without-gtk --disable-build-timestamp
+make
+make DESTDIR="$1" install
