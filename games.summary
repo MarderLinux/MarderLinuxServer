@@ -1,7 +1,6 @@
-commit dea940410000da721acf61ba5ccc353c2ca8423d
-ok 15, failed 1
+commit 8c380355007e04c4eb368aef6c100d8d89896867
+ok 16, failed 0
 
-failed nethack 5.0.0-2 failed at: build
 ok angband 4.2.5-1 
 ok bsd-games 3.3-2 
 ok dosbox-staging 0.82.2-1 
@@ -11,6 +10,7 @@ ok gnuchess 6.3.0-2
 ok iir 1.11.1-1 
 ok libretro-mgba 0.10.5-3 
 ok mgba 0.10.5-2 
+ok nethack 5.0.0-3 
 ok opusfile 0.12-1 
 ok retroarch 1.22.2-2 
 ok scummvm 2026.3.0-2 
