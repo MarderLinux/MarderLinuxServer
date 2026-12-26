@@ -1,4 +1,4 @@
-commit 8c380355007e04c4eb368aef6c100d8d89896867
+commit 802983e524597de41cb82a4e2cba48567c537402
 ok 16, failed 0
 
 ok angband 4.2.5-1 
@@ -12,7 +12,7 @@ ok libretro-mgba 0.10.5-3
 ok mgba 0.10.5-2 
 ok nethack 5.0.0-3 
 ok opusfile 0.12-1 
-ok retroarch 1.22.2-2 
+ok retroarch 1.22.2-3 
 ok scummvm 2026.3.0-2 
 ok sdl2-compat 2.32.76-3 
 ok sdl3 3.4.22-3 

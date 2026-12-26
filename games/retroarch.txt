@@ -1,5 +1,4 @@
 status: ok
-version: 1.22.2-2
-package: retroarch-1.22.2-2-x86_64.emperor.tar.zst, 5819313 bytes, 11 files
+version: 1.22.2-3
+package: retroarch-1.22.2-3-x86_64.emperor.tar.zst, 5813224 bytes, 10 files
 program: /usr/bin/retroarch --version gives 0: RetroArch - Frontend for libretro
-program: /usr/bin/retroarch-cg2glsl --version gives 127: chroot: failed to run command '/usr/bin/retroarch-cg2glsl': No such file or directory (os error 2)
