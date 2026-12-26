@@ -9,3 +9,4 @@ glib
 gdk-pixbuf-introspection
 pango-introspection
 at-spi2-core-introspection
+wayland-protocols
