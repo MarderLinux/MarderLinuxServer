@@ -1,3 +1,14 @@
+python3 - <<'PY'
+import pathlib, re
+p = pathlib.Path("cmake/Modules/FindFFmpeg.cmake")
+s = p.read_text()
+s, count = re.subn(r"set\(_FFmpeg_ALL_COMPONENTS\s+.*?
+\)", 'set(_FFmpeg_ALL_COMPONENTS ${FFmpeg_FIND_COMPONENTS})', s, count=1, flags=re.S)
+assert count == 1
+s = s.replace("set(_FFmpeg_HEADER_avcodec", "set(_FFmpeg_HEADER_avutil avutil)
+set(_FFmpeg_HEADER_avcodec", 1)
+p.write_text(s)
+PY
 cmake -S . -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_BUILD_TYPE=Release -DFETCHCONTENT_FULLY_DISCONNECTED=ON -DUSE_DISCORD=OFF -DUSE_SYSTEM_FFMPEG=ON -DUSE_SYSTEM_LIBPNG=ON -DUSE_SYSTEM_LIBSDL2=ON -DUSE_SYSTEM_LIBZIP=ON -DUSE_SYSTEM_MINIUPNPC=ON -DUSE_SYSTEM_SNAPPY=ON -DUSE_SYSTEM_ZSTD=ON -DUSING_QT_UI=OFF
 cmake --build build
 DESTDIR="$1" cmake --install build
