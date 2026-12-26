@@ -1,0 +1,3 @@
+status: ok
+version: 0.2.2-1
+package: libsamplerate-0.2.2-1-x86_64.emperor.tar.zst, 1419179 bytes, 20 files
