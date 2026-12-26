@@ -1,9 +1,6 @@
-commit 2b616bad8982922a123e4ade41204d75677a8bd7
-ok 93, failed 3
+commit 1c6308cdd772f61fa17edea6ee9497816057a19e
+ok 96, failed 0
 
-failed docker 29.10.2-1 failed at: packages for building
-failed docker-init 0.19.0-1 failed at: packages for building
-failed tini 0.19.0-1 failed at: build
 ok acpica 20250807-1 
 ok apparmor 4.1.8-2 
 ok apparmor-profiles 4.1.8-1 
@@ -19,7 +16,9 @@ ok certbot-nginx 5.12.1-1
 ok chrony 4.9-1 
 ok containerd 2.4.4-1 
 ok cronie 1.8.0-1 
+ok docker 29.10.2-2 
 ok docker-cli 29.10.2-1 
+ok docker-init 0.19.0-2 
 ok docker-proxy 29.10.2-1 
 ok dtc 1.7.2-3 
 ok duplicity 3.1.0-2 
@@ -92,6 +91,7 @@ ok sslh 2.3.2-1
 ok stunnel 5.82-1 
 ok swig 4.5.1-2 
 ok swtpm 0.10.2-4 
+ok tini 0.19.0-2 
 ok tor 0.4.9.18-2 
 ok usbredir 0.14.0-1 
 ok virt-viewer 11.0-2 

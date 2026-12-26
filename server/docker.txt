@@ -1,7 +1,4 @@
-status: failed
-version: 29.10.2-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-docker-init is not installed
+status: ok
+version: 29.10.2-2
+package: docker-29.10.2-2-x86_64.emperor.tar.zst, 27184508 bytes, 5 files
+program: /usr/bin/dockerd --version gives 0: Docker version 29.10.2, build library-import
