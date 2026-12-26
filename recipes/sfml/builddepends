@@ -10,3 +10,7 @@ flac
 libogg
 libvorbis
 xorgproto
+libxcursor
+libxi
+libxext
+libxfixes

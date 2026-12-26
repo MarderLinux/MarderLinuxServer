@@ -9,3 +9,7 @@ openal-soft
 flac
 libogg
 libvorbis
+libxcursor
+libxi
+libxext
+libxfixes
