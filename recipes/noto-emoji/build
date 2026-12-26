@@ -1,1 +1,0 @@
-install -D -m 644 "$SOURCES/NotoColorEmoji.ttf" "$1/usr/share/fonts/noto/NotoColorEmoji.ttf"

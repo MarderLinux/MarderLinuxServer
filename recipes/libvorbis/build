@@ -1,3 +1,0 @@
-./configure $options --disable-docs --disable-examples
-make
-make DESTDIR="$1" install

@@ -1,8 +1,0 @@
-cjson
-gcc-libs
-glibc
-icu
-openssl
-opus
-systemd-libs
-zlib

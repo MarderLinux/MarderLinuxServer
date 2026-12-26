@@ -4,6 +4,16 @@ An independent Linux distribution for servers and everyday PCs. Every package is
 
 > **Status: early development.** Both editions install and start in virtual machines, with UEFI and with the old BIOS. The small desktop also runs on a first real computer. The first packages are [online](https://github.com/MarderLinux/packages), an installation image is not public yet. The [roadmap](#roadmap) shows what works and what comes next.
 
+## Repositories
+
+| Repository | What is in it |
+| --- | --- |
+| MarderLinuxServer | The base system, the installer, the programs for servers and the tools for building |
+| [MarderLinuxDesktop](https://github.com/MarderLinux/MarderLinuxDesktop) | KDE Plasma, the pictures, graphics, sound and programs with windows |
+| [MarderLinuxLight](https://github.com/MarderLinux/MarderLinuxLight) | The light desktop for old computers and tablets |
+| [emperor](https://github.com/MarderLinux/emperor) | The package manager |
+| [packages](https://github.com/MarderLinux/packages) | The finished packages |
+
 ## Two editions, one base
 
 | | MarderLinuxOS | MarderLinuxServer |
@@ -50,7 +60,8 @@ There are two channels, and you can switch between them:
 
 - [Installation](docs/install.md)
 - [Running a server](docs/server.md): updates, users, network, SSH, firewall, web server, databases, containers, shared directories, disks, backup
-- [Using MarderLinuxOS](docs/desktop.md): keys, WiFi, sound, Bluetooth, own settings
+- [Using KDE Plasma](https://github.com/MarderLinux/MarderLinuxDesktop/blob/main/docs/desktop.md): first steps, programs, Minecraft, printing
+- [Using the light desktop](https://github.com/MarderLinux/MarderLinuxLight/blob/main/docs/light.md): keys, WiFi, sound, Bluetooth, own settings
 - [Language models](docs/ai.md) with Ollama or llama.cpp, without the internet
 - [Programs](docs/programs/README.md): one short page for each of 80 programs
 - [Troubleshooting](docs/troubleshooting.md)

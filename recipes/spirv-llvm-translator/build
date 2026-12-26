@@ -1,7 +1,0 @@
-mkdir headers
-tar -xf "$SOURCES/SPIRV-Headers-vulkan-sdk-1.4.370.0.tar.gz" -C headers --strip-components=1
-cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
-	-DCMAKE_INSTALL_SYSCONFDIR=/etc -DCMAKE_SKIP_INSTALL_RPATH=ON \
-	-DBUILD_SHARED_LIBS=ON -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DLLVM_EXTERNAL_SPIRV_HEADERS_SOURCE_DIR="$PWD/headers" -DLLVM_SPIRV_INCLUDE_TESTS=OFF
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install

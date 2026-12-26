@@ -16,7 +16,9 @@ jobs=${JOBS:-$(nproc)}
 mkdir -p "$root/build/repo" "$root/build/sources" "$root/build/packages" "$root/build/log" "$root/build/work"
 rm -rf "$root/build/repo.new"
 mkdir "$root/build/repo.new"
-cp -R "$here/../emperor" "$here/../installer" "$here/../recipes" "$here/../desktop" "$root/build/repo.new/"
+cp -R "$here/../emperor" "$here/../installer" "$here/../recipes" "$root/build/repo.new/"
+# Only a tree of collect.sh has the desktops
+[ ! -d "$here/../desktop" ] || cp -R "$here/../desktop" "$root/build/repo.new/"
 rm -rf "$root/build/repo"
 mv "$root/build/repo.new" "$root/build/repo"
 

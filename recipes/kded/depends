@@ -1,8 +1,0 @@
-gcc-libs
-glibc
-kconfig
-kcoreaddons
-kcrash
-kdbusaddons
-kservice
-qt6-base

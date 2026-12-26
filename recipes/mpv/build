@@ -1,5 +1,0 @@
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload \
-	-Dlibmpv=true -Dbuild-date=false -Dlua=lua52 -Djavascript=disabled -Dx11=disabled -Dwayland=enabled -Dpipewire=enabled -Dpulse=enabled -Dalsa=enabled -Dvaapi=enabled -Dvulkan=enabled -Dlibarchive=enabled -Dlcms2=enabled -Dmanpage-build=disabled
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install

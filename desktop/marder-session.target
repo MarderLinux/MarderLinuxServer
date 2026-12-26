@@ -1,5 +1,0 @@
-[Unit]
-Description=Session of the small desktop
-BindsTo=graphical-session.target
-Wants=graphical-session-pre.target
-After=graphical-session-pre.target

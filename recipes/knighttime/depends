@@ -1,8 +1,0 @@
-gcc-libs
-glibc
-kconfig
-kcoreaddons
-kdbusaddons
-kholidays
-qt6-base
-qt6-positioning

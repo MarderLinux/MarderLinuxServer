@@ -1,3 +1,0 @@
-make prefix=/usr libdir=/usr/lib
-make prefix=/usr libdir=/usr/lib DESTDIR="$1" install
-rm -f "$1/usr/lib/libutf8proc.a"

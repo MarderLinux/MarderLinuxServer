@@ -1,7 +1,0 @@
-glibc
-libdrm
-libx11
-libxcb
-libxext
-libxfixes
-wayland

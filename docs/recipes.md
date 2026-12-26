@@ -303,3 +303,21 @@ For a web server with several channels, use one directory for each, such as `rol
 ```
 server=https://example.org/{channel}/{arch}
 ```
+
+## Building the whole system
+
+The recipes are in three repositories: this one, [MarderLinuxDesktop](https://github.com/MarderLinux/MarderLinuxDesktop) and [MarderLinuxLight](https://github.com/MarderLinux/MarderLinuxLight). Clone them next to each other and put them together:
+
+```sh
+sh MarderLinuxServer/bootstrap/collect.sh marderlinux
+```
+
+The new directory `marderlinux` has all recipes and `bootstrap/packages.list` with the order for building them. Without the desktops, this repository is enough.
+
+A new recipe belongs into
+
+- **MarderLinuxServer** if a server or the base system can use it,
+- **MarderLinuxDesktop** if it needs a screen or is for sound, pictures or video,
+- **MarderLinuxLight** if only the light desktop uses it.
+
+Add its name to `bootstrap/packages.list` of the same repository, after everything it needs. A recipe of the server never needs one of the desktops.

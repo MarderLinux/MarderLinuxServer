@@ -1,8 +1,0 @@
-# It knows its version only from git or the name of the directory
-printf '#!/bin/sh\necho %s\n' "$version" > generate-version.sh
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload \
-	-Dintrospection=false -Dvapi=false -Dgtk_doc=false -Ddocbook=false -Dtests=false -Dadmin_group=wheel \
-	-Dsystemdsystemunitdir=/usr/lib/systemd/system
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install

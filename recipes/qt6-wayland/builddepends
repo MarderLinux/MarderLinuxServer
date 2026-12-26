@@ -1,7 +1,0 @@
-cmake
-git
-ninja
-perl
-pkgconf
-python
-vulkan-headers

@@ -1,7 +1,0 @@
-cmake
-corrosion
-extra-cmake-modules
-ninja
-python
-qt6-base
-rust

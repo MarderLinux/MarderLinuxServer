@@ -1,9 +1,0 @@
-gcc-libs
-glibc
-kconfig
-kglobalaccel
-kguiaddons
-ki18n
-kwidgetsaddons
-qt6-base
-qt6-declarative

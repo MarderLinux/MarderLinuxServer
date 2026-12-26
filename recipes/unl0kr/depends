@@ -1,8 +1,0 @@
-glibc
-inih
-initramfs
-libinput
-libxkbcommon
-systemd
-systemd-libs
-xkeyboard-config

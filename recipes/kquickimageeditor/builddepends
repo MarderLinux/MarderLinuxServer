@@ -1,4 +1,0 @@
-cmake
-extra-cmake-modules
-ninja
-qt6-shadertools

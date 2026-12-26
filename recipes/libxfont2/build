@@ -1,3 +1,0 @@
-./configure $options --disable-devel-docs
-make
-make DESTDIR="$1" install

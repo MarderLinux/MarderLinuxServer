@@ -1,4 +1,0 @@
-./configure $options --disable-tests --disable-introspection --without-python3 --without-gtk-doc --without-escrow --without-tools --without-btrfs \
-	--without-lvm --without-lvm_dbus --without-dm --without-mpath --without-nvdimm --without-smart --without-smartmontools
-make
-make DESTDIR="$1" install

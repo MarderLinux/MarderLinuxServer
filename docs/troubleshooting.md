@@ -171,7 +171,7 @@ sudo journalctl -b -u systemd-networkd
 - **Only `lo` is listed:** the driver or its firmware is missing. Look with `sudo dmesg | grep -i firmware`. Some network cards need the package `linux-firmware`, which is not installed by default. If the computer has no connection, take the packages from the stick and install them as files, see below.
 - **`no-carrier`:** the cable is not connected, or the device at the other end is off.
 - **`configuring` for a long time:** no router answers with an address. Check the cable and the router, or set a [fixed address](server.md#a-fixed-address).
-- **WiFi:** the desktop supports it, see [WiFi](desktop.md#wifi). The server edition does not set it up.
+- **WiFi:** the desktop supports it, see [WiFi](https://github.com/MarderLinux/MarderLinuxLight/blob/main/docs/light.md#wifi). The server edition does not set it up.
 
 On a stick with the installer the packages are in `/usr/share/marder/repository`. Packages from files are installed like this, all in one command because they need each other:
 

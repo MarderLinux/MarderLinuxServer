@@ -1,3 +1,0 @@
-mkdir -p "$1/usr/share/alsa"
-cp -R topology "$1/usr/share/alsa/"
-install -D -m 644 LICENSE "$1/usr/share/licenses/alsa-topology-conf/LICENSE"

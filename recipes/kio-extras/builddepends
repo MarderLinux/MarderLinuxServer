@@ -1,9 +1,0 @@
-cmake
-extra-cmake-modules
-gettext
-gperf
-kdoctools
-ninja
-pkgconf
-python
-samba

@@ -1,6 +1,0 @@
-gcc-libs
-glibc
-qrencode
-qt6-base
-qt6-multimedia
-zxing-cpp

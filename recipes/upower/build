@@ -1,6 +1,0 @@
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload \
-	-Dintrospection=disabled -Dman=false -Dgtk-doc=false -Didevice=disabled -Dinstalled_tests=false \
-	-Dsystemdsystemunitdir=/usr/lib/systemd/system -Dudevrulesdir=/usr/lib/udev/rules.d
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install
