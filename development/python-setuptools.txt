@@ -4,10 +4,7 @@ failed at: build
 
 == check of the recipe
 == packages for building
-  python-pip 26.2.1-1
-1 packages, 1.2 MB to fetch at most
-Fetching python-pip 26.2.1-1
-Installing python-pip 26.2.1-1
+Already installed.
 == sources
 == build
 Processing ./.

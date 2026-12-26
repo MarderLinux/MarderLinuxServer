@@ -1,0 +1,7 @@
+status: failed
+version: 7.7.0-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-setuptools is not installed

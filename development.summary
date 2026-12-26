@@ -1,7 +1,8 @@
-commit 0625ae894deffb07b55e03b94c8b67c7b956bc86
-ok 126, failed 36
+commit 2a9676256fdbf23491fa8d85a43bd5ab0d42fbac
+ok 126, failed 41
 
 failed httpie 3.2.4-1 failed at: packages for building
+failed python-async-lru 2.5.0-1 failed at: packages for building
 failed python-boto3 1.43.91-2 failed at: packages for building
 failed python-botocore 1.43.91-2 failed at: packages for building
 failed python-celery 5.7.0-1 failed at: packages for building
@@ -20,6 +21,7 @@ failed python-kiwisolver 1.5.1-1 failed at: packages for building
 failed python-lxml 6.2.1-2 failed at: packages for building
 failed python-matplotlib 3.10.9-1 failed at: packages for building
 failed python-numpy 2.5.5-3 failed at: packages for building
+failed python-overrides 7.7.0-1 failed at: packages for building
 failed python-pandas 3.1.2-3 failed at: packages for building
 failed python-pexpect 4.9.0-2 failed at: packages for building
 failed python-pillow 13.0.0-3 failed at: packages for building
@@ -32,11 +34,14 @@ failed python-pysocks 1.7.1-1 failed at: packages for building
 failed python-pytest 9.1.1-2 failed at: packages for building
 failed python-pyzmq 27.2.0-1 failed at: packages for building
 failed python-s3transfer 0.16.0-2 failed at: packages for building
+failed python-send2trash 2.2.0-1 failed at: packages for building
 failed python-setuptools 84.0.0-2 failed at: build
 failed python-setuptools-scm 9.2.2-2 failed at: packages for building
 failed python-six 1.17.0-2 failed at: packages for building
+failed python-terminado 0.19.0-1 failed at: packages for building
 failed python-tornado 6.6-2 failed at: packages for building
 failed python-tqdm 4.70.2-3 failed at: packages for building
+failed python-websocket-client 1.9.2-1 failed at: packages for building
 ok ccache 4.13.6-2 
 ok chrpath 0.18-1 
 ok cppzmq 4.11.0-1 
@@ -107,7 +112,7 @@ ok python-opentelemetry-api 1.46.2-2
 ok python-packaging 26.4-3 
 ok python-parso 0.8.7-1 
 ok python-pathspec 1.1.1-2 
-ok python-pip 26.2.1-1 
+ok python-pip 26.2.1-2 
 ok python-pluggy 1.6.0-3 
 ok python-prompt-toolkit 3.0.52-1 
 ok python-propcache 0.5.4-1 
