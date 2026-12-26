@@ -1,4 +1,6 @@
-mkdir -p "$1/usr/share/hunspell"
-for f in dictionaries/es/es_*.aff dictionaries/es/es_*.dic; do
+mkdir -p dict "$1/usr/share/hunspell" "$1/usr/share/licenses/$name"
+unzip -q "$SOURCES/es_ES.oxt" -d dict
+for f in dict/es_*.aff dict/es_*.dic; do
     install -m 644 "$f" "$1/usr/share/hunspell/"
 done
+find dict -type f \( -iname "*license*.txt" -o -iname "copying*" -o -iname "license" \) -exec cp --parents {} "$1/usr/share/licenses/$name/" \;

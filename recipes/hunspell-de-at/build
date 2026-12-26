@@ -1,3 +1,5 @@
-mkdir -p "$1/usr/share/hunspell"
-install -m 644 dictionaries/de/de_AT_frami.aff "$1/usr/share/hunspell/de_AT.aff"
-install -m 644 dictionaries/de/de_AT_frami.dic "$1/usr/share/hunspell/de_AT.dic"
+mkdir -p dict "$1/usr/share/hunspell" "$1/usr/share/licenses/$name"
+unzip -q "$SOURCES/dict-de-at-frami-2017-01-12.oxt" -d dict
+install -m 644 "dict/de_AT_frami/de_AT_frami.aff" "$1/usr/share/hunspell/de_AT.aff"
+install -m 644 "dict/de_AT_frami/de_AT_frami.dic" "$1/usr/share/hunspell/de_AT.dic"
+find dict -type f \( -iname "*license*.txt" -o -iname "copying*" -o -iname "license" \) -exec cp --parents {} "$1/usr/share/licenses/$name/" \;
