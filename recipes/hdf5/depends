@@ -3,3 +3,4 @@ gcc-libs
 zlib
 bash
 coreutils
+pkgconf
