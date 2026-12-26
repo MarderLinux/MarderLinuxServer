@@ -1,2 +1,4 @@
-make
-make DESTDIR="$1" prefix=/usr libarch=lib install
+sed -i '1cVERSION := 1.24' Makefile
+sed -i 's|$(libdir)/$(libarch)/datefudge|$(libdir)/datefudge|g' Makefile
+make libarch=
+make DESTDIR="$1" libarch= install
