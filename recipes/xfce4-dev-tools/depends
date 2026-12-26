@@ -4,3 +4,5 @@ automake
 intltool
 libtool
 pkgconf
+glib
+python

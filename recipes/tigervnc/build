@@ -1,3 +1,6 @@
+for file in common/rdr/AESInStream.cxx common/rdr/AESOutStream.cxx; do
+    sed -i '/EAX_DIGEST/s/, 16, /, /' "$file"
+done
 mkdir -p unix/xserver
 tar -xf "$SOURCES/xorg-server-21.1.22.tar.xz" -C unix/xserver --strip-components=1
 patch -d unix/xserver -p1 < unix/xserver21.patch
