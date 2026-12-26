@@ -1,0 +1,124 @@
+status: failed
+version: 5.9.5.2-1
+failed at: build
+
+rm -f /build/work/net-snmp/stage/usr/bin/snmptop
+ln -s snmpps /build/work/net-snmp/stage/usr/bin/snmptop
+libtool: install: /usr/bin/install -c -m 644 ./snmp_perl_trapd.pl /build/work/net-snmp/stage/usr/share/snmp/snmp_perl_trapd.pl
+install:  installed snmp_perl_trapd.pl in /build/work/net-snmp/stage/usr/share/snmp
+libtool: link: gcc -O2 -pipe -DNETSNMP_ENABLE_IPV6 -fno-strict-aliasing -DNETSNMP_REMOVE_U64 -Werror=declaration-after-statement -O2 -pipe -Ulinux -Dlinux=linux -o .libs/agentxtrap .libs/agentxtrap.o  ../agent/.libs/libnetsnmpmibs.so /build/work/net-snmp/build/agent/.libs/libnetsnmpagent.so ../agent/.libs/libnetsnmpagent.so /build/work/net-snmp/build/snmplib/.libs/libnetsnmp.so ../snmplib/.libs/li
+libtool: relink: gcc -shared  -fPIC -DPIC  .libs/snmptrapd_handlers.o .libs/snmptrapd_log.o .libs/snmptrapd_auth.o .libs/snmptrapd_sql.o   -L/build/work/net-snmp/build/agent/.libs -L/build/work/net-snmp/build/snmplib/.libs -L/build/work/net-snmp/stage/usr/lib -L/usr/lib -lnetsnmpmibs -lnetsnmpagent -lnetsnmp -lm -lssl -lcrypto  -O2 -O2 -Wl,-no-undefined   -Wl,-soname -Wl,libnetsnmptrapd.so.45 -o .
+libtool: link: gcc -O2 -pipe -DNETSNMP_ENABLE_IPV6 -fno-strict-aliasing -DNETSNMP_REMOVE_U64 -Werror=declaration-after-statement -O2 -pipe -Ulinux -Dlinux=linux -o .libs/snmptrapd .libs/snmptrapd.o  ./.libs/libnetsnmptrapd.so /build/work/net-snmp/build/agent/.libs/libnetsnmpmibs.so ../agent/.libs/libnetsnmpmibs.so /build/work/net-snmp/build/agent/.libs/libnetsnmpagent.so ../agent/.libs/libnetsnmpa
+libtool: install: /usr/bin/install -c .libs/libnetsnmptrapd.so.45.0.0T /build/work/net-snmp/stage/usr/lib/libnetsnmptrapd.so.45.0.0
+libtool: install: (cd /build/work/net-snmp/stage/usr/lib && { ln -s -f libnetsnmptrapd.so.45.0.0 libnetsnmptrapd.so.45 || { rm -f libnetsnmptrapd.so.45 && ln -s libnetsnmptrapd.so.45.0.0 libnetsnmptrapd.so.45; }; })
+libtool: install: (cd /build/work/net-snmp/stage/usr/lib && { ln -s -f libnetsnmptrapd.so.45.0.0 libnetsnmptrapd.so || { rm -f libnetsnmptrapd.so && ln -s libnetsnmptrapd.so.45.0.0 libnetsnmptrapd.so; }; })
+libtool: install: /usr/bin/install -c .libs/libnetsnmptrapd.lai /build/work/net-snmp/stage/usr/lib/libnetsnmptrapd.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+installing libnetsnmptrapd.la in /build/work/net-snmp/stage/usr/lib
+/usr/bin/ld: .libs/snmptrapd.o: in function `parse_config_ignoreAuthFailure':
+snmptrapd.c:(.text+0x1d4): undefined reference to `dropauth'
+/usr/bin/ld: .libs/snmptrapd.o: in function `snmptrapd_add_session':
+snmptrapd.c:(.text+0x2bf): undefined reference to `snmp_input'
+/usr/bin/ld: .libs/snmptrapd.o: in function `parse_config_doNotLogTraps':
+snmptrapd.c:(.text+0x36a): undefined reference to `SyslogTrap'
+/usr/bin/ld: .libs/snmptrapd.o: in function `snmptrapd_main_loop':
+snmptrapd.c:(.text+0x92b): undefined reference to `parse_format'
+/usr/bin/ld: .libs/snmptrapd.o: in function `main':
+snmptrapd.c:(.text.startup+0x78): undefined reference to `snmptrapd_register_configs'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0x49e): undefined reference to `dropauth'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0x611): undefined reference to `SyslogTrap'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0x7af): undefined reference to `print_handler'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0x7b9): undefined reference to `netsnmp_add_global_traphandler'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0x7fa): undefined reference to `init_netsnmp_trapd_auth'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0x82d): undefined reference to `parse_format'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0x9db): undefined reference to `syslog_handler'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0x9e5): undefined reference to `netsnmp_add_global_traphandler'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0xab0): undefined reference to `init_netsnmp_trapd_auth'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0xcb1): undefined reference to `notification_handler'
+/usr/bin/ld: snmptrapd.c:(.text.startup+0xcbb): undefined reference to `netsnmp_add_global_traphandler'
+collect2: error: ld returned 1 exit status
+libtool: finish: PATH="/usr/bin:/sbin" ldconfig -n /build/work/net-snmp/stage/usr/lib
+make[1]: *** [Makefile:314: snmptrapd] Error 1
+make[1]: *** Waiting for unfinished jobs....
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /build/work/net-snmp/stage/usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpget /build/work/net-snmp/stage/usr/bin/snmpget
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpgetnext /build/work/net-snmp/stage/usr/bin/snmpgetnext
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpset /build/work/net-snmp/stage/usr/bin/snmpset
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpwalk /build/work/net-snmp/stage/usr/bin/snmpwalk
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpbulkwalk /build/work/net-snmp/stage/usr/bin/snmpbulkwalk
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmptable /build/work/net-snmp/stage/usr/bin/snmptable
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmptrap /build/work/net-snmp/stage/usr/bin/snmptrap
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpbulkget /build/work/net-snmp/stage/usr/bin/snmpbulkget
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmptranslate /build/work/net-snmp/stage/usr/bin/snmptranslate
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpstatus /build/work/net-snmp/stage/usr/bin/snmpstatus
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpdelta /build/work/net-snmp/stage/usr/bin/snmpdelta
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmptest /build/work/net-snmp/stage/usr/bin/snmptest
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpdf /build/work/net-snmp/stage/usr/bin/snmpdf
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpps /build/work/net-snmp/stage/usr/bin/snmpps
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpping /build/work/net-snmp/stage/usr/bin/snmpping
+libtool: warning: '../agent/libnetsnmpmibs.la' has not been installed in '/usr/lib'
+libtool: warning: '/build/work/net-snmp/build/agent/libnetsnmpagent.la' has not been installed in '/usr/lib'
+libtool: warning: '../agent/libnetsnmpagent.la' has not been installed in '/usr/lib'
+libtool: warning: '/build/work/net-snmp/build/snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/agentxtrap /build/work/net-snmp/stage/usr/bin/agentxtrap
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpvacm /build/work/net-snmp/stage/usr/bin/snmpvacm
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/snmpusm /build/work/net-snmp/stage/usr/bin/snmpusm
+libtool: warning: '../snmplib/libnetsnmp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/encode_keychange /build/work/net-snmp/stage/usr/bin/encode_keychange
+installing snmpget in /build/work/net-snmp/stage/usr/bin
+installing snmpgetnext in /build/work/net-snmp/stage/usr/bin
+installing snmpset in /build/work/net-snmp/stage/usr/bin
+installing snmpwalk in /build/work/net-snmp/stage/usr/bin
+installing snmpbulkwalk in /build/work/net-snmp/stage/usr/bin
+installing snmptable in /build/work/net-snmp/stage/usr/bin
+installing snmptrap in /build/work/net-snmp/stage/usr/bin
+installing snmpbulkget in /build/work/net-snmp/stage/usr/bin
+installing snmptranslate in /build/work/net-snmp/stage/usr/bin
+installing snmpstatus in /build/work/net-snmp/stage/usr/bin
+installing snmpdelta in /build/work/net-snmp/stage/usr/bin
+installing snmptest in /build/work/net-snmp/stage/usr/bin
+installing snmpdf in /build/work/net-snmp/stage/usr/bin
+installing snmpps in /build/work/net-snmp/stage/usr/bin
+installing snmpping in /build/work/net-snmp/stage/usr/bin
+installing agentxtrap in /build/work/net-snmp/stage/usr/bin
+installing snmpvacm in /build/work/net-snmp/stage/usr/bin
+installing snmpusm in /build/work/net-snmp/stage/usr/bin
+installing encode_keychange in /build/work/net-snmp/stage/usr/bin
+make[1]: Leaving directory '/build/work/net-snmp/build/apps'
+make: *** [Makefile:990: installsubdirs] Error 1
+emperor-build: net-snmp: build failed

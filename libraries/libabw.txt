@@ -1,0 +1,6 @@
+status: ok
+version: 0.1.4-1
+package: libabw-0.1.4-1-x86_64.emperor.tar.zst, 133929 bytes, 8 files
+program: /usr/bin/abw2html --version gives 0: abw2html 0.1.4
+program: /usr/bin/abw2raw --version gives 0: abw2raw 0.1.4
+program: /usr/bin/abw2text --version gives 0: abw2text 0.1.4
