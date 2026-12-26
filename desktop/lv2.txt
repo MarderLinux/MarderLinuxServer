@@ -1,0 +1,124 @@
+status: failed
+version: 1.18.10-1
+failed at: test in a clean system
+
+Installing subdir /build/work/lv2/build/lv2/core.lv2 to /build/work/lv2/stage/usr/lib/lv2/core.lv2
+Installing /build/work/lv2/build/lv2/core.lv2/people.ttl to /build/work/lv2/stage/usr/lib/lv2/core.lv2
+Installing /build/work/lv2/build/lv2/core.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/core.lv2
+Installing /build/work/lv2/build/lv2/core.lv2/lv2core.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/core.lv2
+Installing /build/work/lv2/build/lv2/core.lv2/meta.ttl to /build/work/lv2/stage/usr/lib/lv2/core.lv2
+Installing /build/work/lv2/build/lv2/core.lv2/lv2core.ttl to /build/work/lv2/stage/usr/lib/lv2/core.lv2
+Installing subdir /build/work/lv2/build/lv2/atom.lv2 to /build/work/lv2/stage/usr/lib/lv2/atom.lv2
+Installing /build/work/lv2/build/lv2/atom.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/atom.lv2
+Installing /build/work/lv2/build/lv2/atom.lv2/atom.ttl to /build/work/lv2/stage/usr/lib/lv2/atom.lv2
+Installing /build/work/lv2/build/lv2/atom.lv2/atom.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/atom.lv2
+Installing subdir /build/work/lv2/build/lv2/buf-size.lv2 to /build/work/lv2/stage/usr/lib/lv2/buf-size.lv2
+Installing /build/work/lv2/build/lv2/buf-size.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/buf-size.lv2
+Installing /build/work/lv2/build/lv2/buf-size.lv2/buf-size.ttl to /build/work/lv2/stage/usr/lib/lv2/buf-size.lv2
+Installing /build/work/lv2/build/lv2/buf-size.lv2/buf-size.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/buf-size.lv2
+Installing subdir /build/work/lv2/build/lv2/data-access.lv2 to /build/work/lv2/stage/usr/lib/lv2/data-access.lv2
+Installing /build/work/lv2/build/lv2/data-access.lv2/data-access.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/data-access.lv2
+Installing /build/work/lv2/build/lv2/data-access.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/data-access.lv2
+Installing /build/work/lv2/build/lv2/data-access.lv2/data-access.ttl to /build/work/lv2/stage/usr/lib/lv2/data-access.lv2
+Installing subdir /build/work/lv2/build/lv2/dynmanifest.lv2 to /build/work/lv2/stage/usr/lib/lv2/dynmanifest.lv2
+Installing /build/work/lv2/build/lv2/dynmanifest.lv2/dynmanifest.ttl to /build/work/lv2/stage/usr/lib/lv2/dynmanifest.lv2
+Installing /build/work/lv2/build/lv2/dynmanifest.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/dynmanifest.lv2
+Installing /build/work/lv2/build/lv2/dynmanifest.lv2/dynmanifest.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/dynmanifest.lv2
+Installing subdir /build/work/lv2/build/lv2/event.lv2 to /build/work/lv2/stage/usr/lib/lv2/event.lv2
+Installing /build/work/lv2/build/lv2/event.lv2/event.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/event.lv2
+Installing /build/work/lv2/build/lv2/event.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/event.lv2
+Installing /build/work/lv2/build/lv2/event.lv2/event.ttl to /build/work/lv2/stage/usr/lib/lv2/event.lv2
+Installing subdir /build/work/lv2/build/lv2/instance-access.lv2 to /build/work/lv2/stage/usr/lib/lv2/instance-access.lv2
+Installing /build/work/lv2/build/lv2/instance-access.lv2/instance-access.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/instance-access.lv2
+Installing /build/work/lv2/build/lv2/instance-access.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/instance-access.lv2
+Installing /build/work/lv2/build/lv2/instance-access.lv2/instance-access.ttl to /build/work/lv2/stage/usr/lib/lv2/instance-access.lv2
+Installing subdir /build/work/lv2/build/lv2/log.lv2 to /build/work/lv2/stage/usr/lib/lv2/log.lv2
+Installing /build/work/lv2/build/lv2/log.lv2/log.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/log.lv2
+Installing /build/work/lv2/build/lv2/log.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/log.lv2
+Installing /build/work/lv2/build/lv2/log.lv2/log.ttl to /build/work/lv2/stage/usr/lib/lv2/log.lv2
+Installing subdir /build/work/lv2/build/lv2/midi.lv2 to /build/work/lv2/stage/usr/lib/lv2/midi.lv2
+Installing /build/work/lv2/build/lv2/midi.lv2/midi.ttl to /build/work/lv2/stage/usr/lib/lv2/midi.lv2
+Installing /build/work/lv2/build/lv2/midi.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/midi.lv2
+Installing /build/work/lv2/build/lv2/midi.lv2/midi.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/midi.lv2
+Installing subdir /build/work/lv2/build/lv2/morph.lv2 to /build/work/lv2/stage/usr/lib/lv2/morph.lv2
+Installing /build/work/lv2/build/lv2/morph.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/morph.lv2
+Installing /build/work/lv2/build/lv2/morph.lv2/morph.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/morph.lv2
+Installing /build/work/lv2/build/lv2/morph.lv2/morph.ttl to /build/work/lv2/stage/usr/lib/lv2/morph.lv2
+Installing subdir /build/work/lv2/build/lv2/options.lv2 to /build/work/lv2/stage/usr/lib/lv2/options.lv2
+Installing /build/work/lv2/build/lv2/options.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/options.lv2
+Installing /build/work/lv2/build/lv2/options.lv2/options.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/options.lv2
+Installing /build/work/lv2/build/lv2/options.lv2/options.ttl to /build/work/lv2/stage/usr/lib/lv2/options.lv2
+Installing subdir /build/work/lv2/build/lv2/parameters.lv2 to /build/work/lv2/stage/usr/lib/lv2/parameters.lv2
+Installing /build/work/lv2/build/lv2/parameters.lv2/parameters.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/parameters.lv2
+Installing /build/work/lv2/build/lv2/parameters.lv2/parameters.ttl to /build/work/lv2/stage/usr/lib/lv2/parameters.lv2
+Installing /build/work/lv2/build/lv2/parameters.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/parameters.lv2
+Installing subdir /build/work/lv2/build/lv2/patch.lv2 to /build/work/lv2/stage/usr/lib/lv2/patch.lv2
+Installing /build/work/lv2/build/lv2/patch.lv2/patch.ttl to /build/work/lv2/stage/usr/lib/lv2/patch.lv2
+Installing /build/work/lv2/build/lv2/patch.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/patch.lv2
+Installing /build/work/lv2/build/lv2/patch.lv2/patch.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/patch.lv2
+Installing subdir /build/work/lv2/build/lv2/port-groups.lv2 to /build/work/lv2/stage/usr/lib/lv2/port-groups.lv2
+Installing /build/work/lv2/build/lv2/port-groups.lv2/port-groups.ttl to /build/work/lv2/stage/usr/lib/lv2/port-groups.lv2
+Installing /build/work/lv2/build/lv2/port-groups.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/port-groups.lv2
+Installing /build/work/lv2/build/lv2/port-groups.lv2/port-groups.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/port-groups.lv2
+Installing subdir /build/work/lv2/build/lv2/port-props.lv2 to /build/work/lv2/stage/usr/lib/lv2/port-props.lv2
+Installing /build/work/lv2/build/lv2/port-props.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/port-props.lv2
+Installing /build/work/lv2/build/lv2/port-props.lv2/port-props.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/port-props.lv2
+Installing /build/work/lv2/build/lv2/port-props.lv2/port-props.ttl to /build/work/lv2/stage/usr/lib/lv2/port-props.lv2
+Installing subdir /build/work/lv2/build/lv2/presets.lv2 to /build/work/lv2/stage/usr/lib/lv2/presets.lv2
+Installing /build/work/lv2/build/lv2/presets.lv2/presets.ttl to /build/work/lv2/stage/usr/lib/lv2/presets.lv2
+Installing /build/work/lv2/build/lv2/presets.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/presets.lv2
+Installing /build/work/lv2/build/lv2/presets.lv2/presets.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/presets.lv2
+Installing subdir /build/work/lv2/build/lv2/resize-port.lv2 to /build/work/lv2/stage/usr/lib/lv2/resize-port.lv2
+Installing /build/work/lv2/build/lv2/resize-port.lv2/resize-port.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/resize-port.lv2
+Installing /build/work/lv2/build/lv2/resize-port.lv2/resize-port.ttl to /build/work/lv2/stage/usr/lib/lv2/resize-port.lv2
+Installing /build/work/lv2/build/lv2/resize-port.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/resize-port.lv2
+Installing subdir /build/work/lv2/build/lv2/state.lv2 to /build/work/lv2/stage/usr/lib/lv2/state.lv2
+Installing /build/work/lv2/build/lv2/state.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/state.lv2
+Installing /build/work/lv2/build/lv2/state.lv2/state.ttl to /build/work/lv2/stage/usr/lib/lv2/state.lv2
+Installing /build/work/lv2/build/lv2/state.lv2/state.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/state.lv2
+Installing subdir /build/work/lv2/build/lv2/time.lv2 to /build/work/lv2/stage/usr/lib/lv2/time.lv2
+Installing /build/work/lv2/build/lv2/time.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/time.lv2
+Installing /build/work/lv2/build/lv2/time.lv2/time.ttl to /build/work/lv2/stage/usr/lib/lv2/time.lv2
+Installing /build/work/lv2/build/lv2/time.lv2/time.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/time.lv2
+Installing subdir /build/work/lv2/build/lv2/uri-map.lv2 to /build/work/lv2/stage/usr/lib/lv2/uri-map.lv2
+Installing /build/work/lv2/build/lv2/uri-map.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/uri-map.lv2
+Installing /build/work/lv2/build/lv2/uri-map.lv2/uri-map.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/uri-map.lv2
+Installing /build/work/lv2/build/lv2/uri-map.lv2/uri-map.ttl to /build/work/lv2/stage/usr/lib/lv2/uri-map.lv2
+Installing subdir /build/work/lv2/build/lv2/urid.lv2 to /build/work/lv2/stage/usr/lib/lv2/urid.lv2
+Installing /build/work/lv2/build/lv2/urid.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/urid.lv2
+Installing /build/work/lv2/build/lv2/urid.lv2/urid.ttl to /build/work/lv2/stage/usr/lib/lv2/urid.lv2
+Installing /build/work/lv2/build/lv2/urid.lv2/urid.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/urid.lv2
+Installing subdir /build/work/lv2/build/lv2/worker.lv2 to /build/work/lv2/stage/usr/lib/lv2/worker.lv2
+Installing /build/work/lv2/build/lv2/worker.lv2/worker.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/worker.lv2
+Installing /build/work/lv2/build/lv2/worker.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/worker.lv2
+Installing /build/work/lv2/build/lv2/worker.lv2/worker.ttl to /build/work/lv2/stage/usr/lib/lv2/worker.lv2
+Installing subdir /build/work/lv2/build/lv2/ui.lv2 to /build/work/lv2/stage/usr/lib/lv2/ui.lv2
+Installing /build/work/lv2/build/lv2/ui.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/ui.lv2
+Installing /build/work/lv2/build/lv2/ui.lv2/ui.ttl to /build/work/lv2/stage/usr/lib/lv2/ui.lv2
+Installing /build/work/lv2/build/lv2/ui.lv2/ui.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/ui.lv2
+Installing subdir /build/work/lv2/build/lv2/units.lv2 to /build/work/lv2/stage/usr/lib/lv2/units.lv2
+Installing /build/work/lv2/build/lv2/units.lv2/units.ttl to /build/work/lv2/stage/usr/lib/lv2/units.lv2
+Installing /build/work/lv2/build/lv2/units.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/units.lv2
+Installing /build/work/lv2/build/lv2/units.lv2/units.meta.ttl to /build/work/lv2/stage/usr/lib/lv2/units.lv2
+Installing /build/work/lv2/build/include/lv2/core/lv2.h to /build/work/lv2/stage/usr/include
+Installing /build/work/lv2/build/build/meson-private/lv2.pc to /build/work/lv2/stage/usr/lib/pkgconfig
+Installing /build/work/lv2/build/include/lv2/core/attributes.h to /build/work/lv2/stage/usr/include/lv2/lv2plug.in/ns/lv2core
+Installing /build/work/lv2/build/include/lv2/core/lv2.h to /build/work/lv2/stage/usr/include/lv2/lv2plug.in/ns/lv2core
+Installing /build/work/lv2/build/include/lv2/core/lv2_util.h to /build/work/lv2/stage/usr/include/lv2/lv2plug.in/ns/lv2core
+Installing /build/work/lv2/build/schemas.lv2/dcterms.ttl to /build/work/lv2/stage/usr/lib/lv2/schemas.lv2
+Installing /build/work/lv2/build/schemas.lv2/doap.ttl to /build/work/lv2/stage/usr/lib/lv2/schemas.lv2
+Installing /build/work/lv2/build/schemas.lv2/foaf.ttl to /build/work/lv2/stage/usr/lib/lv2/schemas.lv2
+Installing /build/work/lv2/build/schemas.lv2/manifest.ttl to /build/work/lv2/stage/usr/lib/lv2/schemas.lv2
+Installing /build/work/lv2/build/schemas.lv2/owl.ttl to /build/work/lv2/stage/usr/lib/lv2/schemas.lv2
+Installing /build/work/lv2/build/schemas.lv2/rdf.ttl to /build/work/lv2/stage/usr/lib/lv2/schemas.lv2
+Installing /build/work/lv2/build/schemas.lv2/rdfs.ttl to /build/work/lv2/stage/usr/lib/lv2/schemas.lv2
+Installing /build/work/lv2/build/schemas.lv2/xsd.ttl to /build/work/lv2/stage/usr/lib/lv2/schemas.lv2
+Installing /build/work/lv2/build/build/util/lv2_validate to /build/work/lv2/stage/usr/bin
+/build/output/lv2-1.18.10-1-x86_64.emperor.tar.zst
+== test in a clean system
+  lv2 1.18.10-1
+1 packages, 0.0 MB to fetch at most
+Installing lv2 1.18.10-1
+Installed without conflicts.
+missing program: /usr/bin/lv2_validate needs /bin/sh
+Add the packages with these files to depends.

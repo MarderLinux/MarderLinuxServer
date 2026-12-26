@@ -1,7 +1,8 @@
-commit b53bf331949d5dbecd185654874147a4c9fb2bed
-ok 113, failed 1
+commit 38059db4c9f92c3fd2f52b23c88a65b9385d1f5a
+ok 116, failed 2
 
-failed tigervnc 1.16.2-5 failed at: build
+failed lv2 1.18.10-1 failed at: test in a clean system
+failed wxwidgets 3.2.9-1 failed at: test in a clean system
 ok autoconf-archive 2026.11.11-1 
 ok bcg729 1.1.2-1 
 ok c-ares 1.34.9-1 
@@ -43,6 +44,7 @@ ok libdvdnav 6.1.1-1
 ok libdvdread 6.1.3-1 
 ok liberation-fonts 2.1.5-1 
 ok libgtop 2.41.5-2 
+ok libid3tag 0.16.4-1 
 ok liblouis 3.40.0-2 
 ok libmaxminddb 1.13.3-1 
 ok libmpdclient 2.27-1 
@@ -72,11 +74,13 @@ ok perl-file-sharedir-install 0.14-1
 ok perl-inc-latest 0.500-1 
 ok perl-xml-parser 2.59-2 
 ok playerctl 2.4.1-1 
+ok portmidi 2.0.4-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
 ok sane-backends 1.4.0-2 
 ok scdoc 1.11.5-1 
 ok snappy 1.2.2-1 
+ok soundtouch 2.4.1-1 
 ok speex 1.2.1-1 
 ok speexdsp 1.2.1-1 
 ok sway 1.12-2 
