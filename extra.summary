@@ -1,7 +1,6 @@
-commit e3c7152fbaa4222600298551ef5c4b492032b54c
-ok 104, failed 3
+commit 07b58b8bec6c8c40dd8430b8174e0f9fd9aaf827
+ok 105, failed 2
 
-failed conky 1.26.1-1 failed at: test in a clean system
 failed i3 4.24-1 failed at: build
 failed tint2 17.1.3-1 failed at: packages for building
 ok acpid 2.0.34-1 
@@ -16,6 +15,7 @@ ok catimg 2.8.0-1
 ok ccid 1.8.4-1 
 ok clamav 1.5.5-1 
 ok cmus 2.13.1-1 
+ok conky 1.26.1-1 
 ok conntrack-tools 1.4.9-1 
 ok coturn 4.19.2-1 
 ok cracklib 2.10.3-1 
