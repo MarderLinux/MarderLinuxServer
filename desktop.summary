@@ -1,9 +1,15 @@
-commit 79fe137fd5674e0a459950005287adece18865ad
-ok 48, failed 3
+commit 7c8fa2f794a6e3d8e3b17ff69823e77f7e014eb0
+ok 48, failed 9
 
+failed exo 4.20.0-1 failed at: packages for building
+failed garcon 4.20.0-1 failed at: packages for building
 failed libvncserver 0.9.15-1 failed at: build
+failed libxfce4ui 4.20.1-1 failed at: packages for building
+failed libxfce4util 4.20.1-1 failed at: build
 failed remmina 1.4.43-1 failed at: packages for building
 failed wev 1.1.0-1 failed at: build
+failed xfce4-appfinder 4.20.0-1 failed at: packages for building
+failed xfconf 4.20.0-1 failed at: packages for building
 ok cairomm 1.18.1-1 
 ok dunst 1.13.2-1 
 ok espeak-ng 1.52.0-3 
