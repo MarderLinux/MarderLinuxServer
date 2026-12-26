@@ -1,0 +1,3 @@
+status: ok
+version: 0.48.0-1
+package: python-wheel-0.48.0-1-x86_64.emperor.tar.zst, 26012 bytes, 16 files

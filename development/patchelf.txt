@@ -1,0 +1,4 @@
+status: ok
+version: 0.19.3-1
+package: patchelf-0.19.3-1-x86_64.emperor.tar.zst, 146131 bytes, 5 files
+program: /usr/bin/patchelf --version gives 0: patchelf 0.19.3

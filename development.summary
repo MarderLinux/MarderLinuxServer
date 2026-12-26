@@ -1,0 +1,9 @@
+commit e7f01d2b2c72c2b04a6ca9d6fc0e4a6ee7ce2f81
+ok 5, failed 1
+
+failed python-tqdm 4.70.2-1 failed at: test in a clean system
+ok patchelf 0.19.3-1 
+ok python-click 8.4.2-1 
+ok python-pip 26.2.1-1 
+ok python-setuptools 84.0.0-1 
+ok python-wheel 0.48.0-1 

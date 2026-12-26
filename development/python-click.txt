@@ -1,0 +1,3 @@
+status: ok
+version: 8.4.2-1
+package: python-click-8.4.2-1-x86_64.emperor.tar.zst, 98478 bytes, 19 files
