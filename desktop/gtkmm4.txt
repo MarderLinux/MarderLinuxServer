@@ -1,0 +1,7 @@
+status: failed
+version: 4.24.0-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+gtk4 is not installed

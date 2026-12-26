@@ -1,9 +1,13 @@
-commit e724d7fe088a33b194b5a20946e32e3d8a891f4f
-ok 22, failed 2
+commit 05de17891deb195ff2a0c21f16cd6ba48325805f
+ok 27, failed 3
 
-failed brltty 6.9.1-3 failed at: test in a clean system
-failed speech-dispatcher 0.12.1-3 failed at: test in a clean system
+failed gtk4 4.24.2-1 failed at: build
+failed gtkmm4 4.24.0-1 failed at: packages for building
+failed pavucontrol 6.2-1 failed at: packages for building
+ok cairomm 1.18.1-1 
 ok espeak-ng 1.52.0-3 
+ok glibmm 2.90.0-1 
+ok graphene 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
 ok hunspell-de 26.8.4.1-1 
 ok hunspell-de-at 26.8.4.1-1 
@@ -14,9 +18,11 @@ ok hunspell-it 26.8.4.1-1
 ok imagemagick 7.1.2.38-2 
 ok libdotconf 1.4.1-1 
 ok liblouis 3.40.0-2 
+ok libsigc++ 3.8.1-1 
 ok libsonic 0.2.0.20210316-1 
 ok libxaw 1.0.16-1 
 ok libxpm 3.5.20-1 
+ok pangomm 2.56.2-1 
 ok pcaudiolib 1.3-2 
 ok playerctl 2.4.1-1 
 ok rofi 2.0.0-2 
