@@ -1,8 +1,7 @@
-commit 3d625229655f3d6567ebeebceb2a8a6094984ddd
-ok 117, failed 3
+commit ebd209dfde0e21769d634313afaff1c017c8df4b
+ok 118, failed 2
 
 failed python-numpy 2.5.5-1 failed at: build
-failed python-pillow 13.0.0-2 failed at: build
 failed python-pymongo 4.20.0-1 failed at: build
 ok ccache 4.13.6-2 
 ok doxygen 1.18.0-1 
@@ -68,6 +67,7 @@ ok python-multidict 7.3.0-1
 ok python-opentelemetry-api 1.46.2-2 
 ok python-parso 0.8.7-1 
 ok python-pexpect 4.9.0-1 
+ok python-pillow 13.0.0-3 
 ok python-pip 26.2.1-1 
 ok python-pluggy 1.6.0-1 
 ok python-prompt-toolkit 3.0.52-1 
@@ -76,7 +76,7 @@ ok python-psutil 7.2.2-2
 ok python-psycopg 3.3.6-1 
 ok python-ptyprocess 0.7.0-1 
 ok python-pure-eval 0.2.3-1 
-ok python-pybind11 3.0.4-1 
+ok python-pybind11 3.0.4-2 
 ok python-pycparser 3.12-1 
 ok python-pydantic 2.14.4-1 
 ok python-pydantic-core 2.50.5-1 

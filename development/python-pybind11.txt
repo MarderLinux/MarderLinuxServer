@@ -1,3 +1,3 @@
 status: ok
-version: 3.0.4-1
-package: python-pybind11-3.0.4-1-any.emperor.tar.zst, 218690 bytes, 62 files
+version: 3.0.4-2
+package: python-pybind11-3.0.4-2-any.emperor.tar.zst, 218258 bytes, 62 files
