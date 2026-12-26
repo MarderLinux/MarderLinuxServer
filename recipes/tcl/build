@@ -1,0 +1,5 @@
+cd unix
+./configure --prefix=/usr --enable-64bit --enable-threads
+make -j "$JOBS"
+make INSTALL_ROOT="$1" install
+ln -sf tclsh8.6 "$1/usr/bin/tclsh"
