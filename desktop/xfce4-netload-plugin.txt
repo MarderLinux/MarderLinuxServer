@@ -1,6 +1,7 @@
 status: failed
 version: 1.5.0-1
-failed at: check of the recipe
+failed at: packages for building
 
 == check of the recipe
-xfce4-netload-plugin: there is no recipe xfce4-dev-tools in builddepends
+== packages for building
+intltool is not installed

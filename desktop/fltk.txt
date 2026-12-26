@@ -1,0 +1,124 @@
+status: failed
+version: 1.3.11-1
+failed at: build
+
+[211/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Scroll.cxx.o
+[212/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Preferences.cxx.o
+[213/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Single_Window.cxx.o
+[214/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Help_View.cxx.o
+[215/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Shared_Image.cxx.o
+[216/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Scrollbar.cxx.o
+[217/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_PostScript.cxx.o
+/build/work/fltk/build/src/Fl_PostScript.cxx: In member function 'int Fl_PostScript_Graphics_Driver::start_postscript(int, Fl_Paged_Device::Page_Format, Fl_Paged_Device::Page_Layout)':
+/build/work/fltk/build/src/Fl_PostScript.cxx:571:61: warning: bitwise operation between different enumeration types 'Fl_Paged_Device::Page_Format' and 'Fl_Paged_Device::Page_Layout' is deprecated [-Wdeprecated-enum-enum-conversion]
+  571 |   page_format_ = (enum Fl_Paged_Device::Page_Format)(format | layout);
+      |                                                      ~~~~~~~^~~~~~~~
+[218/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Table_Row.cxx.o
+[219/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Slider.cxx.o
+[220/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Tile.cxx.o
+[221/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Tiled_Image.cxx.o
+[222/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Tabs.cxx.o
+[223/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Tooltip.cxx.o
+[224/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Text_Editor.cxx.o
+[225/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Tree_Item_Array.cxx.o
+[226/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Tree_Prefs.cxx.o
+[227/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Text_Buffer.cxx.o
+[228/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Table.cxx.o
+[229/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Value_Input.cxx.o
+[230/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Value_Output.cxx.o
+[231/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Tree.cxx.o
+[232/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Valuator.cxx.o
+[233/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Window_fullscreen.cxx.o
+[234/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Widget.cxx.o
+[235/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Value_Slider.cxx.o
+[236/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Window_hotspot.cxx.o
+[237/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Window.cxx.o
+[238/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Window_iconize.cxx.o
+[239/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Tree_Item.cxx.o
+[240/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Window_shape.cxx.o
+[241/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_XPM_Image.cxx.o
+[242/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_XBM_Image.cxx.o
+[243/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_abort.cxx.o
+[244/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Wizard.cxx.o
+[245/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_compose.cxx.o
+[246/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_add_idle.cxx.o
+[247/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_get_key.cxx.o
+[248/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_arg.cxx.o
+[249/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_display.cxx.o
+[250/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_grab.cxx.o
+[251/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_own_colormap.cxx.o
+[252/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_Text_Display.cxx.o
+[253/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_lock.cxx.o
+[254/404] Building CXX object src/CMakeFiles/fltk.dir/filename_ext.cxx.o
+[255/404] Building CXX object src/CMakeFiles/fltk.dir/filename_absolute.cxx.o
+[256/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_visual.cxx.o
+[257/404] Building CXX object src/CMakeFiles/fltk.dir/filename_isdir.cxx.o
+[258/404] Building CXX object src/CMakeFiles/fltk.dir/filename_expand.cxx.o
+[259/404] Building CXX object src/CMakeFiles/fltk.dir/filename_match.cxx.o
+[260/404] Building CXX object src/CMakeFiles/fltk.dir/filename_setext.cxx.o
+[261/404] Building CXX object src/CMakeFiles/fltk.dir/filename_list.cxx.o
+[262/404] Building CXX object src/CMakeFiles/fltk.dir/fl_arci.cxx.o
+[263/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_get_system_colors.cxx.o
+[264/404] Building CXX object src/CMakeFiles/fltk.dir/fl_arc.cxx.o
+[265/404] Building CXX object src/CMakeFiles/fltk.dir/fl_color.cxx.o
+[266/404] Building CXX object src/CMakeFiles/fltk.dir/fl_cursor.cxx.o
+[267/404] Building CXX object src/CMakeFiles/fltk.dir/fl_ask.cxx.o
+[268/404] Building CXX object src/CMakeFiles/fltk.dir/fl_boxtype.cxx.o
+[269/404] Building CXX object src/CMakeFiles/fltk.dir/fl_curve.cxx.o
+[270/404] Building CXX object src/CMakeFiles/fltk.dir/fl_dnd.cxx.o
+[271/404] Building CXX object src/CMakeFiles/fltk.dir/fl_diamond_box.cxx.o
+[272/404] Building CXX object src/CMakeFiles/fltk.dir/fl_draw_pixmap.cxx.o
+[273/404] Building CXX object src/CMakeFiles/fltk.dir/Fl_x.cxx.o
+[274/404] Building CXX object src/CMakeFiles/fltk.dir/fl_engraved_label.cxx.o
+[275/404] Building CXX object src/CMakeFiles/fltk.dir/fl_file_dir.cxx.o
+[276/404] Building CXX object src/CMakeFiles/fltk.dir/fl_gleam.cxx.o
+[277/404] Building CXX object src/CMakeFiles/fltk.dir/fl_line_style.cxx.o
+[278/404] Building CXX object src/CMakeFiles/fltk.dir/fl_font.cxx.o
+[279/404] Building CXX object src/CMakeFiles/fltk.dir/fl_labeltype.cxx.o
+[280/404] Building CXX object src/CMakeFiles/fltk.dir/fl_open_uri.cxx.o
+[281/404] Building CXX object src/CMakeFiles/fltk.dir/fl_overlay_visual.cxx.o
+[282/404] Building CXX object src/CMakeFiles/fltk.dir/fl_oval_box.cxx.o
+[283/404] Building CXX object src/CMakeFiles/fltk.dir/fl_gtk.cxx.o
+[284/404] Building CXX object src/CMakeFiles/fltk.dir/fl_draw_image.cxx.o
+[285/404] Building CXX object src/CMakeFiles/fltk.dir/fl_overlay.cxx.o
+[286/404] Building CXX object src/CMakeFiles/fltk.dir/fl_draw.cxx.o
+[287/404] Building CXX object src/CMakeFiles/fltk.dir/fl_plastic.cxx.o
+[288/404] Building CXX object src/CMakeFiles/fltk.dir/fl_round_box.cxx.o
+[289/404] Building CXX object src/CMakeFiles/fltk.dir/fl_read_image.cxx.o
+[290/404] Building CXX object src/CMakeFiles/fltk.dir/fl_rounded_box.cxx.o
+[291/404] Building CXX object src/CMakeFiles/fltk.dir/fl_shadow_box.cxx.o
+[292/404] Building CXX object src/CMakeFiles/fltk.dir/fl_scroll_area.cxx.o
+[293/404] Building CXX object src/CMakeFiles/fltk.dir/fl_set_font.cxx.o
+[294/404] Building CXX object src/CMakeFiles/fltk.dir/fl_rect.cxx.o
+[295/404] Building CXX object src/CMakeFiles/fltk.dir/fl_show_colormap.cxx.o
+[296/404] Building CXX object src/CMakeFiles/fltk.dir/fl_shortcut.cxx.o
+[297/404] Building CXX object src/CMakeFiles/fltk.dir/fl_set_fonts.cxx.o
+[298/404] Building CXX object src/CMakeFiles/fltk.dir/fl_utf8.cxx.o
+[299/404] Building CXX object src/CMakeFiles/fltk.dir/fl_encoding_latin1.cxx.o
+[300/404] Building CXX object src/CMakeFiles/fltk.dir/screen_xywh.cxx.o
+[301/404] Building C object src/CMakeFiles/fltk.dir/flstring.c.o
+[302/404] Building C object src/CMakeFiles/fltk.dir/scandir.c.o
+[303/404] Building C object src/CMakeFiles/fltk.dir/vsnprintf.c.o
+[304/404] Building C object src/CMakeFiles/fltk.dir/xutf8/is_right2left.c.o
+[305/404] Building CXX object src/CMakeFiles/fltk.dir/fl_encoding_mac_roman.cxx.o
+[306/404] Building C object src/CMakeFiles/fltk.dir/numericsort.c.o
+[307/404] Building C object src/CMakeFiles/fltk.dir/xutf8/is_spacing.c.o
+[308/404] Building C object src/CMakeFiles/fltk.dir/xutf8/utf8Input.c.o
+[309/404] Building CXX object src/CMakeFiles/fltk.dir/fl_vertex.cxx.o
+[310/404] Building C object src/CMakeFiles/fltk.dir/xutf8/keysym2Ucs.c.o
+[311/404] Building C object src/CMakeFiles/fltk.dir/xutf8/utf8Utils.c.o
+[312/404] Building C object src/CMakeFiles/fltk.dir/xutf8/case.c.o
+[313/404] Linking CXX shared library lib/libfltk.so.1.3.11
+FAILED: [code=1] lib/libfltk.so.1.3.11 
+: && /usr/bin/c++ -fPIC -O2 -pipe -O3 -DNDEBUG  -shared -Wl,--dependency-file=src/CMakeFiles/fltk_SHARED.dir/link.d -Wl,-soname,libfltk.so.1.3 -o lib/libfltk.so.1.3.11 src/CMakeFiles/fltk_SHARED.dir/Fl.cxx.o src/CMakeFiles/fltk_SHARED.dir/Fl_Adjuster.cxx.o src/CMakeFiles/fltk_SHARED.dir/Fl_Bitmap.cxx.o src/CMakeFiles/fltk_SHARED.dir/Fl_Browser.cxx.o src/CMakeFiles/fltk_SHARED.dir/Fl_Browser_.cxx.o
+/usr/bin/ld: lib/libfltk_cairo.a(Fl_Cairo.cxx.o): warning: relocation against `_ZN2Fl12cairo_state_E' in read-only section `.text.startup'
+/usr/bin/ld: lib/libfltk_cairo.a(Fl_Cairo.cxx.o): relocation R_X86_64_PC32 against symbol `fl_gc' can not be used when making a shared object; recompile with -fPIC
+/usr/bin/ld: final link failed: bad value
+collect2: error: ld returned 1 exit status
+[314/404] Building CXX object src/CMakeFiles/fltk.dir/ps_image.cxx.o
+[315/404] Building CXX object cairo/CMakeFiles/fltk_cairo_SHARED.dir/Fl_Cairo.cxx.o
+[316/404] Building CXX object src/CMakeFiles/fltk.dir/fl_symbols.cxx.o
+[317/404] Building C object src/CMakeFiles/fltk.dir/fl_utf.c.o
+[318/404] Building C object src/CMakeFiles/fltk.dir/xutf8/utf8Wrap.c.o
+ninja: build stopped: subcommand failed.
+emperor-build: fltk: build failed

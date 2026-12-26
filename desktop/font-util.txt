@@ -1,0 +1,5 @@
+status: ok
+version: 1.4.2-1
+package: font-util-1.4.2-1-x86_64.emperor.tar.zst, 35280 bytes, 24 files
+program: /usr/bin/bdftruncate --version gives 0: font-util 1.4.2
+program: /usr/bin/ucs2any --version gives 0: font-util 1.4.2

@@ -1,0 +1,5 @@
+status: ok
+version: 1.4.4-1
+package: xinit-1.4.4-1-x86_64.emperor.tar.zst, 16009 bytes, 6 files
+program: /usr/bin/startx --version gives 1: /usr/bin/startx: line 30: uname: command not found
+program: /usr/bin/xinit --version gives 1: 
