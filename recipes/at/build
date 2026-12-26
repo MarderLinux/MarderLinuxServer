@@ -1,4 +1,4 @@
-./configure --prefix=/usr --sbindir=/usr/bin --without-selinux --with-daemon_username=at --with-daemon_groupname=at
+./configure --prefix=/usr --sbindir=/usr/bin --without-selinux --with-jobdir=/var/spool/atjobs --with-atspool=/var/spool/atspool --with-daemon_username=at --with-daemon_groupname=at
 sed -i 's|^ATJOB_DIR[[:space:]]*=.*|ATJOB_DIR = /var/spool/atjobs|; s|^ATSPOOL_DIR[[:space:]]*=.*|ATSPOOL_DIR = /var/spool/atspool|' Makefile
 make
 install -Dm755 at "$1/usr/bin/at"
