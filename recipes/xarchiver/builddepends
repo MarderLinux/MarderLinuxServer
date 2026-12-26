@@ -1,0 +1,6 @@
+autoconf
+automake
+intltool
+gtk3
+libxslt
+xfce4-dev-tools

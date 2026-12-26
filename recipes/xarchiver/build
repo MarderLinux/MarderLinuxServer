@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --libexecdir=/usr/lib/xfce4
+make
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+./configure $options --disable-vte
+make
+make DESTDIR="$1" install

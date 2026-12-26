@@ -1,0 +1,3 @@
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DWITH_PRIVATE_API=OFF -DWITH_AUDIO=OFF -DWITH_QT6=ON
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build
