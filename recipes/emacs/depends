@@ -6,3 +6,4 @@ gmp
 libxml2
 sqlite
 bash
+systemd-libs
