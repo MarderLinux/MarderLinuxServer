@@ -1,0 +1,3 @@
+status: ok
+version: 2024080801-1
+package: perl-regexp-common-2024080801-1-any.emperor.tar.zst, 104637 bytes, 72 files
