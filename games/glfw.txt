@@ -1,0 +1,3 @@
+status: ok
+version: 3.5.1-2
+package: glfw-3.5.1-2-x86_64.emperor.tar.zst, 142859 bytes, 8 files
