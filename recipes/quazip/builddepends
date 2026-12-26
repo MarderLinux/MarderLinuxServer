@@ -3,3 +3,4 @@ ninja
 qt6-base
 zlib
 bzip2
+qt6-core5compat
