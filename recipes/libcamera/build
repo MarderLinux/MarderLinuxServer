@@ -1,3 +1,0 @@
-meson setup build --prefix=/usr --libdir=lib --libexecdir=lib --buildtype=release --wrap-mode=nodownload -Ddocumentation=disabled -Dgstreamer=disabled -Dqcam=disabled -Dpycamera=disabled -Dlibdw=disabled -Dlibunwind=disabled -Dtracing=disabled -Dudev=enabled -Dcam=enabled -Dv4l2=enabled -Dpipelines=uvcvideo,ipu3,vimc -Dipas=ipu3,vimc
-meson compile -C build -j "$JOBS"
-DESTDIR="$1" meson install -C build --no-rebuild
