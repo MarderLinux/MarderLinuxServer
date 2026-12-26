@@ -1,0 +1,4 @@
+https://ftp.gnu.org/gnu/enscript/enscript-1.6.6.tar.gz
+https://raw.githubusercontent.com/alpinelinux/aports/master/community/enscript/gcc14-implicit-function-declaration.patch
+https://raw.githubusercontent.com/alpinelinux/aports/master/community/enscript/gcc15-getopt.patch
+https://raw.githubusercontent.com/alpinelinux/aports/master/community/enscript/gcc15-regex.patch

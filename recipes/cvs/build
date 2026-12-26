@@ -1,0 +1,3 @@
+./configure $options --without-krb4 --without-gssapi
+make -j "$JOBS"
+make DESTDIR="$1" install
