@@ -13,3 +13,4 @@ libx11
 libxext
 wayland
 hicolor-icon-theme
+bash

@@ -1,3 +1,9 @@
 ./configure $options --disable-introspection --disable-vala --disable-gtk-doc
 make
 make DESTDIR="$1" install
+if [ -f "$1/usr/bin/startxfce4" ]; then
+    sed -i '1s|/bin/sh|/usr/bin/bash|' "$1/usr/bin/startxfce4"
+fi
+if [ -f "$1/usr/bin/xflock4" ]; then
+    sed -i '1s|/bin/sh|/usr/bin/bash|' "$1/usr/bin/xflock4"
+fi

@@ -13,3 +13,6 @@ systemd-libs
 xkeyboard-config
 iso-codes
 nlohmann-json
+cairo
+pango
+gdk-pixbuf

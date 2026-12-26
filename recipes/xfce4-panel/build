@@ -1,3 +1,12 @@
 meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dintrospection=false -Dvala=disabled -Dx11=enabled -Dwayland=enabled -Ddbusmenu=disabled -Dgtk-layer-shell=disabled
 meson compile -C build
 DESTDIR="$1" meson install -C build
+if [ -f "$1/usr/bin/xfce4-popup-applicationsmenu" ]; then
+    sed -i '1s|/bin/sh|/usr/bin/bash|' "$1/usr/bin/xfce4-popup-applicationsmenu"
+fi
+if [ -f "$1/usr/bin/xfce4-popup-directorymenu" ]; then
+    sed -i '1s|/bin/sh|/usr/bin/bash|' "$1/usr/bin/xfce4-popup-directorymenu"
+fi
+if [ -f "$1/usr/bin/xfce4-popup-windowmenu" ]; then
+    sed -i '1s|/bin/sh|/usr/bin/bash|' "$1/usr/bin/xfce4-popup-windowmenu"
+fi
