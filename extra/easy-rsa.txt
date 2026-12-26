@@ -1,0 +1,4 @@
+status: ok
+version: 3.2.5-1
+package: easy-rsa-3.2.5-1-x86_64.emperor.tar.zst, 52503 bytes, 12 files
+program: /usr/bin/easyrsa --version gives 0: EasyRSA Version Information

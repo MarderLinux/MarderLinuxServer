@@ -1,0 +1,77 @@
+status: failed
+version: 2.8.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  cmake 4.5.2-1
+1 packages, 22.2 MB to fetch at most
+Fetching cmake 4.5.2-1
+Installing cmake 4.5.2-1
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    CMAKE_INSTALL_LIBDIR
+    CMAKE_INSTALL_SBINDIR
+
+
+-- Build files have been written to: /build/work/catimg/build/build
+[1/5] Building C object CMakeFiles/catimg.dir/src/sh_utils.c.o
+FAILED: [code=1] CMakeFiles/catimg.dir/src/sh_utils.c.o 
+/usr/bin/cc  -I/build/work/catimg/build/src -O2 -pipe -O3 -DNDEBUG -Wall -Wextra -Os -std=c99 -Wno-unused-result -MD -MT CMakeFiles/catimg.dir/src/sh_utils.c.o -MF CMakeFiles/catimg.dir/src/sh_utils.c.o.d -o CMakeFiles/catimg.dir/src/sh_utils.c.o -c /build/work/catimg/build/src/sh_utils.c
+/build/work/catimg/build/src/sh_utils.c: In function 'read_stdin':
+/build/work/catimg/build/src/sh_utils.c:60:14: error: implicit declaration of function 'fileno' [-Wimplicit-function-declaration]
+   60 |     int fd = fileno(stdin);
+      |              ^~~~~~
+[2/5] Building C object CMakeFiles/catimg.dir/src/catimg.c.o
+FAILED: [code=1] CMakeFiles/catimg.dir/src/catimg.c.o 
+/usr/bin/cc  -I/build/work/catimg/build/src -O2 -pipe -O3 -DNDEBUG -Wall -Wextra -Os -std=c99 -Wno-unused-result -MD -MT CMakeFiles/catimg.dir/src/catimg.c.o -MF CMakeFiles/catimg.dir/src/catimg.c.o.d -o CMakeFiles/catimg.dir/src/catimg.c.o -c /build/work/catimg/build/src/catimg.c
+/build/work/catimg/build/src/catimg.c: In function 'main':
+/build/work/catimg/build/src/catimg.c:181:21: error: implicit declaration of function 'usleep'; did you mean 'sleep'? [-Wimplicit-function-declaration]
+  181 |                     usleep(img.delays[frame - 1] * 10000);
+      |                     ^~~~~~
+      |                     sleep
+[3/5] Building C object CMakeFiles/catimg.dir/src/sh_color.c.o
+In file included from /build/work/catimg/build/src/sh_color.c:4:
+/build/work/catimg/build/src/sh_color.c: In function 'init_hash_colors':
+/build/work/catimg/build/src/sh_color.c:39:60: warning: iteration 246 invokes undefined behavior [-Waggressive-loop-optimizations]
+   39 |                 k = kh_put(uint32_t, hash_colors, color_map[i], &ret);
+      |                                                   ~~~~~~~~~^~~
+/build/work/catimg/build/src/khash.h:464:48: note: in definition of macro 'kh_put'
+  464 | #define kh_put(name, h, k, r) kh_put_##name(h, k, r)
+      |                                                ^
+/build/work/catimg/build/src/sh_color.c:38:27: note: within this loop
+   38 |         for (int i = 0; i < N_COLORS; i++) {
+[4/5] Building C object CMakeFiles/catimg.dir/src/sh_image.c.o
+In file included from /build/work/catimg/build/src/sh_image.c:4:
+/build/work/catimg/build/src/stb_image.h: In function 'stbi__gif_load_next':
+/build/work/catimg/build/src/stb_image.h:6471:84: warning: unused parameter 'req_comp' [-Wunused-parameter]
+ 6471 | static stbi_uc *stbi__gif_load_next(stbi__context *s, stbi__gif *g, int *comp, int req_comp, stbi_uc *two_back)
+      |                                                                                ~~~~^~~~~~~~
+/build/work/catimg/build/src/stb_image.h: In function 'stbi__gif_load':
+/build/work/catimg/build/src/stb_image.h:6695:107: warning: unused parameter 'ri' [-Wunused-parameter]
+ 6695 | static void *stbi__gif_load(stbi__context *s, int *x, int *y, int *comp, int req_comp, stbi__result_info *ri)
+      |                                                                                        ~~~~~~~~~~~~~~~~~~~^~
+/build/work/catimg/build/src/sh_image.c: In function 'img_create':
+/build/work/catimg/build/src/sh_image.c:229:23: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+  229 |         for (uint32_t i = 0, j = 0; j < width*height; i += 4, j++) {
+      |                       ^
+ninja: build stopped: subcommand failed.
+emperor-build: catimg: build failed

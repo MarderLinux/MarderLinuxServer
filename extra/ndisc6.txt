@@ -1,0 +1,124 @@
+status: failed
+version: 1.0.9-1
+failed at: build
+
+checking how to run the C preprocessor... gcc -E
+checking for egrep -e... /usr/bin/grep -E
+checking for ELF binary format... yes
+checking for the common suffixes of directories in the library search path... lib,lib,lib64
+checking for CFPreferencesCopyAppValue... no
+checking for CFLocaleCopyPreferredLanguages... no
+checking for GNU gettext in libc... yes
+checking whether to use NLS... yes
+checking where the gettext function comes from... libc
+configure: checking header files...
+checking whether to enable assertions... yes
+configure: checking library functions...
+checking for getopt.h... yes
+checking for library containing getopt_long... none required
+checking for fdatasync... yes
+checking for inet6_rth_add... yes
+checking for ppoll... yes
+checking for library containing socket... none required
+checking for library containing inet_ntop... none required
+configure: checking optional features...
+checking if installed programs should be setuid... no
+configure: writing results...
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating po/Makefile.in
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing po-directories commands
+config.status: creating po/Makefile
+configure: WARNING: unrecognized options: --disable-static
+make  all-recursive
+make[1]: Entering directory '/build/work/ndisc6/build'
+Making all in po
+make[2]: Entering directory '/build/work/ndisc6/build/po'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/ndisc6/build/po'
+make[2]: Entering directory '/build/work/ndisc6/build'
+  ALIAS    tcpspray6
+  ALIAS    addr2name
+  SED      dnssort
+  SED      merge-hook
+  ALIAS    tracert6
+  SED      doc/rdnssd.8
+  CC       src/tcpspray.o
+  CC       compat/dummy.o
+  CC       src/addrinfo.o
+  CC       src/tcptraceroute6-tcptraceroute.o
+  CC       src/ndisc.o
+  CC       src/rdisc6-ndisc.o
+  CC       src/traceroute.o
+  CC       src/trace-tcp.o
+  CC       src/trace-udp.o
+  CC       src/trace-icmp.o
+  CC       rdnss/rdnssd.o
+  CC       rdnss/icmp.o
+  CC       rdnss/netlink.o
+  AR       libcompat.a
+  CCLD     name2addr
+  CCLD     tcptraceroute6
+  CCLD     ndisc6
+  CCLD     rdisc6
+  CCLD     tcpspray
+  CCLD     rltraceroute6
+  CCLD     rdnssd
+make[2]: Leaving directory '/build/work/ndisc6/build'
+make[1]: Leaving directory '/build/work/ndisc6/build'
+Making install in po
+make[1]: Entering directory '/build/work/ndisc6/build/po'
+installing cs.gmo as /build/work/ndisc6/stage/usr/share/locale/cs/LC_MESSAGES/ndisc6.mo
+installing de.gmo as /build/work/ndisc6/stage/usr/share/locale/de/LC_MESSAGES/ndisc6.mo
+installing en.gmo as /build/work/ndisc6/stage/usr/share/locale/en/LC_MESSAGES/ndisc6.mo
+installing en_GB.gmo as /build/work/ndisc6/stage/usr/share/locale/en_GB/LC_MESSAGES/ndisc6.mo
+installing fr.gmo as /build/work/ndisc6/stage/usr/share/locale/fr/LC_MESSAGES/ndisc6.mo
+installing ka.gmo as /build/work/ndisc6/stage/usr/share/locale/ka/LC_MESSAGES/ndisc6.mo
+installing sv.gmo as /build/work/ndisc6/stage/usr/share/locale/sv/LC_MESSAGES/ndisc6.mo
+make[1]: Leaving directory '/build/work/ndisc6/build/po'
+make[1]: Entering directory '/build/work/ndisc6/build'
+make[2]: Entering directory '/build/work/ndisc6/build'
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/etc/rdnssd'
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/usr/share/man/man1'
+ /usr/bin/install -c tcpspray6 dnssort addr2name '/build/work/ndisc6/stage/usr/bin'
+ /usr/bin/install -c tracert6 '/build/work/ndisc6/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/usr/bin'
+ /usr/bin/install -c merge-hook '/build/work/ndisc6/stage/etc/rdnssd'
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 doc/addr2name.1 doc/dnssort.1 doc/tcpspray.1 '/build/work/ndisc6/stage/usr/share/man/man1'
+  /usr/bin/install -c tcpspray name2addr '/build/work/ndisc6/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/usr/bin'
+ /usr/bin/install -c -m 644 doc/ndisc6.8 doc/rdisc6.8 doc/rltraceroute6.8 doc/rdnssd.8 '/build/work/ndisc6/stage/usr/share/man/man8'
+  /usr/bin/install -c tcptraceroute6 '/build/work/ndisc6/stage/usr/bin'
+  /usr/bin/install -c ndisc6 rdisc6 rltraceroute6 '/build/work/ndisc6/stage/usr/bin'
+make  install-data-hook
+ /usr/bin/mkdir -p '/build/work/ndisc6/stage/usr/bin'
+  /usr/bin/install -c rdnssd '/build/work/ndisc6/stage/usr/bin'
+make[3]: Entering directory '/build/work/ndisc6/build'
+inst=`echo rltraceroute6 | sed 's,x,x,'`; \
+cd "/build/work/ndisc6/stage/usr/share/man/man8" && \
+for a in tcptraceroute6 tracert6; do \
+	ln -sf -- "${inst}.8" "$a.8" ; \
+done
+make  install-exec-hook
+make[3]: Entering directory '/build/work/ndisc6/build'
+make[3]: Nothing to be done for 'install-exec-hook'.
+make[3]: Leaving directory '/build/work/ndisc6/build'
+inst=`echo tcpspray | sed 's,x,x,'`; \
+cd "/build/work/ndisc6/stage/usr/share/man/man1" && \
+ln -sf -- "${inst}.1" "tcpspray6.1"
+inst=`echo addr2name | sed 's,x,x,'`; \
+cd "/build/work/ndisc6/stage/usr/share/man/man1" && \
+ln -sf -- "${inst}.1" "name2addr.1"
+/bin/sh /build/work/ndisc6/build/admin/install-sh -d -- /build/work/ndisc6/stage/var/run/rdnssd
+chown -- nobody /build/work/ndisc6/stage/var/run/rdnssd
+make[3]: Leaving directory '/build/work/ndisc6/build'
+make[2]: Leaving directory '/build/work/ndisc6/build'
+make[1]: Leaving directory '/build/work/ndisc6/build'
+emperor-build: ndisc6: files in /var/run are not allowed

@@ -1,0 +1,14 @@
+status: ok
+version: 2.3.3-1
+package: vde2-2.3.3-1-x86_64.emperor.tar.zst, 190671 bytes, 52 files
+program: /usr/bin/dpipe --version gives 1: unknown option --version
+program: /usr/bin/unixcmd --version gives 139: 
+program: /usr/bin/vde_autolink --version gives 255: /usr/bin/vde_autolink: unrecognized option '--version'
+program: /usr/bin/vde_over_ns --version gives 64: /usr/bin/vde_over_ns: invalid option -- '-'
+program: /usr/bin/vde_pcapplug --version gives 255: /usr/bin/vde_pcapplug: unrecognized option '--version'
+program: /usr/bin/vde_plug --version gives 255: /usr/bin/vde_plug: unrecognized option '--version'
+program: /usr/bin/vde_plug2tap --version gives 255: /usr/bin/vde_plug2tap: unrecognized option '--version'
+program: /usr/bin/vde_router --version gives 1: /usr/bin/vde_router: unrecognized option '--version'
+program: /usr/bin/vde_switch --version gives 0: VDE 2.3.3
+program: /usr/bin/vdeterm --version gives 255: Socket connecting error: No such file or directory
+program: /usr/bin/wirefilter --version gives 1: /usr/bin/wirefilter: unrecognized option '--version'

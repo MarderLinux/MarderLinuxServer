@@ -1,0 +1,6 @@
+status: failed
+version: 0.12-1
+failed at: check of the recipe
+
+== check of the recipe
+startup-notification: there is no recipe libx11 in depends

@@ -1,0 +1,61 @@
+commit 4fbf5a76f68a62df90cd02ee3b28b8a33e850a55
+ok 31, failed 27
+
+failed catdoc 0.95-1 failed at: sources
+failed catimg 2.8.0-1 failed at: build
+failed cmus 2.13.1-1 failed at: check of the recipe
+failed dmenu 5.4-1 failed at: check of the recipe
+failed dwm 6.8-1 failed at: check of the recipe
+failed enca 1.19-1 failed at: test in a clean system
+failed gpicview 0.3.1-1 failed at: check of the recipe
+failed herbstluftwm 0.9.6-1 failed at: check of the recipe
+failed html2text 2.4.0-1 failed at: test in a clean system
+failed imlib2 1.12.6-2 failed at: check of the recipe
+failed libao 1.2.2-1 failed at: check of the recipe
+failed libdnet 1.18.2-1 failed at: build
+failed libnet 1.3-1 failed at: test in a clean system
+failed links 2.30-1 failed at: build
+failed lxappearance 0.6.3-1 failed at: check of the recipe
+failed mpc 0.36-1 failed at: check of the recipe
+failed ndisc6 1.0.9-1 failed at: build
+failed nsxiv 34-1 failed at: check of the recipe
+failed scrot 2.0.0-1 failed at: check of the recipe
+failed sdparm 1.12-1 failed at: sources
+failed slock 1.7-1 failed at: check of the recipe
+failed startup-notification 0.12-1 failed at: check of the recipe
+failed tint2 17.1.3-1 failed at: check of the recipe
+failed volumeicon 0.5.1-1 failed at: check of the recipe
+failed vorbis-tools 1.4.3-1 failed at: check of the recipe
+failed wavemon 0.9.7-1 failed at: build
+failed xdo 0.5.7-1 failed at: check of the recipe
+ok boxes 2.3.1-1 
+ok bwm-ng 0.6.3-1 
+ok cdrdao 1.2.6-1 
+ok darkstat 3.0.722-1 
+ok dumb-init 1.2.5-1 
+ok easy-rsa 3.2.5-1 
+ok f3 10.0-1 
+ok flashrom 1.8.0-1 
+ok fuse-overlayfs 1.18-1 
+ok giflib 6.1.3-1 
+ok hostapd 2.12.2-1 
+ok i2c-tools 4.4-1 
+ok knock 0.8.2-1 
+ok libexif 0.6.26-1 
+ok microsocks 1.0.5-1 
+ok nbtscan 1.7.2-1 
+ok nilfs-utils 2.3.0-1 
+ok par2cmdline 2.0.0-1 
+ok recode 3.7.17-1 
+ok reptyr 0.10.0-1 
+ok sipcalc 1.1.6-1 
+ok slirp4netns 1.3.8-1 
+ok squashfs-tools-ng 1.3.2-1 
+ok torsocks 2.5.0-1 
+ok txt2man 1.7.1-1 
+ok uncrustify 0.84.0-1 
+ok unrtf 0.21.13-1 
+ok uptimed 0.4.7-1 
+ok vde2 2.3.3-1 
+ok yadm 3.5.0-1 
+ok yash 2.61-1 

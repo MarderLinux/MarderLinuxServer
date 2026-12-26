@@ -1,0 +1,4 @@
+status: ok
+version: 0.6.3-1
+package: bwm-ng-0.6.3-1-x86_64.emperor.tar.zst, 37572 bytes, 4 files
+program: /usr/bin/bwm-ng --version gives 0: Bandwidth Monitor NG (bwm-ng) v0.6.3

@@ -1,0 +1,124 @@
+status: failed
+version: 1.19-1
+failed at: test in a clean system
+
+make[2]: Leaving directory '/build/work/enca/build/test'
+make[2]: Entering directory '/build/work/enca/build'
+make[2]: Leaving directory '/build/work/enca/build'
+make[1]: Leaving directory '/build/work/enca/build'
+Making install in tools
+make[1]: Entering directory '/build/work/enca/build/tools'
+make  install-am
+make[2]: Entering directory '/build/work/enca/build/tools'
+make[3]: Entering directory '/build/work/enca/build/tools'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/enca/build/tools'
+make[2]: Leaving directory '/build/work/enca/build/tools'
+make[1]: Leaving directory '/build/work/enca/build/tools'
+Making install in script
+make[1]: Entering directory '/build/work/enca/build/script'
+make[2]: Entering directory '/build/work/enca/build/script'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/enca/stage/usr/lib/enca/extconv'
+ /usr/bin/install -c cstocs map piconv recode umap '/build/work/enca/stage/usr/lib/enca/extconv'
+make[2]: Leaving directory '/build/work/enca/build/script'
+make[1]: Leaving directory '/build/work/enca/build/script'
+Making install in lib
+make[1]: Entering directory '/build/work/enca/build/lib'
+make[2]: Entering directory '/build/work/enca/build/lib'
+ /usr/bin/mkdir -p '/build/work/enca/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/enca/stage/usr/include'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libenca.la '/build/work/enca/stage/usr/lib'
+ /usr/bin/install -c -m 644 enca.h '/build/work/enca/stage/usr/include'
+libtool: install: /usr/bin/install -c .libs/libenca.so.0.5.1 /build/work/enca/stage/usr/lib/libenca.so.0.5.1
+libtool: install: (cd /build/work/enca/stage/usr/lib && { ln -s -f libenca.so.0.5.1 libenca.so.0 || { rm -f libenca.so.0 && ln -s libenca.so.0.5.1 libenca.so.0; }; })
+libtool: install: (cd /build/work/enca/stage/usr/lib && { ln -s -f libenca.so.0.5.1 libenca.so || { rm -f libenca.so && ln -s libenca.so.0.5.1 libenca.so; }; })
+libtool: install: /usr/bin/install -c .libs/libenca.lai /build/work/enca/stage/usr/lib/libenca.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[2]: Leaving directory '/build/work/enca/build/lib'
+make[1]: Leaving directory '/build/work/enca/build/lib'
+Making install in src
+make[1]: Entering directory '/build/work/enca/build/src'
+make  install-am
+make[2]: Entering directory '/build/work/enca/build/src'
+make[3]: Entering directory '/build/work/enca/build/src'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/enca/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c enca '/build/work/enca/stage/usr/bin'
+libtool: warning: '../lib/libenca.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/enca /build/work/enca/stage/usr/bin/enca
+make  install-exec-hook
+make[4]: Entering directory '/build/work/enca/build/src'
+cd /build/work/enca/stage/usr/bin; \
+inst1=`echo enca | sed 's,x,x,'`; \
+inst2=`echo enconv | sed 's,x,x,'`; \
+ln -s -f $inst1 $inst2
+make[4]: Leaving directory '/build/work/enca/build/src'
+make[3]: Leaving directory '/build/work/enca/build/src'
+make[2]: Leaving directory '/build/work/enca/build/src'
+make[1]: Leaving directory '/build/work/enca/build/src'
+Making install in devel-docs
+make[1]: Entering directory '/build/work/enca/build/devel-docs'
+make[2]: Entering directory '/build/work/enca/build/devel-docs'
+make[2]: Nothing to be done for 'install-exec-am'.
+/bin/sh ../mkinstalldirs /build/work/enca/stage/usr/share/gtk-doc/html/libenca
+mkdir -p -- /build/work/enca/stage/usr/share/gtk-doc/html/libenca
+(installfiles=`echo ./html/*.html`; \
+if test "$installfiles" = './html/*.html'; \
+then echo '-- Nothing to install' ; \
+else \
+  for i in $installfiles; do \
+    echo '-- Installing '$i ; \
+    /usr/bin/install -c -m 644 $i /build/work/enca/stage/usr/share/gtk-doc/html/libenca; \
+  done; \
+  echo '-- Installing ./html/index.sgml' ; \
+  /usr/bin/install -c -m 644 ./html/index.sgml /build/work/enca/stage/usr/share/gtk-doc/html/libenca; \
+  echo '-- Installing ./html/libenca.devhelp2' ; \
+  /usr/bin/install -c -m 644 ./html/libenca.devhelp2 /build/work/enca/stage/usr/share/gtk-doc/html/libenca; \
+fi)
+-- Installing ./html/ch01.html
+-- Installing ./html/index.html
+-- Installing ./html/libenca-Analyser.html
+-- Installing ./html/libenca-Auxiliary-Functions.html
+-- Installing ./html/libenca-Charsets-and-Surfaces.html
+-- Installing ./html/libenca-Typedefs-and-Constants.html
+-- Installing ./html/index.sgml
+-- Installing ./html/libenca.devhelp2
+make[2]: Leaving directory '/build/work/enca/build/devel-docs'
+make[1]: Leaving directory '/build/work/enca/build/devel-docs'
+Making install in test
+make[1]: Entering directory '/build/work/enca/build/test'
+make[2]: Entering directory '/build/work/enca/build/test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/enca/build/test'
+make[1]: Leaving directory '/build/work/enca/build/test'
+make[1]: Entering directory '/build/work/enca/build'
+make[2]: Entering directory '/build/work/enca/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/enca/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/enca/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 enca.pc '/build/work/enca/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 man/enca.1 '/build/work/enca/stage/usr/share/man/man1'
+make  install-data-hook
+make[3]: Entering directory '/build/work/enca/build'
+cd /build/work/enca/stage/usr/share/man/man1; \
+inst1=`echo enca | sed 's,x,x,'`.1; \
+inst2=`echo enconv | sed 's,x,x,'`.1; \
+ln -s -f $inst1 $inst2
+make[3]: Leaving directory '/build/work/enca/build'
+make[2]: Leaving directory '/build/work/enca/build'
+make[1]: Leaving directory '/build/work/enca/build'
+/build/output/enca-1.19-1-x86_64.emperor.tar.zst
+== test in a clean system
+  enca 1.19-1
+1 packages, 0.0 MB to fetch at most
+Installing enca 1.19-1
+Installed without conflicts.
+missing program: /usr/lib/enca/extconv/cstocs needs /bin/sh
+missing program: /usr/lib/enca/extconv/map needs /bin/sh
+missing program: /usr/lib/enca/extconv/piconv needs /bin/sh
+missing program: /usr/lib/enca/extconv/recode needs /bin/sh
+missing program: /usr/lib/enca/extconv/umap needs /bin/sh
+Add the packages with these files to depends.

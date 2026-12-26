@@ -1,0 +1,6 @@
+status: failed
+version: 34-1
+failed at: check of the recipe
+
+== check of the recipe
+nsxiv: there is no recipe fontconfig in depends

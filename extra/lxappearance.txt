@@ -1,0 +1,6 @@
+status: failed
+version: 0.6.3-1
+failed at: check of the recipe
+
+== check of the recipe
+lxappearance: there is no recipe gtk3 in depends

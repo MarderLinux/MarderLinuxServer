@@ -1,0 +1,4 @@
+status: ok
+version: 3.7.17-1
+package: recode-3.7.17-1-x86_64.emperor.tar.zst, 489885 bytes, 41 files
+program: /usr/bin/recode --version gives 0: recode 3.7.17

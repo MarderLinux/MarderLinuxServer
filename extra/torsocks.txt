@@ -1,0 +1,4 @@
+status: ok
+version: 2.5.0-1
+package: torsocks-2.5.0-1-x86_64.emperor.tar.zst, 60941 bytes, 11 files
+program: /usr/bin/torsocks --version gives 0: Torsocks 2.5.0

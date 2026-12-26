@@ -1,0 +1,6 @@
+status: failed
+version: 1.12.6-2
+failed at: check of the recipe
+
+== check of the recipe
+imlib2: there is no recipe libx11 in depends

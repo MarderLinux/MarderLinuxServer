@@ -1,0 +1,124 @@
+status: failed
+version: 1.3-1
+failed at: test in a clean system
+
+    Host OS ....................... linux-gnu
+    Prefix ........................ /usr
+
+    Cross-compiling ............... no
+    Compiler is GNU (compatible) .. yes
+    CC ............................ gcc
+    CFLAGS ........................ -O2 -pipe -D_DEFAULT_SOURCE=1
+    LD ............................ /usr/bin/ld -m elf_x86_64
+    LDFLAGS ....................... 
+    LIBS .......................... 
+
+    Link Layer .................... linux
+    Shared Libraries .............. yes
+    Static Libraries .............. no
+    PIC ........................... yes
+    Build Sample Programs ......... no
+    Build Doxygen documentation.... no
+    Run Unit Tests................. no
+
+To override options
+
+	./configure --help
+
+Report bugs to https://github.com/libnet/libnet/issues
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+To disable silent build and print the full command line of every stage
+
+	make V=1
+
+Making all in include
+make  all-am
+Making all in src
+  CC       libnet_asn1.lo
+  CC       libnet_build_802.1q.lo
+  CC       libnet_build_802.1x.lo
+  CC       libnet_build_802.2.lo
+  CC       libnet_build_802.3.lo
+  CC       libnet_build_arp.lo
+  CC       libnet_build_bgp.lo
+  CC       libnet_build_cdp.lo
+  CC       libnet_build_data.lo
+  CC       libnet_build_dhcp.lo
+  CC       libnet_build_dns.lo
+  CC       libnet_build_ethernet.lo
+  CC       libnet_build_fddi.lo
+  CC       libnet_build_gre.lo
+  CC       libnet_build_hsrp.lo
+  CC       libnet_build_icmp.lo
+  CC       libnet_build_igmp.lo
+  CC       libnet_build_ip.lo
+  CC       libnet_build_ipsec.lo
+  CC       libnet_build_isl.lo
+  CC       libnet_build_link.lo
+  CC       libnet_build_mpls.lo
+  CC       libnet_build_ntp.lo
+  CC       libnet_build_ospf.lo
+  CC       libnet_build_rip.lo
+  CC       libnet_build_rpc.lo
+  CC       libnet_build_sebek.lo
+  CC       libnet_build_snmp.lo
+  CC       libnet_build_stp.lo
+  CC       libnet_build_udld.lo
+  CC       libnet_build_tcp.lo
+  CC       libnet_build_token_ring.lo
+  CC       libnet_build_udp.lo
+  CC       libnet_build_vrrp.lo
+  CC       libnet_build_lldp.lo
+  CC       libnet_advanced.lo
+  CC       libnet_checksum.lo
+  CC       libnet_cq.lo
+  CC       libnet_crc.lo
+  CC       libnet_error.lo
+  CC       libnet_if_addr.lo
+  CC       libnet_init.lo
+  CC       libnet_internal.lo
+  CC       libnet_pblock.lo
+  CC       libnet_port_list.lo
+  CC       libnet_prand.lo
+  CC       libnet_raw.lo
+  CC       libnet_resolve.lo
+  CC       libnet_version.lo
+  CC       libnet_write.lo
+  CC       libnet_link_linux.lo
+  CCLD     libnet.la
+Making all in win32
+make[1]: Nothing to be done for 'all'.
+make[1]: Nothing to be done for 'all-am'.
+Making install in include
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libnet/stage/usr/include'
+ /usr/bin/install -c -m 644  libnet.h '/build/work/libnet/stage/usr/include/.'
+ /usr/bin/mkdir -p '/build/work/libnet/stage/usr/include/libnet'
+ /usr/bin/install -c -m 644  libnet/libnet-asn1.h libnet/libnet-functions.h libnet/libnet-headers.h libnet/libnet-macros.h libnet/libnet-structures.h libnet/libnet-types.h '/build/work/libnet/stage/usr/include/libnet'
+Making install in src
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/libnet/stage/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libnet.la '/build/work/libnet/stage/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libnet.so.9.0.0 /build/work/libnet/stage/usr/lib/libnet.so.9.0.0
+libtool: install: (cd /build/work/libnet/stage/usr/lib && { ln -s -f libnet.so.9.0.0 libnet.so.9 || { rm -f libnet.so.9 && ln -s libnet.so.9.0.0 libnet.so.9; }; })
+libtool: install: (cd /build/work/libnet/stage/usr/lib && { ln -s -f libnet.so.9.0.0 libnet.so || { rm -f libnet.so && ln -s libnet.so.9.0.0 libnet.so; }; })
+libtool: install: /usr/bin/install -c .libs/libnet.lai /build/work/libnet/stage/usr/lib/libnet.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+Making install in win32
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/libnet/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/libnet/stage/usr/share/doc/libnet'
+ /usr/bin/mkdir -p '/build/work/libnet/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 README.md ChangeLog.md LICENSE '/build/work/libnet/stage/usr/share/doc/libnet'
+ /usr/bin/install -c libnet-config '/build/work/libnet/stage/usr/bin'
+ /usr/bin/install -c -m 644 libnet.pc '/build/work/libnet/stage/usr/lib/pkgconfig'
+/build/output/libnet-1.3-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libnet 1.3-1
+1 packages, 0.0 MB to fetch at most
+Installing libnet 1.3-1
+Installed without conflicts.
+missing program: /usr/bin/libnet-config needs /bin/sh
+Add the packages with these files to depends.

@@ -1,0 +1,4 @@
+status: ok
+version: 3.0.722-1
+package: darkstat-3.0.722-1-x86_64.emperor.tar.zst, 69877 bytes, 4 files
+program: /usr/bin/darkstat --version gives 0: darkstat 3.0.722 (using libpcap version 1.11.1 (64-bit time_t, with TPACKET_V3))
