@@ -1,4 +1,4 @@
 ./autogen.sh
-./configure $options
+./configure $options --without-libnvme
 make -j "$JOBS"
 make DESTDIR="$1" install

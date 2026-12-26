@@ -1,3 +1,0 @@
-make -j "$JOBS"
-make DESTDIR="$1" PREFIX=/usr install
-[ ! -d "$1/usr/games" ] || { mkdir -p "$1/usr/bin"; mv "$1/usr/games/"* "$1/usr/bin/"; rmdir "$1/usr/games"; }

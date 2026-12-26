@@ -8,6 +8,7 @@ libxdamage
 libxext
 libxfixes
 libxft
+libxi
 libxinerama
 lua
 ncurses

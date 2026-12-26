@@ -1,4 +1,5 @@
 autoreconf -fi
+export ac_cv_sys_file_offset_bits=64
 CFLAGS="$CFLAGS -std=gnu17" ./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install
