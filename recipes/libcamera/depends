@@ -1,0 +1,6 @@
+libcamera-base
+libcamera-ipa
+glibc
+gcc-libs
+systemd-libs
+libyaml

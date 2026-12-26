@@ -1,0 +1,9 @@
+meson
+ninja
+pkgconf
+python
+python-yaml
+python-jinja2
+openssl
+systemd-libs
+libyaml

@@ -1,0 +1,4 @@
+libv4l
+glibc
+gcc-libs
+systemd-libs
