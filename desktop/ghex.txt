@@ -1,80 +1,124 @@
 status: failed
-version: 50.4-1
+version: 50.4-2
 failed at: build
 
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-The Meson build system
-Version: 1.13.1
-Source dir: /build/work/ghex/build
-Build dir: /build/work/ghex/build/build
-Build type: native build
-Project name: ghex
-Project version: 50.4
-C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
-C linker for the host machine: cc ld.bfd 2.47.20260726
-Host machine cpu family: x86_64
-Host machine cpu: x86_64
-Program g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
-Program vapigen found: YES (/usr/bin/vapigen)
-Compiler for C supports arguments -Wno-unused-variable: YES 
-Compiler for C supports arguments -Wno-unused-parameter: YES 
-Compiler for C supports arguments -Werror=implicit: YES 
-Compiler for C supports arguments -Wformat=2: YES 
-Message: Checking dependencies for `mmap` buffer backend...
-Has header "unistd.h" : YES 
-Has header "fcntl.h" : YES 
-Has header "sys/stat.h" : YES 
-Has header "sys/mman.h" : YES 
-Checking for function "mmap" : YES 
-Checking for function "mremap" : YES 
-Message: ...DONE
-Message: Checking dependencies for `direct` buffer backend...
-Has header "unistd.h" : YES (cached)
-Has header "fcntl.h" : YES (cached)
-Has header "sys/ioctl.h" : YES 
-Has header "linux/fs.h" : YES 
-Message: ...DONE
-Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
-Run-time dependency gmodule-2.0 found: YES 2.90.3
-Run-time dependency glib-2.0 found: YES 2.90.3
-Run-time dependency gio-2.0 found: YES 2.90.3
-Run-time dependency gtk4 found: YES 4.24.2
-Run-time dependency libadwaita-1 found: YES 1.10.0
-Configuring config.h using configuration
-Compiler for C supports link arguments -Wl,--no-undefined: YES 
-Configuring ghex-application-window.ui using configuration
-Configuring libgtkhex.gresource.xml using configuration
-Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
-Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
-Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
-Configuring ghex.gresource.xml using configuration
-Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
-Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
-Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
-Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
-Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
-Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
-Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
-Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
-Configuring org.gnome.GHex.desktop.in using configuration
-Program msgfmt found: YES (/usr/bin/msgfmt)
-Program desktop-file-validate found: NO
-Configuring gtkhex-4.pc using configuration
-Configuring org.gnome.GHex.gschema.xml using configuration
-Configuring org.gnome.GHex.metainfo.xml.in using configuration
-Program appstreamcli found: NO
-Configuring org.gnome.GHex.service using configuration
-Program gi-docgen found: NO
-Program msginit found: YES (/usr/bin/msginit)
-Program msgmerge found: YES (/usr/bin/msgmerge)
-Program xgettext found: YES (/usr/bin/xgettext)
-Program itstool found: NO
-
-help/meson.build:19:6: ERROR: Program 'itstool' not found or not executable
-
-A full log can be found at /build/work/ghex/build/build/meson-logs/meson-log.txt
-emperor-build: ghex: build failed
+Installing help/ru/tools-chartable.page to /build/work/ghex/stage/usr/share/help/ru/ghex
+Installing help/ru/tools-converter.page to /build/work/ghex/stage/usr/share/help/ru/ghex
+Installing help/ru/legal.xml to /build/work/ghex/stage/usr/share/help/ru/ghex
+Installing help/sl/advanced-clipboard.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/advanced-marks.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/basics-create-new-file.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/basics-edit-file.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/basics-find-replace.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/basics-open-file.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/basics-save-file.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/conf-grouptype.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/conf-preferences.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/index.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/tools-chartable.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/tools-converter.page to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sl/legal.xml to /build/work/ghex/stage/usr/share/help/sl/ghex
+Installing help/sr/advanced-clipboard.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/advanced-marks.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/basics-create-new-file.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/basics-edit-file.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/basics-find-replace.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/basics-open-file.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/basics-save-file.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/conf-grouptype.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/conf-preferences.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/index.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/tools-chartable.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/tools-converter.page to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sr/legal.xml to /build/work/ghex/stage/usr/share/help/sr/ghex
+Installing help/sv/advanced-clipboard.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/advanced-marks.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/basics-create-new-file.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/basics-edit-file.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/basics-find-replace.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/basics-open-file.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/basics-save-file.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/conf-grouptype.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/conf-preferences.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/index.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/tools-chartable.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/tools-converter.page to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/sv/legal.xml to /build/work/ghex/stage/usr/share/help/sv/ghex
+Installing help/th/advanced-clipboard.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/advanced-marks.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/basics-create-new-file.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/basics-edit-file.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/basics-find-replace.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/basics-open-file.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/basics-save-file.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/conf-grouptype.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/conf-preferences.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/index.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/tools-chartable.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/tools-converter.page to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/th/legal.xml to /build/work/ghex/stage/usr/share/help/th/ghex
+Installing help/uk/advanced-clipboard.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/advanced-marks.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/basics-create-new-file.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/basics-edit-file.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/basics-find-replace.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/basics-open-file.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/basics-save-file.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/conf-grouptype.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/conf-preferences.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/index.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/tools-chartable.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/tools-converter.page to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/uk/legal.xml to /build/work/ghex/stage/usr/share/help/uk/ghex
+Installing help/zh_CN/advanced-clipboard.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/advanced-marks.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/basics-create-new-file.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/basics-edit-file.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/basics-find-replace.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/basics-open-file.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/basics-save-file.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/conf-grouptype.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/conf-preferences.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/index.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/tools-chartable.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/tools-converter.page to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_CN/legal.xml to /build/work/ghex/stage/usr/share/help/zh_CN/ghex
+Installing help/zh_TW/advanced-clipboard.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/advanced-marks.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/basics-create-new-file.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/basics-edit-file.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/basics-find-replace.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/basics-open-file.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/basics-save-file.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/conf-grouptype.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/conf-preferences.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/index.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/tools-chartable.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/tools-converter.page to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing help/zh_TW/legal.xml to /build/work/ghex/stage/usr/share/help/zh_TW/ghex
+Installing /build/work/ghex/build/src/gtkhex-paste-data.h to /build/work/ghex/stage/usr/include/gtkhex-4
+Installing /build/work/ghex/build/src/gtkhex.h to /build/work/ghex/stage/usr/include/gtkhex-4
+Installing /build/work/ghex/build/src/hex-buffer-iface.h to /build/work/ghex/stage/usr/include/gtkhex-4
+Installing /build/work/ghex/build/src/hex-document.h to /build/work/ghex/stage/usr/include/gtkhex-4
+Installing /build/work/ghex/build/build/data/gtkhex-4.pc to /build/work/ghex/stage/usr/lib/pkgconfig
+Installing /build/work/ghex/build/build/data/org.gnome.GHex.gschema.xml to /build/work/ghex/stage/usr/share/glib-2.0/schemas
+Installing /build/work/ghex/build/build/data/org.gnome.GHex.service to /build/work/ghex/stage/usr/share/dbus-1/services
+Installing /build/work/ghex/build/help/C/advanced-clipboard.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/advanced-marks.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/basics-create-new-file.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/basics-edit-file.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/basics-find-replace.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/basics-open-file.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/basics-save-file.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/conf-grouptype.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/conf-preferences.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/index.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/tools-chartable.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/tools-converter.page to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing /build/work/ghex/build/help/C/legal.xml to /build/work/ghex/stage/usr/share/help/C/ghex
+Installing symlink pointing to libgtkhex-4.so.1.12.1 to /build/work/ghex/stage/usr/lib/libgtkhex-4.so.1
+Installing symlink pointing to libgtkhex-4.so.1 to /build/work/ghex/stage/usr/lib/libgtkhex-4.so
+Skipping custom install script because DESTDIR is set '/usr/bin/glib-compile-schemas /usr/share/glib-2.0/schemas'
+Skipping custom install script because DESTDIR is set '/usr/bin/gtk4-update-icon-cache -q -t -f /usr/share/icons/hicolor'
+Skipping custom install script because DESTDIR is set 'update-desktop-database'
+emperor-build: ghex-backends: the package is empty

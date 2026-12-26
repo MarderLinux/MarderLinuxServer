@@ -1,5 +1,5 @@
 status: failed
-version: 2.1.10-3
+version: 2.1.10-4
 failed at: build
 
 Compiler for C supports arguments -Woverride-init: YES 
@@ -117,8 +117,8 @@ Configuring fwupd.spec.in using configuration
 Program uswid found: NO
 Configuring 35_fwupd using configuration
 
-plugins/uefi-capsule/meson.build:83:4: ERROR: Problem encountered: Error: missing dependency python gobject introspection (python3-gi)
-Error: missing dependency python cairo (python3-cairo)
+plugins/uefi-capsule/meson.build:83:4: ERROR: Problem encountered: Error: missing pango gobject introspection library
+Error: missing pangocairo gobject introspection library
 
 A full log can be found at /build/work/fwupd/build/build/meson-logs/meson-log.txt
 emperor-build: fwupd: build failed
