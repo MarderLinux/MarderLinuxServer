@@ -1,0 +1,7 @@
+status: failed
+version: 3.10.9-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-contourpy is not installed

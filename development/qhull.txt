@@ -1,0 +1,9 @@
+status: ok
+version: 2020.2-1
+package: qhull-2020.2-1-x86_64.emperor.tar.zst, 1225337 bytes, 111 files
+program: /usr/bin/qconvex --version gives 0: 
+program: /usr/bin/qdelaunay --version gives 0: 
+program: /usr/bin/qhalf --version gives 0: 
+program: /usr/bin/qhull --version gives 0: 
+program: /usr/bin/qvoronoi --version gives 0: 
+program: /usr/bin/rbox --version gives 1: QH6352 rbox error: unknown flag at '-version'.

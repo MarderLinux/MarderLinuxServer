@@ -1,0 +1,40 @@
+status: failed
+version: 2.8.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libogg 1.3.6-1
+  libvorbis 1.3.7-1
+2 packages, 0.6 MB to fetch at most
+Fetching libogg 1.3.6-1
+Fetching libvorbis 1.3.7-1
+Installing libogg 1.3.6-1
+Installing libvorbis 1.3.7-1
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring SDL2_mixer 2.8.2
+-- Performing Test HAVE_WL_NO_UNDEFINED
+-- Performing Test HAVE_WL_NO_UNDEFINED - Success
+-- Looking for fork
+-- Looking for fork - found
+-- Using system vorbisfile
+-- Found Vorbis: /usr/lib/libvorbisfile.so
+-- Dynamic vorbisfile: libvorbisfile.so.3
+-- Using system WavPack
+CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
+  Could NOT find wavpack (missing: wavpack_LIBRARY wavpack_INCLUDE_PATH)
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
+  cmake/Findwavpack.cmake:22 (find_package_handle_standard_args)
+  CMakeLists.txt:879 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: sdl2-mixer: build failed

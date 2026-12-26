@@ -1,0 +1,3 @@
+status: ok
+version: 2.24.0-1
+package: sdl2-ttf-2.24.0-1-x86_64.emperor.tar.zst, 59277 bytes, 9 files

@@ -1,6 +1,12 @@
-commit 3e6bbe98f51c06f325ce8dc63b79e196f18c4029
-ok 127, failed 0
+commit fb89b8adc0470a735dfe15431115716d453964b7
+ok 135, failed 6
 
+failed python-contourpy 1.4.0-1 failed at: build
+failed python-kiwisolver 1.5.1-1 failed at: build
+failed python-matplotlib 3.10.9-1 failed at: packages for building
+failed python-pandas 3.1.2-1 failed at: build
+failed python-pygame 2.6.1-1 failed at: packages for building
+failed sdl2-mixer 2.8.2-1 failed at: build
 ok ccache 4.13.6-2 
 ok chrpath 0.18-1 
 ok doxygen 1.18.0-1 
@@ -35,6 +41,7 @@ ok python-click 8.4.2-1
 ok python-click-didyoumean 0.3.1-1 
 ok python-click-plugins 1.1.1.2-1 
 ok python-click-repl 0.4.1-1 
+ok python-cppy 1.3.1-1 
 ok python-cryptography 50.0.0-2 
 ok python-cycler 0.12.1-1 
 ok python-cython 3.3.1-1 
@@ -47,6 +54,7 @@ ok python-docutils 0.23.2-1
 ok python-executing 2.3.0-1 
 ok python-fastapi 0.168.4-1 
 ok python-flask 3.1.3-1 
+ok python-fonttools 4.69.1-1 
 ok python-frozenlist 1.8.0-1 
 ok python-gunicorn 26.0.0-1 
 ok python-h11 0.16.0-1 
@@ -80,7 +88,7 @@ ok python-psutil 7.2.2-2
 ok python-psycopg 3.3.6-1 
 ok python-ptyprocess 0.7.0-1 
 ok python-pure-eval 0.2.3-1 
-ok python-pybind11 3.0.4-2 
+ok python-pybind11 3.0.4-3 
 ok python-pycparser 3.12-1 
 ok python-pydantic 2.14.4-1 
 ok python-pydantic-core 2.50.5-1 
@@ -97,6 +105,7 @@ ok python-rich 15.0.0-1
 ok python-roman-numerals 4.1.0-1 
 ok python-s3transfer 0.16.0-2 
 ok python-setuptools 84.0.0-1 
+ok python-setuptools-scm 9.2.2-1 
 ok python-six 1.17.0-1 
 ok python-sniffio 1.3.1-1 
 ok python-snowballstemmer 3.2.1-1 
@@ -125,6 +134,11 @@ ok python-wcwidth 0.6.0-1
 ok python-werkzeug 3.1.8-1 
 ok python-wheel 0.48.0-1 
 ok python-yarl 1.25.1-1 
+ok qhull 2020.2-1 
 ok ruby 4.0.10-1 
+ok sdl2-compat 2.32.76-3 
+ok sdl2-image 2.8.12-1 
+ok sdl2-ttf 2.24.0-1 
+ok sdl3 3.4.22-3 
 ok valgrind 3.25.1-2 
 ok xxhash 0.8.3-1 
