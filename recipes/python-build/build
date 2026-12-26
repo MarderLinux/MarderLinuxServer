@@ -7,6 +7,9 @@ else
 fi
 mkdir -p "$1$site/build-$version.dist-info"
 printf 'Metadata-Version: 2.1\nName: build\nVersion: %s\n' "$version" > "$1$site/build-$version.dist-info/METADATA"
-printf '#!/bin/sh\nexec /usr/bin/python3 -m build "$@"\n' > "$1/usr/bin/pyproject-build"
+cat > "$1/usr/bin/pyproject-build" <<'EOF'
+#!/usr/bin/python3
+import runpy
+runpy.run_module("build", run_name="__main__")
+EOF
 chmod 755 "$1/usr/bin/pyproject-build"
-
