@@ -1,0 +1,3 @@
+status: ok
+version: 0.6-1
+package: python-editables-0.6-1-any.emperor.tar.zst, 5543 bytes, 10 files

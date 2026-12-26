@@ -1,7 +1,7 @@
-status: ok
+status: failed
 version: 9.2.0-1
-package: python-sphinx-9.2.0-1-any.emperor.tar.zst, 1613111 bytes, 697 files
-program: /usr/bin/sphinx-apidoc --version gives 1: Traceback (most recent call last):
-program: /usr/bin/sphinx-autogen --version gives 1: Traceback (most recent call last):
-program: /usr/bin/sphinx-build --version gives 0: sphinx-build 9.2.0
-program: /usr/bin/sphinx-quickstart --version gives 0: sphinx-quickstart 9.2.0
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-pygments is not installed

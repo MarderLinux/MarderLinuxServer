@@ -1,0 +1,3 @@
+status: ok
+version: 26.4-2
+package: python-packaging-26.4-2-x86_64.emperor.tar.zst, 118115 bytes, 34 files

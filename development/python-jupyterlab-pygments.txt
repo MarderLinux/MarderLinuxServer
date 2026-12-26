@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 0.3.0-1
-package: python-jupyterlab-pygments-0.3.0-1-any.emperor.tar.zst, 3252 bytes, 4 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-pygments is not installed
