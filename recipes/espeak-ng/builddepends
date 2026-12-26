@@ -1,3 +1,4 @@
 cmake
 pcaudiolib
 alsa-lib
+libsonic

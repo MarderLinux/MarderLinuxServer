@@ -1,3 +1,6 @@
+mkdir -p compat
+ln -s /usr/lib/libncursesw.so compat/libtinfo.so
+export LDFLAGS="-L$PWD/compat $LDFLAGS"
 ./configure $options --with-tables-directory=/usr/share/brltty --disable-gpm
 make
 make INSTALL_ROOT="$1" install
