@@ -1,0 +1,3 @@
+status: ok
+version: 4.20.1-1
+package: iso-codes-4.20.1-1-x86_64.emperor.tar.zst, 4984895 bytes, 735 files

@@ -1,0 +1,97 @@
+status: failed
+version: 5.1.23-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  dbus 1.16.6-2
+  libxml2 2.15.4-1
+  xkeyboard-config 2.49-1
+  libxkbcommon 1.13.3-2
+  xcb-util-wm 0.4.2-1
+  wayland 1.26.0-1
+  wayland-protocols 1.50-1
+  plasma-wayland-protocols 1.23.0-1
+8 packages, 3.0 MB to fetch at most
+Fetching dbus 1.16.6-2
+Fetching libxml2 2.15.4-1
+Fetching xkeyboard-config 2.49-1
+Fetching libxkbcommon 1.13.3-2
+Fetching xcb-util-wm 0.4.2-1
+Fetching wayland 1.26.0-1
+Fetching wayland-protocols 1.50-1
+Fetching plasma-wayland-protocols 1.23.0-1
+Installing dbus 1.16.6-2
+Installing libxml2 2.15.4-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing xcb-util-wm 0.4.2-1
+Installing wayland 1.26.0-1
+Installing wayland-protocols 1.50-1
+Installing plasma-wayland-protocols 1.23.0-1
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Found Systemd: /usr/lib/libsystemd.so
+-- Looking for dlmopen
+-- Looking for dlmopen - found
+-- Found DL: /usr/include
+-- Looking for dgettext
+-- Looking for dgettext - found
+-- Found LibIntl: /usr/include
+-- Found LibUUID: /usr/lib/libuuid.so (found version "2.42.4")
+-- Looking for pthread_create
+-- Looking for pthread_create - found
+-- Found Pthread: /usr/include
+-- Looking for backtrace
+-- Looking for backtrace - found
+-- Found Execinfo: /usr/include
+-- Found Gettext: /usr/bin/msgmerge (found version "1.0")
+CMake Warning (author) at /usr/share/ECM/modules/ECMFindModuleHelpers.cmake:113 (message):
+  Your project should require at least CMake 3.16.0 to use FindXCB.cmake
+Call Stack (most recent call first):
+  /usr/share/ECM/find-modules/FindXCB.cmake:69 (ecm_find_package_version_check)
+  CMakeLists.txt:144 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- XCB: XFIXES requires XCB;RENDER;SHAPE
+-- XCB: XFIXES requires XCB;RENDER;SHAPE
+-- Found XCB_XCB: /usr/lib/libxcb.so (found version "")
+-- Found XCB_RENDER: /usr/lib/libxcb-render.so (found version "")
+-- Found XCB_SHAPE: /usr/lib/libxcb-shape.so (found version "")
+-- Found XCB_XFIXES: /usr/lib/libxcb-xfixes.so (found version "")
+-- Found XCB_AUX: /usr/lib/libxcb-util.so (found version "")
+-- Found XCB_EWMH: /usr/lib/libxcb-ewmh.so (found version "")
+-- Found XCB_ICCCM: /usr/lib/libxcb-icccm.so (found version "")
+-- Found XCB_KEYSYMS: /usr/lib/libxcb-keysyms.so (found version "")
+-- Found XCB_RANDR: /usr/lib/libxcb-randr.so (found version "")
+-- Found XCB_XINERAMA: /usr/lib/libxcb-xinerama.so (found version "")
+-- Found XCB_XKB: /usr/lib/libxcb-xkb.so (found version "")
+-- Found XCB: /usr/lib/libxcb.so;/usr/lib/libxcb-render.so;/usr/lib/libxcb-shape.so;/usr/lib/libxcb-xfixes.so;/usr/lib/libxcb-util.so;/usr/lib/libxcb-ewmh.so;/usr/lib/libxcb-icccm.so;/usr/lib/libxcb-keysyms.so;/usr/lib/libxcb-randr.so;/usr/lib/libxcb-xinerama.so;/usr/lib/libxcb-xkb.so  found components: XCB AUX XKB XFIXES ICCCM XINERAMA RANDR EWMH KEYSYMS
+-- Checking for module 'cairo-xcb'
+--   Package 'cairo-xcb' not found
+CMake Error at /usr/share/cmake/Modules/FindPkgConfig.cmake:1283 (message):
+  The following required packages were not found:
+
+   - cairo-xcb
+
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPkgConfig.cmake:1339 (_pkg_check_modules_internal)
+  CMakeLists.txt:146 (pkg_check_modules)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: fcitx5: build failed

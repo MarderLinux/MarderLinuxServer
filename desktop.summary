@@ -1,15 +1,15 @@
-commit 0802ef82fcfc071e6a05d50482a63c43d241e38c
-ok 65, failed 9
+commit 421cd7d68bd100c59d2675d5b67a4fcdce284af4
+ok 73, failed 9
 
+failed fcitx5 5.1.23-1 failed at: build
+failed fcitx5-gtk 5.1.7-1 failed at: packages for building
+failed fcitx5-qt 5.1.16-1 failed at: packages for building
 failed ghostscript 10.08.0-1 failed at: build
-failed libxfce4windowing 4.20.6-1 failed at: build
-failed remmina 1.4.43-3 failed at: test in a clean system
 failed sane-backends 1.4.0-1 failed at: build
-failed thunar 4.20.8-1 failed at: packages for building
-failed tumbler 4.20.1-1 failed at: test in a clean system
+failed thunar 4.20.8-1 failed at: test in a clean system
 failed xfce4-notifyd 0.9.7-1 failed at: packages for building
-failed xfce4-panel 4.20.8-1 failed at: packages for building
-failed xfce4-session 4.20.4-1 failed at: packages for building
+failed xfce4-panel 4.20.8-1 failed at: test in a clean system
+failed xfce4-session 4.20.4-1 failed at: test in a clean system
 ok cairomm 1.18.1-1 
 ok dunst 1.13.2-1 
 ok espeak-ng 1.52.0-3 
@@ -33,6 +33,7 @@ ok hunspell-it 20221123-4
 ok iceauth 1.0.11-1 
 ok imagemagick 7.1.2.38-2 
 ok inter 4.1-1 
+ok iso-codes 4.20.1-1 
 ok jbig2dec 0.20-1 
 ok jetbrains-mono 2.304-1 
 ok kanshi 1.9.0-1 
@@ -50,24 +51,31 @@ ok libwnck3 43.3-2
 ok libxaw 1.0.16-1 
 ok libxfce4ui 4.20.1-1 
 ok libxfce4util 4.20.1-2 
+ok libxfce4windowing 4.20.6-2 
 ok libxpm 3.5.20-1 
 ok libxres 1.2.3-1 
 ok ncmpcpp 0.10.1-2 
+ok nlohmann-json 3.12.0-1 
 ok openjpeg 2.5.4-1 
 ok pangomm 2.56.2-1 
 ok pavucontrol 6.2-1 
 ok pcaudiolib 1.3-2 
 ok playerctl 2.4.1-1 
+ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
 ok scdoc 1.11.5-1 
 ok sway 1.12-2 
 ok tlp 1.11.0-1 
+ok tumbler 4.20.1-2 
 ok wayland-utils 1.3.0-1 
 ok weston 16.0.0-1 
 ok wev 1.1.0-2 
+ok wlr-protocols 0_git20250702-1 
 ok wlrctl 0.2.2-1 
 ok wlsunset 0.4.0-1 
 ok wtype 0.5-1 
+ok xcb-imdkit 1.0.9-1 
+ok xcb-util-xrm 1.3-1 
 ok xclip 0.13-2 
 ok xfce4-appfinder 4.20.0-1 
 ok xfce4-settings 4.20.5-2 
