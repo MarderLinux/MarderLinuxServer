@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: ksudoku-26.08.3-1-x86_64.emperor.tar.zst, 2065103 bytes, 224 files
+program: /usr/bin/ksudoku --version gives 134: 
