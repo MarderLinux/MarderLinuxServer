@@ -1,3 +1,4 @@
 ./configure --prefix=/usr
 make
 make DESTDIR="$1" install
+rm -f "$1/usr/bin/retroarch-cg2glsl"
