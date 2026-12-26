@@ -1,7 +1,3 @@
-status: failed
-version: 2.41.5-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-intltool is not installed
+status: ok
+version: 2.41.5-2
+package: libgtop-2.41.5-2-x86_64.emperor.tar.zst, 197692 bytes, 191 files

@@ -1,7 +1,7 @@
 status: failed
-version: 2.8.0-1
+version: 2.8.0-2
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-intltool is not installed
+xfce4-dev-tools is not installed

@@ -1,25 +1,25 @@
-commit 5b8870f6aa741ca77cfbcf5b8d0658a17afca601
-ok 106, failed 8
+commit 64a3ee9047399f93d9546e299e152f4676debb2a
+ok 105, failed 9
 
-failed fltk 1.3.11-2 failed at: test in a clean system
-failed intltool 0.51.0-1 failed at: test in a clean system
-failed libgtop 2.41.5-1 failed at: packages for building
-failed tigervnc 1.16.2-1 failed at: packages for building
-failed xfce4-dev-tools 4.20.0-1 failed at: packages for building
-failed xfce4-diskperf-plugin 2.8.0-1 failed at: packages for building
-failed xfce4-netload-plugin 1.5.0-1 failed at: packages for building
-failed xfce4-systemload-plugin 1.4.0-1 failed at: packages for building
+failed exo 4.20.0-1 failed at: packages for building
+failed garcon 4.20.0-1 failed at: packages for building
+failed libxfce4ui 4.20.1-1 failed at: test in a clean system
+failed tigervnc 1.16.2-2 failed at: build
+failed xfce4-dev-tools 4.20.0-2 failed at: build
+failed xfce4-diskperf-plugin 2.8.0-2 failed at: packages for building
+failed xfce4-netload-plugin 1.5.0-2 failed at: packages for building
+failed xfce4-panel 4.20.8-2 failed at: packages for building
+failed xfce4-systemload-plugin 1.4.0-2 failed at: packages for building
 ok autoconf-archive 2026.11.11-1 
 ok bcg729 1.1.2-1 
 ok c-ares 1.34.9-1 
 ok cairomm 1.18.1-1 
 ok dunst 1.13.2-1 
 ok espeak-ng 1.52.0-3 
-ok exo 4.20.0-1 
 ok fira-code 6.2-1 
 ok flameshot 15.0.0-2 
+ok fltk 1.3.11-3 
 ok font-util 1.4.2-1 
-ok garcon 4.20.0-1 
 ok ghostscript 10.08.0-3 
 ok glibmm 2.90.0-1 
 ok graphene 1.10.8-1 
@@ -37,6 +37,7 @@ ok hunspell-it 20221123-4
 ok iceauth 1.0.11-1 
 ok imagemagick 7.1.2.38-2 
 ok inter 4.1-1 
+ok intltool 0.51.0-2 
 ok iso-codes 4.20.1-1 
 ok jbig2dec 0.20-1 
 ok jetbrains-mono 2.304-1 
@@ -47,6 +48,7 @@ ok libdotconf 1.4.1-1
 ok libdvdnav 6.1.1-1 
 ok libdvdread 6.1.3-1 
 ok liberation-fonts 2.1.5-1 
+ok libgtop 2.41.5-2 
 ok liblouis 3.40.0-2 
 ok libmaxminddb 1.13.3-1 
 ok libmpdclient 2.27-1 
@@ -59,7 +61,6 @@ ok libudfread 1.2.0-1
 ok libvncserver 0.9.15-2 
 ok libwnck3 43.3-2 
 ok libxaw 1.0.16-1 
-ok libxfce4ui 4.20.1-1 
 ok libxfce4util 4.20.1-2 
 ok libxfce4windowing 4.20.6-2 
 ok libxpm 3.5.20-1 
@@ -103,7 +104,6 @@ ok xfce4-appfinder 4.20.0-1
 ok xfce4-cpufreq-plugin 1.3.0-1 
 ok xfce4-genmon-plugin 4.3.0-2 
 ok xfce4-notifyd 0.9.7-1 
-ok xfce4-panel 4.20.8-2 
 ok xfce4-places-plugin 1.9.0-1 
 ok xfce4-screenshooter 1.11.3-1 
 ok xfce4-session 4.20.4-2 

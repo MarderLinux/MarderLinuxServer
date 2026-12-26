@@ -1,7 +1,51 @@
 status: failed
-version: 4.20.0-1
-failed at: packages for building
+version: 4.20.0-2
+failed at: build
 
 == check of the recipe
 == packages for building
-intltool is not installed
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
+  autoconf-archive 2026.11.11-1
+4 packages, 6.9 MB to fetch at most
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
+Fetching autoconf-archive 2026.11.11-1
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
+Installing autoconf-archive 2026.11.11-1
+No schema files found: doing nothing.
+== sources
+== build
+configure: WARNING: unrecognized options: --disable-gtk-doc
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking whether make supports nested variables... (cached) yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for xsltproc... no
+configure: error: package 'xsltproc' missing
+emperor-build: xfce4-dev-tools: build failed
