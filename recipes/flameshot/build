@@ -1,3 +1,5 @@
+mkdir -p external/Qt-Color-Widgets
+tar -xzf "$SOURCES/Qt-Color-Widgets-352bc8f99bf2174d5724ee70623427aa31ddc26a.tar.gz" --strip-components=1 -C external/Qt-Color-Widgets
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DUSE_KDSINGLEAPPLICATION=OFF -DUSE_WAYLAND_CLIPBOARD=OFF -DENABLE_IMGUR=OFF -DDISABLE_UPDATE_CHECKER=ON
 cmake --build build --parallel "${JOBS:-2}"
 DESTDIR="$1" cmake --install build
