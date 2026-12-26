@@ -14,7 +14,7 @@ failed at: build
   if re.sub('\s+', '', prevtext) == '':
 /usr/bin/itstool:1471: SyntaxWarning: "\." is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\."? A raw string is also an option.
   _locale_pattern = re.compile('([a-zA-Z0-9-]+)(_[A-Za-z0-9]+)?(@[A-Za-z0-9]+)?(\.[A-Za-z0-9]+)?')
-[174/209] Generating yelp doc help/ca/help-gnome-mines-ca
+[174/209] Generating yelp doc help/cs/help-gnome-mines-cs
 /usr/bin/itstool:223: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
   if re.sub('\s+', ' ', text).strip() != '':
 /usr/bin/itstool:321: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
@@ -29,8 +29,9 @@ failed at: build
   if re.sub('\s+', '', prevtext) == '':
 /usr/bin/itstool:1471: SyntaxWarning: "\." is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\."? A raw string is also an option.
   _locale_pattern = re.compile('([a-zA-Z0-9-]+)(_[A-Za-z0-9]+)?(@[A-Za-z0-9]+)?(\.[A-Za-z0-9]+)?')
-[175/209] Compiling Vala source ../subprojects/libgnome-games-support/games/config.vapi ../subprojects/libgnome-games-support/games/gridframe.vala ../subprojects/libgnome-games-support/games/theme-selector-dialog.vala ../subprojects/libgnome-games-support/games/scores/category.vala ../subprojects/libgnome-games-support/games/scores/context.vala ../subprojects/libgnome-games-support/games/scores/di
-[176/209] Generating yelp doc help/de/help-gnome-mines-de
+[175/209] Merging translations for data/org.gnome.Mines.desktop
+[176/209] Compiling Vala source ../subprojects/libgnome-games-support/games/config.vapi ../subprojects/libgnome-games-support/games/gridframe.vala ../subprojects/libgnome-games-support/games/theme-selector-dialog.vala ../subprojects/libgnome-games-support/games/scores/category.vala ../subprojects/libgnome-games-support/games/scores/context.vala ../subprojects/libgnome-games-support/games/scores/di
+[177/209] Generating yelp doc help/eu/help-gnome-mines-eu
 /usr/bin/itstool:223: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
   if re.sub('\s+', ' ', text).strip() != '':
 /usr/bin/itstool:321: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
@@ -45,7 +46,7 @@ failed at: build
   if re.sub('\s+', '', prevtext) == '':
 /usr/bin/itstool:1471: SyntaxWarning: "\." is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\."? A raw string is also an option.
   _locale_pattern = re.compile('([a-zA-Z0-9-]+)(_[A-Za-z0-9]+)?(@[A-Za-z0-9]+)?(\.[A-Za-z0-9]+)?')
-[177/209] Generating yelp doc help/el/help-gnome-mines-el
+[178/209] Generating yelp doc help/el/help-gnome-mines-el
 /usr/bin/itstool:223: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
   if re.sub('\s+', ' ', text).strip() != '':
 /usr/bin/itstool:321: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
@@ -60,22 +61,7 @@ failed at: build
   if re.sub('\s+', '', prevtext) == '':
 /usr/bin/itstool:1471: SyntaxWarning: "\." is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\."? A raw string is also an option.
   _locale_pattern = re.compile('([a-zA-Z0-9-]+)(_[A-Za-z0-9]+)?(@[A-Za-z0-9]+)?(\.[A-Za-z0-9]+)?')
-[178/209] Generating yelp doc help/eu/help-gnome-mines-eu
-/usr/bin/itstool:223: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
-  if re.sub('\s+', ' ', text).strip() != '':
-/usr/bin/itstool:321: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
-  message = re.sub('\s+', ' ', message).strip()
-/usr/bin/itstool:459: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
-  return re.sub('\s+', ' ', self.locnote).strip()
-/usr/bin/itstool:461: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
-  return '(itstool) link: ' + re.sub('\s+', ' ', self.locnoteref).strip()
-/usr/bin/itstool:892: SyntaxWarning: "\<" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\<"? A raw string is also an option.
-  regex = re.compile('(.*) \<(.*)\>, (.*)')
-/usr/bin/itstool:927: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
-  if re.sub('\s+', '', prevtext) == '':
-/usr/bin/itstool:1471: SyntaxWarning: "\." is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\."? A raw string is also an option.
-  _locale_pattern = re.compile('([a-zA-Z0-9-]+)(_[A-Za-z0-9]+)?(@[A-Za-z0-9]+)?(\.[A-Za-z0-9]+)?')
-[179/209] Generating yelp doc help/fr/help-gnome-mines-fr
+[179/209] Generating yelp doc help/gl/help-gnome-mines-gl
 /usr/bin/itstool:223: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
   if re.sub('\s+', ' ', text).strip() != '':
 /usr/bin/itstool:321: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
@@ -105,18 +91,32 @@ failed at: build
   if re.sub('\s+', '', prevtext) == '':
 /usr/bin/itstool:1471: SyntaxWarning: "\." is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\."? A raw string is also an option.
   _locale_pattern = re.compile('([a-zA-Z0-9-]+)(_[A-Za-z0-9]+)?(@[A-Za-z0-9]+)?(\.[A-Za-z0-9]+)?')
-[181/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_gridframe.c.o
-[182/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_scores_category.c.o
-[183/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_scores_context.c.o
+[181/209] Generating yelp doc help/fr/help-gnome-mines-fr
+/usr/bin/itstool:223: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  if re.sub('\s+', ' ', text).strip() != '':
+/usr/bin/itstool:321: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  message = re.sub('\s+', ' ', message).strip()
+/usr/bin/itstool:459: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  return re.sub('\s+', ' ', self.locnote).strip()
+/usr/bin/itstool:461: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  return '(itstool) link: ' + re.sub('\s+', ' ', self.locnoteref).strip()
+/usr/bin/itstool:892: SyntaxWarning: "\<" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\<"? A raw string is also an option.
+  regex = re.compile('(.*) \<(.*)\>, (.*)')
+/usr/bin/itstool:927: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  if re.sub('\s+', '', prevtext) == '':
+/usr/bin/itstool:1471: SyntaxWarning: "\." is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\."? A raw string is also an option.
+  _locale_pattern = re.compile('([a-zA-Z0-9-]+)(_[A-Za-z0-9]+)?(@[A-Za-z0-9]+)?(\.[A-Za-z0-9]+)?')
+[182/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_theme-selector-dialog.c.o
+[183/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_scores_category.c.o
 [184/209] Compiling Vala source ../src/config.vapi ../src/window.vala ../src/gnome-mines.vala ../src/minefield.vala ../src/minefield-view.vala ../src/tile.vala ../src/theme-selector-dialog.vala subprojects/libgnome-games-support/games/gnome-games-support-3.vapi
 FAILED: [code=1] src/gnome-mines.p/window.c src/gnome-mines.p/gnome-mines.c src/gnome-mines.p/minefield.c src/gnome-mines.p/minefield-view.c src/gnome-mines.p/tile.c src/gnome-mines.p/theme-selector-dialog.c 
 valac --depfile src/gnome-mines.depfile -C --pkg librsvg-2.0 --pkg gtk4 --pkg libadwaita-1 --pkg glib-2.0 --target-glib 2.40.0 --color=always --directory src/gnome-mines.p --basedir ../src --gresources=../src/gnome-mines.gresource.xml --gresourcesdir=../src --pkg=posix ../src/config.vapi ../src/window.vala ../src/gnome-mines.vala ../src/minefield.vala ../src/minefield-view.vala ../src/tile.vala ..
 error: Package `librsvg-2.0' not found in specified Vala API directories or GObject-Introspection GIR directories
 Compilation failed: 1 error(s), 0 warning(s)
-[185/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_theme-selector-dialog.c.o
-[186/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_scores_score.c.o
-[187/209] Compiling C object src/gnome-mines.p/meson-generated_.._resources.c.o
-[188/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_scores_dialog.c.o
+[185/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_gridframe.c.o
+[186/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_scores_dialog.c.o
+[187/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_scores_score.c.o
+[188/209] Compiling C object subprojects/libgnome-games-support/games/libgnome-games-support-3.a.p/meson-generated_scores_context.c.o
 [189/209] Compiling Vala source ../subprojects/libgnome-games-support/tests/test-scores.vala subprojects/libgnome-games-support/games/gnome-games-support-3.vapi
 ninja: build stopped: subcommand failed.
 INFO: autodetecting backend as ninja

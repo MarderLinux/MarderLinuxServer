@@ -1,25 +1,20 @@
-commit 5a17f54c2c0ad3554cd458a41cbdba4363e7aad2
-ok 216, failed 55
+commit bcda63057c88bcaeced7371c3e22d0eec3542aff
+ok 218, failed 50
 
 failed corectrl 1.5.2-2 failed at: packages for building
-failed doxygen 1.18.0-1 failed at: sources
 failed exo 4.20.0-2 failed at: packages for building
-failed fwupd 2.1.10-2 failed at: build
+failed fwupd 2.1.10-3 failed at: build
 failed garcon 4.20.0-2 failed at: packages for building
 failed ghostscript 10.08.0-5 failed at: packages for building
 failed gnome-chess 50.1-3 failed at: build
 failed gnome-mines 50.0-3 failed at: build
 failed kitty 0.48.2-3 failed at: packages for building
 failed libgtop 2.41.5-3 failed at: packages for building
-failed libgusb 0.4.9-3 failed at: build
-failed libjcat 0.2.3-3 failed at: build
 failed libxfce4ui 4.20.1-2 failed at: packages for building
 failed mousepad 0.7.1-1 failed at: packages for building
-failed obs-studio 33.0.3-2 failed at: build
 failed python-cssselect 1.6.0-2 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed python-pygments 2.21.1-2 failed at: packages for building
-failed qt6-core5compat 6.12.1-1 failed at: build
 failed quazip 1.7.2-2 failed at: packages for building
 failed speech-dispatcher 0.12.1-5 failed at: packages for building
 failed thunar 4.20.8-2 failed at: packages for building
@@ -71,6 +66,7 @@ ok c-ares 1.34.9-1
 ok cairomm 1.18.1-1 
 ok cairomm1 1.14.6-1 
 ok dconf 51.0-2 
+ok doxygen 1.18.0-2 
 ok dunst 1.13.2-1 
 ok efivar 39-3 
 ok enchant2 2.8.15-3 
@@ -123,6 +119,7 @@ ok iso-codes 4.20.1-1
 ok itstool 2.0.7-2 
 ok jbig2dec 0.20-1 
 ok jetbrains-mono 2.304-1 
+ok json-glib-introspection 1.10.8-1 
 ok kanshi 1.9.0-1 
 ok lame 3.100-1 
 ok lib2geom 1.4-3 
@@ -137,7 +134,9 @@ ok liberation-fonts 2.1.5-1
 ok libexif 0.6.26-1 
 ok libgcab 1.6-3 
 ok libgee 0.20.8-2 
+ok libgusb 0.4.9-4 
 ok libid3tag 0.16.4-1 
+ok libjcat 0.2.3-4 
 ok liblouis 3.40.0-2 
 ok libmaxminddb 1.13.3-1 
 ok libmpdclient 2.27-1 
@@ -240,7 +239,6 @@ ok sway 1.12-2
 ok thermald 2.5.13-4 
 ok tlp 1.11.0-1 
 ok tumbler 4.20.1-2 
-ok uthash 2.3.0-1 
 ok util-macros 1.20.2-2 
 ok vala 0.56.19-3 
 ok vte3 0.84.3-1 
@@ -254,7 +252,6 @@ ok wlrctl 0.2.2-1
 ok wlsunset 0.4.0-1 
 ok wtype 0.5-1 
 ok wxwidgets 3.2.9-3 
-ok x264 0.164.3108-1 
 ok xbitmaps 1.1.4-1 
 ok xcb-imdkit 1.0.9-1 
 ok xcb-util-xrm 1.3-1 

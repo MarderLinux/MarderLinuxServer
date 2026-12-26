@@ -1,79 +1,7 @@
 status: failed
-version: 2.1.10-2
+version: 2.1.10-3
 failed at: build
 
-Creating user 'systemd-coredump' (systemd Core Dumper) with UID 978 and GID 978.
-Creating group 'systemd-imds' with GID 977.
-Creating user 'systemd-imds' (systemd Instance Metadata) with UID 977 and GID 977.
-Creating group 'systemd-network' with GID 976.
-Creating user 'systemd-network' (systemd Network Management) with UID 976 and GID 976.
-Creating group 'systemd-oom' with GID 975.
-Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 975 and GID 975.
-Creating group 'systemd-resolve' with GID 974.
-Creating user 'systemd-resolve' (systemd Resolver) with UID 974 and GID 974.
-Creating group 'systemd-timesync' with GID 973.
-Creating user 'systemd-timesync' (systemd Time Synchronization) with UID 973 and GID 973.
-Creating group 'uuidd' with GID 972.
-Creating user 'uuidd' (UUID generator helper daemon) with UID 972 and GID 972.
-== sources
-== build
-The Meson build system
-Version: 1.13.1
-Source dir: /build/work/fwupd/build
-Build dir: /build/work/fwupd/build/build
-Build type: native build
-Project name: fwupd
-Project version: 2.1.10
-C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
-C linker for the host machine: cc ld.bfd 2.47.20260726
-Host machine cpu family: x86_64
-Host machine cpu: x86_64
-Program git found: NO
-Compiler for C supports arguments -Wfatal-errors: YES 
-Compiler for C supports arguments -Waggregate-return: YES 
-Compiler for C supports arguments -Wunused: YES 
-Compiler for C supports arguments -Warray-bounds: YES 
-Compiler for C supports arguments -Wcast-align: YES 
-Compiler for C supports arguments -Wclobbered: YES 
-Compiler for C supports arguments -Wdeclaration-after-statement: YES 
-Compiler for C supports arguments -Wdiscarded-qualifiers: YES 
-Compiler for C supports arguments -Wduplicated-branches: YES 
-Compiler for C supports arguments -Wduplicated-cond: YES 
-Compiler for C supports arguments -Wempty-body: YES 
-Compiler for C supports arguments -Wfloat-equal: YES 
-Compiler for C supports arguments -Wformat=2: YES 
-Compiler for C supports arguments -Wformat-nonliteral: YES 
-Compiler for C supports arguments -Wformat-security: YES 
-Compiler for C supports arguments -Wformat-signedness: YES 
-Compiler for C supports arguments -Wignored-qualifiers: YES 
-Compiler for C supports arguments -Wimplicit-function-declaration: YES 
-Compiler for C supports arguments -Wimplicit-int: YES 
-Compiler for C supports arguments -Wincompatible-pointer-types: YES 
-Compiler for C supports arguments -Winit-self: YES 
-Compiler for C supports arguments -Wint-conversion: YES 
-Compiler for C supports arguments -Wlogical-op: YES 
-Compiler for C supports arguments -Wmaybe-uninitialized: YES 
-Compiler for C supports arguments -Wmissing-declarations: YES 
-Compiler for C supports arguments -Wmissing-format-attribute: YES 
-Compiler for C supports arguments -Wmissing-include-dirs: YES 
-Compiler for C supports arguments -Wmissing-noreturn: YES 
-Compiler for C supports arguments -Wmissing-parameter-type: YES 
-Compiler for C supports arguments -Wmissing-prototypes: YES 
-Compiler for C supports arguments -Wnested-externs: YES 
-Compiler for C supports arguments -Wno-cast-function-type: YES 
-Compiler for C supports arguments -Wno-deprecated-declarations: YES 
-Compiler for C supports arguments -Wno-address-of-packed-member: YES 
-Compiler for C supports arguments -Wno-unknown-pragmas: YES 
-Compiler for C supports arguments -Wno-missing-field-initializers: YES 
-Compiler for C supports arguments -Wno-strict-aliasing: YES 
-Compiler for C supports arguments -Wno-suggest-attribute=format: YES 
-Compiler for C supports arguments -Wno-typedef-redefinition: NO 
-Compiler for C supports arguments -Wno-unknown-warning-option: NO 
-Compiler for C supports arguments -Wno-unused-parameter: YES 
-Compiler for C supports arguments -Wno-nonnull-compare: YES 
-Compiler for C supports arguments -Wno-analyzer-use-of-uninitialized-value: YES 
-Compiler for C supports arguments -Wno-analyzer-fd-double-close: YES 
-Compiler for C supports arguments -Wold-style-definition: YES 
 Compiler for C supports arguments -Woverride-init: YES 
 Compiler for C supports arguments -Wpointer-arith: YES 
 Compiler for C supports arguments -Wredundant-decls: YES 
@@ -117,8 +45,80 @@ Run-time dependency polkit-gobject-1 found: YES 128
 Library m found: YES
 Run-time dependency zlib found: YES 1.4
 Dependency libmnl for host machine skipped: feature libmnl disabled
+Run-time dependency bash-completion found: YES 2.19.0
+Program python3 found: YES (/usr/bin/python3)
+Run-time dependency gnutls found: YES 3.8.14
+Header "gnutls/gnutls.h" has symbol "GNUTLS_SIGN_MLDSA87" with dependency gnutls: YES 
+Run-time dependency libcrypto found: YES 3.5.10
+Run-time dependency liblzma found: YES 5.8.5
+Run-time dependency libsystemd found: YES 263
+Has header "sys/auxv.h" : YES 
+Has header "sys/utsname.h" : YES 
+Has header "sys/inotify.h" : YES 
+Has header "sys/ioctl.h" : YES 
+Has header "termios.h" : YES 
+Has header "errno.h" : YES 
+Has header "sys/socket.h" : YES 
+Has header "scsi/sg.h" : YES 
+Has header "sys/select.h" : YES 
+Has header "sys/io.h" : YES 
+Checking for function "outb" : YES 
+Has header "linux/ethtool.h" : YES 
+Has header "linux/i2c-dev.h" : YES 
+Has header "linux/mei.h" : YES 
+Has header "linux/videodev2.h" : YES 
+Has header "mtd/mtd-user.h" : YES 
+Header "linux/sed-opal.h" has symbol "IOC_OPAL_GET_STATUS" : YES 
+Header "linux/hidraw.h" has symbol "HIDIOCGINPUT" : YES 
+Has header "sys/mman.h" : YES 
+Has header "sys/vfs.h" : YES 
+Has header "poll.h" : YES 
+Has header "kenv.h" : NO 
+Has header "malloc.h" : YES 
+Checking for function "malloc_trim" : YES 
+Header "cpuid.h" has symbol "__get_cpuid_count" : YES 
+Checking for function "getuid" : YES 
+Checking for function "realpath" : YES 
+Checking for function "memmem" : YES 
+Checking for function "sigaction" : YES 
+Checking for function "memfd_create" : YES 
+Checking for function "strerrordesc_np" : YES 
+Header "locale.h" has symbol "LC_MESSAGES" : YES 
+Has header "linux/ipmi.h" : YES 
+Header "fcntl.h" has symbol "F_WRLCK" : YES 
+Header "fcntl.h" has symbol "F_OFD_SETLK" : NO 
+Checking for function "pwrite" : YES 
+Header "sys/mount.h" has symbol "BLKSSZGET" : YES 
+Header "stdlib.h" has symbol "arc4random_buf" : NO 
+Header "sys/random.h" has symbol "getrandom" : YES 
+Program launchctl found: NO
+Dependency systemd for host machine skipped: feature logind disabled
+Run-time dependency systemd found: YES 263
+Configuring config.h using configuration
+Run-time dependency libdrm_amdgpu found: YES 2.4.134
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Dependency gi-docgen for host machine skipped: feature docs disabled
+Program gi-docgen found: NO
+Dependency umockdev-1.0 for host machine skipped: feature umockdev_tests disabled
+Configuring fwupd-version.h using configuration
+Compiler for C supports link arguments -Wl,--version-script,/build/work/fwupd/build/libfwupd/fwupd.map: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Program vapigen found: NO
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Configuring fwupd.spec.in using configuration
+Program uswid found: NO
+Configuring 35_fwupd using configuration
 
-meson.build:458:4: ERROR: Problem encountered: could not auto-detect -Dvendor_ids_dir=
+plugins/uefi-capsule/meson.build:83:4: ERROR: Problem encountered: Error: missing dependency python gobject introspection (python3-gi)
+Error: missing dependency python cairo (python3-cairo)
 
 A full log can be found at /build/work/fwupd/build/build/meson-logs/meson-log.txt
 emperor-build: fwupd: build failed

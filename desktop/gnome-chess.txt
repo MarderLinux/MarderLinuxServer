@@ -2,18 +2,6 @@ status: failed
 version: 50.1-3
 failed at: build
 
-Configuring org.gnome.Chess.service using configuration
-Program appstreamcli found: NO
-Program msginit found: YES (/usr/bin/msginit)
-Program msgmerge found: YES (/usr/bin/msgmerge)
-Program xgettext found: YES (/usr/bin/xgettext)
-Program itstool found: YES (/usr/bin/itstool)
-Program msgmerge found: YES (/usr/bin/msgmerge)
-Program msgfmt found: YES (/usr/bin/msgfmt)
-Build targets in project: 153
-
-gnome-chess 50.1
-
   User defined options
     buildtype: release
     libdir   : lib
@@ -23,101 +11,113 @@ gnome-chess 50.1
 Found ninja-1.13.2 at /usr/bin/ninja
 ninja: Entering directory `/build/work/gnome-chess/build/build'
 [1/160] Generating yelp doc help/ca/help-gnome-chess-ca-gmo
-[2/160] Generating yelp doc help/cs/help-gnome-chess-cs-gmo
-[3/160] Generating yelp doc help/da/help-gnome-chess-da-gmo
-[4/160] Generating yelp doc help/eu/help-gnome-chess-eu-gmo
+[2/160] Generating yelp doc help/da/help-gnome-chess-da-gmo
+[3/160] Generating yelp doc help/cs/help-gnome-chess-cs-gmo
+[4/160] Generating yelp doc help/es/help-gnome-chess-es-gmo
 [5/160] Generating yelp doc help/de/help-gnome-chess-de-gmo
-[6/160] Generating yelp doc help/es/help-gnome-chess-es-gmo
+[6/160] Generating yelp doc help/eu/help-gnome-chess-eu-gmo
 [7/160] Generating yelp doc help/fr/help-gnome-chess-fr-gmo
 [8/160] Generating yelp doc help/hu/help-gnome-chess-hu-gmo
 [9/160] Generating yelp doc help/kk/help-gnome-chess-kk-gmo
 [10/160] Generating yelp doc help/ko/help-gnome-chess-ko-gmo
 [11/160] Generating yelp doc help/pl/help-gnome-chess-pl-gmo
-[12/160] Generating yelp doc help/ru/help-gnome-chess-ru-gmo
-[13/160] Generating yelp doc help/pt_BR/help-gnome-chess-pt_BR-gmo
+[12/160] Generating yelp doc help/pt_BR/help-gnome-chess-pt_BR-gmo
+[13/160] Generating yelp doc help/ru/help-gnome-chess-ru-gmo
 [14/160] Generating yelp doc help/sr/help-gnome-chess-sr-gmo
-[15/160] Generating yelp doc help/sv/help-gnome-chess-sv-gmo
-[16/160] Generating yelp doc help/uk/help-gnome-chess-uk-gmo
-[17/160] Building translation po/ab/LC_MESSAGES/gnome-chess-ab.mo
-[18/160] Building translation po/af/LC_MESSAGES/gnome-chess-af.mo
-[19/160] Building translation po/am/LC_MESSAGES/gnome-chess-am.mo
-[20/160] Building translation po/ar/LC_MESSAGES/gnome-chess-ar.mo
-[21/160] Building translation po/as/LC_MESSAGES/gnome-chess-as.mo
-[22/160] Building translation po/ast/LC_MESSAGES/gnome-chess-ast.mo
-[23/160] Building translation po/az/LC_MESSAGES/gnome-chess-az.mo
-[24/160] Building translation po/be/LC_MESSAGES/gnome-chess-be.mo
-[25/160] Building translation po/bg/LC_MESSAGES/gnome-chess-bg.mo
-[26/160] Building translation po/bn/LC_MESSAGES/gnome-chess-bn.mo
-[27/160] Generating data/org.gnome.Chess_c with a custom command
-[28/160] Generating data/org.gnome.Chess_h with a custom command
+[15/160] Generating data/org.gnome.Chess_h with a custom command
+[16/160] Generating yelp doc help/sv/help-gnome-chess-sv-gmo
+[17/160] Generating yelp doc help/uk/help-gnome-chess-uk-gmo
+[18/160] Building translation po/ab/LC_MESSAGES/gnome-chess-ab.mo
+[19/160] Building translation po/af/LC_MESSAGES/gnome-chess-af.mo
+[20/160] Generating data/org.gnome.Chess_c with a custom command
+[21/160] Building translation po/ar/LC_MESSAGES/gnome-chess-ar.mo
+[22/160] Building translation po/as/LC_MESSAGES/gnome-chess-as.mo
+[23/160] Building translation po/am/LC_MESSAGES/gnome-chess-am.mo
+[24/160] Building translation po/az/LC_MESSAGES/gnome-chess-az.mo
+[25/160] Building translation po/ast/LC_MESSAGES/gnome-chess-ast.mo
+[26/160] Building translation po/bg/LC_MESSAGES/gnome-chess-bg.mo
+[27/160] Building translation po/be/LC_MESSAGES/gnome-chess-be.mo
+[28/160] Building translation po/bn/LC_MESSAGES/gnome-chess-bn.mo
 [29/160] Building translation po/bn_IN/LC_MESSAGES/gnome-chess-bn_IN.mo
 [30/160] Building translation po/br/LC_MESSAGES/gnome-chess-br.mo
 [31/160] Building translation po/bs/LC_MESSAGES/gnome-chess-bs.mo
 [32/160] Building translation po/ca/LC_MESSAGES/gnome-chess-ca.mo
 [33/160] Building translation po/ca@valencia/LC_MESSAGES/gnome-chess-ca@valencia.mo
-[34/160] Building translation po/cy/LC_MESSAGES/gnome-chess-cy.mo
-[35/160] Building translation po/cs/LC_MESSAGES/gnome-chess-cs.mo
+[34/160] Building translation po/cs/LC_MESSAGES/gnome-chess-cs.mo
+[35/160] Building translation po/cy/LC_MESSAGES/gnome-chess-cy.mo
 [36/160] Building translation po/da/LC_MESSAGES/gnome-chess-da.mo
 [37/160] Building translation po/de/LC_MESSAGES/gnome-chess-de.mo
 [38/160] Building translation po/dz/LC_MESSAGES/gnome-chess-dz.mo
-[39/160] Building translation po/en_CA/LC_MESSAGES/gnome-chess-en_CA.mo
-[40/160] Building translation po/el/LC_MESSAGES/gnome-chess-el.mo
-[41/160] Building translation po/en_GB/LC_MESSAGES/gnome-chess-en_GB.mo
+[39/160] Building translation po/el/LC_MESSAGES/gnome-chess-el.mo
+[40/160] Building translation po/en_GB/LC_MESSAGES/gnome-chess-en_GB.mo
+[41/160] Building translation po/en_CA/LC_MESSAGES/gnome-chess-en_CA.mo
 [42/160] Building translation po/en@shaw/LC_MESSAGES/gnome-chess-en@shaw.mo
 [43/160] Building translation po/eo/LC_MESSAGES/gnome-chess-eo.mo
-[44/160] Building translation po/es/LC_MESSAGES/gnome-chess-es.mo
-[45/160] Building translation po/et/LC_MESSAGES/gnome-chess-et.mo
+[44/160] Building translation po/et/LC_MESSAGES/gnome-chess-et.mo
+[45/160] Building translation po/es/LC_MESSAGES/gnome-chess-es.mo
 [46/160] Building translation po/eu/LC_MESSAGES/gnome-chess-eu.mo
 [47/160] Building translation po/fa/LC_MESSAGES/gnome-chess-fa.mo
 [48/160] Building translation po/fi/LC_MESSAGES/gnome-chess-fi.mo
-[49/160] Building translation po/fr/LC_MESSAGES/gnome-chess-fr.mo
-[50/160] Building translation po/fur/LC_MESSAGES/gnome-chess-fur.mo
+[49/160] Building translation po/fur/LC_MESSAGES/gnome-chess-fur.mo
+[50/160] Building translation po/fr/LC_MESSAGES/gnome-chess-fr.mo
 [51/160] Building translation po/ga/LC_MESSAGES/gnome-chess-ga.mo
-[52/160] Building translation po/gl/LC_MESSAGES/gnome-chess-gl.mo
-[53/160] Building translation po/gu/LC_MESSAGES/gnome-chess-gu.mo
-[54/160] Building translation po/he/LC_MESSAGES/gnome-chess-he.mo
-[55/160] Building translation po/hr/LC_MESSAGES/gnome-chess-hr.mo
-[56/160] Building translation po/hi/LC_MESSAGES/gnome-chess-hi.mo
+[52/160] Building translation po/gu/LC_MESSAGES/gnome-chess-gu.mo
+[53/160] Building translation po/hi/LC_MESSAGES/gnome-chess-hi.mo
+[54/160] Building translation po/gl/LC_MESSAGES/gnome-chess-gl.mo
+[55/160] Building translation po/he/LC_MESSAGES/gnome-chess-he.mo
+[56/160] Building translation po/hr/LC_MESSAGES/gnome-chess-hr.mo
 [57/160] Building translation po/id/LC_MESSAGES/gnome-chess-id.mo
 [58/160] Building translation po/hu/LC_MESSAGES/gnome-chess-hu.mo
-[59/160] Building translation po/is/LC_MESSAGES/gnome-chess-is.mo
-[60/160] Building translation po/ka/LC_MESSAGES/gnome-chess-ka.mo
-[61/160] Building translation po/it/LC_MESSAGES/gnome-chess-it.mo
+[59/160] Building translation po/it/LC_MESSAGES/gnome-chess-it.mo
+[60/160] Building translation po/is/LC_MESSAGES/gnome-chess-is.mo
+[61/160] Building translation po/ka/LC_MESSAGES/gnome-chess-ka.mo
 [62/160] Building translation po/ja/LC_MESSAGES/gnome-chess-ja.mo
-[63/160] Building translation po/km/LC_MESSAGES/gnome-chess-km.mo
-[64/160] Building translation po/kk/LC_MESSAGES/gnome-chess-kk.mo
-[65/160] Building translation po/kn/LC_MESSAGES/gnome-chess-kn.mo
-[66/160] Building translation po/ku/LC_MESSAGES/gnome-chess-ku.mo
-[67/160] Building translation po/ko/LC_MESSAGES/gnome-chess-ko.mo
-[68/160] Building translation po/lt/LC_MESSAGES/gnome-chess-lt.mo
+[63/160] Building translation po/kk/LC_MESSAGES/gnome-chess-kk.mo
+[64/160] Building translation po/km/LC_MESSAGES/gnome-chess-km.mo
+[65/160] Building translation po/ku/LC_MESSAGES/gnome-chess-ku.mo
+[66/160] Building translation po/ko/LC_MESSAGES/gnome-chess-ko.mo
+[67/160] Building translation po/lt/LC_MESSAGES/gnome-chess-lt.mo
+[68/160] Building translation po/lv/LC_MESSAGES/gnome-chess-lv.mo
 [69/160] Building translation po/mai/LC_MESSAGES/gnome-chess-mai.mo
-[70/160] Building translation po/lv/LC_MESSAGES/gnome-chess-lv.mo
+[70/160] Building translation po/kn/LC_MESSAGES/gnome-chess-kn.mo
 [71/160] Building translation po/mk/LC_MESSAGES/gnome-chess-mk.mo
-[72/160] Building translation po/mr/LC_MESSAGES/gnome-chess-mr.mo
-[73/160] Compiling Vala source ../lib/chess-bitboard.vala ../lib/chess-clock.vala ../lib/chess-game.vala ../lib/chess-move.vala ../lib/chess-pgn.vala ../lib/chess-piece.vala ../lib/chess-player.vala ../lib/chess-state.vala
-[74/160] Building translation po/ml/LC_MESSAGES/gnome-chess-ml.mo
-[75/160] Building translation po/mn/LC_MESSAGES/gnome-chess-mn.mo
-[76/160] Building translation po/ms/LC_MESSAGES/gnome-chess-ms.mo
-[77/160] Merging translations for data/org.gnome.Chess.desktop
-[78/160] Merging translations for data/org.gnome.Chess.metainfo.xml
-[79/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-clock.c.o
-[80/160] Compiling Vala source ../engine/ai-profile.vala ../engine/chess-engine-cecp.vala ../engine/chess-engine-uci.vala ../engine/chess-engine.vala lib/libchess.vapi
-[81/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-move.c.o
-[82/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-bitboard.c.o
-[83/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-player.c.o
-[84/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-game.c.o
-[85/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-piece.c.o
-[86/160] Compiling C object engine/liblibengine.a.p/meson-generated_chess-engine-cecp.c.o
-[87/160] Compiling Vala source ../src/chess-scene.vala ../src/chess-view.vala ../src/chess-window.vala ../src/gnome-chess.vala ../src/new-game-dialog.vala ../src/preferences-dialog.vala ../src/preferences.vala ../src/promotion-type-selector-dialog.vala lib/libchess.vapi engine/libengine.vapi
+[72/160] Building translation po/ml/LC_MESSAGES/gnome-chess-ml.mo
+[73/160] Building translation po/mn/LC_MESSAGES/gnome-chess-mn.mo
+[74/160] Building translation po/mr/LC_MESSAGES/gnome-chess-mr.mo
+[75/160] Building translation po/ms/LC_MESSAGES/gnome-chess-ms.mo
+[76/160] Building translation po/nb/LC_MESSAGES/gnome-chess-nb.mo
+[77/160] Building translation po/ne/LC_MESSAGES/gnome-chess-ne.mo
+[78/160] Building translation po/nl/LC_MESSAGES/gnome-chess-nl.mo
+[79/160] Building translation po/nn/LC_MESSAGES/gnome-chess-nn.mo
+[80/160] Building translation po/oc/LC_MESSAGES/gnome-chess-oc.mo
+[81/160] Building translation po/or/LC_MESSAGES/gnome-chess-or.mo
+[82/160] Building translation po/pa/LC_MESSAGES/gnome-chess-pa.mo
+[83/160] Building translation po/pl/LC_MESSAGES/gnome-chess-pl.mo
+[84/160] Building translation po/pt/LC_MESSAGES/gnome-chess-pt.mo
+[85/160] Compiling Vala source ../lib/chess-bitboard.vala ../lib/chess-clock.vala ../lib/chess-game.vala ../lib/chess-move.vala ../lib/chess-pgn.vala ../lib/chess-piece.vala ../lib/chess-player.vala ../lib/chess-state.vala
+[86/160] Building translation po/pt_BR/LC_MESSAGES/gnome-chess-pt_BR.mo
+[87/160] Building translation po/ro/LC_MESSAGES/gnome-chess-ro.mo
+[88/160] Building translation po/ru/LC_MESSAGES/gnome-chess-ru.mo
+[89/160] Merging translations for data/org.gnome.Chess.desktop
+[90/160] Merging translations for data/org.gnome.Chess.metainfo.xml
+[91/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-bitboard.c.o
+[92/160] Compiling Vala source ../engine/ai-profile.vala ../engine/chess-engine-cecp.vala ../engine/chess-engine-uci.vala ../engine/chess-engine.vala lib/libchess.vapi
+[93/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-move.c.o
+[94/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-game.c.o
+[95/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-clock.c.o
+[96/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-piece.c.o
+[97/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-player.c.o
+[98/160] Compiling C object engine/liblibengine.a.p/meson-generated_chess-engine-cecp.c.o
+[99/160] Compiling Vala source ../src/chess-scene.vala ../src/chess-view.vala ../src/chess-window.vala ../src/gnome-chess.vala ../src/new-game-dialog.vala ../src/preferences-dialog.vala ../src/preferences.vala ../src/promotion-type-selector-dialog.vala lib/libchess.vapi engine/libengine.vapi
 FAILED: [code=1] src/gnome-chess.p/chess-scene.c src/gnome-chess.p/chess-view.c src/gnome-chess.p/chess-window.c src/gnome-chess.p/gnome-chess.c src/gnome-chess.p/new-game-dialog.c src/gnome-chess.p/preferences-dialog.c src/gnome-chess.p/preferences.c src/gnome-chess.p/promotion-type-selector-dialog.c 
 valac --depfile src/gnome-chess.depfile -C --vapidir /build/work/gnome-chess/build/src --pkg config --pkg posix --pkg pangocairo --pkg librsvg-2.0 --pkg libadwaita-1 --pkg gtk4 --pkg gmodule-2.0 --pkg glib-2.0 --target-glib 2.44.0 --color=always --directory src/gnome-chess.p --basedir ../src --gresources=../data/chess.gresource.xml --gresourcesdir=../data --target-glib=2.44.0 --gresources ../data/
 error: Package `librsvg-2.0' not found in specified Vala API directories or GObject-Introspection GIR directories
 Compilation failed: 1 error(s), 0 warning(s)
-[88/160] Compiling C object engine/liblibengine.a.p/meson-generated_chess-engine-uci.c.o
-[89/160] Compiling C object engine/liblibengine.a.p/meson-generated_ai-profile.c.o
-[90/160] Compiling C object engine/liblibengine.a.p/meson-generated_chess-engine.c.o
-[91/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-pgn.c.o
-[92/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-state.c.o
+[100/160] Compiling C object engine/liblibengine.a.p/meson-generated_chess-engine-uci.c.o
+[101/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-state.c.o
+[102/160] Compiling C object engine/liblibengine.a.p/meson-generated_ai-profile.c.o
+[103/160] Compiling C object engine/liblibengine.a.p/meson-generated_chess-engine.c.o
+[104/160] Compiling C object lib/liblibchess.a.p/meson-generated_chess-pgn.c.o
 ninja: build stopped: subcommand failed.
 INFO: autodetecting backend as ninja
 INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/gnome-chess/build/build
