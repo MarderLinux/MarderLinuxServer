@@ -1,124 +1,124 @@
 status: failed
-version: 4.3.5-3
-failed at: build
+version: 4.3.5-4
+failed at: test in a clean system
 
--- Performing Test LWS_GCC_HAS_IGNORED_QUALIFIERS - Success
--- Performing Test LWS_GCC_HAS_TYPE_LIMITS
--- Performing Test LWS_GCC_HAS_TYPE_LIMITS - Success
--- Performing Test LWS_GCC_HAS_NO_DEPRECATED_DECLARATIONS
--- Performing Test LWS_GCC_HAS_NO_DEPRECATED_DECLARATIONS - Success
--- Found ZLIB: /usr/lib/libz.so (found version "1.4")
-zlib/miniz include dirs: /usr/include
-zlib/miniz libraries: /usr/lib/libz.so
--- Looking for eventfd_read
--- Looking for eventfd_read - found
--- Performing Test LWS_HAVE_PIPE2
--- Performing Test LWS_HAVE_PIPE2 - Success
--- Performing Test LWS_HAVE_TCP_USER_TIMEOUT
--- Performing Test LWS_HAVE_TCP_USER_TIMEOUT - Success
-Compiling with SSL support
--- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
-OpenSSL include dir: /usr/include
-OpenSSL libraries: /usr/lib/libssl.so;/usr/lib/libcrypto.so;/usr/lib/libssl.so;/usr/lib/libcrypto.so
--- Looking for openssl/ecdh.h
--- Looking for openssl/ecdh.h - found
--- Looking for SSL_CTX_set1_param
--- Looking for SSL_CTX_set1_param - found
--- Looking for SSL_set_info_callback
--- Looking for SSL_set_info_callback - found
--- Looking for X509_VERIFY_PARAM_set1_host
--- Looking for X509_VERIFY_PARAM_set1_host - found
--- Looking for X509_VERIFY_PARAM_set1_host
--- Looking for X509_VERIFY_PARAM_set1_host - not found
--- Looking for RSA_set0_key
--- Looking for RSA_set0_key - found
--- Looking for X509_get_key_usage
--- Looking for X509_get_key_usage - found
--- Looking for SSL_CTX_EVP_PKEY_new_raw_private_key
--- Looking for SSL_CTX_EVP_PKEY_new_raw_private_key - not found
--- Looking for SSL_CTX_get0_certificate
--- Looking for SSL_CTX_get0_certificate - found
--- Looking for SSL_get0_alpn_selected
--- Looking for SSL_get0_alpn_selected - found
--- Looking for SSL_set_alpn_protos
--- Looking for SSL_set_alpn_protos - found
--- Looking for EVP_aes_128_cfb8
--- Looking for EVP_aes_128_cfb8 - found
--- Looking for EVP_aes_128_cfb128
--- Looking for EVP_aes_128_cfb128 - found
--- Looking for EVP_aes_192_cfb8
--- Looking for EVP_aes_192_cfb8 - found
--- Looking for EVP_aes_192_cfb128
--- Looking for EVP_aes_192_cfb128 - found
--- Looking for EVP_aes_256_cfb8
--- Looking for EVP_aes_256_cfb8 - found
--- Looking for EVP_aes_256_cfb128
--- Looking for EVP_aes_256_cfb128 - found
--- Looking for EVP_aes_128_xts
--- Looking for EVP_aes_128_xts - found
--- Looking for EVP_aes_128_ofb
--- Looking for EVP_aes_128_ofb - found
--- Looking for EVP_aes_128_ecb
--- Looking for EVP_aes_128_ecb - found
--- Looking for EVP_aes_128_ctr
--- Looking for EVP_aes_128_ctr - found
--- Looking for RSA_verify_pss_mgf1
--- Looking for RSA_verify_pss_mgf1 - not found
--- Looking for HMAC_CTX_new
--- Looking for HMAC_CTX_new - found
--- Looking for EVP_PKEY_new_raw_private_key
--- Looking for EVP_PKEY_new_raw_private_key - found
--- Looking for SSL_SESSION_set_time
--- Looking for SSL_SESSION_set_time - found
--- Looking for EC_KEY_new_by_curve_name
--- Looking for EC_KEY_new_by_curve_name - found
--- Performing Test LWS_HAVE_SSL_EXTRA_CHAIN_CERTS
--- Performing Test LWS_HAVE_SSL_EXTRA_CHAIN_CERTS - Success
--- Performing Test LWS_HAVE_EVP_MD_CTX_free
--- Performing Test LWS_HAVE_EVP_MD_CTX_free - Success
--- Performing Test LWS_HAVE_OPENSSL_STACK
--- Performing Test LWS_HAVE_OPENSSL_STACK - Success
--- Looking for ECDSA_SIG_set0
--- Looking for ECDSA_SIG_set0 - found
--- Looking for BN_bn2binpad
--- Looking for BN_bn2binpad - found
--- Looking for EVP_aes_128_wrap
--- Looking for EVP_aes_128_wrap - found
--- Looking for EC_POINT_get_affine_coordinates
--- Looking for EC_POINT_get_affine_coordinates - found
--- Looking for TLS_client_method
--- Looking for TLS_client_method - found
--- Looking for TLSv1_2_client_method
--- Looking for TLSv1_2_client_method - found
-Searching for OpenSSL executable and dlls
-OpenSSL executable: /usr/bin/openssl
- GENCERTS = 0
-DIR /build/work/libwebsockets/build/build CMP /build/work/libwebsockets/build/cmake
--- Configuring done (7.3s)
--- Generating done (0.0s)
-CMake Warning (unused-cli):
-  Manually-specified variables were not used by the project:
-
-    CMAKE_INSTALL_LIBDIR
-
-
--- Build files have been written to: /build/work/libwebsockets/build/build
-[  1%] Creating build include dir
-[  1%] Built target GENHDR
-[  2%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-caps.c.o
-[  3%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-file.c.o
-[  4%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-misc.c.o
-[  5%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-init.c.o
-/build/work/libwebsockets/build/lib/plat/unix/unix-caps.c: In function 'lws_plat_user_colon_group_to_ids':
-/build/work/libwebsockets/build/lib/plat/unix/unix-caps.c:54:23: error: initialization discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]
-   54 |         char *colon = strchr(u_colon_g, ':'), u[33];
-      |                       ^~~~~~
-[  7%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-pipe.c.o
-[  8%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-service.c.o
-[  9%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-sockets.c.o
-cc1: all warnings being treated as errors
-make[2]: *** [lib/CMakeFiles/websockets_shared.dir/build.make:79: lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-caps.c.o] Error 1
-make[2]: *** Waiting for unfinished jobs....
-make[1]: *** [CMakeFiles/Makefile2:1543: lib/CMakeFiles/websockets_shared.dir/all] Error 2
-make: *** [Makefile:166: all] Error 2
-emperor-build: libwebsockets: build failed
+[ 92%] Building C object lib/CMakeFiles/websockets_shared.dir/roles/raw-skt/ops-raw-skt.c.o
+[ 94%] Building C object lib/CMakeFiles/websockets_shared.dir/roles/raw-file/ops-raw-file.c.o
+[ 95%] Building C object lib/CMakeFiles/websockets_shared.dir/roles/listen/ops-listen.c.o
+[ 96%] Building C object lib/CMakeFiles/websockets_shared.dir/roles/http/client/client-http.c.o
+[ 97%] Building C object lib/CMakeFiles/websockets_shared.dir/roles/netlink/ops-netlink.c.o
+[ 98%] Building C object lib/CMakeFiles/websockets_shared.dir/event-libs/poll/poll.c.o
+[100%] Linking C shared library libwebsockets.so
+[100%] Built target websockets_shared
+-- Install configuration: ""
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-ring.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-sha1-base64.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-conmon.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-misc.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-ws-ext.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-callbacks.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-ws-close.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-i2c.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-display.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-cose.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-http.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-secure-streams-client.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-spa.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-led.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-tls-sessions.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-tokenize.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-sequencer.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-purify.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-netdev.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-retry.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-cache-ttl.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-vfs.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-ssd1306-i2c.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-lejp.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-ws-state.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-write.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-mqtt.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-eventlib-exports.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-smd.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-map.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-button.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-jwk.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-fault-injection.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-jws.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-x509.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-state.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-fts.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-service.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-jwe.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-adopt.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-test-sequencer.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-gpio.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-optee.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-secure-streams-policy.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-ili9341-spi.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-genaes.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-pwm.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-context-vhost.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-spi.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-network-helper.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-cgi.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-genrsa.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract/abstract.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract/transports
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract/transports/raw-skt.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract/transports/unit-test.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract/protocols.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract/transports.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract/protocols
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/abstract/protocols/smtp.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-bb-i2c.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-protocols-plugins.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-lwsac.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-system.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-logs.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-lecp.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-genhash.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-genec.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-threadpool.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-timeout-timer.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-freertos.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-writeable.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-dbus.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-bb-spi.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-secure-streams.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-settings.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-struct.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-dll2.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-metrics.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-client.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-dsh.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-jose.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-gencrypto.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-async-dns.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets/lws-diskcache.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/libwebsockets.h
+-- Installing: /build/work/libwebsockets/stage/usr/include/lws_config.h
+-- Installing: /build/work/libwebsockets/stage/usr/lib/cmake/libwebsockets/libwebsockets-config.cmake
+-- Installing: /build/work/libwebsockets/stage/usr/lib/cmake/libwebsockets/libwebsockets-config-version.cmake
+-- Installing: /build/work/libwebsockets/stage/usr/lib/cmake/libwebsockets/LwsCheckRequirements.cmake
+-- Installing: /build/work/libwebsockets/stage/usr/lib/cmake/libwebsockets/LibwebsocketsTargets.cmake
+-- Installing: /build/work/libwebsockets/stage/usr/lib/cmake/libwebsockets/LibwebsocketsTargets-noconfig.cmake
+-- Installing: /build/work/libwebsockets/stage/usr/lib/libwebsockets.so.19
+-- Installing: /build/work/libwebsockets/stage/usr/lib/libwebsockets.so
+-- Installing: /build/work/libwebsockets/stage/usr/lib/pkgconfig/libwebsockets.pc
+-- Installing: /build/work/libwebsockets/stage/usr/lib/pkgconfig/libwebsockets_static.pc
+/build/output/libwebsockets-4.3.5-4-x86_64.emperor.tar.zst
+== test in a clean system
+  openssl 3.5.10-1
+  zlib 1.4-1
+  libwebsockets 4.3.5-4
+3 packages, 3.5 MB to fetch at most
+Installing openssl 3.5.10-1
+Installing zlib 1.4-1
+Installing libwebsockets 4.3.5-4
+Installed without conflicts.
+missing library: /usr/lib/libwebsockets.so.19
+/usr/lib/libwebsockets.so.19: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

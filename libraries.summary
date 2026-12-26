@@ -1,20 +1,23 @@
-commit 84c543d352535a5f7349fabf89e8f5b2b7514da5
-ok 30, failed 3
+commit 0719e6ff76ece825ef4fa69e134ac1ac4ffd658c
+ok 36, failed 2
 
-failed eigen 5.0.1-1 failed at: test in a clean system
-failed fftw 3.3.11-1 failed at: test in a clean system
-failed libwebsockets 4.3.5-3 failed at: build
+failed libb2 0.98.1-1 failed at: test in a clean system
+failed libwebsockets 4.3.5-4 failed at: test in a clean system
+ok abseil-cpp 20260817.0-1 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-1 
 ok cereal 1.3.2-1 
 ok cli11 2.7.2-1 
 ok cxxopts 3.3.1-1 
+ok eigen 5.0.1-2 
+ok fftw 3.3.11-2 
 ok flac 1.5.0-1 
 ok freetds 1.5.14-1 
 ok gsl 2.8-2 
 ok gtest 1.18.0-1 
 ok hiredis 1.3.0-1 
 ok imath 3.2.3-1 
+ok libde265 1.1.3-1 
 ok libedit 20260512.3.1-2 
 ok libmaxminddb 1.13.3-1 
 ok libmemcached 1.1.4-1 
@@ -22,8 +25,10 @@ ok libmicrohttpd 1.0.5-2
 ok libpsl 0.21.5-3 
 ok libsamplerate 0.2.2-1 
 ok libsigc++ 3.8.1-1 
+ok libtheora 1.2.0-1 
 ok mpg123 1.33.7-1 
 ok msgpack-c 7.0.2-1 
+ok ngtcp2 1.26.0-1 
 ok nlohmann-json 3.12.0-1 
 ok openal-soft 1.25.2-1 
 ok portaudio 19.7.0-2 
