@@ -1,17 +1,5 @@
-status: failed
-version: 39-2
-failed at: build
-
-== check of the recipe
-== packages for building
-  popt 1.19-1
-1 packages, 0.0 MB to fetch at most
-Fetching popt 1.19-1
-Installing popt 1.19-1
-== sources
-== build
-make: Entering directory '/build/work/efivar/build/src'
-Makefile:3: /src/include/deprecated.mk: No such file or directory
-make: *** No rule to make target '/src/include/deprecated.mk'.  Stop.
-make: Leaving directory '/build/work/efivar/build/src'
-emperor-build: efivar: build failed
+status: ok
+version: 39-3
+package: efivar-39-3-x86_64.emperor.tar.zst, 171879 bytes, 20 files
+program: /usr/bin/efisecdb --version gives 0: Usage: efisecdb [OPTION...]
+program: /usr/bin/efivar --version gives 0: /usr/bin/efivar: unrecognized option '--version'

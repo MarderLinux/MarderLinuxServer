@@ -1,8 +1,7 @@
 status: failed
-version: 0.2.3-2
+version: 0.2.3-3
 failed at: build
 
-Compiler for C supports arguments -Warray-bounds: YES 
 Compiler for C supports arguments -Wcast-align: YES 
 Compiler for C supports arguments -Wclobbered: YES 
 Compiler for C supports arguments -Wdeclaration-after-statement: YES 
@@ -93,31 +92,32 @@ libjcat 0.2.3
 
 Found ninja-1.13.2 at /usr/bin/ninja
 ninja: Entering directory `/build/work/libjcat/build/build'
-[1/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-engine.c.o
-[2/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-common.c.o
-[3/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha1-engine.c.o
-[4/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-blob.c.o
-[5/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha256-engine.c.o
-[6/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-result.c.o
-[7/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-context.c.o
-[8/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-bt-checkpoint.c.o
-[9/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha512-engine.c.o
-[10/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-version.c.o
-[11/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-bt-verifier.c.o
-[12/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-item.c.o
-[13/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-file.c.o
-[14/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-gpg-engine.c.o
-[15/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-ed25519-engine.c.o
-[16/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-pkcs7-common.c.o
-[17/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-pkcs7-engine.c.o
-[18/24] Compiling C object libjcat/jcat-tool.p/jcat-common.c.o
+[1/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha1-engine.c.o
+[2/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-blob.c.o
+[3/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-context.c.o
+[4/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha256-engine.c.o
+[5/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-engine.c.o
+[6/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-common.c.o
+[7/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha512-engine.c.o
+[8/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-version.c.o
+[9/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-result.c.o
+[10/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-bt-checkpoint.c.o
+[11/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-file.c.o
+[12/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-gpg-engine.c.o
+[13/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-bt-verifier.c.o
+[14/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-item.c.o
+[15/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-pkcs7-common.c.o
+[16/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-pkcs7-engine.c.o
+[17/24] Compiling C object libjcat/jcat-tool.p/jcat-common.c.o
+[18/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-ed25519-engine.c.o
 [19/24] Linking target libjcat/libjcat.so.1.0.0
-[20/24] Generating symbol file libjcat/libjcat.so.1.0.0.p/libjcat.so.1.0.0.symbols
-[21/24] Generating libjcat/Jcat-1.0.gir with a custom command (wrapped by meson to set env)
+[20/24] Compiling C object libjcat/jcat-tool.p/jcat-tool.c.o
+[21/24] Generating symbol file libjcat/libjcat.so.1.0.0.p/libjcat.so.1.0.0.symbols
+[22/24] Linking target libjcat/jcat-tool
+[23/24] Generating libjcat/Jcat-1.0.gir with a custom command (wrapped by meson to set env)
 FAILED: [code=1] libjcat/Jcat-1.0.gir 
 env PKG_CONFIG_PATH=/build/work/libjcat/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=Jcat --nsversion=1.0 --warn-all --output libjcat/Jcat-1.0.gir --c-include=jcat.h -I/build/work/libjcat/build/libjcat -I/build/work/libjcat/build/build/libjcat -I/build/work/libjcat/build/. -I/build/work/libjcat/build/bu
-Couldn't find include 'Gio-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
-[22/24] Compiling C object libjcat/jcat-tool.p/jcat-tool.c.o
+Couldn't find include 'Json-1.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
 ninja: build stopped: subcommand failed.
 INFO: autodetecting backend as ninja
 INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/libjcat/build/build
