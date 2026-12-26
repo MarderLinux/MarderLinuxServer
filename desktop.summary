@@ -1,7 +1,7 @@
-commit 51adc94202adfa1696451574f0de8e81f7629a68
-ok 217, failed 53
+commit c6991c0029368637c67a452c951c59ab1aba58ac
+ok 216, failed 55
 
-failed corectrl 1.5.2-1 failed at: build
+failed corectrl 1.5.2-2 failed at: packages for building
 failed doxygen 1.18.0-1 failed at: sources
 failed exo 4.20.0-2 failed at: packages for building
 failed fwupd 2.1.10-2 failed at: build
@@ -19,6 +19,8 @@ failed obs-studio 33.0.3-1 failed at: build
 failed python-cssselect 1.6.0-2 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed python-pygments 2.21.1-2 failed at: packages for building
+failed qt6-core5compat 6.12.1-1 failed at: build
+failed quazip 1.7.2-2 failed at: packages for building
 failed speech-dispatcher 0.12.1-5 failed at: packages for building
 failed thunar 4.20.8-2 failed at: packages for building
 failed thunar-archive-plugin 0.6.0-1 failed at: packages for building
@@ -215,7 +217,6 @@ ok python-tomlkit 0.15.3-1
 ok python-trove-classifiers 2026.9.21.13-2 
 ok python-wheel 0.48.0-3 
 ok qt6-charts 6.12.1-1 
-ok quazip 1.7.2-1 
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
