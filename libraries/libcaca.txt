@@ -1,0 +1,124 @@
+status: failed
+version: 0.99.beta20-1
+failed at: build
+
+In file included from font.c:33:
+monobold12.data:5773:16: warning: unpaired UTF-8 bidirectional control character detected [-Wbidi-chars=]
+ 5773 | /* U+202A: "<U+202A>" */ 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+      |             ~~~~~~~~   ^
+      |             |          |
+      |             |          end of bidirectional context
+      |             U+202A (LEFT-TO-RIGHT EMBEDDING)
+monobold12.data:5774:16: warning: unpaired UTF-8 bidirectional control character detected [-Wbidi-chars=]
+ 5774 | /* U+202B: "<U+202B>" */ 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+      |             ~~~~~~~~   ^
+      |             |          |
+      |             |          end of bidirectional context
+      |             U+202B (RIGHT-TO-LEFT EMBEDDING)
+monobold12.data:5776:16: warning: unpaired UTF-8 bidirectional control character detected [-Wbidi-chars=]
+ 5776 | /* U+202D: "<U+202D>" */ 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+      |             ~~~~~~~~   ^
+      |             |          |
+      |             |          end of bidirectional context
+      |             U+202D (LEFT-TO-RIGHT OVERRIDE)
+monobold12.data:5777:16: warning: unpaired UTF-8 bidirectional control character detected [-Wbidi-chars=]
+ 5777 | /* U+202E: "<U+202E>" */ 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+      |             ~~~~~~~~   ^
+      |             |          |
+      |             |          end of bidirectional context
+      |             U+202E (RIGHT-TO-LEFT OVERRIDE)
+monobold12.data:5833:16: warning: unpaired UTF-8 bidirectional control character detected [-Wbidi-chars=]
+ 5833 | /* U+2066: "<U+2066>" */ 0,0,0,0,0,15,255,255,255,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,255,255,255,240,0,0,0,0,0,
+      |             ~~~~~~~~   ^
+      |             |          |
+      |             |          end of bidirectional context
+      |             U+2066 (LEFT-TO-RIGHT ISOLATE)
+monobold12.data:5834:16: warning: unpaired UTF-8 bidirectional control character detected [-Wbidi-chars=]
+ 5834 | /* U+2067: "<U+2067>" */ 0,0,0,0,0,15,255,255,255,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,255,255,255,240,0,0,0,0,0,
+      |             ~~~~~~~~   ^
+      |             |          |
+      |             |          end of bidirectional context
+      |             U+2067 (RIGHT-TO-LEFT ISOLATE)
+monobold12.data:5835:16: warning: unpaired UTF-8 bidirectional control character detected [-Wbidi-chars=]
+ 5835 | /* U+2068: "<U+2068>" */ 0,0,0,0,0,15,255,255,255,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,0,0,0,240,15,255,255,255,240,0,0,0,0,0,
+      |             ~~~~~~~~   ^
+      |             |          |
+      |             |          end of bidirectional context
+      |             U+2068 (FIRST STRONG ISOLATE)
+  CC       libcaca_la-event.lo
+  CC       libcaca_la-time.lo
+  CC       libcaca_la-prof.lo
+  CC       libcaca_la-getopt.lo
+  CC       codec/libcaca_la-import.lo
+  CC       codec/libcaca_la-export.lo
+  CC       codec/libcaca_la-text.lo
+  CC       driver/libcaca_la-conio.lo
+codec/import.c: In function 'import_caca':
+codec/import.c:334:16: warning: variable 'y' set but not used [-Wunused-but-set-variable=]
+  334 |         int x, y, handlex, handley;
+      |                ^
+codec/import.c:334:13: warning: variable 'x' set but not used [-Wunused-but-set-variable=]
+  334 |         int x, y, handlex, handley;
+      |             ^
+codec/import.c:333:18: warning: variable 'attr' set but not used [-Wunused-but-set-variable=]
+  333 |         uint32_t attr;
+      |                  ^~~~
+codec/import.c:332:37: warning: variable 'duration' set but not used [-Wunused-but-set-variable=]
+  332 |         unsigned int width, height, duration;
+      |                                     ^~~~~~~~
+codec/import.c:302:23: warning: variable 'flags' set but not used [-Wunused-but-set-variable=]
+  302 |     uint16_t version, flags;
+      |                       ^~~~~
+codec/import.c:302:14: warning: variable 'version' set but not used [-Wunused-but-set-variable=]
+  302 |     uint16_t version, flags;
+      |              ^~~~~~~
+  CC       driver/libcaca_la-ncurses.lo
+  CC       driver/libcaca_la-null.lo
+  CC       driver/libcaca_la-raw.lo
+  CC       driver/libcaca_la-slang.lo
+  CC       driver/libcaca_la-vga.lo
+  CC       driver/libcaca_la-win32.lo
+  CC       driver/libcaca_la-x11.lo
+  CC       driver/libcaca_la-gl.lo
+  OBJCLD   libcaca.la
+make[3]: Leaving directory '/build/work/libcaca/build/caca'
+Making all in t
+make[3]: Entering directory '/build/work/libcaca/build/caca/t'
+  CC       simple.o
+  CC       bench.o
+  CC       bug-setlocale.o
+  CCLD     bench
+  CCLD     simple
+  CCLD     bug-setlocale
+make[3]: Leaving directory '/build/work/libcaca/build/caca/t'
+make[2]: Leaving directory '/build/work/libcaca/build/caca'
+Making all in src
+make[2]: Entering directory '/build/work/libcaca/build/src'
+  CC       cacademo.o
+  CC       aafire.o
+  CC       cacaplay.o
+  CC       cacaview-cacaview.o
+aafire.c: In function 'firemain':
+aafire.c:185:25: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+  185 |   register unsigned int i;
+      |                         ^
+cacademo.c: In function 'do_plasma':
+cacademo.c:408:22: warning: variable 'x' set but not used [-Wunused-but-set-variable=]
+  408 |         unsigned int x;
+      |                      ^
+  CC       cacaview-common-image.o
+common-image.c: In function 'load_image':
+common-image.c:164:18: error: implicit declaration of function '_caca_alloc2d' [-Wimplicit-function-declaration]
+  164 |     im->pixels = _caca_alloc2d(im->w, im->h, depth);
+      |                  ^~~~~~~~~~~~~
+common-image.c:164:18: warning: nested extern declaration of '_caca_alloc2d' [-Wnested-externs]
+common-image.c:164:16: error: assignment to 'char *' from 'int' makes pointer from integer without a cast [-Wint-conversion]
+  164 |     im->pixels = _caca_alloc2d(im->w, im->h, depth);
+      |                ^
+make[2]: *** [Makefile:645: cacaview-common-image.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: Leaving directory '/build/work/libcaca/build/src'
+make[1]: *** [Makefile:552: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/libcaca/build'
+make: *** [Makefile:446: all] Error 2
+emperor-build: libcaca: build failed
