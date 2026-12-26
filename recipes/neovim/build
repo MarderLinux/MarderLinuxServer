@@ -1,0 +1,4 @@
+export LUA_CPATH="/usr/lib/lua/5.1/?.so;;"
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DENABLE_LTO=OFF -DENABLE_TRANSLATIONS=OFF -DBUILD_TESTING=OFF
+cmake --build build --parallel "${JOBS:-2}"
+DESTDIR="$1" cmake --install build

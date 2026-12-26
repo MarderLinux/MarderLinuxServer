@@ -1,0 +1,12 @@
+glibc
+gcc-libs
+luajit
+libuv
+msgpack-c
+utf8proc
+tree-sitter
+unibilium
+libtermkey
+libvterm
+lua-luv
+lua-lpeg
