@@ -1,0 +1,124 @@
+status: failed
+version: 1.5.8-1
+failed at: test in a clean system
+
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" "-DPACKAGE_STRING=\"libisoburn 1.5.8\"" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 "-DICONV_CONST=/**/" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=
+libtool: compile:  gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" "-DPACKAGE_STRING=\"libisoburn 1.5.8\"" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 "-DICONV_CONST=/**/" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=
+libtool: compile:  gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" "-DPACKAGE_STRING=\"libisoburn 1.5.8\"" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 "-DICONV_CONST=/**/" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=
+depbase=`echo xorriso/iso_tree.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" -DPACKAGE_STRING=\"libisoburn\ 1.5.8\" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 -DICONV_CONST=/\*\*/ -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_ST
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" "-DPACKAGE_STRING=\"libisoburn 1.5.8\"" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 "-DICONV_CONST=/**/" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=
+depbase=`echo xorriso/iso_manip.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" -DPACKAGE_STRING=\"libisoburn\ 1.5.8\" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 -DICONV_CONST=/\*\*/ -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_ST
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" "-DPACKAGE_STRING=\"libisoburn 1.5.8\"" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 "-DICONV_CONST=/**/" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=
+depbase=`echo xorriso/write_run.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" -DPACKAGE_STRING=\"libisoburn\ 1.5.8\" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 -DICONV_CONST=/\*\*/ -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_ST
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" "-DPACKAGE_STRING=\"libisoburn 1.5.8\"" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 "-DICONV_CONST=/**/" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=
+depbase=`echo xorriso/read_run.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" -DPACKAGE_STRING=\"libisoburn\ 1.5.8\" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 -DICONV_CONST=/\*\*/ -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_ST
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" "-DPACKAGE_STRING=\"libisoburn 1.5.8\"" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 "-DICONV_CONST=/**/" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=
+depbase=`echo xorriso/filters.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" -DPACKAGE_STRING=\"libisoburn\ 1.5.8\" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 -DICONV_CONST=/\*\*/ -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_ST
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" "-DPACKAGE_STRING=\"libisoburn 1.5.8\"" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 "-DICONV_CONST=/**/" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=
+gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" -DPACKAGE_STRING=\"libisoburn\ 1.5.8\" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 -DICONV_CONST=/\*\*/ -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 
+mv -f xorriso/.deps/xorriso_xorriso-xorriso_main.Tpo xorriso/.deps/xorriso_xorriso-xorriso_main.Po
+gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" -DPACKAGE_STRING=\"libisoburn\ 1.5.8\" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 -DICONV_CONST=/\*\*/ -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 
+gcc -DPACKAGE_NAME=\"libisoburn\" -DPACKAGE_TARNAME=\"libisoburn\" -DPACKAGE_VERSION=\"1.5.8\" -DPACKAGE_STRING=\"libisoburn\ 1.5.8\" -DPACKAGE_BUGREPORT=\"http://libburnia-project.org\" -DPACKAGE_URL=\"\" -DPACKAGE=\"libisoburn\" -DVERSION=\"1.5.8\" -DHAVE_FSEEKO=1 -DICONV_CONST=/\*\*/ -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 
+mv -f test/.deps/test_compare_file-compare_file.Tpo test/.deps/test_compare_file-compare_file.Po
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -DXorriso_with_readlinE -DLibisofs_with_aaip_acL  -DXorriso_allow_external_filterS  -DXorriso_allow_launch_frontenD  -DLibisofs_with_zliB   -DDEBUG -g -pedantic -Wall -Wextra -Wno-unused-parameter -Wno-char-subscripts -O2 -pipe   -o test/compare_file test/test_compare_file-compare_file.o  -lz -lacl  -lreadline
+libtool: link: gcc -DXorriso_with_readlinE -DLibisofs_with_aaip_acL -DXorriso_allow_external_filterS -DXorriso_allow_launch_frontenD -DLibisofs_with_zliB -DDEBUG -g -pedantic -Wall -Wextra -Wno-unused-parameter -Wno-char-subscripts -O2 -pipe -o test/compare_file test/test_compare_file-compare_file.o  -lz -lacl -lreadline
+mv -f xorriso/.deps/xorriso_make_xorriso_1-make_xorriso_1.Tpo xorriso/.deps/xorriso_make_xorriso_1-make_xorriso_1.Po
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -DXorriso_with_readlinE -DLibisofs_with_aaip_acL  -DXorriso_allow_external_filterS  -DXorriso_allow_launch_frontenD  -DLibisofs_with_zliB   -DDEBUG -g -pedantic -Wall -Wextra -Wno-unused-parameter -Wno-char-subscripts -O2 -pipe   -o xorriso/make_xorriso_1 xorriso/xorriso_make_xorriso_1-make_xorriso_1.o  -lz -lacl  -lreadline
+libtool: link: gcc -DXorriso_with_readlinE -DLibisofs_with_aaip_acL -DXorriso_allow_external_filterS -DXorriso_allow_launch_frontenD -DLibisofs_with_zliB -DDEBUG -g -pedantic -Wall -Wextra -Wno-unused-parameter -Wno-char-subscripts -O2 -pipe -o xorriso/make_xorriso_1 xorriso/xorriso_make_xorriso_1-make_xorriso_1.o  -lz -lacl -lreadline
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -DXorriso_with_readlinE -DLibisofs_with_aaip_acL  -DXorriso_allow_external_filterS  -DXorriso_allow_launch_frontenD  -DLibisofs_with_zliB   -DDEBUG -g -pedantic -Wall -Wextra -Wno-unused-parameter -Wno-char-subscripts -O2 -pipe -version-info 116:0:115 -Wl,--version-script=./libisoburn/libisoburn.ver  -o libisoburn/libisoburn.la -rpath /usr/lib libisob
+libtool: link: gcc -shared  -fPIC -DPIC  libisoburn/.libs/burn_wrap.o libisoburn/.libs/data_source.o libisoburn/.libs/isoburn.o libisoburn/.libs/isofs_wrap.o xorriso/.libs/sfile.o xorriso/.libs/aux_objects.o xorriso/.libs/findjob.o xorriso/.libs/check_media.o xorriso/.libs/misc_funct.o xorriso/.libs/text_io.o xorriso/.libs/match.o xorriso/.libs/emulators.o xorriso/.libs/disk_ops.o xorriso/.libs/cm
+libtool: link: (cd "libisoburn/.libs" && rm -f "libisoburn.so.1" && ln -s "libisoburn.so.1.115.0" "libisoburn.so.1")
+libtool: link: (cd "libisoburn/.libs" && rm -f "libisoburn.so" && ln -s "libisoburn.so.1.115.0" "libisoburn.so")
+libtool: link: ( cd "libisoburn/.libs" && rm -f "libisoburn.la" && ln -s "../libisoburn.la" "libisoburn.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -DXorriso_with_readlinE -DLibisofs_with_aaip_acL  -DXorriso_allow_external_filterS  -DXorriso_allow_launch_frontenD  -DLibisofs_with_zliB   -DDEBUG -g -pedantic -Wall -Wextra -Wno-unused-parameter -Wno-char-subscripts -O2 -pipe   -o xorriso/xorriso xorriso/xorriso_xorriso-xorriso_main.o libisoburn/libisoburn.la -lisofs -lburn -lpthread  -lz -lacl  -lr
+libtool: link: gcc -DXorriso_with_readlinE -DLibisofs_with_aaip_acL -DXorriso_allow_external_filterS -DXorriso_allow_launch_frontenD -DLibisofs_with_zliB -DDEBUG -g -pedantic -Wall -Wextra -Wno-unused-parameter -Wno-char-subscripts -O2 -pipe -o xorriso/.libs/xorriso xorriso/xorriso_xorriso-xorriso_main.o  libisoburn/.libs/libisoburn.so -lisofs -lburn -lpthread -lz -lacl -lreadline
+make[1]: Entering directory '/build/work/libisoburn/build'
+if [ -f ./doc/doc.lock ]; then \
+	/bin/sh /build/work/libisoburn/build/install-sh -d /build/work/libisoburn/stage/usr/share/doc/libisoburn-1.5.8/html; \
+	/usr/bin/install -c -m 644 doc/html/* /build/work/libisoburn/stage/usr/share/doc/libisoburn-1.5.8/html; \
+fi
+ /usr/bin/mkdir -p '/build/work/libisoburn/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/libisoburn/stage/usr/bin'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libisoburn/libisoburn.la '/build/work/libisoburn/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/libisoburn/stage/usr/include/libisoburn'
+ /usr/bin/mkdir -p '/build/work/libisoburn/stage/usr/share/info'
+ /usr/bin/install -c frontend/xorriso-tcltk xorriso-dd-target/xorriso-dd-target '/build/work/libisoburn/stage/usr/bin'
+ /usr/bin/install -c -m 644 libisoburn/libisoburn.h xorriso/xorriso.h '/build/work/libisoburn/stage/usr/include/libisoburn'
+ /usr/bin/mkdir -p '/build/work/libisoburn/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/libisoburn/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libisoburn-1.pc '/build/work/libisoburn/stage/usr/lib/pkgconfig'
+libtool: install: /usr/bin/install -c libisoburn/.libs/libisoburn.so.1.115.0 /build/work/libisoburn/stage/usr/lib/libisoburn.so.1.115.0
+ /usr/bin/install -c -m 644 xorriso/xorriso.1 xorriso/xorrisofs.1 xorriso/xorrecord.1 xorriso/xorriso-tcltk.1 xorriso-dd-target/xorriso-dd-target.1 '/build/work/libisoburn/stage/usr/share/man/man1'
+libtool: install: (cd /build/work/libisoburn/stage/usr/lib && { ln -s -f libisoburn.so.1.115.0 libisoburn.so.1 || { rm -f libisoburn.so.1 && ln -s libisoburn.so.1.115.0 libisoburn.so.1; }; })
+libtool: install: (cd /build/work/libisoburn/stage/usr/lib && { ln -s -f libisoburn.so.1.115.0 libisoburn.so || { rm -f libisoburn.so && ln -s libisoburn.so.1.115.0 libisoburn.so; }; })
+libtool: install: /usr/bin/install -c libisoburn/.libs/libisoburn.lai /build/work/libisoburn/stage/usr/lib/libisoburn.la
+libtool: install: warning: remember to run `libtool --finish /usr/lib'
+ /usr/bin/mkdir -p '/build/work/libisoburn/stage/usr/bin'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c xorriso/xorriso '/build/work/libisoburn/stage/usr/bin'
+ /usr/bin/install -c -m 644 ./xorriso/xorriso.info ./xorriso/xorrisofs.info ./xorriso/xorrecord.info ./xorriso/xorriso-tcltk.info ./xorriso-dd-target/xorriso-dd-target.info '/build/work/libisoburn/stage/usr/share/info'
+ install-info --info-dir='/build/work/libisoburn/stage/usr/share/info' '/build/work/libisoburn/stage/usr/share/info/xorriso.info'
+libtool: install: warning: `libisoburn/libisoburn.la' has not been installed in `/usr/lib'
+ install-info --info-dir='/build/work/libisoburn/stage/usr/share/info' '/build/work/libisoburn/stage/usr/share/info/xorrisofs.info'
+libtool: install: /usr/bin/install -c xorriso/.libs/xorriso /build/work/libisoburn/stage/usr/bin/xorriso
+make  install-exec-hook
+make[2]: Entering directory '/build/work/libisoburn/build'
+if test -e "/build/work/libisoburn/stage/usr/bin"/xorrisofs ; then rm "/build/work/libisoburn/stage/usr/bin"/xorrisofs ; else echo ; fi
+
+ln -s xorriso "/build/work/libisoburn/stage/usr/bin"/xorrisofs
+if test -e "/build/work/libisoburn/stage/usr/bin"/osirrox ; then rm "/build/work/libisoburn/stage/usr/bin"/osirrox ; else echo ; fi
+ install-info --info-dir='/build/work/libisoburn/stage/usr/share/info' '/build/work/libisoburn/stage/usr/share/info/xorrecord.info'
+
+ln -s xorriso "/build/work/libisoburn/stage/usr/bin"/osirrox
+if test -e "/build/work/libisoburn/stage/usr/bin"/xorrecord ; then rm "/build/work/libisoburn/stage/usr/bin"/xorrecord ; else echo ; fi
+ install-info --info-dir='/build/work/libisoburn/stage/usr/share/info' '/build/work/libisoburn/stage/usr/share/info/xorriso-tcltk.info'
+
+ln -s xorriso "/build/work/libisoburn/stage/usr/bin"/xorrecord
+ldconfig "/build/work/libisoburn/stage/usr/lib" || echo 'NOTE: Explicit dynamic library configuration failed. If needed, configure manually for:' "/build/work/libisoburn/stage/usr/lib"
+ install-info --info-dir='/build/work/libisoburn/stage/usr/share/info' '/build/work/libisoburn/stage/usr/share/info/xorriso-dd-target.info'
+make[2]: Leaving directory '/build/work/libisoburn/build'
+make[1]: Leaving directory '/build/work/libisoburn/build'
+/build/output/libisoburn-1.5.8-1-x86_64.emperor.tar.zst
+/build/output/xorriso-1.5.8-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libmd 1.3.0-1
+  libbsd 0.12.2-1
+  libburn 1.5.8-1
+  ncurses 6.6-1
+  libedit 20260512.3.1-1
+  attr 2.6.0-1
+  acl 2.4.0-1
+  zlib 1.4-1
+  libisofs 1.5.8-1
+  libisoburn 1.5.8-1
+  bash 5.3-3
+  xorriso 1.5.8-1
+12 packages, 3.5 MB to fetch at most
+Installing libmd 1.3.0-1
+Installing libbsd 0.12.2-1
+Installing libburn 1.5.8-1
+Installing ncurses 6.6-1
+Installing libedit 20260512.3.1-1
+Installing attr 2.6.0-1
+Installing acl 2.4.0-1
+Installing zlib 1.4-1
+Installing libisofs 1.5.8-1
+Installing libisoburn 1.5.8-1
+Installing bash 5.3-3
+Installing xorriso 1.5.8-1
+Installed without conflicts.
+missing library: /usr/lib/libisoburn.so.1.115.0
+/usr/lib/libisoburn.so.1.115.0: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xorriso
+/usr/bin/xorriso: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

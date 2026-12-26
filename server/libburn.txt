@@ -1,0 +1,4 @@
+status: ok
+version: 1.5.8-1
+package: libburn-1.5.8-1-x86_64.emperor.tar.zst, 333116 bytes, 7 files
+program: /usr/bin/cdrskin --version gives 0: cdrskin 1.5.8 : limited cdrecord compatibility wrapper for libburn

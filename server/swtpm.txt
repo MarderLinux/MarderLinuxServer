@@ -1,10 +1,7 @@
 status: failed
-version: 0.10.2-1
+version: 0.10.2-2
 failed at: build
 
-src/swtpm/Makefile.am: installing './depcomp'
-parallel-tests: installing './test-driver'
-autoreconf: './config.sub' is updated
 autoreconf: './config.guess' is updated
 autoreconf: configure.ac: not running make: --make not given
 autoreconf: Leaving directory '.'
@@ -119,6 +116,9 @@ checking for gnutls/abstract.h... yes
 checking for bash... yes
 checking which PCR banks to activate by default... sha256
 checking for netstat... no
-checking for ss... no
-configure: error: 'netstat' and 'ss' tools are missing for tests: net-tools OR iproute/iproute2 package
+checking for ss... /usr/bin/ss
+checking for tcsd... no
+configure: WARNING: tcsd could not be found; typically need it for tss user account and tests
+checking for expect... no
+configure: error: expect is required: expect package
 emperor-build: swtpm: build failed

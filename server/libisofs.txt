@@ -1,0 +1,3 @@
+status: ok
+version: 1.5.8-1
+package: libisofs-1.5.8-1-x86_64.emperor.tar.zst, 339428 bytes, 5 files
