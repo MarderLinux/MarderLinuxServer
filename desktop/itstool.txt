@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 2.0.7-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-libxml2 is not installed
+package: itstool-2.0.7-2-any.emperor.tar.zst, 30774 bytes, 10 files
+program: /usr/bin/itstool --version gives 120: /usr/bin/itstool:223: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string 
