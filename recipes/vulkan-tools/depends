@@ -4,3 +4,4 @@ vulkan-loader
 libx11
 libxcb
 wayland
+libxrandr

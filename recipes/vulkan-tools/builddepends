@@ -6,3 +6,5 @@ libx11
 libxcb
 wayland
 wayland-protocols
+libxrandr
+libxext
