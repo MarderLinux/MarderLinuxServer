@@ -1,11 +1,12 @@
-commit c2edd8da824ca4d3be6bdb98c50eeabc9015cbe3
-ok 57, failed 5
+commit 617c0672e01dcf668f9cbb6eae6387e70a6ca64c
+ok 61, failed 6
 
 failed libwnck3 43.3-1 failed at: check of the recipe
 failed libxfce4windowing 4.20.6-1 failed at: packages for building
 failed remmina 1.4.43-3 failed at: test in a clean system
 failed xfce4-panel 4.20.8-1 failed at: packages for building
 failed xfwm4 4.20.0-1 failed at: packages for building
+failed xrandr 1.5.4-1 failed at: test in a clean system
 ok cairomm 1.18.1-1 
 ok dunst 1.13.2-1 
 ok espeak-ng 1.52.0-3 
@@ -58,8 +59,12 @@ ok wlrctl 0.2.2-1
 ok wlsunset 0.4.0-1 
 ok wtype 0.5-1 
 ok xclip 0.13-2 
+ok xev 1.2.7-1 
 ok xfce4-appfinder 4.20.0-1 
 ok xfce4-settings 4.20.5-2 
 ok xfconf 4.20.0-1 
+ok xinput 1.6.4-1 
+ok xorg-server 26.1.0-1 
 ok xsel 1.2.1-1 
+ok xset 1.2.5-1 
 ok xterm 415-1 
