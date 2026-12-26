@@ -1,0 +1,5 @@
+status: ok
+version: 1.34.9-1
+package: c-ares-1.34.9-1-x86_64.emperor.tar.zst, 219553 bytes, 168 files
+program: /usr/bin/adig --version gives 1: 
+program: /usr/bin/ahost --version gives 1: usage: ahost [-h] [-d] [[-D {domain}] ...] [-s {server}] [-t {a|aaaa|u}] {host|addr} ...

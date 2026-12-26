@@ -1,6 +1,3 @@
-status: failed
-version: 1.5.18-1
-failed at: check of the recipe
-
-== check of the recipe
-trantor: there is no recipe c-ares in depends
+status: ok
+version: 1.5.18-2
+package: trantor-1.5.18-2-x86_64.emperor.tar.zst, 255541 bytes, 36 files

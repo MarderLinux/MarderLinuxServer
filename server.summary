@@ -1,14 +1,12 @@
-commit 0fe51fb4b7d65c0b5a42224852cb7f275a42493f
-ok 167, failed 8
+commit 66a56976f115c9bc8c7f0375449f490d7ba6345c
+ok 171, failed 6
 
-failed cyrus-sasl 2.1.28-1 failed at: build
-failed drogon 1.9.4-1 failed at: check of the recipe
+failed cyrus-sasl 2.1.28-2 failed at: test in a clean system
+failed drogon 1.9.4-2 failed at: test in a clean system
 failed libisoburn 1.5.8-3 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed sshuttle 1.3.2-1 failed at: packages for building
 failed sslh 2.3.2-2 failed at: packages for building
-failed trantor 1.5.18-1 failed at: check of the recipe
-failed znc 1.10.3-2 failed at: test in a clean system
 ok 3proxy 0.9.6-1 
 ok abseil-cpp 20260817.0-2 
 ok acme.sh 3.1.8-1 
@@ -26,6 +24,7 @@ ok awstats 8.0-1
 ok bird 3.1.6-2 
 ok borgbackup 1.4.5-2 
 ok buildah 1.46.1-1 
+ok c-ares 1.34.9-1 
 ok caddy 2.11.9-1 
 ok capnproto 1.5.0-1 
 ok capstone 5.0.9-1 
@@ -56,6 +55,7 @@ ok gtk-vnc 1.5.0-1
 ok icecast 2.5.0-2 
 ok iptables 1.8.13-2 
 ok ipvsadm 1.31-2 
+ok jsoncpp 1.9.8-1 
 ok keepalived 2.3.4-3 
 ok krb5 1.22.5-2 
 ok libapparmor 4.1.8-1 
@@ -167,6 +167,7 @@ ok swtpm 0.10.2-4
 ok tini 0.19.0-2 
 ok tinyproxy 1.11.3-1 
 ok tor 0.4.9.18-2 
+ok trantor 1.5.18-2 
 ok unbound 1.26.3-2 
 ok usbredir 0.14.0-1 
 ok virt-viewer 11.0-2 
@@ -176,3 +177,4 @@ ok watchdog 5.16-1
 ok xl2tpd 1.3.20-1 
 ok xxhash 0.8.3-1 
 ok yajl 2.1.0-2 
+ok znc 1.10.3-3 
