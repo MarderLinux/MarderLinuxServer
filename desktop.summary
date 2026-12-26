@@ -1,15 +1,13 @@
-commit 82d8cb391c7677afd0dc9139a4cc90179b2d39df
-ok 171, failed 10
+commit 611d89940f4527b413ed79ca4e106721af60681a
+ok 173, failed 8
 
-failed audacity 3.7.8-2 failed at: build
+failed audacity 3.7.8-3 failed at: test in a clean system
 failed blueman 2.4.6-2 failed at: packages for building
-failed gimp 3.2.4-1 failed at: build
-failed gspell 1.14.6-2 failed at: test in a clean system
+failed gimp 3.2.4-2 failed at: build
 failed gtk3-introspection 3.24.52-2 failed at: build
 failed gtksourceview4 4.8.4-2 failed at: packages for building
-failed inkscape 1.4.2-3 failed at: packages for building
-failed libmspub 0.1.5-3 failed at: packages for building
-failed libwpg 0.3.4-3 failed at: test in a clean system
+failed inkscape 1.4.2-3 failed at: build
+failed libmspub 0.1.5-4 failed at: build
 failed meld 3.24.1-2 failed at: packages for building
 ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
@@ -42,6 +40,7 @@ ok gobject-introspection 1.86.0-1
 ok graphene 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
 ok gsettings-desktop-schemas 51.0-1 
+ok gspell 1.14.6-3 
 ok gtk4 4.24.2-2 
 ok gtkmm3 3.24.11-1 
 ok gtkmm4 4.24.0-1 
@@ -89,6 +88,7 @@ ok libvisio 0.1.11-3
 ok libvncserver 0.9.15-2 
 ok libwnck3 43.3-2 
 ok libwpd 0.10.3-3 
+ok libwpg 0.3.4-4 
 ok libxaw 1.0.16-1 
 ok libxfce4ui 4.20.1-2 
 ok libxfce4util 4.20.1-2 
@@ -99,7 +99,7 @@ ok libyaml 0.2.7-1
 ok lilv 0.28.0-1 
 ok lv2 1.18.10-2 
 ok mpg123 1.33.7-1 
-ok mypaint-brushes 1.3.1-1 
+ok mypaint-brushes 2.0.2-1 
 ok ncmpcpp 0.10.1-2 
 ok nlohmann-json 3.12.0-1 
 ok openjpeg 2.5.4-1 

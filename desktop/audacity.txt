@@ -1,124 +1,124 @@
 status: failed
-version: 3.7.8-2
-failed at: build
+version: 3.7.8-3
+failed at: test in a clean system
 
-[722/1290] Building CXX object libraries/lib-wx-init/CMakeFiles/lib-wx-init.dir/SettingsWX.cpp.o
-[723/1290] Building CXX object libraries/lib-vst/CMakeFiles/lib-vst.dir/VSTEffectsModule.cpp.o
-[724/1290] Building CXX object libraries/lib-vst/CMakeFiles/lib-vst.dir/VSTInstance.cpp.o
-[725/1290] Building CXX object libraries/lib-vst/CMakeFiles/lib-vst.dir/VSTEffectBase.cpp.o
-[726/1290] Building CXX object libraries/lib-ladspa/CMakeFiles/lib-ladspa.dir/LadspaInstance.cpp.o
-[727/1290] Linking CXX shared library Release/lib/audacity/lib-menus.so
-[728/1290] Linking CXX shared library Release/lib/audacity/lib-note-track.so
-[729/1290] Linking CXX shared library Release/lib/audacity/lib-viewport.so
-[730/1290] Building CXX object libraries/lib-vst/CMakeFiles/lib-vst.dir/VSTWrapper.cpp.o
-[731/1290] Building CXX object libraries/lib-ladspa/CMakeFiles/lib-ladspa.dir/LadspaEffectsModule.cpp.o
-[732/1290] Building CXX object libraries/lib-ladspa/CMakeFiles/lib-ladspa.dir/LadspaEffectBase.cpp.o
-[733/1290] Building CXX object libraries/lib-music-information-retrieval/CMakeFiles/lib-music-information-retrieval.dir/DecimatingMirAudioReader.cpp.o
-[734/1290] Building CXX object libraries/lib-music-information-retrieval/CMakeFiles/lib-music-information-retrieval.dir/MirUtils.cpp.o
-[735/1290] Building CXX object libraries/lib-music-information-retrieval/CMakeFiles/lib-music-information-retrieval.dir/MirDsp.cpp.o
-[736/1290] Building CXX object libraries/lib-music-information-retrieval/CMakeFiles/lib-music-information-retrieval.dir/StftFrameProvider.cpp.o
-[737/1290] Building CXX object libraries/lib-music-information-retrieval/CMakeFiles/lib-music-information-retrieval.dir/GetMeterUsingTatumQuantizationFit.cpp.o
-[738/1290] Linking CXX shared library Release/lib/audacity/lib-dynamic-range-processor.so
-[739/1290] Building CXX object libraries/lib-preference-pages/CMakeFiles/lib-preference-pages.dir/LibraryPrefs.cpp.o
-[740/1290] Building CXX object libraries/lib-preference-pages/CMakeFiles/lib-preference-pages.dir/PrefsPanel.cpp.o
-[741/1290] Building CXX object libraries/lib-audacity-application-logic/CMakeFiles/lib-audacity-application-logic.dir/AudacityApplicationLogic.cpp.o
-[742/1290] Building CXX object libraries/lib-music-information-retrieval/CMakeFiles/lib-music-information-retrieval.dir/MusicInformationRetrieval.cpp.o
-[743/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/AmplifyBase.cpp.o
-[744/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/AutoDuckBase.cpp.o
-[745/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/BassTrebleBase.cpp.o
-[746/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/ChangePitchBase.cpp.o
-[747/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/ChangeTempoBase.cpp.o
-[748/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/ChangeSpeedBase.cpp.o
-[749/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/ClickRemovalBase.cpp.o
-[750/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/CompressorInstance.cpp.o
-[751/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/ContrastBase.cpp.o
-[752/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/DtmfBase.cpp.o
-[753/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/EchoBase.cpp.o
-[754/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/DistortionBase.cpp.o
-[755/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/EqualizationCurvesList.cpp.o
-[756/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/EqualizationBase.cpp.o
-[757/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/EqualizationCurves.cpp.o
-[758/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/EqualizationFilter.cpp.o
-[759/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/EqualizationParameters.cpp.o
-[760/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/Fade.cpp.o
-[761/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/Generator.cpp.o
-[762/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/Invert.cpp.o
-[763/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/FindClippingBase.cpp.o
-[764/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/LegacyCompressorBase.cpp.o
-[765/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/NoiseBase.cpp.o
-[766/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/LoudnessBase.cpp.o
-[767/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/NoiseReductionBase.cpp.o
-[768/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/NormalizeBase.cpp.o
-[769/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/PhaserBase.cpp.o
-[770/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/PaulstretchBase.cpp.o
-[771/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/PlotSpectrumBase.cpp.o
-[772/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/Repair.cpp.o
-[773/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/ReverbBase.cpp.o
-[774/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/RepeatBase.cpp.o
-[775/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/Reverse.cpp.o
-[776/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/SBSMSBase.cpp.o
-[777/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/SilenceBase.cpp.o
-[778/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/ScienFilterBase.cpp.o
-[779/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/SoundTouchBase.cpp.o
-[780/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/TimeScaleBase.cpp.o
-[781/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/StereoToMono.cpp.o
-[782/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/ToneGenBase.cpp.o
-[783/1290] Linking CXX shared library Release/lib/audacity/lib-label-track.so
-[784/1290] Linking CXX shared library Release/lib/audacity/lib-wave-track-fft.so
-[785/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/TwoPassSimpleMono.cpp.o
-[786/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/WahWahBase.cpp.o
-[787/1290] Building CXX object libraries/lib-builtin-effects/CMakeFiles/lib-builtin-effects.dir/TruncSilenceBase.cpp.o
-[788/1290] Building CXX object libraries/lib-nyquist-effects/CMakeFiles/lib-nyquist-effects.dir/LoadNyquist.cpp.o
-[789/1290] Linking CXX shared library Release/lib/audacity/lib-uuid.so
-[790/1290] Linking CXX shared library Release/lib/audacity/lib-export-ui.so
-[791/1290] Linking CXX shared library Release/lib/audacity/lib-theme-resources.so
-[792/1290] Linking CXX shared library Release/lib/audacity/lib-import-export.so
-/usr/bin/ld: libraries/lib-import-export/CMakeFiles/lib-import-export.dir/LibsndfileTagger.cpp.o: in function `LibImportExport::Test::LibsndfileTagger::LibsndfileTagger(double, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)':
-LibsndfileTagger.cpp:(.text+0x1e3): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
-[793/1290] Linking CXX shared library Release/lib/audacity/lib-wave-track-paint.so
-[794/1290] Linking CXX shared library Release/lib/audacity/lib-wx-init.so
-[795/1290] Linking CXX shared library Release/lib/audacity/lib-vst.so
-[796/1290] Linking CXX shared library Release/lib/audacity/lib-ladspa.so
-[797/1290] Linking CXX shared library Release/lib/audacity/lib-music-information-retrieval.so
-[798/1290] Linking CXX shared library Release/lib/audacity/lib-preference-pages.so
-[799/1290] Linking CXX shared library Release/lib/audacity/lib-audacity-application-logic.so
-[800/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/ath.c.o
-[801/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/availbits.c.o
-[802/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/bitbuffer.c.o
-[803/1290] Linking CXX shared library Release/lib/audacity/lib-builtin-effects.so
-[804/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/dab.c.o
-[805/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/crc.c.o
-[806/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/energy.c.o
-[807/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/fft.c.o
-[808/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/get_set.c.o
-[809/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/mem.c.o
-[810/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/psycho_0.c.o
-[811/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/psycho_1.c.o
-[812/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/encode.c.o
-[813/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/psycho_2.c.o
-/build/work/audacity/build/lib-src/twolame/libtwolame/psycho_2.c: In function 'psycho_2_read_absthr':
-/build/work/audacity/build/lib-src/twolame/libtwolame/psycho_2.c:59:13: warning: old-style function definition [-Wold-style-definition]
-   59 | static void psycho_2_read_absthr(absthr, table)
-      |             ^~~~~~~~~~~~~~~~~~~~
-[814/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/psycho_3.c.o
-[815/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/psycho_4.c.o
-[816/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/psycho_n1.c.o
-[817/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/subband.c.o
-[818/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/util.c.o
-[819/1290] Building C object cmake-proxies/twolame/CMakeFiles/twolame.dir/__/__/lib-src/twolame/libtwolame/twolame.c.o
-[820/1290] Building CXX object modules/import-export/mod-ffmpeg/lib-ffmpeg-support/CMakeFiles/lib-ffmpeg-support.dir/FifoBuffer.cpp.o
-[821/1290] Building CXX object src/CMakeFiles/Audacity.dir/cmake_pch.hxx.gch
-FAILED: [code=1] src/CMakeFiles/Audacity.dir/cmake_pch.hxx.gch 
-/usr/bin/c++ -DAUDACITY_APPLICATION_LOGIC_API="" -DAUDACITY_DLL_API="" -DAUDIO_DEVICES_API="" -DAUDIO_GRAPH_API="" -DAUDIO_IO_API="" -DAudacity_EXPORTS -DBASIC_UI_API="" -DBUILDING_AUDACITY -DBUILTIN_EFFECTS_API="" -DCHANNEL_API="" -DCMAKE -DCOMMAND_PARAMETERS_API="" -DCOMPONENTS_API="" -DDYNAMIC_RANGE_PROCESSOR_API="" -DEFFECTS_API="" -DEXCEPTIONS_API="" -DEXPORT_UI_API="" -DFFT_API="" -DFILES_AP
-In file included from /build/work/audacity/build/src/AudacityHeaders.h:29,
-                 from /build/work/audacity/build/build/src/CMakeFiles/Audacity.dir/cmake_pch.hxx:6,
-                 from <command-line>:
-/usr/include/rapidjson/document.h: In member function 'rapidjson::GenericStringRef<CharType>& rapidjson::GenericStringRef<CharType>::operator=(const rapidjson::GenericStringRef<CharType>&)':
-/usr/include/rapidjson/document.h:319:82: error: assignment of read-only member 'rapidjson::GenericStringRef<CharType>::length' [-Wtemplate-body]
-  319 |     GenericStringRef& operator=(const GenericStringRef& rhs) { s = rhs.s; length = rhs.length; }
-      |                                                                           ~~~~~~~^~~~~~~~~~~~
-[822/1290] Building CXX object modules/import-export/mod-ffmpeg/lib-ffmpeg-support/CMakeFiles/lib-ffmpeg-support.dir/wrappers/AVCodecContextWrapper.cpp.o
-[823/1290] Building CXX object modules/import-export/mod-ffmpeg/lib-ffmpeg-support/CMakeFiles/lib-ffmpeg-support.dir/FFmpegFunctions.cpp.o
-[824/1290] Building CXX object libraries/lib-nyquist-effects/CMakeFiles/lib-nyquist-effects.dir/NyquistBase.cpp.o
-ninja: build stopped: subcommand failed.
-emperor-build: audacity: build failed
+  lame 3.100-1
+  alsa-topology-conf 1.2.5.1-1
+  alsa-ucm-conf 1.2.16.1-1
+  alsa-lib 1.2.16.1-1
+  portaudio 19.7.0-2
+  libsndfile 1.2.2-1
+  libogg 1.3.6-1
+  libvorbis 1.3.7-1
+  flac 1.5.0-1
+  opus 1.6.1-1
+  opusfile 0.12-1
+  mpg123 1.33.7-1
+  libid3tag 0.16.4-1
+  soundtouch 2.4.1-1
+  soxr 0.1.3-1
+  portmidi 2.0.4-1
+  audacity 3.7.8-3
+82 packages, 58.1 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing expat 2.11.0-1
+Installing systemd-libs 263-6
+Installing dbus 1.16.6-2
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxfixes 6.0.2-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+Installing at-spi2-core 2.62.2-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing fontconfig 2.18.4-1
+Installing libxrender 0.9.13-1
+Installing lzo 2.10-1
+Installing pixman 0.46.4-1
+Installing cairo 1.18.6-3
+Installing dejavu-fonts 2.37-1
+Installing desktop-file-utils 0.29-1
+Installing fribidi 1.0.18-1
+Installing libjpeg-turbo 3.2.2-1
+Installing libtiff 4.7.2-1
+Installing libxml2 2.15.4-1
+Installing shared-mime-info 2.5.1-1
+Installing gdk-pixbuf 2.44.8-1
+Installing harfbuzz 15.2.0-1
+Installing hicolor-icon-theme 0.18-1
+Installing libglvnd 1.7.1-1
+Installing libepoxy 1.5.10-1
+Installing libxcomposite 0.4.7-1
+Installing libxcursor 1.2.3-1
+Installing libxdamage 1.1.7-1
+Installing libxinerama 1.1.6-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing libxrandr 1.5.5-1
+Installing pango 1.59.0-1
+Installing wayland 1.26.0-1
+Installing gtk3 3.24.52-1
+Installing bash 5.3-3
+Installing openssl 3.5.10-1
+Installing coreutils 9.12-1
+Installing ca-certificates 20261203-1
+Installing libunistring 1.5-1
+Installing libidn2 2.3.8-1
+Installing nghttp2 1.72.0-1
+Installing curl 8.24.0-2
+Installing wxwidgets 3.2.9-2
+Installing lame 3.100-1
+Installing alsa-topology-conf 1.2.5.1-1
+Installing alsa-ucm-conf 1.2.16.1-1
+Installing alsa-lib 1.2.16.1-1
+Installing portaudio 19.7.0-2
+Installing libsndfile 1.2.2-1
+Installing libogg 1.3.6-1
+Installing libvorbis 1.3.7-1
+Installing flac 1.5.0-1
+Installing opus 1.6.1-1
+Installing opusfile 0.12-1
+Installing mpg123 1.33.7-1
+Installing libid3tag 0.16.4-1
+Installing soundtouch 2.4.1-1
+Installing soxr 0.1.3-1
+Installing portmidi 2.0.4-1
+Installing audacity 3.7.8-3
+Installed without conflicts.
+missing library: /usr/bin/audacity
+/usr/bin/audacity: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/audacity/lib-audacity-application-logic.so
+/usr/lib/audacity/lib-audacity-application-logic.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/audacity/lib-project-file-io.so
+/usr/lib/audacity/lib-project-file-io.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/audacity/lib-sqlite-helpers.so
+/usr/lib/audacity/lib-sqlite-helpers.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/audacity/modules/mod-aup.so
+/usr/lib/audacity/modules/mod-aup.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/audacity/modules/mod-cl.so
+/usr/lib/audacity/modules/mod-cl.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/audacity/modules/mod-lof.so
+/usr/lib/audacity/modules/mod-lof.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/audacity/modules/mod-midi-import-export.so
+/usr/lib/audacity/modules/mod-midi-import-export.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/audacity/modules/mod-script-pipe.so
+/usr/lib/audacity/modules/mod-script-pipe.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
