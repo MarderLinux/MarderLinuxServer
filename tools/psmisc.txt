@@ -1,0 +1,9 @@
+status: ok
+version: 23.7-1
+package: psmisc-23.7-1-x86_64.emperor.tar.zst, 135793 bytes, 75 files
+program: /usr/bin/fuser --version gives 0: fuser (PSmisc) 23.7
+program: /usr/bin/killall --version gives 0: killall (PSmisc) 23.7
+program: /usr/bin/peekfd --version gives 1: peekfd (PSmisc) 23.7
+program: /usr/bin/prtstat --version gives 0: prtstat (PSmisc) 23.7
+program: /usr/bin/pslog --version gives 0: pslog (PSmisc) 23.7
+program: /usr/bin/pstree --version gives 0: pstree (PSmisc) 23.7

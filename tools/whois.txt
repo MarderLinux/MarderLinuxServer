@@ -1,0 +1,4 @@
+status: ok
+version: 5.6.6-1
+package: whois-5.6.6-1-x86_64.emperor.tar.zst, 54023 bytes, 5 files
+program: /usr/bin/whois --version gives 0: Version 5.6.6.

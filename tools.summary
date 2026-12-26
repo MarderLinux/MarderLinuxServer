@@ -1,9 +1,11 @@
-commit a0cec248531573414c4c715397c9f991942108b3
-ok 46, failed 2
+commit 71ce7e5d38471291b14fb77e225e6615cb67d1dd
+ok 49, failed 3
 
-failed plocate 1.1.25-3 failed at: installation for the next recipes
-failed stress-ng 0.22.03-3 failed at: test in a clean system
+failed irqbalance 1.9.5-1 failed at: build
+failed iw 6.17-1 failed at: build
+failed powertop 2.15-1 failed at: build
 ok abduco 0.6-1 
+ok acpi 1.8-1 
 ok bmon 5.0-1 
 ok cabextract 1.12-2 
 ok cmatrix 2.0-1 
@@ -37,6 +39,7 @@ ok parallel 20261022-2
 ok pass 1.7.4-1 
 ok pigz 2.8-1 
 ok progress 0.17-1 
+ok psmisc 23.7-1 
 ok pv 1.12.7-2 
 ok pwgen 2.08-1 
 ok rdfind 1.8.0-2 
@@ -48,4 +51,5 @@ ok tig 2.6.1-1
 ok time 1.10-1 
 ok units 2.23-2 
 ok vifm 0.14.5-3 
+ok whois 5.6.6-1 
 ok xxhash 0.8.3-1 

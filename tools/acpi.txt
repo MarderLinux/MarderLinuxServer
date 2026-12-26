@@ -1,0 +1,4 @@
+status: ok
+version: 1.8-1
+package: acpi-1.8-1-x86_64.emperor.tar.zst, 18526 bytes, 3 files
+program: /usr/bin/acpi --version gives 1: acpi 1.8
