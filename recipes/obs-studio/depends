@@ -5,3 +5,5 @@ qt6-base
 qt6-svg
 ffmpeg
 curl
+qt6-wayland
+obs-studio-frontend-api
