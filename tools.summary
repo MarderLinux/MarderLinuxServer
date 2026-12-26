@@ -1,9 +1,10 @@
-commit 4d5a7b3dabe1d2bf7fc935c521cb200a55972e47
-ok 58, failed 0
+commit 4d44988c61ab7e6b12a7876d2ee145822296f450
+ok 61, failed 0
 
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
+ok bat 0.27.0-1 
 ok bmon 5.0-1 
 ok cabextract 1.12-2 
 ok cmatrix 2.0-1 
@@ -17,6 +18,7 @@ ok dos2unix 7.5.8-1
 ok dtach 0.9-1 
 ok entr 5.9-1 
 ok exiftool 13.68-1 
+ok eza 0.23.5-1 
 ok fdupes 2.4.0-1 
 ok fio 3.43-2 
 ok git-crypt 0.7.0-1 
@@ -59,3 +61,4 @@ ok units 2.23-2
 ok vifm 0.14.5-3 
 ok whois 5.6.6-1 
 ok xxhash 0.8.3-1 
+ok zoxide 0.9.9-1 
