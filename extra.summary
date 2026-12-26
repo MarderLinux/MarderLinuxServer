@@ -1,14 +1,8 @@
-commit 67bb55427fb925b189c93471d1022b12688368d7
-ok 99, failed 9
+commit e3c7152fbaa4222600298551ef5c4b492032b54c
+ok 104, failed 3
 
-failed conky 1.26.1-1 failed at: build
-failed dnstop 20140915-1 failed at: build
-failed dvtm 0.15_git20210309-1 failed at: test in a clean system
-failed ecl 24.5.10-1 failed at: test in a clean system
-failed fatresize 1.1.0-1 failed at: build
+failed conky 1.26.1-1 failed at: test in a clean system
 failed i3 4.24-1 failed at: build
-failed nsnake 3.0.0-1 failed at: build
-failed nwipe 0.43.2-1 failed at: build
 failed tint2 17.1.3-1 failed at: packages for building
 ok acpid 2.0.34-1 
 ok aide 0.19.6-1 
@@ -28,11 +22,15 @@ ok cracklib 2.10.3-1
 ok datamash 1.9-1 
 ok dfc 3.1.1-1 
 ok dmenu 5.4-1 
+ok dnstop 20140915-1 
 ok dropbear 2026.95-1 
+ok dvtm 0.15_git20210309-1 
 ok dwm 6.8-1 
+ok ecl 24.5.10-1 
 ok enca 1.19-1 
 ok erofs-utils 1.9.4-1 
 ok f2fs-tools 1.17.0-1 
+ok fatresize 1.1.0-1 
 ok fping 5.5-1 
 ok gc 8.2.12-1 
 ok giflib 6.1.3-1 
@@ -77,6 +75,7 @@ ok net-tools 2.10-1
 ok ngrep 1.49.0-1 
 ok nsxiv 34-1 
 ok nvtop 3.4.0-1 
+ok nwipe 0.43.2-1 
 ok opendoas 6.8.2-1 
 ok opensc 0.27.1-1 
 ok optipng 7.9.1-1 

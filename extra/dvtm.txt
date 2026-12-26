@@ -1,29 +1,4 @@
-status: failed
+status: ok
 version: 0.15_git20210309-1
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-cp config.def.h config.h
-cc -O2 -pipe -std=c99 -I. -DNDEBUG -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_XOPEN_SOURCE_EXTENDED -DVERSION=\"0.15-git\" dvtm-editor.c  -o dvtm-editor
-cc -O2 -pipe -std=c99 -I. -DNDEBUG -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_XOPEN_SOURCE_EXTENDED -DVERSION=\"0.15-git\" dvtm.c vt.c  -lc -lutil -lncursesw -o dvtm
-dvtm.c: In function 'setup':
-dvtm.c:963:9: warning: 'vt_keytable_set' reading 8 bytes from a region of size 0 [-Wstringop-overread]
-  963 |         vt_keytable_set(keytable, LENGTH(keytable));
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-dvtm.c:963:9: note: referencing argument 1 of type 'const char * const[0]'
-In file included from dvtm.c:39:
-vt.h:36:6: note: in a call to function 'vt_keytable_set'
-   36 | void vt_keytable_set(char const * const keytable_overlay[], int count);
-      |      ^~~~~~~~~~~~~~~
-/build/output/dvtm-0.15_git20210309-1-x86_64.emperor.tar.zst
-== test in a clean system
-  ncurses 6.6-1
-  dvtm 0.15_git20210309-1
-2 packages, 1.0 MB to fetch at most
-emperor: /usr/share/terminfo/d/dvtm belongs to ncurses and dvtm
-emperor: /usr/share/terminfo/d/dvtm-256color belongs to ncurses and dvtm
-emperor: nothing was changed
+package: dvtm-0.15_git20210309-1-x86_64.emperor.tar.zst, 39174 bytes, 3 files
+program: /usr/bin/dvtm --version gives 1: usage: dvtm [-v] [-M] [-m mod] [-d delay] [-h lines] [-t title] [-s status-fifo] [-c cmd-fifo] [cmd...]
