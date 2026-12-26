@@ -1,0 +1,15 @@
+status: failed
+version: 4.2.2-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+  help2man 1.49.3-1
+  perl-class-inspector 1.36-1
+  perl-file-sharedir 1.118-1
+  perl-xml-parser 2.59-2
+  intltool 0.51.0-2
+5 packages, 0.3 MB to fetch at most
+Fetching help2man 1.49.3-1
+curl: (22) The requested URL returned error: 404
+emperor: cannot fetch help2man
