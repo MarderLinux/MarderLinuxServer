@@ -1,8 +1,8 @@
-commit c34474995eb1c6c67c3e5e2b479c85cdb754266d
+commit 7fa2a7e48da38b1409cf80ce54ff03fe86ea87b3
 ok 62, failed 2
 
-failed grpc 1.85.4-1 failed at: build
-failed netcdf 4.10.1-1 failed at: build
+failed grpc 1.85.4-2 failed at: test in a clean system
+failed netcdf 4.10.1-1 failed at: test in a clean system
 ok abseil-cpp 20260817.0-1 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-1 
@@ -17,7 +17,7 @@ ok freetds 1.5.14-1
 ok glfw 3.5.1-2 
 ok gsl 2.8-2 
 ok gtest 1.18.0-1 
-ok hdf5 2.2.0-1 
+ok hdf5 2.2.0-2 
 ok hiredis 1.3.0-2 
 ok imath 3.2.3-1 
 ok libb2 0.98.1-2 

@@ -1,6 +1,6 @@
 status: ok
-version: 2.2.0-1
-package: hdf5-2.2.0-1-x86_64.emperor.tar.zst, 5555047 bytes, 147 files
+version: 2.2.0-2
+package: hdf5-2.2.0-2-x86_64.emperor.tar.zst, 5557061 bytes, 147 files
 program: /usr/bin/h5c++ --version gives 127: /usr/bin/h5c++: line 48: dirname: command not found
 program: /usr/bin/h5cc --version gives 127: /usr/bin/h5cc: line 48: dirname: command not found
 program: /usr/bin/h5clear --version gives 0: h5clear: Version 2.2.0
