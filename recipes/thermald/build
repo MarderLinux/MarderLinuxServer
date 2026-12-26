@@ -1,5 +1,6 @@
 mkdir -p m4
 tar -xOf "$SOURCES/gtk-doc-1.37.1.tar.gz" gtk-doc-1.37.1/buildsystems/autotools/gtk-doc.m4 > m4/gtk-doc.m4
+tar -xOf "$SOURCES/gtk-doc-1.37.1.tar.gz" gtk-doc-1.37.1/buildsystems/autotools/gtk-doc.make > gtk-doc.make
 NO_CONFIGURE=1 ./autogen.sh
 ./configure $options --disable-doc --disable-werror --with-systemdsystemunitdir=/usr/lib/systemd/system
 make

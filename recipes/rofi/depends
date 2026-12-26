@@ -5,3 +5,4 @@ pango
 gdk-pixbuf
 libxkbcommon
 wayland
+bash

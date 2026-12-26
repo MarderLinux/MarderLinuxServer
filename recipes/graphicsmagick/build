@@ -1,3 +1,6 @@
 ./configure $options --without-x --without-perl --without-modules --disable-openmp --with-jpeg --with-png --with-webp --with-tiff --with-xml --with-ttf
 make
 make DESTDIR="$1" install
+sed -i '1s|^#!/bin/sh|#!/usr/bin/bash|' "$1/usr/bin/GraphicsMagick++-config"
+sed -i '1s|^#!/bin/sh|#!/usr/bin/bash|' "$1/usr/bin/GraphicsMagick-config"
+sed -i '1s|^#!/bin/sh|#!/usr/bin/bash|' "$1/usr/bin/GraphicsMagickWand-config"
