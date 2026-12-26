@@ -1,0 +1,124 @@
+status: failed
+version: 2.90.3-1
+failed at: test in a clean system
+
+Installing /build/work/glib-introspection/build/girepository/gifieldinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/giflagsinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/gifunctioninfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/giinterfaceinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/giobjectinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/gipropertyinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/giregisteredtypeinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/girepository.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/girepository-autocleanups.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/gisignalinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/gistructinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/gitypeinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/gitypelib.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/gitypes.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/giunioninfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/giunresolvedinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/givalueinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/givfuncinfo.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing /build/work/glib-introspection/build/girepository/girffi.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/girepository
+Installing new directory /build/work/glib-introspection/stage/usr/lib/gio/modules
+Installing /build/work/glib-introspection/build/build/tools/glib-gettextize to /build/work/glib-introspection/stage/usr/bin
+Installing /build/work/glib-introspection/build/tools/glib.supp to /build/work/glib-introspection/stage/usr/share/glib-2.0/valgrind
+Installing /build/work/glib-introspection/build/build/glib/glibconfig.h to /build/work/glib-introspection/stage/usr/lib/glib-2.0/include
+Installing /build/work/glib-introspection/build/build/meson-private/glib-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/build/glib/gtester-report to /build/work/glib-introspection/stage/usr/bin
+Installing /build/work/glib-introspection/build/glib/glib_gdb.py to /build/work/glib-introspection/stage/usr/share/glib-2.0/gdb
+Installing /build/work/glib-introspection/build/build/glib/libglib-2.0.so.0.9000.3-gdb.py to /build/work/glib-introspection/stage/usr/share/gdb/auto-load/usr/lib
+Installing /build/work/glib-introspection/build/build/gobject/glib-genmarshal to /build/work/glib-introspection/stage/usr/bin
+Installing /build/work/glib-introspection/build/build/gobject/glib-mkenums to /build/work/glib-introspection/stage/usr/bin
+Installing /build/work/glib-introspection/build/build/meson-private/gobject-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/gobject/gobject_gdb.py to /build/work/glib-introspection/stage/usr/share/glib-2.0/gdb
+Installing /build/work/glib-introspection/build/build/gobject/libgobject-2.0.so.0.9000.3-gdb.py to /build/work/glib-introspection/stage/usr/share/gdb/auto-load/usr/lib
+Installing /build/work/glib-introspection/build/build/meson-private/gthread-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/build/meson-private/gmodule-no-export-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/build/meson-private/gmodule-export-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/build/meson-private/gmodule-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/build/gio/gnetworking.h to /build/work/glib-introspection/stage/usr/include/glib-2.0/gio
+Installing /build/work/glib-introspection/build/build/gio/gdbus-2.0/codegen/gdbus-codegen to /build/work/glib-introspection/stage/usr/bin
+Installing /build/work/glib-introspection/build/build/gio/gdbus-2.0/codegen/config.py to /build/work/glib-introspection/stage/usr/share/glib-2.0/codegen
+Installing /build/work/glib-introspection/build/gio/completion/gapplication to /build/work/glib-introspection/stage/usr/share/bash-completion/completions
+Installing /build/work/glib-introspection/build/gio/completion/gdbus to /build/work/glib-introspection/stage/usr/share/bash-completion/completions
+Installing /build/work/glib-introspection/build/gio/completion/gio to /build/work/glib-introspection/stage/usr/share/bash-completion/completions
+Installing /build/work/glib-introspection/build/gio/completion/gsettings to /build/work/glib-introspection/stage/usr/share/bash-completion/completions
+Installing /build/work/glib-introspection/build/gio/completion/gresource to /build/work/glib-introspection/stage/usr/share/bash-completion/completions
+Installing /build/work/glib-introspection/build/build/meson-private/gio-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/build/meson-private/gio-unix-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/gio/gresource.dtd to /build/work/glib-introspection/stage/usr/share/glib-2.0/dtds
+Installing /build/work/glib-introspection/build/gio/gschema.dtd to /build/work/glib-introspection/stage/usr/share/glib-2.0/schemas
+Installing /build/work/glib-introspection/build/gio/gschema.loc to /build/work/glib-introspection/stage/usr/share/gettext/its
+Installing /build/work/glib-introspection/build/gio/gschema.its to /build/work/glib-introspection/stage/usr/share/gettext/its
+Installing /build/work/glib-introspection/build/build/meson-private/girepository-2.0.pc to /build/work/glib-introspection/stage/usr/lib/pkgconfig
+Installing /build/work/glib-introspection/build/po/Makefile.in.in to /build/work/glib-introspection/stage/usr/share/glib-2.0/gettext/po
+Installing /build/work/glib-introspection/build/m4macros/glib-2.0.m4 to /build/work/glib-introspection/stage/usr/share/aclocal
+Installing /build/work/glib-introspection/build/m4macros/glib-gettext.m4 to /build/work/glib-introspection/stage/usr/share/aclocal
+Installing /build/work/glib-introspection/build/m4macros/gsettings.m4 to /build/work/glib-introspection/stage/usr/share/aclocal
+Installing symlink pointing to libglib-2.0.so.0.9000.3 to /build/work/glib-introspection/stage/usr/lib/libglib-2.0.so.0
+Installing symlink pointing to libglib-2.0.so.0 to /build/work/glib-introspection/stage/usr/lib/libglib-2.0.so
+Installing symlink pointing to libgobject-2.0.so.0.9000.3 to /build/work/glib-introspection/stage/usr/lib/libgobject-2.0.so.0
+Installing symlink pointing to libgobject-2.0.so.0 to /build/work/glib-introspection/stage/usr/lib/libgobject-2.0.so
+Installing symlink pointing to libgthread-2.0.so.0.9000.3 to /build/work/glib-introspection/stage/usr/lib/libgthread-2.0.so.0
+Installing symlink pointing to libgthread-2.0.so.0 to /build/work/glib-introspection/stage/usr/lib/libgthread-2.0.so
+Installing symlink pointing to libgmodule-2.0.so.0.9000.3 to /build/work/glib-introspection/stage/usr/lib/libgmodule-2.0.so.0
+Installing symlink pointing to libgmodule-2.0.so.0 to /build/work/glib-introspection/stage/usr/lib/libgmodule-2.0.so
+Installing symlink pointing to libgio-2.0.so.0.9000.3 to /build/work/glib-introspection/stage/usr/lib/libgio-2.0.so.0
+Installing symlink pointing to libgio-2.0.so.0 to /build/work/glib-introspection/stage/usr/lib/libgio-2.0.so
+Installing symlink pointing to libgirepository-2.0.so.0.9000.3 to /build/work/glib-introspection/stage/usr/lib/libgirepository-2.0.so.0
+Installing symlink pointing to libgirepository-2.0.so.0 to /build/work/glib-introspection/stage/usr/lib/libgirepository-2.0.so
+/build/output/glib-introspection-2.90.3-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  glib-introspection 2.90.3-1
+16 packages, 16.1 MB to fetch at most
+emperor: /usr/bin/gi-compile-repository belongs to glib and glib-introspection
+emperor: /usr/bin/gi-decompile-typelib belongs to glib and glib-introspection
+emperor: /usr/bin/gi-inspect-typelib belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gi-visibility.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/giarginfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gibaseinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gicallableinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gicallbackinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/giconstantinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gienuminfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gifieldinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/giflagsinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gifunctioninfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/giinterfaceinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/giobjectinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gipropertyinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/giregisteredtypeinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/girepository-autocleanups.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/girepository.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/girffi.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gisignalinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gistructinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gitypeinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gitypelib.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/gitypes.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/giunioninfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/giunresolvedinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/givalueinfo.h belongs to glib and glib-introspection
+emperor: /usr/include/glib-2.0/girepository/givfuncinfo.h belongs to glib and glib-introspection
+emperor: /usr/lib/libgirepository-2.0.so belongs to glib and glib-introspection
+emperor: /usr/lib/libgirepository-2.0.so.0 belongs to glib and glib-introspection
+emperor: /usr/lib/libgirepository-2.0.so.0.9000.3 belongs to glib and glib-introspection
+emperor: /usr/lib/pkgconfig/girepository-2.0.pc belongs to glib and glib-introspection
+emperor: nothing was changed
