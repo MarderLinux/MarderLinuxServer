@@ -1,0 +1,3 @@
+status: ok
+version: 2.7.1-1
+package: python-aiohappyeyeballs-2.7.1-1-any.emperor.tar.zst, 13270 bytes, 8 files

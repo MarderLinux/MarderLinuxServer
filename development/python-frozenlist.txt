@@ -1,0 +1,3 @@
+status: ok
+version: 1.8.0-1
+package: python-frozenlist-1.8.0-1-any.emperor.tar.zst, 10994 bytes, 5 files

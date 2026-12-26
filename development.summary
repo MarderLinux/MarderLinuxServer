@@ -1,11 +1,14 @@
-commit 6111f2a36dee5393e423d49c27d0e43d2a1fdb24
-ok 78, failed 0
+commit c7d85494d93070d69e49a387c9afaf1f9dec6477
+ok 85, failed 0
 
 ok ccache 4.13.6-2 
 ok doxygen 1.18.0-1 
 ok gdb 16.3-3 
 ok libyaml 0.2.7-1 
 ok patchelf 0.19.3-1 
+ok python-aiohappyeyeballs 2.7.1-1 
+ok python-aiohttp 3.14.5-1 
+ok python-aiosignal 1.4.0-1 
 ok python-alabaster 1.0.0-1 
 ok python-annotated-doc 0.0.7-1 
 ok python-annotated-types 0.8.0-1 
@@ -26,6 +29,7 @@ ok python-django 5.2.20-1
 ok python-docutils 0.23.2-1 
 ok python-fastapi 0.168.5-1 
 ok python-flask 3.1.3-1 
+ok python-frozenlist 1.8.0-1 
 ok python-gunicorn 26.0.0-1 
 ok python-h11 0.16.0-1 
 ok python-httpcore 1.0.9-1 
@@ -38,9 +42,11 @@ ok python-jmespath 1.1.0-1
 ok python-markdown-it-py 3.0.0-1 
 ok python-mdurl 0.1.2-1 
 ok python-mpmath 1.4.1-1 
+ok python-multidict 7.3.0-1 
 ok python-opentelemetry-api 1.46.2-1 
 ok python-pip 26.2.1-1 
 ok python-pluggy 1.6.0-1 
+ok python-propcache 0.5.4-1 
 ok python-psycopg 3.3.6-1 
 ok python-pydantic 2.14.4-1 
 ok python-pydantic-core 2.50.5-1 
@@ -76,6 +82,7 @@ ok python-urllib3 2.8.1-1
 ok python-uvicorn 0.58.0-1 
 ok python-werkzeug 3.1.8-1 
 ok python-wheel 0.48.0-1 
+ok python-yarl 1.25.1-1 
 ok ruby 4.0.10-1 
 ok valgrind 3.25.1-2 
 ok xxhash 0.8.3-1 
