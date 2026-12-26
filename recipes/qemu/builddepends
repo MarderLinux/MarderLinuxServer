@@ -9,3 +9,7 @@ gnutls
 libslirp
 dtc
 capstone
+python-setuptools
+python-pip
+python-wheel
+python-packaging
