@@ -1,0 +1,11 @@
+status: ok
+version: 20250807-1
+package: acpica-20250807-1-x86_64.emperor.tar.zst, 891170 bytes, 8 files
+program: /usr/bin/acpibin --version gives 255: Illegal option: --
+program: /usr/bin/acpidump --version gives 0: Illegal option: --
+program: /usr/bin/acpiexamples --version gives 0: 
+program: /usr/bin/acpiexec --version gives 0: Illegal option: --
+program: /usr/bin/acpihelp --version gives 255: Illegal option: --
+program: /usr/bin/acpisrc --version gives 255: Illegal option: --
+program: /usr/bin/acpixtract --version gives 0: Illegal option: --
+program: /usr/bin/iasl --version gives 1: Illegal option: --

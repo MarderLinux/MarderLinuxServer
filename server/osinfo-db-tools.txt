@@ -1,0 +1,7 @@
+status: ok
+version: 1.12.0-1
+package: osinfo-db-tools-1.12.0-1-x86_64.emperor.tar.zst, 51307 bytes, 27 files
+program: /usr/bin/osinfo-db-export --version gives 1: /usr/bin/osinfo-db-export: error while parsing commandline options: Missing argument for --version
+program: /usr/bin/osinfo-db-import --version gives 1: /usr/bin/osinfo-db-import: error while parsing commandline options: Unknown option --version
+program: /usr/bin/osinfo-db-path --version gives 1: /usr/bin/osinfo-db-path: error while parsing commandline options: Unknown option --version
+program: /usr/bin/osinfo-db-validate --version gives 1: Error while parsing commandline options: Unknown option --version

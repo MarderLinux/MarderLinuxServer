@@ -1,7 +1,11 @@
-commit 10437375d6424ff57250404649e564843c1c803f
-ok 64, failed 1
+commit 96e2a5f1109ec02741db684f20d932a26fce16f2
+ok 72, failed 4
 
 failed libvirt 12.10.0-3 failed at: build
+failed libvirt-glib 5.0.0-1 failed at: packages for building
+failed python-libvirt 12.9.0-1 failed at: packages for building
+failed qemu 11.1.4-1 failed at: build
+ok acpica 20250807-1 
 ok apparmor 4.1.8-2 
 ok apparmor-profiles 4.1.8-1 
 ok apparmor-utils 4.1.8-2 
@@ -29,10 +33,13 @@ ok libnfs 7.0.0-1
 ok libosinfo 1.12.0-2 
 ok libpsl 0.21.5-4 
 ok librsync 2.3.4-2 
+ok libslirp 4.9.8-1 
 ok libsoup3 3.6.6-1 
 ok lxc 7.0.0-3 
 ok monit 5.35.2-2 
 ok numactl 2.0.19-1 
+ok osinfo-db 20260812-1 
+ok osinfo-db-tools 1.12.0-1 
 ok python-acme 5.12.1-1 
 ok python-certifi 2026.11.20-1 
 ok python-cffi 2.1.1-2 
@@ -43,12 +50,14 @@ ok python-cryptography 50.0.0-2
 ok python-cython 3.3.1-1 
 ok python-distro 1.9.0-1 
 ok python-fasteners 0.19-1 
+ok python-flit-core 3.12.0-1 
 ok python-idna 3.22-1 
 ok python-josepy 2.4.0-1 
 ok python-libapparmor 4.1.8-1 
 ok python-msgpack 1.2.4-1 
 ok python-parsedatetime 2.7-1 
 ok python-pexpect 4.9.0-1 
+ok python-pip 26.2.1-1 
 ok python-ptyprocess 0.7.0-1 
 ok python-pycparser 3.12-1 
 ok python-pyopenssl 26.4.0-1 
@@ -57,8 +66,10 @@ ok python-requests 2.34.2-1
 ok python-setuptools 84.0.0-1 
 ok python-setuptools-scm 9.2.2-1 
 ok python-urllib3 2.8.1-1 
+ok python-wheel 0.48.0-2 
 ok rsnapshot 1.5.1-1 
 ok runc 1.6.1-1 
+ok seabios 1.17.0-1 
 ok skopeo 1.25.2-1 
 ok stunnel 5.82-1 
 ok swig 4.5.1-2 
