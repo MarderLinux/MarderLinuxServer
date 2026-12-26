@@ -1,0 +1,5 @@
+status: ok
+version: 16.0.0-1
+package: weston-16.0.0-1-x86_64.emperor.tar.zst, 991625 bytes, 72 files
+program: /usr/bin/weston --version gives 0: weston 16.0.0
+program: /usr/bin/weston-screenshooter --version gives 0: /usr/bin/weston-screenshooter: unrecognized option '--version'

@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.9-1
+package: libnotify-0.8.9-1-x86_64.emperor.tar.zst, 42291 bytes, 9 files
+program: /usr/bin/notify-send --version gives 0: /usr/bin/notify-send 0.8.9

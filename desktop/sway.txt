@@ -1,0 +1,124 @@
+status: failed
+version: 1.12-1
+failed at: build
+
+Run-time dependency cairo found: YES 1.18.6
+Run-time dependency pango found: YES 1.59.0
+Run-time dependency pangocairo found: YES 1.59.0
+Run-time dependency gdk-pixbuf-2.0 found: YES 2.44.8
+Run-time dependency pixman-1 found: YES 0.46.4
+Run-time dependency libevdev found: YES 1.14.0
+Run-time dependency libinput found: YES 1.33.1
+Run-time dependency xcb found: YES 1.17.0
+Run-time dependency libdrm found: YES 2.4.134
+Run-time dependency libudev found: YES 263
+Library m found: YES
+Library rt found: YES
+Run-time dependency xcb-icccm found: YES 0.4.2
+Run-time dependency threads found: YES
+Run-time dependency libsystemd found: YES 263
+Header "libinput.h" has symbol "LIBINPUT_CONFIG_ACCEL_PROFILE_CUSTOM" with dependency libinput: YES 
+Header "libinput.h" has symbol "LIBINPUT_CONFIG_DRAG_LOCK_ENABLED_STICKY" with dependency libinput: YES 
+Header "libinput.h" has symbol "LIBINPUT_SWITCH_KEYPAD_SLIDE" with dependency libinput: YES 
+Dependency scdoc for host machine skipped: feature man-pages disabled
+Program git found: NO
+Compiler for C supports arguments -fmacro-prefix-map=/prefix/to/hide=: YES 
+Configuring config.h using configuration
+Run-time dependency wayland-scanner found: YES 1.26.0
+Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
+Configuring config using configuration
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency bash-completion found: NO  (tried pkg-config and cmake)
+Run-time dependency fish found: NO  (tried pkg-config and cmake)
+Build targets in project: 24
+
+sway 1.12
+
+    gdk-pixbuf     : YES
+    tray           : YES
+    man-pages      : NO
+
+  Subprojects (for host machine)
+    wlroots        : NO
+                     Attempted to resolve subproject without subprojects directory present.
+
+  User defined options
+    buildtype      : release
+    libdir         : lib
+    libexecdir     : lib
+    localstatedir  : /var
+    man-pages      : disabled
+    prefix         : /usr
+    sbindir        : bin
+    sd-bus-provider: libsystemd
+    sysconfdir     : /etc
+    wrap_mode      : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `/build/work/sway/build/build'
+[1/283] Generating protocols/_usr_share_wayland_protocols_stable_tablet_tablet_v2_xml_c with a custom command
+[2/283] Generating protocols/_usr_share_wayland_protocols_stable_tablet_tablet_v2_xml_server_h with a custom command
+[3/283] Generating protocols/_usr_share_wayland_protocols_stable_tablet_tablet_v2_xml_client_h with a custom command
+[4/283] Generating protocols/_usr_share_wayland_protocols_staging_cursor_shape_cursor_shape_v1_xml_c with a custom command
+[5/283] Generating protocols/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml_c with a custom command
+[6/283] Generating protocols/_usr_share_wayland_protocols_staging_cursor_shape_cursor_shape_v1_xml_server_h with a custom command
+[7/283] Generating protocols/_usr_share_wayland_protocols_staging_cursor_shape_cursor_shape_v1_xml_client_h with a custom command
+[8/283] Generating protocols/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml_server_h with a custom command
+[9/283] Generating protocols/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml_client_h with a custom command
+[10/283] Generating protocols/_usr_share_wayland_protocols_unstable_xdg_output_xdg_output_unstable_v1_xml_c with a custom command
+[11/283] Generating protocols/_usr_share_wayland_protocols_unstable_xdg_output_xdg_output_unstable_v1_xml_server_h with a custom command
+[12/283] Generating protocols/_usr_share_wayland_protocols_unstable_xdg_output_xdg_output_unstable_v1_xml_client_h with a custom command
+[13/283] Generating protocols/wlr_layer_shell_unstable_v1_xml_c with a custom command
+[14/283] Generating protocols/wlr_layer_shell_unstable_v1_xml_server_h with a custom command
+[15/283] Generating protocols/wlr_layer_shell_unstable_v1_xml_client_h with a custom command
+[16/283] Generating protocols/wlr_output_power_management_unstable_v1_xml_c with a custom command
+[17/283] Generating protocols/wlr_output_power_management_unstable_v1_xml_server_h with a custom command
+[18/283] Generating protocols/wlr_output_power_management_unstable_v1_xml_client_h with a custom command
+[19/283] Compiling C object common/libsway-common.a.p/cairo.c.o
+[20/283] Compiling C object common/libsway-common.a.p/log.c.o
+[21/283] Compiling C object common/libsway-common.a.p/ipc-client.c.o
+[22/283] Compiling C object common/libsway-common.a.p/loop.c.o
+[23/283] Compiling C object common/libsway-common.a.p/gesture.c.o
+[24/283] Compiling C object common/libsway-common.a.p/list.c.o
+[25/283] Compiling C object sway/sway.p/meson-generated_.._.._protocols_tablet-v2-protocol.c.o
+[26/283] Compiling C object sway/sway.p/meson-generated_.._.._protocols_xdg-shell-protocol.c.o
+[27/283] Compiling C object common/libsway-common.a.p/util.c.o
+[28/283] Compiling C object sway/sway.p/meson-generated_.._.._protocols_cursor-shape-v1-protocol.c.o
+[29/283] Compiling C object common/libsway-common.a.p/pango.c.o
+[30/283] Compiling C object sway/sway.p/meson-generated_.._.._protocols_xdg-output-unstable-v1-protocol.c.o
+[31/283] Compiling C object sway/sway.p/meson-generated_.._.._protocols_wlr-layer-shell-unstable-v1-protocol.c.o
+[32/283] Compiling C object sway/sway.p/meson-generated_.._.._protocols_wlr-output-power-management-unstable-v1-protocol.c.o
+[33/283] Compiling C object common/libsway-common.a.p/stringop.c.o
+[34/283] Linking static target common/libsway-common.a
+[35/283] Compiling C object client/libsway-client.a.p/pool-buffer.c.o
+[36/283] Compiling C object sway/sway.p/decoration.c.o
+[37/283] Compiling C object sway/sway.p/criteria.c.o
+[38/283] Compiling C object sway/sway.p/commands.c.o
+[39/283] Compiling C object sway/sway.p/ipc-server.c.o
+[40/283] Compiling C object sway/sway.p/config.c.o
+[41/283] Compiling C object sway/sway.p/scene_descriptor.c.o
+[42/283] Compiling C object sway/sway.p/lock.c.o
+[43/283] Compiling C object sway/sway.p/realtime.c.o
+[44/283] Compiling C object sway/sway.p/main.c.o
+[45/283] Compiling C object sway/sway.p/swaynag.c.o
+[46/283] Compiling C object sway/sway.p/ipc-json.c.o
+FAILED: [code=1] sway/sway.p/ipc-json.c.o 
+cc -Isway/sway.p -Isway -I../sway -Iinclude -I../include -Iprotocols -I/usr/include/cairo -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/libdrm -I/usr/include/json-c -I/usr/include/libevdev-1.0 -I/usr/include/pango-1.0 -I/usr/include/harfbuzz -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/frib
+../sway/ipc-json.c: In function 'describe_libinput_device':
+../sway/ipc-json.c:931:17: error: enumeration value 'LIBINPUT_CONFIG_TAP_MAP_LRN' not handled in switch [-Werror=switch]
+  931 |                 switch (libinput_device_config_tap_get_button_map(device)) {
+      |                 ^~~~~~
+../sway/ipc-json.c:1063:17: error: enumeration value 'LIBINPUT_CONFIG_SCROLL_CIRCULAR' not handled in switch [-Werror=switch]
+ 1063 |                 switch (libinput_device_config_scroll_get_method(device)) {
+      |                 ^~~~~~
+cc1: all warnings being treated as errors
+[47/283] Compiling C object sway/sway.p/xdg_activation_v1.c.o
+[48/283] Compiling C object sway/sway.p/sway_text_node.c.o
+[49/283] Compiling C object sway/sway.p/desktop_idle_inhibit_v1.c.o
+[50/283] Compiling C object sway/sway.p/xdg_decoration.c.o
+[51/283] Compiling C object sway/sway.p/server.c.o
+ninja: build stopped: subcommand failed.
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/sway/build/build
+emperor-build: sway: build failed

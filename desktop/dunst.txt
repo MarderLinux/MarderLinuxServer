@@ -1,0 +1,6 @@
+status: ok
+version: 1.13.2-1
+package: dunst-1.13.2-1-x86_64.emperor.tar.zst, 129575 bytes, 18 files
+program: /usr/bin/dunst --version gives 0: Dunst - A customizable and lightweight notification-daemon 1.13.2 (2026-03-18)
+program: /usr/bin/dunstctl --version gives 1: dunstctl: unrecognized command '--version'. Please consult the usage.
+program: /usr/bin/dunstify --version gives 0: dunstify (shipped with Dunst 1.13.2 (2026-03-18))
