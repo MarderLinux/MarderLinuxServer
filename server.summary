@@ -1,5 +1,5 @@
-commit 4570e1c6a4309eaf9ad146cecf881cb9e5029827
-ok 124, failed 2
+commit 0d8acf0bcec3448f18ea0d9eef4e5e8331f1449e
+ok 125, failed 2
 
 failed libisoburn 1.5.8-3 failed at: packages for building
 failed sslh 2.3.2-2 failed at: packages for building
@@ -70,6 +70,7 @@ ok mergerfs 2.41.1-2
 ok monit 5.35.2-2 
 ok mosh 1.4.0-2 
 ok msmtp 1.8.34-1 
+ok nextcloud 35.0.4-1 
 ok nsd 4.15.4-3 
 ok numactl 2.0.19-1 
 ok openldap 2.6.16-3 
