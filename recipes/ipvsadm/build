@@ -1,4 +1,4 @@
-make
+make -j1
 install -Dm755 ipvsadm "$1/usr/bin/ipvsadm"
 install -Dm755 ipvsadm-save "$1/usr/bin/ipvsadm-save"
 install -Dm755 ipvsadm-restore "$1/usr/bin/ipvsadm-restore"

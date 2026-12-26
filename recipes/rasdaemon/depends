@@ -3,3 +3,5 @@ libtraceevent
 sqlite
 pciutils
 systemd-libs
+bash
+python

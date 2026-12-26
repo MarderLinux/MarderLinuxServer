@@ -2,3 +2,6 @@ glibc
 popt
 libnl
 bash
+coreutils
+grep
+sed
