@@ -1,24 +1,124 @@
 status: failed
-version: 4.3.5-2
+version: 4.3.5-3
 failed at: build
 
-== check of the recipe
-== packages for building
-  cmake 4.5.2-1
-1 packages, 22.2 MB to fetch at most
-Fetching cmake 4.5.2-1
-Installing cmake 4.5.2-1
-== sources
-== build
-CMake Error at CMakeLists.txt:25 (cmake_minimum_required):
-  Compatibility with CMake < 3.5 has been removed from CMake.
+-- Performing Test LWS_GCC_HAS_IGNORED_QUALIFIERS - Success
+-- Performing Test LWS_GCC_HAS_TYPE_LIMITS
+-- Performing Test LWS_GCC_HAS_TYPE_LIMITS - Success
+-- Performing Test LWS_GCC_HAS_NO_DEPRECATED_DECLARATIONS
+-- Performing Test LWS_GCC_HAS_NO_DEPRECATED_DECLARATIONS - Success
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+zlib/miniz include dirs: /usr/include
+zlib/miniz libraries: /usr/lib/libz.so
+-- Looking for eventfd_read
+-- Looking for eventfd_read - found
+-- Performing Test LWS_HAVE_PIPE2
+-- Performing Test LWS_HAVE_PIPE2 - Success
+-- Performing Test LWS_HAVE_TCP_USER_TIMEOUT
+-- Performing Test LWS_HAVE_TCP_USER_TIMEOUT - Success
+Compiling with SSL support
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
+OpenSSL include dir: /usr/include
+OpenSSL libraries: /usr/lib/libssl.so;/usr/lib/libcrypto.so;/usr/lib/libssl.so;/usr/lib/libcrypto.so
+-- Looking for openssl/ecdh.h
+-- Looking for openssl/ecdh.h - found
+-- Looking for SSL_CTX_set1_param
+-- Looking for SSL_CTX_set1_param - found
+-- Looking for SSL_set_info_callback
+-- Looking for SSL_set_info_callback - found
+-- Looking for X509_VERIFY_PARAM_set1_host
+-- Looking for X509_VERIFY_PARAM_set1_host - found
+-- Looking for X509_VERIFY_PARAM_set1_host
+-- Looking for X509_VERIFY_PARAM_set1_host - not found
+-- Looking for RSA_set0_key
+-- Looking for RSA_set0_key - found
+-- Looking for X509_get_key_usage
+-- Looking for X509_get_key_usage - found
+-- Looking for SSL_CTX_EVP_PKEY_new_raw_private_key
+-- Looking for SSL_CTX_EVP_PKEY_new_raw_private_key - not found
+-- Looking for SSL_CTX_get0_certificate
+-- Looking for SSL_CTX_get0_certificate - found
+-- Looking for SSL_get0_alpn_selected
+-- Looking for SSL_get0_alpn_selected - found
+-- Looking for SSL_set_alpn_protos
+-- Looking for SSL_set_alpn_protos - found
+-- Looking for EVP_aes_128_cfb8
+-- Looking for EVP_aes_128_cfb8 - found
+-- Looking for EVP_aes_128_cfb128
+-- Looking for EVP_aes_128_cfb128 - found
+-- Looking for EVP_aes_192_cfb8
+-- Looking for EVP_aes_192_cfb8 - found
+-- Looking for EVP_aes_192_cfb128
+-- Looking for EVP_aes_192_cfb128 - found
+-- Looking for EVP_aes_256_cfb8
+-- Looking for EVP_aes_256_cfb8 - found
+-- Looking for EVP_aes_256_cfb128
+-- Looking for EVP_aes_256_cfb128 - found
+-- Looking for EVP_aes_128_xts
+-- Looking for EVP_aes_128_xts - found
+-- Looking for EVP_aes_128_ofb
+-- Looking for EVP_aes_128_ofb - found
+-- Looking for EVP_aes_128_ecb
+-- Looking for EVP_aes_128_ecb - found
+-- Looking for EVP_aes_128_ctr
+-- Looking for EVP_aes_128_ctr - found
+-- Looking for RSA_verify_pss_mgf1
+-- Looking for RSA_verify_pss_mgf1 - not found
+-- Looking for HMAC_CTX_new
+-- Looking for HMAC_CTX_new - found
+-- Looking for EVP_PKEY_new_raw_private_key
+-- Looking for EVP_PKEY_new_raw_private_key - found
+-- Looking for SSL_SESSION_set_time
+-- Looking for SSL_SESSION_set_time - found
+-- Looking for EC_KEY_new_by_curve_name
+-- Looking for EC_KEY_new_by_curve_name - found
+-- Performing Test LWS_HAVE_SSL_EXTRA_CHAIN_CERTS
+-- Performing Test LWS_HAVE_SSL_EXTRA_CHAIN_CERTS - Success
+-- Performing Test LWS_HAVE_EVP_MD_CTX_free
+-- Performing Test LWS_HAVE_EVP_MD_CTX_free - Success
+-- Performing Test LWS_HAVE_OPENSSL_STACK
+-- Performing Test LWS_HAVE_OPENSSL_STACK - Success
+-- Looking for ECDSA_SIG_set0
+-- Looking for ECDSA_SIG_set0 - found
+-- Looking for BN_bn2binpad
+-- Looking for BN_bn2binpad - found
+-- Looking for EVP_aes_128_wrap
+-- Looking for EVP_aes_128_wrap - found
+-- Looking for EC_POINT_get_affine_coordinates
+-- Looking for EC_POINT_get_affine_coordinates - found
+-- Looking for TLS_client_method
+-- Looking for TLS_client_method - found
+-- Looking for TLSv1_2_client_method
+-- Looking for TLSv1_2_client_method - found
+Searching for OpenSSL executable and dlls
+OpenSSL executable: /usr/bin/openssl
+ GENCERTS = 0
+DIR /build/work/libwebsockets/build/build CMP /build/work/libwebsockets/build/cmake
+-- Configuring done (7.3s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
 
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-
-  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+    CMAKE_INSTALL_LIBDIR
 
 
--- Configuring incomplete, errors occurred!
+-- Build files have been written to: /build/work/libwebsockets/build/build
+[  1%] Creating build include dir
+[  1%] Built target GENHDR
+[  2%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-caps.c.o
+[  3%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-file.c.o
+[  4%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-misc.c.o
+[  5%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-init.c.o
+/build/work/libwebsockets/build/lib/plat/unix/unix-caps.c: In function 'lws_plat_user_colon_group_to_ids':
+/build/work/libwebsockets/build/lib/plat/unix/unix-caps.c:54:23: error: initialization discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]
+   54 |         char *colon = strchr(u_colon_g, ':'), u[33];
+      |                       ^~~~~~
+[  7%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-pipe.c.o
+[  8%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-service.c.o
+[  9%] Building C object lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-sockets.c.o
+cc1: all warnings being treated as errors
+make[2]: *** [lib/CMakeFiles/websockets_shared.dir/build.make:79: lib/CMakeFiles/websockets_shared.dir/plat/unix/unix-caps.c.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[1]: *** [CMakeFiles/Makefile2:1543: lib/CMakeFiles/websockets_shared.dir/all] Error 2
+make: *** [Makefile:166: all] Error 2
 emperor-build: libwebsockets: build failed

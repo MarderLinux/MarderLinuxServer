@@ -1,0 +1,124 @@
+status: failed
+version: 5.0.1-1
+failed at: test in a clean system
+
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/SparseExtra/BlockSparseMatrix.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/SparseExtra/SparseInverse.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/SparseExtra/InternalHeaderCheck.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/MatrixFunctions
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixFunction.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixExponential.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixSquareRoot.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/MatrixFunctions/StemFunction.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixLogarithm.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixPower.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/MatrixFunctions/InternalHeaderCheck.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/Polynomials
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/Polynomials/PolynomialSolver.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/Polynomials/Companion.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/Polynomials/PolynomialUtils.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/Polynomials/InternalHeaderCheck.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/EulerAngles
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/EulerAngles/EulerAngles.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/EulerAngles/EulerSystem.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/src/EulerAngles/InternalHeaderCheck.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/Tensor
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/TensorSymmetry
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/ThreadPool
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/util
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/util/CXX11Meta.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/util/CXX11Workarounds.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorExecutor.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorMap.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorUInt128.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorBlock.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorPatch.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorInitializer.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReductionSycl.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDimensions.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorForwardDeclarations.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionGpu.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorIndexList.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorPadding.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorStorage.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorGenerator.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorConvolution.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorForcedEval.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorEvaluator.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorFunctors.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionBlocking.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContraction.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorGlobalFunctions.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionSycl.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionMapper.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceCuda.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDevice.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorCustomOp.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorShuffling.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReduction.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorVolumePatch.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorRandom.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorConcatenation.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorLayoutSwap.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorTrace.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorCostModel.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorExpr.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionThreadPool.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorConversion.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorFFT.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorMacros.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorEvalTo.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorTraits.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorFixedSize.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorBroadcasting.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorAssign.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/Tensor.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceSycl.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReverse.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorIntDiv.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorInflation.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorChipping.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDimensionList.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorIO.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorRef.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorScanSycl.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorImagePatch.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionCuda.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorMeta.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceDefault.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReductionGpu.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorRoll.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorMorphing.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorArgMax.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceGpu.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceThreadPool.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorScan.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorStriding.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorBase.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorConvolutionSycl.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/Tensor/InternalHeaderCheck.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/Symmetry.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/util
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/util/TemplateGroupTheory.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/StaticSymmetry.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/DynamicSymmetry.h
+-- Installing: /build/work/eigen/stage/usr/include/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/InternalHeaderCheck.h
+-- Installing: /build/work/eigen/stage/usr/lib/libeigen_blas_static.a
+-- Installing: /build/work/eigen/stage/usr/lib/libeigen_blas.so
+-- Installing: /build/work/eigen/stage/usr/lib/libeigen_lapack_static.a
+-- Installing: /build/work/eigen/stage/usr/lib/libeigen_lapack.so
+-- Set non-toolchain portion of runtime path of "/build/work/eigen/stage/usr/lib/libeigen_lapack.so" to ""
+/build/output/eigen-5.0.1-1-any.emperor.tar.zst
+== test in a clean system
+  eigen 5.0.1-1
+1 packages, 0.0 MB to fetch at most
+Installing eigen 5.0.1-1
+Installed without conflicts.
+missing library: /usr/lib/libeigen_blas.so
+/usr/lib/libeigen_blas.so: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libeigen_lapack.so
+/usr/lib/libeigen_lapack.so: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
