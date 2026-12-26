@@ -1,0 +1,3 @@
+status: ok
+version: 26.8.4.1-1
+package: hunspell-en-26.8.4.1-1-any.emperor.tar.zst, 820417 bytes, 11 files

@@ -1,10 +1,16 @@
-commit a682e62132a6278d18091b240d1618855530d7f8
-ok 16, failed 2
+commit e724d7fe088a33b194b5a20946e32e3d8a891f4f
+ok 22, failed 2
 
 failed brltty 6.9.1-3 failed at: test in a clean system
 failed speech-dispatcher 0.12.1-3 failed at: test in a clean system
 ok espeak-ng 1.52.0-3 
 ok graphicsmagick 1.3.50-2 
+ok hunspell-de 26.8.4.1-1 
+ok hunspell-de-at 26.8.4.1-1 
+ok hunspell-de-ch 26.8.4.1-1 
+ok hunspell-en 26.8.4.1-1 
+ok hunspell-es 26.8.4.1-1 
+ok hunspell-it 26.8.4.1-1 
 ok imagemagick 7.1.2.38-2 
 ok libdotconf 1.4.1-1 
 ok liblouis 3.40.0-2 
