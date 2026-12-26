@@ -1,0 +1,3 @@
+status: ok
+version: 3.003-1
+package: hack-3.003-1-any.emperor.tar.zst, 414685 bytes, 4 files

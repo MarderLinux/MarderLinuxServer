@@ -1,0 +1,3 @@
+status: ok
+version: 6.2-1
+package: fira-code-6.2-1-any.emperor.tar.zst, 463550 bytes, 6 files
