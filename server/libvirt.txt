@@ -1,6 +1,6 @@
 status: ok
-version: 12.10.0-5
-package: libvirt-12.10.0-5-x86_64.emperor.tar.zst, 8661787 bytes, 428 files
+version: 12.10.0-6
+package: libvirt-12.10.0-6-x86_64.emperor.tar.zst, 8812386 bytes, 432 files
 program: /usr/bin/libvirtd --version gives 0: /usr/bin/libvirtd (libvirt) 12.10.0
 program: /usr/bin/virsh --version gives 0: 12.10.0
 program: /usr/bin/virt-admin --version gives 0: 12.10.0

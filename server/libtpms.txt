@@ -1,0 +1,3 @@
+status: ok
+version: 0.10.3-1
+package: libtpms-0.10.3-1-x86_64.emperor.tar.zst, 437421 bytes, 37 files
