@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --without-fftw --without-taglib --without-lto
+make
+make DESTDIR="$1" install
