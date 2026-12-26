@@ -1,0 +1,6 @@
+status: ok
+version: 2.3.2-1
+package: sslh-2.3.2-1-x86_64.emperor.tar.zst, 112068 bytes, 4 files
+program: /usr/bin/sslh --version gives 0: sslh-fork head-2026-12-26
+program: /usr/bin/sslh-ev --version gives 0: sslh-ev head-2026-12-26
+program: /usr/bin/sslh-select --version gives 0: sslh-select head-2026-12-26

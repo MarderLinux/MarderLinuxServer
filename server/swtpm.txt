@@ -1,124 +1,124 @@
 status: failed
-version: 0.10.2-2
-failed at: build
+version: 0.10.2-3
+failed at: test in a clean system
 
-autoreconf: './config.guess' is updated
-autoreconf: configure.ac: not running make: --make not given
-autoreconf: Leaving directory '.'
-checking for gcc... gcc
-checking whether the C compiler works... yes
-checking for C compiler default output file name... a.out
-checking for suffix of executables... 
-checking whether we are cross compiling... no
-checking for suffix of object files... o
-checking whether the compiler supports GNU C... yes
-checking whether gcc accepts -g... yes
-checking for gcc option to enable C23 features... none needed
-checking whether gcc understands -c and -o together... yes
-checking for a BSD-compatible install... /usr/bin/install -c
-checking whether ln -s works... yes
-checking build system type... x86_64-pc-linux-gnu
-checking host system type... x86_64-pc-linux-gnu
-checking how to print strings... printf
-checking for a sed that does not truncate output... /usr/bin/sed
-checking for grep that handles long lines and -e... /usr/bin/grep
-checking for egrep... /usr/bin/grep -E
-checking for fgrep... /usr/bin/grep -F
-checking for ld used by gcc... /usr/bin/ld
-checking if the linker (/usr/bin/ld) is GNU ld... yes
-checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
-checking the name lister (/usr/bin/nm -B) interface... BSD nm
-checking the maximum length of command line arguments... 1572864
-checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
-checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
-checking for /usr/bin/ld option to reload object files... -r
-checking for file... file
-checking for objdump... objdump
-checking how to recognize dependent libraries... pass_all
-checking for dlltool... no
-checking how to associate runtime and link libraries... printf %s\n
-checking for ranlib... ranlib
-checking for ar... ar
-checking for archiver @FILE support... @
-checking for strip... strip
-checking for gawk... gawk
-checking command to parse /usr/bin/nm -B output from gcc object... ok
-checking for sysroot... no
-checking for a working dd... /usr/bin/dd
-checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
-checking for mt... no
-checking if : is a manifest tool... no
-checking for stdio.h... yes
-checking for stdlib.h... yes
-checking for string.h... yes
-checking for inttypes.h... yes
-checking for stdint.h... yes
-checking for strings.h... yes
-checking for sys/stat.h... yes
-checking for sys/types.h... yes
-checking for unistd.h... yes
-checking for dlfcn.h... yes
-checking which variant of shared library versioning to provide... (default) aix
-checking for objdir... .libs
-checking if gcc supports -fno-rtti -fno-exceptions... no
-checking for gcc option to produce PIC... -fPIC -DPIC
-checking if gcc PIC flag -fPIC -DPIC works... yes
-checking if gcc static flag -static works... yes
-checking if gcc supports -c -o file.o... yes
-checking if gcc supports -c -o file.o... (cached) yes
-checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
-checking whether -lc should be explicitly linked in... no
-checking dynamic linker characteristics... GNU/Linux ld.so
-checking how to hardcode library paths into programs... immediate
-checking whether stripping libraries is possible... yes
-checking if libtool supports shared libraries... yes
-checking whether to build shared libraries... yes
-checking whether to build static libraries... no
-checking target system type... x86_64-pc-linux-gnu
-checking whether sleep supports fractional seconds... yes
-checking filesystem timestamp resolution... 0.01
-checking whether build environment is sane... yes
-checking for a race-free mkdir -p... /usr/bin/mkdir -p
-checking whether make sets $(MAKE)... yes
-checking whether make supports the include directive... yes (GNU style)
-checking whether make supports nested variables... yes
-checking xargs -n works... yes
-checking whether UID '0' is supported by ustar format... yes
-checking whether GID '0' is supported by ustar format... yes
-checking how to create a ustar tar archive... gnutar
-checking dependency style of gcc... gcc3
-checking for gcc option to support large files... none needed
-checking for debug-enabled build... no
-checking for an ANSI C-conforming const... yes
-checking for inline... inline
-checking for size_t... yes
-checking for gcc... (cached) gcc
-checking whether the compiler supports GNU C... (cached) yes
-checking whether gcc accepts -g... (cached) yes
-checking for gcc option to enable C23 features... (cached) none needed
-checking whether gcc understands -c and -o together... (cached) yes
-checking for semodule... no
-checking for AES_set_encrypt_key in -lcrypto... yes
-checking for openssl/aes.h... yes
-Building with openssl crypto library
-checking for openssl/fips.h... no
-checking for FIPS_mode_set in -lcrypto... no
-checking for pkg-config... /usr/bin/pkg-config
-checking pkg-config is at least version 0.9.0... yes
-checking for libtpms >= 0.10... yes
-checking for clock_gettime in -lc... yes
-checking for whether to build with CUSE interface... no
-checking for whether to build with chardev interface... yes
-checking for certtool... /usr/bin/certtool
-checking for gnutls 3.4.0 or later... yes
-checking for gnutls_load_file in -lgnutls... yes
-checking for gnutls/abstract.h... yes
-checking for bash... yes
-checking which PCR banks to activate by default... sha256
-checking for netstat... no
-checking for ss... /usr/bin/ss
-checking for tcsd... no
-configure: WARNING: tcsd could not be found; typically need it for tss user account and tests
-checking for expect... no
-configure: error: expect is required: expect package
-emperor-build: swtpm: build failed
+make[1]: Leaving directory '/build/work/swtpm/build/tests'
+make[1]: Entering directory '/build/work/swtpm/build'
+make[2]: Entering directory '/build/work/swtpm/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/swtpm/build'
+make[1]: Leaving directory '/build/work/swtpm/build'
+/build/output/swtpm-0.10.2-3-x86_64.emperor.tar.zst
+== test in a clean system
+  openssl 3.5.10-1
+  libtpms 0.10.3-1
+  brotli 1.2.1-1
+  ca-certificates 20261203-1
+  gcc-libs 16.2.0-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  libunistring 1.5-1
+  nettle 4.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  gnutls 3.8.14-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  json-glib 1.10.8-1
+  libseccomp 2.6.2-1
+  swtpm 0.10.2-3
+27 packages, 23.6 MB to fetch at most
+Installing openssl 3.5.10-1
+Installing libtpms 0.10.3-1
+Installing brotli 1.2.1-1
+Installing ca-certificates 20261203-1
+Installing gcc-libs 16.2.0-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing libunistring 1.5-1
+Installing nettle 4.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing gnutls 3.8.14-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing json-glib 1.10.8-1
+Installing libseccomp 2.6.2-1
+Installing swtpm 0.10.2-3
+No schema files found: doing nothing.
+Installed without conflicts.
+missing program: /usr/lib/installed-tests/swtpm/_test_encrypted_state needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_getcap needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_hashing needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_hashing2 needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_init needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_locality needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_migration_key needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_migration_key_2 needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_print_capabilities needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_print_states needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_resume_volatile needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_save_load_encrypted_state needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_save_load_state needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_setbuffersize needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_swtpm_bios needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_avoid_da_lockout needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_derived_keys needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_encrypted_state needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_file_permissions needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_getcap needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_hashing needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_hashing2 needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_hashing3 needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_init needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_locality needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_migration_key needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_print_capabilities needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_print_states needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_probe needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_resume_volatile needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_save_load_encrypted_state needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_save_load_state needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_save_load_state_da_timeout needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_save_load_state_locking needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_savestate needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_setbuffersize needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_swtpm_bios needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_volatilestate needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm2_wrongorder needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_tpm_probe needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_volatilestate needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/_test_wrongorder needs /bin/bash
+missing program: /usr/lib/installed-tests/swtpm/create_certs.sh needs /usr/bin/bash
+missing program: /usr/lib/installed-tests/swtpm/fileinstall needs /usr/bin/bash
+missing program: /usr/lib/installed-tests/swtpm/installed-runner.sh needs /usr/bin/sh
+missing program: /usr/lib/installed-tests/swtpm/sed-inplace needs /usr/bin/bash
+missing program: /usr/lib/installed-tests/swtpm/softhsm_setup needs /usr/bin/bash
+missing program: /usr/lib/installed-tests/swtpm/test_clientfds.py needs /usr/bin/python3
+missing program: /usr/lib/installed-tests/swtpm/test_setdatafd.py needs /usr/bin/python3
+missing program: /usr/lib/installed-tests/swtpm/test_swtpm_cert needs /usr/bin/bash
+missing program: /usr/share/swtpm/swtpm-create-tpmca needs /usr/bin/bash
+missing program: /usr/share/swtpm/swtpm-create-user-config-files needs /usr/bin/bash
+missing program: /usr/share/swtpm/swtpm-localca needs /usr/bin/sh
+Add the packages with these files to depends.
