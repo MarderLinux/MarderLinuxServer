@@ -1,0 +1,5 @@
+extra-cmake-modules
+cmake
+ninja
+qt6-base
+qt6-svg
