@@ -1,7 +1,3 @@
-status: failed
-version: 6.6-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-pip is not installed
+status: ok
+version: 6.6-3
+package: python-tornado-6.6-3-any.emperor.tar.zst, 407724 bytes, 104 files
