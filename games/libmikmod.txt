@@ -1,0 +1,4 @@
+status: ok
+version: 3.3.13-2
+package: libmikmod-3.3.13-2-x86_64.emperor.tar.zst, 183696 bytes, 9 files
+program: /usr/bin/libmikmod-config --version gives 0: 3.3.13
