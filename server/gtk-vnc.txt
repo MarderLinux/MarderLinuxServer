@@ -1,0 +1,4 @@
+status: ok
+version: 1.5.0-1
+package: gtk-vnc-1.5.0-1-x86_64.emperor.tar.zst, 135530 bytes, 79 files
+program: /usr/bin/gvnccapture --version gives 1: Unknown option --version

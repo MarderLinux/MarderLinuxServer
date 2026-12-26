@@ -1,0 +1,124 @@
+status: failed
+version: 11.0-1
+failed at: build
+
+Compiler for C supports arguments -Wparentheses: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wpointer-compare: YES 
+Compiler for C supports arguments -Wpointer-sign: YES 
+Compiler for C supports arguments -Wpointer-to-int-cast: YES 
+Compiler for C supports arguments -Wpragmas: YES 
+Compiler for C supports arguments -Wpsabi: YES 
+Compiler for C supports arguments -Wrestrict: YES 
+Compiler for C supports arguments -Wreturn-local-addr: YES 
+Compiler for C supports arguments -Wreturn-type: YES 
+Compiler for C supports arguments -Wscalar-storage-order: YES 
+Compiler for C supports arguments -Wsequence-point: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wshift-count-negative: YES 
+Compiler for C supports arguments -Wshift-count-overflow: YES 
+Compiler for C supports arguments -Wshift-negative-value: YES 
+Compiler for C supports arguments -Wsizeof-array-argument: YES 
+Compiler for C supports arguments -Wsizeof-pointer-div: YES 
+Compiler for C supports arguments -Wsizeof-pointer-memaccess: YES 
+Compiler for C supports arguments -Wstrict-aliasing: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wstringop-truncation: YES 
+Compiler for C supports arguments -Wsuggest-attribute=cold: YES 
+Compiler for C supports arguments -Wsuggest-attribute=const: YES 
+Compiler for C supports arguments -Wsuggest-attribute=format: YES 
+Compiler for C supports arguments -Wsuggest-attribute=noreturn: YES 
+Compiler for C supports arguments -Wsuggest-attribute=pure: YES 
+Compiler for C supports arguments -Wsuggest-final-methods: YES 
+Compiler for C supports arguments -Wsuggest-final-types: YES 
+Compiler for C supports arguments -Wswitch: YES 
+Compiler for C supports arguments -Wswitch-bool: YES 
+Compiler for C supports arguments -Wswitch-unreachable: YES 
+Compiler for C supports arguments -Wsync-nand: YES 
+Compiler for C supports arguments -Wtautological-compare: YES 
+Compiler for C supports arguments -Wtrampolines: YES 
+Compiler for C supports arguments -Wtrigraphs: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wunknown-pragmas: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Wunused-but-set-parameter: YES 
+Compiler for C supports arguments -Wunused-but-set-variable: YES 
+Compiler for C supports arguments -Wunused-function: YES 
+Compiler for C supports arguments -Wunused-label: YES 
+Compiler for C supports arguments -Wunused-local-typedefs: YES 
+Compiler for C supports arguments -Wunused-parameter: YES 
+Compiler for C supports arguments -Wunused-result: YES 
+Compiler for C supports arguments -Wunused-value: YES 
+Compiler for C supports arguments -Wunused-variable: YES 
+Compiler for C supports arguments -Wvarargs: YES 
+Compiler for C supports arguments -Wvariadic-macros: YES 
+Compiler for C supports arguments -Wvector-operation-performance: YES 
+Compiler for C supports arguments -Wvla: YES 
+Compiler for C supports arguments -Wvolatile-register-var: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Walloc-size-larger-than=9223372036854775807: YES 
+Compiler for C supports arguments -Warray-bounds=2: YES 
+Compiler for C supports arguments -Wattribute-alias=2: YES 
+Compiler for C supports arguments -Wformat-overflow=2: YES 
+Compiler for C supports arguments -Wformat-truncation=2: YES 
+Compiler for C supports arguments -Wimplicit-fallthrough=5: YES 
+Compiler for C supports arguments -Wnormalized=nfc: YES 
+Compiler for C supports arguments -Wshift-overflow=2: YES 
+Compiler for C supports arguments -Wstringop-overflow=2: YES 
+Compiler for C supports arguments -Wunused-const-variable=2: YES 
+Compiler for C supports arguments -Wvla-larger-then=4031: NO 
+Compiler for C supports arguments -Wno-sign-compare: YES 
+Compiler for C supports arguments -Wno-cast-function-type: YES 
+Compiler for C supports arguments -Wno-typedef-redefinition: NO 
+Compiler for C supports arguments -Wjump-misses-init: YES 
+Compiler for C supports arguments -Wswitch-enum: YES 
+Compiler for C supports arguments -Wno-format-nonliteral: YES 
+Compiler for C supports arguments -Wno-format-truncation: YES 
+Compiler for C supports arguments -Wframe-larger-than=4096: YES 
+Compiler for C supports arguments -fexceptions: YES 
+Compiler for C supports arguments -fasynchronous-unwind-tables: YES 
+Compiler for C supports arguments -fipa-pure-const: YES 
+Compiler for C supports arguments -Wno-suggest-attribute=pure: YES 
+Compiler for C supports arguments -Wno-suggest-attribute=const: YES 
+Compiler for C supports arguments -fstack-protector-strong: YES (cached)
+meson.build:387: WARNING: Consider using the built-in warning_level option instead of using "-Wall".
+meson.build:387: WARNING: Consider using the built-in warning_level option instead of using "-Wextra".
+Library m found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gmodule-2.0 found: YES 2.90.3
+Run-time dependency gtk+-3.0 found: YES 3.24.52
+Run-time dependency libxml-2.0 found: YES 2.15.4
+Run-time dependency libvirt found: YES 12.10.0
+Run-time dependency libvirt-glib-1.0 found: YES 5.0.0
+Run-time dependency gtk-vnc-2.0 found: YES 1.5.0
+Dependency spice-client-glib-2.0 for host machine skipped: feature spice disabled
+Dependency spice-client-gtk-3.0 for host machine skipped: feature spice disabled
+Dependency spice-protocol for host machine skipped: feature spice disabled
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency govirt-1.0 found: NO  (tried pkg-config and cmake)
+Run-time dependency rest-0.7 found: NO  (tried pkg-config and cmake)
+Run-time dependency vte-2.91 found: NO  (tried pkg-config and cmake)
+Run-time dependency bash-completion found: NO  (tried pkg-config and cmake)
+Configuring config.h using configuration
+Program update-mime-database found: YES (/usr/bin/update-mime-database)
+Program gtk-update-icon-cache found: YES (/usr/bin/gtk-update-icon-cache)
+Program update-desktop-database found: YES (/usr/bin/update-desktop-database)
+Dependency glib-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gio-2.0 found: YES 2.90.3
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+
+data/meson.build:4:7: ERROR: "i18n.merge_file" takes exactly 0 arguments, but got 1.
+
+A full log can be found at /build/work/virt-viewer/build/build/meson-logs/meson-log.txt
+emperor-build: virt-viewer: build failed
