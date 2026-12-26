@@ -1,0 +1,9 @@
+status: ok
+version: 2.0.19-1
+package: numactl-2.0.19-1-x86_64.emperor.tar.zst, 103283 bytes, 20 files
+program: /usr/bin/memhog --version gives 1: memhog [-fFILE] [-rNUM] [-H] size[kmg] [policy [nodeset]]
+program: /usr/bin/migratepages --version gives 1: /usr/bin/migratepages: unrecognized option '--version'
+program: /usr/bin/migspeed --version gives 1: /usr/bin/migspeed: invalid option -- '-'
+program: /usr/bin/numactl --version gives 0: 2.0.19
+program: /usr/bin/numademo --version gives 1: usage: numademo [-S] [-f] [-c] [-e] [-t] msize[kmg] {tests}
+program: /usr/bin/numastat --version gives 1: /usr/bin/numastat: unrecognized option '--version'

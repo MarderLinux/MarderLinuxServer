@@ -1,0 +1,4 @@
+status: ok
+version: 5.0.9-1
+package: capstone-5.0.9-1-x86_64.emperor.tar.zst, 3465196 bytes, 30 files
+program: /usr/bin/cstool --version gives 255: Cstool for Capstone Disassembler Engine v5.0.9

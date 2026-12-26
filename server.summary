@@ -1,6 +1,8 @@
-commit 91b7d202bdb7b77e151012cf4bf204b03c4e60e2
-ok 52, failed 0
+commit 525600576ed4e01683079ed8bd3b40fd7e58fa61
+ok 55, failed 2
 
+failed dtc 1.7.2-1 failed at: build
+failed yajl 2.1.0-1 failed at: build
 ok apparmor 4.1.8-2 
 ok apparmor-profiles 4.1.8-1 
 ok apparmor-utils 4.1.8-2 
@@ -9,6 +11,7 @@ ok autoconf-archive 2026.11.11-1
 ok autossh 1.4g-1 
 ok borgbackup 1.4.5-2 
 ok buildah 1.46.1-1 
+ok capstone 5.0.9-1 
 ok certbot 5.12.1-2 
 ok certbot-nginx 5.12.1-1 
 ok chrony 4.9-1 
@@ -19,9 +22,11 @@ ok etckeeper 1.18.23-1
 ok iptables 1.8.13-2 
 ok libapparmor 4.1.8-1 
 ok libb2 0.98.1-2 
+ok libbpf 1.8.0-1 
 ok librsync 2.3.4-2 
 ok lxc 7.0.0-3 
 ok monit 5.35.2-2 
+ok numactl 2.0.19-1 
 ok python-acme 5.12.1-1 
 ok python-certifi 2026.11.20-1 
 ok python-cffi 2.1.1-2 

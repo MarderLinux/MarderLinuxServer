@@ -1,0 +1,87 @@
+status: failed
+version: 1.7.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/dtc/build
+Build dir: /build/work/dtc/build/build
+Build type: native build
+Project name: dtc
+Project version: 1.7.2
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wcast-qual: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wsuggest-attribute=format: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Dependency yaml-0.1 for host machine skipped: feature yaml disabled
+Dependency valgrind for host machine skipped: feature valgrind disabled
+Program python found: NO (disabled by: python )
+Program swig skipped: feature python disabled
+Compiler for C supports link arguments -Wl,--version-script=/build/work/dtc/build/libfdt/version.lds: YES 
+Compiler for C supports link arguments -Wl,--no-undefined: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program flex found: YES (/usr/bin/flex)
+Program bison found: YES (/usr/bin/bison)
+Check usable header "fnmatch.h" : YES 
+Build targets in project: 9
+
+dtc 1.7.2
+
+  User defined options
+    buildtype      : release
+    default_library: shared
+    libdir         : lib
+    prefix         : /usr
+    python         : disabled
+    tests          : false
+    valgrind       : disabled
+    yaml           : disabled
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `/build/work/dtc/build/build'
+[1/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_empty_tree.c.o
+[2/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_check.c.o
+[3/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_addresses.c.o
+[4/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt.c.o
+[5/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_strerror.c.o
+[6/45] Generating version_gen.h with a custom command
+[7/45] Generating 'convert-dtsv0.p/convert-dtsv0-lexer.l.lex.c'
+[8/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_rw.c.o
+[9/45] Generating 'dtc.p/dtc-lexer.l.lex.c'
+[10/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_wip.c.o
+[11/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_sw.c.o
+[12/45] Generating from 'dtc-parser.y'
+[13/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_overlay.c.o
+FAILED: [code=1] libfdt/libfdt.so.1.7.2.p/fdt_overlay.c.o 
+cc -Ilibfdt/libfdt.so.1.7.2.p -Ilibfdt -I../libfdt -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Werror -O3 -Wpointer-arith -Wcast-qual -Wnested-externs -Wstrict-prototypes -Wmissing-prototypes -Wredundant-decls -Wshadow -Wsuggest-attribute=format -Wwrite-strings -DFDT_ASSUME_MASK=0 -DNO_YAML -DNO_VALGRIND -O2 -pipe -fPIC -MD -MQ libfdt/libfdt.so.1.7.2.p/fdt_overlay.c.o -M
+../libfdt/fdt_overlay.c: In function 'overlay_fixup_phandle':
+../libfdt/fdt_overlay.c:424:21: error: assignment discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]
+  424 |                 sep = memchr(fixup_str, ':', fixup_len);
+      |                     ^
+../libfdt/fdt_overlay.c:434:21: error: assignment discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]
+  434 |                 sep = memchr(name, ':', fixup_len);
+      |                     ^
+cc1: all warnings being treated as errors
+[14/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_ro.c.o
+[15/45] Compiling C object convert-dtsv0.p/srcpos.c.o
+[16/45] Compiling C object convert-dtsv0.p/util.c.o
+[17/45] Compiling C object convert-dtsv0.p/meson-generated_convert-dtsv0-lexer.l.lex.c.o
+[18/45] Compiling C object dtc.p/meson-generated_dtc-lexer.l.lex.c.o
+ninja: build stopped: subcommand failed.
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/dtc/build/build
+emperor-build: dtc: build failed
