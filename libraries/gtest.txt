@@ -1,0 +1,3 @@
+status: ok
+version: 1.18.0-1
+package: gtest-1.18.0-1-x86_64.emperor.tar.zst, 444705 bytes, 53 files

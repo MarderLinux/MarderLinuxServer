@@ -1,0 +1,124 @@
+status: failed
+version: 1.0.5-1
+failed at: test in a clean system
+
+make[4]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libmicrohttpd/stage/usr/include'
+ /usr/bin/install -c -m 644 microhttpd.h '/build/work/libmicrohttpd/stage/usr/include'
+make[4]: Leaving directory '/build/work/libmicrohttpd/build/src/include'
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/src/include'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/src/include'
+Making install in microhttpd
+make[2]: Entering directory '/build/work/libmicrohttpd/build/src/microhttpd'
+make[3]: Entering directory '/build/work/libmicrohttpd/build/src/microhttpd'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/libmicrohttpd/stage/usr/lib'
+ /bin/sh ../../libtool   --mode=install /usr/bin/install -c   libmicrohttpd.la '/build/work/libmicrohttpd/stage/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libmicrohttpd.so.12.62.3 /build/work/libmicrohttpd/stage/usr/lib/libmicrohttpd.so.12.62.3
+libtool: install: (cd /build/work/libmicrohttpd/stage/usr/lib && { ln -s -f libmicrohttpd.so.12.62.3 libmicrohttpd.so.12 || { rm -f libmicrohttpd.so.12 && ln -s libmicrohttpd.so.12.62.3 libmicrohttpd.so.12; }; })
+libtool: install: (cd /build/work/libmicrohttpd/stage/usr/lib && { ln -s -f libmicrohttpd.so.12.62.3 libmicrohttpd.so || { rm -f libmicrohttpd.so && ln -s libmicrohttpd.so.12.62.3 libmicrohttpd.so; }; })
+libtool: install: /usr/bin/install -c .libs/libmicrohttpd.lai /build/work/libmicrohttpd/stage/usr/lib/libmicrohttpd.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/src/microhttpd'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/src/microhttpd'
+Making install in .
+make[2]: Entering directory '/build/work/libmicrohttpd/build/src'
+make[3]: Entering directory '/build/work/libmicrohttpd/build/src'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/src'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/src'
+Making install in testcurl
+make[2]: Entering directory '/build/work/libmicrohttpd/build/src/testcurl'
+Making install in .
+make[3]: Entering directory '/build/work/libmicrohttpd/build/src/testcurl'
+make[4]: Entering directory '/build/work/libmicrohttpd/build/src/testcurl'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/libmicrohttpd/build/src/testcurl'
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/src/testcurl'
+Making install in https
+make[3]: Entering directory '/build/work/libmicrohttpd/build/src/testcurl/https'
+Making install in .
+make[4]: Entering directory '/build/work/libmicrohttpd/build/src/testcurl/https'
+make[5]: Entering directory '/build/work/libmicrohttpd/build/src/testcurl/https'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/build/work/libmicrohttpd/build/src/testcurl/https'
+make[4]: Leaving directory '/build/work/libmicrohttpd/build/src/testcurl/https'
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/src/testcurl/https'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/src/testcurl'
+Making install in examples
+make[2]: Entering directory '/build/work/libmicrohttpd/build/src/examples'
+Making install in .
+make[3]: Entering directory '/build/work/libmicrohttpd/build/src/examples'
+make[4]: Entering directory '/build/work/libmicrohttpd/build/src/examples'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/libmicrohttpd/build/src/examples'
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/src/examples'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/src/examples'
+Making install in tools
+make[2]: Entering directory '/build/work/libmicrohttpd/build/src/tools'
+Making install in .
+make[3]: Entering directory '/build/work/libmicrohttpd/build/src/tools'
+make[4]: Entering directory '/build/work/libmicrohttpd/build/src/tools'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/libmicrohttpd/build/src/tools'
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/src/tools'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/src/tools'
+make[1]: Leaving directory '/build/work/libmicrohttpd/build/src'
+Making install in .
+make[1]: Entering directory '/build/work/libmicrohttpd/build'
+make[2]: Entering directory '/build/work/libmicrohttpd/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libmicrohttpd/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libmicrohttpd.pc '/build/work/libmicrohttpd/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build'
+make[1]: Leaving directory '/build/work/libmicrohttpd/build'
+Making install in doc
+make[1]: Entering directory '/build/work/libmicrohttpd/build/doc'
+Making install in .
+make[2]: Entering directory '/build/work/libmicrohttpd/build/doc'
+make[3]: Entering directory '/build/work/libmicrohttpd/build/doc'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libmicrohttpd/stage/usr/share/info'
+ /usr/bin/mkdir -p '/build/work/libmicrohttpd/stage/usr/share/man/man3'
+ /usr/bin/install -c -m 644 libmicrohttpd_performance_data.png '/build/work/libmicrohttpd/stage/usr/share/info'
+ /usr/bin/install -c -m 644 libmicrohttpd.3 '/build/work/libmicrohttpd/stage/usr/share/man/man3'
+ /usr/bin/mkdir -p '/build/work/libmicrohttpd/stage/usr/share/info'
+ /usr/bin/install -c -m 644 ./libmicrohttpd.info ./libmicrohttpd-tutorial.info '/build/work/libmicrohttpd/stage/usr/share/info'
+ install-info --info-dir='/build/work/libmicrohttpd/stage/usr/share/info' '/build/work/libmicrohttpd/stage/usr/share/info/libmicrohttpd.info'
+ install-info --info-dir='/build/work/libmicrohttpd/stage/usr/share/info' '/build/work/libmicrohttpd/stage/usr/share/info/libmicrohttpd-tutorial.info'
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/doc'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/doc'
+Making install in doxygen
+make[2]: Entering directory '/build/work/libmicrohttpd/build/doc/doxygen'
+make[3]: Entering directory '/build/work/libmicrohttpd/build/doc/doxygen'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/doc/doxygen'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/doc/doxygen'
+Making install in examples
+make[2]: Entering directory '/build/work/libmicrohttpd/build/doc/examples'
+Making install in .
+make[3]: Entering directory '/build/work/libmicrohttpd/build/doc/examples'
+make[4]: Entering directory '/build/work/libmicrohttpd/build/doc/examples'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/libmicrohttpd/build/doc/examples'
+make[3]: Leaving directory '/build/work/libmicrohttpd/build/doc/examples'
+make[2]: Leaving directory '/build/work/libmicrohttpd/build/doc/examples'
+make[1]: Leaving directory '/build/work/libmicrohttpd/build/doc'
+/build/output/libmicrohttpd-1.0.5-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  libmicrohttpd 1.0.5-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing libmicrohttpd 1.0.5-1
+Installed without conflicts.
+missing library: /usr/lib/libmicrohttpd.so.12.62.3
+/usr/lib/libmicrohttpd.so.12.62.3: error while loading shared libraries: libgnutls.so.30: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

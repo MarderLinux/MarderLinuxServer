@@ -1,0 +1,124 @@
+status: failed
+version: 0.21.5-1
+failed at: test in a clean system
+
+    ;; \
+esac
+test ! -f libpsl.po || { \
+  if test -f ./libpsl.pot-header; then \
+    sed -e '1,/^#$/d' < libpsl.po > libpsl.1po && \
+    cat ./libpsl.pot-header libpsl.1po > libpsl.po && \
+    rm -f libpsl.1po \
+    || exit 1; \
+  fi; \
+  if test -f ./libpsl.pot; then \
+    sed -f remove-potcdate.sed < ./libpsl.pot > libpsl.1po && \
+    sed -f remove-potcdate.sed < libpsl.po > libpsl.2po && \
+    if cmp libpsl.1po libpsl.2po >/dev/null 2>&1; then \
+      rm -f libpsl.1po libpsl.2po libpsl.po; \
+    else \
+      rm -f libpsl.1po libpsl.2po ./libpsl.pot && \
+      mv libpsl.po ./libpsl.pot; \
+    fi; \
+  else \
+    mv libpsl.po ./libpsl.pot; \
+  fi; \
+}
+make[2]: Leaving directory '/build/work/libpsl/build/po'
+test ! -f ./libpsl.pot || \
+  test -z "" || make 
+if test "libpsl" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/libpsl/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/libpsl/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/libpsl/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/build/work/libpsl/build/po'
+Making install in include
+make[1]: Entering directory '/build/work/libpsl/build/include'
+make[2]: Entering directory '/build/work/libpsl/build/include'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libpsl/stage/usr/include'
+ /usr/bin/install -c -m 644 libpsl.h '/build/work/libpsl/stage/usr/include'
+make[2]: Leaving directory '/build/work/libpsl/build/include'
+make[1]: Leaving directory '/build/work/libpsl/build/include'
+Making install in src
+make[1]: Entering directory '/build/work/libpsl/build/src'
+make  install-am
+make[2]: Entering directory '/build/work/libpsl/build/src'
+make[3]: Entering directory '/build/work/libpsl/build/src'
+ /usr/bin/mkdir -p '/build/work/libpsl/stage/usr/bin'
+ /usr/bin/install -c psl-make-dafsa '/build/work/libpsl/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/libpsl/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/libpsl/stage/usr/share/man/man1'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libpsl.la '/build/work/libpsl/stage/usr/lib'
+ /usr/bin/install -c -m 644 psl-make-dafsa.1 '/build/work/libpsl/stage/usr/share/man/man1'
+libtool: install: /usr/bin/install -c .libs/libpsl.so.5.3.5 /build/work/libpsl/stage/usr/lib/libpsl.so.5.3.5
+libtool: install: (cd /build/work/libpsl/stage/usr/lib && { ln -s -f libpsl.so.5.3.5 libpsl.so.5 || { rm -f libpsl.so.5 && ln -s libpsl.so.5.3.5 libpsl.so.5; }; })
+libtool: install: (cd /build/work/libpsl/stage/usr/lib && { ln -s -f libpsl.so.5.3.5 libpsl.so || { rm -f libpsl.so && ln -s libpsl.so.5.3.5 libpsl.so; }; })
+libtool: install: /usr/bin/install -c .libs/libpsl.lai /build/work/libpsl/stage/usr/lib/libpsl.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[3]: Leaving directory '/build/work/libpsl/build/src'
+make[2]: Leaving directory '/build/work/libpsl/build/src'
+make[1]: Leaving directory '/build/work/libpsl/build/src'
+Making install in tools
+make[1]: Entering directory '/build/work/libpsl/build/tools'
+make[2]: Entering directory '/build/work/libpsl/build/tools'
+ /usr/bin/mkdir -p '/build/work/libpsl/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/libpsl/stage/usr/share/man/man1'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c psl '/build/work/libpsl/stage/usr/bin'
+ /usr/bin/install -c -m 644 psl.1 '/build/work/libpsl/stage/usr/share/man/man1'
+libtool: warning: '../src/libpsl.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/psl /build/work/libpsl/stage/usr/bin/psl
+make[2]: Leaving directory '/build/work/libpsl/build/tools'
+make[1]: Leaving directory '/build/work/libpsl/build/tools'
+Making install in fuzz
+make[1]: Entering directory '/build/work/libpsl/build/fuzz'
+make[2]: Entering directory '/build/work/libpsl/build/fuzz'
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libpsl/build/fuzz'
+make[1]: Leaving directory '/build/work/libpsl/build/fuzz'
+Making install in tests
+make[1]: Entering directory '/build/work/libpsl/build/tests'
+make  install-am
+make[2]: Entering directory '/build/work/libpsl/build/tests'
+make[3]: Entering directory '/build/work/libpsl/build/tests'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libpsl/build/tests'
+make[2]: Leaving directory '/build/work/libpsl/build/tests'
+make[1]: Leaving directory '/build/work/libpsl/build/tests'
+Making install in msvc
+make[1]: Entering directory '/build/work/libpsl/build/msvc'
+make[2]: Entering directory '/build/work/libpsl/build/msvc'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libpsl/build/msvc'
+make[1]: Leaving directory '/build/work/libpsl/build/msvc'
+make[1]: Entering directory '/build/work/libpsl/build'
+make[2]: Entering directory '/build/work/libpsl/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libpsl/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libpsl.pc '/build/work/libpsl/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/libpsl/build'
+make[1]: Leaving directory '/build/work/libpsl/build'
+/build/output/libpsl-0.21.5-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  libpsl 0.21.5-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing libpsl 0.21.5-1
+Installed without conflicts.
+missing library: /usr/bin/psl
+/usr/bin/psl: error while loading shared libraries: libunistring.so.5: cannot open shared object file: No such file or directory
+missing program: /usr/bin/psl-make-dafsa needs /usr/bin/python
+missing library: /usr/lib/libpsl.so.5.3.5
+/usr/lib/libpsl.so.5.3.5: error while loading shared libraries: libunistring.so.5: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
