@@ -1,43 +1,11 @@
-status: failed
-version: 2.2-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  brotli 1.2.1-1
-  gmp 6.3.0-1
-  libtasn1 4.21.0-1
-  nettle 4.0-1
-  gnutls 3.8.14-1
-5 packages, 2.9 MB to fetch at most
-Fetching brotli 1.2.1-1
-Fetching gmp 6.3.0-1
-Fetching libtasn1 4.21.0-1
-Fetching nettle 4.0-1
-Fetching gnutls 3.8.14-1
-Installing brotli 1.2.1-1
-Installing gmp 6.3.0-1
-Installing libtasn1 4.21.0-1
-Installing nettle 4.0-1
-Installing gnutls 3.8.14-1
-== sources
-== build
-configure.ac:5: warning: 'AM_CONFIG_HEADER': this macro is obsolete.
-configure.ac:5: You should use the 'AC_CONFIG_HEADERS' macro instead.
-aclocal.m4:708: AM_CONFIG_HEADER is expanded from...
-configure.ac:5: the top level
-configure.ac:31: warning: The macro 'AC_HEADER_STDC' is obsolete.
-configure.ac:31: You should run autoupdate.
-./lib/autoconf/headers.m4:664: AC_HEADER_STDC is expanded from...
-configure.ac:31: the top level
-configure.ac:33: warning: The macro 'AC_HEADER_TIME' is obsolete.
-configure.ac:33: You should run autoupdate.
-./lib/autoconf/headers.m4:703: AC_HEADER_TIME is expanded from...
-configure.ac:33: the top level
-configure.ac:9: installing './compile'
-configure.ac:4: installing './install-sh'
-configure.ac:4: installing './missing'
-Makefile.am: error: required file './ChangeLog' not found
-lib/Makefile.am: installing './depcomp'
-autoreconf: error: automake failed with exit status: 1
-emperor-build: nullmailer: build failed
+status: ok
+version: 2.2-2
+package: nullmailer-2.2-2-x86_64.emperor.tar.zst, 97729 bytes, 19 files
+package: nullmailer-queue-2.2-2-x86_64.emperor.tar.zst, 21979 bytes, 2 files
+program: /usr/bin/mailq --version gives 1: Cannot change directory to queue.
+program: /usr/bin/nullmailer-dsn --version gives 1: /usr/bin/nullmailer-dsn: unknown option string: '--version'
+program: /usr/bin/nullmailer-inject --version gives 1: /usr/bin/nullmailer-inject: unknown option string: '--version'
+program: /usr/bin/nullmailer-send --version gives 1: Could not open trigger file: No such file or directory
+program: /usr/bin/nullmailer-smtpd --version gives 0: 220 nullmailer-smtpd ready
+program: /usr/bin/sendmail --version gives 1: /usr/bin/sendmail: unknown option string: '--version'
+program: /usr/bin/nullmailer-queue --version gives 1: nullmailer-queue: Installation error: queue directory is invalid.

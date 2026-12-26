@@ -1,7 +1,124 @@
 status: failed
-version: 1.0.1-1
-failed at: packages for building
+version: 1.0.1-2
+failed at: test in a clean system
 
-== check of the recipe
-== packages for building
-libtraceevent is not installed
+[14/66] Compiling C object librasdaemon.a.p/actions_ras-pcie-edpc.c.o
+[15/66] Compiling C object librasdaemon.a.p/events-arch-arm_non-standard-ampereone.c.o
+[16/66] Compiling C object librasdaemon.a.p/core_queue.c.o
+[17/66] Compiling C object librasdaemon.a.p/core_ras-events.c.o
+[18/66] Compiling C object librasdaemon.a.p/events-arch-arm_ras-arm-handler.c.o
+[19/66] Compiling C object librasdaemon.a.p/events_ras-devlink-handler.c.o
+[20/66] Compiling C object librasdaemon.a.p/events_ras-diskerror-handler.c.o
+[21/66] Compiling C object librasdaemon.a.p/actions_ras-cpu-isolation.c.o
+[22/66] Compiling C object librasdaemon.a.p/events-arch-x86_ras-erst.c.o
+[23/66] Compiling C object librasdaemon.a.p/events_ras-extlog-handler.c.o
+[24/66] Compiling C object librasdaemon.a.p/events-arch-arm_non-standard-hisilicon.c.o
+[25/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-amd.c.o
+[26/66] Compiling C object librasdaemon.a.p/events-arch-arm_non-standard-hisi_hip08.c.o
+[27/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-amd-smca.c.o
+[28/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-amd-k8.c.o
+[29/66] Compiling C object librasdaemon.a.p/events_ras-cxl-handler.c.o
+[30/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-broadwell-de.c.o
+[31/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-broadwell-epex.c.o
+[32/66] Compiling C object librasdaemon.a.p/events-arch-arm_non-standard-jaguarmicro.c.o
+[33/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-dunnington.c.o
+[34/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-haswell.c.o
+[35/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-diamond.c.o
+[36/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-granite.c.o
+[37/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel.c.o
+[38/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-ivb.c.o
+[39/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-i10nm.c.o
+[40/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-nehalem.c.o
+[41/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-p4-p6.c.o
+[42/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-sb.c.o
+[43/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-knl.c.o
+[44/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-tulsa.c.o
+[45/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-intel-skylake-xeon.c.o
+[46/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-zhaoxin.c.o
+[47/66] Compiling C object librasdaemon.a.p/events-arch-x86_mce-zhaoxin-kh50000.c.o
+[48/66] Compiling C object librasdaemon.a.p/events_ras-memory-failure-handler.c.o
+[49/66] Compiling C object librasdaemon.a.p/events_ras-signal-handler.c.o
+[50/66] Compiling C object librasdaemon.a.p/events-arch-arm_non-standard-nvidia.c.o
+[51/66] Compiling C object librasdaemon.a.p/events-arch-arm_non-standard-yitian.c.o
+[52/66] Compiling C object librasdaemon.a.p/events-arch-arm_ras-arm-vendor-data.c.o
+[53/66] Compiling C object librasdaemon.a.p/events-arch-x86_ras-mce-handler.c.o
+[54/66] Compiling C object librasdaemon.a.p/events-arch-riscv_ras-reri-handler.c.o
+[55/66] Compiling C object librasdaemon.a.p/events-arch-arm_ras-non-standard-handler.c.o
+[56/66] Compiling C object librasdaemon.a.p/core_rbtree.c.o
+[57/66] Compiling C object librasdaemon.a.p/actions_ras-poison-page-stat.c.o
+[58/66] Compiling C object librasdaemon.a.p/actions_ipmi-bmc.c.o
+[59/66] Compiling C object librasdaemon.a.p/actions_db-store.c.o
+[60/66] Compiling C object librasdaemon.a.p/db_db-core.c.o
+[61/66] Compiling C object rasdaemon.p/core_rasdaemon.c.o
+[62/66] Compiling C object librasdaemon.a.p/db_ras-db.c.o
+[63/66] Compiling C object librasdaemon.a.p/actions_ras-page-isolation.c.o
+[64/66] Linking static target librasdaemon.a
+[65/66] Linking target rasdaemon
+[66/66] Generating util/ras-mc-ctl-man with a custom command
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/rasdaemon/build/build -j 4
+Installing rasdaemon to /build/work/rasdaemon/stage/usr/bin
+Installing util/ras-mc-ctl.8 to /build/work/rasdaemon/stage/usr/share/man/man8
+Installing /build/work/rasdaemon/build/build/man/rasdaemon.8 to /build/work/rasdaemon/stage/usr/share/man/man8
+Installing /build/work/rasdaemon/build/util/__init__.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/util/display_table.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/util/mem_layout.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/util/ras_db.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/util/ras_db_decode.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/util/ras_filter.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/util/ras_dimm.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/util/ras_env.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/build/util/ras-mc-ctl to /build/work/rasdaemon/stage/usr/bin
+Installing /build/work/rasdaemon/build/misc/rasdaemon.env to /build/work/rasdaemon/stage/etc/sysconfig
+Installing /build/work/rasdaemon/build/build/misc/rasdaemon.service to /build/work/rasdaemon/stage/usr/lib/systemd/system
+Installing /build/work/rasdaemon/build/build/misc/ras-mc-ctl.service to /build/work/rasdaemon/stage/usr/lib/systemd/system
+Installing /build/work/rasdaemon/build/build/misc/rasdaemon.syslog-ng to /build/work/rasdaemon/stage/etc/syslog-ng/conf.d
+Installing /build/work/rasdaemon/build/build/misc/rasdaemon.rsyslog to /build/work/rasdaemon/stage/etc/rsyslog.d
+Installing /build/work/rasdaemon/build/build/misc/rasdaemon.logrotate to /build/work/rasdaemon/stage/etc/logrotate.d
+Installing /build/work/rasdaemon/build/labels/gigabyte to /build/work/rasdaemon/stage/etc/ras/dimm_labels.d
+Installing /build/work/rasdaemon/build/labels/supermicro to /build/work/rasdaemon/stage/etc/ras/dimm_labels.d
+Installing /build/work/rasdaemon/build/labels/asrock to /build/work/rasdaemon/stage/etc/ras/dimm_labels.d
+Installing /build/work/rasdaemon/build/labels/dell to /build/work/rasdaemon/stage/etc/ras/dimm_labels.d
+Installing /build/work/rasdaemon/build/labels/intel to /build/work/rasdaemon/stage/etc/ras/dimm_labels.d
+Installing /build/work/rasdaemon/build/labels/asus to /build/work/rasdaemon/stage/etc/ras/dimm_labels.d
+Installing /build/work/rasdaemon/build/labels/apple to /build/work/rasdaemon/stage/etc/ras/dimm_labels.d
+Installing /build/work/rasdaemon/build/labels/lenovo to /build/work/rasdaemon/stage/etc/ras/dimm_labels.d
+Installing /build/work/rasdaemon/build/contrib/mc_event_trigger to /build/work/rasdaemon/stage/etc/ras/triggers
+Installing /build/work/rasdaemon/build/contrib/mem_fail_trigger to /build/work/rasdaemon/stage/etc/ras/triggers
+Installing /build/work/rasdaemon/build/build/ras_config.py to /build/work/rasdaemon/stage/usr/share/rasdaemon
+Installing /build/work/rasdaemon/build/completions/ras-mc-ctl.bash to /build/work/rasdaemon/stage/usr/share/bash-completion/completions
+Installing /build/work/rasdaemon/build/completions/ras-mc-ctl.zsh to /build/work/rasdaemon/stage/usr/share/zsh/site-functions
+/build/output/rasdaemon-1.0.1-2-x86_64.emperor.tar.zst
+== test in a clean system
+  libtraceevent 1.9.1-2
+  ncurses 6.6-1
+  readline 8.3-2
+  zlib 1.4-1
+  sqlite 3.55.0-1
+  hwdata 0.414-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  openssl 3.5.10-1
+  kmod 34.4-1
+  pciutils 3.15.0-1
+  systemd-libs 263-6
+  rasdaemon 1.0.1-2
+13 packages, 10.4 MB to fetch at most
+Installing libtraceevent 1.9.1-2
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing zlib 1.4-1
+Installing sqlite 3.55.0-1
+Installing hwdata 0.414-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing openssl 3.5.10-1
+Installing kmod 34.4-1
+Installing pciutils 3.15.0-1
+Installing systemd-libs 263-6
+Installing rasdaemon 1.0.1-2
+Installed without conflicts.
+missing program: /etc/ras/triggers/mc_event_trigger needs /bin/sh
+missing program: /etc/ras/triggers/mem_fail_trigger needs /bin/sh
+missing program: /usr/bin/ras-mc-ctl needs /usr/bin/python3
+Add the packages with these files to depends.
