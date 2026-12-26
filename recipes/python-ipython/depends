@@ -1,0 +1,10 @@
+python
+python-prompt-toolkit
+python-ipython-pygments-lexers
+python-jedi
+python-matplotlib-inline
+python-pexpect
+python-psutil
+python-pygments
+python-stack-data
+python-traitlets
