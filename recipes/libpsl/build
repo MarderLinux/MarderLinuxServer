@@ -1,0 +1,3 @@
+./configure $options --disable-gtk-doc
+make
+make DESTDIR="$1" install
