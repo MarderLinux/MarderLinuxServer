@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --with-alsa --enable-cxx
+make -j1
+make -j1 DESTDIR="$1" install
