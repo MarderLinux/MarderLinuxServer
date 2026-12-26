@@ -1,3 +1,7 @@
 ./configure $options --disable-nls --disable-werror --without-python --without-guile --without-debuginfod --without-babeltrace --without-intel-pt --with-system-readline --with-system-zlib --with-lzma
 make
 make DESTDIR="$1" install
+for f in ansidecl.h bfd.h bfdlink.h ctf-api.h ctf.h diagnostics.h dis-asm.h plugin-api.h sframe-api.h sframe.h symcat.h; do
+    rm -f "$1/usr/include/$f"
+done
+rm -f "$1"/usr/share/info/bfd.info* "$1"/usr/share/info/ctf-spec.info* "$1"/usr/share/info/sframe-spec.info*
