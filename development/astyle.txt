@@ -1,0 +1,4 @@
+status: ok
+version: 3.6.30-1
+package: astyle-3.6.30-1-x86_64.emperor.tar.zst, 253616 bytes, 1 files
+program: /usr/bin/astyle --version gives 0: Artistic Style Version 3.6.30

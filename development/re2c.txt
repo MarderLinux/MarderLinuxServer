@@ -1,0 +1,14 @@
+status: ok
+version: 4.6-1
+package: re2c-4.6-1-x86_64.emperor.tar.zst, 583585 bytes, 38 files
+program: /usr/bin/re2c --version gives 0: re2c 4.6
+program: /usr/bin/re2d --version gives 0: re2c 4.6
+program: /usr/bin/re2go --version gives 0: re2c 4.6
+program: /usr/bin/re2hs --version gives 0: re2c 4.6
+program: /usr/bin/re2js --version gives 0: re2c 4.6
+program: /usr/bin/re2ocaml --version gives 0: re2c 4.6
+program: /usr/bin/re2py --version gives 0: re2c 4.6
+program: /usr/bin/re2rust --version gives 0: re2c 4.6
+program: /usr/bin/re2swift --version gives 0: re2c 4.6
+program: /usr/bin/re2v --version gives 0: re2c 4.6
+program: /usr/bin/re2zig --version gives 0: re2c 4.6

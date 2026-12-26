@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.13-1
+package: indent-2.2.13-1-x86_64.emperor.tar.zst, 139845 bytes, 39 files
+program: /usr/bin/indent --version gives 64: GNU indent 2.2.13

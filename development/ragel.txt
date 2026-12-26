@@ -1,0 +1,4 @@
+status: ok
+version: 6.10-1
+package: ragel-6.10-1-x86_64.emperor.tar.zst, 678749 bytes, 5 files
+program: /usr/bin/ragel --version gives 0: Ragel State Machine Compiler version 6.10 March 2017
