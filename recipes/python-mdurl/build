@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/mdurl" ]; then
+    cp -R "src/mdurl" "$1$site/"
+else
+    cp -R "mdurl" "$1$site/"
+fi
+mkdir -p "$1$site/mdurl-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: mdurl\nVersion: %s\n' "$version" > "$1$site/mdurl-$version.dist-info/METADATA"
+

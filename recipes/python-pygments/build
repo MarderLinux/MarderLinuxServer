@@ -1,0 +1,17 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/pygments" ]; then
+    cp -R "src/pygments" "$1$site/"
+else
+    cp -R "pygments" "$1$site/"
+fi
+mkdir -p "$1$site/pygments-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: pygments\nVersion: %s\n' "$version" > "$1$site/pygments-$version.dist-info/METADATA"
+cat > "$1/usr/bin/pygmentize" <<'EOF'
+#!/usr/bin/python3
+from pygments.cmdline import main
+import sys
+sys.exit(main(sys.argv))
+EOF
+chmod 755 "$1/usr/bin/pygmentize"
+
