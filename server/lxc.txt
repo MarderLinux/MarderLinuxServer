@@ -1,0 +1,124 @@
+status: failed
+version: 7.0.0-1
+failed at: test in a clean system
+
+Installing /build/work/lxc/build/build/doc/examples/lxc-empty-netns.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/examples/lxc-macvlan.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/examples/lxc-no-netns.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/examples/lxc-phys.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/examples/lxc-veth.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/examples/lxc-vlan.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/examples/seccomp-v1.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/examples/seccomp-v2.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/examples/seccomp-v2-denylist.conf to /build/work/lxc/stage/usr/share/doc/lxc/examples
+Installing /build/work/lxc/build/build/doc/rootfs/README to /build/work/lxc/stage/usr/lib/lxc/rootfs
+Installing /build/work/lxc/build/build/hooks/clonehostname to /build/work/lxc/stage/usr/share/lxc/hooks
+Installing /build/work/lxc/build/build/hooks/dhclient-script to /build/work/lxc/stage/usr/share/lxc/hooks
+Installing /build/work/lxc/build/build/hooks/dhclient to /build/work/lxc/stage/usr/share/lxc/hooks
+Installing /build/work/lxc/build/build/hooks/mountecryptfsroot to /build/work/lxc/stage/usr/share/lxc/hooks
+Installing /build/work/lxc/build/build/hooks/nvidia to /build/work/lxc/stage/usr/share/lxc/hooks
+Installing /build/work/lxc/build/build/hooks/squid-deb-proxy-client to /build/work/lxc/stage/usr/share/lxc/hooks
+Installing /build/work/lxc/build/build/hooks/ubuntu-cloud-prep to /build/work/lxc/stage/usr/share/lxc/hooks
+Installing /build/work/lxc/build/build/src/lxc/cmd/lxc-checkconfig to /build/work/lxc/stage/usr/bin
+Installing /build/work/lxc/build/build/src/lxc/cmd/lxc-update-config to /build/work/lxc/stage/usr/bin
+Installing /build/work/lxc/build/build/templates/lxc-busybox to /build/work/lxc/stage/usr/share/lxc/templates
+Installing /build/work/lxc/build/build/templates/lxc-download to /build/work/lxc/stage/usr/share/lxc/templates
+Installing /build/work/lxc/build/build/templates/lxc-local to /build/work/lxc/stage/usr/share/lxc/templates
+Installing /build/work/lxc/build/build/templates/lxc-oci to /build/work/lxc/stage/usr/share/lxc/templates
+Installing /build/work/lxc/build/build/meson-private/lxc.pc to /build/work/lxc/stage/usr/lib/pkgconfig
+Installing symlink pointing to liblxc.so.1.9.0 to /build/work/lxc/stage/usr/lib/liblxc.so.1
+Installing symlink pointing to liblxc.so.1 to /build/work/lxc/stage/usr/lib/liblxc.so
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-attach
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-autostart
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-cgroup
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-checkpoint
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-config
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-console
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-copy
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-create
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-destroy
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-device
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-execute
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-freeze
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-info
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-ls
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-monitor
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-snapshot
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-start
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-stop
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-top
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-unfreeze
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-unshare
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-usernsexec
+Installing symlink pointing to _lxc to /build/work/lxc/stage/usr/share/bash-completion/completions/lxc-wait
+/build/output/lxc-7.0.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libcap 2.78-1
+  libseccomp 2.6.2-1
+  openssl 3.5.10-1
+  ncurses 6.6-1
+  bash 5.3-3
+  lxc 7.0.0-1
+6 packages, 6.8 MB to fetch at most
+Installing libcap 2.78-1
+Installing libseccomp 2.6.2-1
+Installing openssl 3.5.10-1
+Installing ncurses 6.6-1
+Installing bash 5.3-3
+Installing lxc 7.0.0-1
+Installed without conflicts.
+missing library: /usr/bin/init.lxc
+/usr/bin/init.lxc: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-attach
+/usr/bin/lxc-attach: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-autostart
+/usr/bin/lxc-autostart: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-cgroup
+/usr/bin/lxc-cgroup: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-checkpoint
+/usr/bin/lxc-checkpoint: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-config
+/usr/bin/lxc-config: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-console
+/usr/bin/lxc-console: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-copy
+/usr/bin/lxc-copy: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-create
+/usr/bin/lxc-create: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-destroy
+/usr/bin/lxc-destroy: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-device
+/usr/bin/lxc-device: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-execute
+/usr/bin/lxc-execute: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-freeze
+/usr/bin/lxc-freeze: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-info
+/usr/bin/lxc-info: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-ls
+/usr/bin/lxc-ls: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-monitor
+/usr/bin/lxc-monitor: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-snapshot
+/usr/bin/lxc-snapshot: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-start
+/usr/bin/lxc-start: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-stop
+/usr/bin/lxc-stop: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-top
+/usr/bin/lxc-top: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-unfreeze
+/usr/bin/lxc-unfreeze: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-unshare
+/usr/bin/lxc-unshare: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-usernsexec
+/usr/bin/lxc-usernsexec: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lxc-wait
+/usr/bin/lxc-wait: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/lib/liblxc.so.1.9.0
+/usr/lib/liblxc.so.1.9.0: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/libexec/lxc/lxc-monitord
+/usr/libexec/lxc/lxc-monitord: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/libexec/lxc/lxc-user-nic
+/usr/libexec/lxc/lxc-user-nic: error while loading shared libraries: libgcc_s.so.1: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

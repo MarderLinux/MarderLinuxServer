@@ -1,8 +1,13 @@
-commit 18a4360c1146fafc8ed9c6d8fd5850dda54399c0
-ok 5, failed 0
+commit 75e7845e2ab9f0c036e4eabe3c579a72f6d08d2c
+ok 9, failed 1
 
+failed lxc 7.0.0-1 failed at: test in a clean system
 ok audit 4.2.1-2 
+ok buildah 1.46.1-1 
 ok chrony 4.9-1 
+ok containerd 2.4.4-1 
 ok cronie 1.8.0-1 
 ok iptables 1.8.13-2 
+ok runc 1.6.1-1 
+ok skopeo 1.25.2-1 
 ok tor 0.4.9.18-2 

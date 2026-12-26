@@ -1,0 +1,4 @@
+status: ok
+version: 1.6.1-1
+package: runc-1.6.1-1-x86_64.emperor.tar.zst, 2964104 bytes, 3 files
+program: /usr/bin/runc --version gives 0: runc version 1.6.1

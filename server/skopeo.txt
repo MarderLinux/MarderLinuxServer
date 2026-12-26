@@ -1,0 +1,4 @@
+status: ok
+version: 1.25.2-1
+package: skopeo-1.25.2-1-x86_64.emperor.tar.zst, 9312704 bytes, 2 files
+program: /usr/bin/skopeo --version gives 0: skopeo version 1.25.2

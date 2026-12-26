@@ -1,0 +1,6 @@
+status: ok
+version: 2.4.4-1
+package: containerd-2.4.4-1-x86_64.emperor.tar.zst, 26051225 bytes, 7 files
+program: /usr/bin/containerd --version gives 0: containerd github.com/containerd/containerd/v2 2.4.4+unknown 
+program: /usr/bin/containerd-shim-runc-v2 --version gives 0: containerd-shim-runc-v2:
+program: /usr/bin/ctr --version gives 0: ctr github.com/containerd/containerd/v2 2.4.4+unknown
