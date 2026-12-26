@@ -12,3 +12,4 @@ sdl2-compat
 spdlog
 vulkan-loader
 wayland
+python
