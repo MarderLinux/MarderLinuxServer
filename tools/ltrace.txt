@@ -1,0 +1,4 @@
+status: ok
+version: 0.7.3-1
+package: ltrace-0.7.3-1-x86_64.emperor.tar.zst, 145070 bytes, 10 files
+program: /usr/bin/ltrace --version gives 0: ltrace version 0.7.3.

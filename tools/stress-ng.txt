@@ -1,0 +1,4 @@
+status: ok
+version: 0.22.03-4
+package: stress-ng-0.22.03-4-x86_64.emperor.tar.zst, 4038015 bytes, 19 files
+program: /usr/bin/stress-ng --version gives 0: stress-ng, version 0.22.03 (gcc 16.2.0, x86_64 Linux 7.0.0-1024-azure)

@@ -1,0 +1,4 @@
+status: ok
+version: 4.4.5-1
+package: yq-4.4.5-1-any.emperor.tar.zst, 22533 bytes, 15 files
+program: /usr/bin/yq --version gives 0: yq 4.4.5

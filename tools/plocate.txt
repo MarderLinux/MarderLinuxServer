@@ -1,0 +1,6 @@
+status: ok
+version: 1.1.25-4
+package: plocate-1.1.25-4-x86_64.emperor.tar.zst, 167757 bytes, 11 files
+program: /usr/bin/plocate --version gives 0: plocate 1.1.25
+program: /usr/bin/plocate-build --version gives 0: plocate-build 1.1.25
+program: /usr/bin/updatedb.plocate --version gives 0: updatedb (plocate) 1.1.25

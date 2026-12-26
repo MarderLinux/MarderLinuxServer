@@ -1,0 +1,58 @@
+status: failed
+version: 2.02-1
+failed at: installation for the next recipes
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Checking if your kit is complete...
+Looks good
+Generating a Unix-style Makefile
+Writing Makefile for File::Rename
+Writing MYMETA.yml and MYMETA.json
+"/usr/bin/perl" rename.PL File/Rename.pm  lib/File/Rename.pm
+"/usr/bin/perl" rename.PL File/Rename/Options.pm  lib/File/Rename/Options.pm
+"/usr/bin/perl" rename.PL File/Rename/Unicode.pm  lib/File/Rename/Unicode.pm
+mkdir File
+mkdir File/Rename
+mkdir File/Rename
+cp File/Rename.pm blib/lib/File/Rename.pm
+cp File/Rename/Options.pm blib/lib/File/Rename/Options.pm
+cp File/Rename/Unicode.pm blib/lib/File/Rename/Unicode.pm
+"/usr/bin/perl" "-Iblib/arch" "-Iblib/lib" rename.PL script/rename  source/rename
+mkdir script
+"/usr/bin/perl" "-Iblib/arch" "-Iblib/lib" unsafe.PL script/unsafe-rename  script/rename
+cp script/rename blib/script/rename
+cp script/unsafe-rename blib/script/unsafe-rename
+"/usr/bin/perl" -MExtUtils::MY -e 'MY->fixin(shift)' -- blib/script/rename
+"/usr/bin/perl" -MExtUtils::MY -e 'MY->fixin(shift)' -- blib/script/unsafe-rename
+Manifying 2 pod documents
+Manifying 3 pod documents
+Manifying 2 pod documents
+Manifying 3 pod documents
+Appending installation info to /build/work/rename/stage/usr/lib/perl5/core_perl/perllocal.pod
+Installing /build/work/rename/stage/usr/lib/perl5/vendor_perl/File/Rename.pm
+Installing /build/work/rename/stage/usr/lib/perl5/vendor_perl/File/Rename/Unicode.pm
+Installing /build/work/rename/stage/usr/lib/perl5/vendor_perl/File/Rename/Options.pm
+Installing /build/work/rename/stage/usr/share/man/man1/unsafe-rename.1
+Installing /build/work/rename/stage/usr/share/man/man1/rename.1
+Installing /build/work/rename/stage/usr/share/man/man3/File::File::Rename::Options.3
+Installing /build/work/rename/stage/usr/share/man/man3/File::File::Rename::Unicode.3
+Installing /build/work/rename/stage/usr/share/man/man3/File::File::Rename.3
+Installing /build/work/rename/stage/usr/bin/rename
+Installing /build/work/rename/stage/usr/bin/unsafe-rename
+/build/output/rename-2.02-1-any.emperor.tar.zst
+== test in a clean system
+  perl 5.44.0-1
+  rename 2.02-1
+2 packages, 16.0 MB to fetch at most
+Installing perl 5.44.0-1
+Installing rename 2.02-1
+Installed without conflicts.
+== installation for the next recipes
+  rename 2.02-1
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/share/man/man1/rename.1 belongs to util-linux and rename
+emperor: nothing was changed
