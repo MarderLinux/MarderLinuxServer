@@ -1,0 +1,3 @@
+./configure $options --disable-gifview
+make -j "$JOBS"
+make DESTDIR="$1" install

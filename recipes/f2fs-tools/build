@@ -1,0 +1,4 @@
+./autogen.sh
+./configure $options --without-selinux --without-lzo2 --without-lz4
+make -j "$JOBS"
+make DESTDIR="$1" install

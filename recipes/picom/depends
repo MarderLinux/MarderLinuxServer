@@ -1,0 +1,13 @@
+dbus
+glibc
+libconfig
+libepoxy
+libev
+libglvnd
+libx11
+libxcb
+pcre2
+pixman
+xcb-util
+xcb-util-image
+xcb-util-renderutil

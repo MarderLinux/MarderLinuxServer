@@ -1,0 +1,5 @@
+glibc
+libdrm
+libx11
+libxcb
+libxxf86vm

@@ -1,0 +1,3 @@
+./configure $options --with-runtime-dir=/run/ppp --with-logfile-dir=/var/log/ppp --enable-cbcp --enable-multilink
+make -j "$JOBS"
+make DESTDIR="$1" install

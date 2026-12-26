@@ -1,0 +1,3 @@
+./configure $options --enable-drm --enable-randr --enable-vidmode --disable-geoclue2 --disable-gui --with-systemduserunitdir=/usr/lib/systemd/user
+make -j "$JOBS"
+make DESTDIR="$1" install

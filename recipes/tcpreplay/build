@@ -1,0 +1,3 @@
+./configure $options --enable-dynamic-link --enable-local-libopts --disable-libopts-install
+make -j "$JOBS"
+make DESTDIR="$1" install

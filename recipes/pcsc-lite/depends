@@ -1,0 +1,4 @@
+glib
+glibc
+polkit
+systemd-libs

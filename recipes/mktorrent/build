@@ -1,0 +1,4 @@
+set -- "$1" PREFIX=/usr USE_PTHREADS=1 USE_OPENSSL=1 USE_LONG_OPTIONS=1 USE_LARGE_FILES=1
+stage=$1; shift
+make -j "$JOBS" "$@"
+make "$@" DESTDIR="$stage" install

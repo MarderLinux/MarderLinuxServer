@@ -1,0 +1,2 @@
+make -j1 PREFIX=/usr WITHOUT_RPATH_FIX=1
+make PREFIX=/usr INSTALLMAN=/usr/share/man WITHOUT_RPATH_FIX=1 DESTDIR="$1" install

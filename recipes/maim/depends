@@ -1,0 +1,12 @@
+gcc-libs
+glibc
+libjpeg-turbo
+libpng
+libwebp
+libx11
+libxcomposite
+libxext
+libxfixes
+libxrandr
+libxrender
+slop

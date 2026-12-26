@@ -1,0 +1,4 @@
+pkgconf
+gettext
+intltool
+perl-xml-parser

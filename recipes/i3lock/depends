@@ -1,0 +1,9 @@
+cairo
+glibc
+libev
+libxcb
+libxkbcommon
+pam
+xcb-util
+xcb-util-image
+xcb-util-xrm

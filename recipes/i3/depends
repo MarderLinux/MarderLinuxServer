@@ -1,0 +1,16 @@
+cairo
+glib
+glibc
+libev
+libxcb
+libxkbcommon
+pango
+pcre2
+perl
+startup-notification
+xcb-util
+xcb-util-cursor
+xcb-util-keysyms
+xcb-util-wm
+xcb-util-xrm
+yajl

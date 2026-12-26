@@ -1,0 +1,2 @@
+mkdir -p "$1/usr/include"
+install -m 644 src/*.h "$1/usr/include/"
