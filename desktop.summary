@@ -1,12 +1,12 @@
-commit b647bf76a2fcf9254f61afb832547837942760dc
+commit 34627efc1fc9ebea102a09d6efd3a5e454c56a3f
 ok 29, failed 6
 
-failed hunspell-de 2017.01.12-2 failed at: check of the recipe
-failed hunspell-de-at 2017.01.12-2 failed at: check of the recipe
-failed hunspell-de-ch 2017.01.12-2 failed at: check of the recipe
-failed hunspell-en 20260901-2 failed at: check of the recipe
-failed hunspell-es 2.9-2 failed at: check of the recipe
-failed hunspell-it 20221123-2 failed at: check of the recipe
+failed hunspell-de 2017.01.12-3 failed at: build
+failed hunspell-de-at 2017.01.12-3 failed at: build
+failed hunspell-de-ch 2017.01.12-3 failed at: build
+failed hunspell-en 20260901-3 failed at: build
+failed hunspell-es 2.9-3 failed at: build
+failed hunspell-it 20221123-3 failed at: build
 ok cairomm 1.18.1-1 
 ok espeak-ng 1.52.0-3 
 ok fira-code 6.2-1 

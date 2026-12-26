@@ -1,6 +1,13 @@
 status: failed
-version: 20260901-2
-failed at: check of the recipe
+version: 20260901-3
+failed at: build
 
 == check of the recipe
-hunspell-en: there is no recipe unzip in builddepends
+== packages for building
+  hunspell 1.7.6-1
+1 packages, 0.5 MB to fetch at most
+Fetching hunspell 1.7.6-1
+Installing hunspell 1.7.6-1
+== sources
+== build
+install: cannot stat '/build/work/hunspell-en/build/dictionaries/en/README_en_US.txt': No such file or directory
