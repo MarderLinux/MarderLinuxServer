@@ -1,0 +1,16 @@
+status: failed
+version: 1.0.22-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  less 710-1
+1 packages, 0.2 MB to fetch at most
+Fetching less 710-1
+Installing less 710-1
+== sources
+== build
+xmlto -vv man colordiff.xml
+make: xmlto: No such file or directory
+make: *** [Makefile:14: doc] Error 127
+emperor-build: colordiff: build failed

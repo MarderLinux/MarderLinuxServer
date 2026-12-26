@@ -1,0 +1,4 @@
+status: ok
+version: 5.2-1
+package: nnn-5.2-1-x86_64.emperor.tar.zst, 86831 bytes, 3 files
+program: /usr/bin/nnn --version gives 1: /usr/bin/nnn: invalid option -- '-'

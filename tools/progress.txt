@@ -1,0 +1,4 @@
+status: ok
+version: 0.17-1
+package: progress-0.17-1-x86_64.emperor.tar.zst, 26684 bytes, 4 files
+program: /usr/bin/progress --version gives 0: progress version 0.17

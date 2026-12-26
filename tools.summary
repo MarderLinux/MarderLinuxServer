@@ -1,14 +1,19 @@
-commit 36900259edb45c9c427e27ab8777614fafe3cc42
-ok 11, failed 1
+commit 6a0f6212124edc92142cd54c84f512df21602a53
+ok 15, failed 2
 
+failed colordiff 1.0.22-1 failed at: build
 failed pv 1.12.7-1 failed at: test in a clean system
 ok bmon 5.0-1 
 ok confuse 3.4-1 
+ok cowsay 3.04-1 
 ok dos2unix 7.5.8-1 
 ok entr 5.9-1 
+ok ioping 1.3-1 
 ok lzip 1.26-1 
 ok ncdu 1.22-1 
+ok nnn 5.2-1 
 ok pigz 2.8-1 
+ok progress 0.17-1 
 ok pwgen 2.08-1 
 ok sl 5.02-1 
 ok stow 2.4.1-1 

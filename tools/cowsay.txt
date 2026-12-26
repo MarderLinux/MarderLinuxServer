@@ -1,0 +1,4 @@
+status: ok
+version: 3.04-1
+package: cowsay-3.04-1-x86_64.emperor.tar.zst, 29603 bytes, 58 files
+program: /usr/bin/cowsay --version gives 2: /usr/bin/cowsay version [unknown] calling Getopt::Std::getopts (version 1.15 [paranoid]),
