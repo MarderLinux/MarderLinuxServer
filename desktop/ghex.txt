@@ -1,0 +1,80 @@
+status: failed
+version: 50.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/ghex/build
+Build dir: /build/work/ghex/build/build
+Build type: native build
+Project name: ghex
+Project version: 50.4
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Program vapigen found: YES (/usr/bin/vapigen)
+Compiler for C supports arguments -Wno-unused-variable: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Werror=implicit: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Message: Checking dependencies for `mmap` buffer backend...
+Has header "unistd.h" : YES 
+Has header "fcntl.h" : YES 
+Has header "sys/stat.h" : YES 
+Has header "sys/mman.h" : YES 
+Checking for function "mmap" : YES 
+Checking for function "mremap" : YES 
+Message: ...DONE
+Message: Checking dependencies for `direct` buffer backend...
+Has header "unistd.h" : YES (cached)
+Has header "fcntl.h" : YES (cached)
+Has header "sys/ioctl.h" : YES 
+Has header "linux/fs.h" : YES 
+Message: ...DONE
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gmodule-2.0 found: YES 2.90.3
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency gtk4 found: YES 4.24.2
+Run-time dependency libadwaita-1 found: YES 1.10.0
+Configuring config.h using configuration
+Compiler for C supports link arguments -Wl,--no-undefined: YES 
+Configuring ghex-application-window.ui using configuration
+Configuring libgtkhex.gresource.xml using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Configuring ghex.gresource.xml using configuration
+Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Configuring org.gnome.GHex.desktop.in using configuration
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program desktop-file-validate found: NO
+Configuring gtkhex-4.pc using configuration
+Configuring org.gnome.GHex.gschema.xml using configuration
+Configuring org.gnome.GHex.metainfo.xml.in using configuration
+Program appstreamcli found: NO
+Configuring org.gnome.GHex.service using configuration
+Program gi-docgen found: NO
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Program itstool found: NO
+
+help/meson.build:19:6: ERROR: Program 'itstool' not found or not executable
+
+A full log can be found at /build/work/ghex/build/build/meson-logs/meson-log.txt
+emperor-build: ghex: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 0.164.3108-1
+package: x264-0.164.3108-1-x86_64.emperor.tar.zst, 779046 bytes, 6 files
+program: /usr/bin/x264 --version gives 0: x264 0.164.x

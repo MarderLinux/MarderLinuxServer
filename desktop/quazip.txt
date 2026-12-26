@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 1.7.2-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-qt6-core5compat is not installed
+package: quazip-1.7.2-2-x86_64.emperor.tar.zst, 173291 bytes, 28 files

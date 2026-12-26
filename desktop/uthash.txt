@@ -1,0 +1,3 @@
+status: ok
+version: 2.3.0-1
+package: uthash-2.3.0-1-any.emperor.tar.zst, 21445 bytes, 7 files
