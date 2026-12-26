@@ -10,3 +10,4 @@ zlib
 pcre2
 bash
 coreutils
+curl
