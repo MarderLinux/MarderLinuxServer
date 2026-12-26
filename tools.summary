@@ -1,4 +1,4 @@
-commit 92fc35ef4a8c92776abb7598f2efc62309e05b74
+commit f9cc89fd35f7eed361d7c236c3824a53354638d3
 ok 74, failed 0
 
 ok abduco 0.6-1 
@@ -49,7 +49,7 @@ ok nnn 5.2-1
 ok parallel 20261022-4 
 ok pass 1.7.4-2 
 ok pigz 2.8-2 
-ok plocate 1.1.25-4 
+ok plocate 1.1.25-5 
 ok powertop 2.15-2 
 ok progress 0.17-1 
 ok proxychains-ng 4.18-1 
