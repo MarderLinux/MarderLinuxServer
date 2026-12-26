@@ -1,0 +1,3 @@
+status: ok
+version: 3.12.1-1
+package: python-asgiref-3.12.1-1-any.emperor.tar.zst, 18324 bytes, 13 files

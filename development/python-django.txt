@@ -1,0 +1,4 @@
+status: ok
+version: 5.2.20-1
+package: python-django-5.2.20-1-any.emperor.tar.zst, 3648494 bytes, 3666 files
+program: /usr/bin/django-admin --version gives 0: 5.2.20

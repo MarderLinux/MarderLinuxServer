@@ -1,0 +1,3 @@
+status: ok
+version: 1.14.0-1
+package: python-sympy-1.14.0-1-any.emperor.tar.zst, 4866209 bytes, 1563 files

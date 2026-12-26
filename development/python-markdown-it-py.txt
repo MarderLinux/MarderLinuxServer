@@ -1,0 +1,3 @@
+status: ok
+version: 3.0.0-1
+package: python-markdown-it-py-3.0.0-1-any.emperor.tar.zst, 54656 bytes, 71 files

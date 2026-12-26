@@ -1,0 +1,3 @@
+status: ok
+version: 3.5-1
+package: python-pyserial-3.5-1-any.emperor.tar.zst, 64294 bytes, 30 files

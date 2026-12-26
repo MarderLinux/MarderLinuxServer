@@ -1,0 +1,3 @@
+status: ok
+version: 1.4.1-1
+package: python-mpmath-1.4.1-1-any.emperor.tar.zst, 481781 bytes, 96 files

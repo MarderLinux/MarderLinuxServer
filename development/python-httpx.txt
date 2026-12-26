@@ -1,0 +1,3 @@
+status: ok
+version: 0.29.0-1
+package: python-httpx-0.29.0-1-any.emperor.tar.zst, 56367 bytes, 26 files

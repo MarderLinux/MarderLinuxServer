@@ -1,0 +1,3 @@
+status: ok
+version: 1.0.9-1
+package: python-httpcore-1.0.9-1-any.emperor.tar.zst, 32552 bytes, 34 files
