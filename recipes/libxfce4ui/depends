@@ -6,3 +6,4 @@ xfconf
 libx11
 libice
 libsm
+libgtop
