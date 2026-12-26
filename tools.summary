@@ -1,7 +1,6 @@
-commit 4dc317111c9fbf8474bc2416031963ea3db36c09
-ok 192, failed 1
+commit 04415ebfd892d861cdf7c5c62539a8a7bfa731d7
+ok 197, failed 0
 
-failed cunit 2.1.3-1 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -15,6 +14,7 @@ ok autoconf-archive 2026.11.11-1
 ok axel 2.17.14-1 
 ok bat 0.27.0-3 
 ok bmon 5.0-1 
+ok byacc 20260126-1 
 ok byobu 7.25-2 
 ok bzip3 1.5.5-3 
 ok cabextract 1.12-2 
@@ -29,13 +29,16 @@ ok confuse 3.4-1
 ok convmv 2.06-1 
 ok cowsay 3.04-1 
 ok cpio 2.15-2 
+ok cproto 4.8a-1 
 ok cpupower 7.3.11-1 
+ok cunit 2.1.3-2 
 ok datefudge 1.24-2 
 ok ddrescue 1.30-1 
 ok detox 2.0.0-1 
 ok dhex 0.69-4 
 ok dialog 1.3.20260721-1 
 ok direnv 2.38.2-1 
+ok discount 3.0.2.0-1 
 ok distrobox 1.8.2.6-1 
 ok dmidecode 3.7-1 
 ok dool 1.3.8-2 
@@ -167,6 +170,7 @@ ok tcl 8.6.18-2
 ok testdisk 7.2-1 
 ok tig 2.6.1-1 
 ok time 1.10-1 
+ok tio 3.9-1 
 ok tree-sitter 0.27.1-1 
 ok ttfautohint 1.8.4-2 
 ok unibilium 2.1.4-1 
