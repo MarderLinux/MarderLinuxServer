@@ -1,6 +1,12 @@
-commit 38059db4c9f92c3fd2f52b23c88a65b9385d1f5a
-ok 116, failed 2
+commit 0d6bcfefc0c6d976abd8eaf22b9f57f580643510
+ok 118, failed 8
 
+failed enchant2 2.8.15-1 failed at: build
+failed gspell 1.14.6-1 failed at: packages for building
+failed lib2geom 1.4-1 failed at: check of the recipe
+failed libcdr 0.1.9-1 failed at: packages for building
+failed librevenge 0.0.6-1 failed at: build
+failed libvisio 0.1.11-1 failed at: packages for building
 failed lv2 1.18.10-1 failed at: test in a clean system
 failed wxwidgets 3.2.9-1 failed at: test in a clean system
 ok autoconf-archive 2026.11.11-1 
@@ -15,6 +21,7 @@ ok flameshot 15.0.0-2
 ok fltk 1.3.11-3 
 ok font-util 1.4.2-1 
 ok garcon 4.20.0-2 
+ok gc 8.2.12-1 
 ok ghostscript 10.08.0-3 
 ok glibmm 2.90.0-1 
 ok graphene 1.10.8-1 
@@ -75,6 +82,7 @@ ok perl-inc-latest 0.500-1
 ok perl-xml-parser 2.59-2 
 ok playerctl 2.4.1-1 
 ok portmidi 2.0.4-1 
+ok potrace 1.16-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
 ok sane-backends 1.4.0-2 
