@@ -1,15 +1,17 @@
-commit 421cd7d68bd100c59d2675d5b67a4fcdce284af4
-ok 73, failed 9
+commit 538c5c4bda99a56f54df298d2c553a7d31dac38a
+ok 78, failed 9
 
 failed fcitx5 5.1.23-1 failed at: build
 failed fcitx5-gtk 5.1.7-1 failed at: packages for building
 failed fcitx5-qt 5.1.16-1 failed at: packages for building
-failed ghostscript 10.08.0-1 failed at: build
-failed sane-backends 1.4.0-1 failed at: build
+failed ghostscript 10.08.0-2 failed at: test in a clean system
 failed thunar 4.20.8-1 failed at: test in a clean system
+failed wireshark 5.0.1-1 failed at: build
 failed xfce4-notifyd 0.9.7-1 failed at: packages for building
 failed xfce4-panel 4.20.8-1 failed at: test in a clean system
 failed xfce4-session 4.20.4-1 failed at: test in a clean system
+ok bcg729 1.1.2-1 
+ok c-ares 1.34.9-1 
 ok cairomm 1.18.1-1 
 ok dunst 1.13.2-1 
 ok espeak-ng 1.52.0-3 
@@ -40,6 +42,7 @@ ok kanshi 1.9.0-1
 ok libdotconf 1.4.1-1 
 ok liberation-fonts 2.1.5-1 
 ok liblouis 3.40.0-2 
+ok libmaxminddb 1.13.3-1 
 ok libmpdclient 2.27-1 
 ok libnotify 0.8.9-1 
 ok libpaper 2.2.8-1 
@@ -63,7 +66,9 @@ ok pcaudiolib 1.3-2
 ok playerctl 2.4.1-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
+ok sane-backends 1.4.0-2 
 ok scdoc 1.11.5-1 
+ok snappy 1.2.2-1 
 ok sway 1.12-2 
 ok tlp 1.11.0-1 
 ok tumbler 4.20.1-2 

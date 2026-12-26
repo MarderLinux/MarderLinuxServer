@@ -1,0 +1,4 @@
+status: ok
+version: 1.13.3-1
+package: libmaxminddb-1.13.3-1-x86_64.emperor.tar.zst, 35230 bytes, 23 files
+program: /usr/bin/mmdblookup --version gives 0: 
