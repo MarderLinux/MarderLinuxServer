@@ -1,0 +1,3 @@
+./configure $options --enable-threads
+make
+make DESTDIR="$1" install
