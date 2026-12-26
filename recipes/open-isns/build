@@ -2,3 +2,5 @@
 make
 make DESTDIR="$1" install
 rm -rf "$1/run" "$1/var"
+install -Dm755 libisns.so.0 "$1/usr/lib/libisns.so.0"
+ln -sf libisns.so.0 "$1/usr/lib/libisns.so"
