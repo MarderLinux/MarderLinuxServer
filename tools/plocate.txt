@@ -1,5 +1,5 @@
 status: failed
-version: 1.1.25-1
+version: 1.1.25-2
 failed at: build
 
 == check of the recipe
@@ -10,6 +10,72 @@ Fetching liburing 2.15-1
 Installing liburing 2.15-1
 == sources
 == build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/plocate/build
+Build dir: /build/work/plocate/build/build
+Build type: native build
+Project name: plocate
+Project version: 1.1.25
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency liburing found: YES 2.15
+Run-time dependency libzstd found: YES 1.6.0
+Run-time dependency threads found: YES
+Library atomic found: YES
+Has header "endian.h" : YES 
+Checking if "function multiversioning" compiles: YES 
+Configuring update-plocate.sh using configuration
+Configuring updatedb.8 using configuration
+Configuring updatedb.conf.5 using configuration
+meson.build:100: WARNING: Project does not target a minimum version but uses feature deprecated since '0.56.0': meson.source_root. use meson.project_source_root() or meson.global_source_root() instead.
+Build targets in project: 3
+WARNING: Deprecated features used:
+ * 0.56.0: {'meson.source_root'}
 
-ERROR: Neither directory 'build' nor directory None contain a build file meson.build.
-emperor-build: plocate: build failed
+plocate 1.1.25
+
+  User defined options
+    install_cron   : false
+    install_systemd: false
+    locategroup    : locate
+    prefix         : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `/build/work/plocate/build/build'
+[1/19] Compiling C++ object plocate.p/access_rx_cache.cpp.o
+[2/19] Compiling C++ object plocate.p/needle.cpp.o
+[3/19] Compiling C++ object plocate.p/complete_pread.cpp.o
+[4/19] Compiling C++ object plocate.p/serializer.cpp.o
+[5/19] Compiling C++ object plocate.p/io_uring_engine.cpp.o
+[6/19] Compiling C++ object plocate.p/parse_trigrams.cpp.o
+[7/19] Compiling C++ object plocate-build.p/plocate-build.cpp.o
+[8/19] Compiling C++ object plocate-build.p/database-builder.cpp.o
+[9/19] Compiling C++ object updatedb.p/conf.cpp.o
+[10/19] Compiling C++ object updatedb.p/database-builder.cpp.o
+[11/19] Compiling C++ object updatedb.p/complete_pread.cpp.o
+[12/19] Compiling C++ object updatedb.p/lib.cpp.o
+[13/19] Linking target plocate-build
+[14/19] Compiling C++ object updatedb.p/updatedb.cpp.o
+[15/19] Compiling C++ object plocate.p/plocate.cpp.o
+[16/19] Compiling C++ object updatedb.p/bind-mount.cpp.o
+[17/19] Linking target updatedb
+[18/19] Compiling C++ object plocate.p/turbopfor.cpp.o
+[19/19] Linking target plocate
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/plocate/build/build
+ninja: Entering directory `/build/work/plocate/build/build'
+ninja: no work to do.
+Installing plocate to /build/work/plocate/stage/usr/bin
+'/build/work/plocate/stage/usr/bin/plocate': Nonexistent owner 'root' or group 'locate': ignoring...
+Installing plocate-build to /build/work/plocate/stage/usr/sbin
+Installing updatedb to /build/work/plocate/stage/usr/sbin
+Installing /build/work/plocate/build/plocate.1 to /build/work/plocate/stage/usr/share/man/man1
+Installing /build/work/plocate/build/plocate-build.8 to /build/work/plocate/stage/usr/share/man/man8
+Installing /build/work/plocate/build/build/updatedb.8 to /build/work/plocate/stage/usr/share/man/man8
+Installing /build/work/plocate/build/build/updatedb.conf.5 to /build/work/plocate/stage/usr/share/man/man5
+Running custom install script '/build/work/plocate/build/mkdir.sh /var/lib/plocate'
+emperor-build: plocate: files in /usr/sbin are not allowed

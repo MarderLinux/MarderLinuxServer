@@ -1,16 +1,14 @@
-commit 4f72e4547297aaefdc15ffbad6a202591ed0fffd
-ok 40, failed 8
+commit 53b5df45a419e3ab976aff21e6b8b5c98561d2b5
+ok 43, failed 5
 
-failed cabextract 1.12-1 failed at: sources
 failed fio 3.43-1 failed at: test in a clean system
 failed lshw 02.20-1 failed at: build
-failed mc 4.8.33-1 failed at: test in a clean system
-failed plocate 1.1.25-1 failed at: build
+failed plocate 1.1.25-2 failed at: build
 failed stress-ng 0.22.03-1 failed at: test in a clean system
 failed sysstat 12.7.8-2 failed at: test in a clean system
-failed units 2.23-1 failed at: test in a clean system
 ok abduco 0.6-1 
 ok bmon 5.0-1 
+ok cabextract 1.12-2 
 ok cmatrix 2.0-1 
 ok colordiff 1.0.22-3 
 ok confuse 3.4-1 
@@ -30,6 +28,7 @@ ok joe 4.8-1
 ok lrzip 0.660-2 
 ok lzip 1.26-1 
 ok lzop 1.04-1 
+ok mc 4.8.33-2 
 ok multitail 7.1.6-2 
 ok ncdu 1.22-1 
 ok nethogs 0.8.8-1 
@@ -47,5 +46,6 @@ ok sl 5.02-1
 ok stow 2.4.1-1 
 ok tig 2.6.1-1 
 ok time 1.10-1 
+ok units 2.23-2 
 ok vifm 0.14.5-3 
 ok xxhash 0.8.3-1 

@@ -1,21 +1,4 @@
-status: failed
-version: 1.12-1
-failed at: sources
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-curl: (28) Connection timed out after 30000 milliseconds
-curl: (28) Connection timed out after 30000 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
-curl: (28) Connection timed out after 30000 milliseconds
-curl: (28) Connection timed out after 30000 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
-curl: (28) Connection timed out after 30000 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
-curl: (28) Connection timed out after 30000 milliseconds
-curl: (28) Connection timed out after 30000 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
-cannot fetch https://www.cabextract.org.uk/cabextract-1.12.tar.gz
+status: ok
+version: 1.12-2
+package: cabextract-1.12-2-x86_64.emperor.tar.zst, 56937 bytes, 3 files
+program: /usr/bin/cabextract --version gives 0: cabextract version 1.12
