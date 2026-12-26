@@ -1,0 +1,3 @@
+./configure $options --with-screen=ncurses --disable-vfs --disable-nls
+make
+make DESTDIR="$1" install
