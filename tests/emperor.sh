@@ -845,5 +845,31 @@ index stable
 : > "$root/var/lib/emperor/index"
 ok "an empty index after a power loss is replaced" e update
 
+recipe signal 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/signal"
+echo a > "$1/usr/share/signal/a"
+echo b > "$1/usr/share/signal/b"
+EOF
+build signal; index stable; e update
+mkdir "$dir/signalbin"
+cat > "$dir/signalbin/mv" <<'EOF'
+#!/bin/sh
+case " $* " in *" -f -t "*) touch "$SIGNALS"; for id in $PPID $$; do kill -INT "$id"; kill -HUP "$id"; kill -TERM "$id"; done ;; esac
+PATH=${PATH#*:}
+exec mv "$@"
+EOF
+chmod 755 "$dir/signalbin/mv"
+signals() { (export SIGNALS="$dir/signals" PATH="$dir/signalbin:$PATH"; e install signal); }
+ok "signals do not stop the exchange of files" signals
+ok "the signals were sent" [ -e "$dir/signals" ]
+ok "all files are there after them" e check signal
+
+printf 'server=file://%s' "$repo" > "$root/etc/emperor/emperor.conf"
+ok "change the channel in a file without a last line break" e channel stable
+ok "the server is still correct" grep -Fqx "server=file://$repo" "$root/etc/emperor/emperor.conf"
+rm "$root/etc/emperor/emperor.conf"
+ok "change the channel without a file" e channel stable
+ok "the file is there" grep -qx channel=stable "$root/etc/emperor/emperor.conf"
+
 echo "$passed passed, $failed failed"
 [ "$failed" = 0 ]
