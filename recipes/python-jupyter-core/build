@@ -1,8 +1,2 @@
-site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
-mkdir -p "$1$site"
-cp -R jupyter_core "$1$site/"
-mkdir -p "$1$site/jupyter_core-$version.dist-info"
-printf 'Metadata-Version: 2.1\nName: jupyter-core\nVersion: %s\n' "$version" > "$1$site/jupyter_core-$version.dist-info/METADATA"
-mkdir -p "$1/usr/bin"
-printf '#!/usr/bin/python3\nfrom jupyter_core.command import main\nraise SystemExit(main())\n' > "$1/usr/bin/jupyter"
-chmod 755 "$1/usr/bin/jupyter"
+python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr .
+find "$1" -name direct_url.json -delete

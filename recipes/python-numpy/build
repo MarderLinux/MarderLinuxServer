@@ -1,4 +1,2 @@
-export PIP_NO_INDEX=1
-python3 vendored-meson/meson/meson.py setup build --prefix=/usr --buildtype=release --wrap-mode=nodownload -Dblas=none -Dlapack=none
-python3 vendored-meson/meson/meson.py compile -C build
-python3 vendored-meson/meson/meson.py install -C build --destdir "$1" --no-rebuild
+python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr . --config-settings=setup-args=-Dcpu-baseline=none --config-settings=setup-args=-Dblas=none --config-settings=setup-args=-Dlapack=none
+find "$1" -name direct_url.json -delete

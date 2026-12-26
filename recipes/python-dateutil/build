@@ -1,9 +1,3 @@
-site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
-mkdir -p "$1$site" "$1/usr/bin"
-cp -R src/dateutil "$1$site/"
-mkdir -p "$1$site/dateutil-$version.dist-info"
-if [ -f PKG-INFO ]; then
-    cp PKG-INFO "$1$site/dateutil-$version.dist-info/METADATA"
-else
-    printf 'Metadata-Version: 2.1\nName: dateutil\nVersion: %s\n' "$version" > "$1$site/dateutil-$version.dist-info/METADATA"
-fi
+export SETUPTOOLS_SCM_PRETEND_VERSION="$version"
+python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr .
+find "$1" -name direct_url.json -delete

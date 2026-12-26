@@ -1,5 +1,7 @@
+python-pip
+python-meson-python
+python-cython
 meson
 ninja
-python-cython
-python
+patchelf
 pkgconf

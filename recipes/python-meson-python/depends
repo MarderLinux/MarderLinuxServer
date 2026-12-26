@@ -1,0 +1,6 @@
+python
+meson
+python-packaging
+python-pyproject-metadata
+ninja
+patchelf
