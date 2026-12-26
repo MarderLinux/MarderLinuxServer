@@ -1,0 +1,4 @@
+autoconf
+automake
+libx11
+libxmu

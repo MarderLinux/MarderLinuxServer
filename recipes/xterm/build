@@ -1,0 +1,3 @@
+./configure $options --with-x --enable-256-color --disable-setuid
+make
+make DESTDIR="$1" install
