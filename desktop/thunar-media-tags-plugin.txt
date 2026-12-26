@@ -1,0 +1,3 @@
+status: ok
+version: 0.6.0-1
+package: thunar-media-tags-plugin-0.6.0-1-x86_64.emperor.tar.zst, 84060 bytes, 67 files

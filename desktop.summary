@@ -1,5 +1,5 @@
-commit 611d89940f4527b413ed79ca4e106721af60681a
-ok 173, failed 8
+commit acf35ba5022d39594585b8b24d6eab31feb28a25
+ok 178, failed 9
 
 failed audacity 3.7.8-3 failed at: test in a clean system
 failed blueman 2.4.6-2 failed at: packages for building
@@ -9,6 +9,7 @@ failed gtksourceview4 4.8.4-2 failed at: packages for building
 failed inkscape 1.4.2-3 failed at: build
 failed libmspub 0.1.5-4 failed at: build
 failed meld 3.24.1-2 failed at: packages for building
+failed xfce4-notes-plugin 1.12.0-1 failed at: packages for building
 ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
 ok autoconf-archive 2026.11.11-1 
@@ -145,6 +146,8 @@ ok speexdsp 1.2.1-1
 ok sratom 0.6.22-1 
 ok sway 1.12-2 
 ok thunar 4.20.8-2 
+ok thunar-archive-plugin 0.6.0-1 
+ok thunar-media-tags-plugin 0.6.0-1 
 ok tlp 1.11.0-1 
 ok tumbler 4.20.1-2 
 ok util-macros 1.20.2-1 
@@ -169,9 +172,12 @@ ok xfce4-netload-plugin 1.5.0-4
 ok xfce4-notifyd 0.9.7-1 
 ok xfce4-panel 4.20.8-3 
 ok xfce4-places-plugin 1.9.0-1 
+ok xfce4-pulseaudio-plugin 0.5.1-1 
 ok xfce4-screenshooter 1.11.3-2 
+ok xfce4-sensors-plugin 1.5.0-1 
 ok xfce4-session 4.20.4-2 
 ok xfce4-settings 4.20.5-2 
+ok xfce4-smartbookmark-plugin 0.6.0-1 
 ok xfce4-systemload-plugin 1.4.0-4 
 ok xfce4-taskmanager 1.6.0-1 
 ok xfce4-whiskermenu-plugin 2.10.1-1 

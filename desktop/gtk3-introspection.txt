@@ -6,10 +6,10 @@ Version: 1.13.1
 Source dir: /build/work/gtk3-introspection/build
 Build dir: /build/work/gtk3-introspection/build/build
 Build type: native build
-DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update expat`
 DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update zlib`
-DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update libpng`
 DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update libxml2`
+DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update libpng`
+DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update expat`
 Project name: gtk
 Project version: 3.24.52
 C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")

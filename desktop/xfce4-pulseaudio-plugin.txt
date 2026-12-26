@@ -1,0 +1,3 @@
+status: ok
+version: 0.5.1-1
+package: xfce4-pulseaudio-plugin-0.5.1-1-x86_64.emperor.tar.zst, 127141 bytes, 65 files
