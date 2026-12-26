@@ -1,0 +1,5 @@
+export RELEASE_VERSION=1.0.5
+autoreconf -fi
+./configure $options
+make
+make DESTDIR="$1" install

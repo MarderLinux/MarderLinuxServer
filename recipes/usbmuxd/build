@@ -1,0 +1,11 @@
+export RELEASE_VERSION=1.1.1
+autoreconf -fi
+./configure $options --sbindir=/usr/bin --without-preflight --without-systemd --with-udev
+make
+make DESTDIR="$1" install
+rm -rf "$1/run" "$1/var" "$1/usr/lib/udev/rules.d"
+install -Dm644 "$recipe/service" "$1/usr/lib/systemd/system/usbmuxd.service"
+install -Dm644 "$recipe/preset" "$1/usr/lib/systemd/system-preset/80-usbmuxd.preset"
+install -Dm644 "$recipe/sysusers" "$1/usr/lib/sysusers.d/usbmuxd.conf"
+install -Dm644 "$recipe/tmpfiles" "$1/usr/lib/tmpfiles.d/usbmuxd.conf"
+install -Dm644 "$recipe/udev" "$1/usr/lib/udev/rules.d/60-usbmuxd-access.rules"
