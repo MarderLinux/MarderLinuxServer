@@ -1,7 +1,6 @@
-commit eed4a450e58a7727832f46c25cceb92b0a895bb8
-ok 73, failed 1
+commit 19e59c53ceaf336a4179b715914c3e44f0b23a06
+ok 74, failed 0
 
-failed rename 2.02-1 failed at: installation for the next recipes
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
@@ -61,6 +60,7 @@ ok python-argcomplete 3.9.3-1
 ok python-tomlkit 0.15.3-1 
 ok python-xmltodict 1.1.1-1 
 ok rdfind 1.8.0-2 
+ok rename 2.02-2 
 ok rlwrap 0.48-2 
 ok sl 5.02-1 
 ok stow 2.4.1-1 
