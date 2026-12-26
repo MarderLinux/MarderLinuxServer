@@ -1,12 +1,16 @@
-commit 84b11ffc0fd45055b7e170b3c7ee73a0a9ab1d69
-ok 183, failed 0
+commit 8c028a7203f8c544395f8b74d8bf7e1a5a2d4e4f
+ok 188, failed 0
 
 ok abseil-cpp 20260817.0-1 
 ok argon2 20190702-1 
 ok assimp 6.0.4-1 
+ok aws-c-auth 1.0.4-1 
 ok aws-c-cal 1.0.0-1 
 ok aws-c-common 1.0.3-1 
 ok aws-c-compression 1.0.0-1 
+ok aws-c-http 1.2.0-1 
+ok aws-c-io 1.1.2-1 
+ok aws-c-mqtt 1.1.2-1 
 ok aws-c-sdkutils 1.0.1-1 
 ok aws-checksums 1.0.1-1 
 ok blosc 1.21.7-1 
@@ -156,6 +160,7 @@ ok python-setuptools 84.0.0-4
 ok python-wheel 0.48.0-3 
 ok re2 2026.12.08-1 
 ok ruby 4.0.10-1 
+ok s2n-tls 1.7.13-1 
 ok sdl2-compat 2.32.76-3 
 ok sdl3 3.4.22-3 
 ok sfml 2.6.1-3 
