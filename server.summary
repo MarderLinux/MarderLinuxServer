@@ -1,13 +1,14 @@
-commit 57a4b03dec032878da88acead0d23190870e513a
-ok 40, failed 6
+commit 8d80c1a107bb100dd986697e2f9914b830482613
+ok 42, failed 6
 
-failed apparmor 4.1.8-1 failed at: packages for building
+failed apparmor 4.1.8-1 failed at: build
 failed apparmor-profiles 4.1.8-1 failed at: packages for building
 failed apparmor-utils 4.1.8-1 failed at: packages for building
-failed at 3.2.5-1 failed at: build
-failed libapparmor 4.1.8-1 failed at: check of the recipe
-failed python-libapparmor 4.1.8-1 failed at: check of the recipe
+failed at 3.2.5-2 failed at: build
+failed python-libapparmor 4.1.8-1 failed at: packages for building
+failed swig 4.5.1-1 failed at: test in a clean system
 ok audit 4.2.1-2 
+ok autoconf-archive 2026.11.11-1 
 ok autossh 1.4g-1 
 ok buildah 1.46.1-1 
 ok certbot 5.12.1-2 
@@ -18,6 +19,7 @@ ok cronie 1.8.0-1
 ok duplicity 3.1.0-2 
 ok etckeeper 1.18.23-1 
 ok iptables 1.8.13-2 
+ok libapparmor 4.1.8-1 
 ok libb2 0.98.1-2 
 ok librsync 2.3.4-2 
 ok lxc 7.0.0-3 

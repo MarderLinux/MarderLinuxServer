@@ -1,7 +1,53 @@
 status: failed
 version: 4.1.8-1
-failed at: packages for building
+failed at: build
 
 == check of the recipe
 == packages for building
-libapparmor is not installed
+Already installed.
+== sources
+== build
+make: Entering directory '/build/work/apparmor/build/parser'
+which: no rpm in (/usr/bin)
+../common/list_af_names.sh > generated_af_names.h
+../common/list_capabilities.sh | LC_ALL=C sed -n -e "s/[ \\t]\\?CAP_\\([A-Z0-9_]\\+\\)/\{\"\\L\\1\", \\UCAP_\\1, NO_BACKMAP_CAP, CAPFLAG_BASE_FEATURE\},\\n/pg" > generated_cap_names.h
+echo '#include <errno.h>' > dump.c
+make -C libapparmor_re CFLAGS="-O2 -pipe -flto-partition=none -D_GNU_SOURCE -Wall -Wall -Wsign-compare -Wmissing-field-initializers -Wformat -Wformat-security -Wunused-parameter -Wimplicit-fallthrough -std=gnu++0x -DHAVE_REALLOCARRAY=1"
+cc -D_GNU_SOURCE -E -dD dump.c | /usr/bin/awk '/^#define E/ { printf "{ \"%s\", %s },\n", $2, $2 }' > errnos.h
+make[1]: Entering directory '/build/work/apparmor/build/parser/libapparmor_re'
+bison -o parse.cc parse.y
+parse.y:63.1-21: warning: deprecated directive: '%name-prefix "regex_"', use '%define api.prefix {regex_}' [-Wdeprecated]
+   63 | %name-prefix "regex_"
+      | ^~~~~~~~~~~~~~~~~~~~~
+      | %define api.prefix {regex_}
+g++ -O2 -pipe -flto-partition=none -D_GNU_SOURCE -Wall -Wall -Wsign-compare -Wmissing-field-initializers -Wformat -Wformat-security -Wunused-parameter -Wimplicit-fallthrough -std=gnu++0x -DHAVE_REALLOCARRAY=1 -I../../libraries/libapparmor/include   -c -o expr-tree.o expr-tree.cc
+g++ -O2 -pipe -flto-partition=none -D_GNU_SOURCE -Wall -Wall -Wsign-compare -Wmissing-field-initializers -Wformat -Wformat-security -Wunused-parameter -Wimplicit-fallthrough -std=gnu++0x -DHAVE_REALLOCARRAY=1 -I../../libraries/libapparmor/include   -c -o hfa.o hfa.cc
+rm -f dump.c
+g++ -O2 -pipe -flto-partition=none -D_GNU_SOURCE -Wall -Wall -Wsign-compare -Wmissing-field-initializers -Wformat -Wformat-security -Wunused-parameter -Wimplicit-fallthrough -std=gnu++0x -DHAVE_REALLOCARRAY=1 -I../../libraries/libapparmor/include   -c -o chfa.o chfa.cc
+parse.y: warning: fix-its can be applied.  Rerun with option '--update'. [-Wother]
+error: ../libraries/libapparmor/src/.libs/libapparmor.a is missing. Pick one of these possible solutions:
+  1) Build against the in-tree libapparmor by building it first and then trying again. See the top-level README for help.
+  2) Build against the system libapparmor by adding USE_SYSTEM=1 to your make command.
+make: *** [Makefile:223: ../libraries/libapparmor/src/.libs/libapparmor.a] Error 1
+g++ -O2 -pipe -flto-partition=none -D_GNU_SOURCE -Wall -Wall -Wsign-compare -Wmissing-field-initializers -Wformat -Wformat-security -Wunused-parameter -Wimplicit-fallthrough -std=gnu++0x -DHAVE_REALLOCARRAY=1 -I../../libraries/libapparmor/include   -c -o aare_rules.o aare_rules.cc
+make: *** Waiting for unfinished jobs....
+chfa.cc: In member function 'void CHFA::weld_file_to_policy(CHFA&, size_t&, bool, bool, std::vector<aa_perms>&, std::vector<aa_perms>&)':
+chfa.cc:555:54: warning: unused parameter 'prompt' [-Wunused-parameter]
+  555 |                                bool accept_idx, bool prompt,
+      |                                                 ~~~~~^~~~~~
+g++ -O2 -pipe -flto-partition=none -D_GNU_SOURCE -Wall -Wall -Wsign-compare -Wmissing-field-initializers -Wformat -Wformat-security -Wunused-parameter -Wimplicit-fallthrough -std=gnu++0x -DHAVE_REALLOCARRAY=1 -I../../libraries/libapparmor/include   -c -o policy_compat.o policy_compat.cc
+policy_compat.cc:168:17: warning: 'uint32_t map_xbits(uint32_t)' defined but not used [-Wunused-function]
+  168 | static uint32_t map_xbits(uint32_t x)
+      |                 ^~~~~~~~~
+g++ -O2 -pipe -flto-partition=none -D_GNU_SOURCE -Wall -Wall -Wsign-compare -Wmissing-field-initializers -Wformat -Wformat-security -Wunused-parameter -Wimplicit-fallthrough -std=gnu++0x -DHAVE_REALLOCARRAY=1 -I../../libraries/libapparmor/include   -c -o parse.o parse.cc
+parse.cc: In function 'int regex_parse(Node**, const char*)':
+parse.cc:72:25: warning: variable 'regex_nerrs' set but not used [-Wunused-but-set-variable=]
+   72 | #define yynerrs         regex_nerrs
+      |                         ^~~~~~~~~~~
+parse.cc:1009:9: note: in expansion of macro 'yynerrs'
+ 1009 |     int yynerrs = 0;
+      |         ^~~~~~~
+ar -rcs libapparmor_re.a parse.o expr-tree.o hfa.o chfa.o aare_rules.o policy_compat.o
+make[1]: Leaving directory '/build/work/apparmor/build/parser/libapparmor_re'
+make: Leaving directory '/build/work/apparmor/build/parser'
+emperor-build: apparmor: build failed

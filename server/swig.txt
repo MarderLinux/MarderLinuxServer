@@ -1,0 +1,124 @@
+status: failed
+version: 4.5.1-1
+failed at: test in a clean system
+
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/boost_shared_ptr.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/carrays.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/cdata.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/cmalloc.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/cpointer.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/exception.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/matrix.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_alloc.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_basic_string.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_char_traits.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_common.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_container.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_deque.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_except.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_list.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_map.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_multiset.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_pair.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_set.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_shared_ptr.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_string.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/std_vector.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/stl.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/swigmove.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/typemaps.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciarray.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scibool.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scichar.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scicontainer.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scidouble.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scienum.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciexception.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scifloat.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciint.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciiterators.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scilab.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scilist.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scilong.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scilonglong.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scimacros.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scimatrixbool.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scimatrixchar.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scimatrixdouble.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scimatrixint.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scimisctypes.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scipointer.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciprimtypes.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scirun.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciruntime.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scisequence.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scisequencebool.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scisequencedouble.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scisequencefloat.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scisequenceint.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scisequencepointer.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scisequencestring.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scishort.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scisignedchar.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scistdcommon.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/scitypemaps.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciunsignedchar.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciunsignedint.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciunsignedlong.swg
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/scilab/sciunsignedshort.swg
+Installing language specific files for xml
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/xml/typemaps.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/xml/xml.swg
+Installing language specific files for std
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/_std_deque.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_alloc.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_array.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_basic_string.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_char_traits.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_common.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_container.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_deque.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_except.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_function.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_ios.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_iostream.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_list.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_map.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_multimap.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_multiset.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_pair.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_queue.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_set.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_sstream.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_stack.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_streambuf.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_string.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_unordered_map.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_unordered_multimap.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_unordered_multiset.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_unordered_set.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_vector.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_vectora.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_wios.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_wiostream.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_wsstream.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_wstreambuf.i
+Installing /build/work/swig/stage/usr/share/swig/4.5.1/std/std_wstring.i
+Installation complete
+/build/output/swig-4.5.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  zlib 1.4-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  swig 4.5.1-1
+5 packages, 2.8 MB to fetch at most
+Installing zlib 1.4-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing swig 4.5.1-1
+Installed without conflicts.
+missing library: /usr/bin/swig
+/usr/bin/swig: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

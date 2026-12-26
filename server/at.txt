@@ -1,23 +1,7 @@
 status: failed
-version: 3.2.5-1
+version: 3.2.5-2
 failed at: build
 
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-checking build system type... x86_64-unknown-linux-gnu
-checking host system type... x86_64-unknown-linux-gnu
-checking for gcc... gcc
-checking whether the C compiler works... yes
-checking for C compiler default output file name... a.out
-checking for suffix of executables... 
-checking whether we are cross compiling... no
-checking for suffix of object files... o
-checking whether we are using the GNU C compiler... yes
-checking whether gcc accepts -g... yes
-checking for gcc option to accept ISO C89... none needed
 checking how to run the C preprocessor... gcc -E
 checking for grep that handles long lines and -e... /usr/bin/grep
 checking for egrep... /usr/bin/grep -E
@@ -101,5 +85,40 @@ checking for sendmail... no
 checking etcdir... /etc
 checking location of pid file... /run
 checking location of spool directory... not found
-checking jobdir... configure: error: Need --with-jobdir=PATH when SPOOLDIR not found.
+checking jobdir... /var/spool/atjobs
+checking atspool... /var/spool/atspool
+checking maximum load average for batch to start jobs... 0.8
+checking username to run under... at
+checking for library containing timer_create... none required
+checking for timer_create... yes
+checking for library containing clock_gettime... none required
+checking for clock_gettime... yes
+checking groupname to run under... at
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: WARNING:  'Makefile.in' seems to ignore the --datarootdir setting
+config.status: creating atrun
+config.status: creating atd.8
+config.status: creating atrun.8
+config.status: creating at.1
+config.status: creating at.allow.5
+config.status: creating batch
+config.status: creating config.h
+gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall at.c
+gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall panic.c
+gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall perm.c
+gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall posixtm.c
+bison -y -d parsetime.y
+bison -y -d parsetime.y
+gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall atd.c
+atd.c: In function 'run_file':
+atd.c:589:2: error: #error "No mail command specified."
+  589 | #error      "No mail command specified."
+      |  ^~~~~
+atd.c: In function 'run_loop':
+atd.c:607:10: warning: variable 'batch_queue' set but not used [-Wunused-but-set-variable=]
+  607 |     char batch_queue = '\0';
+      |          ^~~~~~~~~~~
+make: *** [Makefile:102: atd.o] Error 1
+make: *** Waiting for unfinished jobs....
 emperor-build: at: build failed
