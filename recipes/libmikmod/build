@@ -1,0 +1,3 @@
+CONFIG_SHELL=/bin/sh ./configure $options --enable-alsa --disable-static --disable-esd --disable-oss
+make -j "$JOBS"
+make DESTDIR="$1" install

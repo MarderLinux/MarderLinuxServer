@@ -3,3 +3,4 @@ ninja
 pkgconf
 python
 sdl2-ttf
+glu

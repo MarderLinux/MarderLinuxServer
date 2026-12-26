@@ -1,0 +1,10 @@
+glibc
+gcc-libs
+flac
+libogg
+libpulse
+libsndfile
+libvorbis
+mpg123
+portaudio
+zlib
