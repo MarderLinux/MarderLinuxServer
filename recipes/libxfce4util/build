@@ -1,3 +1,11 @@
-meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dintrospection=false -Dvala=disabled -Dgtk-doc=false
+meson setup build --prefix=/usr --libdir=lib --sbindir=bin --buildtype=release --wrap-mode=nodownload -Dintrospection=false -Dvala=disabled -Dgtk-doc=false
 meson compile -C build
 DESTDIR="$1" meson install -C build
+if [ -d "$1/usr/sbin" ]; then
+    mkdir -p "$1/usr/bin"
+    for file in "$1"/usr/sbin/*; do
+        [ -e "$file" ] || continue
+        mv "$file" "$1/usr/bin/"
+    done
+    rmdir "$1/usr/sbin"
+fi
