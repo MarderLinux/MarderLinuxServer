@@ -12,3 +12,4 @@ libxi
 libxinerama
 lua
 ncurses
+systemd-libs
