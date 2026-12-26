@@ -16,3 +16,4 @@ nlohmann-json
 cairo
 pango
 gdk-pixbuf
+librsvg
