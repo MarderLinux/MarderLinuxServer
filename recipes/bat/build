@@ -1,3 +1,4 @@
+export RUSTONIG_SYSTEM_LIBONIG=1
 mkdir vendor cargo
 while read -r url; do
     name=${url##*/}

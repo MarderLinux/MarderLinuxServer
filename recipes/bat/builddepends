@@ -2,3 +2,4 @@ rust
 pkgconf
 cmake
 perl
+oniguruma
