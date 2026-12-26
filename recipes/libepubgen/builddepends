@@ -1,3 +1,4 @@
 librevenge
 libxml2
 pkgconf
+cppunit
