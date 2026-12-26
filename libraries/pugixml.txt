@@ -1,0 +1,3 @@
+status: ok
+version: 1.15-1
+package: pugixml-1.15-1-x86_64.emperor.tar.zst, 126470 bytes, 9 files

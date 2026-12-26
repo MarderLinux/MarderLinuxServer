@@ -1,0 +1,3 @@
+status: ok
+version: 3.12.0-1
+package: nlohmann-json-3.12.0-1-any.emperor.tar.zst, 144185 bytes, 55 files

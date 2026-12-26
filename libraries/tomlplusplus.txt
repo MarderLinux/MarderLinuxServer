@@ -1,0 +1,3 @@
+status: ok
+version: 3.4.0-1
+package: tomlplusplus-3.4.0-1-any.emperor.tar.zst, 103658 bytes, 58 files

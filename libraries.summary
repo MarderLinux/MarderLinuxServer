@@ -1,0 +1,9 @@
+commit 2acc0ce8a7585cf5e7cb19b8c458ce8b13f5ec4d
+ok 6, failed 0
+
+ok cli11 2.7.2-1 
+ok cxxopts 3.3.1-1 
+ok nlohmann-json 3.12.0-1 
+ok pugixml 1.15-1 
+ok tinyxml2 11.0.0-1 
+ok tomlplusplus 3.4.0-1 

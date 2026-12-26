@@ -1,0 +1,3 @@
+status: ok
+version: 2.7.2-1
+package: cli11-2.7.2-1-any.emperor.tar.zst, 96427 bytes, 34 files
