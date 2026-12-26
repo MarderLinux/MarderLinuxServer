@@ -10,3 +10,4 @@ openssl
 libssh
 freerdp
 libvncserver
+libsecret

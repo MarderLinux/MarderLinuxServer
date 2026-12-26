@@ -12,3 +12,5 @@ libxi
 fontconfig
 wayland
 hicolor-icon-theme
+bash
+python
