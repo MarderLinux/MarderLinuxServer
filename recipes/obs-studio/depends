@@ -7,3 +7,4 @@ ffmpeg
 curl
 qt6-wayland
 obs-studio-frontend-api
+obs-studio-filters

@@ -21,3 +21,5 @@ gobject-introspection
 bash-completion
 glib-introspection
 hwdata
+python-pygobject
+python-pycairo

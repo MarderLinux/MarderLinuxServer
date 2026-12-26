@@ -26,3 +26,5 @@ freetype
 python
 extra-cmake-modules
 speexdsp
+nlohmann-json
+vulkan-headers

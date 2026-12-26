@@ -6,3 +6,4 @@ glib
 gtk4
 libadwaita
 gobject-introspection
+itstool
