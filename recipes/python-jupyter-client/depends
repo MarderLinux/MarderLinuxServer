@@ -1,0 +1,6 @@
+python
+python-jupyter-core
+python-pyzmq
+python-dateutil
+python-tornado
+python-traitlets
