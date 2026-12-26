@@ -3,3 +3,4 @@ libcap
 libseccomp
 openssl
 bash
+gcc-libs
