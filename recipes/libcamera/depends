@@ -4,3 +4,5 @@ glibc
 gcc-libs
 systemd-libs
 libyaml
+gnutls
+libevent
