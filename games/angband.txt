@@ -1,0 +1,3 @@
+status: ok
+version: 4.2.5-1
+package: angband-4.2.5-1-x86_64.emperor.tar.zst, 23487152 bytes, 326 files

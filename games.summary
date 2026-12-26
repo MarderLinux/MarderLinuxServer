@@ -1,7 +1,13 @@
-commit 8f85c5d0c0e435aaf3f84462c7cb64b0b72f39f2
-ok 10, failed 0
+commit 02944fe44d71be35684aa4856a03cb7ecd39fa70
+ok 12, failed 4
 
+failed bsd-games 3.3-1 failed at: build
+failed gnuchess 6.3.0-1 failed at: test in a clean system
+failed nethack 5.0.0-1 failed at: build
+failed scummvm 2026.3.0-1 failed at: test in a clean system
+ok angband 4.2.5-1 
 ok dosbox-staging 0.82.2-1 
+ok flac 1.5.0-1 
 ok gamemode 1.8.2-3 
 ok iir 1.11.1-1 
 ok libretro-mgba 0.10.5-3 

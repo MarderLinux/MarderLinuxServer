@@ -1,0 +1,124 @@
+status: failed
+version: 2026.3.0-1
+failed at: test in a clean system
+
+    AR       gui/libgui.a
+    AR       backends/libbackends.a
+    AR       video/libvideo.a
+    RANLIB   video/libvideo.a
+    RANLIB   gui/libgui.a
+    AR       image/libimage.a
+    RANLIB   image/libimage.a
+    RANLIB   backends/libbackends.a
+    AR       graphics/libgraphics.a
+    AR       audio/libaudio.a
+    RANLIB   graphics/libgraphics.a
+    RANLIB   audio/libaudio.a
+    AR       math/libmath.a
+    AR       common/libcommon.a
+    AR       common/compression/libcompression.a
+    RANLIB   math/libmath.a
+    RANLIB   common/compression/libcompression.a
+    RANLIB   common/libcommon.a
+    AR       common/formats/libformats.a
+    RANLIB   common/formats/libformats.a
+    AR       audio/softsynth/mt32/libmt32.a
+    RANLIB   audio/softsynth/mt32/libmt32.a
+    C++      base/version.o
+    AR       base/libbase.a
+    RANLIB   base/libbase.a
+    LINK     scummvm
+/bin/sh: line 1: git: command not found
+install -d "/build/work/scummvm/stage/usr/share/man/man6/"
+install -c -m 644 "./dists/scummvm.6" "/build/work/scummvm/stage/usr/share/man/man6/scummvm.6"
+install -d "/build/work/scummvm/stage/usr/share/pixmaps/"
+install -c -m 644 "./icons/scummvm.xpm" "/build/work/scummvm/stage/usr/share/pixmaps/org.scummvm.scummvm.xpm"
+install -d "/build/work/scummvm/stage/usr/share/icons/hicolor/scalable/apps/"
+install -c -m 644 "./icons/scummvm.svg" "/build/work/scummvm/stage/usr/share/icons/hicolor/scalable/apps/org.scummvm.scummvm.svg"
+install -d "/build/work/scummvm/stage/usr/share/doc/scummvm"
+install -c -m 644 ./AUTHORS ./COPYING ./COPYRIGHT ./NEWS.md ./README.md ./CONTRIBUTING.md ./LICENSES/COPYING.Apache ./LICENSES/COPYING.BSD ./LICENSES/COPYING.BSL ./LICENSES/COPYING.GLAD ./LICENSES/COPYING.ISC ./LICENSES/COPYING.LGPL ./LICENSES/COPYING.LUA ./LICENSES/COPYING.MIT ./LICENSES/COPYING.MKV ./LICENSES/COPYING.MPL ./LICENSES/COPYING.OFL ./LICENSES/COPYING.TINYGL ./LICENSES/CatharonLicense
+install -d "/build/work/scummvm/stage/usr/share/scummvm"
+install -c -m 644 ./gui/themes/scummmodern.zip ./gui/themes/scummclassic.zip ./gui/themes/scummremastered.zip ./gui/themes/residualvm.zip ./gui/themes/gui-icons.dat ./gui/themes/shaders.dat ./gui/themes/translations.dat   ./dists/engine-data/achievements.dat ./dists/engine-data/classicmacfonts.dat ./dists/engine-data/encoding.dat ./dists/engine-data/helpdialog.zip ./dists/engine-data/macgui.dat ./
+install -d "/build/work/scummvm/stage/usr/share/applications"
+install -c -m 644 "./dists/org.scummvm.scummvm.desktop" "/build/work/scummvm/stage/usr/share/applications/org.scummvm.scummvm.desktop"
+install -d "/build/work/scummvm/stage/usr/share/metainfo"
+install -c -m 644 "./dists/org.scummvm.scummvm.metainfo.xml" "/build/work/scummvm/stage/usr/share/metainfo/org.scummvm.scummvm.metainfo.xml"
+install -d "/build/work/scummvm/stage/usr/bin"
+install -c -m 755 "./scummvm" "/build/work/scummvm/stage/usr/bin/scummvm"
+/build/output/scummvm-2026.3.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  libogg 1.3.6-1
+  flac 1.5.0-1
+  alsa-topology-conf 1.2.5.1-1
+  alsa-ucm-conf 1.2.16.1-1
+  alsa-lib 1.2.16.1-1
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libxrender 0.9.13-1
+  libxrandr 1.5.5-1
+  libxfixes 6.0.2-1
+  libxcursor 1.2.3-1
+  libxi 1.8.4-1
+  expat 2.11.0-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  zlib 1.4-1
+  libxml2 2.15.4-1
+  wayland 1.26.0-1
+  xkeyboard-config 2.49-1
+  libxkbcommon 1.13.3-2
+  libglvnd 1.7.1-1
+  sdl3 3.4.22-3
+  bash 5.3-3
+  sdl2-compat 2.32.76-3
+  libpng 1.6.59-2
+  libvorbis 1.3.7-1
+  bzip2 1.0.8-1
+  freetype 2.15.0-1
+  scummvm 2026.3.0-1
+35 packages, 12.8 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing libogg 1.3.6-1
+Installing flac 1.5.0-1
+Installing alsa-topology-conf 1.2.5.1-1
+Installing alsa-ucm-conf 1.2.16.1-1
+Installing alsa-lib 1.2.16.1-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxrender 0.9.13-1
+Installing libxrandr 1.5.5-1
+Installing libxfixes 6.0.2-1
+Installing libxcursor 1.2.3-1
+Installing libxi 1.8.4-1
+Installing expat 2.11.0-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing zlib 1.4-1
+Installing libxml2 2.15.4-1
+Installing wayland 1.26.0-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing libglvnd 1.7.1-1
+Installing sdl3 3.4.22-3
+Installing bash 5.3-3
+Installing sdl2-compat 2.32.76-3
+Installing libpng 1.6.59-2
+Installing libvorbis 1.3.7-1
+Installing bzip2 1.0.8-1
+Installing freetype 2.15.0-1
+Installing scummvm 2026.3.0-1
+Installed without conflicts.
+missing library: /usr/bin/scummvm
+/usr/bin/scummvm: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
