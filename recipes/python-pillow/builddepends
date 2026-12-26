@@ -5,3 +5,5 @@ zlib
 freetype
 libtiff
 libwebp
+python-pybind11
+libpng

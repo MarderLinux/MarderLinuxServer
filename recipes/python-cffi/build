@@ -1,3 +1,9 @@
 export PIP_NO_INDEX=1
 python3 setup.py build
-python3 setup.py install --root="$1" --prefix=/usr --skip-build --single-version-externally-managed --record=install-files.txt
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("platlib"))')
+mkdir -p "$1$site"
+for lib in build/lib.*; do
+    cp -a "$lib/." "$1$site/"
+done
+mkdir -p "$1$site/cffi-$version.dist-info"
+cp PKG-INFO "$1$site/cffi-$version.dist-info/METADATA"
