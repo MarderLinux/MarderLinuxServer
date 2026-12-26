@@ -1,0 +1,9 @@
+libobs
+ffmpeg
+mbedtls3
+x264
+pipewire
+libpulse
+alsa-lib
+libva
+pciutils

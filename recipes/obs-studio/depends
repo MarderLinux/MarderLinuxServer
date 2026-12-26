@@ -1,0 +1,7 @@
+libobs
+obs-studio-plugins
+obs-studio-data
+qt6-base
+qt6-svg
+ffmpeg
+curl

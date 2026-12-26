@@ -1,0 +1,4 @@
+usr/lib/libobs.so*
+usr/lib/libobs-opengl.so*
+usr/include/obs/*
+usr/lib/pkgconfig/libobs.pc

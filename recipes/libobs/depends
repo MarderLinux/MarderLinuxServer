@@ -1,0 +1,8 @@
+ffmpeg
+jansson
+zlib
+libdrm
+libx11
+libxcb
+wayland
+libglvnd
