@@ -1,0 +1,113 @@
+status: failed
+version: 1.4.7-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  cmake 4.5.2-1
+1 packages, 22.2 MB to fetch at most
+Fetching cmake 4.5.2-1
+Installing cmake 4.5.2-1
+== sources
+== build
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (policy) at /usr/share/cmake/Modules/FeatureSummary.cmake:969 (cmake_policy):
+  Policy CMP0183 is not set: add_feature_info() supports full Condition
+  Syntax.  Run "cmake --help-policy CMP0183" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  CMakeLists.txt:13 (add_feature_info)
+  CMakeLists.txt:21 (feature_info_on_off)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at /usr/share/cmake/Modules/FeatureSummary.cmake:969 (cmake_policy):
+  Policy CMP0183 is not set: add_feature_info() supports full Condition
+  Syntax.  Run "cmake --help-policy CMP0183" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  CMakeLists.txt:13 (add_feature_info)
+  CMakeLists.txt:24 (feature_info_on_off)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at /usr/share/cmake/Modules/FeatureSummary.cmake:969 (cmake_policy):
+  Policy CMP0183 is not set: add_feature_info() supports full Condition
+  Syntax.  Run "cmake --help-policy CMP0183" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  CMakeLists.txt:13 (add_feature_info)
+  CMakeLists.txt:27 (feature_info_on_off)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at /usr/share/cmake/Modules/FeatureSummary.cmake:969 (cmake_policy):
+  Policy CMP0183 is not set: add_feature_info() supports full Condition
+  Syntax.  Run "cmake --help-policy CMP0183" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  CMakeLists.txt:13 (add_feature_info)
+  CMakeLists.txt:30 (feature_info_on_off)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning at CMakeLists.txt:51 (find_package):
+  By not providing "Findutf8cpp.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "utf8cpp", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "utf8cpp" with any
+  of the following names:
+
+    utf8cpp.cps
+    utf8cppConfig.cmake
+    utf8cpp-config.cmake
+
+  Add the installation prefix of "utf8cpp" to CMAKE_PREFIX_PATH or set
+  "utf8cpp_DIR" to a directory containing one of the above files.  If
+  "utf8cpp" provides a separate development package or SDK, be sure it has
+  been installed.
+
+
+CMake Error at /usr/share/cmake/Modules/ExternalProject/shared_internal_commands.cmake:940 (message):
+  error: could not find git for clone of utf8cpp-populate
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/ExternalProject.cmake:3313 (_ep_add_download_command)
+  CMakeLists.txt:29 (ExternalProject_Add)
+
+
+-- Configuring incomplete, errors occurred!
+
+CMake Error at /usr/share/cmake/Modules/FetchContent.cmake:1921 (message):
+  CMake step for utf8cpp failed: 1
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)
+  /usr/share/cmake/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)
+  /usr/share/cmake/Modules/FetchContent.cmake:2160 (cmake_language)
+  /usr/share/cmake/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)
+  CMakeLists.txt:62 (FetchContent_MakeAvailable)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: libebml: build failed

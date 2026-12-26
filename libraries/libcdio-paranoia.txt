@@ -1,0 +1,4 @@
+status: ok
+version: 10.2.2.0.2_git20260227-1
+package: libcdio-paranoia-10.2.2.0.2_git20260227-1-x86_64.emperor.tar.zst, 90125 bytes, 11 files
+program: /usr/bin/cd-paranoia --version gives 0: cdparanoia III release 10.2 libcdio 2.3.0 x86_64-pc-linux-gnu
