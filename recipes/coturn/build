@@ -1,6 +1,7 @@
 TURN_NO_PQ=1 TURN_NO_MYSQL=1 TURN_NO_MONGO=1 TURN_NO_HIREDIS=1 TURN_NO_SYSTEMD=1 ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var --mandir=/usr/share --turndbdir=/var/lib/coturn --disable-rpath
 make -j "$JOBS"
 make DESTDIR="$1" install
+rm -rf "$1/usr/share/examples"
 mv "$1/etc/turnserver.conf.default" "$1/etc/turnserver.conf"
 mkdir -p "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
 echo 'u turnserver - "TURN server" /var/lib/coturn' > "$1/usr/lib/sysusers.d/coturn.conf"

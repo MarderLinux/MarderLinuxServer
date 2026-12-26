@@ -4,6 +4,7 @@ glib
 glibc
 libpng
 libx11
+libxcb
 libxext
 libxrender
 lzo

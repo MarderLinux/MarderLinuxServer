@@ -1,4 +1,4 @@
 ./autogen.sh
-./configure $options --enable-fuse --without-selinux
+./configure $options --enable-fuse --without-selinux --disable-s3 --disable-oci --without-libcurl --without-openssl --without-libxml2 --without-json-c --without-libnl3
 make -j "$JOBS"
 make DESTDIR="$1" install

@@ -1,3 +1,4 @@
 meson setup build --prefix=/usr --libdir=lib --libexecdir=lib --sbindir=bin --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload -Ddocumentation=disabled -Dtest=false
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install
+rm -rf "$1/usr/share/doc"
