@@ -1,20 +1,22 @@
-commit 10b21ef7f64ef267e27c56f420c75b96fc9b9860
-ok 16, failed 3
+commit 63cca582462c3a43a2bcacf2e91a4dc8e87bb522
+ok 21, failed 0
 
-failed duplicity 3.1.0-1 failed at: check of the recipe
-failed librsync 2.3.4-1 failed at: check of the recipe
-failed monit 5.35.2-1 failed at: test in a clean system
 ok audit 4.2.1-2 
 ok autossh 1.4g-1 
 ok buildah 1.46.1-1 
 ok chrony 4.9-1 
 ok containerd 2.4.4-1 
 ok cronie 1.8.0-1 
+ok duplicity 3.1.0-2 
 ok iptables 1.8.13-2 
+ok libb2 0.98.1-2 
+ok librsync 2.3.4-2 
 ok lxc 7.0.0-2 
+ok monit 5.35.2-2 
 ok python-fasteners 0.20-1 
 ok python-pexpect 4.9.0-1 
 ok python-ptyprocess 0.7.0-1 
+ok python-setuptools 84.0.0-1 
 ok rsnapshot 1.5.1-1 
 ok runc 1.6.1-1 
 ok skopeo 1.25.2-1 

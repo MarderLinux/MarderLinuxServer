@@ -1,6 +1,3 @@
-status: failed
-version: 3.1.0-1
-failed at: check of the recipe
-
-== check of the recipe
-duplicity: there is no recipe python-setuptools in builddepends
+status: ok
+version: 3.1.0-2
+package: duplicity-3.1.0-2-x86_64.emperor.tar.zst, 965913 bytes, 211 files

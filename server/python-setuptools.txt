@@ -1,0 +1,3 @@
+status: ok
+version: 84.0.0-1
+package: python-setuptools-84.0.0-1-x86_64.emperor.tar.zst, 685635 bytes, 450 files

@@ -1,6 +1,4 @@
-status: failed
-version: 2.3.4-1
-failed at: check of the recipe
-
-== check of the recipe
-librsync: there is no recipe libb2 in depends
+status: ok
+version: 2.3.4-2
+package: librsync-2.3.4-2-x86_64.emperor.tar.zst, 52226 bytes, 7 files
+program: /usr/bin/rdiff --version gives 0: rdiff (librsync 2.3.4)
