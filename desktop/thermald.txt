@@ -1,6 +1,0 @@
-status: failed
-version: 2.5.13-3
-failed at: check of the recipe
-
-== check of the recipe
-thermald: there is no recipe autoconf-archive in builddepends
