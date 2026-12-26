@@ -1,12 +1,8 @@
-commit f09390e102b2cfa8259aea4756d475b6c53a6784
-ok 100, failed 6
+commit 0d9d20c7b091e979cf2669de2435d4061bf26ac3
+ok 105, failed 2
 
-failed hwloc 2.16.0-2 failed at: test in a clean system
-failed libcamera 0.8.0-1 failed at: build
-failed libgusb 0.4.9-4 failed at: check of the recipe
-failed libjcat 0.2.3-4 failed at: check of the recipe
-failed onetbb 2023.2.0-2 failed at: packages for building
-failed v4l-utils 1.32.0-1 failed at: build
+failed libcamera 0.8.0-2 failed at: build
+failed v4l-utils 1.32.0-2 failed at: build
 ok abseil-cpp 20260817.0-1 
 ok boehm-gc 8.2.12-1 
 ok c-ares 1.34.9-1 
@@ -32,7 +28,9 @@ ok gsl 2.8-2
 ok gtest 1.18.0-1 
 ok hdf5 2.2.0-4 
 ok hiredis 1.3.0-2 
+ok hwloc 2.16.0-3 
 ok imath 3.2.3-1 
+ok json-glib-introspection 1.10.8-1 
 ok libao 1.2.2-1 
 ok libaom 3.15.3-1 
 ok libavif 1.4.2-1 
@@ -42,7 +40,9 @@ ok libde265 1.1.3-1
 ok libedit 20260512.3.1-2 
 ok libev 4.33-2 
 ok libgcab 1.6-3 
+ok libgusb 0.4.9-5 
 ok libheif 1.23.7-2 
+ok libjcat 0.2.3-5 
 ok libmaxminddb 1.13.3-1 
 ok libmd 1.3.0-1 
 ok libmemcached 1.1.4-1 
@@ -74,6 +74,7 @@ ok nghttp3 1.19.0-1
 ok ngtcp2 1.26.0-1 
 ok nlohmann-json 3.12.0-1 
 ok ocl-icd 2.3.5-2 
+ok onetbb 2023.2.0-2 
 ok open-isns 0.102-2 
 ok openal-soft 1.25.2-2 
 ok opencl-headers 20260512-1 

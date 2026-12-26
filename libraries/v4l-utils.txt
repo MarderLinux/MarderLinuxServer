@@ -1,5 +1,5 @@
 status: failed
-version: 1.32.0-1
+version: 1.32.0-2
 failed at: build
 
 Installing /build/work/v4l-utils/build/utils/keytable/rc_keymaps/genius_tvgo_a11mce.toml to /build/work/v4l-utils/stage/usr/lib/udev/rc_keymaps

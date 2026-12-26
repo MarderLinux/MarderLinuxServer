@@ -1,15 +1,33 @@
 status: failed
-version: 0.8.0-1
+version: 0.8.0-2
 failed at: build
 
 == check of the recipe
 == packages for building
   libyaml 0.2.7-1
+  brotli 1.2.1-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  libevent 2.1.13-1
   python-yaml 6.0.5-1
-2 packages, 0.1 MB to fetch at most
+8 packages, 3.3 MB to fetch at most
 Fetching libyaml 0.2.7-1
+Fetching brotli 1.2.1-1
+Fetching gmp 6.3.0-1
+Fetching libtasn1 4.21.0-1
+Fetching nettle 4.0-1
+Fetching gnutls 3.8.14-1
+Fetching libevent 2.1.13-1
 Fetching python-yaml 6.0.5-1
 Installing libyaml 0.2.7-1
+Installing brotli 1.2.1-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing libevent 2.1.13-1
 Installing python-yaml 6.0.5-1
 == sources
 == build
@@ -56,12 +74,32 @@ Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
 Run-time dependency dl found: YES
 Run-time dependency libudev found: YES 263
 Run-time dependency yaml-0.1 found: YES 0.2.7
-Run-time dependency gnutls found: NO  (tried pkg-config and cmake)
-Run-time dependency libcrypto found: YES 3.5.10
+Run-time dependency gnutls found: YES 3.8.14
 Header "uchar.h" has symbol "mbrtoc16" skipped: feature android disabled
-Run-time dependency libevent_pthreads found: NO  (tried pkg-config)
+Run-time dependency libevent_pthreads found: YES 2.1.13-stable
+Run-time dependency libtiff-4 found: NO  (tried pkg-config and cmake)
+Run-time dependency GTest found: NO  (tried pkg-config and system)
+Looking for a fallback subproject for the dependency gtest
+Automatic wrap-based subproject downloading is disabled
+Subproject gtest is buildable: NO (disabling)
+Dependency gtest for host machine from subproject gtest found: NO (subproject failed to configure)
+Run-time dependency libdrm found: NO  (tried pkg-config and cmake)
+sdl2-config found: NO
+Run-time dependency sdl2 found: NO  (tried pkg-config, config-tool and cmake)
+Run-time dependency libjpeg found: NO  (tried pkg-config and cmake)
+Dependency qt6(modules: Core, Gui, OpenGL, OpenGLWidgets, Widgets) for host machine skipped: feature qcam disabled
+Dependency glib-2.0 for host machine skipped: feature gstreamer disabled
+Dependency gstreamer-video-1.0 for host machine skipped: feature gstreamer disabled
+Dependency gstreamer-allocators-1.0 for host machine skipped: feature gstreamer disabled
+Program python3 found: NO (disabled by: pycamera )
+Dependency pybind11 for host machine skipped: feature pycamera disabled
+Configuring libcamerify using configuration
+Program doxygen skipped: feature documentation disabled
+Program dot skipped: feature documentation disabled
+Program sphinx-build-3 sphinx-build skipped: feature documentation disabled
+Configuring config.h using configuration
 
-src/apps/meson.build:8:11: ERROR: Dependency "libevent_pthreads" not found (tried pkg-config)
+meson.build:291:8: ERROR: Problem encountered: Python module 'ply' not found
 
 A full log can be found at /build/work/libcamera/build/build/meson-logs/meson-log.txt
 emperor-build: libcamera: build failed
