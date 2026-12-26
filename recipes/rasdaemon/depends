@@ -2,3 +2,4 @@ glibc
 libtraceevent
 sqlite
 pciutils
+systemd-libs

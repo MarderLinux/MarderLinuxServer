@@ -1,4 +1,4 @@
-meson setup build --prefix=/usr --libdir=lib --sbindir=bin --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload -Dtests=false -Ddocs=false -Dmysql=disabled -Dpostgresql=disabled -Dsqlite3=enabled -Dabrt-report=disabled
+meson setup build --prefix=/usr --libdir=lib --sbindir=bin --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload -Dtests=false -Ddocs=false -Dmysql=disabled -Dpostgresql=disabled -Dsqlite3=enabled -Dsqlite3-database=/var/lib/rasdaemon/ras-mc_event.db -Dabrt-report=disabled
 meson compile -C build -j "$JOBS"
 DESTDIR="$1" meson install -C build --no-rebuild
 rm -rf "$1/var"

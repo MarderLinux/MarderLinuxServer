@@ -1,3 +1,4 @@
+touch ChangeLog
 sed -i '/^install-data-local:/,/^dist-hook:/{ /^dist-hook:/!d; }' Makefile.am
 autoreconf -fi
 ./configure $options --enable-tls
