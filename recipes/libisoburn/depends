@@ -4,3 +4,4 @@ libisofs
 libedit
 acl
 zlib
+readline

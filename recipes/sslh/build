@@ -1,0 +1,6 @@
+autoreconf -fi
+./configure --prefix=/usr
+make -j "$JOBS" sslh-fork sslh-select sslh-ev
+install -Dm755 sslh-fork "$1/usr/bin/sslh"
+install -Dm755 sslh-select "$1/usr/bin/sslh-select"
+install -Dm755 sslh-ev "$1/usr/bin/sslh-ev"

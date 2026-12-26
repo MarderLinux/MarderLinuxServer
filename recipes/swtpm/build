@@ -1,5 +1,5 @@
 NOCONFIGURE=1 ./autogen.sh
-./configure $options --with-openssl --with-tss-user=root --with-tss-group=root
+./configure $options --disable-tests --with-openssl --with-tss-user=root --with-tss-group=root
 make -j "$JOBS"
 make DESTDIR="$1" install
 rm -rf "$1/var"
