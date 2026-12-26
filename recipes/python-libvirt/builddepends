@@ -1,0 +1,5 @@
+python-pip
+python-setuptools
+python-wheel
+pkgconf
+libvirt

@@ -1,0 +1,9 @@
+glibc
+glib
+gtk3
+gnutls
+libgcrypt
+libgpg-error
+libx11
+zlib
+expat
