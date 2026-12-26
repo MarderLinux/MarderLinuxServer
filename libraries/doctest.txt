@@ -1,0 +1,3 @@
+status: ok
+version: 2.4.12-1
+package: doctest-2.4.12-1-x86_64.emperor.tar.zst, 67901 bytes, 11 files
