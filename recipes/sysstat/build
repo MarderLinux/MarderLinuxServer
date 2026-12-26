@@ -1,0 +1,3 @@
+./configure $options --disable-nls --disable-compress-manpg --enable-copy-only --with-systemdsystemunitdir=no --with-systemdsleepdir=no
+make
+make DESTDIR="$1" install

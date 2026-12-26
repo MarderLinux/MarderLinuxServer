@@ -1,0 +1,5 @@
+sed -i "s/4.23.9.0/4.25.9.0/" configure.ac
+autoreconf -fi
+./configure $options
+make
+make DESTDIR="$1" install
