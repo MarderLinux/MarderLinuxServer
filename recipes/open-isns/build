@@ -1,0 +1,4 @@
+./configure $options --with-security --without-slp --with-rundir=/run/isns --enable-shared --disable-static
+make
+make DESTDIR="$1" install
+rm -rf "$1/run" "$1/var"
