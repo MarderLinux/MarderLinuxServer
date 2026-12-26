@@ -1,0 +1,4 @@
+status: ok
+version: 5.7.0-1
+package: python-celery-5.7.0-1-any.emperor.tar.zst, 398648 bytes, 165 files
+program: /usr/bin/celery --version gives 120: Traceback (most recent call last):

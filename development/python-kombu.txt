@@ -1,0 +1,3 @@
+status: ok
+version: 5.7.0-1
+package: python-kombu-5.7.0-1-any.emperor.tar.zst, 201555 bytes, 84 files
