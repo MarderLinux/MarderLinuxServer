@@ -1,0 +1,4 @@
+status: ok
+version: 3.5.20-1
+package: libxpm-3.5.20-1-x86_64.emperor.tar.zst, 64119 bytes, 49 files
+program: /usr/bin/cxpm --version gives 1: Xpm Error: Cannot open file.

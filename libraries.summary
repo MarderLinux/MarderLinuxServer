@@ -1,7 +1,6 @@
-commit 10ea634cb69c8e207912c1270a096e7f45353254
-ok 72, failed 1
+commit f1461ed0cbd8906e0863702757dfbecdca107500
+ok 77, failed 0
 
-failed libxpresent 1.0.2-1 failed at: check of the recipe
 ok abseil-cpp 20260817.0-1 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-1 
@@ -45,7 +44,11 @@ ok libtheora 1.2.0-1
 ok libunwind 1.8.3-2 
 ok libvdpau 1.5-1 
 ok libwebsockets 4.3.5-4 
+ok libxaw 1.0.16-1 
 ok libxmp 4.7.4-1 
+ok libxpm 3.5.20-1 
+ok libxpresent 1.0.2-2 
+ok libxres 1.2.3-1 
 ok libyaml 0.2.7-1 
 ok mpg123 1.33.7-1 
 ok msgpack-c 7.0.2-1 
@@ -72,5 +75,6 @@ ok speexdsp 1.2.1-1
 ok tinyxml2 11.0.0-1 
 ok tomlplusplus 3.4.0-1 
 ok unixodbc 2.3.14-2 
+ok util-macros 1.20.2-1 
 ok vulkan-tools 1.4.372-3 
 ok vulkan-utility-libraries 1.4.372-3 
