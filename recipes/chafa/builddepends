@@ -2,3 +2,4 @@ pkgconf
 glib
 libpng
 libjpeg-turbo
+freetype

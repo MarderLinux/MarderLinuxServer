@@ -1,0 +1,4 @@
+patch -p1 < "$SOURCES/fix-wrong-include.patch"
+make -j "$JOBS" CXX="${CXX:-g++}"
+for p in gdisk cgdisk sgdisk fixparts; do install -Dm755 "$p" "$1/usr/bin/$p"; done
+for p in ./*.8; do install -Dm644 "$p" "$1/usr/share/man/man8/${p##*/}"; done
