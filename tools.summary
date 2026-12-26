@@ -1,6 +1,10 @@
-commit 1e57573cb5072fa880276174c9defb38d061c4b9
-ok 182, failed 0
+commit 3cf62e4bb3b3c1b6d577b9d517f84b0605d01eac
+ok 183, failed 4
 
+failed ttfautohint 1.8.4-1 failed at: build
+failed unpaper 7.0.0-1 failed at: build
+failed woff2 1.0.2-1 failed at: build
+failed yasm 1.3.0-1 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -174,6 +178,7 @@ ok weechat 4.10.0-4
 ok whois 5.6.6-1 
 ok wipe 2.3.1-1 
 ok xdelta3 3.2.2-2 
+ok xmlstarlet 1.7.0-1 
 ok xxhash 0.8.3-1 
 ok yq 4.4.5-1 
 ok yt-dlp 2026.12.12-1 

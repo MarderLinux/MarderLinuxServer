@@ -1,0 +1,124 @@
+status: failed
+version: 1.3.0-1
+failed at: build
+
+checking where the gettext function comes from... libc
+checking for GNU C Library... yes
+configure: Checking for Python
+checking for a Python interpreter with version >= 2.4... python
+checking for python... /usr/bin/python
+checking for python version... 3.1
+checking for python platform... linux
+checking for python script directory... ${prefix}/lib/python3.14/site-packages
+checking for python extension module directory... ${exec_prefix}/lib/python3.14/site-packages
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating po/Makefile.in
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libyasm-stdint.h commands
+config.status: creating libyasm-stdint.h : _YASM_LIBYASM_STDINT_H
+config.status: executing po-directories commands
+config.status: creating po/POTFILES
+config.status: creating po/Makefile
+configure: WARNING: unrecognized options: --disable-static
+Makefile:4062: warning: ignoring prerequisites on suffix rule definition
+gcc  -I.  \
+  -c -o genperf.o `test -f tools/genperf/genperf.c || echo './'`tools/genperf/genperf.c
+gcc  -I.  \
+  -c -o gp-perfect.o `test -f tools/genperf/perfect.c || echo './'`tools/genperf/perfect.c
+gcc  -I.  \
+  -c -o gp-phash.o `test -f libyasm/phash.c || echo './'`libyasm/phash.c
+gcc  -I.  \
+  -c -o gp-xmalloc.o `test -f libyasm/xmalloc.c || echo './'`libyasm/xmalloc.c
+tools/genperf/perfect.c: In function 'phash_log2':
+tools/genperf/perfect.c:65:6: warning: old-style function definition [-Wold-style-definition]
+   65 | ub4  phash_log2(val)
+      |      ^~~~~~~~~~
+gcc  -I.  \
+  -c -o gp-xstrdup.o `test -f libyasm/xstrdup.c || echo './'`libyasm/xstrdup.c
+gcc  -I.  \
+  -c -o re2c-main.o `test -f tools/re2c/main.c || echo './'`tools/re2c/main.c
+gcc  -I.  \
+  -c -o re2c-code.o `test -f tools/re2c/code.c || echo './'`tools/re2c/code.c
+gcc  -I.  \
+  -c -o re2c-dfa.o `test -f tools/re2c/dfa.c || echo './'`tools/re2c/dfa.c
+gcc  -I.  \
+  -c -o re2c-parser.o `test -f tools/re2c/parser.c || echo './'`tools/re2c/parser.c
+gcc  -I.  \
+  -c -o re2c-actions.o `test -f tools/re2c/actions.c || echo './'`tools/re2c/actions.c
+gcc  -I.  \
+  -c -o re2c-scanner.o `test -f tools/re2c/scanner.c || echo './'`tools/re2c/scanner.c
+gcc  -I.  \
+  -c -o re2c-mbo_getopt.o `test -f tools/re2c/mbo_getopt.c || echo './'`tools/re2c/mbo_getopt.c
+gcc  -I.  \
+  -c -o re2c-substr.o `test -f tools/re2c/substr.c || echo './'`tools/re2c/substr.c
+gcc  -I.  \
+  -c -o re2c-translate.o `test -f tools/re2c/translate.c || echo './'`tools/re2c/translate.c
+gcc  -I.  \
+  -c -o genmacro.o `test -f tools/genmacro/genmacro.c || echo './'`tools/genmacro/genmacro.c
+gcc -I.  -c -o genversion.o `test -f modules/preprocs/nasm/genversion.c || echo './'`modules/preprocs/nasm/genversion.c
+gcc -I.  -c -o genstring.o `test -f genstring.c || echo './'`genstring.c
+gcc -o genperf  genperf.o gp-perfect.o gp-phash.o gp-xmalloc.o gp-xstrdup.o 
+gcc -o re2c  re2c-main.o re2c-code.o re2c-dfa.o re2c-parser.o re2c-actions.o re2c-scanner.o re2c-mbo_getopt.o re2c-substr.o re2c-translate.o 
+gcc -o genversion  genversion.o 
+gcc -o genmacro  genmacro.o 
+./genperf x86insn_nasm.gperf x86insn_nasm.c
+./genperf x86insn_gas.gperf x86insn_gas.c
+./genversion version.mac
+./re2c -b -o gas-token.c ./modules/parsers/gas/gas-token.re
+gcc -o genstring  genstring.o 
+./re2c -b -o nasm-token.c ./modules/parsers/nasm/nasm-token.re
+./genmacro nasm-macros.c nasm_standard_mac ./modules/parsers/nasm/nasm-std.mac
+./genmacro nasm-version.c nasm_version_mac version.mac
+./genmacro win64-nasm.c win64_nasm_stdmac ./modules/objfmts/coff/win64-nasm.mac
+./genmacro win64-gas.c win64_gas_stdmac ./modules/objfmts/coff/win64-gas.mac
+./genstring license_msg license.c ./COPYING
+fail to map group of size 2 for tab size 512
+make  all-recursive
+make[1]: Entering directory '/build/work/yasm/build'
+Makefile:4062: warning: ignoring prerequisites on suffix rule definition
+Making all in po
+make[2]: Entering directory '/build/work/yasm/build/po'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/yasm/build/po'
+Making all in .
+make[2]: Entering directory '/build/work/yasm/build'
+Makefile:4062: warning: ignoring prerequisites on suffix rule definition
+./genperf ./modules/arch/x86/x86cpu.gperf x86cpu.c
+./genperf ./modules/arch/x86/x86regtmod.gperf x86regtmod.c
+./re2c -s -o lc3bid.c ./modules/arch/lc3b/lc3bid.re
+depbase=`echo gas-token.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -MT gas-token.o -MD -MP -MF $depbase.Tpo -c -o gas-token.o gas-token.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo nasm-token.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -MT nasm-token.o -MD -MP -MF $depbase.Tpo -c -o nasm-token.o nasm-token.c &&\
+mv -f $depbase.Tpo $depbase.Po
+gcc -I.  -c -o genmodule.o `test -f libyasm/genmodule.c || echo './'`libyasm/genmodule.c
+depbase=`echo modules/arch/x86/x86arch.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -MT modules/arch/x86/x86arch.o -MD -MP -MF $depbase.Tpo -c -o modules/arch/x86/x86arch.o modules/arch/x86/x86arch.c &&\
+mv -f $depbase.Tpo $depbase.Po
+In file included from modules/arch/x86/x86arch.h:30,
+                 from modules/arch/x86/x86arch.c:31:
+./libyasm/bitvect.h:86:32: error: cannot use keyword 'false' as enumeration constant
+   86 |         typedef enum boolean { false = FALSE, true = TRUE } boolean;
+      |                                ^~~~~
+./libyasm/bitvect.h:86:32: note: 'false' is a keyword with '-std=c23' onwards
+depbase=`echo modules/arch/x86/x86bc.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -MT modules/arch/x86/x86bc.o -MD -MP -MF $depbase.Tpo -c -o modules/arch/x86/x86bc.o modules/arch/x86/x86bc.c &&\
+mv -f $depbase.Tpo $depbase.Po
+make[2]: *** [Makefile:2809: modules/arch/x86/x86arch.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+In file included from modules/arch/x86/x86arch.h:30,
+                 from modules/arch/x86/x86bc.c:31:
+./libyasm/bitvect.h:86:32: error: cannot use keyword 'false' as enumeration constant
+   86 |         typedef enum boolean { false = FALSE, true = TRUE } boolean;
+      |                                ^~~~~
+./libyasm/bitvect.h:86:32: note: 'false' is a keyword with '-std=c23' onwards
+make[2]: *** [Makefile:2809: modules/arch/x86/x86bc.o] Error 1
+make[2]: Leaving directory '/build/work/yasm/build'
+make[1]: *** [Makefile:3052: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/yasm/build'
+make: *** [Makefile:2140: all] Error 2
+emperor-build: yasm: build failed
