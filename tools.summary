@@ -1,8 +1,7 @@
-commit 688243fbc2b3cf11dda475a8ce607580cef8db06
-ok 80, failed 2
+commit 980387ba63cabc601aa7b868da726c0f6c9eacb8
+ok 81, failed 1
 
-failed lua-luv 1.53.0.1-1 failed at: build
-failed neovim 0.12.2-1 failed at: packages for building
+failed neovim 0.12.2-1 failed at: test in a clean system
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
@@ -42,6 +41,7 @@ ok lrzip 0.660-2
 ok lshw 02.20-2 
 ok ltrace 0.7.3-1 
 ok lua-lpeg 1.1.0-1 
+ok lua-luv 1.53.0.1-2 
 ok luajit 2.1_p20251030-1 
 ok lzip 1.26-1 
 ok lzop 1.04-1 
