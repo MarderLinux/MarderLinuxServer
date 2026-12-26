@@ -1,0 +1,5 @@
+status: ok
+version: 4.1.0-1
+package: zydis-4.1.0-1-x86_64.emperor.tar.zst, 258425 bytes, 36 files
+program: /usr/bin/ZydisDisasm --version gives 1: Usage: /usr/bin/ZydisDisasm -[real|16|32|64] [input file]
+program: /usr/bin/ZydisInfo --version gives 4: Usage: /usr/bin/ZydisInfo <machine_mode> [stack_width] <hexbytes>

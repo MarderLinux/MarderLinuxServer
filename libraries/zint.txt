@@ -1,0 +1,4 @@
+status: ok
+version: 2.16.0-1
+package: zint-2.16.0-1-x86_64.emperor.tar.zst, 636023 bytes, 8 files
+program: /usr/bin/zint --version gives 0: Zint version 2.16.0 (no GS1 Syntax Engine)
