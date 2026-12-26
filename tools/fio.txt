@@ -1,124 +1,15 @@
-status: failed
-version: 3.43-1
-failed at: test in a clean system
-
-    CC engines/net.o
-    CC engines/ftruncate.o
-    CC engines/fileoperations.o
-    CC engines/exec.o
-    CC engines/page_fault.o
-    CC server.o
-    CC client.o
-    CC iolog.o
-    CC backend.o
-    CC libfio.o
-    CC flow.o
-    CC cconv.o
-    CC gettime-thread.o
-    CC helpers.o
-    CC json.o
-    CC idletime.o
-    CC td_error.o
-    CC profiles/tiobench.o
-    CC profiles/act.o
-    CC io_u_queue.o
-    CC filelock.o
-    CC workqueue.o
-    CC rate-submit.o
-    CC optgroup.o
-    CC helper_thread.o
-    CC steadystate.o
-    CC zone-dist.o
-    CC zbd.o
-    CC dedupe.o
-    CC dataplacement.o
-    CC sprandom.o
-    CC engines/posixaio.o
-    CC engines/falloc.o
-    CC engines/e4defrag.o
-    CC engines/splice.o
-    CC oslib/asprintf.o
-    CC engines/mtd.o
-    CC oslib/libmtd.o
-    CC oslib/libmtd_legacy.o
-    CC diskutil.o
-    CC fifo.o
-    CC blktrace.o
-    CC cgroup.o
-    CC trim.o
-    CC engines/sg.o
-    CC oslib/linux-dev-lookup.o
-    CC engines/io_uring.o
-    CC engines/nvme.o
-    CC engines/bsg.o
-    CC oslib/linux-blkzoned.o
-    CC engines/cmdprio.o
-    CC engines/http.o
-    CC fio.o
-    CC t/log.o
-    CC t/genzipf.o
-    CC oslib/strcasestr.o
-    CC oslib/strndup.o
-    CC t/btrace2fio.o
-    CC t/dedupe.o
-    CC t/debug.o
-    CC t/arch.o
-    CC t/verify-state.o
-    CC t/stest.o
-    CC t/ieee754.o
-    CC t/axmap.o
-    CC t/lfsr-test.o
-    CC t/gen-rand.o
-    CC t/memlock.o
-    CC t/read-to-pipe-async.o
-    CC t/io_uring.o
-  LINK fio
-  LINK t/fio-genzipf
-  LINK t/fio-btrace2fio
-  LINK t/fio-dedupe
-  LINK t/fio-verify-state
-  LINK t/stest
-  LINK t/ieee754
-  LINK t/axmap
-  LINK t/lfsr-test
-  LINK t/gen-rand
-  LINK t/memlock
-  LINK t/read-to-pipe-async
-  LINK t/io_uring
-install -m 755 -d /build/work/fio/stage/usr/bin
-install fio t/fio-genzipf t/fio-btrace2fio t/fio-dedupe t/fio-verify-state ./tools/fio_generate_plots ./tools/plot/fio2gnuplot ./tools/genfio ./tools/fiologparser.py ./tools/hist/fiologparser_hist.py ./tools/hist/fio-histo-log-pctiles.py ./tools/fio_jsonplus_clat2csv /build/work/fio/stage/usr/bin
-install -m 755 -d /build/work/fio/stage/usr/share/man/man1
-install -m 644 ./fio.1 /build/work/fio/stage/usr/share/man/man1
-install -m 644 ./tools/fio_generate_plots.1 /build/work/fio/stage/usr/share/man/man1
-install -m 644 ./tools/plot/fio2gnuplot.1 /build/work/fio/stage/usr/share/man/man1
-install -m 644 ./tools/hist/fiologparser_hist.py.1 /build/work/fio/stage/usr/share/man/man1
-install -m 755 -d /build/work/fio/stage/usr/share/fio
-install -m 644 ./tools/plot/*gpm /build/work/fio/stage/usr/share/fio/
-/build/output/fio-3.43-1-x86_64.emperor.tar.zst
-== test in a clean system
-  gcc-libs 16.2.0-1
-  zlib 1.4-1
-  fio 3.43-1
-3 packages, 1.5 MB to fetch at most
-Installing gcc-libs 16.2.0-1
-Installing zlib 1.4-1
-Installing fio 3.43-1
-Installed without conflicts.
-missing library: /usr/bin/fio
-/usr/bin/fio: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/fio-btrace2fio
-/usr/bin/fio-btrace2fio: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/fio-dedupe
-/usr/bin/fio-dedupe: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/fio-genzipf
-/usr/bin/fio-genzipf: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing program: /usr/bin/fio-histo-log-pctiles.py needs /usr/bin/python3
-missing library: /usr/bin/fio-verify-state
-/usr/bin/fio-verify-state: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing program: /usr/bin/fio2gnuplot needs /usr/bin/python3
-missing program: /usr/bin/fio_generate_plots needs /bin/sh
-missing program: /usr/bin/fio_jsonplus_clat2csv needs /usr/bin/python3
-missing program: /usr/bin/fiologparser.py needs /usr/bin/python3
-missing program: /usr/bin/fiologparser_hist.py needs /usr/bin/python3
-missing program: /usr/bin/genfio needs /bin/bash
-Add the packages with these files to depends.
+status: ok
+version: 3.43-2
+package: fio-3.43-2-x86_64.emperor.tar.zst, 568185 bytes, 20 files
+program: /usr/bin/fio --version gives 0: fio-3.43
+program: /usr/bin/fio-btrace2fio --version gives 1: /usr/bin/fio-btrace2fio: invalid option -- '-'
+program: /usr/bin/fio-dedupe --version gives 1: /usr/bin/fio-dedupe: invalid option -- '-'
+program: /usr/bin/fio-genzipf --version gives 1: /usr/bin/fio-genzipf: invalid option -- '-'
+program: /usr/bin/fio-histo-log-pctiles.py --version gives 127: chroot: failed to run command '/usr/bin/fio-histo-log-pctiles.py': No such file or directory (os error 2)
+program: /usr/bin/fio-verify-state --version gives 1: open --version: No such file or directory
+program: /usr/bin/fio2gnuplot --version gives 127: chroot: failed to run command '/usr/bin/fio2gnuplot': No such file or directory (os error 2)
+program: /usr/bin/fio_generate_plots --version gives 1: You need gnuplot installed to generate graphs
+program: /usr/bin/fio_jsonplus_clat2csv --version gives 127: chroot: failed to run command '/usr/bin/fio_jsonplus_clat2csv': No such file or directory (os error 2)
+program: /usr/bin/fiologparser.py --version gives 127: chroot: failed to run command '/usr/bin/fiologparser.py': No such file or directory (os error 2)
+program: /usr/bin/fiologparser_hist.py --version gives 127: chroot: failed to run command '/usr/bin/fiologparser_hist.py': No such file or directory (os error 2)
+program: /usr/bin/genfio --version gives 127: /usr/bin/genfio: line 25: mktemp: command not found

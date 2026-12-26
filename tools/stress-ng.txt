@@ -1,9 +1,7 @@
 status: failed
-version: 0.22.03-1
+version: 0.22.03-2
 failed at: test in a clean system
 
-CC stress-sctp.c
-CC stress-schedmix.c
 CC stress-schedpolicy.c
 CC stress-seal.c
 CC stress-seccomp.c
@@ -65,8 +63,8 @@ CC stress-stream.c
 CC stress-strnum.c
 CC stress-swap.c
 CC stress-switch.c
-CC stress-syncload.c
 CC stress-sync-file.c
+CC stress-syncload.c
 CC stress-sysbadaddr.c
 CC stress-syscall.c
 CC stress-sysinfo.c
@@ -111,14 +109,16 @@ mkdir -p /build/work/stress-ng/stage/usr/share/doc/stress-ng/example-jobs
 cp -r example-jobs/*.job /build/work/stress-ng/stage/usr/share/doc/stress-ng/example-jobs
 mkdir -p /build/work/stress-ng/stage/usr/share/bash-completion/completions
 cp bash-completion/stress-ng /build/work/stress-ng/stage/usr/share/bash-completion/completions
-/build/output/stress-ng-0.22.03-1-x86_64.emperor.tar.zst
+/build/output/stress-ng-0.22.03-2-x86_64.emperor.tar.zst
 == test in a clean system
   gcc-libs 16.2.0-1
-  stress-ng 0.22.03-1
-2 packages, 1.4 MB to fetch at most
+  libxcrypt 4.5.2-1
+  stress-ng 0.22.03-2
+3 packages, 1.5 MB to fetch at most
 Installing gcc-libs 16.2.0-1
-Installing stress-ng 0.22.03-1
+Installing libxcrypt 4.5.2-1
+Installing stress-ng 0.22.03-2
 Installed without conflicts.
 missing library: /usr/bin/stress-ng
-/usr/bin/stress-ng: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+/usr/bin/stress-ng: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

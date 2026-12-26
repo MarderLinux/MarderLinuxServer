@@ -1,45 +1,4 @@
-status: failed
-version: 02.20-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-make -C src all
-make[1]: Entering directory '/build/work/lshw/build/src'
-make -C core all
-make[2]: Entering directory '/build/work/lshw/build/src/core'
-g++ -g -Wall -g -I./core/ -DPREFIX=\"/usr\" -DSBINDIR=\"/usr/sbin\" -DMANDIR=\"/usr/share/man\" -DDATADIR=\"/usr/share\" -DVERSION=\"B.02.20\"  -DNONLS -DZLIB  -c hw.cc -o hw.o
-g++ -g -Wall -g -I./core/ -DPREFIX=\"/usr\" -DSBINDIR=\"/usr/sbin\" -DMANDIR=\"/usr/share/man\" -DDATADIR=\"/usr/share\" -DVERSION=\"B.02.20\"  -DNONLS -DZLIB  -c main.cc -o main.o
-g++ -g -Wall -g -I./core/ -DPREFIX=\"/usr\" -DSBINDIR=\"/usr/sbin\" -DMANDIR=\"/usr/share/man\" -DDATADIR=\"/usr/share\" -DVERSION=\"B.02.20\"  -DNONLS -DZLIB  -c lshw.cc -o lshw.o
-g++ -g -Wall -g -I./core/ -DPREFIX=\"/usr\" -DSBINDIR=\"/usr/sbin\" -DMANDIR=\"/usr/share/man\" -DDATADIR=\"/usr/share\" -DVERSION=\"B.02.20\"  -DNONLS -DZLIB  -c print.cc -o print.o
-In file included from /usr/include/features.h:540,
-                 from /usr/include/c++/16.2.0/x86_64-moth-linux-gnu/bits/os_defines.h:39,
-                 from /usr/include/c++/16.2.0/x86_64-moth-linux-gnu/bits/c++config.h:733,
-                 from /usr/include/c++/16.2.0/bits/requires_hosted.h:31,
-                 from /usr/include/c++/16.2.0/string:40,
-                 from hw.h:4,
-                 from print.h:4,
-                 from print.cc:10:
-/usr/include/libintl.h:82:52: error: expected unqualified-id before 'noexcept'
-   82 | extern char *textdomain (const char *__domainname) __THROW;
-      |                                                    ^~~~~~~
-/usr/include/libintl.h:87:53: error: expected unqualified-id before 'noexcept'
-   87 |                              const char *__dirname) __THROW;
-      |                                                     ^~~~~~~
-g++ -g -Wall -g -I./core/ -DPREFIX=\"/usr\" -DSBINDIR=\"/usr/sbin\" -DMANDIR=\"/usr/share/man\" -DDATADIR=\"/usr/share\" -DVERSION=\"B.02.20\"  -DNONLS -DZLIB  -c mem.cc -o mem.o
-gzip -n9 -c pci.ids > pci.ids.gz
-make[2]: *** [Makefile:23: print.o] Error 1
-gzip -n9 -c usb.ids > usb.ids.gz
-make[2]: *** Waiting for unfinished jobs....
-gzip -n9 -c oui.txt > oui.txt.gz
-gzip -n9 -c manuf.txt > manuf.txt.gz
-gzip -n9 -c pnp.ids > pnp.ids.gz
-gzip -n9 -c pnpid.txt > pnpid.txt.gz
-make[2]: Leaving directory '/build/work/lshw/build/src/core'
-make[1]: *** [Makefile:74: core] Error 2
-make[1]: Leaving directory '/build/work/lshw/build/src'
-make: *** [Makefile:6: all] Error 2
-emperor-build: lshw: build failed
+status: ok
+version: 02.20-2
+package: lshw-02.20-2-x86_64.emperor.tar.zst, 2345115 bytes, 12 files
+program: /usr/bin/lshw --version gives 1: Hardware Lister (lshw) - B.02.20
