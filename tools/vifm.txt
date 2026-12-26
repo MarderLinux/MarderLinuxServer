@@ -1,0 +1,124 @@
+status: failed
+version: 0.14.5-1
+failed at: build
+
+  CC       modes/modes.o
+  CC       modes/more.o
+  CC       modes/normal.o
+  CC       modes/view.o
+  CC       modes/visual.o
+  CC       ui/cancellation.o
+  CC       ui/color_manager.o
+  CC       ui/colored_line.o
+  CC       ui/color_scheme.o
+  CC       ui/column_view.o
+  CC       ui/escape.o
+  CC       ui/fileview.o
+  CC       ui/quickview.o
+  CC       ui/statusbar.o
+  CC       ui/statusline.o
+  CC       ui/tabs.o
+  CC       ui/ui.o
+  CC       utils/cancellation.o
+  CC       utils/dynarray.o
+  CC       utils/env.o
+  CC       utils/event_nix.o
+  CC       utils/file_streams.o
+  CC       utils/filemon.o
+  CC       utils/filter.o
+  CC       utils/fs.o
+  CC       utils/fsdata.o
+  CC       utils/fsddata.o
+  CC       utils/fswatch_nix.o
+  CC       utils/globs.o
+  CC       utils/gmux_nix.o
+  CC       utils/hist.o
+  CC       utils/int_stack.o
+  CC       utils/log.o
+  CC       utils/matcher.o
+  CC       utils/matchers.o
+  CC       utils/mem.o
+  CC       utils/parson.o
+  CC       utils/path.o
+  CC       utils/regexp.o
+  CC       utils/selector_nix.o
+  CC       utils/shmem_nix.o
+  CC       utils/str.o
+  CC       utils/string_array.o
+  CC       utils/trie.o
+  CC       utils/utf8.o
+  CC       utils/utf8proc.o
+  CC       utils/utils.o
+  CC       utils/utils_nix.o
+  GEN      tags.c
+  CC       compile_info.o
+  CC       tags.o
+  CC       version.o
+  CCLD     vifm
+make[1]: Leaving directory '/build/work/vifm/build/src'
+make[1]: Entering directory '/build/work/vifm/build'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/build/work/vifm/build'
+Making install in src
+make[1]: Entering directory '/build/work/vifm/build/src'
+  GEN      ../data/vifm-help.txt
+make[2]: Entering directory '/build/work/vifm/build/src'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/bash-completion/completions'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/applications'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/pixmaps'
+ /usr/bin/install -c -m 644 ../data/shell-completion/bash/vifm '/build/work/vifm/stage/usr/share/bash-completion/completions'
+ /usr/bin/install -c -m 644 ../data/graphics/vifm.png '/build/work/vifm/stage/usr/share/pixmaps'
+ /usr/bin/install -c vifm-pause vifm-screen-split vifm-convert-dircolors '/build/work/vifm/stage/usr/bin'
+ /usr/bin/install -c -m 644 ../data/vifm.desktop '/build/work/vifm/stage/usr/share/applications'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/doc/vifm'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/fish/vendor_completions.d'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/etc/vifm/colors'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/icons/hicolor/128x128/apps'
+ /usr/bin/install -c -m 644 ../AUTHORS ../BUGS ../COPYING ../ChangeLog ../ChangeLog.LuaAPI ../FAQ ../INSTALL ../NEWS ../README ../TODO '/build/work/vifm/stage/usr/share/doc/vifm'
+ /usr/bin/install -c -m 644 ../data/colors/Default-256.vifm '/build/work/vifm/stage/etc/vifm/colors'
+ /usr/bin/install -c -m 644 ../data/graphics/vifm.png '/build/work/vifm/stage/usr/share/icons/hicolor/128x128/apps'
+ /usr/bin/install -c -m 644 ../data/shell-completion/fish/vifm.fish '/build/work/vifm/stage/usr/share/fish/vendor_completions.d'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/icons/hicolor/scalable/apps'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/colors'
+ /usr/bin/install -c -m 644 ../data/graphics/vifm.svg '/build/work/vifm/stage/usr/share/icons/hicolor/scalable/apps'
+ /usr/bin/install -c ../data/vifm-media '/build/work/vifm/stage/usr/share/vifm'
+ /usr/bin/install -c -m 644 ../data/vifmrc '/build/work/vifm/stage/usr/share/vifm'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim/autoload/vifm'
+ /usr/bin/install -c -m 644 ../data/colors/astrell-root.vifm ../data/colors/astrell-user.vifm ../data/colors/dmilith-root.vifm ../data/colors/dmilith-user.vifm ../data/colors/istib-solarized-dark.vifm ../data/colors/juef-zenburn.vifm ../data/colors/reicheltd-light.vifm ../data/colors/Default-256.vifm '/build/work/vifm/stage/usr/share/vifm/colors'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim/doc'
+ /usr/bin/install -c -m 644 ../data/vim/autoload/vifm/colorconv.vim ../data/vim/autoload/vifm/edit.vim ../data/vim/autoload/vifm/globals.vim '/build/work/vifm/stage/usr/share/vifm/vim/autoload/vifm'
+ /usr/bin/install -c -m 644 ../data/vim/doc/plugin/vifm-plugin.txt '/build/work/vifm/stage/usr/share/vifm/vim/doc'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim/ftdetect'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim/ftplugin'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim/plugin'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim/syntax'
+ /usr/bin/install -c -m 644 ../data/vim/ftdetect/vifm.vim ../data/vim/ftdetect/vifm-rename.vim '/build/work/vifm/stage/usr/share/vifm/vim/ftdetect'
+ /usr/bin/install -c -m 644 ../data/vim/ftplugin/vifm.vim ../data/vim/ftplugin/vifm-cmdedit.vim ../data/vim/ftplugin/vifm-edit.vim ../data/vim/ftplugin/vifm-rename.vim ../data/vim/ftplugin/mail_vifm.vim '/build/work/vifm/stage/usr/share/vifm/vim/ftplugin'
+ /usr/bin/install -c -m 644 ../data/vim/plugin/vifm.vim '/build/work/vifm/stage/usr/share/vifm/vim/plugin'
+ /usr/bin/install -c -m 644 ../data/vim/syntax/vifm.vim '/build/work/vifm/stage/usr/share/vifm/vim/syntax'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim-doc/doc'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/zsh/site-functions'
+  GEN      ../data/vifm-help.txt
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 ../data/vim/doc/app/vifm-app.txt ../data/vim/doc/app/vifm-lua.txt '/build/work/vifm/stage/usr/share/vifm/vim-doc/doc'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim/doc'
+ /usr/bin/install -c -m 644 ../data/shell-completion/zsh/_vifm '/build/work/vifm/stage/usr/share/zsh/site-functions'
+ /usr/bin/install -c -m 644 ../data/vim/doc/plugin/tags '/build/work/vifm/stage/usr/share/vifm/vim/doc'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm/vim-doc/doc'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/bin'
+ /usr/bin/install -c -m 644 ../data/man/vifm.1 ../data/man/vifm-pause.1 ../data/man/vifm-screen-split.1 ../data/man/vifm-convert-dircolors.1 '/build/work/vifm/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 ../data/vim/doc/app/tags '/build/work/vifm/stage/usr/share/vifm/vim-doc/doc'
+ /usr/bin/mkdir -p '/build/work/vifm/stage/usr/share/vifm'
+  /usr/bin/install -c vifm '/build/work/vifm/stage/usr/bin'
+ /usr/bin/install -c -m 644 ./../data/vifm-help.txt '/build/work/vifm/stage/usr/share/vifm'
+install: cannot stat './../data/vifm-help.txt': No such file or directory
+make[2]: *** [Makefile:2348: install-nodist_pkgdataDATA] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: Leaving directory '/build/work/vifm/build/src'
+make[1]: *** [Makefile:2698: install-am] Error 2
+make[1]: Leaving directory '/build/work/vifm/build/src'
+make: *** [Makefile:396: install-recursive] Error 1
+emperor-build: vifm: build failed

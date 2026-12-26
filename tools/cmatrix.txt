@@ -1,0 +1,4 @@
+status: ok
+version: 2.0-1
+package: cmatrix-2.0-1-x86_64.emperor.tar.zst, 22106 bytes, 3 files
+program: /usr/bin/cmatrix --version gives 0:  Usage: cmatrix -[abBcfhlsmVx] [-u delay] [-C color]
