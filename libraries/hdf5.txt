@@ -1,8 +1,8 @@
 status: ok
-version: 2.2.0-2
-package: hdf5-2.2.0-2-x86_64.emperor.tar.zst, 5557061 bytes, 147 files
-program: /usr/bin/h5c++ --version gives 127: /usr/bin/h5c++: line 48: dirname: command not found
-program: /usr/bin/h5cc --version gives 127: /usr/bin/h5cc: line 48: dirname: command not found
+version: 2.2.0-3
+package: hdf5-2.2.0-3-x86_64.emperor.tar.zst, 5556926 bytes, 147 files
+program: /usr/bin/h5c++ --version gives 1: /usr/bin/h5c++: line 233: pkg-config: command not found
+program: /usr/bin/h5cc --version gives 1: /usr/bin/h5cc: line 233: pkg-config: command not found
 program: /usr/bin/h5clear --version gives 0: h5clear: Version 2.2.0
 program: /usr/bin/h5copy --version gives 0: h5copy: Version 2.2.0
 program: /usr/bin/h5debug --version gives 1: cannot open file

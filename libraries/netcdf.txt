@@ -1,63 +1,55 @@
 status: failed
-version: 4.10.1-1
+version: 4.10.1-2
 failed at: test in a clean system
 
-[ 79%] Building C object ncgen/CMakeFiles/ncgen.dir/genbin.c.o
-[ 80%] Building C object ncdump/CMakeFiles/ncdump.dir/dumplib.c.o
-[ 80%] Building C object ncdump/CMakeFiles/nccopy.dir/dimmap.c.o
-[ 80%] Building C object ncgen/CMakeFiles/ncgen.dir/genc.c.o
-[ 81%] Building C object ncdump/CMakeFiles/nccopy.dir/list.c.o
-[ 81%] Linking C executable nccopy
-[ 81%] Built target nccopy
-[ 81%] Building C object ncdump/CMakeFiles/ncdump.dir/indent.c.o
 [ 82%] Building C object ncdump/CMakeFiles/ncvalidator.dir/ncvalidator.c.o
-[ 82%] Linking C executable ncgen3
 [ 83%] Building C object ncgen/CMakeFiles/ncgen.dir/genchar.c.o
+[ 83%] Linking C executable ncgen3
 [ 83%] Built target ncgen3
-[ 84%] Building C object ncdump/CMakeFiles/ncpathcvt.dir/ncpathcvt.c.o
+[ 84%] Building C object ncdump/CMakeFiles/ncdump.dir/nctime0.c.o
 [ 84%] Building C object ncgen/CMakeFiles/ncgen.dir/generate.c.o
-[ 84%] Linking C executable ncpathcvt
-[ 84%] Built target ncpathcvt
-[ 85%] Building C object ncdump/CMakeFiles/ncdump.dir/nctime0.c.o
-[ 86%] Building C object ncgen/CMakeFiles/ncgen.dir/generr.c.o
-[ 86%] Building C object ncdump/CMakeFiles/ncfilteravail.dir/ncfilteravail.c.o
-[ 87%] Building C object ncdump/CMakeFiles/ncdump.dir/utils.c.o
+[ 85%] Building C object ncdump/CMakeFiles/ncpathcvt.dir/ncpathcvt.c.o
+[ 86%] Building C object ncdump/CMakeFiles/ncdump.dir/utils.c.o
 /build/work/netcdf/build/ncdump/utils.c: In function 'nc_inq_dimid2':
 /build/work/netcdf/build/ncdump/utils.c:314:16: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   314 |     char *sp = strrchr(dimname, '/');
       |                ^~~~~~~
-[ 88%] Linking C executable ncfilteravail
-[ 88%] Linking C executable ncvalidator
-[ 88%] Built target ncfilteravail
+[ 86%] Linking C executable ncpathcvt
+[ 86%] Built target ncpathcvt
+[ 86%] Building C object ncdump/CMakeFiles/ncdump.dir/nciter.c.o
+[ 87%] Building C object ncgen/CMakeFiles/ncgen.dir/generr.c.o
+[ 87%] Linking C executable ncvalidator
+[ 87%] Building C object ncdump/CMakeFiles/ncfilteravail.dir/ncfilteravail.c.o
+[ 87%] Built target ncvalidator
+[ 88%] Building C object ncdump/CMakeFiles/echon.dir/echon.c.o
 [ 88%] Building C object ncgen/CMakeFiles/ncgen.dir/genf77.c.o
-[ 88%] Building C object ncdump/CMakeFiles/ncdump.dir/nciter.c.o
-[ 88%] Built target ncvalidator
-[ 89%] Building C object ncgen/CMakeFiles/ncgen.dir/genj.c.o
-[ 90%] Building C object ncdump/CMakeFiles/echon.dir/echon.c.o
-[ 91%] Linking C executable ncdump
+[ 89%] Linking C executable ncdump
+[ 90%] Linking C executable ncfilteravail
+[ 90%] Built target ncdump
+[ 91%] Building C object ncgen/CMakeFiles/ncgen.dir/genj.c.o
 [ 91%] Linking C executable echon
-[ 91%] Built target ncdump
+[ 91%] Built target ncfilteravail
 [ 91%] Building C object ncgen/CMakeFiles/ncgen.dir/genlib.c.o
-[ 92%] Building C object ncdump/CMakeFiles/nc4print.dir/nc4print.c.o
-[ 92%] Built target echon
-[ 93%] Building C object ncgen/CMakeFiles/ncgen.dir/getfill.c.o
-[ 93%] Building C object ncgen/CMakeFiles/ncgen.dir/jdata.c.o
+[ 91%] Built target echon
+[ 92%] Building C object ncgen/CMakeFiles/ncgen.dir/getfill.c.o
+[ 93%] Building C object ncdump/CMakeFiles/nc4print.dir/nc4print.c.o
 [ 93%] Building C object ncdump/CMakeFiles/nc4print.dir/nc4printer.c.o
-[ 94%] Building C object ncgen/CMakeFiles/ncgen.dir/list.c.o
-[ 94%] Building C object ncgen/CMakeFiles/ncgen.dir/main.c.o
-[ 95%] Building C object ncdump/CMakeFiles/printfqn.dir/printfqn.c.o
-[ 96%] Building C object ncdump/CMakeFiles/nchdf5version.dir/nchdf5version.c.o
-[ 97%] Building C object ncgen/CMakeFiles/ncgen.dir/ncgeny.c.o
-[ 97%] Linking C executable nchdf5version
-[ 98%] Linking C executable printfqn
-[ 98%] Built target nchdf5version
-[ 98%] Built target printfqn
-[ 99%] Building C object ncgen/CMakeFiles/ncgen.dir/util.c.o
-[ 99%] Building C object ncgen/CMakeFiles/ncgen.dir/semantics.c.o
+[ 94%] Building C object ncdump/CMakeFiles/printfqn.dir/printfqn.c.o
+[ 94%] Building C object ncgen/CMakeFiles/ncgen.dir/jdata.c.o
+[ 95%] Building C object ncdump/CMakeFiles/nchdf5version.dir/nchdf5version.c.o
+[ 96%] Linking C executable printfqn
+[ 96%] Linking C executable nchdf5version
+[ 97%] Building C object ncgen/CMakeFiles/ncgen.dir/list.c.o
+[ 97%] Built target printfqn
+[ 97%] Building C object ncgen/CMakeFiles/ncgen.dir/main.c.o
+[ 97%] Built target nchdf5version
+[ 98%] Building C object ncgen/CMakeFiles/ncgen.dir/ncgeny.c.o
 ncgen.y: In function 'installin':
 ncgen.y:1003:14: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
  1003 |     sp->name = nulldup(sname);
       |              ^
+[ 98%] Building C object ncgen/CMakeFiles/ncgen.dir/semantics.c.o
+[ 99%] Building C object ncgen/CMakeFiles/ncgen.dir/util.c.o
 [100%] Linking C executable nc4print
 [100%] Built target nc4print
 [100%] Linking C executable ncgen
@@ -95,30 +87,38 @@ ncgen.y:1003:14: warning: assignment discards 'const' qualifier from pointer tar
 -- Installing: /build/work/netcdf/stage/usr/lib/cmake/netCDF/netCDFTargets-release.cmake
 -- Installing: /build/work/netcdf/stage/usr/lib/cmake/netCDF/netCDFConfig.cmake
 -- Installing: /build/work/netcdf/stage/usr/lib/cmake/netCDF/netCDFConfigVersion.cmake
-/build/output/netcdf-4.10.1-1-x86_64.emperor.tar.zst
+/build/output/netcdf-4.10.1-2-x86_64.emperor.tar.zst
 == test in a clean system
   gcc-libs 16.2.0-1
   zlib 1.4-1
   ncurses 6.6-1
   bash 5.3-3
-  hdf5 2.2.0-2
-  netcdf 4.10.1-1
-6 packages, 4.7 MB to fetch at most
+  openssl 3.5.10-1
+  coreutils 9.12-1
+  hdf5 2.2.0-3
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  netcdf 4.10.1-2
+10 packages, 12.3 MB to fetch at most
 Installing gcc-libs 16.2.0-1
 Installing zlib 1.4-1
 Installing ncurses 6.6-1
 Installing bash 5.3-3
-Installing hdf5 2.2.0-2
-Installing netcdf 4.10.1-1
+Installing openssl 3.5.10-1
+Installing coreutils 9.12-1
+Installing hdf5 2.2.0-3
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing netcdf 4.10.1-2
 Installed without conflicts.
 missing library: /usr/bin/nccopy
-/usr/bin/nccopy: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
+/usr/bin/nccopy: error while loading shared libraries: libbz2.so.1.0: cannot open shared object file: No such file or directory
 missing library: /usr/bin/ncdump
-/usr/bin/ncdump: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
+/usr/bin/ncdump: error while loading shared libraries: libbz2.so.1.0: cannot open shared object file: No such file or directory
 missing library: /usr/bin/ncgen
-/usr/bin/ncgen: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
+/usr/bin/ncgen: error while loading shared libraries: libbz2.so.1.0: cannot open shared object file: No such file or directory
 missing library: /usr/bin/ncgen3
-/usr/bin/ncgen3: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
+/usr/bin/ncgen3: error while loading shared libraries: libbz2.so.1.0: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libnetcdf.so.22
-/usr/lib/libnetcdf.so.22: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
+/usr/lib/libnetcdf.so.22: error while loading shared libraries: libbz2.so.1.0: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.
