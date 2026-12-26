@@ -1,0 +1,8 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("platlib"))')
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$site" -DSKBUILD_PROJECT_NAME=pyzmq -DPYZMQ_NO_BUNDLE=ON -DPYZMQ_LIBZMQ_RPATH=OFF
+cmake --build build --target pyzmq --parallel "${JOBS:-2}"
+mkdir -p "$1$site"
+cp -R zmq "$1$site/"
+DESTDIR="$1" cmake --install build --component pyzmq
+mkdir -p "$1$site/pyzmq-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: pyzmq\nVersion: %s\n' "$version" > "$1$site/pyzmq-$version.dist-info/METADATA"

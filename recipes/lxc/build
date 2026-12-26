@@ -1,0 +1,9 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --buildtype=release -Dapparmor=false -Dselinux=false -Ddbus=false -Dman=false -Dspecfile=false -Dinstall-init-files=false -Dinit-script=[]
+meson compile -C build
+DESTDIR="$1" meson install -C build
+rm -rf "$1/var" "$1/run"
+find "$1" -type f -name lxc-user-nic -exec chmod u-s {} +
+if [ -n "$(find "$1" -type f -perm /6000 -print)" ]; then
+    echo "Unexpected setuid or setgid files" >&2
+    exit 1
+fi
