@@ -1,0 +1,13 @@
+meson
+ninja
+pkgconf
+intltool
+glibc
+glib
+gtk3
+xfce4-panel
+libxfce4ui
+libxfce4util
+xfconf
+libx11
+libxtst

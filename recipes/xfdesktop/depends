@@ -1,0 +1,14 @@
+glibc
+gtk3
+glib
+libxfce4util
+libxfce4ui
+libxfce4windowing
+xfconf
+exo
+garcon
+thunar
+libnotify
+libx11
+yaml
+hicolor-icon-theme
