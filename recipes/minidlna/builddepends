@@ -1,0 +1,13 @@
+patch
+autoconf
+automake
+libtool
+ffmpeg
+flac
+libexif
+libid3tag
+libjpeg-turbo
+libogg
+libvorbis
+sqlite
+zlib

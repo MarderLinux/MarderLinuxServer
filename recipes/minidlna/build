@@ -1,0 +1,9 @@
+patch -p1 < "$SOURCES/libav-fix.patch"
+patch -p1 < "$SOURCES/ffmpeg7.patch"
+sh autogen.sh
+export CFLAGS="${CFLAGS:-} -fcommon"
+./configure $options --with-db-path=/var/lib/minidlna --with-log-path=/var/log/minidlna
+make -j "$JOBS"
+make DESTDIR="$1" install
+mkdir -p "$1/etc"
+printf '\nnetwork_interface=lo\n' >> "$1/etc/minidlna.conf"
