@@ -1,3 +1,4 @@
+sed -i 's/abort_compress[[:space:]]*ARGS((void))/abort_compress ARGS((int))/' compress.c
 sed -i 's/define[[:space:]]*SIG_TYPE[[:space:]]*void (\*)()/define SIG_TYPE void (*)(int)/; s/^abort_compress()$/abort_compress(int sig)/; s/abort_compress();/abort_compress(0);/g' compress.c
 make compress
 install -Dm755 compress "$1/usr/bin/compress"
