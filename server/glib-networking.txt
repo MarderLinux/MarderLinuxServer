@@ -1,6 +1,67 @@
 status: failed
-version: 2.90.1-1
-failed at: check of the recipe
+version: 2.90.1-2
+failed at: build
 
 == check of the recipe
-glib-networking: there is no recipe p11-kit in depends
+== packages for building
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
+  brotli 1.2.1-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  libgpg-error 1.62-1
+  libgcrypt 1.12.5-1
+10 packages, 10.3 MB to fetch at most
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
+Fetching brotli 1.2.1-1
+Fetching gmp 6.3.0-1
+Fetching libtasn1 4.21.0-1
+Fetching nettle 4.0-1
+Fetching gnutls 3.8.14-1
+Fetching libgpg-error 1.62-1
+Fetching libgcrypt 1.12.5-1
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
+Installing brotli 1.2.1-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing libgpg-error 1.62-1
+Installing libgcrypt 1.12.5-1
+No schema files found: doing nothing.
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/glib-networking/build
+Build dir: /build/work/glib-networking/build/build
+Build type: native build
+Project name: glib-networking
+Project version: 2.90.1
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Werror=declaration-after-statement: YES 
+Compiler for C supports arguments -Werror=implicit-function-declaration: YES 
+Compiler for C supports link arguments -Wl,--version-script,/build/work/glib-networking/build/glib-networking.map: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency gobject-2.0 found: YES 2.90.3
+Run-time dependency gmodule-2.0 found: YES 2.90.3
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency libproxy-1.0 found: NO  (tried pkg-config)
+
+meson.build:71:15: ERROR: Dependency "libproxy-1.0" not found (tried pkg-config)
+
+A full log can be found at /build/work/glib-networking/build/build/meson-logs/meson-log.txt
+emperor-build: glib-networking: build failed
