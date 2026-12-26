@@ -1,3 +1,4 @@
+sed -i 's/^cpu_threads = .*/cpu_threads = 0/' setup.py
 export PIP_NO_INDEX=1
 export BORG_LIBLZ4_PREFIX=/usr/include BORG_LIBZSTD_PREFIX=/usr/include BORG_LIBXXHASH_PREFIX=/usr/include BORG_OPENSSL_PREFIX=/usr/include/openssl BORG_LIBACL_PREFIX=/usr/include
 sed -i 's/<=1.2.1/<=1.2.4/g' pyproject.toml
