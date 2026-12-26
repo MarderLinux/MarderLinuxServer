@@ -1,13 +1,16 @@
-commit dd523df829447373be0a118f2d7255182cfccac1
-ok 140, failed 18
+commit d8f74775ecfbe38fea6c927131f51dac286bd4cc
+ok 142, failed 23
 
 failed at-spi2-core-introspection 2.62.2-1 failed at: packages for building
 failed audacity 3.7.8-1 failed at: build
+failed blueman 2.4.6-1 failed at: packages for building
+failed dconf 51.0-1 failed at: build
 failed enchant2 2.8.15-1 failed at: build
 failed gdk-pixbuf-introspection 2.44.8-1 failed at: packages for building
 failed glib-introspection 2.90.3-1 failed at: test in a clean system
 failed gspell 1.14.6-1 failed at: packages for building
 failed gtk3-introspection 3.24.52-1 failed at: packages for building
+failed gtksourceview4 4.8.4-1 failed at: packages for building
 failed harfbuzz-introspection 15.2.0-1 failed at: packages for building
 failed inkscape 1.4.2-1 failed at: check of the recipe
 failed lib2geom 1.4-1 failed at: check of the recipe
@@ -17,8 +20,10 @@ failed librevenge 0.0.6-1 failed at: build
 failed libvisio 0.1.11-1 failed at: packages for building
 failed libwpd 0.10.3-1 failed at: packages for building
 failed libwpg 0.3.4-1 failed at: packages for building
+failed meld 3.24.1-1 failed at: packages for building
 failed pango-introspection 1.59.0-1 failed at: packages for building
 failed python-cssselect 1.6.0-1 failed at: check of the recipe
+failed python-pygobject 3.58.2-1 failed at: packages for building
 ok atkmm 2.28.5-1 
 ok autoconf-archive 2026.11.11-1 
 ok bcg729 1.1.2-1 
@@ -41,6 +46,7 @@ ok glibmm2 2.66.10-1
 ok gobject-introspection 1.86.0-1 
 ok graphene 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
+ok gsettings-desktop-schemas 51.0-1 
 ok gtk4 4.24.2-2 
 ok gtkmm3 3.24.11-1 
 ok gtkmm4 4.24.0-1 
@@ -107,6 +113,7 @@ ok portaudio 19.7.0-2
 ok portmidi 2.0.4-1 
 ok potrace 1.16-1 
 ok python-pip 26.2.1-2 
+ok python-pycairo 1.28.0-1 
 ok python-setuptools 84.0.0-4 
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
