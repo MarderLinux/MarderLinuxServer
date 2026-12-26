@@ -1,0 +1,3 @@
+status: ok
+version: 0.1.2-1
+package: libserialport-0.1.2-1-x86_64.emperor.tar.zst, 38587 bytes, 4 files

@@ -1,124 +1,15 @@
-status: failed
-version: 5.9.5.2-2
-failed at: test in a clean system
-
-install: installed IANA-LANGUAGE-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./IANA-ADDRESS-FAMILY-NUMBERS-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IANA-ADDRESS-FAMILY-NUMBERS-MIB.txt
-install: installed IANA-ADDRESS-FAMILY-NUMBERS-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-TC.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-TC.txt
-install: installed NET-SNMP-TC.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-MIB.txt
-install: installed NET-SNMP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-AGENT-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-AGENT-MIB.txt
-install: installed NET-SNMP-AGENT-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-EXAMPLES-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-EXAMPLES-MIB.txt
-install: installed NET-SNMP-EXAMPLES-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-EXTEND-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-EXTEND-MIB.txt
-install: installed NET-SNMP-EXTEND-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-PASS-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-PASS-MIB.txt
-install: installed NET-SNMP-PASS-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UCD-SNMP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-SNMP-MIB.txt
-install: installed UCD-SNMP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UCD-DEMO-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DEMO-MIB.txt
-install: installed UCD-DEMO-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UCD-IPFWACC-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-IPFWACC-MIB.txt
-install: installed UCD-IPFWACC-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UCD-DLMOD-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DLMOD-MIB.txt
-install: installed UCD-DLMOD-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UCD-DISKIO-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DISKIO-MIB.txt
-install: installed UCD-DISKIO-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMPv2-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMPv2-MIB.txt
-install: installed SNMPv2-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./IF-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IF-MIB.txt
-install: installed IF-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./IP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IP-MIB.txt
-install: installed IP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./TCP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/TCP-MIB.txt
-install: installed TCP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UDP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UDP-MIB.txt
-install: installed UDP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./HOST-RESOURCES-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/HOST-RESOURCES-MIB.txt
-install: installed HOST-RESOURCES-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NOTIFICATION-LOG-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NOTIFICATION-LOG-MIB.txt
-install: installed NOTIFICATION-LOG-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./DISMAN-EVENT-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/DISMAN-EVENT-MIB.txt
-install: installed DISMAN-EVENT-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./DISMAN-SCHEDULE-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/DISMAN-SCHEDULE-MIB.txt
-install: installed DISMAN-SCHEDULE-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UCD-SNMP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-SNMP-MIB.txt
-install: installed UCD-SNMP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UCD-DEMO-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DEMO-MIB.txt
-install: installed UCD-DEMO-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMP-TARGET-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-TARGET-MIB.txt
-install: installed SNMP-TARGET-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-AGENT-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-AGENT-MIB.txt
-install: installed NET-SNMP-AGENT-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./DISMAN-EVENT-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/DISMAN-EVENT-MIB.txt
-install: installed DISMAN-EVENT-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./HOST-RESOURCES-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/HOST-RESOURCES-MIB.txt
-install: installed HOST-RESOURCES-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./HOST-RESOURCES-TYPES.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/HOST-RESOURCES-TYPES.txt
-install: installed HOST-RESOURCES-TYPES.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMP-FRAMEWORK-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-FRAMEWORK-MIB.txt
-install: installed SNMP-FRAMEWORK-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMP-MPD-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-MPD-MIB.txt
-install: installed SNMP-MPD-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMP-USER-BASED-SM-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-USER-BASED-SM-MIB.txt
-install: installed SNMP-USER-BASED-SM-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMP-USER-BASED-SM-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-USER-BASED-SM-MIB.txt
-install: installed SNMP-USER-BASED-SM-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMP-VIEW-BASED-ACM-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-VIEW-BASED-ACM-MIB.txt
-install: installed SNMP-VIEW-BASED-ACM-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMP-COMMUNITY-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-COMMUNITY-MIB.txt
-install: installed SNMP-COMMUNITY-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./IF-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IF-MIB.txt
-install: installed IF-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./IP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IP-MIB.txt
-install: installed IP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./IP-FORWARD-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/IP-FORWARD-MIB.txt
-install: installed IP-FORWARD-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./TCP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/TCP-MIB.txt
-install: installed TCP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UDP-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UDP-MIB.txt
-install: installed UDP-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-PASS-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-PASS-MIB.txt
-install: installed NET-SNMP-PASS-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-EXTEND-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-EXTEND-MIB.txt
-install: installed NET-SNMP-EXTEND-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./UCD-DLMOD-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/UCD-DLMOD-MIB.txt
-install: installed UCD-DLMOD-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMP-NOTIFICATION-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMP-NOTIFICATION-MIB.txt
-install: installed SNMP-NOTIFICATION-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./SNMPv2-TM.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/SNMPv2-TM.txt
-install: installed SNMPv2-TM.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./NET-SNMP-VACM-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/NET-SNMP-VACM-MIB.txt
-install: installed NET-SNMP-VACM-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-libtool: install: /usr/bin/install -c -m 644 ./DISMAN-SCHEDULE-MIB.txt /build/work/net-snmp/stage/usr/share/snmp/mibs/DISMAN-SCHEDULE-MIB.txt
-install: installed DISMAN-SCHEDULE-MIB.txt in /build/work/net-snmp/stage/usr/share/snmp/mibs
-make[1]: Leaving directory '/build/work/net-snmp/build/mibs'
-/build/output/net-snmp-5.9.5.2-2-x86_64.emperor.tar.zst
-== test in a clean system
-  gcc-libs 16.2.0-1
-  openssl 3.5.10-1
-  net-snmp 5.9.5.2-2
-3 packages, 4.8 MB to fetch at most
-Installing gcc-libs 16.2.0-1
-Installing openssl 3.5.10-1
-Installing net-snmp 5.9.5.2-2
-Installed without conflicts.
-missing program: /usr/bin/checkbandwidth needs /usr/bin/perl
-missing program: /usr/bin/fixproc needs /usr/bin/perl
-missing program: /usr/bin/ipf-mod.pl needs /usr/bin/perl
-missing program: /usr/bin/mib2c needs /usr/bin/perl
-missing program: /usr/bin/mib2c-update needs /bin/sh
-missing program: /usr/bin/net-snmp-cert needs /usr/bin/perl
-missing program: /usr/bin/net-snmp-config needs /bin/sh
-missing program: /usr/bin/net-snmp-create-v3-user needs /bin/sh
-missing program: /usr/bin/snmp-bridge-mib needs /usr/bin/perl
-missing program: /usr/bin/snmpcheck needs /usr/bin/perl
-missing program: /usr/bin/snmpconf needs /usr/bin/perl
-missing library: /usr/bin/snmpps
-/usr/bin/snmpps: error while loading shared libraries: libncursesw.so.6: cannot open shared object file: No such file or directory
-missing program: /usr/bin/tkmib needs /usr/bin/perl
-missing program: /usr/bin/traptoemail needs /usr/bin/perl
-Add the packages with these files to depends.
+status: ok
+version: 5.9.5.2-3
+package: net-snmp-5.9.5.2-3-x86_64.emperor.tar.zst, 1826594 bytes, 534 files
+program: /usr/bin/agentxtrap --version gives 1: Unrecognized option: --
+program: /usr/bin/checkbandwidth --version gives 2: Can't locate JSON.pm in @INC (you may need to install the JSON module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/vendor_perl /usr
+program: /usr/bin/encode_keychange --version gives 1: Usage: /usr/bin/encode_keychange [-fhPvV] -t (md5|sha1) [-O "<old_passphrase>"][-N "<new_passphrase>"][-E [0x]<engineID>]
+program: /usr/bin/fixproc --version gives 10: /usr/bin/fixproc: unknown switch --version
+program: /usr/bin/ipf-mod.pl --version gives 0: 
+program: /usr/bin/mib2c --version gives 0: 
+program: /usr/bin/mib2c-update --version gives 141: creating example .mib2c-udpaterc. edit as needed and re-run 
+program: /usr/bin/net-snmp-cert --version gives 0: net-snmp-cert: 0.2.9
+program: /usr/bin/net-snmp-config --version gives 0: 5.9.5.2
+program: /usr/bin/net-snmp-create-v3-user --version gives 0: /usr/bin/net-snmp-create-v3-user: line 6: -acx: command not found
+program: /usr/bin/snmp-bridge-mib --version gives 2: Can't locate NetSNMP/OID.pm in @INC (you may need to install the NetSNMP::OID module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/v
+program: /usr/bin/snmpbulkget --version gives 0: NET-SNMP version: 5.9.5.2
