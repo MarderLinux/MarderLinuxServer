@@ -1,0 +1,9 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+cp -R lib/sqlalchemy "$1$site/"
+mkdir -p "$1$site/sqlalchemy-$version.dist-info"
+if [ -f PKG-INFO ]; then
+    cp PKG-INFO "$1$site/sqlalchemy-$version.dist-info/METADATA"
+else
+    printf 'Metadata-Version: 2.1\nName: sqlalchemy\nVersion: %s\n' "$version" > "$1$site/sqlalchemy-$version.dist-info/METADATA"
+fi
