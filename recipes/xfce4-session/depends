@@ -1,0 +1,15 @@
+glibc
+glib
+gtk3
+libxfce4util
+libxfce4ui
+xfconf
+libxfce4windowing
+libx11
+libsm
+libice
+iceauth
+xauth
+dbus
+procps
+hicolor-icon-theme

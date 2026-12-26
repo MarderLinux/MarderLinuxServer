@@ -1,0 +1,14 @@
+glibc
+glib
+gtk3
+libxfce4util
+libxfce4ui
+xfce4-panel
+xfconf
+libnotify
+sqlite
+dbus
+libx11
+wayland
+gtk-layer-shell
+hicolor-icon-theme

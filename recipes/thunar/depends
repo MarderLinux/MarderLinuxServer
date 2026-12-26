@@ -1,0 +1,11 @@
+glibc
+glib
+gtk3
+exo
+libxfce4util
+libxfce4ui
+xfconf
+pango
+libnotify
+libgudev
+tumbler
