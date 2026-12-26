@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 0.9.7-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-xfce4-panel is not installed
+package: xfce4-notifyd-0.9.7-1-x86_64.emperor.tar.zst, 277285 bytes, 82 files
+program: /usr/bin/xfce4-notifyd-config --version gives 1: xfce4-notifyd-config: Cannot open display: .
