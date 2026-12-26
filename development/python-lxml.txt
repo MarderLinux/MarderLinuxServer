@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 6.2.1-2
-package: python-lxml-6.2.1-2-x86_64.emperor.tar.zst, 1786625 bytes, 94 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-setuptools is not installed

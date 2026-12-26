@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 3.0.4-3
-package: python-pybind11-3.0.4-3-any.emperor.tar.zst, 218651 bytes, 63 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-setuptools is not installed

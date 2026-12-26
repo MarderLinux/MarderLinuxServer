@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 1.5.1-1
-package: python-kiwisolver-1.5.1-1-x86_64.emperor.tar.zst, 71792 bytes, 7 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-setuptools is not installed

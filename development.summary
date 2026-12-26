@@ -1,34 +1,51 @@
-commit 80f08637a3fcbf60da47627e32ff08e9e0155562
-ok 132, failed 30
+commit a0c9441aae6cffc91fe63aa03d4545f46cfc0f9f
+ok 115, failed 47
 
 failed httpie 3.2.4-1 failed at: packages for building
 failed python-boto3 1.43.91-2 failed at: packages for building
 failed python-botocore 1.43.91-2 failed at: packages for building
-failed python-calver 2025.10.20-1 failed at: build
+failed python-calver 2025.10.20-1 failed at: packages for building
 failed python-celery 5.7.0-1 failed at: packages for building
+failed python-cffi 2.1.1-2 failed at: packages for building
+failed python-contourpy 1.4.0-2 failed at: packages for building
+failed python-cppy 1.3.1-2 failed at: packages for building
+failed python-cryptography 50.0.0-2 failed at: packages for building
+failed python-cython 3.3.1-1 failed at: packages for building
 failed python-dateutil 2.9.0.post0-2 failed at: packages for building
 failed python-hatch-vcs 0.5.0-1 failed at: packages for building
 failed python-hatchling 1.31.0-1 failed at: packages for building
-failed python-iniconfig 2.3.0-2 failed at: build
+failed python-iniconfig 2.3.0-2 failed at: packages for building
 failed python-ipython 9.18.1-2 failed at: packages for building
 failed python-ipython-pygments-lexers 1.1.1-1 failed at: packages for building
 failed python-jupyter-client 8.10.0-1 failed at: packages for building
 failed python-jupyter-core 5.9.1-2 failed at: packages for building
 failed python-jupyterlab-pygments 0.3.0-1 failed at: packages for building
+failed python-kiwisolver 1.5.1-1 failed at: packages for building
+failed python-lxml 6.2.1-2 failed at: packages for building
 failed python-matplotlib 3.10.9-1 failed at: packages for building
 failed python-matplotlib-inline 0.2.2-1 failed at: packages for building
+failed python-numpy 2.5.5-3 failed at: packages for building
 failed python-pandas 3.1.2-3 failed at: packages for building
-failed python-pexpect 4.9.0-2 failed at: build
+failed python-pexpect 4.9.0-2 failed at: packages for building
+failed python-pillow 13.0.0-3 failed at: packages for building
 failed python-platformdirs 4.12.0-2 failed at: packages for building
-failed python-pluggy 1.6.0-2 failed at: build
+failed python-pluggy 1.6.0-2 failed at: packages for building
+failed python-psutil 7.2.2-2 failed at: packages for building
+failed python-pybind11 3.0.4-3 failed at: packages for building
+failed python-pygame 2.6.1-3 failed at: packages for building
 failed python-pygments 2.21.1-2 failed at: packages for building
+failed python-pymongo 4.20.0-2 failed at: packages for building
+failed python-pysocks 1.7.1-1 failed at: packages for building
 failed python-pytest 9.1.1-2 failed at: packages for building
+failed python-pyzmq 27.2.0-1 failed at: packages for building
 failed python-rich 15.0.0-1 failed at: packages for building
 failed python-s3transfer 0.16.0-2 failed at: packages for building
-failed python-six 1.17.0-2 failed at: build
+failed python-setuptools 84.0.0-2 failed at: build
+failed python-setuptools-scm 9.2.2-2 failed at: packages for building
+failed python-six 1.17.0-2 failed at: packages for building
 failed python-sphinx 9.2.0-1 failed at: packages for building
-failed python-tornado 6.6-2 failed at: build
-failed python-tqdm 4.70.2-3 failed at: build
+failed python-tornado 6.6-2 failed at: packages for building
+failed python-tqdm 4.70.2-3 failed at: packages for building
 failed python-traitlets 5.16.1-2 failed at: packages for building
 failed python-trove-classifiers 2026.9.21.13-1 failed at: packages for building
 ok ccache 4.13.6-2 
@@ -57,18 +74,13 @@ ok python-billiard 4.3.2-1
 ok python-blinker 1.9.0-1 
 ok python-build 1.6.1-2 
 ok python-certifi 2026.11.20-1 
-ok python-cffi 2.1.1-2 
 ok python-charset-normalizer 3.5.3-1 
 ok python-click 8.4.2-2 
 ok python-click-didyoumean 0.3.1-1 
 ok python-click-plugins 1.1.1.2-1 
 ok python-click-repl 0.4.1-1 
 ok python-comm 0.2.3-1 
-ok python-contourpy 1.4.0-2 
-ok python-cppy 1.3.1-2 
-ok python-cryptography 50.0.0-2 
 ok python-cycler 0.12.1-1 
-ok python-cython 3.3.1-1 
 ok python-decorator 5.3.1-1 
 ok python-defusedxml 0.7.1-1 
 ok python-django 5.2.20-1 
@@ -90,45 +102,33 @@ ok python-imagesize 2.0.1-1
 ok python-itsdangerous 2.2.0-1 
 ok python-jedi 0.20.2-1 
 ok python-jmespath 1.1.0-1 
-ok python-kiwisolver 1.5.1-1 
 ok python-kombu 5.7.0-1 
-ok python-lxml 6.2.1-2 
 ok python-markdown-it-py 3.0.0-1 
 ok python-mdurl 0.1.2-1 
 ok python-meson-python 0.22.1-1 
 ok python-mpmath 1.4.1-1 
 ok python-multidict 7.3.0-2 
 ok python-nest-asyncio 1.6.0-1 
-ok python-numpy 2.5.5-3 
 ok python-opentelemetry-api 1.46.2-2 
 ok python-packaging 26.4-2 
 ok python-parso 0.8.7-1 
 ok python-pathspec 1.1.1-1 
-ok python-pillow 13.0.0-3 
 ok python-pip 26.2.1-1 
 ok python-prompt-toolkit 3.0.52-1 
 ok python-propcache 0.5.4-1 
-ok python-psutil 7.2.2-2 
 ok python-psycopg 3.3.6-1 
 ok python-ptyprocess 0.7.0-1 
 ok python-pure-eval 0.2.3-1 
-ok python-pybind11 3.0.4-3 
 ok python-pycparser 3.12-1 
 ok python-pydantic 2.14.4-1 
 ok python-pydantic-core 2.50.5-1 
-ok python-pygame 2.6.1-3 
-ok python-pymongo 4.20.0-2 
 ok python-pyproject-hooks 1.2.0-1 
 ok python-pyproject-metadata 0.12.1-1 
 ok python-pyserial 3.5-1 
-ok python-pysocks 1.7.1-1 
-ok python-pyzmq 27.2.0-1 
 ok python-redis 8.2.1-1 
 ok python-requests 2.34.2-1 
 ok python-requests-toolbelt 1.0.0-1 
 ok python-roman-numerals 4.1.0-1 
-ok python-setuptools 84.0.0-1 
-ok python-setuptools-scm 9.2.2-1 
 ok python-sniffio 1.3.1-1 
 ok python-snowballstemmer 3.2.1-1 
 ok python-soupsieve 2.7-1 
@@ -151,7 +151,7 @@ ok python-uvicorn 0.58.0-1
 ok python-vine 5.1.0-1 
 ok python-wcwidth 0.6.0-1 
 ok python-werkzeug 3.1.8-1 
-ok python-wheel 0.48.0-2 
+ok python-wheel 0.48.0-3 
 ok python-yarl 1.25.1-1 
 ok qhull 2020.2-1 
 ok ruby 4.0.10-1 

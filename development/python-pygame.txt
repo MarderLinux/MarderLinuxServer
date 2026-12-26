@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 2.6.1-3
-package: python-pygame-2.6.1-3-x86_64.emperor.tar.zst, 1290552 bytes, 210 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-setuptools is not installed

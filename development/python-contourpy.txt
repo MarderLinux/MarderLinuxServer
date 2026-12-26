@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 1.4.0-2
-package: python-contourpy-1.4.0-2-x86_64.emperor.tar.zst, 348013 bytes, 38 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-numpy is not installed

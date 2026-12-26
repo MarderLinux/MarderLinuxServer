@@ -1,3 +1,36 @@
-status: ok
-version: 84.0.0-1
-package: python-setuptools-84.0.0-1-x86_64.emperor.tar.zst, 685635 bytes, 450 files
+status: failed
+version: 84.0.0-2
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [8 lines of output]
+      /build/work/python-setuptools/build/setuptools/config/pyprojecttoml.py:72: _ExperimentalConfiguration: `[tool.distutils]` in `pyproject.toml` is still *experimental* and likely to change in future releases.
+        config = read_configuration(filepath, True, ignore_option_errors, dist)
+      usage: _in_process.py [global_opts] cmd1 [cmd1_opts] [cmd2 [cmd2_opts] ...]
+         or: _in_process.py --help [cmd1 cmd2 ...]
+         or: _in_process.py --help-commands
+         or: _in_process.py cmd --help
+      
+      error: invalid command 'dist_info'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> from file:///build/work/python-setuptools/build
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+emperor-build: python-setuptools: build failed

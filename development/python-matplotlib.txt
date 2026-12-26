@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-dateutil is not installed
+python-numpy is not installed

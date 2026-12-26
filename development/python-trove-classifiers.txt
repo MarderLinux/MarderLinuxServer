@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-calver is not installed
+python-setuptools is not installed

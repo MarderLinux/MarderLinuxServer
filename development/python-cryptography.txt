@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 50.0.0-2
-package: python-cryptography-50.0.0-2-x86_64.emperor.tar.zst, 1448374 bytes, 115 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-cffi is not installed

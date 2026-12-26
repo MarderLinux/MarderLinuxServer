@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-pygments is not installed
+python-pysocks is not installed

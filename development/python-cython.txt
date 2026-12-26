@@ -1,6 +1,7 @@
-status: ok
+status: failed
 version: 3.3.1-1
-package: python-cython-3.3.1-1-x86_64.emperor.tar.zst, 2942601 bytes, 340 files
-program: /usr/bin/cygdb --version gives 2: usage: cygdb [-h] [--build-dir BUILD_DIR] [--gdb-executable GDB] [--verbose]
-program: /usr/bin/cython --version gives 0: Cython version 3.3.1
-program: /usr/bin/cythonize --version gives 2: usage: cythonize [-h] [-X NAME=VALUE,...] [-E NAME=VALUE,...] [-s NAME=VALUE]
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-setuptools is not installed
