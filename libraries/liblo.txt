@@ -1,0 +1,6 @@
+status: ok
+version: 0.31-1
+package: liblo-0.31-1-x86_64.emperor.tar.zst, 78211 bytes, 16 files
+program: /usr/bin/oscdump --version gives 1: Unknown option `--version'
+program: /usr/bin/oscsend --version gives 1: oscsend version 0.31
+program: /usr/bin/oscsendfile --version gives 1: No port number is given.
