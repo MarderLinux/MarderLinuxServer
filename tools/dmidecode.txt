@@ -1,0 +1,7 @@
+status: ok
+version: 3.7-1
+package: dmidecode-3.7-1-x86_64.emperor.tar.zst, 97095 bytes, 12 files
+program: /usr/bin/biosdecode --version gives 0: 3.7
+program: /usr/bin/dmidecode --version gives 0: 3.7
+program: /usr/bin/ownership --version gives 0: 3.7
+program: /usr/bin/vpddecode --version gives 0: 3.7

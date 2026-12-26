@@ -1,0 +1,4 @@
+status: ok
+version: 0.7.4-1
+package: nload-0.7.4-1-x86_64.emperor.tar.zst, 89407 bytes, 3 files
+program: /usr/bin/nload --version gives 124:                                                                                                                                                       

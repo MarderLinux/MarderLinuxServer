@@ -1,0 +1,4 @@
+status: ok
+version: 2.6.1-1
+package: tig-2.6.1-1-x86_64.emperor.tar.zst, 269300 bytes, 6 files
+program: /usr/bin/tig --version gives 0: tig version 2.6.1

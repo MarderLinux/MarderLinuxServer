@@ -1,0 +1,88 @@
+status: failed
+version: 20261022-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+configure: WARNING: unrecognized options: --disable-static
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether ln -s works... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating config.h
+configure: WARNING: unrecognized options: --disable-static
+make  all-recursive
+make[1]: Entering directory '/build/work/parallel/build'
+Making all in src
+make[2]: Entering directory '/build/work/parallel/build/src'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/parallel/build/src'
+make[2]: Entering directory '/build/work/parallel/build'
+make[2]: Leaving directory '/build/work/parallel/build'
+make[1]: Leaving directory '/build/work/parallel/build'
+Making install in src
+make[1]: Entering directory '/build/work/parallel/build/src'
+make[2]: Entering directory '/build/work/parallel/build/src'
+ /usr/bin/mkdir -p '/build/work/parallel/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/parallel/stage/usr/share/doc/parallel'
+ /usr/bin/mkdir -p '/build/work/parallel/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/parallel/stage/usr/share/man/man7'
+ /usr/bin/install -c parallel sql niceload parcat parset parsort env_parallel env_parallel.ash env_parallel.bash env_parallel.csh env_parallel.dash env_parallel.fish env_parallel.ksh env_parallel.mksh env_parallel.pdksh env_parallel.sh env_parallel.tcsh env_parallel.zsh '/build/work/parallel/stage/usr/bin'
+ /usr/bin/install -c -m 644 parallel.html env_parallel.html sem.html sql.html niceload.html parallel_examples.html parallel_tutorial.html parallel_book.html parallel_design.html parallel_alternatives.html parcat.html parset.html parsort.html parallel.texi env_parallel.texi sem.texi sql.texi niceload.texi parallel_examples.texi parallel_tutorial.texi parallel_book.texi parallel_design.texi parallel
+make  install-exec-hook
+ /usr/bin/install -c -m 644 parallel_examples.7 parallel_tutorial.7 parallel_book.7 parallel_design.7 parallel_alternatives.7 '/build/work/parallel/stage/usr/share/man/man7'
+make[3]: Entering directory '/build/work/parallel/build/src'
+rm "/build/work/parallel/stage/usr/bin"/sem || true
+ /usr/bin/install -c -m 644 parallel.1 env_parallel.1 sem.1 sql.1 niceload.1 parcat.1 parset.1 parsort.1 '/build/work/parallel/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 env_parallel.pdf sem.pdf sql.pdf niceload.pdf parallel_examples.pdf parallel_tutorial.pdf parallel_book.pdf parallel_design.pdf parallel_alternatives.pdf parcat.pdf parset.pdf parsort.pdf parallel_cheat_bw.pdf parallel_options_map.pdf '/build/work/parallel/stage/usr/share/doc/parallel'
+rm: cannot remove '/build/work/parallel/stage/usr/bin/sem': No such file or directory
+ln -s parallel "/build/work/parallel/stage/usr/bin"/sem
+make[3]: Leaving directory '/build/work/parallel/build/src'
+make[2]: Leaving directory '/build/work/parallel/build/src'
+make[1]: Leaving directory '/build/work/parallel/build/src'
+make[1]: Entering directory '/build/work/parallel/build'
+make[2]: Entering directory '/build/work/parallel/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make  install-data-hook
+make[3]: Entering directory '/build/work/parallel/build'
+mkdir -p /build/work/parallel/stage/usr/share/zsh/site-functions /build/work/parallel/stage/usr/share/bash-completion/completions
+/build/work/parallel/stage/usr/bin/parallel --shell-completion bash > /build/work/parallel/stage/usr/share/bash-completion/completions/parallel
+echo '#compdef parallel' > /build/work/parallel/stage/usr/share/zsh/site-functions/_parallel
+echo '(( $+functions[_comp_parallel] )) ||' >> /build/work/parallel/stage/usr/share/zsh/site-functions/_parallel
+echo '  eval "$(parallel --shell-completion auto)" &&' >> /build/work/parallel/stage/usr/share/zsh/site-functions/_parallel
+echo '  _comp_parallel' >> /build/work/parallel/stage/usr/share/zsh/site-functions/_parallel
+make[3]: Leaving directory '/build/work/parallel/build'
+make[2]: Leaving directory '/build/work/parallel/build'
+make[1]: Leaving directory '/build/work/parallel/build'
+/build/output/parallel-20261022-1-x86_64.emperor.tar.zst
+== test in a clean system
+  perl 5.44.0-1
+  parallel 20261022-1
+2 packages, 16.0 MB to fetch at most
+Installing perl 5.44.0-1
+Installing parallel 20261022-1
+Installed without conflicts.
+missing program: /usr/bin/env_parallel needs /usr/bin/bash
+missing program: /usr/bin/env_parallel.ash needs /usr/bin/ash
+missing program: /usr/bin/env_parallel.bash needs /usr/bin/bash
+missing program: /usr/bin/env_parallel.csh needs /usr/bin/csh
+missing program: /usr/bin/env_parallel.dash needs /usr/bin/dash
+missing program: /usr/bin/env_parallel.fish needs /usr/bin/fish
+missing program: /usr/bin/env_parallel.ksh needs /usr/bin/ksh
+missing program: /usr/bin/env_parallel.mksh needs /usr/bin/mksh
+missing program: /usr/bin/env_parallel.pdksh needs /usr/bin/pdksh
+missing program: /usr/bin/env_parallel.sh needs /usr/bin/sh
+missing program: /usr/bin/env_parallel.tcsh needs /usr/bin/tcsh
+missing program: /usr/bin/env_parallel.zsh needs /usr/bin/zsh
+missing program: /usr/bin/parset needs /usr/bin/bash
+Add the packages with these files to depends.

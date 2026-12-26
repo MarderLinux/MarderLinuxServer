@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.20260721-1
+package: dialog-1.3.20260721-1-x86_64.emperor.tar.zst, 212844 bytes, 4 files
+program: /usr/bin/dialog --version gives 0: Version: 1.3-20260721
