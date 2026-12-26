@@ -1,0 +1,4 @@
+status: ok
+version: 20251025-1
+package: mbuffer-20251025-1-x86_64.emperor.tar.zst, 60111 bytes, 4 files
+program: /usr/bin/mbuffer --version gives 0: mbuffer version R20251025

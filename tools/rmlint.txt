@@ -1,0 +1,124 @@
+status: failed
+version: 2.10.3-1
+failed at: build
+
+Checking for C function getxattr()... yes
+Checking for C function setxattr()... yes
+Checking for C function removexattr()... yes
+Checking for C function listxattr()... yes
+Checking for C function lgetxattr()... yes
+Checking for C function lsetxattr()... yes
+Checking for C function lremovexattr()... yes
+Checking for C function llistxattr()... yes
+Checking size of off_t ... yes
+Checking for C function stat64()... yes
+Checking whether G_CHECKSUM_SHA512 is declared... yes
+Checking for C header file linux/limits.h... yes
+Checking whether posix_fadvise is declared... yes
+Checking for C header file linux/btrfs.h... yes
+Checking for C header file linux/fs.h... yes
+Checking for C header file sys/utsname.h... yes
+Checking for C header file sys/sysmacros.h... yes
+Using compiler optimisation -O2 (to change, run scons with O=[0|1|2|3|s|fast])
+Running with --jobs=4
+Building rmlint
+scons: done reading SConscript files.
+scons: Building targets ...
+build_config_template(["lib/config.h"], ["lib/config.h.in"])
+Compiling ==> lib/checksums/highwayhash.c
+Compiling ==> lib/cmdline.c
+Compiling ==> lib/shredder.c
+Compiling ==> lib/hash-utility.c
+lib/cmdline.c: In function 'rm_cmd_size_string_to_bytes':
+lib/cmdline.c:322:29: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  322 |         FormatSpec *found = bsearch(
+      |                             ^~~~~~~
+lib/cmdline.c: In function 'rm_cmd_parse_output_pair':
+lib/cmdline.c:494:23: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  494 |     char *separator = strchr(pair, ':');
+      |                       ^~~~~~
+lib/cmdline.c:501:27: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  501 |         char *extension = strchr(pair, '.');
+      |                           ^~~~~~
+lib/cmdline.c: In function 'rm_cmd_parse_config_pair':
+lib/cmdline.c:525:20: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  525 |     char *domain = strchr(pair, ':');
+      |                    ^~~~~~
+Compiling ==> lib/utilities.c
+Compiling ==> lib/pathtricia.c
+In function 'rm_path_iter_init',
+    inlined from 'rm_trie_insert' at lib/pathtricia.c:130:5:
+lib/pathtricia.c:105:5: warning: 'strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
+  105 |     strncpy(iter->path_buf, path, PATH_MAX);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'rm_path_iter_init',
+    inlined from 'rm_trie_search_node' at lib/pathtricia.c:157:5:
+lib/pathtricia.c:105:5: warning: 'strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
+  105 |     strncpy(iter->path_buf, path, PATH_MAX);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Compiling ==> lib/checksum.c
+lib/utilities.c: In function 'rm_util_basename':
+lib/utilities.c:105:18: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  105 |     char *base = strrchr(filename, G_DIR_SEPARATOR);
+      |                  ^~~~~~~
+lib/utilities.c: In function 'rm_util_path_extension':
+lib/utilities.c:118:19: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  118 |     char *point = strrchr(basename, '.');
+      |                   ^~~~~~~
+Compiling ==> lib/session.c
+Compiling ==> lib/formats.c
+Compiling ==> lib/treemerge.c
+Compiling ==> lib/md-scheduler.c
+Compiling ==> src/rmlint.c
+Compiling ==> lib/cfg.c
+Compiling ==> lib/replay.c
+Compiling ==> lib/file.c
+Compiling ==> lib/traverse.c
+Compiling ==> lib/hasher.c
+Compiling ==> lib/xattr.c
+Compiling ==> lib/preprocess.c
+Compiling ==> lib/checksums/metrohash128.c
+Compiling ==> lib/checksums/murmur3.c
+Compiling ==> lib/checksums/xxhash/xxhash.c
+Compiling ==> lib/checksums/blake2/blake2b-ref.c
+Compiling ==> lib/checksums/blake2/blake2bp-ref.c
+Compiling ==> lib/checksums/blake2/blake2s-ref.c
+Compiling ==> lib/checksums/blake2/blake2sp-ref.c
+Compiling ==> lib/checksums/blake2/blake2xb-ref.c
+Compiling ==> lib/checksums/blake2/blake2xs-ref.c
+Compiling ==> lib/checksums/sha3/sha3.c
+Compiling ==> lib/formats/_equal.c
+Compiling ==> lib/formats/csv.c
+Compiling ==> lib/formats/fdupes.c
+Compiling ==> lib/formats/json.c
+Compiling ==> lib/formats/null.c
+Compiling ==> lib/formats/pretty.c
+Compiling ==> lib/formats/progressbar.c
+build_python_formatter(["lib/formats/py.c"], ["lib/formats/py.c.in"])
+Compiling ==> lib/formats/py.c
+build_sh_formatter(["lib/formats/sh.c"], ["lib/formats/sh.c.in"])
+Compiling ==> lib/formats/sh.c
+Compiling ==> lib/formats/stats.c
+Compiling ==> lib/formats/summary.c
+lib/formats/sh.c: In function 'rm_fmt_foot':
+lib/formats/sh.c:911:29: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  911 |     char *progress_marker = strstr(SH_SCRIPT_TEMPLATE_HEAD, progress_marker_text);
+      |                             ^~~~~~
+Compiling ==> lib/formats/timestamp.c
+Compiling ==> lib/formats/uniques.c
+Compiling ==> lib/fts/fts.c
+msgfmt po/de.po -o po/de.mo
+Install file: "po/de.mo" as "/build/work/rmlint/stage/usr/share/locale/de/LC_MESSAGES/rmlint.mo"
+msgfmt po/es.po -o po/es.mo
+Install file: "po/es.mo" as "/build/work/rmlint/stage/usr/share/locale/es/LC_MESSAGES/rmlint.mo"
+msgfmt po/fr.po -o po/fr.mo
+Install file: "po/fr.mo" as "/build/work/rmlint/stage/usr/share/locale/fr/LC_MESSAGES/rmlint.mo"
+msgfmt po/ru.po -o po/ru.mo
+Install file: "po/ru.mo" as "/build/work/rmlint/stage/usr/share/locale/ru/LC_MESSAGES/rmlint.mo"
+Building manpage from rst...
+Unable to find sphinx binary in PATH
+Will be unable to build manpage or html docs
+Install file: "docs/_build/man/rmlint.1" as "/build/work/rmlint/stage/usr/share/man/man1/rmlint.1"
+scons: *** [/build/work/rmlint/stage/usr/share/man/man1/rmlint.1] docs/_build/man/rmlint.1: No such file or directory
+scons: building terminated because of errors.
+emperor-build: rmlint: build failed

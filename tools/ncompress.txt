@@ -1,5 +1,5 @@
 status: failed
-version: 5.0-1
+version: 5.0-2
 failed at: build
 
 == check of the recipe
@@ -17,49 +17,6 @@ compress.c: In function 'main':
 compress.c:583:1: warning: old-style function definition [-Wold-style-definition]
   583 | main(argc, argv)
       | ^~~~
-compress.c:593:40: error: passing argument 2 of 'signal' from incompatible pointer type [-Wincompatible-pointer-types]
-  593 |                         signal(SIGINT, (SIG_TYPE)abort_compress);
-      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~
-      |                                        |
-      |                                        void (*)(void)
-In file included from compress.c:149:
-/usr/include/signal.h:88:57: note: expected '__sighandler_t' {aka 'void (*)(int)'} but argument is of type 'void (*)(void)'
-   88 | extern __sighandler_t signal (int __sig, __sighandler_t __handler)
-      |                                          ~~~~~~~~~~~~~~~^~~~~~~~~
-compress.c:538:9: note: 'abort_compress' declared here
-  538 | void    abort_compress  ARGS((void));
-      |         ^~~~~~~~~~~~~~
-/usr/include/signal.h:72:16: note: '__sighandler_t' declared here
-   72 | typedef void (*__sighandler_t) (int);
-      |                ^~~~~~~~~~~~~~
-compress.c:597:33: error: passing argument 2 of 'signal' from incompatible pointer type [-Wincompatible-pointer-types]
-  597 |                 signal(SIGTERM, (SIG_TYPE)abort_compress);
-      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~
-      |                                 |
-      |                                 void (*)(void)
-/usr/include/signal.h:88:57: note: expected '__sighandler_t' {aka 'void (*)(int)'} but argument is of type 'void (*)(void)'
-   88 | extern __sighandler_t signal (int __sig, __sighandler_t __handler)
-      |                                          ~~~~~~~~~~~~~~~^~~~~~~~~
-compress.c:538:9: note: 'abort_compress' declared here
-  538 | void    abort_compress  ARGS((void));
-      |         ^~~~~~~~~~~~~~
-/usr/include/signal.h:72:16: note: '__sighandler_t' declared here
-   72 | typedef void (*__sighandler_t) (int);
-      |                ^~~~~~~~~~~~~~
-compress.c:600:32: error: passing argument 2 of 'signal' from incompatible pointer type [-Wincompatible-pointer-types]
-  600 |                 signal(SIGHUP, (SIG_TYPE)abort_compress);
-      |                                ^~~~~~~~~~~~~~~~~~~~~~~~
-      |                                |
-      |                                void (*)(void)
-/usr/include/signal.h:88:57: note: expected '__sighandler_t' {aka 'void (*)(int)'} but argument is of type 'void (*)(void)'
-   88 | extern __sighandler_t signal (int __sig, __sighandler_t __handler)
-      |                                          ~~~~~~~~~~~~~~~^~~~~~~~~
-compress.c:538:9: note: 'abort_compress' declared here
-  538 | void    abort_compress  ARGS((void));
-      |         ^~~~~~~~~~~~~~
-/usr/include/signal.h:72:16: note: '__sighandler_t' declared here
-   72 | typedef void (*__sighandler_t) (int);
-      |                ^~~~~~~~~~~~~~
 compress.c: In function 'comprexx':
 compress.c:797:1: warning: old-style function definition [-Wold-style-definition]
   797 | comprexx(fileptr)
@@ -76,6 +33,39 @@ compress.c: In function 'decompress':
 compress.c:1463:1: warning: old-style function definition [-Wold-style-definition]
  1463 | decompress(fdin, fdout)
       | ^~~~~~~~~~
+compress.c:1589:49: error: too many arguments to function 'abort_compress'; expected 0, have 1
+ 1589 |                                                 abort_compress(0);
+      |                                                 ^~~~~~~~~~~~~~ ~
+compress.c:538:9: note: declared here
+  538 | void    abort_compress  ARGS((void));
+      |         ^~~~~~~~~~~~~~
+compress.c:1621:49: error: too many arguments to function 'abort_compress'; expected 0, have 1
+ 1621 |                                                 abort_compress(0);
+      |                                                 ^~~~~~~~~~~~~~ ~
+compress.c:538:9: note: declared here
+  538 | void    abort_compress  ARGS((void));
+      |         ^~~~~~~~~~~~~~
+compress.c: In function 'read_error':
+compress.c:1694:17: error: too many arguments to function 'abort_compress'; expected 0, have 1
+ 1694 |                 abort_compress(0);
+      |                 ^~~~~~~~~~~~~~ ~
+compress.c:538:9: note: declared here
+  538 | void    abort_compress  ARGS((void));
+      |         ^~~~~~~~~~~~~~
+compress.c: In function 'write_error':
+compress.c:1702:17: error: too many arguments to function 'abort_compress'; expected 0, have 1
+ 1702 |                 abort_compress(0);
+      |                 ^~~~~~~~~~~~~~ ~
+compress.c:538:9: note: declared here
+  538 | void    abort_compress  ARGS((void));
+      |         ^~~~~~~~~~~~~~
+compress.c: At top level:
+compress.c:1706:1: error: conflicting types for 'abort_compress'; have 'void(int)'
+ 1706 | abort_compress(int sig)
+      | ^~~~~~~~~~~~~~
+compress.c:538:9: note: previous declaration of 'abort_compress' with type 'void(void)'
+  538 | void    abort_compress  ARGS((void));
+      |         ^~~~~~~~~~~~~~
 compress.c: In function 'prratio':
 compress.c:1715:1: warning: old-style function definition [-Wold-style-definition]
  1715 | prratio(stream, num, den)
