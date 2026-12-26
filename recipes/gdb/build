@@ -1,0 +1,3 @@
+./configure $options --disable-nls --disable-werror --without-python --without-guile --without-debuginfod --without-babeltrace --without-intel-pt --with-system-readline --with-system-zlib --with-lzma
+make
+make DESTDIR="$1" install
