@@ -1,0 +1,67 @@
+status: failed
+version: 0.8.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libyaml 0.2.7-1
+  python-yaml 6.0.5-1
+2 packages, 0.1 MB to fetch at most
+Fetching libyaml 0.2.7-1
+Fetching python-yaml 6.0.5-1
+Installing libyaml 0.2.7-1
+Installing python-yaml 6.0.5-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/libcamera/build
+Build dir: /build/work/libcamera/build/build
+Build type: native build
+Project name: libcamera
+Project version: 0.8.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Header "unistd.h" has symbol "close_range" : YES 
+Header "fcntl.h" has symbol "F_ADD_SEALS" : YES 
+Header "unistd.h" has symbol "issetugid" : NO 
+Header "locale.h" has symbol "locale_t" : YES 
+Header "sys/mman.h" has symbol "memfd_create" : YES 
+Header "stdlib.h" has symbol "secure_getenv" : YES 
+Header "version" has symbol "_LIBCPP_VERSION" : NO 
+Header "version" has symbol "__GLIBCXX__" : YES 
+Message: Detected C++ standard library: libstdc++
+Compiler for C supports arguments -Wno-c99-designator: NO 
+Dependency lttng-ust for host machine skipped: feature tracing disabled
+Program ./parser.py found: YES (/build/work/libcamera/build/utils/codegen/ipc/./parser.py)
+Program ./generate.py found: YES (/build/work/libcamera/build/utils/codegen/ipc/./generate.py)
+Program ./extract-docs.py found: YES (/build/work/libcamera/build/utils/codegen/ipc/./extract-docs.py)
+Configuring version.h using configuration
+Program openssl found: YES (/usr/bin/openssl)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency libyuv found: NO  (tried pkg-config and cmake)
+Has header "libyuv.h" : NO 
+Library atomic found: YES
+Run-time dependency threads found: YES
+Dependency libdw for host machine skipped: feature libdw disabled
+Dependency libunwind for host machine skipped: feature libunwind disabled
+Header "execinfo.h" has symbol "backtrace" : YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency dl found: YES
+Run-time dependency libudev found: YES 263
+Run-time dependency yaml-0.1 found: YES 0.2.7
+Run-time dependency gnutls found: NO  (tried pkg-config and cmake)
+Run-time dependency libcrypto found: YES 3.5.10
+Header "uchar.h" has symbol "mbrtoc16" skipped: feature android disabled
+Run-time dependency libevent_pthreads found: NO  (tried pkg-config)
+
+src/apps/meson.build:8:11: ERROR: Dependency "libevent_pthreads" not found (tried pkg-config)
+
+A full log can be found at /build/work/libcamera/build/build/meson-logs/meson-log.txt
+emperor-build: libcamera: build failed
