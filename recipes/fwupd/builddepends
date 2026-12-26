@@ -20,3 +20,4 @@ efivar
 gobject-introspection
 bash-completion
 glib-introspection
+hwdata

@@ -2,3 +2,4 @@ glib
 libusb
 json-glib
 glib-introspection
+json-glib-introspection

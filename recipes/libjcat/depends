@@ -3,3 +3,4 @@ json-glib
 gnutls
 gpgme
 glib-introspection
+json-glib-introspection

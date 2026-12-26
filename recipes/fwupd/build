@@ -1,6 +1,6 @@
 meson setup build --prefix=/usr --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload \
     -Dtests=false -Ddocs=disabled -Dman=false -Dvalgrind=disabled -Dumockdev_tests=disabled \
-    -Dsystemd=enabled -Dlogind=disabled -Dpolkit=enabled -Dsystemd_unit_user= \
+    -Dvendor_ids_dir=/usr/share/hwdata -Dsystemd=enabled -Dlogind=disabled -Dpolkit=enabled -Dsystemd_unit_user= \
     -Dgnutls=enabled -Dopenssl=enabled -Dlibdrm=enabled -Dblkid=enabled -Dreadline=enabled \
     -Dpassim=disabled -Dbluez=disabled -Dplugin_modem_manager=disabled -Dlibmnl=disabled \
     -Dintrospection=enabled -Dfirmware-packager=false -Dlvfs=true -Dp2p_policy=none
