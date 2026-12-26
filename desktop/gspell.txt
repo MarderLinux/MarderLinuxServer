@@ -13,7 +13,7 @@ failed at: test in a clean system
   util-linux 2.42.4-3
   glib 2.90.3-1
   hunspell 1.7.6-1
-  enchant2 2.8.15-2
+  enchant2 2.8.15-3
   expat 2.11.0-1
   dbus 1.16.6-2
   libxau 1.0.12-1
@@ -74,7 +74,7 @@ Installing systemd-libs 263-6
 Installing util-linux 2.42.4-3
 Installing glib 2.90.3-1
 Installing hunspell 1.7.6-1
-Installing enchant2 2.8.15-2
+Installing enchant2 2.8.15-3
 Installing expat 2.11.0-1
 Installing dbus 1.16.6-2
 Installing libxau 1.0.12-1

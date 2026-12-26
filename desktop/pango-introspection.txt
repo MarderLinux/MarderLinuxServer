@@ -1,0 +1,3 @@
+status: ok
+version: 1.59.0-2
+package: pango-introspection-1.59.0-2-x86_64.emperor.tar.zst, 152445 bytes, 11 files

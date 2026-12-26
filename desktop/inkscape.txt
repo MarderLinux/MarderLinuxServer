@@ -1,7 +1,7 @@
 status: failed
-version: 1.4.2-2
+version: 1.4.2-3
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-libcdr is not installed
+libwpg is not installed

@@ -1,16 +1,17 @@
-commit a69ba49df15478f55ff173271b3b20da940748f3
-ok 158, failed 10
+commit 82d8cb391c7677afd0dc9139a4cc90179b2d39df
+ok 171, failed 10
 
 failed audacity 3.7.8-2 failed at: build
+failed blueman 2.4.6-2 failed at: packages for building
 failed gimp 3.2.4-1 failed at: build
-failed glib-introspection 2.90.3-1 failed at: test in a clean system
 failed gspell 1.14.6-2 failed at: test in a clean system
-failed inkscape 1.4.2-2 failed at: packages for building
-failed libcdr 0.1.9-2 failed at: build
-failed libmspub 0.1.5-2 failed at: packages for building
-failed libvisio 0.1.11-2 failed at: build
-failed libwpg 0.3.4-2 failed at: test in a clean system
-failed python-pygobject 3.58.2-1 failed at: packages for building
+failed gtk3-introspection 3.24.52-2 failed at: build
+failed gtksourceview4 4.8.4-2 failed at: packages for building
+failed inkscape 1.4.2-3 failed at: packages for building
+failed libmspub 0.1.5-3 failed at: packages for building
+failed libwpg 0.3.4-3 failed at: test in a clean system
+failed meld 3.24.1-2 failed at: packages for building
+ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
 ok autoconf-archive 2026.11.11-1 
 ok babl 0.1.126-1 
@@ -18,8 +19,9 @@ ok bcg729 1.1.2-1
 ok c-ares 1.34.9-1 
 ok cairomm 1.18.1-1 
 ok cairomm1 1.14.6-1 
+ok dconf 51.0-2 
 ok dunst 1.13.2-1 
-ok enchant2 2.8.15-2 
+ok enchant2 2.8.15-3 
 ok espeak-ng 1.52.0-3 
 ok exo 4.20.0-2 
 ok fira-code 6.2-1 
@@ -29,18 +31,22 @@ ok fltk 1.3.11-3
 ok font-util 1.4.2-1 
 ok garcon 4.20.0-2 
 ok gc 8.2.12-1 
+ok gdk-pixbuf-introspection 2.44.8-2 
 ok gegl 0.4.70-1 
 ok gexiv2 0.14.6-1 
 ok ghostscript 10.08.0-3 
+ok glib-introspection 2.90.3-2 
 ok glibmm 2.90.0-1 
 ok glibmm2 2.66.10-1 
 ok gobject-introspection 1.86.0-1 
 ok graphene 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
+ok gsettings-desktop-schemas 51.0-1 
 ok gtk4 4.24.2-2 
 ok gtkmm3 3.24.11-1 
 ok gtkmm4 4.24.0-1 
 ok hack 3.003-1 
+ok harfbuzz-introspection 15.2.0-2 
 ok help2man 1.49.3-1 
 ok hunspell-de 2017.01.12-4 
 ok hunspell-de-at 2017.01.12-4 
@@ -57,8 +63,9 @@ ok jbig2dec 0.20-1
 ok jetbrains-mono 2.304-1 
 ok kanshi 1.9.0-1 
 ok lame 3.100-1 
-ok lib2geom 1.4-2 
+ok lib2geom 1.4-3 
 ok libbluray 1.5.0-1 
+ok libcdr 0.1.9-3 
 ok libdotconf 1.4.1-1 
 ok libdvdnav 6.1.1-1 
 ok libdvdread 6.1.3-1 
@@ -72,15 +79,16 @@ ok libmpdclient 2.27-1
 ok libmypaint 1.6.1-1 
 ok libnotify 0.8.9-1 
 ok libpaper 2.2.8-1 
-ok librevenge 0.0.6-2 
+ok librevenge 0.0.6-3 
 ok libscfg 0.2.0-1 
 ok libsigc++ 3.8.1-1 
 ok libsigc++2 2.12.2-1 
 ok libsonic 0.2.0_p20260314-1 
 ok libudfread 1.2.0-1 
+ok libvisio 0.1.11-3 
 ok libvncserver 0.9.15-2 
 ok libwnck3 43.3-2 
-ok libwpd 0.10.3-2 
+ok libwpd 0.10.3-3 
 ok libxaw 1.0.16-1 
 ok libxfce4ui 4.20.1-2 
 ok libxfce4util 4.20.1-2 
@@ -96,6 +104,7 @@ ok ncmpcpp 0.10.1-2
 ok nlohmann-json 3.12.0-1 
 ok openjpeg 2.5.4-1 
 ok opusfile 0.12-1 
+ok pango-introspection 1.59.0-2 
 ok pangomm 2.56.2-1 
 ok pangomm1 2.46.5-1 
 ok pavucontrol 6.2-1 
@@ -110,13 +119,17 @@ ok portaudio 19.7.0-2
 ok portmidi 2.0.4-1 
 ok potrace 1.16-1 
 ok python-cssselect 1.6.0-2 
+ok python-dasbus 1.7-1 
+ok python-flit-core 3.12.0-1 
 ok python-hatchling 1.31.0-1 
 ok python-pathspec 1.1.1-2 
 ok python-pip 26.2.1-2 
 ok python-pluggy 1.6.0-3 
 ok python-pycairo 1.28.0-1 
+ok python-pygobject 3.58.2-2 
 ok python-setuptools 84.0.0-4 
 ok python-trove-classifiers 2026.9.21.13-2 
+ok python-wheel 0.48.0-3 
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 

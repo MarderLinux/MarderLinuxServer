@@ -1,0 +1,4 @@
+status: ok
+version: 51.0-2
+package: dconf-51.0-2-x86_64.emperor.tar.zst, 101751 bytes, 13 files
+program: /usr/bin/dconf --version gives 2: error: unknown command --version

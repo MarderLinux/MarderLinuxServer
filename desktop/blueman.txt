@@ -1,0 +1,7 @@
+status: failed
+version: 2.4.6-2
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+gtk3-introspection is not installed

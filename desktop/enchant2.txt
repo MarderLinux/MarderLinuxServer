@@ -1,5 +1,5 @@
 status: ok
-version: 2.8.15-2
-package: enchant2-2.8.15-2-x86_64.emperor.tar.zst, 74169 bytes, 15 files
+version: 2.8.15-3
+package: enchant2-2.8.15-3-x86_64.emperor.tar.zst, 73153 bytes, 14 files
 program: /usr/bin/enchant-2 --version gives 0: @(#) International Ispell Version 3.1.20 (but really Enchant 2.8.15)
 program: /usr/bin/enchant-lsmod-2 --version gives 1: Invalid argument --version

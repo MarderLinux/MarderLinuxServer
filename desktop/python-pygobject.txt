@@ -1,7 +1,3 @@
-status: failed
-version: 3.58.2-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-glib-introspection is not installed
+status: ok
+version: 3.58.2-2
+package: python-pygobject-3.58.2-2-x86_64.emperor.tar.zst, 361028 bytes, 59 files

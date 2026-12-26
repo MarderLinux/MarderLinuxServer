@@ -1,0 +1,3 @@
+status: ok
+version: 2.44.8-2
+package: gdk-pixbuf-introspection-2.44.8-2-x86_64.emperor.tar.zst, 52500 bytes, 5 files
