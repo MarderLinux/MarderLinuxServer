@@ -1,4 +1,4 @@
 status: ok
-version: 7.1.6-2
-package: multitail-7.1.6-2-x86_64.emperor.tar.zst, 160483 bytes, 12 files
+version: 7.1.6-3
+package: multitail-7.1.6-3-x86_64.emperor.tar.zst, 160483 bytes, 12 files
 program: /usr/bin/multitail --version gives 1:                                                                                                                                                       
