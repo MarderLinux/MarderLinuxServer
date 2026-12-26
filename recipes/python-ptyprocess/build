@@ -1,0 +1,3 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R ptyprocess "$1$site/"

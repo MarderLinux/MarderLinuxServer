@@ -1,0 +1,5 @@
+./configure $options
+make
+make DESTDIR="$1" install
+if [ -f "$1/usr/share/man/man3/editline.3" ]; then mv "$1/usr/share/man/man3/editline.3" "$1/usr/share/man/man3/libedit.3"; fi
+rm -rf "$1/usr/include/readline"

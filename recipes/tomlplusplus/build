@@ -1,0 +1,3 @@
+cmake -S . -B build -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DTOML_BUILD_TESTS=OFF -DTOML_BUILD_EXAMPLES=OFF
+cmake --build build
+DESTDIR="$1" cmake --install build

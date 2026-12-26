@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+mkdir -p "$1$site/sphinxcontrib"
+cp -R sphinxcontrib/jsmath "$1$site/sphinxcontrib/"
+mkdir -p "$1$site/sphinxcontrib_jsmath-$version.dist-info"
+if [ -f PKG-INFO ]; then
+    cp PKG-INFO "$1$site/sphinxcontrib_jsmath-$version.dist-info/METADATA"
+else
+    printf 'Metadata-Version: 2.1\nName: sphinxcontrib-jsmath\nVersion: %s\n' "$version" > "$1$site/sphinxcontrib_jsmath-$version.dist-info/METADATA"
+fi

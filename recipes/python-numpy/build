@@ -1,0 +1,4 @@
+export PIP_NO_INDEX=1
+python3 vendored-meson/meson/meson.py setup build --prefix=/usr --buildtype=release --wrap-mode=nodownload -Dblas=none -Dlapack=none -Dcpu-baseline=none
+python3 vendored-meson/meson/meson.py compile -C build
+python3 vendored-meson/meson/meson.py install -C build --destdir "$1" --no-rebuild

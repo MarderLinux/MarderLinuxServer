@@ -1,6 +1,6 @@
 site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
 mkdir -p "$1$site" "$1/usr/bin"
-cp -R src/pytest src/_pytest "$1$site/"
+cp -R src/pytest src/_pytest src/py.py "$1$site/"
 mkdir -p "$1$site/pytest-$version.dist-info"
 printf 'Metadata-Version: 2.1\nName: pytest\nVersion: %s\n' "$version" > "$1$site/pytest-$version.dist-info/METADATA"
 cat > "$1/usr/bin/pytest" <<'EOF'

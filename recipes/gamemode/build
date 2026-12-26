@@ -1,0 +1,5 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dwith-systemd-user-unit-dir=/usr/lib/systemd/user -Dwith-systemd-group-dir=/usr/lib/sysusers.d -Dwith-examples=false -Dwith-pam-renicing=false
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild
+mkdir -p "$1/usr/lib/systemd/user-preset"
+echo 'disable gamemoded.service' > "$1/usr/lib/systemd/user-preset/80-gamemode.preset"

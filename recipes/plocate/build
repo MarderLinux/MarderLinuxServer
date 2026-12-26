@@ -1,0 +1,30 @@
+tar -xf "$SOURCES/plocate-$version.tar.gz"
+meson setup build --prefix=/usr -Dinstall_cron=false -Dinstall_systemd=false -Dlocategroup=locate
+meson compile -C build
+DESTDIR="$1" meson install -C build
+mkdir -p "$1/usr/bin"
+mv "$1/usr/sbin/"* "$1/usr/bin/"
+rmdir "$1/usr/sbin"
+chmod 755 "$1/usr/bin/plocate"
+mv "$1/usr/bin/updatedb" "$1/usr/bin/updatedb.plocate"
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
+cat > "$1/usr/lib/systemd/system/plocate-updatedb.service" <<'EOF'
+[Unit]
+Description=Update plocate database
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/updatedb.plocate
+EOF
+cat > "$1/usr/lib/systemd/system/plocate-updatedb.timer" <<'EOF'
+[Unit]
+Description=Update plocate database daily
+[Timer]
+OnCalendar=daily
+Persistent=true
+[Install]
+WantedBy=timers.target
+EOF
+echo 'disable plocate-updatedb.timer' > "$1/usr/lib/systemd/system-preset/80-plocate.preset"
+
+mkdir -p "$1/usr/lib/tmpfiles.d"
+echo 'd /var/lib/plocate 0750 root root -' > "$1/usr/lib/tmpfiles.d/plocate.conf"

@@ -1,0 +1,6 @@
+meson setup build --prefix=/usr --buildtype=release -Dsystemd=disabled -Dnuma=disabled -Dthermal=disabled -Dsystemd-service=false
+meson compile -C build
+DESTDIR="$1" meson install -C build
+mkdir -p "$1/usr/bin"
+mv "$1/usr/sbin/"* "$1/usr/bin/"
+rmdir "$1/usr/sbin"

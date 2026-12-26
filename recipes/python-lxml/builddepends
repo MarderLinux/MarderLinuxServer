@@ -1,0 +1,5 @@
+python-setuptools
+pkgconf
+libxml2
+libxslt
+zlib
