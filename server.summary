@@ -1,4 +1,4 @@
-commit 51be812e2064bc090bfdbd4e12ba4376d5d78f9b
+commit 3cda9941d3525afaea917d5683d3f5f1147e9e6e
 ok 40, failed 0
 
 ok audit 4.2.1-2 
@@ -24,7 +24,7 @@ ok python-configargparse 1.10.1-1
 ok python-configobj 5.0.9-1 
 ok python-cryptography 50.0.0-2 
 ok python-distro 1.9.0-1 
-ok python-fasteners 0.20-1 
+ok python-fasteners 0.19-1 
 ok python-idna 3.22-1 
 ok python-josepy 2.4.0-1 
 ok python-parsedatetime 2.7-1 
