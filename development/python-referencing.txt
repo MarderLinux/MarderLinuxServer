@@ -1,0 +1,3 @@
+status: ok
+version: 0.37.0-1
+package: python-referencing-0.37.0-1-any.emperor.tar.zst, 22622 bytes, 22 files

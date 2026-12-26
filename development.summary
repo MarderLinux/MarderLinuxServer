@@ -1,5 +1,5 @@
-commit f43bec0547dc6586398e261148f03e409666cfee
-ok 178, failed 0
+commit 5f7446b8bf9d1a2c5f443d0964391375b6969842
+ok 183, failed 0
 
 ok ccache 4.13.6-2 
 ok chrpath 0.18-1 
@@ -76,6 +76,8 @@ ok python-itsdangerous 2.2.0-1
 ok python-jedi 0.20.2-1 
 ok python-jmespath 1.1.0-1 
 ok python-json-logger 4.2.0-1 
+ok python-jsonschema 4.26.0-1 
+ok python-jsonschema-specifications 2025.9.1-1 
 ok python-jupyter-client 8.10.0-1 
 ok python-jupyter-core 5.9.1-2 
 ok python-jupyter-server-terminals 0.5.4-1 
@@ -91,6 +93,8 @@ ok python-meson-python 0.22.1-1
 ok python-mistune 3.4.0-1 
 ok python-mpmath 1.4.1-1 
 ok python-multidict 7.3.0-2 
+ok python-nbclient 0.11.0-1 
+ok python-nbformat 5.11.1-1 
 ok python-nest-asyncio 1.6.0-1 
 ok python-nest-asyncio2 1.7.4-1 
 ok python-numpy 2.5.5-3 
@@ -126,6 +130,7 @@ ok python-pysocks 1.7.1-1
 ok python-pytest 9.1.1-2 
 ok python-pyzmq 27.2.0-1 
 ok python-redis 8.2.1-1 
+ok python-referencing 0.37.0-1 
 ok python-requests 2.34.2-1 
 ok python-requests-toolbelt 1.0.0-1 
 ok python-rich 15.0.0-1 

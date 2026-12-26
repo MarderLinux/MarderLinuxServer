@@ -1,0 +1,3 @@
+status: ok
+version: 2025.9.1-1
+package: python-jsonschema-specifications-2025.9.1-1-any.emperor.tar.zst, 10043 bytes, 31 files

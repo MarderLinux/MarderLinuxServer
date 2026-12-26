@@ -1,0 +1,4 @@
+status: ok
+version: 4.26.0-1
+package: python-jsonschema-4.26.0-1-any.emperor.tar.zst, 73213 bytes, 47 files
+program: /usr/bin/jsonschema --version gives 0: /usr/bin/jsonschema:3: DeprecationWarning: The jsonschema CLI is deprecated and will be removed in a future version. Please use check-jsonschema inste
