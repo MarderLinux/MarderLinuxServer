@@ -1,10 +1,11 @@
-commit 8d80c1a107bb100dd986697e2f9914b830482613
-ok 42, failed 6
+commit 215533577a96e313727714d2c40526da3fe0b7e3
+ok 46, failed 7
 
 failed apparmor 4.1.8-1 failed at: build
 failed apparmor-profiles 4.1.8-1 failed at: packages for building
 failed apparmor-utils 4.1.8-1 failed at: packages for building
 failed at 3.2.5-2 failed at: build
+failed borgbackup 1.4.5-1 failed at: build
 failed python-libapparmor 4.1.8-1 failed at: packages for building
 failed swig 4.5.1-1 failed at: test in a clean system
 ok audit 4.2.1-2 
@@ -31,10 +32,12 @@ ok python-charset-normalizer 3.5.3-1
 ok python-configargparse 1.10.1-1 
 ok python-configobj 5.0.9-1 
 ok python-cryptography 50.0.0-2 
+ok python-cython 3.3.1-1 
 ok python-distro 1.9.0-1 
 ok python-fasteners 0.19-1 
 ok python-idna 3.22-1 
 ok python-josepy 2.4.0-1 
+ok python-msgpack 1.2.4-1 
 ok python-parsedatetime 2.7-1 
 ok python-pexpect 4.9.0-1 
 ok python-ptyprocess 0.7.0-1 
@@ -43,9 +46,11 @@ ok python-pyopenssl 26.4.0-1
 ok python-pyrfc3339 2.1.2-1 
 ok python-requests 2.34.2-1 
 ok python-setuptools 84.0.0-1 
+ok python-setuptools-scm 9.2.2-1 
 ok python-urllib3 2.8.1-1 
 ok rsnapshot 1.5.1-1 
 ok runc 1.6.1-1 
 ok skopeo 1.25.2-1 
 ok stunnel 5.82-1 
 ok tor 0.4.9.18-2 
+ok xxhash 0.8.3-1 
