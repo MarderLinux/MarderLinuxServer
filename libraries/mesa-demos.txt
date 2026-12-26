@@ -1,5 +1,5 @@
 status: failed
-version: 9.0.0-2
+version: 9.0.0-3
 failed at: build
 
 == check of the recipe
@@ -83,20 +83,14 @@ Run-time dependency vulkan found: YES 1.4.370
 Run-time dependency libdrm found: YES 2.4.134
 Run-time dependency x11, xext found: YES 1.8.14
 1.3.7
-Run-time dependency wayland-client, wayland-egl, xkbcommon found: YES 1.26.0
-18.1.0
-1.13.3
+Dependency wayland-client, wayland-egl, xkbcommon for host machine skipped: feature wayland disabled
 Run-time dependency xcb, xkbcommon, xkbcommon-x11 found: YES 1.17.0
 1.13.3
 1.13.3
-Run-time dependency wayland-scanner found: YES 1.26.0
-Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
-Run-time dependency wayland-protocols found: YES 1.50
-Run-time dependency libdecor-0 found: NO  (tried pkg-config and cmake)
-Looking for a fallback subproject for the dependency libdecor-0
-ERROR: Subproject libdecor-0 is buildable: NO
+Run-time dependency threads found: YES
+Run-time dependency glu found: NO  (tried pkg-config and cmake)
 
-meson.build:85:17: ERROR: Git program not found, cannot download libdecor-0.wrap via git.
+meson.build:97:15: ERROR: C header 'GL/glu.h' not found
 
 A full log can be found at /build/work/mesa-demos/build/build/meson-logs/meson-log.txt
 emperor-build: mesa-demos: build failed

@@ -1,7 +1,124 @@
 status: failed
-version: 1.4.372-2
-failed at: packages for building
+version: 1.4.372-3
+failed at: build
 
-== check of the recipe
-== packages for building
-vulkan-utility-libraries is not installed
+Fetching wayland 1.26.0-1
+Installing vulkan-loader 1.4.370.0-1
+Installing spirv-headers 1.4.370.0-1
+Installing spirv-tools 1.4.370.0-1
+Installing glslang 1.4.370.0-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxml2 2.15.4-1
+Installing wayland 1.26.0-1
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/vulkan-validation-layers/build/vkheaders
+-- Install configuration: ""
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_vp9std_decode.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_h265std_encode.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_h264std_decode.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_h265std.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_h265std_decode.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_h264std.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_vp9std.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_av1std_encode.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_av1std.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codecs_common.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_h264std_encode.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vk_video/vulkan_video_codec_av1std_decode.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_macos.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_android.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_format_traits.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_shared.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_directfb.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_xcb.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_to_string.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_win32.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_beta.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_hash.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_ohos.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vk_platform.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_fuchsia.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_extension_inspection.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_vi.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_screen.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_wayland.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_video.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_raii.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan.cppm
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_enums.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_video.cppm
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_xlib_xrandr.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_ios.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vk_icd.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_structs.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_metal.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_ubm.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_core.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_handles.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_ggp.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_funcs.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_xlib.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_static_assertions.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_hpp_macros.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vk_layer.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/vk.xml
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/base_generator.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/spec_tools
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/spec_tools/util.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/spec_tools/conventions.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/vkconventions.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/apiconventions.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/cgenerator.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/validusage.json
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/generator.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/parse_dependency.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/reg.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/vulkan_object.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/profiles
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/profiles/VP_KHR_roadmap.json
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/video.xml
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/stripAPI.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/cmake/VulkanHeaders/VulkanHeadersConfig.cmake
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/cmake/VulkanHeaders/VulkanHeadersConfigVersion.cmake
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Error at /usr/share/cmake/Modules/FindPkgConfig.cmake:1283 (message):
+  The following required packages were not found:
+
+   - xrandr
+
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPkgConfig.cmake:1339 (_pkg_check_modules_internal)
+  CMakeLists.txt:79 (pkg_check_modules)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: vulkan-validation-layers: build failed
