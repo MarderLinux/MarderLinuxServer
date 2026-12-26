@@ -1,0 +1,4 @@
+status: ok
+version: 29.10.2-1
+package: docker-cli-29.10.2-1-x86_64.emperor.tar.zst, 9457331 bytes, 3 files
+program: /usr/bin/docker --version gives 0: Docker version 29.10.2, build unknown-commit
