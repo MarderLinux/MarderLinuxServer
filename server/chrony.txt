@@ -1,0 +1,5 @@
+status: ok
+version: 4.9-1
+package: chrony-4.9-1-x86_64.emperor.tar.zst, 275154 bytes, 10 files
+program: /usr/bin/chronyc --version gives 0: chronyc (chrony) version 4.9 (-READLINE -SECHASH +IPV6 -DEBUG)
+program: /usr/bin/chronyd --version gives 0: chronyd (chrony) version 4.9 (+CMDMON +REFCLOCK +RTC +PRIVDROP +SCFILTER -SIGND -NTS -SECHASH +IPV6 -DEBUG)

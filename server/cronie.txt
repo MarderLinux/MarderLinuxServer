@@ -1,0 +1,7 @@
+status: ok
+version: 1.8.0-1
+package: cronie-1.8.0-1-x86_64.emperor.tar.zst, 94991 bytes, 16 files
+program: /usr/bin/anacron --version gives 1: anacron: invalid option: -
+program: /usr/bin/crond --version gives 1: /usr/bin/crond: invalid option -- '-'
+program: /usr/bin/cronnext --version gives 1: /usr/bin/cronnext: invalid option -- '-'
+program: /usr/bin/crontab --version gives 1: /usr/bin/crontab: invalid option -- '-'

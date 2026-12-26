@@ -1,0 +1,8 @@
+commit c19ca9433a3bd206844a77b88bcd43a6e169fe58
+ok 2, failed 3
+
+failed audit 4.2.1-1 failed at: test in a clean system
+failed iptables 1.8.13-1 failed at: test in a clean system
+failed tor 0.4.9.18-1 failed at: test in a clean system
+ok chrony 4.9-1 
+ok cronie 1.8.0-1 

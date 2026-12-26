@@ -1,0 +1,124 @@
+status: failed
+version: 4.2.1-1
+failed at: test in a clean system
+
+make[3]: Leaving directory '/build/work/audit/build/bindings/golang'
+make[2]: Leaving directory '/build/work/audit/build/bindings/golang'
+Making install in swig
+make[2]: Entering directory '/build/work/audit/build/bindings/swig'
+Making install in src
+make[3]: Entering directory '/build/work/audit/build/bindings/swig/src'
+make[4]: Entering directory '/build/work/audit/build/bindings/swig/src'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/audit/build/bindings/swig/src'
+make[3]: Leaving directory '/build/work/audit/build/bindings/swig/src'
+make[3]: Entering directory '/build/work/audit/build/bindings/swig'
+make[4]: Entering directory '/build/work/audit/build/bindings/swig'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/audit/build/bindings/swig'
+make[3]: Leaving directory '/build/work/audit/build/bindings/swig'
+make[2]: Leaving directory '/build/work/audit/build/bindings/swig'
+make[2]: Entering directory '/build/work/audit/build/bindings'
+make[3]: Entering directory '/build/work/audit/build/bindings'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/audit/build/bindings'
+make[2]: Leaving directory '/build/work/audit/build/bindings'
+make[1]: Leaving directory '/build/work/audit/build/bindings'
+Making install in init.d
+make[1]: Entering directory '/build/work/audit/build/init.d'
+make  install-am
+make[2]: Entering directory '/build/work/audit/build/init.d'
+make[3]: Entering directory '/build/work/audit/build/init.d'
+ /usr/bin/mkdir -p '/build/work/audit/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/audit/stage/etc/audit'
+ /usr/bin/install -c -m 644 auditd.conf audit-stop.rules '/build/work/audit/stage/etc/audit'
+ /usr/bin/install -c augenrules '/build/work/audit/stage/usr/bin'
+make  install-data-hook
+make  install-exec-hook
+make[4]: Entering directory '/build/work/audit/build/init.d'
+/usr/bin/install -c -m 644 -D -m 640 ./libaudit.conf /build/work/audit/stage/etc
+mkdir -p /build/work/audit/stage/usr/lib/tmpfiles.d/
+make[4]: Entering directory '/build/work/audit/build/init.d'
+mkdir -p /build/work/audit/stage/usr/lib/systemd/system
+/usr/bin/install -c -m 644 -m 640 ./audit-tmpfiles.conf /build/work/audit/stage/usr/lib/tmpfiles.d/audit.conf
+mkdir -p /build/work/audit/stage/usr/share/bash-completion/completions
+make[4]: Leaving directory '/build/work/audit/build/init.d'
+/usr/bin/install -c -D -m 644 ./auditd.service /build/work/audit/stage/usr/lib/systemd/system
+/usr/bin/install -c -D -m 644 ./audit-rules.service /build/work/audit/stage/usr/lib/systemd/system
+chmod 0755 /build/work/audit/stage/usr/bin/augenrules
+/usr/bin/install -c -m 644 -D -m 644 ./audit.bash_completion \
+	/build/work/audit/stage/usr/share/bash-completion/completions/auditctl
+cd /build/work/audit/stage/usr/share/bash-completion/completions && \
+	ln -sf auditctl ausearch && \
+	ln -sf auditctl aureport && \
+	ln -sf auditctl augenrules
+mkdir -p /build/work/audit/stage/usr/lib/initscripts/legacy-actions/auditd
+/usr/bin/install -c -D -m 750 ./auditd.rotate /build/work/audit/stage/usr/lib/initscripts/legacy-actions/auditd/rotate
+/usr/bin/install -c -D -m 750 ./auditd.resume /build/work/audit/stage/usr/lib/initscripts/legacy-actions/auditd/resume
+/usr/bin/install -c -D -m 750 ./auditd.reload /build/work/audit/stage/usr/lib/initscripts/legacy-actions/auditd/reload
+/usr/bin/install -c -D -m 750 ./auditd.state /build/work/audit/stage/usr/lib/initscripts/legacy-actions/auditd/state
+/usr/bin/install -c -D -m 750 ./auditd.stop /build/work/audit/stage/usr/lib/initscripts/legacy-actions/auditd/stop
+/usr/bin/install -c -D -m 750 ./auditd.restart /build/work/audit/stage/usr/lib/initscripts/legacy-actions/auditd/restart
+/usr/bin/install -c -D -m 750 ./auditd.condrestart /build/work/audit/stage/usr/lib/initscripts/legacy-actions/auditd/condrestart
+make[4]: Leaving directory '/build/work/audit/build/init.d'
+make[3]: Leaving directory '/build/work/audit/build/init.d'
+make[2]: Leaving directory '/build/work/audit/build/init.d'
+make[1]: Leaving directory '/build/work/audit/build/init.d'
+Making install in m4
+make[1]: Entering directory '/build/work/audit/build/m4'
+make[2]: Entering directory '/build/work/audit/build/m4'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/audit/stage/usr/share/aclocal'
+ /usr/bin/install -c -m 644 audit.m4 '/build/work/audit/stage/usr/share/aclocal'
+make[2]: Leaving directory '/build/work/audit/build/m4'
+make[1]: Leaving directory '/build/work/audit/build/m4'
+Making install in docs
+make[1]: Entering directory '/build/work/audit/build/docs'
+make[2]: Entering directory '/build/work/audit/build/docs'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/audit/stage/usr/share/man/man3'
+ /usr/bin/mkdir -p '/build/work/audit/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/audit/stage/usr/share/man/man7'
+ /usr/bin/mkdir -p '/build/work/audit/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 auditd.conf.5 auditd-plugins.5 ausearch-expression.5 libaudit.conf.5 zos-remote.conf.5 auditd.cron.5 '/build/work/audit/stage/usr/share/man/man5'
+ /usr/bin/install -c -m 644 auditctl.8 auditd.8 aureport.8 ausearch.8 audispd-zos-remote.8 augenrules.8 '/build/work/audit/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 audit.rules.7 '/build/work/audit/stage/usr/share/man/man7'
+ /usr/bin/install -c -m 644 audit_add_rule_data.3 audit_add_watch.3 audit_delete_rule_data.3 audit_detect_machine.3 audit_encode_nv_string.3 audit_getloginuid.3 audit_get_reply.3 audit_get_session.3 audit_log_acct_message.3 audit_log_user_avc_message.3 audit_log_user_command.3 audit_log_user_comm_message.3 audit_log_user_message.3 audit_log_semanage_message.3 auparse_new_buffer.3 audit_open.3 audi
+ /usr/bin/install -c -m 644 auplugin.3 auparse_destroy.3 auparse_feed.3 auparse_feed_age_events.3 auparse_feed_has_data.3 auparse_find_field.3 auparse_find_field_next.3 auparse_first_field.3 auparse_first_record.3 auparse_flush_feed.3 auparse_get_field_int.3 auparse_get_field_name.3 auparse_get_field_str.3 auparse_get_field_type.3 auparse_get_filename.3 auparse_get_line_number.3 auparse_get_milli.
+ /usr/bin/install -c -m 644 auparse_normalize_functions.3 auparse_timestamp_compare.3 auparse_set_eoe_timeout.3 ausearch_add_item.3 ausearch_add_interpreted_item.3 ausearch_add_expression.3 ausearch_add_timestamp_item.3 ausearch_add_regex.3 ausearch_add_timestamp_item_ex.3 ausearch_clear.3 ausearch_next_event.3 ausearch_cur_event.3 ausearch_set_stop.3 get_auditfail_action.3 audit_set_backlog_wait_
+make[2]: Leaving directory '/build/work/audit/build/docs'
+make[1]: Leaving directory '/build/work/audit/build/docs'
+Making install in rules
+make[1]: Entering directory '/build/work/audit/build/rules'
+make[2]: Entering directory '/build/work/audit/build/rules'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/audit/stage/usr/share/audit-rules'
+ /usr/bin/install -c -m 644 10-base-config.rules 10-no-audit.rules 11-loginuid.rules 12-ignore-error.rules 12-cont-fail.rules 20-dont-audit.rules 21-no32bit.rules 22-ignore-chrony.rules 23-ignore-filesystems.rules 30-stig.rules 30-pci-dss-v31.rules 30-ospp-v42.rules 30-ospp-v42-1-create-failed.rules 30-ospp-v42-1-create-success.rules 30-ospp-v42-2-modify-failed.rules 30-ospp-v42-2-modify-success.r
+make[2]: Leaving directory '/build/work/audit/build/rules'
+make[1]: Leaving directory '/build/work/audit/build/rules'
+make[1]: Entering directory '/build/work/audit/build'
+make[2]: Entering directory '/build/work/audit/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/audit/build'
+make[1]: Leaving directory '/build/work/audit/build'
+/build/output/audit-4.2.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libcap-ng 1.0-1
+  audit 4.2.1-1
+2 packages, 0.1 MB to fetch at most
+Installing libcap-ng 1.0-1
+Installing audit 4.2.1-1
+Installed without conflicts.
+missing program: /usr/bin/augenrules needs /usr/bin/sh
+missing program: /usr/lib/initscripts/legacy-actions/auditd/condrestart needs /bin/sh
+missing program: /usr/lib/initscripts/legacy-actions/auditd/reload needs /bin/sh
+missing program: /usr/lib/initscripts/legacy-actions/auditd/restart needs /bin/sh
+missing program: /usr/lib/initscripts/legacy-actions/auditd/resume needs /bin/sh
+missing program: /usr/lib/initscripts/legacy-actions/auditd/rotate needs /bin/sh
+missing program: /usr/lib/initscripts/legacy-actions/auditd/state needs /bin/sh
+missing program: /usr/lib/initscripts/legacy-actions/auditd/stop needs /bin/sh
+Add the packages with these files to depends.
