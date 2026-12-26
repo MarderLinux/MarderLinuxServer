@@ -16,3 +16,4 @@ libiscsi
 libssh
 json-c
 systemd-libs
+libxslt
