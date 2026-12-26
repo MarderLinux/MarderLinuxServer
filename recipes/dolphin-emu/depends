@@ -31,3 +31,4 @@ xz
 zlib
 zstd
 systemd-libs
+ffmpeg

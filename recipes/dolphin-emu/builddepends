@@ -3,3 +3,5 @@ ninja
 pkgconf
 python
 systemd
+ffmpeg
+libspng

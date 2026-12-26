@@ -28,6 +28,7 @@ mkdir -p "Externals/watcher/watcher"
 tar -xf "$SOURCES/watcher-b03bdcfc11549df595b77239cefe2643943a3e2f.tar.gz" -C "Externals/watcher/watcher" --strip-components=1
 mkdir -p "Externals/zlib-ng/zlib-ng"
 tar -xf "$SOURCES/zlib-ng-ce01b1e41da298334f8214389cc9369540a7560f.tar.gz" -C "Externals/zlib-ng/zlib-ng" --strip-components=1
+sed -i 's/(SPNG spng spng::spng/(SPNG libspng spng::spng/' CMakeLists.txt
 cmake -S . -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_BUILD_TYPE=Release -DDISTRIBUTOR=MarderLinux -DUSE_SYSTEM_LIBS=AUTO -DUSE_SYSTEM_FMT=ON -DUSE_SYSTEM_glslang=ON -DUSE_SYSTEM_ENET=ON -DUSE_SYSTEM_pugixml=ON -DUSE_SYSTEM_SPNG=ON -DUSE_SYSTEM_SDL3=ON -DUSE_SYSTEM_HIDAPI=ON -DUSE_SYSTEM_MINIUPNPC=ON -DUSE_SYSTEM_SFML=OFF -DUSE_SYSTEM_MBEDTLS=OFF -DUSE_SYSTEM_LIBMGBA=OFF -DENABLE_CUBEB=OFF -DENABLE_TESTS=OFF -DENABLE_LLVM=OFF -DENABLE_AUTOUPDATE=OFF -DENABLE_ANALYTICS=OFF -DUSE_DISCORD_PRESENCE=OFF -DUSE_RETRO_ACHIEVEMENTS=OFF
 cmake --build build
 DESTDIR="$1" cmake --install build

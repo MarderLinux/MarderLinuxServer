@@ -1,7 +1,8 @@
 ./configure --prefix=/usr --enable-alsa --privsep-user=sndiod
 make -j "$JOBS"
 make DESTDIR="$1" install
-if [ -f "$1/usr/bin/sndiod" ]; then
-    mkdir -p "$1/usr/sbin"
-    mv "$1/usr/bin/sndiod" "$1/usr/sbin/sndiod"
+if [ -d "$1/usr/sbin" ]; then
+    mkdir -p "$1/usr/bin"
+    mv "$1/usr/sbin/"* "$1/usr/bin/"
+    rmdir "$1/usr/sbin"
 fi
