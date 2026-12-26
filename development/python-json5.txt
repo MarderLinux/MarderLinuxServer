@@ -1,0 +1,4 @@
+status: ok
+version: 0.17.3-1
+package: python-json5-0.17.3-1-any.emperor.tar.zst, 31429 bytes, 18 files
+program: /usr/bin/pyjson5 --version gives 0: 0.17.3

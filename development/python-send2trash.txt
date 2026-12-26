@@ -1,8 +1,15 @@
-status: ok
+status: failed
 version: 2.2.0-2
-package: python-send2trash-2.2.0-2-any.emperor.tar.zst, 13881 bytes, 23 files
-program: /usr/bin/send2trash --version gives 2: usage: send2trash [-h] [-v] files [files ...]
- Preparing metadata (pyproject.toml): finished with status 'error'
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
   error: subprocess-exited-with-error
   
   × Preparing metadata (pyproject.toml) did not run successfully.

@@ -1,7 +1,7 @@
 status: failed
-version: 2.21.3-2
+version: 2.21.3-3
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-prometheus-client is not installed
+python-send2trash is not installed
