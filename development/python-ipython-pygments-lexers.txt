@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 1.1.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-pygments is not installed
+package: python-ipython-pygments-lexers-1.1.1-1-any.emperor.tar.zst, 7274 bytes, 4 files

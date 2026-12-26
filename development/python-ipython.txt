@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-ipython-pygments-lexers is not installed
+python-pexpect is not installed

@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-hatchling is not installed
+python-hatch-vcs is not installed
