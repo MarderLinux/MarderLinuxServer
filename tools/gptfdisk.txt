@@ -1,0 +1,7 @@
+status: ok
+version: 1.0.10-1
+package: gptfdisk-1.0.10-1-x86_64.emperor.tar.zst, 220786 bytes, 9 files
+program: /usr/bin/cgdisk --version gives 0: Problem opening --version for reading! Error is 2.
+program: /usr/bin/fixparts --version gives 1: FixParts 1.0.10
+program: /usr/bin/gdisk --version gives 0: GPT fdisk (gdisk) version 1.0.10
+program: /usr/bin/sgdisk --version gives 0: GPT fdisk (sgdisk) version 1.0.10
