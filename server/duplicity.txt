@@ -1,3 +1,4 @@
 status: ok
 version: 3.1.0-2
-package: duplicity-3.1.0-2-x86_64.emperor.tar.zst, 965913 bytes, 211 files
+package: duplicity-3.1.0-2-x86_64.emperor.tar.zst, 971466 bytes, 218 files
+program: /usr/bin/duplicity --version gives 0: duplicity 3.1.0 June 16, 2026

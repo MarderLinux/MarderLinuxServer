@@ -1,6 +1,6 @@
 status: ok
 version: 4.1.8-2
-package: apparmor-utils-4.1.8-2-x86_64.emperor.tar.zst, 410669 bytes, 155 files
+package: apparmor-utils-4.1.8-2-x86_64.emperor.tar.zst, 411244 bytes, 158 files
 program: /usr/bin/aa-audit --version gives 2: usage: aa-audit [-h] [-d DIR] [-r] [--no-reload] program [program ...]
 program: /usr/bin/aa-autodep --version gives 2: usage: aa-autodep [-h] [--force] [-d DIR] [--no-reload] program [program ...]
 program: /usr/bin/aa-cleanprof --version gives 2: usage: aa-cleanprof [-h] [-d DIR] [-s] [--no-reload] program [program ...]

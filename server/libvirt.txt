@@ -1,85 +1,7 @@
 status: failed
-version: 12.10.0-3
-failed at: build
+version: 12.10.0-4
+failed at: test in a clean system
 
-Installing /build/work/libvirt/build/src/conf/schemas/nwfilter_params.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/nwfilter.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/privatedata.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/secret.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/storagecommon.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/storagepoolcaps.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/storagepool.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/storagevol.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/sysinfo.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/src/conf/schemas/sysinfocommon.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
-Installing /build/work/libvirt/build/build/src/remote/libvirtd.qemu.logrotate to /build/work/libvirt/stage/etc/logrotate.d
-Installing /build/work/libvirt/build/build/src/remote/libvirtd.lxc.logrotate to /build/work/libvirt/stage/etc/logrotate.d
-Installing /build/work/libvirt/build/build/src/remote/libvirtd.libxl.logrotate to /build/work/libvirt/stage/etc/logrotate.d
-Installing /build/work/libvirt/build/src/remote/libvirt.sysusers.conf to /build/work/libvirt/stage/usr/lib/sysusers.d
-Installing /build/work/libvirt/build/src/qemu/libvirt-qemu.sysusers.conf to /build/work/libvirt/stage/usr/lib/sysusers.d
-Installing /build/work/libvirt/build/build/src/libvirtd.logrotate to /build/work/libvirt/stage/etc/logrotate.d
-Installing /build/work/libvirt/build/build/src/virtproxyd.logrotate to /build/work/libvirt/stage/etc/logrotate.d
-Installing /build/work/libvirt/build/build/src/virtlockd.logrotate to /build/work/libvirt/stage/etc/logrotate.d
-Installing /build/work/libvirt/build/build/src/virtlogd.logrotate to /build/work/libvirt/stage/etc/logrotate.d
-Installing /build/work/libvirt/build/build/src/virtqemud.logrotate to /build/work/libvirt/stage/etc/logrotate.d
-Installing /build/work/libvirt/build/src/admin/libvirt-admin.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/build/src/locking/qemu-lockd.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/src/locking/virtlockd.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/src/logging/virtlogd.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/build/src/qemu/qemu.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/src/libvirt.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/src/locking/libvirt_lockd.aug to /build/work/libvirt/stage/usr/share/augeas/lenses
-Installing /build/work/libvirt/build/src/locking/virtlockd.aug to /build/work/libvirt/stage/usr/share/augeas/lenses
-Installing /build/work/libvirt/build/src/logging/virtlogd.aug to /build/work/libvirt/stage/usr/share/augeas/lenses
-Installing /build/work/libvirt/build/src/qemu/libvirtd_qemu.aug to /build/work/libvirt/stage/usr/share/augeas/lenses
-Installing /build/work/libvirt/build/build/src/libvirtd.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/build/src/libvirtd.aug to /build/work/libvirt/stage/usr/share/augeas/lenses
-Installing /build/work/libvirt/build/build/src/virtproxyd.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/build/src/virtproxyd.aug to /build/work/libvirt/stage/usr/share/augeas/lenses
-Installing /build/work/libvirt/build/build/src/virtqemud.conf to /build/work/libvirt/stage/etc/libvirt
-Installing /build/work/libvirt/build/build/src/virtqemud.aug to /build/work/libvirt/stage/usr/share/augeas/lenses
-Installing /build/work/libvirt/build/src/remote/virt-guest-shutdown.target to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/libvirtd.service to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/libvirtd.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/libvirtd-ro.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/libvirtd-admin.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/libvirtd-tcp.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/libvirtd-tls.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtproxyd.service to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtproxyd.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtproxyd-ro.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtproxyd-admin.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtproxyd-tcp.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtproxyd-tls.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtlockd.service to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtlockd.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtlockd-admin.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtlogd.service to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtlogd.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtlogd-admin.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtqemud.service to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtqemud.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtqemud-ro.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/src/virtqemud-admin.socket to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/build/tools/virt-xml-validate to /build/work/libvirt/stage/usr/bin
-Installing /build/work/libvirt/build/tools/virt-qemu-sev-validate to /build/work/libvirt/stage/usr/bin
-Installing /build/work/libvirt/build/build/tools/libvirt-guests.sh to /build/work/libvirt/stage/usr/lib
-Installing /build/work/libvirt/build/build/tools/libvirt-guests.service to /build/work/libvirt/stage/usr/lib/systemd/system
-Installing /build/work/libvirt/build/tools/virt-qemu-qmp-proxy to /build/work/libvirt/stage/usr/bin
-Installing /build/work/libvirt/build/examples/c/admin/client_close.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/admin
-Installing /build/work/libvirt/build/examples/c/admin/client_info.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/admin
-Installing /build/work/libvirt/build/examples/c/admin/client_limits.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/admin
-Installing /build/work/libvirt/build/examples/c/admin/list_clients.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/admin
-Installing /build/work/libvirt/build/examples/c/admin/list_servers.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/admin
-Installing /build/work/libvirt/build/examples/c/admin/logging.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/admin
-Installing /build/work/libvirt/build/examples/c/admin/threadpool_params.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/admin
-Installing /build/work/libvirt/build/examples/c/domain/dommigrate.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/domain
-Installing /build/work/libvirt/build/examples/c/domain/domtop.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/domain
-Installing /build/work/libvirt/build/examples/c/domain/info1.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/domain
-Installing /build/work/libvirt/build/examples/c/domain/rename.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/domain
-Installing /build/work/libvirt/build/examples/c/domain/suspend.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/domain
-Installing /build/work/libvirt/build/examples/c/misc/event-test.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/misc
-Installing /build/work/libvirt/build/examples/c/misc/hellolibvirt.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/misc
 Installing /build/work/libvirt/build/examples/c/misc/openauth.c to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/c/misc
 Installing /build/work/libvirt/build/examples/polkit/libvirt-acl.rules to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/polkit
 Installing /build/work/libvirt/build/examples/sh/virt-lxc-convert to /build/work/libvirt/stage/usr/share/doc/libvirt/examples/sh
@@ -120,5 +42,83 @@ Installing symlink pointing to libvirt-lxc.so.0 to /build/work/libvirt/stage/usr
 Installing symlink pointing to libvirt-admin.so.0.12010.0 to /build/work/libvirt/stage/usr/lib/libvirt-admin.so.0
 Installing symlink pointing to libvirt-admin.so.0 to /build/work/libvirt/stage/usr/lib/libvirt-admin.so
 Running custom install script '/build/work/libvirt/build/scripts/meson-python.sh /sbin/python3 /build/work/libvirt/build/scripts/meson-install-dirs.py /etc/libvirt /var/log/libvirt /run/libvirt /run/libvirt/common /var/lib/libvirt/lockd /var/lib/libvirt/lockd/files /run/libvirt/lockd /etc/libvirt/qemu /etc/libvirt/qemu/autostart /var/cache/libvirt/qemu /var/lib/libvirt/qemu /var/lib/libvirt/qemu/c
-rmdir: failed to remove '/build/work/libvirt/stage/usr/lib64': Directory not empty
-emperor-build: libvirt: build failed
+/build/output/libvirt-12.10.0-4-x86_64.emperor.tar.zst
+== test in a clean system
+  libgpg-error 1.62-1
+  libgcrypt 1.12.5-1
+  libiscsi 1.19.0-2
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  brotli 1.2.1-1
+  openssl 3.5.10-1
+  ca-certificates 20261203-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  libunistring 1.5-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  libxml2 2.15.4-1
+  libtirpc 1.3.8-1
+  libcap-ng 1.0-1
+  libnl 3.12.0-1
+  libpciaccess 0.19.1-1
+  numactl 2.0.19-1
+  libssh 0.12.2-1
+  json-c 0.19-1
+  libvirt 12.10.0-4
+35 packages, 26.2 MB to fetch at most
+Installing libgpg-error 1.62-1
+Installing libgcrypt 1.12.5-1
+Installing libiscsi 1.19.0-2
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing brotli 1.2.1-1
+Installing openssl 3.5.10-1
+Installing ca-certificates 20261203-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing libunistring 1.5-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing libxml2 2.15.4-1
+Installing libtirpc 1.3.8-1
+Installing libcap-ng 1.0-1
+Installing libnl 3.12.0-1
+Installing libpciaccess 0.19.1-1
+Installing numactl 2.0.19-1
+Installing libssh 0.12.2-1
+Installing json-c 0.19-1
+Installing libvirt 12.10.0-4
+No schema files found: doing nothing.
+Installed without conflicts.
+missing program: /usr/bin/virt-qemu-qmp-proxy needs /usr/bin/python3
+missing program: /usr/bin/virt-qemu-sev-validate needs /usr/bin/python3
+missing program: /usr/bin/virt-xml-validate needs /bin/sh
+missing program: /usr/lib/libvirt-guests.sh needs /bin/sh
+Add the packages with these files to depends.

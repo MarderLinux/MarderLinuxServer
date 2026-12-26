@@ -1,10 +1,9 @@
-commit 96e2a5f1109ec02741db684f20d932a26fce16f2
-ok 72, failed 4
+commit 71a429c33e3d7bb1883d06243b2b74424cd43c53
+ok 74, failed 3
 
-failed libvirt 12.10.0-3 failed at: build
+failed libvirt 12.10.0-4 failed at: test in a clean system
 failed libvirt-glib 5.0.0-1 failed at: packages for building
 failed python-libvirt 12.9.0-1 failed at: packages for building
-failed qemu 11.1.4-1 failed at: build
 ok acpica 20250807-1 
 ok apparmor 4.1.8-2 
 ok apparmor-profiles 4.1.8-1 
@@ -55,18 +54,20 @@ ok python-idna 3.22-1
 ok python-josepy 2.4.0-1 
 ok python-libapparmor 4.1.8-1 
 ok python-msgpack 1.2.4-1 
+ok python-packaging 26.4-3 
 ok python-parsedatetime 2.7-1 
 ok python-pexpect 4.9.0-1 
-ok python-pip 26.2.1-1 
+ok python-pip 26.2.1-2 
 ok python-ptyprocess 0.7.0-1 
 ok python-pycparser 3.12-1 
 ok python-pyopenssl 26.4.0-1 
 ok python-pyrfc3339 2.1.2-1 
 ok python-requests 2.34.2-1 
-ok python-setuptools 84.0.0-1 
+ok python-setuptools 84.0.0-3 
 ok python-setuptools-scm 9.2.2-1 
 ok python-urllib3 2.8.1-1 
-ok python-wheel 0.48.0-2 
+ok python-wheel 0.48.0-3 
+ok qemu 11.1.4-2 
 ok rsnapshot 1.5.1-1 
 ok runc 1.6.1-1 
 ok seabios 1.17.0-1 

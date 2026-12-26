@@ -1,4 +1,4 @@
 status: ok
 version: 1.4.5-2
-package: borgbackup-1.4.5-2-x86_64.emperor.tar.zst, 869602 bytes, 89 files
+package: borgbackup-1.4.5-2-x86_64.emperor.tar.zst, 889027 bytes, 91 files
 program: /usr/bin/borg --version gives 0: borg 1.4.5
