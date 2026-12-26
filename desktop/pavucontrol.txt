@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 6.2-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-gtkmm4 is not installed
+package: pavucontrol-6.2-1-x86_64.emperor.tar.zst, 278225 bytes, 63 files
+program: /usr/bin/pavucontrol --version gives 1: 
