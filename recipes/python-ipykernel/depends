@@ -10,3 +10,4 @@ python-packaging
 python-pyzmq
 python-tornado
 python-traitlets
+python-typing-extensions

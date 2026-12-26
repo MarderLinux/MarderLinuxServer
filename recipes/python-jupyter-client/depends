@@ -4,3 +4,4 @@ python-pyzmq
 python-dateutil
 python-tornado
 python-traitlets
+python-typing-extensions
