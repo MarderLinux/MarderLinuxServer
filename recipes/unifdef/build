@@ -1,0 +1,3 @@
+patch -p1 < "$SOURCES/gcc15-constexpr.patch"
+make -j "$JOBS"
+make prefix=/usr DESTDIR="$1" install

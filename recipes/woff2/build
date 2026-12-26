@@ -1,6 +1,6 @@
 patch -p1 < "$SOURCES/dont-set-rpath.patch"
 patch -p1 < "$SOURCES/install-executables.patch"
 patch -p1 < "$SOURCES/gcc15.patch"
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_SKIP_BUILD_RPATH=ON -DBUILD_SHARED_LIBS=ON
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_SKIP_BUILD_RPATH=ON -DBUILD_SHARED_LIBS=ON
 cmake --build build --parallel "$JOBS"
 DESTDIR="$1" cmake --install build
