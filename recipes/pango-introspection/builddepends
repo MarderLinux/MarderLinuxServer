@@ -1,0 +1,12 @@
+meson
+ninja
+pkgconf
+python
+gobject-introspection
+glib-introspection
+pango
+glib
+harfbuzz-introspection
+cairo
+fontconfig
+freetype

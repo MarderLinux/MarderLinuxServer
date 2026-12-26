@@ -1,0 +1,22 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload -Dintrospection=enabled -Dxft=disabled -Dlibthai=disabled -Dsysprof=disabled -Dman-pages=false -Ddocumentation=false -Dbuild-testsuite=false -Dbuild-examples=false -Dcairo=enabled -Dfontconfig=enabled -Dfreetype=enabled
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild
+python3 - "$1" <<'PY'
+import os, pathlib, sys
+root = pathlib.Path(sys.argv[1])
+for base, dirs, files in os.walk(root, topdown=False):
+    for name in files:
+        p = pathlib.Path(base) / name
+        rel = p.relative_to(root).as_posix()
+        keep = rel.endswith((".gir", ".typelib"))
+        if "harfbuzz-introspection" == "pango-introspection":
+            keep = keep or rel.startswith(("usr/lib/libharfbuzz-gobject.", "usr/include/harfbuzz/hb-gobject", "usr/lib/pkgconfig/harfbuzz-gobject.pc"))
+        if not keep:
+            p.unlink()
+    for name in dirs:
+        p = pathlib.Path(base) / name
+        if p.is_symlink():
+            p.unlink()
+        elif not any(p.iterdir()):
+            p.rmdir()
+PY

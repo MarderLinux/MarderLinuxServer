@@ -1,0 +1,6 @@
+harfbuzz
+glib
+freetype
+glibc
+gobject-introspection
+glib-introspection

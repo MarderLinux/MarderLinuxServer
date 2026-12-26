@@ -1,0 +1,8 @@
+meson
+ninja
+pkgconf
+python
+gobject-introspection
+glib-introspection
+at-spi2-core
+glib

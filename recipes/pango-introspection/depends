@@ -1,0 +1,9 @@
+pango
+glib
+harfbuzz-introspection
+cairo
+fontconfig
+freetype
+glibc
+gobject-introspection
+glib-introspection

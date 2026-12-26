@@ -1,0 +1,11 @@
+meson
+ninja
+pkgconf
+python
+gobject-introspection
+glib-introspection
+gtk3
+glib
+gdk-pixbuf-introspection
+pango-introspection
+at-spi2-core-introspection

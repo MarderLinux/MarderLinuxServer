@@ -1,0 +1,5 @@
+at-spi2-core
+glib
+glibc
+gobject-introspection
+glib-introspection
