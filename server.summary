@@ -1,11 +1,13 @@
-commit 695bd08a57c0845e0cf476b14bd42ab9c705eb9a
-ok 163, failed 6
+commit 0fe51fb4b7d65c0b5a42224852cb7f275a42493f
+ok 167, failed 8
 
 failed cyrus-sasl 2.1.28-1 failed at: build
+failed drogon 1.9.4-1 failed at: check of the recipe
 failed libisoburn 1.5.8-3 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed sshuttle 1.3.2-1 failed at: packages for building
 failed sslh 2.3.2-2 failed at: packages for building
+failed trantor 1.5.18-1 failed at: check of the recipe
 failed znc 1.10.3-2 failed at: test in a clean system
 ok 3proxy 0.9.6-1 
 ok abseil-cpp 20260817.0-2 
@@ -25,11 +27,13 @@ ok bird 3.1.6-2
 ok borgbackup 1.4.5-2 
 ok buildah 1.46.1-1 
 ok caddy 2.11.9-1 
+ok capnproto 1.5.0-1 
 ok capstone 5.0.9-1 
 ok certbot 5.12.1-2 
 ok certbot-nginx 5.12.1-1 
 ok chrony 4.9-1 
 ok civetweb 1.16-3 
+ok cjose 0.6.2.4-1 
 ok containerd 2.4.4-1 
 ok cronie 1.8.0-1 
 ok ddclient 4.0.0-1 
@@ -45,6 +49,7 @@ ok fetchmail 6.6.6-2
 ok flac 1.5.0-1 
 ok getmail6 6.21.04-2 
 ok glib-networking 2.90.1-3 
+ok gmime 3.2.15-1 
 ok goaccess 1.12-1 
 ok gocryptfs 2.6.1-1 
 ok gtk-vnc 1.5.0-1 
@@ -142,6 +147,7 @@ ok python-trove-classifiers 2026.9.21.13-2
 ok python-urllib3 2.8.1-1 
 ok python-wheel 0.48.0-3 
 ok qemu 11.1.4-2 
+ok rabbitmq-c 0.15.0-1 
 ok radvd 2.21-1 
 ok rasdaemon 1.0.1-3 
 ok rclone 1.76.1-1 

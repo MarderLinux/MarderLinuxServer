@@ -1,0 +1,6 @@
+status: failed
+version: 1.9.4-1
+failed at: check of the recipe
+
+== check of the recipe
+drogon: there is no recipe jsoncpp in depends

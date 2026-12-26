@@ -1,0 +1,8 @@
+status: ok
+version: 0.15.0-1
+package: rabbitmq-c-0.15.0-1-x86_64.emperor.tar.zst, 89809 bytes, 21 files
+program: /usr/bin/amqp-consume --version gives 1: --version: unknown option
+program: /usr/bin/amqp-declare-queue --version gives 1: --version: unknown option
+program: /usr/bin/amqp-delete-queue --version gives 1: --version: unknown option
+program: /usr/bin/amqp-get --version gives 1: --version: unknown option
+program: /usr/bin/amqp-publish --version gives 1: --version: unknown option
