@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+wayland-protocols
+python
+gettext
+perl

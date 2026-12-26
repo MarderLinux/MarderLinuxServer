@@ -1,0 +1,4 @@
+gtkmm4
+libsigc++
+libpulse
+json-glib

@@ -1,0 +1,5 @@
+gtk4
+glibmm
+cairomm
+pangomm
+gdk-pixbuf
