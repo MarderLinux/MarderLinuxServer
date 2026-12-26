@@ -1,3 +1,7 @@
-./configure $options --without-v4l --without-avahi --without-snmp --without-systemd --without-libcurl --without-poppler-glib
+./configure $options --with-lockdir=/run/lock/sane --without-v4l --without-avahi --without-snmp --without-systemd --without-libcurl --without-poppler-glib
 make
 make DESTDIR="$1" install
+rm -rf "$1/var" "$1/run"
+mkdir -p "$1/usr/lib/tmpfiles.d" "$1/usr/lib/sysusers.d"
+echo 'd /run/lock/sane 0775 root scanner -' > "$1/usr/lib/tmpfiles.d/sane-backends.conf"
+echo 'g scanner -' > "$1/usr/lib/sysusers.d/sane-backends.conf"
