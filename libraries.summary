@@ -1,8 +1,6 @@
-commit 0719e6ff76ece825ef4fa69e134ac1ac4ffd658c
-ok 36, failed 2
+commit 788960762d6719ba714e0e2536e7509425c63f4f
+ok 37, failed 0
 
-failed libb2 0.98.1-1 failed at: test in a clean system
-failed libwebsockets 4.3.5-4 failed at: test in a clean system
 ok abseil-cpp 20260817.0-1 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-1 
@@ -17,6 +15,7 @@ ok gsl 2.8-2
 ok gtest 1.18.0-1 
 ok hiredis 1.3.0-1 
 ok imath 3.2.3-1 
+ok libb2 0.98.1-2 
 ok libde265 1.1.3-1 
 ok libedit 20260512.3.1-2 
 ok libmaxminddb 1.13.3-1 
