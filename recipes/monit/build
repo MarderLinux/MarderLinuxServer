@@ -1,0 +1,15 @@
+./configure $options --without-pam
+make
+install -D -m 755 monit "$1/usr/bin/monit"
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
+cat > "$1/usr/lib/systemd/system/monit.service" <<'EOF'
+[Unit]
+Description=System monitoring service
+After=network.target
+[Service]
+Type=simple
+ExecStart=/usr/bin/monit -I -c /etc/monitrc
+[Install]
+WantedBy=multi-user.target
+EOF
+echo 'disable monit.service' > "$1/usr/lib/systemd/system-preset/80-monit.preset"

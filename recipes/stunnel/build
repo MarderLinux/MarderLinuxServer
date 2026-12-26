@@ -1,0 +1,15 @@
+./configure $options --disable-systemd
+make
+install -D -m 755 src/stunnel "$1/usr/bin/stunnel"
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
+cat > "$1/usr/lib/systemd/system/stunnel.service" <<'EOF'
+[Unit]
+Description=TLS tunnel service
+After=network.target
+[Service]
+Type=simple
+ExecStart=/usr/bin/stunnel /etc/stunnel/stunnel.conf
+[Install]
+WantedBy=multi-user.target
+EOF
+echo 'disable stunnel.service' > "$1/usr/lib/systemd/system-preset/80-stunnel.preset"
