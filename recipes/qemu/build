@@ -1,0 +1,3 @@
+./configure --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --target-list=x86_64-softmmu --disable-user --disable-download --disable-install-blobs --without-default-features --enable-system --enable-tools --enable-kvm --enable-pixman --enable-gnutls --enable-slirp --enable-fdt=system --enable-capstone --enable-vnc --disable-werror
+make
+make DESTDIR="$1" install

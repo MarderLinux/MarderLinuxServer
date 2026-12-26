@@ -1,0 +1,8 @@
+meson
+pkgconf
+glib
+json-glib
+libarchive
+libsoup3
+libxml2
+gettext

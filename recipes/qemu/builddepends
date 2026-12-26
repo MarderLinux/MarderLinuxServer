@@ -1,0 +1,11 @@
+python
+meson
+ninja
+pkgconf
+glib
+zlib
+pixman
+gnutls
+libslirp
+dtc
+capstone

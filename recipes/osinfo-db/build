@@ -1,0 +1,1 @@
+osinfo-db-import --root "$1" --system "$SOURCES/osinfo-db-$version.tar.xz"

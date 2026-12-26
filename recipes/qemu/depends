@@ -1,0 +1,9 @@
+glibc
+glib
+zlib
+pixman
+gnutls
+libslirp
+dtc
+capstone
+seabios

@@ -1,0 +1,6 @@
+meson
+pkgconf
+glib
+libvirt
+libxml2
+gettext
