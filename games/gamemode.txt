@@ -1,0 +1,82 @@
+status: failed
+version: 1.8.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  dbus 1.16.6-2
+  inih 63-1
+2 packages, 0.5 MB to fetch at most
+Fetching dbus 1.16.6-2
+Fetching inih 63-1
+Installing dbus 1.16.6-2
+Installing inih 63-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/gamemode/build
+Build dir: /build/work/gamemode/build/build
+Build type: native build
+meson_options.txt:2: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
+meson_options.txt:9: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
+meson_options.txt:11: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
+meson_options.txt:18: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
+meson_options.txt:19: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
+Project name: gamemode
+Project version: 1.8.2
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Waggregate-return: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Warray-bounds: YES 
+Compiler for C supports arguments -Wcast-align: YES 
+Compiler for C supports arguments -Wclobbered: YES 
+Compiler for C supports arguments -Wempty-body: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wformat-nonliteral: YES 
+Compiler for C supports arguments -Wformat-signedness: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wimplicit-function-declaration: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wmissing-include-dirs: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wmissing-parameter-type: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wno-discarded-qualifiers: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wno-suggest-attribute=format: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Woverride-init: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wreturn-type: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wsign-compare: YES 
+Compiler for C supports arguments -Wstrict-aliasing=3: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wstringop-overflow: YES 
+Compiler for C supports arguments -Wstringop-truncation: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wunused-but-set-variable: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency libsystemd found: YES 263
+Run-time dependency dbus-1 found: YES 1.16.6
+Run-time dependency threads found: YES
+Library dl found: YES
+Message: Asking pkg-config for systemd's 'systemduserunitdir' directory
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency systemd found: NO  (tried pkg-config)
+
+meson.build:114:32: ERROR: Dependency "systemd" not found (tried pkg-config)
+
+A full log can be found at /build/work/gamemode/build/build/meson-logs/meson-log.txt
+emperor-build: gamemode: build failed

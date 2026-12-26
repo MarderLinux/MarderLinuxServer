@@ -1,0 +1,13 @@
+commit 3087eaebf5a4290e9d3056b10898b0adabd3d92c
+ok 6, failed 4
+
+failed gamemode 1.8.2-1 failed at: build
+failed libretro-mgba 0.10.5-1 failed at: build
+failed mgba 0.10.5-1 failed at: build
+failed retroarch 1.22.2-1 failed at: test in a clean system
+ok dosbox-staging 0.82.2-1 
+ok iir 1.11.1-1 
+ok opusfile 0.12-1 
+ok sdl2-compat 2.32.76-3 
+ok sdl3 3.4.22-3 
+ok speexdsp 1.2.1-1 

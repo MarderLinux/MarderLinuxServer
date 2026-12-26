@@ -1,0 +1,4 @@
+status: ok
+version: 0.82.2-1
+package: dosbox-staging-0.82.2-1-x86_64.emperor.tar.zst, 3303233 bytes, 346 files
+program: /usr/bin/dosbox --version gives 0: 2026-12-26 05:15:50.649 | CONFIG: No help available for 'ipx'.
