@@ -1,0 +1,124 @@
+status: failed
+version: 1.19.3-1
+failed at: build
+
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+CMake Warning (author) at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args()
+  (WAYLAND_CLIENT) does not match the name of the calling package (Wayland).
+  This can lead to problems in calling code that expects find_package()
+  result variables (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/Modules/FindWayland.cmake:52 (FIND_PACKAGE_HANDLE_STANDARD_ARGS)
+  CMakeLists.txt:226 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- Found WAYLAND_CLIENT: /usr/lib/libwayland-client.so
+CMake Warning (author) at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args()
+  (WAYLAND_SERVER) does not match the name of the calling package (Wayland).
+  This can lead to problems in calling code that expects find_package()
+  result variables (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/Modules/FindWayland.cmake:53 (FIND_PACKAGE_HANDLE_STANDARD_ARGS)
+  CMakeLists.txt:226 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- Found WAYLAND_SERVER: /usr/lib/libwayland-server.so
+CMake Warning (author) at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args()
+  (WAYLAND_EGL) does not match the name of the calling package (Wayland).
+  This can lead to problems in calling code that expects find_package()
+  result variables (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/Modules/FindWayland.cmake:54 (FIND_PACKAGE_HANDLE_STANDARD_ARGS)
+  CMakeLists.txt:226 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- Found WAYLAND_EGL: /usr/lib/libwayland-egl.so
+CMake Warning (author) at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args()
+  (WAYLAND_CURSOR) does not match the name of the calling package (Wayland).
+  This can lead to problems in calling code that expects find_package()
+  result variables (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/Modules/FindWayland.cmake:55 (FIND_PACKAGE_HANDLE_STANDARD_ARGS)
+  CMakeLists.txt:226 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- Found WAYLAND_CURSOR: /usr/lib/libwayland-cursor.so
+CMake Warning (author) at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args() (WAYLAND)
+  does not match the name of the calling package (Wayland).  This can lead to
+  problems in calling code that expects find_package() result variables
+  (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/Modules/FindWayland.cmake:56 (FIND_PACKAGE_HANDLE_STANDARD_ARGS)
+  CMakeLists.txt:226 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- Found WAYLAND: /usr/lib/libwayland-client.so;/usr/lib/libwayland-server.so;/usr/lib/libwayland-egl.so;/usr/lib/libwayland-cursor.so
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found SDL2: /usr/lib/libSDL2.so
+-- Found Fontconfig: /usr/lib/libfontconfig.so (found version "2.18.4")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Build type: Release
+CMAKE_SYSTEM_PROCESSOR: x86_64
+Generating for x86, Release
+Generating for x86_64, Release
+-- Looking for getauxval
+-- Looking for getauxval - found
+-- Looking for elf_aux_info
+-- Looking for elf_aux_info - not found
+CMake Warning (deprecated) at ext/armips/ext/filesystem/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Could NOT find GLEW (missing: GLEW_INCLUDE_DIRS GLEW_LIBRARIES) 
+-- Looking for dlfcn.h
+-- Looking for dlfcn.h - found
+-- Looking for getauxval
+-- Looking for getauxval - found
+CMake Warning (policy) at ext/glslang/CMakeLists.txt:236 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  ext/glslang/CMakeLists.txt:300 (find_host_package)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.14.11", minimum required is "3")
+-- Google Mock was not found - tests based on that will not build
+-- spirv-tools not linked - illegal SPIRV may be generated for HLSL
+-- Found Snappy: /lib/libsnappy.so
+--  Found avcodec: /usr/include /usr/lib/libavcodec.so
+--  Found avdevice: /usr/include /usr/lib/libavdevice.so
+--  Found avfilter: /usr/include /usr/lib/libavfilter.so
+--  Found avformat: /usr/include /usr/lib/libavformat.so
+--  Found avutil: /usr/include /usr/lib/libavutil.so
+CMake Error at /usr/share/cmake/Modules/FindPkgConfig.cmake:1283 (message):
+  The following required packages were not found:
+
+   - libpostproc
+
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPkgConfig.cmake:1339 (_pkg_check_modules_internal)
+  cmake/Modules/FindFFmpeg.cmake:109 (pkg_check_modules)
+  cmake/Modules/FindFFmpeg.cmake:131 (find_ffmpeg)
+  CMakeLists.txt:1017 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: ppsspp: build failed
