@@ -1,3 +1,2 @@
-meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dwerror=false
-meson compile -C build
-DESTDIR="$1" meson install -C build
+make PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install
