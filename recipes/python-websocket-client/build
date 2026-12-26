@@ -1,2 +1,22 @@
+mkdir -p .build-setuptools
+tar -xf "$SOURCES/v84.0.0.tar.gz" -C .build-setuptools --strip-components=1
+python3 - <<'PY'
+import pathlib, tomllib
+root = pathlib.Path(".build-setuptools")
+project = tomllib.loads((root / "pyproject.toml").read_text())["project"]
+dist = root / ("setuptools-" + project["version"] + ".dist-info")
+dist.mkdir()
+(dist / "METADATA").write_text("Metadata-Version: 2.1\nName: setuptools\nVersion: " + project["version"] + "\n")
+with (dist / "entry_points.txt").open("w") as f:
+    for group, entries in project["entry-points"].items():
+        f.write("[" + group + "]\n")
+        for name, value in entries.items():
+            f.write(name + " = " + value + "\n")
+        if group == "distutils.commands":
+            f.write("dist_info = setuptools.command.dist_info:dist_info\n")
+        f.write("\n")
+PY
+export PYTHONPATH="$PWD/.build-setuptools${PYTHONPATH:+:$PYTHONPATH}"
+export SETUPTOOLS_SCM_PRETEND_VERSION="$version"
 python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr .
 find "$1" -name direct_url.json -delete

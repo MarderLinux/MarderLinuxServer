@@ -2,3 +2,5 @@ python-pip
 python-setuptools
 python-wheel
 python-setuptools-scm
+python-hatch-vcs
+python-hatch-fancy-pypi-readme
