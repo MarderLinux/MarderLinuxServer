@@ -1,0 +1,14 @@
+[Unit]
+Description=Dynamic DNS update client
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ddclient
+Group=ddclient
+ExecStart=/usr/bin/ddclient -foreground -file /etc/ddclient/ddclient.conf
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

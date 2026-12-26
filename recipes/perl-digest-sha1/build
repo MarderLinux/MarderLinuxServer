@@ -1,0 +1,4 @@
+PERL_MM_USE_DEFAULT=1 perl Makefile.PL INSTALLDIRS=vendor OPTIMIZE="$CFLAGS"
+make
+make DESTDIR="$1" install
+find "$1" -name perllocal.pod -delete
