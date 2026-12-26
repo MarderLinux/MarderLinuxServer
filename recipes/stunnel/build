@@ -13,3 +13,6 @@ ExecStart=/usr/bin/stunnel /etc/stunnel/stunnel.conf
 WantedBy=multi-user.target
 EOF
 echo 'disable stunnel.service' > "$1/usr/lib/systemd/system-preset/80-stunnel.preset"
+
+mkdir -p "$1/etc/stunnel"
+printf 'foreground = yes\n; [example]\n; accept = 127.0.0.1:8443\n; connect = 127.0.0.1:8080\n' > "$1/etc/stunnel/stunnel.conf"

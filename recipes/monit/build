@@ -13,3 +13,7 @@ ExecStart=/usr/bin/monit -I -c /etc/monitrc
 WantedBy=multi-user.target
 EOF
 echo 'disable monit.service' > "$1/usr/lib/systemd/system-preset/80-monit.preset"
+
+mkdir -p "$1/etc"
+printf 'set daemon 120\n' > "$1/etc/monitrc"
+chmod 600 "$1/etc/monitrc"

@@ -16,3 +16,7 @@ Restart=on-failure
 WantedBy=multi-user.target
 EOF
 rm -rf "$1/var" "$1/run" 
+
+mkdir -p "$1/usr/lib/tmpfiles.d"
+echo 'd /var/spool/cron 0700 root root -' > "$1/usr/lib/tmpfiles.d/cronie.conf"
+if [ -f "$1/usr/bin/crontab" ]; then chmod u-s "$1/usr/bin/crontab"; fi
