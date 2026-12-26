@@ -1,3 +1,4 @@
 status: ok
-version: 4.2.5-1
-package: angband-4.2.5-1-x86_64.emperor.tar.zst, 23487152 bytes, 326 files
+version: 4.2.5-2
+package: angband-4.2.5-2-x86_64.emperor.tar.zst, 23487446 bytes, 326 files
+program: /usr/bin/angband --version gives 0: Usage: angband [options] [-- subopts]

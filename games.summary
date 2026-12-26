@@ -1,4 +1,4 @@
-commit 796ef043655cbd9d52ae23b30a81133ce7c48476
+commit 50b8435283cc99c79ab880697b94cf0e545961eb
 ok 46, failed 5
 
 failed dolphin-emu 2606a-2 failed at: build
@@ -6,7 +6,7 @@ failed glu 9.0.3-1 failed at: sources
 failed libxpresent 1.0.2-1 failed at: check of the recipe
 failed ppsspp 1.19.3-4 failed at: packages for building
 failed sndio 1.11.0-2 failed at: build
-ok angband 4.2.5-1 
+ok angband 4.2.5-2 
 ok bsd-games 3.3-2 
 ok dosbox-staging 0.82.2-1 
 ok enet 1.3.18-1 
@@ -20,7 +20,7 @@ ok iir 1.11.1-1
 ok libaom 3.15.3-1 
 ok libavif 1.4.2-1 
 ok libbsd 0.12.2-1 
-ok libdecor 0.2.5-1 
+ok libdecor 0.2.5-3 
 ok libliftoff 0.5.0-1 
 ok libmd 1.3.0-1 
 ok libmikmod 3.3.13-2 
