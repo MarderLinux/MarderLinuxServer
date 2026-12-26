@@ -4,3 +4,4 @@ make DESTDIR="$1" install
 mv "$1/usr/bin/rename" "$1/usr/bin/file-rename"
 rm -f "$1/usr/bin/unsafe-rename"
 find "$1/usr/lib/perl5" -name perllocal.pod -delete
+mv "$1/usr/share/man/man1/rename.1" "$1/usr/share/man/man1/file-rename.1"
