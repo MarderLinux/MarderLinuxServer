@@ -1,0 +1,5 @@
+status: ok
+version: 2.1.0-1
+package: libdwarf-2.1.0-1-x86_64.emperor.tar.zst, 589963 bytes, 12 files
+program: /usr/bin/dwarfdump --version gives 0: /usr/bin/dwarfdump [Jan  1 1970 00:00:01 (libdwarf 2.1.0 dwarfdump 2.1.0)]
+program: /usr/bin/dwarfgen --version gives 1: /usr/bin/dwarfgen: invalid long option '--version'
