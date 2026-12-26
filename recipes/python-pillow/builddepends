@@ -1,0 +1,7 @@
+python-setuptools
+pkgconf
+libjpeg-turbo
+zlib
+freetype
+libtiff
+libwebp
