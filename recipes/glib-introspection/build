@@ -8,10 +8,7 @@ for base, dirs, files in os.walk(root, topdown=False):
     for name in files:
         p = pathlib.Path(base) / name
         rel = p.relative_to(root).as_posix()
-        keep = (rel.startswith("usr/lib/libgirepository-2.0.so") or
-                rel == "usr/lib/pkgconfig/girepository-2.0.pc" or
-                rel.startswith("usr/include/glib-2.0/girepository/") or
-                rel.startswith("usr/bin/gi-"))
+        keep = rel.endswith((".gir", ".typelib"))
         if not keep:
             p.unlink()
     for name in dirs:

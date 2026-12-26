@@ -1,3 +1,4 @@
 ./configure $options --disable-static --without-aspell --with-hunspell --without-nuspell --without-voikko
+sed -i 's/^nodist_doc_DATA = enchant.html/nodist_doc_DATA =/' lib/Makefile
 make -j "$JOBS"
 make DESTDIR="$1" install
