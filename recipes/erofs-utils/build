@@ -1,4 +1,4 @@
 ./autogen.sh
-./configure $options --enable-fuse
+./configure $options --enable-fuse --without-selinux
 make -j "$JOBS"
 make DESTDIR="$1" install

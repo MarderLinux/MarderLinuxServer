@@ -1,3 +1,4 @@
 ./configure $options --disable-suid-install
 make -j "$JOBS"
 make DESTDIR="$1" install
+rm -rf "$1/var/run"

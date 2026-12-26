@@ -1,0 +1,3 @@
+./configure $options --without-debug
+make
+make DESTDIR="$1" install

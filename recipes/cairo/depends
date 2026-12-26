@@ -1,0 +1,11 @@
+fontconfig
+freetype
+glib
+glibc
+libpng
+libx11
+libxext
+libxrender
+lzo
+pixman
+zlib

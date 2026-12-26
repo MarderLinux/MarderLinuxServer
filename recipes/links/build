@@ -1,3 +1,4 @@
+sed -i 's/\*strchr(cast_const_char \([a-z0-9]*\), \([A-Z_]*\)) = 0/*strchr((char *)\1, \2) = 0/' *.c
 CFLAGS="$CFLAGS -std=gnu17" ./configure $options --without-x --with-ssl
 make -j "$JOBS"
 make DESTDIR="$1" install

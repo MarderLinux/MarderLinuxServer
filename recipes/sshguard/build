@@ -1,6 +1,7 @@
 ./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install
+mkdir -p "$1/etc"
 printf 'BACKEND="/usr/lib/sshg-fw-nft-sets"\nLOGREADER="LANG=C /usr/bin/journalctl -afb -p info -n1 -t sshd -t sshd-session -o cat"\nTHRESHOLD=30\nBLOCK_TIME=120\nDETECTION_TIME=1800\n' > "$1/etc/sshguard.conf"
 mkdir -p "$1/usr/lib/systemd/system"
 cat > "$1/usr/lib/systemd/system/sshguard.service" <<'EOF'

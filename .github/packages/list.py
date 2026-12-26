@@ -35,7 +35,7 @@ def changed(since):
         name = path.split("/")[1]
         if os.path.isdir(f"recipes/{name}"):
             names.add(main_recipe(name))
-    return names
+    return names - set(lines(".github/packages/known"))
 
 
 base = git("merge-base", "origin/main", "HEAD").strip()
@@ -43,6 +43,8 @@ new = changed(base)
 before = sys.argv[1]
 known = subprocess.run(["git", "merge-base", "--is-ancestor", before, "HEAD"], capture_output=True).returncode == 0
 build = changed(before) & new if known else set(new)
+
+build |= {main_recipe(n) for n in lines(".github/packages/again")} & new
 
 needs = {}
 for name in new:

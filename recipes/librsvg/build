@@ -1,0 +1,50 @@
+mkdir vendor cargo
+while read -r url; do
+	name=${url##*/}
+	case $name in *.crate) ;; *) continue ;; esac
+	tar -xf "$SOURCES/$name" -C vendor --no-same-owner
+	printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor/${name%.crate}/.cargo-checksum.json"
+done < "$recipe/sources"
+export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "%s"\n' "$PWD/vendor" > cargo/config.toml
+
+# Only the library and the loader, without the crates for tests and AVIF
+sed -i '/^    "ci",$/d; /^    "fuzz",$/d; /librsvg-rebind/d; /^    "rsvg_convert",$/d; /^    "rsvg-bench",$/d; /^default-members/d; /^exclude/d' Cargo.toml
+for file in rsvg/Cargo.toml librsvg-c/Cargo.toml gdk-pixbuf-loader/Cargo.toml; do
+	awk '/^\[/ { skip = /^\[dev-dependencies\]|^\[\[(bench|test)\]\]/ } !skip && !/^avif = /' "$file" > new.toml
+	mv new.toml "$file"
+done
+
+# The usual build needs cargo-c, a linker option gives the library the same name
+cargo rustc --release -j "$JOBS" -p librsvg-c --lib --features pixbuf --crate-type cdylib -- \
+	-C link-arg=-Wl,-soname,librsvg-2.so.2
+install -D -m 755 target/release/liblibrsvg_c.so "$1/usr/lib/librsvg-2.so.2.$version"
+ln -s "librsvg-2.so.2.$version" "$1/usr/lib/librsvg-2.so.2"
+ln -s librsvg-2.so.2 "$1/usr/lib/librsvg-2.so"
+
+include=$1/usr/include/librsvg-2.0/librsvg
+mkdir -p "$include" "$1/usr/lib/pkgconfig"
+IFS=. read -r major minor micro <<< "$version"
+for name in rsvg-features rsvg-version; do
+	sed "s/@LIBRSVG_HAVE_PIXBUF@/1/; s/@LIBRSVG_MAJOR_VERSION@/$major/; s/@LIBRSVG_MINOR_VERSION@/$minor/; s/@LIBRSVG_MICRO_VERSION@/$micro/; s/@PACKAGE_VERSION@/$version/" \
+		"include/librsvg/$name.h.in" > "$include/$name.h"
+done
+install -m 644 include/librsvg/rsvg.h include/librsvg/rsvg-cairo.h include/librsvg/rsvg-pixbuf.h "$include/"
+cat > "$1/usr/lib/pkgconfig/librsvg-2.0.pc" <<EOF
+prefix=/usr
+Name: librsvg
+Description: library that renders svg files
+Version: $version
+Requires: glib-2.0 gio-2.0 gdk-pixbuf-2.0 cairo
+Libs: -L\${prefix}/lib -lrsvg-2
+Cflags: -I\${prefix}/include/librsvg-2.0
+EOF
+
+mkdir here
+sed "s|^prefix=.*|prefix=$1/usr|" "$1/usr/lib/pkgconfig/librsvg-2.0.pc" > here/librsvg-2.0.pc
+PKG_CONFIG_PATH=$PWD/here cargo build --release -j "$JOBS" -p pixbufloader-svg
+loaders=/usr/lib/gdk-pixbuf-2.0/2.10.0
+install -D -m 755 target/release/libpixbufloader_svg.so "$1$loaders/loaders/libpixbufloader_svg.so"
+LD_LIBRARY_PATH=$1/usr/lib gdk-pixbuf-query-loaders "$1$loaders/loaders/libpixbufloader_svg.so" |
+	sed "/^#/d; s|$1||" > "$1$loaders/loaders.cache"
+grep -q image/svg+xml "$1$loaders/loaders.cache"
