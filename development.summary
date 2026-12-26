@@ -1,12 +1,9 @@
-commit 65a47640e1538982e848004dd86c2389482d9a97
-ok 148, failed 4
+commit 36777fb4882f19a8f81396ab03ca6a74e365a12c
+ok 152, failed 0
 
-failed cppzmq 4.11.0-1 failed at: packages for building
-failed python-jupyter-client 8.9.1-1 failed at: packages for building
-failed python-pyzmq 27.2.0-1 failed at: packages for building
-failed zeromq 4.3.5-1 failed at: build
 ok ccache 4.13.6-2 
 ok chrpath 0.18-1 
+ok cppzmq 4.11.0-1 
 ok doxygen 1.18.0-1 
 ok duckdb 1.5.6-1 
 ok gdb 16.3-3 
@@ -69,6 +66,7 @@ ok python-ipython-pygments-lexers 1.1.1-1
 ok python-itsdangerous 2.2.0-1 
 ok python-jedi 0.20.2-1 
 ok python-jmespath 1.1.0-1 
+ok python-jupyter-client 8.9.1-1 
 ok python-jupyter-core 5.9.1-1 
 ok python-jupyterlab-pygments 0.3.0-1 
 ok python-kiwisolver 1.5.1-1 
@@ -107,6 +105,7 @@ ok python-pyproject-hooks 1.2.0-1
 ok python-pyserial 3.5-1 
 ok python-pysocks 1.7.1-1 
 ok python-pytest 9.1.1-1 
+ok python-pyzmq 27.2.0-1 
 ok python-redis 8.2.1-1 
 ok python-requests 2.34.2-1 
 ok python-requests-toolbelt 1.0.0-1 
@@ -153,3 +152,4 @@ ok sdl2-ttf 2.24.0-1
 ok sdl3 3.4.22-3 
 ok valgrind 3.25.1-2 
 ok xxhash 0.8.3-1 
+ok zeromq 4.3.5-2 

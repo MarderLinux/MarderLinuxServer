@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 8.9.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-pyzmq is not installed
+package: python-jupyter-client-8.9.1-1-any.emperor.tar.zst, 78962 bytes, 41 files

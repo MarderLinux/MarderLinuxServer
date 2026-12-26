@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 27.2.0-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-zeromq is not installed
+package: python-pyzmq-27.2.0-1-x86_64.emperor.tar.zst, 213299 bytes, 90 files
