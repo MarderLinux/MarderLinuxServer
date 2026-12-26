@@ -1,0 +1,4 @@
+./configure $options --disable-static --enable-introspection=no
+make -j "$JOBS"
+make DESTDIR="$1" install
+if [ -d "$1/usr/libexec" ]; then find "$1/usr/libexec" -type f -name 'libgtop_server*' -exec chmod a-s {} +; fi

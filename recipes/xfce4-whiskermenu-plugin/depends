@@ -1,0 +1,11 @@
+glibc
+gcc-libs
+glib
+gtk3
+accountsservice
+exo
+garcon
+gtk-layer-shell
+libxfce4ui
+libxfce4util
+xfce4-panel
