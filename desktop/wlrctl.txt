@@ -1,0 +1,4 @@
+status: ok
+version: 0.2.2-1
+package: wlrctl-0.2.2-1-x86_64.emperor.tar.zst, 19922 bytes, 4 files
+program: /usr/bin/wlrctl --version gives 0: wlrctl v0.2.2

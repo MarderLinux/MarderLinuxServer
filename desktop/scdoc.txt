@@ -1,0 +1,4 @@
+status: ok
+version: 1.11.5-1
+package: scdoc-1.11.5-1-x86_64.emperor.tar.zst, 14375 bytes, 5 files
+program: /usr/bin/scdoc --version gives 1: Usage: scdoc < input.scd > output.roff
