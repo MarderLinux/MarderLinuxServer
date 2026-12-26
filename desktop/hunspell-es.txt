@@ -1,3 +1,6 @@
-status: ok
-version: 26.8.4.1-1
-package: hunspell-es-26.8.4.1-1-any.emperor.tar.zst, 691572 bytes, 47 files
+status: failed
+version: 2.9-2
+failed at: check of the recipe
+
+== check of the recipe
+hunspell-es: there is no recipe unzip in builddepends
