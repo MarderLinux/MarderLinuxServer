@@ -1,13 +1,16 @@
-commit 11d9ace9a0b3981c66cdfe0d12785debeae7ed95
-ok 155, failed 1
+commit 0e3849d55e37b0593973bd673ac24ce32415b6cc
+ok 160, failed 1
 
 failed chromaprint 1.6.2-2 failed at: build
 ok abseil-cpp 20260817.0-1 
+ok assimp 6.0.4-1 
+ok blosc 1.21.7-1 
 ok boehm-gc 8.2.12-1 
 ok box2d 2.4.2-1 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-2 
 ok cereal 1.3.2-2 
+ok cfitsio 4.7.0-1 
 ok cglm 0.9.6-1 
 ok charls 2.4.5-1 
 ok cli11 2.7.2-2 
@@ -21,6 +24,7 @@ ok efivar 39-3
 ok eigen 5.0.1-3 
 ok fftw 3.3.11-3 
 ok flac 1.5.0-1 
+ok flatbuffers 25.12.19-1 
 ok fluidsynth 2.6.3-2 
 ok freetds 1.5.14-1 
 ok gcem 1.18.0-1 
@@ -101,6 +105,7 @@ ok libxpm 3.5.20-1
 ok libxpresent 1.0.2-2 
 ok libxres 1.2.3-1 
 ok libyaml 0.2.7-1 
+ok libyang 3.13.6-1 
 ok lv2 1.18.10-2 
 ok lzlib 1.16-1 
 ok mdds 3.1.0-1 
