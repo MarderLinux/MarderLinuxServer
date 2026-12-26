@@ -1,9 +1,7 @@
-commit 9c0606eea6405a14e6b7502648c60de9d70677b9
-ok 191, failed 3
+commit 4dc317111c9fbf8474bc2416031963ea3db36c09
+ok 192, failed 1
 
-failed cvs 1.12.13-3 failed at: build
-failed dejagnu 1.6.3-3 failed at: packages for building
-failed expect 5.45.4-3 failed at: build
+failed cunit 2.1.3-1 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -60,6 +58,7 @@ ok gengetopt 2.23.1-3
 ok git-crypt 0.7.0-1 
 ok git-extras 7.4.0-1 
 ok git-filter-repo 2.47.0-1 
+ok git-flow 1.12.3-1 
 ok git-lfs 3.8.1-1 
 ok glances 5.0.1-1 
 ok glow 3.0.0-1 

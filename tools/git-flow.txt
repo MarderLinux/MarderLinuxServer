@@ -1,0 +1,15 @@
+status: ok
+version: 1.12.3-1
+package: git-flow-1.12.3-1-x86_64.emperor.tar.zst, 45950 bytes, 56 files
+program: /usr/bin/git-flow --version gives 141: /usr/bin/git-flow: line 47: uname: command not found
+program: /usr/bin/git-flow-bugfix --version gives 126: chroot: failed to run command '/usr/bin/git-flow-bugfix': Permission denied (os error 13)
+program: /usr/bin/git-flow-config --version gives 126: chroot: failed to run command '/usr/bin/git-flow-config': Permission denied (os error 13)
+program: /usr/bin/git-flow-feature --version gives 126: chroot: failed to run command '/usr/bin/git-flow-feature': Permission denied (os error 13)
+program: /usr/bin/git-flow-hotfix --version gives 126: chroot: failed to run command '/usr/bin/git-flow-hotfix': Permission denied (os error 13)
+program: /usr/bin/git-flow-init --version gives 126: chroot: failed to run command '/usr/bin/git-flow-init': Permission denied (os error 13)
+program: /usr/bin/git-flow-log --version gives 126: chroot: failed to run command '/usr/bin/git-flow-log': Permission denied (os error 13)
+program: /usr/bin/git-flow-release --version gives 126: chroot: failed to run command '/usr/bin/git-flow-release': Permission denied (os error 13)
+program: /usr/bin/git-flow-support --version gives 126: chroot: failed to run command '/usr/bin/git-flow-support': Permission denied (os error 13)
+program: /usr/bin/git-flow-version --version gives 126: chroot: failed to run command '/usr/bin/git-flow-version': Permission denied (os error 13)
+program: /usr/bin/gitflow-common --version gives 126: chroot: failed to run command '/usr/bin/gitflow-common': Permission denied (os error 13)
+program: /usr/bin/gitflow-shFlags --version gives 126: chroot: failed to run command '/usr/bin/gitflow-shFlags': Permission denied (os error 13)
