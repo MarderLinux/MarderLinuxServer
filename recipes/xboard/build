@@ -1,0 +1,3 @@
+./configure $options --without-gtk --without-Xaw3d --with-Xaw --disable-update-mimedb
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,12 @@
+glibc
+libx11
+libxaw
+libxmu
+libxt
+libxext
+libxpm
+libxrender
+cairo
+pango
+librsvg
+bash

@@ -1,0 +1,4 @@
+sed -i 's|#include <boost/tr1/tr1/unordered_set>|#include <boost/unordered_set.hpp>|; s/std::tr1::unordered_set/boost::unordered_set/g' BastetBlockChooser.hpp
+make bastet BOOST_PO=-lboost_program_options LDFLAGS="-lncurses -lboost_program_options"
+install -D -m 755 bastet "$1/usr/bin/bastet"
+install -D -m 644 bastet.6 "$1/usr/share/man/man6/bastet.6"
