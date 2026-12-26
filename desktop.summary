@@ -1,4 +1,4 @@
-commit c6991c0029368637c67a452c951c59ab1aba58ac
+commit 5a17f54c2c0ad3554cd458a41cbdba4363e7aad2
 ok 216, failed 55
 
 failed corectrl 1.5.2-2 failed at: packages for building
@@ -15,7 +15,7 @@ failed libgusb 0.4.9-3 failed at: build
 failed libjcat 0.2.3-3 failed at: build
 failed libxfce4ui 4.20.1-2 failed at: packages for building
 failed mousepad 0.7.1-1 failed at: packages for building
-failed obs-studio 33.0.3-1 failed at: build
+failed obs-studio 33.0.3-2 failed at: build
 failed python-cssselect 1.6.0-2 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed python-pygments 2.21.1-2 failed at: packages for building
