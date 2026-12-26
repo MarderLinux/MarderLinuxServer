@@ -1,0 +1,3 @@
+status: ok
+version: 1.3.0-1
+package: xfce4-cpugraph-plugin-1.3.0-1-x86_64.emperor.tar.zst, 144552 bytes, 65 files

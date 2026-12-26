@@ -1,0 +1,3 @@
+status: ok
+version: 1.8.0-1
+package: xfce4-timer-plugin-1.8.0-1-x86_64.emperor.tar.zst, 76631 bytes, 59 files
