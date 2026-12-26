@@ -1,5 +1,5 @@
 status: failed
-version: 13.0.0-1
+version: 13.0.0-2
 failed at: build
 
 == check of the recipe
@@ -25,5 +25,16 @@ Installing libwebp 1.6.0-2
 Traceback (most recent call last):
   File "/build/work/python-pillow/build/setup.py", line 20, in <module>
     from pybind11.setup_helpers import ParallelCompile
-ModuleNotFoundError: No module named 'pybind11'
+  File "/usr/lib/python3.14/site-packages/pybind11/__init__.py", line 10, in <module>
+    from ._version import __version__, version_info
+  File "/usr/lib/python3.14/site-packages/pybind11/_version.py", line 22, in <module>
+    match = regex.search(input_file.read_text(encoding="utf-8"))
+                         ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/usr/lib/python3.14/site-packages/include/pybind11/detail/common.h'
 emperor-build: python-pillow: build failed
