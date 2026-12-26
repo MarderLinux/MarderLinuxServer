@@ -1,3 +1,4 @@
+sed -i 's/-ltinfo/-lncurses/g' sys/unix/hints/linux-minimal
 mkdir -p lib/lua-5.4.8
 tar -xzf "$SOURCES/lua-5.4.8.tar.gz" --strip-components=1 -C lib/lua-5.4.8
 sh sys/unix/setup.sh sys/unix/hints/linux-minimal
