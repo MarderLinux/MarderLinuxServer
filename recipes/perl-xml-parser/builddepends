@@ -1,2 +1,4 @@
 perl
 expat
+perl-file-sharedir-install
+pkgconf
