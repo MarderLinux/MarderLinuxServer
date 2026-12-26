@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 3.1.2-3
-package: python-pandas-3.1.2-3-x86_64.emperor.tar.zst, 17880046 bytes, 2992 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-dateutil is not installed

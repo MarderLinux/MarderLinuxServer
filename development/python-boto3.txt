@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 1.43.91-2
-package: python-boto3-1.43.91-2-any.emperor.tar.zst, 78538 bytes, 59 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-botocore is not installed

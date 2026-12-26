@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 0.16.0-2
-package: python-s3transfer-0.16.0-2-any.emperor.tar.zst, 62812 bytes, 19 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-botocore is not installed

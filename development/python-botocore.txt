@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 1.43.91-2
-package: python-botocore-1.43.91-2-any.emperor.tar.zst, 9776800 bytes, 1999 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-dateutil is not installed

@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 3.10.9-1
-package: python-matplotlib-3.10.9-1-x86_64.emperor.tar.zst, 31135594 bytes, 3211 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-dateutil is not installed

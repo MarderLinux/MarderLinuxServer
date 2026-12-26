@@ -1,3 +1,7 @@
-status: ok
-version: 2.9.0.post0-1
-package: python-dateutil-2.9.0.post0-1-any.emperor.tar.zst, 223864 bytes, 21 files
+status: failed
+version: 2.9.0.post0-2
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-six is not installed

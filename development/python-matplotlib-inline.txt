@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 0.2.2-1
-package: python-matplotlib-inline-0.2.2-1-any.emperor.tar.zst, 7187 bytes, 6 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-traitlets is not installed

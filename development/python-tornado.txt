@@ -1,3 +1,69 @@
-status: ok
-version: 6.6-1
-package: python-tornado-6.6-1-any.emperor.tar.zst, 400798 bytes, 98 files
+status: failed
+version: 6.6-2
+failed at: build
+
+== check of the recipe
+== packages for building
+  python-setuptools 84.0.0-1
+1 packages, 0.7 MB to fetch at most
+Fetching python-setuptools 84.0.0-1
+Installing python-setuptools 84.0.0-1
+== sources
+== build
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [21 lines of output]
+      /usr/lib/python3.14/site-packages/setuptools/_distutils/dist.py:318: UserWarning: Unknown distribution option: 'python_requires'
+        warnings.warn(msg)
+      /usr/lib/python3.14/site-packages/setuptools/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+      
+              ********************************************************************************
+              Please consider removing the following classifiers in favor of a SPDX license expression:
+      
+              License :: OSI Approved :: Apache Software License
+      
+              See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+              ********************************************************************************
+      
+      !!
+        self._finalize_license_expression()
+      usage: _in_process.py [global_opts] cmd1 [cmd1_opts] [cmd2 [cmd2_opts] ...]
+         or: _in_process.py --help [cmd1 cmd2 ...]
+         or: _in_process.py --help-commands
+         or: _in_process.py cmd --help
+      
+      error: invalid command 'dist_info'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> from file:///build/work/python-tornado/build
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+emperor-build: python-tornado: build failed
+] cmd1 [cmd1_opts] [cmd2 [cmd2_opts] ...]
+         or: _in_process.py --help [cmd1 cmd2 ...]
+         or: _in_process.py --help-commands
+         or: _in_process.py cmd --help
+      
+      error: invalid command 'dist_info'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> from file:///build/work/python-tornado/build
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+emperor-build: python-tornado: build failed
