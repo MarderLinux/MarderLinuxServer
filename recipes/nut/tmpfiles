@@ -1,0 +1,2 @@
+d /var/lib/nut 0750 nut nut -
+d /run/nut 0750 nut nut -

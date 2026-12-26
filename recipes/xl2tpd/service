@@ -1,0 +1,10 @@
+[Unit]
+Description=L2TP service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/xl2tpd -D
+
+[Install]
+WantedBy=multi-user.target

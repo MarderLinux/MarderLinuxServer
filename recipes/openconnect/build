@@ -1,0 +1,3 @@
+./configure $options --with-gnutls --without-openssl --with-builtin-json --with-vpnc-script=/usr/lib/vpnc/vpnc-script --disable-nls
+make
+make DESTDIR="$1" install
