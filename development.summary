@@ -1,9 +1,9 @@
-commit 1d6029354a4a9828eb5ff3224b99ebeccd3f07cf
-ok 57, failed 1
+commit 824720b5ff66caab6dbd74799d566bebbdd5a38a
+ok 58, failed 0
 
-failed gdb 16.3-2 failed at: installation for the next recipes
 ok ccache 4.13.6-2 
 ok doxygen 1.18.0-1 
+ok gdb 16.3-3 
 ok libyaml 0.2.7-1 
 ok patchelf 0.19.3-1 
 ok python-anyio 4.16.0-1 
