@@ -2,3 +2,6 @@ rm -rf zlib libpng jpeg tiff freetype lcms2mt openjpeg jbig2dec
 ./configure $options --without-local-zlib --without-local-brotli --with-system-libtiff --with-libpaper --with-jbig2dec --enable-openjpeg --disable-cups --disable-gtk --without-tesseract --enable-dynamic --disable-hidden-visibility
 make
 make DESTDIR="$1" install
+grep -Il '^#!/bin/sh' "$1"/usr/bin/* | while IFS= read -r file; do
+    sed -i '1s|/bin/sh|/usr/bin/bash|' "$file"
+done

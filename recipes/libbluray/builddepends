@@ -1,0 +1,6 @@
+meson
+pkgconf
+libudfread
+fontconfig
+freetype
+libxml2
