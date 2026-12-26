@@ -1,0 +1,3 @@
+status: ok
+version: 7.0.2-1
+package: msgpack-c-7.0.2-1-x86_64.emperor.tar.zst, 33597 bytes, 28 files
