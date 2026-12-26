@@ -1,0 +1,8 @@
+rust
+pkgconf
+cmake
+perl
+openssl
+zlib
+zstd
+dbus
