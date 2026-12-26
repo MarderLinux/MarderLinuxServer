@@ -1,124 +1,80 @@
 status: failed
-version: 1.16.2-3
+version: 1.16.2-4
 failed at: build
 
-/usr/include/nettle/sha2.h:86:1: note: declared here
-   86 | sha256_digest(struct sha256_ctx *ctx,
-      | ^~~~~~~~~~~~~
-[93/178] Building CXX object common/rfb/CMakeFiles/rfb.dir/SSecurityRSAAES.cxx.o
-FAILED: [code=1] common/rfb/CMakeFiles/rfb.dir/SSecurityRSAAES.cxx.o 
-/usr/bin/c++ -DBUILD_TIMESTAMP="\"1970-01-01 00:00\"" -DHAVE_CONFIG_H -DHAVE_GNUTLS -DHAVE_NETTLE -DHAVE_XDAMAGE -DHAVE_XFIXES -DHAVE_XRANDR -DHAVE_XTEST -D_FORTIFY_SOURCE=2 -I/build/work/tigervnc/build -I/build/work/tigervnc/build/common -isystem /usr/include/pixman-1 -O2 -pipe -std=gnu++11 -Wall -Wextra -Wformat=2 -Wvla -Wzero-as-null-pointer-constant -Wsuggest-override -Wshadow -O3 -DNDEBUG -UN
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx: In member function 'void rfb::SSecurityRSAAES::setCipher()':
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:415:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  415 |     sha1_digest(&ctx, 16, key);
-      |                       ^~
-      |                       |
-      |                       int
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:415:16: error: too many arguments to function 'void nettle_sha1_digest(sha1_ctx*, uint8_t*)'
-  415 |     sha1_digest(&ctx, 16, key);
-      |                ^
-In file included from /build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:35:
-/usr/include/nettle/sha1.h:74:1: note: declared here
-   74 | sha1_digest(struct sha1_ctx *ctx,
-      | ^~~~~~~~~~~
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:420:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  420 |     sha1_digest(&ctx, 16, key);
-      |                       ^~
-      |                       |
-      |                       int
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:420:16: error: too many arguments to function 'void nettle_sha1_digest(sha1_ctx*, uint8_t*)'
-  420 |     sha1_digest(&ctx, 16, key);
-      |                ^
-/usr/include/nettle/sha1.h:74:1: note: declared here
-   74 | sha1_digest(struct sha1_ctx *ctx,
-      | ^~~~~~~~~~~
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:427:25: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  427 |     sha256_digest(&ctx, 32, key);
-      |                         ^~
-      |                         |
-      |                         int
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:427:18: error: too many arguments to function 'void nettle_sha256_digest(sha256_ctx*, uint8_t*)'
-  427 |     sha256_digest(&ctx, 32, key);
-      |                  ^
-In file included from /build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:36:
-/usr/include/nettle/sha2.h:86:1: note: declared here
-   86 | sha256_digest(struct sha256_ctx *ctx,
-      | ^~~~~~~~~~~~~
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:432:25: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  432 |     sha256_digest(&ctx, 32, key);
-      |                         ^~
-      |                         |
-      |                         int
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:432:18: error: too many arguments to function 'void nettle_sha256_digest(sha256_ctx*, uint8_t*)'
-  432 |     sha256_digest(&ctx, 32, key);
-      |                  ^
-/usr/include/nettle/sha2.h:86:1: note: declared here
-   86 | sha256_digest(struct sha256_ctx *ctx,
-      | ^~~~~~~~~~~~~
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx: In member function 'void rfb::SSecurityRSAAES::writeHash()':
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:467:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  467 |     sha1_digest(&ctx, hashSize, hash);
-      |                       ^~~~~~~~
-      |                       |
-      |                       int
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:467:16: error: too many arguments to function 'void nettle_sha1_digest(sha1_ctx*, uint8_t*)'
-  467 |     sha1_digest(&ctx, hashSize, hash);
-      |                ^
-/usr/include/nettle/sha1.h:74:1: note: declared here
-   74 | sha1_digest(struct sha1_ctx *ctx,
-      | ^~~~~~~~~~~
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:478:25: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  478 |     sha256_digest(&ctx, hashSize, hash);
-      |                         ^~~~~~~~
-      |                         |
-      |                         int
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:478:18: error: too many arguments to function 'void nettle_sha256_digest(sha256_ctx*, uint8_t*)'
-  478 |     sha256_digest(&ctx, hashSize, hash);
-      |                  ^
-/usr/include/nettle/sha2.h:86:1: note: declared here
-   86 | sha256_digest(struct sha256_ctx *ctx,
-      | ^~~~~~~~~~~~~
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx: In member function 'bool rfb::SSecurityRSAAES::readHash()':
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:515:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  515 |     sha1_digest(&ctx, hashSize, realHash);
-      |                       ^~~~~~~~
-      |                       |
-      |                       int
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:515:16: error: too many arguments to function 'void nettle_sha1_digest(sha1_ctx*, uint8_t*)'
-  515 |     sha1_digest(&ctx, hashSize, realHash);
-      |                ^
-/usr/include/nettle/sha1.h:74:1: note: declared here
-   74 | sha1_digest(struct sha1_ctx *ctx,
-      | ^~~~~~~~~~~
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:525:25: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  525 |     sha256_digest(&ctx, hashSize, realHash);
-      |                         ^~~~~~~~
-      |                         |
-      |                         int
-/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:525:18: error: too many arguments to function 'void nettle_sha256_digest(sha256_ctx*, uint8_t*)'
-  525 |     sha256_digest(&ctx, hashSize, realHash);
-      |                  ^
-/usr/include/nettle/sha2.h:86:1: note: declared here
-   86 | sha256_digest(struct sha256_ctx *ctx,
-      | ^~~~~~~~~~~~~
-[94/178] Building CXX object common/rfb/CMakeFiles/rfb.dir/CSecurityDH.cxx.o
-FAILED: [code=1] common/rfb/CMakeFiles/rfb.dir/CSecurityDH.cxx.o 
-/usr/bin/c++ -DBUILD_TIMESTAMP="\"1970-01-01 00:00\"" -DHAVE_CONFIG_H -DHAVE_GNUTLS -DHAVE_NETTLE -DHAVE_XDAMAGE -DHAVE_XFIXES -DHAVE_XRANDR -DHAVE_XTEST -D_FORTIFY_SOURCE=2 -I/build/work/tigervnc/build -I/build/work/tigervnc/build/common -isystem /usr/include/pixman-1 -O2 -pipe -std=gnu++11 -Wall -Wextra -Wformat=2 -Wvla -Wzero-as-null-pointer-constant -Wsuggest-override -Wshadow -O3 -DNDEBUG -UN
-/build/work/tigervnc/build/common/rfb/CSecurityDH.cxx: In member function 'void rfb::CSecurityDH::writeCredentials()':
-/build/work/tigervnc/build/common/rfb/CSecurityDH.cxx:128:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
-  128 |   md5_digest(&md5Ctx, 16, key);
-      |                       ^~
-      |                       |
-      |                       int
-/build/work/tigervnc/build/common/rfb/CSecurityDH.cxx:128:13: error: too many arguments to function 'void nettle_md5_digest(md5_ctx*, uint8_t*)'
-  128 |   md5_digest(&md5Ctx, 16, key);
-      |             ^
-In file included from /build/work/tigervnc/build/common/rfb/CSecurityDH.cxx:35:
-/usr/include/nettle/md5.h:72:1: note: declared here
-   72 | md5_digest(struct md5_ctx *ctx,
-      | ^~~~~~~~~~
-[95/178] Building CXX object common/rfb/CMakeFiles/rfb.dir/CSecurityTLS.cxx.o
-[96/178] Building CXX object common/rfb/CMakeFiles/rfb.dir/CSecurityMSLogonII.cxx.o
-[97/178] Building CXX object unix/tx/CMakeFiles/tx.dir/TXWindow.cxx.o
-ninja: build stopped: subcommand failed.
+== check of the recipe
+== packages for building
+  brotli 1.2.1-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  pam 1.7.4-2
+  libxrandr 1.5.5-1
+  libxfixes 6.0.2-1
+  libxi 1.8.4-1
+  libxtst 1.2.6-1
+  libfontenc 1.1.10-1
+  libxfont2 2.0.10-1
+  libxkbfile 1.2.0-1
+  libxcvt 0.1.3-1
+  libepoxy 1.5.10-1
+  xkeyboard-config 2.49-1
+  xkbcomp 1.5.0-1
+  xtrans 1.6.0-1
+  libxdamage 1.1.7-1
+  xcb-util 0.4.1-1
+  xcb-util-image 0.4.1-1
+  xcb-util-renderutil 0.3.10-1
+  xcb-util-wm 0.4.2-1
+23 packages, 5.3 MB to fetch at most
+Fetching brotli 1.2.1-1
+Fetching gmp 6.3.0-1
+Fetching libtasn1 4.21.0-1
+Fetching nettle 4.0-1
+Fetching gnutls 3.8.14-1
+Fetching pam 1.7.4-2
+Fetching libxrandr 1.5.5-1
+Fetching libxfixes 6.0.2-1
+Fetching libxi 1.8.4-1
+Fetching libxtst 1.2.6-1
+Fetching libfontenc 1.1.10-1
+Fetching libxfont2 2.0.10-1
+Fetching libxkbfile 1.2.0-1
+Fetching libxcvt 0.1.3-1
+Fetching libepoxy 1.5.10-1
+Fetching xkeyboard-config 2.49-1
+Fetching xkbcomp 1.5.0-1
+Fetching xtrans 1.6.0-1
+Fetching libxdamage 1.1.7-1
+Fetching xcb-util 0.4.1-1
+Fetching xcb-util-image 0.4.1-1
+Fetching xcb-util-renderutil 0.3.10-1
+Fetching xcb-util-wm 0.4.2-1
+Installing brotli 1.2.1-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing pam 1.7.4-2
+Installing libxrandr 1.5.5-1
+Installing libxfixes 6.0.2-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+Installing libfontenc 1.1.10-1
+Installing libxfont2 2.0.10-1
+Installing libxkbfile 1.2.0-1
+Installing libxcvt 0.1.3-1
+Installing libepoxy 1.5.10-1
+Installing xkeyboard-config 2.49-1
+Installing xkbcomp 1.5.0-1
+Installing xtrans 1.6.0-1
+Installing libxdamage 1.1.7-1
+Installing xcb-util 0.4.1-1
+Installing xcb-util-image 0.4.1-1
+Installing xcb-util-renderutil 0.3.10-1
+Installing xcb-util-wm 0.4.2-1
+== sources
+== build
+/build/repo/recipes/tigervnc/build: line 1: syntax error near unexpected token `('
 emperor-build: tigervnc: build failed
