@@ -1,0 +1,3 @@
+status: ok
+version: 1.28.0-1
+package: python-pycairo-1.28.0-1-x86_64.emperor.tar.zst, 130669 bytes, 12 files

@@ -1,10 +1,17 @@
-commit de6d5be45c6d91d1379eb4135a9c5978e08109a8
-ok 127, failed 9
+commit 91bf8e3bf37f5d2563600996ed546d705a88d9f1
+ok 129, failed 16
 
 failed audacity 3.7.8-1 failed at: packages for building
+failed brltty 6.9.1-1 failed at: check of the recipe
+failed glib-introspection 2.90.3-1 failed at: packages for building
+failed gobject-introspection 1.86.0-1 failed at: check of the recipe
 failed lilv 0.28.0-1 failed at: packages for building
 failed lv2 1.18.10-1 failed at: sources
+failed python-dasbus 1.7-1 failed at: check of the recipe
+failed python-pygobject 3.58.2-1 failed at: packages for building
+failed python-pyxdg 0.28-1 failed at: check of the recipe
 failed sord 0.16.22-1 failed at: packages for building
+failed speech-dispatcher 0.12.1-1 failed at: packages for building
 failed sratom 0.6.22-1 failed at: packages for building
 failed wxwidgets 3.2.9-1 failed at: test in a clean system
 failed xfdesktop 4.20.2-1 failed at: packages for building
@@ -20,6 +27,7 @@ ok exo 4.20.0-2
 ok fira-code 6.2-1 
 ok flac 1.5.0-1 
 ok flameshot 15.0.0-2 
+ok flite 2.2-1 
 ok fltk 1.3.11-3 
 ok font-util 1.4.2-1 
 ok garcon 4.20.0-2 
@@ -86,6 +94,7 @@ ok perl-xml-parser 2.59-2
 ok playerctl 2.4.1-1 
 ok portaudio 19.7.0-2 
 ok portmidi 2.0.4-1 
+ok python-pycairo 1.28.0-1 
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 

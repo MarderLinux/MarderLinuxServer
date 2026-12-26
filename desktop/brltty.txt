@@ -1,0 +1,6 @@
+status: failed
+version: 6.9.1-1
+failed at: check of the recipe
+
+== check of the recipe
+brltty: there is no recipe tcl in builddepends

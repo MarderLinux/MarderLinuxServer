@@ -1,4 +1,4 @@
 status: ok
 version: 1.52.0-3
-package: espeak-ng-1.52.0-3-x86_64.emperor.tar.zst, 8495568 bytes, 377 files
+package: espeak-ng-1.52.0-3-x86_64.emperor.tar.zst, 8495571 bytes, 377 files
 program: /usr/bin/espeak-ng --version gives 0: eSpeak NG text-to-speech: 1.52.0  Data at: /usr/share/espeak-ng-data
