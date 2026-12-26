@@ -1,7 +1,7 @@
-commit 79bcf39ab843be143a430efe2db082bcd8187274
+commit d891ea2dfd481f8a589c993959b2ef15237bf85f
 ok 11, failed 1
 
-failed thermald 2.5.13-2 failed at: build
+failed thermald 2.5.13-3 failed at: check of the recipe
 ok graphicsmagick 1.3.50-2 
 ok imagemagick 7.1.2.38-2 
 ok libxaw 1.0.16-1 
