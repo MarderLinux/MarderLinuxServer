@@ -1,0 +1,4 @@
+python-pip
+python-hatchling
+python-hatch-vcs
+python-hatch-fancy-pypi-readme

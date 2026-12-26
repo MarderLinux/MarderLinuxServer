@@ -1,0 +1,5 @@
+python
+python-jupyter-client
+python-jupyter-core
+python-nbformat
+python-traitlets
