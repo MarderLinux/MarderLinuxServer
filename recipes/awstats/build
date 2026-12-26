@@ -1,0 +1,5 @@
+mkdir -p "$1/usr/share/awstats/wwwroot" "$1/usr/bin" "$1/etc/awstats"
+cp -a wwwroot/. "$1/usr/share/awstats/wwwroot/"
+install -Dm644 wwwroot/cgi-bin/awstats.model.conf "$1/etc/awstats/awstats.model.conf"
+printf '%s\n' '#!/bin/sh' 'exec /usr/bin/perl /usr/share/awstats/wwwroot/cgi-bin/awstats.pl "$@"' > "$1/usr/bin/awstats"
+chmod 755 "$1/usr/bin/awstats"
