@@ -1,0 +1,3 @@
+status: ok
+version: 1.5-1
+package: libvdpau-1.5-1-x86_64.emperor.tar.zst, 68558 bytes, 7 files

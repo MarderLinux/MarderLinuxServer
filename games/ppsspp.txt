@@ -1,124 +1,124 @@
 status: failed
-version: 1.19.3-2
+version: 1.19.3-3
 failed at: build
 
-  xcb-util-keysyms 0.4.1-1
-  mesa 26.3.3-2
-  sdl2-ttf 2.24.0-1
-54 packages, 108.4 MB to fetch at most
-Fetching alsa-topology-conf 1.2.5.1-1
-Fetching alsa-ucm-conf 1.2.16.1-1
-Fetching alsa-lib 1.2.16.1-1
-Fetching dav1d 1.5.5-1
-Fetching libpng 1.6.59-2
-Fetching freetype 2.15.0-1
-Fetching fontconfig 2.18.4-1
-Fetching fribidi 1.0.18-1
-Fetching elfutils 0.197-1
-Fetching pcre2 10.50-1
-Fetching glib 2.90.3-1
-Fetching harfbuzz 15.2.0-1
-Fetching libunibreak 7.0-1
-Fetching libass 0.17.5-1
-Fetching libpciaccess 0.19.1-1
-Fetching libdrm 2.4.134-2
-Fetching dbus 1.16.6-2
-Fetching libsndfile 1.2.2-1
-Fetching libpulse 17.0-1
-Fetching libxau 1.0.12-1
-Fetching libxdmcp 1.1.5-1
-Fetching libxcb 1.17.0-1
-Fetching xorgproto 2026.1-1
-Fetching libx11 1.8.14-1
-Fetching libxext 1.3.7-1
-Fetching libxfixes 6.0.2-1
-Fetching libxml2 2.15.4-1
-Fetching wayland 1.26.0-1
-Fetching libva 2.24.1-1
-Fetching libvpx 1.17.0-2
-Fetching libjpeg-turbo 3.2.2-1
-Fetching libtiff 4.7.2-1
-Fetching libwebp 1.6.0-2
-Fetching openh264 2.6.0-1
-Fetching opus 1.6.1-1
-Fetching ffmpeg 9.1-3
-Fetching libxrender 0.9.13-1
-Fetching libxrandr 1.5.5-1
-Fetching libxcursor 1.2.3-1
-Fetching libxi 1.8.4-1
-Fetching xkeyboard-config 2.49-1
-Fetching libxkbcommon 1.13.3-2
-Fetching libglvnd 1.7.1-1
-Fetching sdl3 3.4.22-3
-Fetching sdl2-compat 2.32.76-3
-Fetching libzip 1.12.1-1
-Fetching libdisplay-info 0.4.0-1
-Fetching libxshmfence 1.3.3-1
-Fetching libxxf86vm 1.1.7-1
-Fetching llvm-libs 23.1.7-2
-Fetching spirv-tools 1.4.370.0-1
-Fetching xcb-util-keysyms 0.4.1-1
-Fetching mesa 26.3.3-2
-Fetching sdl2-ttf 2.24.0-1
-Installing alsa-topology-conf 1.2.5.1-1
-Installing alsa-ucm-conf 1.2.16.1-1
-Installing alsa-lib 1.2.16.1-1
-Installing dav1d 1.5.5-1
-Installing libpng 1.6.59-2
-Installing freetype 2.15.0-1
-Installing fontconfig 2.18.4-1
-Installing fribidi 1.0.18-1
-Installing elfutils 0.197-1
-Installing pcre2 10.50-1
-Installing glib 2.90.3-1
-Installing harfbuzz 15.2.0-1
-Installing libunibreak 7.0-1
-Installing libass 0.17.5-1
-Installing libpciaccess 0.19.1-1
-Installing libdrm 2.4.134-2
-Installing dbus 1.16.6-2
-Installing libsndfile 1.2.2-1
-Installing libpulse 17.0-1
-Installing libxau 1.0.12-1
-Installing libxdmcp 1.1.5-1
-Installing libxcb 1.17.0-1
-Installing xorgproto 2026.1-1
-Installing libx11 1.8.14-1
-Installing libxext 1.3.7-1
-Installing libxfixes 6.0.2-1
-Installing libxml2 2.15.4-1
-Installing wayland 1.26.0-1
-Installing libva 2.24.1-1
-Installing libvpx 1.17.0-2
-Installing libjpeg-turbo 3.2.2-1
-Installing libtiff 4.7.2-1
-Installing libwebp 1.6.0-2
-Installing openh264 2.6.0-1
-Installing opus 1.6.1-1
-Installing ffmpeg 9.1-3
-Installing libxrender 0.9.13-1
-Installing libxrandr 1.5.5-1
-Installing libxcursor 1.2.3-1
-Installing libxi 1.8.4-1
-Installing xkeyboard-config 2.49-1
-Installing libxkbcommon 1.13.3-2
-Installing libglvnd 1.7.1-1
-Installing sdl3 3.4.22-3
-Installing sdl2-compat 2.32.76-3
-Installing libzip 1.12.1-1
-Installing libdisplay-info 0.4.0-1
-Installing libxshmfence 1.3.3-1
-Installing libxxf86vm 1.1.7-1
-Installing llvm-libs 23.1.7-2
-Installing spirv-tools 1.4.370.0-1
-Installing xcb-util-keysyms 0.4.1-1
-Installing mesa 26.3.3-2
-Installing sdl2-ttf 2.24.0-1
-No schema files found: doing nothing.
-== sources
-== build
-  File "<stdin>", line 4
-    s, count = re.subn(r"set\(_FFmpeg_ALL_COMPONENTS\s+.*?
-                       ^
-SyntaxError: unterminated string literal (detected at line 4)
+[12/846] Building C object ext/cmake/cpu_features/CMakeFiles/cpu_features.dir/__/__/cpu_features/src/impl_x86_freebsd.c.o
+[13/846] Building C object ext/cmake/cpu_features/CMakeFiles/cpu_features.dir/__/__/cpu_features/src/impl_x86_macos.c.o
+[14/846] Building C object ext/cmake/cpu_features/CMakeFiles/cpu_features.dir/__/__/cpu_features/src/impl_x86_windows.c.o
+[15/846] Building CXX object ext/glslang/glslang/OSDependent/Unix/CMakeFiles/OSDependent.dir/ossource.cpp.o
+[16/846] Building C object ext/cmake/cpu_features/CMakeFiles/utils.dir/__/__/cpu_features/src/string_view.c.o
+[17/846] Building CXX object ext/glslang/OGLCompilersDLL/CMakeFiles/OGLCompiler.dir/InitializeDll.cpp.o
+[18/846] Building C object ext/cmake/cpu_features/CMakeFiles/cpu_features.dir/__/__/cpu_features/src/impl_x86_linux_or_android.c.o
+[19/846] Building CXX object ext/glslang/glslang/CMakeFiles/GenericCodeGen.dir/GenericCodeGen/CodeGen.cpp.o
+[20/846] Building CXX object ext/glslang/glslang/CMakeFiles/GenericCodeGen.dir/GenericCodeGen/Link.cpp.o
+[21/846] Building CXX object ext/imgui/CMakeFiles/imgui.dir/imgui_extras.cpp.o
+[22/846] Building CXX object ext/glslang/glslang/CMakeFiles/MachineIndependent.dir/cmake_pch.hxx.gch
+[23/846] Building CXX object ext/imgui/CMakeFiles/imgui.dir/imgui_tables.cpp.o
+[24/846] Building CXX object ext/imgui/CMakeFiles/imgui.dir/imgui_impl_thin3d.cpp.o
+[25/846] Building CXX object ext/imgui/CMakeFiles/imgui.dir/imgui_impl_platform.cpp.o
+[26/846] Building CXX object CMakeFiles/Common.dir/Common/ABI.cpp.o
+[27/846] Building CXX object CMakeFiles/Common.dir/Common/Thunk.cpp.o
+[28/846] Building CXX object CMakeFiles/Common.dir/Common/x64Analyzer.cpp.o
+[29/846] Building CXX object CMakeFiles/Common.dir/Common/CPUDetect.cpp.o
+[30/846] Building CXX object CMakeFiles/Common.dir/Common/ArmCPUDetect.cpp.o
+[31/846] Building CXX object ext/imgui/CMakeFiles/imgui.dir/imgui_demo.cpp.o
+[32/846] Building CXX object ext/imgui/CMakeFiles/imgui.dir/imgui_draw.cpp.o
+[33/846] Building CXX object CMakeFiles/Common.dir/Common/x64Emitter.cpp.o
+[34/846] Building CXX object CMakeFiles/Common.dir/Common/MipsCPUDetect.cpp.o
+[35/846] Building CXX object CMakeFiles/Common.dir/Core/Util/DisArm64.cpp.o
+[36/846] Building CXX object CMakeFiles/Common.dir/Common/ArmEmitter.cpp.o
+[37/846] Building CXX object ext/imgui/CMakeFiles/imgui.dir/imgui_widgets.cpp.o
+[38/846] Building CXX object CMakeFiles/Common.dir/Common/MipsEmitter.cpp.o
+[39/846] Building CXX object CMakeFiles/Common.dir/Common/RiscVCPUDetect.cpp.o
+[40/846] Building CXX object CMakeFiles/Common.dir/Core/MIPS/JitCommon/JitCommon.cpp.o
+[41/846] Building CXX object CMakeFiles/Common.dir/Common/Arm64Emitter.cpp.o
+[42/846] Building CXX object CMakeFiles/Common.dir/Common/LoongArchCPUDetect.cpp.o
+[43/846] Building CXX object CMakeFiles/Common.dir/Core/MIPS/JitCommon/JitState.cpp.o
+[44/846] Building CXX object CMakeFiles/Common.dir/Common/VR/OpenXRLoader.cpp.o
+[45/846] Building CXX object CMakeFiles/Common.dir/Core/MIPS/JitCommon/JitBlockCache.cpp.o
+[46/846] Building CXX object CMakeFiles/Common.dir/Common/VR/VRBase.cpp.o
+[47/846] Building CXX object CMakeFiles/Common.dir/Common/VR/VRFramebuffer.cpp.o
+[48/846] Building CXX object CMakeFiles/Common.dir/Core/MIPS/fake/FakeJit.cpp.o
+[49/846] Building CXX object CMakeFiles/Common.dir/Common/VR/VRMath.cpp.o
+[50/846] Building CXX object CMakeFiles/Common.dir/Common/VR/VRInput.cpp.o
+[51/846] Building CXX object CMakeFiles/Common.dir/Common/VR/VRRenderer.cpp.o
+[52/846] Building CXX object CMakeFiles/Common.dir/Common/Crypto/md5.cpp.o
+[53/846] Building CXX object CMakeFiles/Common.dir/Common/Serialize/Serializer.cpp.o
+/build/work/ppsspp/build/Common/Serialize/Serializer.cpp: In member function 'PointerWrapSection PointerWrap::Section(const char*, int, int)':
+/build/work/ppsspp/build/Common/Serialize/Serializer.cpp:67:16: warning: 'char* strncpy(char*, const char*, size_t)' specified bound 16 equals destination size [-Wstringop-truncation]
+   67 |         strncpy(marker, title, sizeof(marker));
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[54/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Color/RGBAUtil.cpp.o
+[55/846] Building CXX object CMakeFiles/Common.dir/Common/VR/PPSSPPVR.cpp.o
+[56/846] Building CXX object CMakeFiles/Common.dir/Common/Crypto/sha1.cpp.o
+[57/846] Building CXX object CMakeFiles/Common.dir/Common/Crypto/sha256.cpp.o
+[58/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Convert/SmallDataConvert.cpp.o
+[59/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Encoding/Compression.cpp.o
+[60/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Format/RIFF.cpp.o
+[61/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Encoding/Base64.cpp.o
+[62/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Encoding/Utf8.cpp.o
+[63/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Convert/ColorConv.cpp.o
+[64/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Format/DDSLoad.cpp.o
+[65/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Format/PNGLoad.cpp.o
+[66/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Format/JSONReader.cpp.o
+[67/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Format/ZIMLoad.cpp.o
+[68/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Hash/Hash.cpp.o
+[69/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Format/ZIMSave.cpp.o
+[70/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Format/JSONWriter.cpp.o
+[71/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Text/Parsers.cpp.o
+[72/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Text/WrapText.cpp.o
+[73/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Text/I18n.cpp.o
+[74/846] Building CXX object CMakeFiles/Common.dir/Common/Data/Format/IniFile.cpp.o
+[75/846] Building CXX object CMakeFiles/Common.dir/Common/File/VFS/DirectoryReader.cpp.o
+[76/846] Building CXX object CMakeFiles/Common.dir/Common/File/VFS/VFS.cpp.o
+[77/846] Building CXX object CMakeFiles/Common.dir/Common/File/AndroidStorage.cpp.o
+[78/846] Building CXX object CMakeFiles/Common.dir/Common/File/DiskFree.cpp.o
+[79/846] Building CXX object CMakeFiles/Common.dir/Common/File/AndroidContentURI.cpp.o
+[80/846] Building CXX object CMakeFiles/Common.dir/Common/File/VFS/ZipFileReader.cpp.o
+/build/work/ppsspp/build/Common/File/VFS/ZipFileReader.cpp: In member function 'bool ZipFileReader::GetZipListings(const std::string&, std::set<std::__cxx11::basic_string<char> >&, std::set<std::__cxx11::basic_string<char> >&)':
+/build/work/ppsspp/build/Common/File/VFS/ZipFileReader.cpp:158:41: warning: 'int zip_get_num_files(zip_t*)' is deprecated: use 'zip_get_num_entries' instead [-Wdeprecated-declarations]
+  158 |         int numFiles = zip_get_num_files(zip_file_);
+      |                        ~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+In file included from /build/work/ppsspp/build/Common/File/VFS/ZipFileReader.cpp:8:
+/usr/include/zip.h:396:68: note: declared here
+  396 | ZIP_DEPRECATED("use 'zip_get_num_entries' instead") ZIP_EXTERN int zip_get_num_files(zip_t *_Nonnull);
+      |                                                                    ^~~~~~~~~~~~~~~~~
+[81/846] Building CXX object CMakeFiles/Common.dir/Common/File/Path.cpp.o
+[82/846] Building CXX object CMakeFiles/Common.dir/Common/RiscVEmitter.cpp.o
+[83/846] Building CXX object CMakeFiles/Common.dir/Common/File/FileDescriptor.cpp.o
+[84/846] Building CXX object CMakeFiles/Common.dir/Common/File/PathBrowser.cpp.o
+[85/846] Building CXX object CMakeFiles/Common.dir/Common/File/FileUtil.cpp.o
+In file included from /build/work/ppsspp/build/Common/File/FileUtil.cpp:41:
+In member function 'void File::IOFile::Clear()',
+    inlined from 'void File::IOFile::SetHandle(FILE*)' at /build/work/ppsspp/build/Common/File/FileUtil.cpp:1194:7:
+/build/work/ppsspp/build/Common/File/FileUtil.h:206:30: warning: argument 1 null where non-null expected [-Wnonnull]
+  206 |                 std::clearerr(m_file);
+      |                 ~~~~~~~~~~~~~^~~~~~~~
+In file included from /usr/include/c++/16.2.0/cstdio:47,
+                 from /usr/include/c++/16.2.0/ext/string_conversions.h:47,
+                 from /usr/include/c++/16.2.0/bits/basic_string.h:4499,
+                 from /usr/include/c++/16.2.0/string:58,
+                 from /build/work/ppsspp/build/android/jni/app-android.h:5,
+                 from /build/work/ppsspp/build/Common/File/FileUtil.cpp:30:
+/usr/include/stdio.h: In member function 'void File::IOFile::SetHandle(FILE*)':
+/usr/include/stdio.h:854:13: note: in a call to function 'void clearerr(FILE*)' declared 'nonnull'
+  854 | extern void clearerr (FILE *__stream) __THROW __nonnull ((1));
+      |             ^~~~~~~~
+[86/846] Building CXX object CMakeFiles/Common.dir/Common/GPU/GPUBackendCommon.cpp.o
+[87/846] Building CXX object ext/imgui/CMakeFiles/imgui.dir/imgui.cpp.o
+[88/846] Building CXX object CMakeFiles/Common.dir/Common/GPU/OpenGL/GLDebugLog.cpp.o
+FAILED: [code=1] CMakeFiles/Common.dir/Common/GPU/OpenGL/GLDebugLog.cpp.o 
+/usr/bin/c++ -DASSETS_DIR=\"/usr/share/ppsspp/assets/\" -DHAVE_GETAUXVAL -DHTTPS_NOT_AVAILABLE -DPNG_ARM_NEON_OPT=0 -DSDL -DSHARED_LIBZIP -DSHARED_ZLIB -DSTACK_LINE_READER_BUFFER_SIZE=1024 -DUSE_SDL2_TTF -DUSE_SDL2_TTF_FONTCONFIG -DUSE_SYSTEM_MINIUPNPC -DVK_USE_PLATFORM_WAYLAND_KHR -DVK_USE_PLATFORM_XLIB_KHR -DWITH_UPNP -D_BSD_SOURCE -D_DEFAULT_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE=1
+In file included from /build/work/ppsspp/build/Common/GPU/OpenGL/GLCommon.h:13,
+                 from /build/work/ppsspp/build/Common/GPU/OpenGL/GLDebugLog.cpp:3:
+/build/work/ppsspp/build/ext/glew/GL/glew.h:1205:14: fatal error: GL/glu.h: No such file or directory
+ 1205 | #    include <GL/glu.h>
+      |              ^~~~~~~~~~
+compilation terminated.
+[89/846] Building CXX object CMakeFiles/Common.dir/Common/File/DirListing.cpp.o
+[90/846] Building CXX object CMakeFiles/Common.dir/Common/GPU/ShaderWriter.cpp.o
+[91/846] Building CXX object CMakeFiles/Common.dir/Common/GPU/thin3d.cpp.o
+[92/846] Building CXX object CMakeFiles/Common.dir/Common/GPU/Shader.cpp.o
+[93/846] Building CXX object CMakeFiles/Common.dir/Common/GPU/ShaderTranslation.cpp.o
+ninja: build stopped: subcommand failed.
 emperor-build: ppsspp: build failed
