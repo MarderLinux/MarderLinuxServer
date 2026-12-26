@@ -1,34 +1,5 @@
-status: failed
-version: 2.22-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  cmake 4.5.2-1
-1 packages, 22.2 MB to fetch at most
-Fetching cmake 4.5.2-1
-Installing cmake 4.5.2-1
-== sources
-== build
--- The C compiler identification is GNU 16.2.0
--- The CXX compiler identification is GNU 16.2.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/bin/cc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /usr/bin/c++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
-CMake Error at CMakeLists.txt:171 (qt_wrap_ui):
-  qt_wrap_ui called with incorrect number of arguments
-
-
-CMake Error at CMakeLists.txt:180 (qt_add_resources):
-  Unknown CMake command "qt_add_resources".
-
-
--- Configuring incomplete, errors occurred!
-emperor-build: ansifilter: build failed
+status: ok
+version: 2.22-2
+package: ansifilter-2.22-2-x86_64.emperor.tar.zst, 129177 bytes, 11 files
+package: ansifilter-doc-2.22-2-x86_64.emperor.tar.zst, 14142 bytes, 2 files
+program: /usr/bin/ansifilter --version gives 0: 

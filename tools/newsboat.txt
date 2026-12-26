@@ -1,0 +1,7 @@
+status: failed
+version: 2.45.1-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+stfl is not installed
