@@ -1,0 +1,8 @@
+glibc
+cyrus-sasl
+curl
+expat
+gnutls
+libgcrypt
+libgpg-error
+zlib

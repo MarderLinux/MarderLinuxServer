@@ -5,3 +5,4 @@ jsoncpp
 yaml-cpp
 zlib
 util-linux
+sqlite
