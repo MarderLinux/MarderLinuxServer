@@ -1,0 +1,3 @@
+status: ok
+version: 0.6.1-1
+package: python-webencodings-0.6.1-1-x86_64.emperor.tar.zst, 8521 bytes, 10 files
