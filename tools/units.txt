@@ -1,0 +1,97 @@
+status: failed
+version: 2.23-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+configure: WARNING: unrecognized options: --disable-static
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+detected non-mac os: linux-gnu
+checking whether C compiler accepts -fpic... yes
+checking for an ANSI C-conforming const... yes
+checking for a BSD-compatible install... /usr/bin/install -c
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for library containing sin... -lm
+checking for append_history in -lreadline... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether rl_completion_suppress_append is declared... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for string.h... (cached) yes
+checking for stdlib.h... (cached) yes
+checking for strchr... yes
+checking for strspn... yes
+checking for strtok... yes
+checking whether TIOCGWINSZ is declared... yes
+checking for setenv... yes
+checking for setlocale... yes
+checking for locale and UTF-8 support... yes
+checking for isfinite... yes
+checking for mksinfo... no
+checking for python3... /usr/bin/python3
+configure: creating ./config.status
+config.status: creating Makefile
+configure: WARNING: unrecognized options: --disable-static
+gcc -DUNITSFILE=\"/usr/share/units/definitions.units\" -DLOCALEMAP=\"/usr/share/units/locale_map.txt\" -DREADLINE -DNO_SUPPRESS_APPEND -DHAVE_IOCTL -DSUPPORT_UTF8 -DPACKAGE_NAME=\"GNU\ units\" -DPACKAGE_TARNAME=\"units\" -DPACKAGE_VERSION=\"2.23\" -DPACKAGE_STRING=\"GNU\ units\ 2.23\" -DPACKAGE_BUGREPORT=\"adrianm@gnu.org\" -DPACKAGE_URL=\"https://www.gnu.org/software/units/\" -DHAVE_STDIO_H=1 -DH
+gcc -DUNITSFILE=\"/usr/share/units/definitions.units\" -DLOCALEMAP=\"/usr/share/units/locale_map.txt\" -DREADLINE -DNO_SUPPRESS_APPEND -DHAVE_IOCTL -DSUPPORT_UTF8 -DPACKAGE_NAME=\"GNU\ units\" -DPACKAGE_TARNAME=\"units\" -DPACKAGE_VERSION=\"2.23\" -DPACKAGE_STRING=\"GNU\ units\ 2.23\" -DPACKAGE_BUGREPORT=\"adrianm@gnu.org\" -DPACKAGE_URL=\"https://www.gnu.org/software/units/\" -DHAVE_STDIO_H=1 -DH
+gcc -DUNITSFILE=\"/usr/share/units/definitions.units\" -DLOCALEMAP=\"/usr/share/units/locale_map.txt\" -DREADLINE -DNO_SUPPRESS_APPEND -DHAVE_IOCTL -DSUPPORT_UTF8 -DPACKAGE_NAME=\"GNU\ units\" -DPACKAGE_TARNAME=\"units\" -DPACKAGE_VERSION=\"2.23\" -DPACKAGE_STRING=\"GNU\ units\ 2.23\" -DPACKAGE_BUGREPORT=\"adrianm@gnu.org\" -DPACKAGE_URL=\"https://www.gnu.org/software/units/\" -DHAVE_STDIO_H=1 -DH
+gcc -DUNITSFILE=\"/usr/share/units/definitions.units\" -DLOCALEMAP=\"/usr/share/units/locale_map.txt\" -DREADLINE -DNO_SUPPRESS_APPEND -DHAVE_IOCTL -DSUPPORT_UTF8 -DPACKAGE_NAME=\"GNU\ units\" -DPACKAGE_TARNAME=\"units\" -DPACKAGE_VERSION=\"2.23\" -DPACKAGE_STRING=\"GNU\ units\ 2.23\" -DPACKAGE_BUGREPORT=\"adrianm@gnu.org\" -DPACKAGE_URL=\"https://www.gnu.org/software/units/\" -DHAVE_STDIO_H=1 -DH
+sed s!@DATAFILE@!/usr/share/units/definitions.units! ./units.man > units.1
+sed -e "s*output_dir = ''*output_dir='/usr/com/units/'*"\
+            -e "s@/usr/bin/python@/usr/bin/python3@" \
+             ./units_cur > units_cur_inst
+gcc -O2 -pipe -std=gnu17   -o units units.o parse.tab.o getopt.o getopt1.o   -lreadline  -lm 
+/usr/bin/mkdir -p /build/work/units/stage/usr/share/man/man1
+/usr/bin/mkdir -p /build/work/units/stage/usr/share/info
+/usr/bin/mkdir -p /build/work/units/stage/usr/share/units/ /build/work/units/stage/usr/bin /build/work/units/stage/usr/com/units/
+/usr/bin/install -c -m 644 units.1 /build/work/units/stage/usr/share/man/man1/`echo units|sed 's,x,x,'`.1
+/usr/bin/install -c -m 644 ./units.info /build/work/units/stage/usr/share/info
+/usr/bin/install -c -m 644 ./definitions.units /build/work/units/stage/usr/share/units/definitions.units
+if test -f /build/work/units/stage/usr/share/info/dir; then \
+  if /bin/sh -c 'install-info --version' >/dev/null 2>&1; then \
+    install-info --dir-file=/build/work/units/stage/usr/share/info/dir \
+               /build/work/units/stage/usr/share/info/units.info; \
+  else true; fi \
+else true; fi
+/usr/bin/install -c -m 644 ./elements.units /build/work/units/stage/usr/share/units/elements.units
+rm -f /build/work/units/stage/usr/share/units/currency.units /build/work/units/stage/usr/share/units/cpi.units
+/usr/bin/install -c -m 644 ./currency.units /build/work/units/stage/usr/com/units/currency.units
+/usr/bin/install -c -m 644 ./cpi.units /build/work/units/stage/usr/com/units/cpi.units
+if [ /build/work/units/stage/usr/com/units/ != /build/work/units/stage/usr/share/units/ ];then ln -sf /usr/com/units/currency.units /build/work/units/stage/usr/share/units/currency.units;fi
+if [ /build/work/units/stage/usr/com/units/ != /build/work/units/stage/usr/share/units/ ];then ln -sf /usr/com/units/cpi.units /build/work/units/stage/usr/share/units/cpi.units;fi
+/usr/bin/install -c -m 644 ./locale_map.txt /build/work/units/stage/usr/share/units/locale_map.txt
+if test yes = yes; then \
+  /usr/bin/install -c units_cur_inst /build/work/units/stage/usr/bin/`echo units_cur|sed 's,x,x,'`;fi
+if test no = yes; then make install-mks; fi
+/usr/bin/mkdir -p /build/work/units/stage/usr/bin 
+/usr/bin/install -c units /build/work/units/stage/usr/bin/`echo units|sed 's,x,x,'`
+/build/output/units-2.23-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  readline 8.3-2
+  units 2.23-1
+3 packages, 1.3 MB to fetch at most
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing units 2.23-1
+Installed without conflicts.
+missing program: /usr/bin/units_cur needs /usr/bin/python3
+Add the packages with these files to depends.

@@ -1,0 +1,15 @@
+status: failed
+version: 1.1.25-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  liburing 2.15-1
+1 packages, 0.2 MB to fetch at most
+Fetching liburing 2.15-1
+Installing liburing 2.15-1
+== sources
+== build
+
+ERROR: Neither directory 'build' nor directory None contain a build file meson.build.
+emperor-build: plocate: build failed

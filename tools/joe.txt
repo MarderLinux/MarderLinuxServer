@@ -1,0 +1,4 @@
+status: ok
+version: 4.8-1
+package: joe-4.8-1-x86_64.emperor.tar.zst, 632183 bytes, 123 files
+program: /usr/bin/joe --version gives 0: Joe's Own Editor v4.8
