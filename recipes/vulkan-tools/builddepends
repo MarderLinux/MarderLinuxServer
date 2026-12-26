@@ -1,0 +1,8 @@
+cmake
+pkgconf
+vulkan-headers
+vulkan-loader
+libx11
+libxcb
+wayland
+wayland-protocols

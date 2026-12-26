@@ -1,0 +1,7 @@
+glibc
+libglvnd
+libdrm
+vulkan-loader
+wayland
+libx11
+libxcb
