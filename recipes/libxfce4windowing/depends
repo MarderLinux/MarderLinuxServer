@@ -1,0 +1,8 @@
+glibc
+glib
+gtk3
+libwnck3
+libdisplay-info
+libx11
+libxrandr
+wayland

@@ -1,0 +1,15 @@
+glibc
+glib
+gtk3
+libxfce4util
+libxfce4ui
+xfconf
+libwnck3
+libx11
+libxinerama
+libxcomposite
+libxdamage
+libxfixes
+libxrender
+libxrandr
+hicolor-icon-theme

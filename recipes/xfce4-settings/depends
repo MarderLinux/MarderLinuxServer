@@ -1,0 +1,14 @@
+glibc
+glib
+gtk3
+garcon
+exo
+libxfce4util
+libxfce4ui
+xfconf
+libx11
+libxext
+libxi
+fontconfig
+wayland
+hicolor-icon-theme

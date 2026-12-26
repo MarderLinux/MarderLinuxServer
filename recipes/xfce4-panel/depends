@@ -1,0 +1,15 @@
+glibc
+glib
+gtk3
+cairo
+libxfce4util
+libxfce4ui
+xfconf
+garcon
+exo
+libxfce4windowing
+libwnck3
+libx11
+libxext
+wayland
+hicolor-icon-theme
