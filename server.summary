@@ -1,4 +1,4 @@
-commit 3cda9941d3525afaea917d5683d3f5f1147e9e6e
+commit 2e59d11923597f368c634823483dc7db6620a739
 ok 40, failed 0
 
 ok audit 4.2.1-2 
@@ -14,7 +14,7 @@ ok etckeeper 1.18.23-1
 ok iptables 1.8.13-2 
 ok libb2 0.98.1-2 
 ok librsync 2.3.4-2 
-ok lxc 7.0.0-2 
+ok lxc 7.0.0-3 
 ok monit 5.35.2-2 
 ok python-acme 5.12.1-1 
 ok python-certifi 2026.11.20-1 

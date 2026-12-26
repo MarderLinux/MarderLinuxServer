@@ -1,6 +1,6 @@
 status: ok
-version: 7.0.0-2
-package: lxc-7.0.0-2-x86_64.emperor.tar.zst, 5599705 bytes, 70 files
+version: 7.0.0-3
+package: lxc-7.0.0-3-x86_64.emperor.tar.zst, 5599332 bytes, 70 files
 program: /usr/bin/init.lxc --version gives 0: 7.0.0
 program: /usr/bin/lxc-attach --version gives 0: 7.0.0
 program: /usr/bin/lxc-autostart --version gives 0: 7.0.0
