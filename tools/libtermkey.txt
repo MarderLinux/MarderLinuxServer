@@ -1,0 +1,3 @@
+status: ok
+version: 0.22-1
+package: libtermkey-0.22-1-x86_64.emperor.tar.zst, 50327 bytes, 29 files

@@ -1,6 +1,8 @@
-commit 4a3e0c012d683c804b21883eb3fe9d702de3cf8f
-ok 74, failed 0
+commit 688243fbc2b3cf11dda475a8ce607580cef8db06
+ok 80, failed 2
 
+failed lua-luv 1.53.0.1-1 failed at: build
+failed neovim 0.12.2-1 failed at: packages for building
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
@@ -34,13 +36,17 @@ ok irqbalance 1.9.5-3
 ok iw 6.17-2 
 ok joe 4.8-1 
 ok lazygit 0.67.0-1 
+ok libtermkey 0.22-1 
+ok libvterm 0.3.3-1 
 ok lrzip 0.660-2 
 ok lshw 02.20-2 
 ok ltrace 0.7.3-1 
+ok lua-lpeg 1.1.0-1 
 ok luajit 2.1_p20251030-1 
 ok lzip 1.26-1 
 ok lzop 1.04-1 
 ok mc 4.8.33-2 
+ok msgpack-c 7.0.2-1 
 ok multitail 7.1.6-3 
 ok ncdu 1.22-1 
 ok nethogs 0.8.8-1 
@@ -69,6 +75,8 @@ ok sysbench 1.0.20-1
 ok sysstat 12.7.8-3 
 ok tig 2.6.1-1 
 ok time 1.10-1 
+ok tree-sitter 0.27.1-1 
+ok unibilium 2.1.4-1 
 ok units 2.23-2 
 ok vifm 0.14.5-4 
 ok whois 5.6.6-1 

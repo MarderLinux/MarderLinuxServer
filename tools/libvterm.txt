@@ -1,0 +1,6 @@
+status: ok
+version: 0.3.3-1
+package: libvterm-0.3.3-1-x86_64.emperor.tar.zst, 59373 bytes, 8 files
+program: /usr/bin/unterm --version gives 1: /usr/bin/unterm: invalid option -- '-'
+program: /usr/bin/vterm-ctrl --version gives 1: Unrecognised command --version
+program: /usr/bin/vterm-dump --version gives 0: /usr/bin/vterm-dump: invalid option -- '-'

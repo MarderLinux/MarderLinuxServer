@@ -1,0 +1,51 @@
+status: failed
+version: 1.53.0.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  luajit 2.1_p20251030-1
+  libuv 1.53.0-1
+2 packages, 0.6 MB to fetch at most
+Fetching luajit 2.1_p20251030-1
+Fetching libuv 1.53.0-1
+Installing luajit 2.1_p20251030-1
+Installing libuv 1.53.0-1
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/cc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found Libuv: /usr/lib/libuv.so
+-- Found LuaJIT: /usr/lib/libluajit-5.1.so
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    CMAKE_INSTALL_LIBDIR
+
+
+-- Build files have been written to: /build/work/lua-luv/build/build
+[ 50%] Building C object CMakeFiles/libluv.dir/src/luv.c.o
+[ 50%] Building C object CMakeFiles/luv.dir/src/luv.c.o
+/build/work/lua-luv/build/src/luv.c:20:10: fatal error: compat-5.3.h: No such file or directory
+   20 | #include "compat-5.3.h"
+      |          ^~~~~~~~~~~~~~
+/build/work/lua-luv/build/src/luv.c:20:10: fatal error: compat-5.3.h: No such file or directory
+   20 | #include "compat-5.3.h"
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+compilation terminated.
+make[2]: *** [CMakeFiles/luv.dir/build.make:79: CMakeFiles/luv.dir/src/luv.c.o] Error 1
+make[2]: *** [CMakeFiles/libluv.dir/build.make:79: CMakeFiles/libluv.dir/src/luv.c.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:91: CMakeFiles/luv.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+make[1]: *** [CMakeFiles/Makefile2:123: CMakeFiles/libluv.dir/all] Error 2
+make: *** [Makefile:136: all] Error 2
+emperor-build: lua-luv: build failed
