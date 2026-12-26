@@ -1,2 +1,4 @@
 mkdir -p "utils/build/scripts-$(python3 -c 'import sys; print("%d.%d" % sys.version_info[:2])')"
 make -C utils install DESTDIR="$1" BINDIR="$1/usr/bin" CONFDIR="$1/etc/apparmor" PYPREFIX=/usr
+install -Dm755 binutils/aa-status "$1/usr/bin/aa-status"
+rm -f "$1/usr/bin/aa-notify"
