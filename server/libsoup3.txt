@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 3.6.6-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-glib-networking is not installed
+package: libsoup3-3.6.6-1-x86_64.emperor.tar.zst, 352880 bytes, 117 files
