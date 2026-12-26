@@ -1,0 +1,4 @@
+make pigz
+install -D -m 755 pigz "$1/usr/bin/pigz"
+ln -s pigz "$1/usr/bin/unpigz"
+install -D -m 644 pigz.1 "$1/usr/share/man/man1/pigz.1"

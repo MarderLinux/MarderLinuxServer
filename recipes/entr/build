@@ -1,0 +1,3 @@
+./configure
+make
+PREFIX="$1/usr" make install
