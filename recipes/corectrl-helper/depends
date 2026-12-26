@@ -1,0 +1,5 @@
+qt6-base
+botan
+spdlog
+polkit
+dbus

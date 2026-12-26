@@ -1,0 +1,14 @@
+cmake
+ninja
+qt6-base
+qt6-declarative
+qt6-charts
+qt6-svg
+qt6-tools
+quazip
+botan
+spdlog
+pugixml
+polkit
+dbus
+pkgconf

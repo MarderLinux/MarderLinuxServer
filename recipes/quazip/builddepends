@@ -1,0 +1,5 @@
+cmake
+ninja
+qt6-base
+zlib
+bzip2
