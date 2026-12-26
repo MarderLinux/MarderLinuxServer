@@ -6,3 +6,4 @@ protobuf
 re2
 openssl
 zlib
+systemd-libs
