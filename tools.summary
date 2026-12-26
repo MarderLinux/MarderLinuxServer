@@ -1,6 +1,7 @@
-commit 1ca2ad56350df52a9d7b1582516987513a42657a
-ok 153, failed 1
+commit 80a4a4dc6d127bff31c4e247b3cb1430f3033824
+ok 157, failed 2
 
+failed ncompress 5.0-1 failed at: build
 failed picocom 2024.07-2 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
@@ -19,6 +20,7 @@ ok clzip 1.16-1
 ok cmatrix 2.0-1 
 ok colordiff 1.0.22-3 
 ok confuse 3.4-1 
+ok convmv 2.06-1 
 ok cowsay 3.04-1 
 ok cpupower 7.3.11-1 
 ok datefudge 1.24-2 
@@ -47,6 +49,7 @@ ok git-extras 7.4.0-1
 ok git-lfs 3.8.1-1 
 ok glances 5.0.1-1 
 ok glow 3.0.0-1 
+ok grc 1.13-1 
 ok hexedit 1.6_git20230905-1 
 ok iftop 1.0_pre4-1 
 ok inotify-tools 4.25.9.0-1 
@@ -93,6 +96,7 @@ ok nnn 5.2-1
 ok parallel 20261022-5 
 ok partclone 0.3.56-4 
 ok pass 1.7.4-2 
+ok pbzip2 1.1.13-1 
 ok pdlzip 1.15-1 
 ok perl-file-next 1.18-1 
 ok perl-io-tty 1.20-1 
@@ -144,6 +148,7 @@ ok unrar-free 0.8.0-1
 ok unshield 1.6.2-2 
 ok vifm 0.14.5-4 
 ok vnstat 2.13-1 
+ok wdiff 1.2.3-1 
 ok weechat 4.10.0-4 
 ok whois 5.6.6-1 
 ok xxhash 0.8.3-1 

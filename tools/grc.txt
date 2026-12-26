@@ -1,0 +1,5 @@
+status: ok
+version: 1.13-1
+package: grc-1.13-1-any.emperor.tar.zst, 32262 bytes, 91 files
+program: /usr/bin/grc --version gives 0: Generic Colouriser 1.13
+program: /usr/bin/grcat --version gives 1: config file [--version] not found
