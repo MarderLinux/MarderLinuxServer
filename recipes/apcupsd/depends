@@ -1,2 +1,4 @@
 glibc
 gcc-libs
+bash
+libusb-compat
