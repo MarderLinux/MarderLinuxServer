@@ -1,10 +1,9 @@
-commit 9cde52b45c50a6e9f317fadb817560ba1ae730b4
-ok 15, failed 2
+commit f6298d54141c0e068dc7eb8c5271fb6c487c9652
+ok 17, failed 0
 
-failed python-build 1.6.1-1 failed at: test in a clean system
-failed python-tqdm 4.70.2-1 failed at: test in a clean system
 ok patchelf 0.19.3-1 
 ok python-blinker 1.9.0-1 
+ok python-build 1.6.1-2 
 ok python-certifi 2026.11.20-1 
 ok python-charset-normalizer 3.5.3-1 
 ok python-click 8.4.2-1 
@@ -15,6 +14,7 @@ ok python-pip 26.2.1-1
 ok python-pyproject-hooks 1.2.0-1 
 ok python-requests 2.34.2-1 
 ok python-setuptools 84.0.0-1 
+ok python-tqdm 4.70.2-2 
 ok python-urllib3 2.8.1-1 
 ok python-werkzeug 3.1.8-1 
 ok python-wheel 0.48.0-1 
