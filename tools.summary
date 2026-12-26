@@ -1,15 +1,16 @@
-commit 54b43e31625791839224c4db6a1994cfd9b84704
-ok 190, failed 3
+commit 9c0606eea6405a14e6b7502648c60de9d70677b9
+ok 191, failed 3
 
-failed cvs 1.12.13-2 failed at: build
-failed dejagnu 1.6.3-2 failed at: packages for building
-failed expect 5.45.4-2 failed at: build
+failed cvs 1.12.13-3 failed at: build
+failed dejagnu 1.6.3-3 failed at: packages for building
+failed expect 5.45.4-3 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
 ok advancecomp 2.6-1 
 ok age 1.4.0-1 
 ok ansifilter 2.22-2 
+ok asciidoc 10.2.1-1 
 ok atool 0.39.0-1 
 ok atop 2.13.0-1 
 ok autoconf-archive 2026.11.11-1 
@@ -163,7 +164,7 @@ ok sysbench 1.0.20-1
 ok sysstat 12.7.8-3 
 ok tarlz 0.33-3 
 ok taskwarrior 2.6.2-3 
-ok tcl 8.6.18-1 
+ok tcl 8.6.18-2 
 ok testdisk 7.2-1 
 ok tig 2.6.1-1 
 ok time 1.10-1 
