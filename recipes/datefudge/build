@@ -1,0 +1,2 @@
+make
+make DESTDIR="$1" prefix=/usr libarch=lib install
