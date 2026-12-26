@@ -1,0 +1,3 @@
+status: ok
+version: 3.12-1
+package: python-pycparser-3.12-1-any.emperor.tar.zst, 50678 bytes, 9 files

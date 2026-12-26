@@ -1,0 +1,29 @@
+status: failed
+version: 13.0.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libjpeg-turbo 3.2.2-1
+  libpng 1.6.59-2
+  freetype 2.15.0-1
+  libtiff 4.7.2-1
+  libwebp 1.6.0-2
+5 packages, 2.6 MB to fetch at most
+Fetching libjpeg-turbo 3.2.2-1
+Fetching libpng 1.6.59-2
+Fetching freetype 2.15.0-1
+Fetching libtiff 4.7.2-1
+Fetching libwebp 1.6.0-2
+Installing libjpeg-turbo 3.2.2-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing libtiff 4.7.2-1
+Installing libwebp 1.6.0-2
+== sources
+== build
+Traceback (most recent call last):
+  File "/build/work/python-pillow/build/setup.py", line 20, in <module>
+    from pybind11.setup_helpers import ParallelCompile
+ModuleNotFoundError: No module named 'pybind11'
+emperor-build: python-pillow: build failed

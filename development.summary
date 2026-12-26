@@ -1,6 +1,10 @@
-commit c7d85494d93070d69e49a387c9afaf1f9dec6477
-ok 85, failed 0
+commit 3e952485ec46549a99da649f6c97821663583265
+ok 86, failed 4
 
+failed python-cffi 2.1.1-1 failed at: build
+failed python-cryptography 50.0.0-1 failed at: packages for building
+failed python-lxml 6.2.1-1 failed at: build
+failed python-pillow 13.0.0-1 failed at: build
 ok ccache 4.13.6-2 
 ok doxygen 1.18.0-1 
 ok gdb 16.3-3 
@@ -48,6 +52,7 @@ ok python-pip 26.2.1-1
 ok python-pluggy 1.6.0-1 
 ok python-propcache 0.5.4-1 
 ok python-psycopg 3.3.6-1 
+ok python-pycparser 3.12-1 
 ok python-pydantic 2.14.4-1 
 ok python-pydantic-core 2.50.5-1 
 ok python-pygments 2.21.1-1 
