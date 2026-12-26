@@ -1,0 +1,4 @@
+./configure --prefix=/usr --disable-xhydra
+make -j "$JOBS"
+make DESTDIR="$1" PREFIX=/usr install
+[ ! -d "$1/usr/man" ] || { mkdir -p "$1/usr/share"; mv "$1/usr/man" "$1/usr/share/man"; }

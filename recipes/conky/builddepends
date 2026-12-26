@@ -1,0 +1,6 @@
+cmake
+ninja
+pkgconf
+gperf
+gettext
+python

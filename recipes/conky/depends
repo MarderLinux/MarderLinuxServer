@@ -1,0 +1,13 @@
+alsa-lib
+curl
+gcc-libs
+glibc
+imlib2
+libx11
+libxdamage
+libxext
+libxfixes
+libxft
+libxinerama
+lua
+ncurses

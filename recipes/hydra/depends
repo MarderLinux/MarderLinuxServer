@@ -1,0 +1,7 @@
+bash
+glibc
+libssh
+ncurses
+openssl
+pcre2
+zlib

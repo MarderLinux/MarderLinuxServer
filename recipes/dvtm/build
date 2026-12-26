@@ -1,0 +1,5 @@
+make -j "$JOBS" PREFIX=/usr
+mkdir -p "$1/usr/bin" "$1/usr/share/man/man1" "$1/usr/share/terminfo"
+install -m 755 dvtm "$1/usr/bin/"
+install -m 644 dvtm.1 "$1/usr/share/man/man1/"
+tic -x -o "$1/usr/share/terminfo" dvtm.info
