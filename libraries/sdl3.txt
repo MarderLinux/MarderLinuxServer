@@ -1,5 +1,5 @@
 status: failed
-version: 3.4.22-1
+version: 3.4.22-2
 failed at: build
 
 -- Looking for strcasestr
@@ -109,14 +109,14 @@ failed at: build
 -- Performing Test HAVE_XFIXES_H
 -- Performing Test HAVE_XFIXES_H - Success
 CMake Error at cmake/macros.cmake:433 (message):
-  Couldn't find dependency package for XSCRNSAVER.  Please install the needed
-  packages or configure with -DSDL_X11_XSCRNSAVER=OFF
+  Couldn't find dependency package for XTEST.  Please install the needed
+  packages or configure with -DSDL_X11_XTEST=OFF
 
   The full set of dependencies is available at
   https://wiki.libsdl.org/SDL3/README-linux#build-dependencies
 
 Call Stack (most recent call first):
-  cmake/sdlchecks.cmake:531 (SDL_missing_dependency)
+  cmake/sdlchecks.cmake:554 (SDL_missing_dependency)
   CMakeLists.txt:1835 (CheckX11)
 
 

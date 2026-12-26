@@ -1,124 +1,124 @@
 status: failed
-version: 2.6.1-1
-failed at: build
+version: 2.6.1-2
+failed at: test in a clean system
 
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-This warning is for project developers.  Use -Wno-author or -Wno-deprecated
-to suppress it.
-
--- The C compiler identification is GNU 16.2.0
--- The CXX compiler identification is GNU 16.2.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/bin/cc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /usr/bin/c++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
--- Found X11: /usr/include
--- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so
--- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so - found
--- Looking for gethostbyname
--- Looking for gethostbyname - found
--- Looking for connect
--- Looking for connect - found
--- Looking for remove
--- Looking for remove - found
--- Looking for shmat
--- Looking for shmat - found
--- Found OpenGL: /usr/lib/libGL.so
--- libudev stable: 1
--- Found UDev: /usr/lib/libudev.so
---    include: /usr/include
--- Found OpenAL: /usr/lib/libopenal.so
--- Found VORBIS: /usr/lib/libvorbisenc.so;/usr/lib/libvorbisfile.so;/usr/lib/libvorbis.so;/usr/lib/libogg.so
--- Found FLAC: /usr/lib/libFLAC.so
--- Configuring done (0.5s)
--- Generating done (0.0s)
--- Build files have been written to: /build/work/sfml/build/build
-[  1%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Clock.cpp.o
-[  2%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Err.cpp.o
-[  3%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Mutex.cpp.o
-[  3%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Lock.cpp.o
-[  5%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Sleep.cpp.o
-[  5%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/String.cpp.o
-[  6%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Thread.cpp.o
-[  7%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/ThreadLocal.cpp.o
-[  8%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Time.cpp.o
-[  9%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/FileInputStream.cpp.o
-[  9%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/MemoryInputStream.cpp.o
-[ 10%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Unix/ClockImpl.cpp.o
-[ 11%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Unix/MutexImpl.cpp.o
-[ 12%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Unix/SleepImpl.cpp.o
-[ 13%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Unix/ThreadImpl.cpp.o
-[ 14%] Building CXX object src/SFML/System/CMakeFiles/sfml-system.dir/Unix/ThreadLocalImpl.cpp.o
-[ 15%] Linking CXX shared library ../../../lib/libsfml-system.so
-[ 15%] Built target sfml-system
-[ 16%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/ALCheck.cpp.o
-[ 16%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/AlResource.cpp.o
-[ 18%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Clipboard.cpp.o
-[ 18%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/Ftp.cpp.o
-[ 19%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/AudioDevice.cpp.o
-[ 20%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Context.cpp.o
-[ 21%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/Http.cpp.o
-[ 22%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Cursor.cpp.o
-[ 22%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/GlContext.cpp.o
-[ 23%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/Listener.cpp.o
-[ 24%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/Music.cpp.o
-[ 25%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/GlResource.cpp.o
-[ 26%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Joystick.cpp.o
-[ 27%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/Sound.cpp.o
-[ 28%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/JoystickManager.cpp.o
-[ 29%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/IpAddress.cpp.o
-[ 30%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundBuffer.cpp.o
-[ 31%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundBufferRecorder.cpp.o
-[ 32%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Keyboard.cpp.o
-[ 32%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/Packet.cpp.o
-[ 33%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/InputSoundFile.cpp.o
-[ 34%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Mouse.cpp.o
-[ 35%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Touch.cpp.o
-[ 36%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/Socket.cpp.o
-[ 36%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/OutputSoundFile.cpp.o
-[ 37%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Sensor.cpp.o
-[ 38%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundRecorder.cpp.o
-[ 39%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/SensorManager.cpp.o
-[ 40%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/SocketSelector.cpp.o
-[ 40%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/VideoMode.cpp.o
-[ 41%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundSource.cpp.o
-[ 42%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Vulkan.cpp.o
-[ 43%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/TcpListener.cpp.o
-[ 44%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Window.cpp.o
-[ 45%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundStream.cpp.o
-[ 46%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/TcpSocket.cpp.o
-[ 47%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileFactory.cpp.o
-[ 48%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileReaderFlac.cpp.o
-[ 49%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/WindowBase.cpp.o
-[ 50%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/UdpSocket.cpp.o
-[ 51%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileReaderMp3.cpp.o
-[ 52%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/WindowImpl.cpp.o
-[ 53%] Building CXX object src/SFML/Network/CMakeFiles/sfml-network.dir/Unix/SocketImpl.cpp.o
-[ 54%] Building CXX object src/SFML/Window/CMakeFiles/sfml-window.dir/Unix/CursorImpl.cpp.o
-/build/work/sfml/build/src/SFML/Window/Unix/CursorImpl.cpp:32:10: fatal error: X11/Xcursor/Xcursor.h: No such file or directory
-   32 | #include <X11/Xcursor/Xcursor.h>
-      |          ^~~~~~~~~~~~~~~~~~~~~~~
-compilation terminated.
-make[2]: *** [src/SFML/Window/CMakeFiles/sfml-window.dir/build.make:317: src/SFML/Window/CMakeFiles/sfml-window.dir/Unix/CursorImpl.cpp.o] Error 1
-make[2]: *** Waiting for unfinished jobs....
-[ 55%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileReaderOgg.cpp.o
-[ 56%] Linking CXX shared library ../../../lib/libsfml-network.so
-[ 56%] Built target sfml-network
-[ 57%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileReaderWav.cpp.o
-[ 57%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileWriterFlac.cpp.o
-make[1]: *** [CMakeFiles/Makefile2:249: src/SFML/Window/CMakeFiles/sfml-window.dir/all] Error 2
-make[1]: *** Waiting for unfinished jobs....
-[ 58%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileWriterOgg.cpp.o
-[ 59%] Building CXX object src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileWriterWav.cpp.o
-[ 60%] Linking CXX shared library ../../../lib/libsfml-audio.so
-[ 60%] Built target sfml-audio
-make: *** [Makefile:156: all] Error 2
-emperor-build: sfml: build failed
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/Lock.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/Clock.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/Vector3.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/Vector3.inl
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/Err.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/MemoryInputStream.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/FileInputStream.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/ThreadLocalPtr.inl
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/NativeActivity.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/ThreadLocalPtr.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/String.inl
+-- Installing: /build/work/sfml/stage/usr/include/SFML/System/Export.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/VideoMode.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/WindowHandle.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Window.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Joystick.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Touch.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/WindowStyle.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Context.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/ContextSettings.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Event.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Sensor.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Keyboard.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/GlResource.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Vulkan.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Clipboard.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Mouse.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/WindowBase.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Cursor.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Window/Export.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Main.hpp
+-- Installing: /build/work/sfml/stage/usr/include/SFML/Graphics.hpp
+-- Installing: /build/work/sfml/stage/usr/share/doc/SFML/license.md
+-- Installing: /build/work/sfml/stage/usr/share/doc/SFML/readme.md
+-- Installing: /build/work/sfml/stage/usr/lib/cmake/SFML/SFMLSharedTargets.cmake
+-- Installing: /build/work/sfml/stage/usr/lib/cmake/SFML/SFMLSharedTargets-release.cmake
+-- Installing: /build/work/sfml/stage/usr/lib/cmake/SFML/SFMLConfig.cmake
+-- Installing: /build/work/sfml/stage/usr/lib/cmake/SFML/SFMLConfigDependencies.cmake
+-- Installing: /build/work/sfml/stage/usr/lib/cmake/SFML/SFMLConfigVersion.cmake
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-system.so.2.6.1
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-system.so.2.6
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-system.so
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-window.so.2.6.1
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-window.so.2.6
+-- Set non-toolchain portion of runtime path of "/build/work/sfml/stage/usr/lib/libsfml-window.so.2.6.1" to ""
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-window.so
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-network.so.2.6.1
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-network.so.2.6
+-- Set non-toolchain portion of runtime path of "/build/work/sfml/stage/usr/lib/libsfml-network.so.2.6.1" to ""
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-network.so
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-graphics.so.2.6.1
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-graphics.so.2.6
+-- Set non-toolchain portion of runtime path of "/build/work/sfml/stage/usr/lib/libsfml-graphics.so.2.6.1" to ""
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-graphics.so
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-audio.so.2.6.1
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-audio.so.2.6
+-- Set non-toolchain portion of runtime path of "/build/work/sfml/stage/usr/lib/libsfml-audio.so.2.6.1" to ""
+-- Installing: /build/work/sfml/stage/usr/lib/libsfml-audio.so
+/build/output/sfml-2.6.1-2-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  libogg 1.3.6-1
+  flac 1.5.0-1
+  alsa-topology-conf 1.2.5.1-1
+  alsa-ucm-conf 1.2.16.1-1
+  alsa-lib 1.2.16.1-1
+  openal-soft 1.25.2-1
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libxrender 0.9.13-1
+  libxrandr 1.5.5-1
+  libglvnd 1.7.1-1
+  bzip2 1.0.8-1
+  zlib 1.4-1
+  libpng 1.6.59-2
+  freetype 2.15.0-1
+  libjpeg-turbo 3.2.2-1
+  libvorbis 1.3.7-1
+  libxfixes 6.0.2-1
+  libxcursor 1.2.3-1
+  libxi 1.8.4-1
+  sfml 2.6.1-2
+26 packages, 7.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing libogg 1.3.6-1
+Installing flac 1.5.0-1
+Installing alsa-topology-conf 1.2.5.1-1
+Installing alsa-ucm-conf 1.2.16.1-1
+Installing alsa-lib 1.2.16.1-1
+Installing openal-soft 1.25.2-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxrender 0.9.13-1
+Installing libxrandr 1.5.5-1
+Installing libglvnd 1.7.1-1
+Installing bzip2 1.0.8-1
+Installing zlib 1.4-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing libjpeg-turbo 3.2.2-1
+Installing libvorbis 1.3.7-1
+Installing libxfixes 6.0.2-1
+Installing libxcursor 1.2.3-1
+Installing libxi 1.8.4-1
+Installing sfml 2.6.1-2
+Installed without conflicts.
+missing library: /usr/lib/libsfml-graphics.so.2.6.1
+/usr/lib/libsfml-graphics.so.2.6.1: error while loading shared libraries: libudev.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libsfml-window.so.2.6.1
+/usr/lib/libsfml-window.so.2.6.1: error while loading shared libraries: libudev.so.1: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
