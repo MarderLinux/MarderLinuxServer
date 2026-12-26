@@ -1,0 +1,5 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+cp -R setuptools _distutils_hack "$1$site/"
+printf 'import os; var = "SETUPTOOLS_USE_DISTUTILS"; enabled = os.environ.get(var, "local") == "local"; enabled and __import__("_distutils_hack").add_shim()
+' > "$1$site/distutils-precedence.pth" 
