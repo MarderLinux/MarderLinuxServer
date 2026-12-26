@@ -3,3 +3,4 @@ NOCONFIGURE=1 ./autogen.sh
 make -j "$JOBS"
 make DESTDIR="$1" install
 rm -rf "$1/var"
+rm -rf "$1/usr/lib/installed-tests"
