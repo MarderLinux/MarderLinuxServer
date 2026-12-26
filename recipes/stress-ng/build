@@ -1,2 +1,0 @@
-make
-make DESTDIR="$1" PREFIX=/usr JOBDIR=/usr/share/doc/stress-ng/example-jobs install

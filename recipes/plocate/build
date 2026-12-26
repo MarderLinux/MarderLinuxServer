@@ -1,8 +1,0 @@
-tar -xf "$SOURCES/plocate-$version.tar.gz"
-meson setup build --prefix=/usr -Dinstall_cron=false -Dinstall_systemd=false -Dlocategroup=locate
-meson compile -C build
-DESTDIR="$1" meson install -C build
-mkdir -p "$1/usr/bin"
-mv "$1/usr/sbin/"* "$1/usr/bin/"
-rmdir "$1/usr/sbin"
-chmod 755 "$1/usr/bin/plocate"
