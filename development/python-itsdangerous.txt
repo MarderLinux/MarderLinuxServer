@@ -1,0 +1,3 @@
+status: ok
+version: 2.2.0-1
+package: python-itsdangerous-2.2.0-1-any.emperor.tar.zst, 11699 bytes, 11 files
