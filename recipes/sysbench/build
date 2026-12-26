@@ -1,0 +1,4 @@
+./autogen.sh
+./configure $options --without-pgsql --with-system-luajit --with-system-ck
+make
+make DESTDIR="$1" install

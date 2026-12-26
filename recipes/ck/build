@@ -1,0 +1,4 @@
+export CFLAGS="$CFLAGS -Wno-inline"
+./configure $options
+make
+make DESTDIR="$1" install
