@@ -1,6 +1,6 @@
 status: ok
-version: 1.11.0-3
-package: sndio-1.11.0-3-x86_64.emperor.tar.zst, 131053 bytes, 16 files
+version: 1.11.0-4
+package: sndio-1.11.0-4-x86_64.emperor.tar.zst, 131053 bytes, 16 files
 program: /usr/bin/aucat --version gives 1: /usr/bin/aucat: invalid option -- '-'
 program: /usr/bin/midicat --version gives 1: /usr/bin/midicat: invalid option -- '-'
 program: /usr/bin/sndioctl --version gives 1: /usr/bin/sndioctl: invalid option -- '-'

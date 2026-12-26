@@ -1,6 +1,6 @@
 status: ok
-version: 2606a-3
-package: dolphin-emu-2606a-3-x86_64.emperor.tar.zst, 25024780 bytes, 2672 files
+version: 2606a-4
+package: dolphin-emu-2606a-4-x86_64.emperor.tar.zst, 25024781 bytes, 2672 files
 program: /usr/bin/dolphin-emu --version gives 134: 
 program: /usr/bin/dolphin-emu-nogui --version gives 0: Dolphin 2606.1
 program: /usr/bin/dolphin-tool --version gives 1: usage: dolphin-tool COMMAND -h

@@ -1,3 +1,3 @@
 status: ok
-version: 1.0.2-2
-package: libxpresent-1.0.2-2-x86_64.emperor.tar.zst, 12754 bytes, 13 files
+version: 1.0.2-3
+package: libxpresent-1.0.2-3-x86_64.emperor.tar.zst, 12754 bytes, 13 files
