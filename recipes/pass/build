@@ -1,0 +1,1 @@
+make DESTDIR="$1" PREFIX=/usr WITH_ALLCOMP=no install

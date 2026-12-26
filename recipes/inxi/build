@@ -1,0 +1,2 @@
+install -D -m 755 inxi "$1/usr/bin/inxi"
+install -D -m 644 inxi.1 "$1/usr/share/man/man1/inxi.1"

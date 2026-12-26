@@ -1,4 +1,5 @@
 glibc
+gcc-libs
 bzip2
 lz4
 lzo

@@ -1,3 +1,4 @@
 ./configure $options --with-libmagic --without-X11 --without-gtk --disable-build-timestamp
 make -j1
 make -j1 DESTDIR="$1" install
+sed -i "1s|^#!/bin/sh|#!/usr/bin/bash|;1s|^#!/bin/bash|#!/usr/bin/bash|" "$1/usr/bin/vifm-pause" "$1/usr/bin/vifm-screen-split" "$1/usr/share/vifm/vifm-media"
