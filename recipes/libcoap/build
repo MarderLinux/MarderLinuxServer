@@ -1,0 +1,4 @@
+./autogen.sh
+./configure $options --disable-static --with-openssl --disable-doxygen --disable-tests
+make -j "$JOBS"
+make DESTDIR="$1" install
