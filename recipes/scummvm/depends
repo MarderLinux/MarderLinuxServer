@@ -6,3 +6,4 @@ zlib
 libvorbis
 flac
 freetype
+curl

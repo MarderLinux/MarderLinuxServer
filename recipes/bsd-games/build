@@ -1,3 +1,4 @@
+sed -i 's/ -g users//g' Config.mk.in
 export CFLAGS="$CFLAGS -std=gnu17 -fcommon"
 ./configure --prefix=/usr --bindir=/usr/bin --datadir=/usr/share
 make
