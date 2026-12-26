@@ -1,0 +1,34 @@
+mkdir -p "Externals/cpp-ipc/cpp-ipc"
+tar -xf "$SOURCES/cpp-ipc-ce0773b3e6d5abaa8d104100c5704321113853ca.tar.gz" -C "Externals/cpp-ipc/cpp-ipc" --strip-components=1
+mkdir -p "Externals/cpp-optparse/cpp-optparse"
+tar -xf "$SOURCES/cpp-optparse-2265d647232249a53a03b411099863ceca35f0d3.tar.gz" -C "Externals/cpp-optparse/cpp-optparse" --strip-components=1
+mkdir -p "Externals/cubeb/cubeb"
+tar -xf "$SOURCES/cubeb-54217bca3f3e0cd53c073690a23dd25d83557909.tar.gz" -C "Externals/cubeb/cubeb" --strip-components=1
+mkdir -p "Externals/tinygltf/tinygltf"
+tar -xf "$SOURCES/tinygltf-c5641f2c22d117da7971504591a8f6a41ece488b.tar.gz" -C "Externals/tinygltf/tinygltf" --strip-components=1
+mkdir -p "Externals/gtest"
+tar -xf "$SOURCES/googletest-eb2d85edd0bff7a712b6aff147cd9f789f0d7d0b.tar.gz" -C "Externals/gtest" --strip-components=1
+mkdir -p "Externals/imgui/imgui"
+tar -xf "$SOURCES/imgui-45acd5e0e82f4c954432533ae9985ff0e1aad6d5.tar.gz" -C "Externals/imgui/imgui" --strip-components=1
+mkdir -p "Externals/implot/implot"
+tar -xf "$SOURCES/implot-3da8bd34299965d3b0ab124df743fe3e076fa222.tar.gz" -C "Externals/implot/implot" --strip-components=1
+mkdir -p "Externals/mGBA/mgba"
+tar -xf "$SOURCES/mgba-0b40863f64d0940f333fa1c638e75f86f8a26a33.tar.gz" -C "Externals/mGBA/mgba" --strip-components=1
+mkdir -p "Externals/SFML/SFML"
+tar -xf "$SOURCES/SFML-016bea9491ccafc3529019fe1d403885a8b3a6ae.tar.gz" -C "Externals/SFML/SFML" --strip-components=1
+mkdir -p "Externals/minizip-ng/minizip-ng"
+tar -xf "$SOURCES/minizip-ng-55db144e03027b43263e5ebcb599bf0878ba58de.tar.gz" -C "Externals/minizip-ng/minizip-ng" --strip-components=1
+mkdir -p "Externals/rcheevos/rcheevos"
+tar -xf "$SOURCES/rcheevos-b443902b1cdfee5a66b09fec20a94d2d2afaf2ec.tar.gz" -C "Externals/rcheevos/rcheevos" --strip-components=1
+mkdir -p "Externals/spirv_cross/SPIRV-Cross"
+tar -xf "$SOURCES/spirv-cross-ebe2aa0cd80f5eb5cd8a605da604cacf72205f3b.tar.gz" -C "Externals/spirv_cross/SPIRV-Cross" --strip-components=1
+mkdir -p "Externals/VulkanMemoryAllocator"
+tar -xf "$SOURCES/VulkanMemoryAllocator-3bab6924988e5f19bf36586a496156cf72f70d9f.tar.gz" -C "Externals/VulkanMemoryAllocator" --strip-components=1
+mkdir -p "Externals/watcher/watcher"
+tar -xf "$SOURCES/watcher-b03bdcfc11549df595b77239cefe2643943a3e2f.tar.gz" -C "Externals/watcher/watcher" --strip-components=1
+mkdir -p "Externals/zlib-ng/zlib-ng"
+tar -xf "$SOURCES/zlib-ng-ce01b1e41da298334f8214389cc9369540a7560f.tar.gz" -C "Externals/zlib-ng/zlib-ng" --strip-components=1
+cmake -S . -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_BUILD_TYPE=Release -DDISTRIBUTOR=MarderLinux -DUSE_SYSTEM_LIBS=AUTO -DUSE_SYSTEM_FMT=ON -DUSE_SYSTEM_glslang=ON -DUSE_SYSTEM_ENET=ON -DUSE_SYSTEM_pugixml=ON -DUSE_SYSTEM_SPNG=ON -DUSE_SYSTEM_SDL3=ON -DUSE_SYSTEM_HIDAPI=ON -DUSE_SYSTEM_MINIUPNPC=ON -DUSE_SYSTEM_SFML=OFF -DUSE_SYSTEM_MBEDTLS=OFF -DUSE_SYSTEM_LIBMGBA=OFF -DENABLE_CUBEB=OFF -DENABLE_TESTS=OFF -DENABLE_LLVM=OFF -DENABLE_AUTOUPDATE=OFF -DENABLE_ANALYTICS=OFF -DUSE_DISCORD_PRESENCE=OFF -DUSE_RETRO_ACHIEVEMENTS=OFF
+cmake --build build
+DESTDIR="$1" cmake --install build
+install -Dm644 Data/51-usb-device.rules "$1/usr/lib/udev/rules.d/51-usb-device.rules"
