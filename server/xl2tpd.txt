@@ -1,0 +1,5 @@
+status: ok
+version: 1.3.20-1
+package: xl2tpd-1.3.20-1-x86_64.emperor.tar.zst, 61372 bytes, 6 files
+program: /usr/bin/xl2tpd --version gives 1: 
+program: /usr/bin/xl2tpd-control --version gives 0: Version: xl2tpd-1.3.20

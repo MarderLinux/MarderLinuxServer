@@ -1,0 +1,124 @@
+status: failed
+version: 2.8.5-1
+failed at: test in a clean system
+
+make[2]: Leaving directory '/build/work/nut/build/scripts'
+make[1]: Leaving directory '/build/work/nut/build/scripts'
+Making install in server
+make[1]: Entering directory '/build/work/nut/build/server'
+make[2]: Entering directory '/build/work/nut/build/include'
+make[2]: Leaving directory '/build/work/nut/build/include'
+make[2]: Entering directory '/build/work/nut/build/common'
+make[2]: 'libparseconf.la' is up to date.
+make[2]: Leaving directory '/build/work/nut/build/common'
+make[2]: Entering directory '/build/work/nut/build/common'
+make[2]: 'libcommonversion.la' is up to date.
+make[2]: Leaving directory '/build/work/nut/build/common'
+make[2]: Entering directory '/build/work/nut/build/common'
+make[2]: 'libcommon.la' is up to date.
+make[2]: Leaving directory '/build/work/nut/build/common'
+make[2]: Entering directory '/build/work/nut/build/server'
+make[2]: Nothing to be done for 'install-data-am'.
+make[3]: Entering directory '/build/work/nut/build/include'
+make[3]: Leaving directory '/build/work/nut/build/include'
+make[3]: Entering directory '/build/work/nut/build/common'
+make[3]: 'libparseconf.la' is up to date.
+make[3]: Leaving directory '/build/work/nut/build/common'
+make[3]: Entering directory '/build/work/nut/build/common'
+make[3]: 'libcommonversion.la' is up to date.
+make[3]: Leaving directory '/build/work/nut/build/common'
+make[3]: Entering directory '/build/work/nut/build/common'
+make[3]: 'libcommon.la' is up to date.
+make[3]: Leaving directory '/build/work/nut/build/common'
+ /usr/bin/mkdir -p '/build/work/nut/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c upsd '/build/work/nut/stage/usr/bin'
+libtool: install: /usr/bin/install -c upsd /build/work/nut/stage/usr/bin/upsd
+make[2]: Leaving directory '/build/work/nut/build/server'
+make[1]: Leaving directory '/build/work/nut/build/server'
+Making install in tests
+make[1]: Entering directory '/build/work/nut/build/tests'
+make  install-recursive
+make[2]: Entering directory '/build/work/nut/build/tests'
+Making install in .
+make[3]: Entering directory '/build/work/nut/build/tests'
+make[4]: Entering directory '/build/work/nut/build/tests'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/nut/build/tests'
+make[3]: Leaving directory '/build/work/nut/build/tests'
+Making install in NIT
+make[3]: Entering directory '/build/work/nut/build/tests/NIT'
+make[4]: Entering directory '/build/work/nut/build/tests/NIT'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/nut/build/tests/NIT'
+make[3]: Leaving directory '/build/work/nut/build/tests/NIT'
+make[2]: Leaving directory '/build/work/nut/build/tests'
+make[1]: Leaving directory '/build/work/nut/build/tests'
+Making install in docs/man
+make[1]: Entering directory '/build/work/nut/build/docs/man'
+  DOCS_NO_MAN	SKIP: all-optional called in docs/man/Makefile: No format of man page rendering is enabled
+make  install-am
+make[2]: Entering directory '/build/work/nut/build/docs/man'
+make[3]: Entering directory '/build/work/nut/build/docs/man'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/nut/stage/usr/share/doc/nut/html-man'
+ /usr/bin/mkdir -p '/build/work/nut/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/nut/stage/usr/share/man/man8'
+make[3]: Leaving directory '/build/work/nut/build/docs/man'
+make[2]: Leaving directory '/build/work/nut/build/docs/man'
+make[1]: Leaving directory '/build/work/nut/build/docs/man'
+Making install in docs
+make[1]: Entering directory '/build/work/nut/build/docs'
+Making install in cables
+make[2]: Entering directory '/build/work/nut/build/docs/cables'
+make[3]: Entering directory '/build/work/nut/build/docs/cables'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/nut/build/docs/cables'
+make[2]: Leaving directory '/build/work/nut/build/docs/cables'
+make[2]: Entering directory '/build/work/nut/build/docs'
+make[3]: Entering directory '/build/work/nut/build/docs/man'
+  DOCS_NO_MAN	SKIP: all-optional called in docs/man/Makefile: No format of man page rendering is enabled
+make[3]: Leaving directory '/build/work/nut/build/docs/man'
+make[3]: Entering directory '/build/work/nut/build/docs'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/build/work/nut/build/docs'
+make[2]: Leaving directory '/build/work/nut/build/docs'
+make[1]: Leaving directory '/build/work/nut/build/docs'
+make[1]: Entering directory '/build/work/nut/build'
+make[2]: Entering directory '/build/work/nut/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make  install-data-hook
+make[3]: Entering directory '/build/work/nut/build'
+/usr/bin/id
+make[3]: Leaving directory '/build/work/nut/build'
+make[2]: Leaving directory '/build/work/nut/build'
+make[1]: Leaving directory '/build/work/nut/build'
+make[1]: Entering directory '/build/work/nut/build'
+make[1]: Leaving directory '/build/work/nut/build'
+/build/output/nut-2.8.5-1-x86_64.emperor.tar.zst
+== test in a clean system
+  systemd-libs 263-6
+  libusb 1.0.30-1
+  openssl 3.5.10-1
+  nut 2.8.5-1
+4 packages, 4.3 MB to fetch at most
+Installing systemd-libs 263-6
+Installing libusb 1.0.30-1
+Installing openssl 3.5.10-1
+Installing nut 2.8.5-1
+Installed without conflicts.
+missing library: /usr/bin/nut-scanner
+/usr/bin/nut-scanner: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/bin/nutconf
+/usr/bin/nutconf: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+missing program: /usr/bin/upssched-cmd needs /bin/sh
+missing library: /usr/lib/libnutclient.so.2.1.0
+/usr/lib/libnutclient.so.2.1.0: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libnutclientstub.so.1.0.1
+/usr/lib/libnutclientstub.so.1.0.1: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libnutscan.so.4.1.0
+/usr/lib/libnutscan.so.4.1.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing program: /usr/lib/python3.14/site-packages/test_nutclient.py needs /usr/bin/python3.14
+Add the packages with these files to depends.

@@ -1,0 +1,124 @@
+status: failed
+version: 9.21-1
+failed at: test in a clean system
+
+  CCLD     libopenconnect.la
+Making all in tests
+make[2]: Entering directory '/build/work/openconnect/build/tests'
+  CC       lzstest.o
+  CC       seqtest.o
+  CC       buftest.o
+  CC       serverhash.o
+  CCLD     serverhash
+  CCLD     seqtest
+  CCLD     lzstest
+  CCLD     buftest
+make[2]: Leaving directory '/build/work/openconnect/build/tests'
+make[2]: Entering directory '/build/work/openconnect/build'
+  CC       list_system_keys-list-system-keys.o
+  CC       os-tcp-mtu.o
+  CC       openconnect-xml.o
+  CC       openconnect-main.o
+  CCLD     list-system-keys
+  CCLD     os-tcp-mtu
+  CCLD     openconnect
+make[2]: Leaving directory '/build/work/openconnect/build'
+make[1]: Leaving directory '/build/work/openconnect/build'
+Making install in tests
+make[1]: Entering directory '/build/work/openconnect/build/tests'
+make[2]: Entering directory '/build/work/openconnect/build/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/openconnect/build/tests'
+make[1]: Leaving directory '/build/work/openconnect/build/tests'
+make[1]: Entering directory '/build/work/openconnect/build'
+make[2]: Entering directory '/build/work/openconnect/build'
+ /usr/bin/mkdir -p '/build/work/openconnect/stage/usr/lib/openconnect'
+ /usr/bin/mkdir -p '/build/work/openconnect/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/openconnect/stage/usr/share/bash-completion/completions'
+ /usr/bin/mkdir -p '/build/work/openconnect/stage/usr/include'
+ /usr/bin/install -c -m 644 bash/openconnect '/build/work/openconnect/stage/usr/share/bash-completion/completions'
+ /usr/bin/install -c trojans/csd-post.sh trojans/csd-wrapper.sh trojans/tncc-wrapper.py trojans/hipreport.sh trojans/hipreport-android.sh trojans/tncc-emulate.py '/build/work/openconnect/stage/usr/lib/openconnect'
+ /usr/bin/install -c -m 644 openconnect.h '/build/work/openconnect/stage/usr/include'
+ /usr/bin/mkdir -p '/build/work/openconnect/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/openconnect/stage/usr/share/man/man8'
+ /usr/bin/mkdir -p '/build/work/openconnect/stage/usr/lib'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libopenconnect.la '/build/work/openconnect/stage/usr/lib'
+ /usr/bin/install -c -m 644 openconnect.pc '/build/work/openconnect/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 openconnect.8 '/build/work/openconnect/stage/usr/share/man/man8'
+libtool: install: /usr/bin/install -c .libs/libopenconnect.so.5.9.0 /build/work/openconnect/stage/usr/lib/libopenconnect.so.5.9.0
+libtool: install: (cd /build/work/openconnect/stage/usr/lib && { ln -s -f libopenconnect.so.5.9.0 libopenconnect.so.5 || { rm -f libopenconnect.so.5 && ln -s libopenconnect.so.5.9.0 libopenconnect.so.5; }; })
+libtool: install: (cd /build/work/openconnect/stage/usr/lib && { ln -s -f libopenconnect.so.5.9.0 libopenconnect.so || { rm -f libopenconnect.so && ln -s libopenconnect.so.5.9.0 libopenconnect.so; }; })
+libtool: install: /usr/bin/install -c .libs/libopenconnect.lai /build/work/openconnect/stage/usr/lib/libopenconnect.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+ /usr/bin/mkdir -p '/build/work/openconnect/stage/usr/bin'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c openconnect '/build/work/openconnect/stage/usr/bin'
+libtool: warning: 'libopenconnect.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/openconnect /build/work/openconnect/stage/usr/bin/openconnect
+make[2]: Leaving directory '/build/work/openconnect/build'
+make[1]: Leaving directory '/build/work/openconnect/build'
+/build/output/libopenconnect-9.21-1-x86_64.emperor.tar.zst
+/build/output/openconnect-9.21-1-x86_64.emperor.tar.zst
+== test in a clean system
+  brotli 1.2.1-1
+  openssl 3.5.10-1
+  ca-certificates 20261203-1
+  gcc-libs 16.2.0-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  libunistring 1.5-1
+  nettle 4.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  gnutls 3.8.14-1
+  ncurses 6.6-1
+  readline 8.3-2
+  libxml2 2.15.4-1
+  lz4 1.11.1-1
+  libopenconnect 9.21-1
+  bash 5.3-3
+  coreutils 9.12-1
+  libcap 2.78-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libmnl 1.0.5-1
+  iproute2 7.4.0-1
+  grep 3.12-1
+  sed 4.10-1
+  vpnc-scripts 20250727-1
+  openconnect 9.21-1
+28 packages, 20.3 MB to fetch at most
+Installing brotli 1.2.1-1
+Installing openssl 3.5.10-1
+Installing ca-certificates 20261203-1
+Installing gcc-libs 16.2.0-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing libunistring 1.5-1
+Installing nettle 4.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing gnutls 3.8.14-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing libxml2 2.15.4-1
+Installing lz4 1.11.1-1
+Installing libopenconnect 9.21-1
+Installing bash 5.3-3
+Installing coreutils 9.12-1
+Installing libcap 2.78-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libmnl 1.0.5-1
+Installing iproute2 7.4.0-1
+Installing grep 3.12-1
+Installing sed 4.10-1
+Installing vpnc-scripts 20250727-1
+Installing openconnect 9.21-1
+Installed without conflicts.
+missing program: /usr/lib/openconnect/hipreport-android.sh needs /system/bin/sh
+missing program: /usr/lib/openconnect/tncc-emulate.py needs /usr/bin/python3
+missing program: /usr/lib/openconnect/tncc-wrapper.py needs /usr/bin/python3
+Add the packages with these files to depends.
