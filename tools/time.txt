@@ -1,0 +1,4 @@
+status: ok
+version: 1.10-1
+package: time-1.10-1-x86_64.emperor.tar.zst, 35583 bytes, 3 files
+program: /usr/bin/time --version gives 0: time (GNU Time) 1.10

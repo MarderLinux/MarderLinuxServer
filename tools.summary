@@ -1,8 +1,10 @@
-commit 2d33a2e54f42fa66b6cf7721e8500b4e538219b0
-ok 20, failed 2
+commit b722d009535b9dcdf1013381faea231f710fda28
+ok 25, failed 3
 
 failed colordiff 1.0.22-2 failed at: test in a clean system
-failed parallel 20261022-1 failed at: test in a clean system
+failed dhex 0.69-1 failed at: build
+failed rdfind 1.8.0-1 failed at: build
+ok abduco 0.6-1 
 ok bmon 5.0-1 
 ok confuse 3.4-1 
 ok cowsay 3.04-1 
@@ -10,11 +12,14 @@ ok dialog 1.3.20260721-1
 ok dmidecode 3.7-1 
 ok dos2unix 7.5.8-1 
 ok entr 5.9-1 
+ok fdupes 2.4.0-1 
 ok ioping 1.3-1 
 ok lzip 1.26-1 
+ok lzop 1.04-1 
 ok ncdu 1.22-1 
 ok nload 0.7.4-1 
 ok nnn 5.2-1 
+ok parallel 20261022-2 
 ok pigz 2.8-1 
 ok progress 0.17-1 
 ok pv 1.12.7-2 
@@ -22,4 +27,5 @@ ok pwgen 2.08-1
 ok sl 5.02-1 
 ok stow 2.4.1-1 
 ok tig 2.6.1-1 
+ok time 1.10-1 
 ok xxhash 0.8.3-1 

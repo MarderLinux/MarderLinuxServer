@@ -1,0 +1,4 @@
+status: ok
+version: 0.6-1
+package: abduco-0.6-1-x86_64.emperor.tar.zst, 13670 bytes, 3 files
+program: /usr/bin/abduco --version gives 1: /usr/bin/abduco: invalid option -- '-'

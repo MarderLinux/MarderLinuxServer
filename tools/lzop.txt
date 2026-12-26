@@ -1,0 +1,4 @@
+status: ok
+version: 1.04-1
+package: lzop-1.04-1-x86_64.emperor.tar.zst, 76098 bytes, 14 files
+program: /usr/bin/lzop --version gives 0: lzop 1.04

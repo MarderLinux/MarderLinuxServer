@@ -1,0 +1,4 @@
+status: ok
+version: 2.4.0-1
+package: fdupes-2.4.0-1-x86_64.emperor.tar.zst, 52363 bytes, 3 files
+program: /usr/bin/fdupes --version gives 0: fdupes 2.4.0

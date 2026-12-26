@@ -1,0 +1,67 @@
+status: failed
+version: 0.69-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+gcc buffers.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+gcc configfile.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+gcc correlation.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+gcc gpl.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+correlation.c: In function 'find_longestmatch':
+correlation.c:30:60: warning: format '%lli' expects argument of type 'long long int', but argument 5 has type 'int' [-Wformat=]
+   30 |                 if (smallwin) mvwprintw(smallwin,4,1,"%18lli",0);
+      |                                                       ~~~~~^  ~
+      |                                                            |  |
+      |                                                            |  int
+      |                                                            long long int
+      |                                                       %18i
+correlation.c: In function 'find_bestmatch':
+correlation.c:118:60: warning: format '%lli' expects argument of type 'long long int', but argument 5 has type 'int' [-Wformat=]
+  118 |                 if (smallwin) mvwprintw(smallwin,4,1,"%18lli",0);
+      |                                                       ~~~~~^  ~
+      |                                                            |  |
+      |                                                            |  int
+      |                                                            long long int
+      |                                                       %18i
+gcc hexcalc.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+hexcalc.c: In function 'hexcalc':
+hexcalc.c:85:95: warning: format '%i' expects argument of type 'int', but argument 5 has type 'tUInt64' {aka 'long long unsigned int'} [-Wformat=]
+   85 |                                 if (x || !j)    mvwprintw(output->win,offsy+18-i,offsx+76-j,"%i",(x&1));
+      |                                                                                              ~^  ~~~~~
+      |                                                                                               |    |
+      |                                                                                               int  tUInt64 {aka long long unsigned int}
+      |                                                                                              %lli
+hexcalc.c:99:85: warning: format '%i' expects argument of type 'int', but argument 5 has type 'tUInt64' {aka 'long long unsigned int'} [-Wformat=]
+   99 |                         if (x || !j)    mvwprintw(output->win,offsy+19,offsx+76-j,"%i",(x&1));
+      |                                                                                    ~^  ~~~~~
+      |                                                                                     |    |
+      |                                                                                     int  tUInt64 {aka long long unsigned int}
+      |                                                                                    %lli
+gcc input.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+gcc machine_type.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+gcc main.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+gcc markers.c -c -I. -I/usr/include	-I/usr/local/include	-I/usr/include/ncurses	-I/usr/local/include/ncurses -O3 -Wall  
+main.c: In function 'main':
+main.c:412:9: error: too many arguments to function 'initcolors'; expected 0, have 1
+  412 |         initcolors(output);
+      |         ^~~~~~~~~~ ~~~~~~
+In file included from menu.h:6,
+                 from main.c:9:
+output.h:10:6: note: declared here
+   10 | void initcolors();
+      |      ^~~~~~~~~~
+make: *** [Makefile:40: main.o] Error 1
+make: *** Waiting for unfinished jobs....
+markers.c: In function 'gotomask':
+markers.c:172:72: warning: format '%llx' expects argument of type 'long long unsigned int', but argument 5 has type 'int' [-Wformat=]
+  172 |                         mvwprintw(output->win,offsy+5+i,offsx+42,"%16llx",abs(markers->cursorpos[i]-actcursorpos));
+      |                                                                   ~~~~~^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                                        |  |
+      |                                                                        |  int
+      |                                                                        long long unsigned int
+      |                                                                   %16x
+emperor-build: dhex: build failed
