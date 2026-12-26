@@ -1,12 +1,13 @@
-commit 80a4a4dc6d127bff31c4e247b3cb1430f3033824
-ok 157, failed 2
+commit 28d8b06bf93c6aecdc044d342d068d034ada4471
+ok 160, failed 1
 
 failed ncompress 5.0-1 failed at: build
-failed picocom 2024.07-2 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
+ok advancecomp 2.6-1 
 ok age 1.4.0-1 
+ok atool 0.39.0-1 
 ok atop 2.13.0-1 
 ok autoconf-archive 2026.11.11-1 
 ok bat 0.27.0-3 
@@ -102,6 +103,7 @@ ok perl-file-next 1.18-1
 ok perl-io-tty 1.20-1 
 ok perl-ipc-run 20260402.0-1 
 ok perl-timedate 2.40-1 
+ok picocom 2024.07-3 
 ok pigz 2.8-3 
 ok pixz 1.0.7-1 
 ok plocate 1.1.25-5 
