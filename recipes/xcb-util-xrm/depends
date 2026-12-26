@@ -1,0 +1,4 @@
+glibc
+libxcb
+libx11
+xcb-util

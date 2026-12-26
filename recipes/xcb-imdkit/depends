@@ -1,0 +1,4 @@
+glibc
+libxcb
+xcb-util
+xcb-util-keysyms
