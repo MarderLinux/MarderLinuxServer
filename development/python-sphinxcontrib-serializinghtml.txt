@@ -1,0 +1,3 @@
+status: ok
+version: 2.0.0-1
+package: python-sphinxcontrib-serializinghtml-2.0.0-1-any.emperor.tar.zst, 18254 bytes, 115 files

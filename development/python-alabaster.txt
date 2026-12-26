@@ -1,0 +1,3 @@
+status: ok
+version: 1.0.0-1
+package: python-alabaster-1.0.0-1-any.emperor.tar.zst, 11650 bytes, 13 files

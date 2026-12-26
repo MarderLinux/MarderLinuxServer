@@ -1,16 +1,18 @@
-commit b61b594cd41929d763c2f26766fe90b2982f4e29
-ok 65, failed 0
+commit 6111f2a36dee5393e423d49c27d0e43d2a1fdb24
+ok 78, failed 0
 
 ok ccache 4.13.6-2 
 ok doxygen 1.18.0-1 
 ok gdb 16.3-3 
 ok libyaml 0.2.7-1 
 ok patchelf 0.19.3-1 
+ok python-alabaster 1.0.0-1 
 ok python-annotated-doc 0.0.7-1 
 ok python-annotated-types 0.8.0-1 
 ok python-anyio 4.16.0-1 
 ok python-asgiref 3.12.1-1 
 ok python-attrs 26.1.0-1 
+ok python-babel 2.19.0-1 
 ok python-beautifulsoup4 4.15.0-1 
 ok python-blinker 1.9.0-1 
 ok python-boto3 1.43.91-1 
@@ -21,6 +23,7 @@ ok python-charset-normalizer 3.5.3-1
 ok python-click 8.4.2-1 
 ok python-dateutil 2.9.0.post0-1 
 ok python-django 5.2.20-1 
+ok python-docutils 0.23.2-1 
 ok python-fastapi 0.168.5-1 
 ok python-flask 3.1.3-1 
 ok python-gunicorn 26.0.0-1 
@@ -28,6 +31,7 @@ ok python-h11 0.16.0-1
 ok python-httpcore 1.0.9-1 
 ok python-httpx 0.29.0-1 
 ok python-idna 3.22-1 
+ok python-imagesize 2.0.1-1 
 ok python-iniconfig 2.3.0-1 
 ok python-itsdangerous 2.2.0-1 
 ok python-jmespath 1.1.0-1 
@@ -47,11 +51,20 @@ ok python-pytest 9.1.1-1
 ok python-redis 8.2.1-1 
 ok python-requests 2.34.2-1 
 ok python-rich 15.0.0-1 
+ok python-roman-numerals 4.1.0-1 
 ok python-s3transfer 0.16.0-1 
 ok python-setuptools 84.0.0-1 
 ok python-six 1.17.0-1 
 ok python-sniffio 1.3.1-1 
+ok python-snowballstemmer 3.2.1-1 
 ok python-soupsieve 2.7-1 
+ok python-sphinx 9.2.0-1 
+ok python-sphinxcontrib-applehelp 2.0.0-1 
+ok python-sphinxcontrib-devhelp 2.0.0-1 
+ok python-sphinxcontrib-htmlhelp 2.1.0-1 
+ok python-sphinxcontrib-jsmath 2.0.0-1 
+ok python-sphinxcontrib-qthelp 2.0.0-1 
+ok python-sphinxcontrib-serializinghtml 2.0.0-1 
 ok python-sqlalchemy 2.0.54-1 
 ok python-sqlparse 0.5.3-1 
 ok python-starlette 1.10.0-1 

@@ -1,0 +1,3 @@
+status: ok
+version: 4.1.0-1
+package: python-roman-numerals-4.1.0-1-any.emperor.tar.zst, 6931 bytes, 4 files

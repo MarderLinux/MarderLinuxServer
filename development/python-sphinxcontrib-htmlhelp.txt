@@ -1,0 +1,3 @@
+status: ok
+version: 2.1.0-1
+package: python-sphinxcontrib-htmlhelp-2.1.0-1-any.emperor.tar.zst, 23190 bytes, 117 files

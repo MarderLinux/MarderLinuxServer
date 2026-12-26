@@ -1,0 +1,3 @@
+status: ok
+version: 2.0.0-1
+package: python-sphinxcontrib-jsmath-2.0.0-1-any.emperor.tar.zst, 14864 bytes, 106 files
