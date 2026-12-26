@@ -1,0 +1,4 @@
+status: ok
+version: 5.0-1
+package: bmon-5.0-1-x86_64.emperor.tar.zst, 59914 bytes, 5 files
+program: /usr/bin/bmon --version gives 127: chroot: failed to run command '/usr/bin/env': No such file or directory (os error 2)

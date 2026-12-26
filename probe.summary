@@ -1,0 +1,6 @@
+commit bcf8dd081c6012bff1e4ef23d42a0e89f1ca89a0
+ok 2, failed 1
+
+failed zz-broken 1-1 failed at: build
+ok bmon 5.0-1 
+ok confuse 3.4-1 
