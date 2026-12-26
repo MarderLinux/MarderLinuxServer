@@ -1,8 +1,8 @@
-commit 84c8127d76160af3df93b9e9ee4137146a26bcff
-ok 170, failed 2
+commit 0ed477b5404beaad86f9b0d92551260c9ae2b29d
+ok 171, failed 2
 
-failed gengetopt 2.23.1-1 failed at: build
-failed xdelta3 3.2.2-1 failed at: build
+failed ansifilter 2.22-1 failed at: build
+failed gengetopt 2.23.1-2 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -164,6 +164,7 @@ ok vnstat 2.13-1
 ok wdiff 1.2.3-1 
 ok weechat 4.10.0-4 
 ok whois 5.6.6-1 
+ok xdelta3 3.2.2-2 
 ok xxhash 0.8.3-1 
 ok yq 4.4.5-1 
 ok yt-dlp 2026.12.12-1 
