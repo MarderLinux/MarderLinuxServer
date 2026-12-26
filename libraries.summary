@@ -1,12 +1,11 @@
-commit 353442374174520d1df4dc292b6cae778feec2f3
-ok 99, failed 7
+commit f09390e102b2cfa8259aea4756d475b6c53a6784
+ok 100, failed 6
 
-failed hwloc 2.16.0-1 failed at: test in a clean system
+failed hwloc 2.16.0-2 failed at: test in a clean system
 failed libcamera 0.8.0-1 failed at: build
-failed libgusb 0.4.9-3 failed at: build
-failed libjcat 0.2.3-3 failed at: build
-failed onetbb 2023.2.0-1 failed at: packages for building
-failed open-isns 0.102-1 failed at: test in a clean system
+failed libgusb 0.4.9-4 failed at: check of the recipe
+failed libjcat 0.2.3-4 failed at: check of the recipe
+failed onetbb 2023.2.0-2 failed at: packages for building
 failed v4l-utils 1.32.0-1 failed at: build
 ok abseil-cpp 20260817.0-1 
 ok boehm-gc 8.2.12-1 
@@ -75,6 +74,7 @@ ok nghttp3 1.19.0-1
 ok ngtcp2 1.26.0-1 
 ok nlohmann-json 3.12.0-1 
 ok ocl-icd 2.3.5-2 
+ok open-isns 0.102-2 
 ok openal-soft 1.25.2-2 
 ok opencl-headers 20260512-1 
 ok openexr 3.4.19-1 
