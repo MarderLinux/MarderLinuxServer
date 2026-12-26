@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/blinker" ]; then
+    cp -R "src/blinker" "$1$site/"
+else
+    cp -R "blinker" "$1$site/"
+fi
+mkdir -p "$1$site/blinker-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: blinker\nVersion: %s\n' "$version" > "$1$site/blinker-$version.dist-info/METADATA"
+
