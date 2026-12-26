@@ -1,0 +1,4 @@
+status: ok
+version: 0.67.0-1
+package: lazygit-0.67.0-1-x86_64.emperor.tar.zst, 6907422 bytes, 2 files
+program: /usr/bin/lazygit --version gives 0: commit=, build date=, build source=unknown, version=unversioned, os=linux, arch=amd64, git version=2.98.0

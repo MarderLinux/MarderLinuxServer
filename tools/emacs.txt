@@ -1,0 +1,39 @@
+status: failed
+version: 31.1-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+  brotli 1.2.1-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  libxml2 2.15.4-1
+6 packages, 3.6 MB to fetch at most
+Fetching brotli 1.2.1-1
+Fetching gmp 6.3.0-1
+Fetching libtasn1 4.21.0-1
+Fetching nettle 4.0-1
+Fetching gnutls 3.8.14-1
+Fetching libxml2 2.15.4-1
+Installing brotli 1.2.1-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing libxml2 2.15.4-1
+== sources
+curl: (28) Connection timed out after 30001 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30003 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+cannot fetch https://ftp.gnu.org/gnu/emacs/emacs-31.1.tar.xz

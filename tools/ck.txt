@@ -1,0 +1,3 @@
+status: ok
+version: 0.7.2-1
+package: ck-0.7.2-1-x86_64.emperor.tar.zst, 325252 bytes, 241 files

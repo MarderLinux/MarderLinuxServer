@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.8-1
+package: dool-1.3.8-1-x86_64.emperor.tar.zst, 77071 bytes, 106 files
+program: /usr/bin/dool --version gives 0: Dool 1.3.8

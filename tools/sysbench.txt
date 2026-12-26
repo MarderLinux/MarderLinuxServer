@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.20-1
+package: sysbench-1.0.20-1-x86_64.emperor.tar.zst, 131696 bytes, 85 files
+program: /usr/bin/sysbench --version gives 0: sysbench 1.0.20
