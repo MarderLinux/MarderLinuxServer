@@ -1,2 +1,2 @@
 make NO_FLTO=1
-make DESTDIR="$1" PREFIX=/usr BINDIR=/usr/bin install
+install -D -m 755 iotop "$1/usr/bin/iotop"
