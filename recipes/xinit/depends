@@ -1,0 +1,9 @@
+glibc
+bash
+libx11
+libxext
+libxmu
+libxt
+libxcb
+libxau
+xauth

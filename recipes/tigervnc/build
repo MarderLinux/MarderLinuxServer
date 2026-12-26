@@ -1,0 +1,16 @@
+mkdir -p unix/xserver
+tar -xf "$SOURCES/xorg-server-21.1.22.tar.xz" -C unix/xserver --strip-components=1
+patch -d unix/xserver -p1 < unix/xserver21.patch
+cmake -S . -B . -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_BUILD_TYPE=Release -DINSTALL_SYSTEMD_UNITS=OFF -DBUILD_VIEWER=ON -DENABLE_GNUTLS=ON -DENABLE_NETTLE=ON -DENABLE_H264=OFF -DENABLE_WAYLAND=OFF -DENABLE_SYSTEMD=OFF -DENABLE_SELINUX=OFF -DENABLE_PWQUALITY=OFF -DENABLE_NLS=OFF
+cmake --build .
+root=$PWD
+cd unix/xserver
+autoreconf -fi
+./configure --disable-config-hal --disable-config-udev --disable-dmx --disable-dri --disable-dri2 --disable-dri3 --disable-kdrive --disable-static --disable-xephyr --disable-xinerama --disable-xnest --disable-xorg --disable-xvfb --disable-xwin --enable-glx --disable-unit-tests --with-pic --with-serverconfig-path=/usr/lib/xorg --with-xkb-bin-directory=/usr/bin --with-xkb-output=/var/lib/xkb --with-xkb-path=/usr/share/X11/xkb --without-dtrace
+make TIGERVNC_SRCDIR="$root"
+cd "$root"
+DESTDIR="$1" cmake --install .
+install -Dm755 unix/xserver/hw/vnc/Xvnc "$1/usr/bin/Xvnc"
+if [ -f "$1/usr/libexec/vncserver" ]; then
+    mv "$1/usr/libexec/vncserver" "$1/usr/bin/vncserver"
+fi

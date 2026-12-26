@@ -1,0 +1,6 @@
+bash
+autoconf
+automake
+intltool
+libtool
+pkgconf
