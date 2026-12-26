@@ -1,6 +1,7 @@
-commit 508ab8358ebbe90e3fcb5e7fb2a6f9e463f685dc
-ok 40, failed 0
+commit 952dbdbcf2c3e53b11f26c3f6f6cd2ce81d3f932
+ok 44, failed 1
 
+failed ncmpcpp 0.10.1-1 failed at: build
 ok cairomm 1.18.1-1 
 ok dunst 1.13.2-1 
 ok espeak-ng 1.52.0-3 
@@ -21,10 +22,13 @@ ok hunspell-it 20221123-4
 ok imagemagick 7.1.2.38-2 
 ok inter 4.1-1 
 ok jetbrains-mono 2.304-1 
+ok kanshi 1.9.0-1 
 ok libdotconf 1.4.1-1 
 ok liberation-fonts 2.1.5-1 
 ok liblouis 3.40.0-2 
+ok libmpdclient 2.27-1 
 ok libnotify 0.8.9-1 
+ok libscfg 0.2.0-1 
 ok libsigc++ 3.8.1-1 
 ok libsonic 0.2.0_p20260314-1 
 ok libxaw 1.0.16-1 
@@ -38,6 +42,7 @@ ok sway 1.12-2
 ok tlp 1.11.0-1 
 ok wayland-utils 1.3.0-1 
 ok weston 16.0.0-1 
+ok wlsunset 0.4.0-1 
 ok xclip 0.13-2 
 ok xsel 1.2.1-1 
 ok xterm 415-1 

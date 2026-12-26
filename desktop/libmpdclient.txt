@@ -1,0 +1,3 @@
+status: ok
+version: 2.27-1
+package: libmpdclient-2.27-1-x86_64.emperor.tar.zst, 96555 bytes, 54 files

@@ -1,0 +1,4 @@
+status: ok
+version: 0.4.0-1
+package: wlsunset-0.4.0-1-x86_64.emperor.tar.zst, 14195 bytes, 2 files
+program: /usr/bin/wlsunset --version gives 1: /usr/bin/wlsunset: invalid option -- '-'
