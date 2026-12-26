@@ -1,0 +1,3 @@
+status: ok
+version: 0.15.0-1
+package: hidapi-0.15.0-1-x86_64.emperor.tar.zst, 48015 bytes, 14 files

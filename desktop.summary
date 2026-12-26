@@ -1,5 +1,5 @@
-commit f82a3a6cfe08c82dbde15883486225f7368a148f
-ok 205, failed 52
+commit 5135c0693a14c20913fd504df7f2214d7c36a504
+ok 207, failed 52
 
 failed efivar 39-2 failed at: build
 failed exo 4.20.0-2 failed at: packages for building
@@ -7,13 +7,13 @@ failed fwupd 2.1.10-1 failed at: packages for building
 failed garcon 4.20.0-2 failed at: packages for building
 failed ghostscript 10.08.0-5 failed at: packages for building
 failed gnome-chess 50.1-3 failed at: packages for building
-failed gnome-mahjongg 51.2-4 failed at: build
 failed gnome-mines 50.0-3 failed at: packages for building
 failed itstool 2.0.7-2 failed at: packages for building
 failed kitty 0.48.2-3 failed at: packages for building
 failed libgtop 2.41.5-3 failed at: packages for building
 failed libxfce4ui 4.20.1-2 failed at: packages for building
 failed mousepad 0.7.1-1 failed at: packages for building
+failed openrgb 1.1-1 failed at: packages for building
 failed python-cssselect 1.6.0-2 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed python-libxml2 2.15.4-2 failed at: build
@@ -103,6 +103,7 @@ ok gtksourceview4 4.8.4-3
 ok hack 3.003-1 
 ok harfbuzz-introspection 15.2.0-2 
 ok help2man 1.49.3-1 
+ok hidapi 0.15.0-1 
 ok hunspell-de 2017.01.12-4 
 ok hunspell-de-at 2017.01.12-4 
 ok hunspell-de-ch 2017.01.12-4 
@@ -160,6 +161,7 @@ ok libxres 1.2.3-1
 ok libyaml 0.2.7-1 
 ok lilv 0.28.0-1 
 ok lv2 1.18.10-2 
+ok mbedtls3 3.6.6-1 
 ok meld 3.24.1-4 
 ok mesa-demos 9.0.0-5 
 ok mpg123 1.33.7-1 
