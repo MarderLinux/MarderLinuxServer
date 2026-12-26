@@ -1,0 +1,3 @@
+status: ok
+version: 2.50.5-1
+package: python-pydantic-core-2.50.5-1-x86_64.emperor.tar.zst, 1912368 bytes, 7 files

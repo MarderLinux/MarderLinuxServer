@@ -1,0 +1,3 @@
+status: ok
+version: 0.8.0-1
+package: python-annotated-types-0.8.0-1-any.emperor.tar.zst, 11701 bytes, 5 files
