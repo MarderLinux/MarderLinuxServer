@@ -1,3 +1,4 @@
+sed -i 's/_caca_alloc2d(im->w, im->h, depth)/calloc((size_t)im->h, (size_t)im->w * depth)/' src/common-image.c
 sh bootstrap
 sed -i 's|@VERSION@|0.99|' cxx/caca++.pc.in caca/caca.pc.in
 ./configure $options --disable-static --disable-doc --disable-csharp --disable-java --disable-python --disable-ruby

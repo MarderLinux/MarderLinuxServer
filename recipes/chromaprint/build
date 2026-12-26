@@ -1,0 +1,3 @@
+cmake -S . -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DFFT_LIB=fftw3 -DBUILD_TOOLS=ON -DBUILD_TESTS=OFF
+cmake --build build -j "$JOBS"
+DESTDIR="$1" cmake --install build

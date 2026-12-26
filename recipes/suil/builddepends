@@ -1,0 +1,6 @@
+meson
+ninja
+lv2
+gtk3
+qt6-base
+pkgconf
