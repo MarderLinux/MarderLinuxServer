@@ -1,0 +1,4 @@
+status: ok
+version: 3.100-1
+package: lame-3.100-1-x86_64.emperor.tar.zst, 287863 bytes, 20 files
+program: /usr/bin/lame --version gives 0: LAME 64bits version 3.100 (http://lame.sf.net)

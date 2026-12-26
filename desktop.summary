@@ -1,11 +1,9 @@
-commit 36b70d4f03d4236271f576f3aee99c071a9bed3b
-ok 82, failed 5
+commit fa5e1f5275d94f960569bd18741bd428620ccdac
+ok 91, failed 3
 
 failed fcitx5 5.1.23-3 failed at: build
 failed fcitx5-gtk 5.1.7-1 failed at: packages for building
 failed fcitx5-qt 5.1.16-1 failed at: packages for building
-failed ghostscript 10.08.0-2 failed at: test in a clean system
-failed wireshark 5.0.1-1 failed at: build
 ok bcg729 1.1.2-1 
 ok c-ares 1.34.9-1 
 ok cairomm 1.18.1-1 
@@ -15,6 +13,7 @@ ok exo 4.20.0-1
 ok fira-code 6.2-1 
 ok flameshot 15.0.0-2 
 ok garcon 4.20.0-1 
+ok ghostscript 10.08.0-3 
 ok glibmm 2.90.0-1 
 ok graphene 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
@@ -35,7 +34,11 @@ ok iso-codes 4.20.1-1
 ok jbig2dec 0.20-1 
 ok jetbrains-mono 2.304-1 
 ok kanshi 1.9.0-1 
+ok lame 3.100-1 
+ok libbluray 1.5.0-1 
 ok libdotconf 1.4.1-1 
+ok libdvdnav 6.1.1-1 
+ok libdvdread 6.1.3-1 
 ok liberation-fonts 2.1.5-1 
 ok liblouis 3.40.0-2 
 ok libmaxminddb 1.13.3-1 
@@ -45,6 +48,7 @@ ok libpaper 2.2.8-1
 ok libscfg 0.2.0-1 
 ok libsigc++ 3.8.1-1 
 ok libsonic 0.2.0_p20260314-1 
+ok libudfread 1.2.0-1 
 ok libvncserver 0.9.15-2 
 ok libwnck3 43.3-2 
 ok libxaw 1.0.16-1 
@@ -65,6 +69,8 @@ ok rofi 2.0.0-2
 ok sane-backends 1.4.0-2 
 ok scdoc 1.11.5-1 
 ok snappy 1.2.2-1 
+ok speex 1.2.1-1 
+ok speexdsp 1.2.1-1 
 ok sway 1.12-2 
 ok thunar 4.20.8-2 
 ok tlp 1.11.0-1 
@@ -72,6 +78,7 @@ ok tumbler 4.20.1-2
 ok wayland-utils 1.3.0-1 
 ok weston 16.0.0-1 
 ok wev 1.1.0-2 
+ok wireshark 5.0.1-2 
 ok wlr-protocols 0_git20250702-1 
 ok wlrctl 0.2.2-1 
 ok wlsunset 0.4.0-1 

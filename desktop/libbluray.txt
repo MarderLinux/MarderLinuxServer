@@ -1,0 +1,6 @@
+status: ok
+version: 1.5.0-1
+package: libbluray-1.5.0-1-x86_64.emperor.tar.zst, 182189 bytes, 15 files
+program: /usr/bin/bd_info --version gives 1: disc.c:333: failed opening UDF image --version
+program: /usr/bin/bd_list_titles --version gives 1: /usr/bin/bd_list_titles: invalid option -- '-'
+program: /usr/bin/bd_splice --version gives 1: /usr/bin/bd_splice: invalid option -- '-'

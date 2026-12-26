@@ -1,124 +1,15 @@
-status: failed
-version: 10.08.0-2
-failed at: test in a clean system
-
-/bin/sh -c 'for f in \
- Fontmap.GS \
-ht_ccsto.ps \
-acctest.ps align.ps bdftops.ps \
-caption.ps cid2code.ps docie.ps \
-errpage.ps font2pcl.ps gslp.ps gsnup.ps image-qa.ps \
-jispaper.ps landscap.ps lines.ps \
-mkcidfm.ps PDFA_def.ps PDFX_def.ps pdf_info.ps \
-pf2afm.ps pfbtopfa.ps ppath.ps \
-pphs.ps \
-prfont.ps printafm.ps \
-ps2ai.ps ps2ascii.ps ps2epsi.ps rollconv.ps \
-stcinfo.ps stcolor.ps stocht.ps \
-traceimg.ps traceop.ps uninfo.ps \
-viewcmyk.ps viewgif.ps viewjpeg.ps viewmiff.ps \
-viewpcx.ps viewpbm.ps viewps2a.ps \
-winmaps.ps zeroline.ps zugferd.ps  pdf2dsc.ps ;\
-do if ( test -f ./lib/$f ); then ./base/instcopy -c -m 644 ./lib/$f /build/work/ghostscript/stage/usr/share/ghostscript/10.08.0/lib; fi;\
-done'
-mkdir -p /build/work/ghostscript/stage/usr/lib/ghostscript/10.08.0
-/bin/sh -c 'for obj in ; do \
-    ./base/instcopy -c -m 755 $obj /build/work/ghostscript/stage/usr/lib/ghostscript/10.08.0/; done'
-mkdir -p /build/work/ghostscript/stage/usr/share
-mkdir -p /build/work/ghostscript/stage/usr/share/ghostscript
-mkdir -p /build/work/ghostscript/stage/usr/share/ghostscript/10.08.0
-./base/instcopy -c -m 755 ./bin/gs /build/work/ghostscript/stage/usr/bin/gs
-mkdir -p /build/work/ghostscript/stage/usr/share
-mkdir -p /build/work/ghostscript/stage/usr/share/ghostscript
-mkdir -p /build/work/ghostscript/stage/usr/share/ghostscript/10.08.0
-mkdir -p /build/work/ghostscript/stage/usr/bin
-/bin/sh -c 'for f in \
-gsbj gsdj gsdj500 gslj gslp gsnd \
-bdftops dvipdf eps2eps \
-pdf2dsc pdf2ps pf2afm pfbtopfa pphs printafm \
-ps2ascii ps2epsi ps2pdf ps2pdf12 ps2pdf13 ps2pdf14 ps2pdfwr ps2ps ps2ps2 \
-fixmswrd.pl lprsetup.sh pj-gs.sh pv.sh sysvlp.sh unix-lpr.sh ;\
-do if ( test -f ./lib/$f ); then \
-  (cat ./lib/$f | sed -e "s/GS_EXECUTABLE=gs/GS_EXECUTABLE=gs/" > ./obj/$f); \
-  ./base/instcopy -c -m 755 ./obj/$f /build/work/ghostscript/stage/usr/bin/$f; \
-fi;\
-done'
-/bin/sh -c 'for f in ./lib/gs_*.ps ./lib/pdf*.ps;\
-do ./base/instcopy -c -m 644 $f /build/work/ghostscript/stage/usr/share/ghostscript/10.08.0/lib ;\
-done'
-/bin/sh -c 'for f in ./lib/*.ppd ./lib/*.rpd ./lib/*.upp ./lib/*.xbm ./lib/*.xpm;\
-do ./base/instcopy -c -m 644 $f /build/work/ghostscript/stage/usr/share/ghostscript/10.08.0/lib ;\
-done'
-for f in ./contrib/uniprint/*.upp; do \
-    ./base/instcopy -c -m 644 $f /build/work/ghostscript/stage/usr/share/ghostscript/10.08.0/lib || exit 1; \
-done
-/build/output/ghostscript-10.08.0-2-x86_64.emperor.tar.zst
-== test in a clean system
-  zlib 1.4-1
-  libpng 1.6.59-2
-  libjpeg-turbo 3.2.2-1
-  gcc-libs 16.2.0-1
-  xz 5.8.5-1
-  zstd 1.6.0-1
-  libtiff 4.7.2-1
-  bzip2 1.0.8-1
-  freetype 2.15.0-1
-  expat 2.11.0-1
-  fontconfig 2.18.4-1
-  lcms2 2.20-1
-  jbig2dec 0.20-1
-  openjpeg 2.5.4-1
-  libpaper 2.2.8-1
-  libunistring 1.5-1
-  libidn2 2.3.8-1
-  systemd-libs 263-6
-  dbus 1.16.6-2
-  ghostscript 10.08.0-2
-20 packages, 7.3 MB to fetch at most
-Installing zlib 1.4-1
-Installing libpng 1.6.59-2
-Installing libjpeg-turbo 3.2.2-1
-Installing gcc-libs 16.2.0-1
-Installing xz 5.8.5-1
-Installing zstd 1.6.0-1
-Installing libtiff 4.7.2-1
-Installing bzip2 1.0.8-1
-Installing freetype 2.15.0-1
-Installing expat 2.11.0-1
-Installing fontconfig 2.18.4-1
-Installing lcms2 2.20-1
-Installing jbig2dec 0.20-1
-Installing openjpeg 2.5.4-1
-Installing libpaper 2.2.8-1
-Installing libunistring 1.5-1
-Installing libidn2 2.3.8-1
-Installing systemd-libs 263-6
-Installing dbus 1.16.6-2
-Installing ghostscript 10.08.0-2
-Installed without conflicts.
-missing program: /usr/bin/dvipdf needs /bin/sh
-missing program: /usr/bin/eps2eps needs /bin/sh
-missing program: /usr/bin/gsbj needs /bin/sh
-missing program: /usr/bin/gsdj needs /bin/sh
-missing program: /usr/bin/gsdj500 needs /bin/sh
-missing program: /usr/bin/gslj needs /bin/sh
-missing program: /usr/bin/gslp needs /bin/sh
-missing program: /usr/bin/gsnd needs /bin/sh
-missing program: /usr/bin/lprsetup.sh needs /bin/sh
-missing program: /usr/bin/pdf2dsc needs /bin/sh
-missing program: /usr/bin/pdf2ps needs /bin/sh
-missing program: /usr/bin/pf2afm needs /bin/sh
-missing program: /usr/bin/pfbtopfa needs /bin/sh
-missing program: /usr/bin/pphs needs /bin/sh
-missing program: /usr/bin/printafm needs /bin/sh
-missing program: /usr/bin/ps2ascii needs /bin/sh
-missing program: /usr/bin/ps2epsi needs /bin/sh
-missing program: /usr/bin/ps2pdf needs /bin/sh
-missing program: /usr/bin/ps2pdf12 needs /bin/sh
-missing program: /usr/bin/ps2pdf13 needs /bin/sh
-missing program: /usr/bin/ps2pdf14 needs /bin/sh
-missing program: /usr/bin/ps2pdfwr needs /bin/sh
-missing program: /usr/bin/ps2ps needs /bin/sh
-missing program: /usr/bin/ps2ps2 needs /bin/sh
-missing program: /usr/bin/unix-lpr.sh needs /bin/sh
-Add the packages with these files to depends.
+status: ok
+version: 10.08.0-3
+package: ghostscript-10.08.0-3-x86_64.emperor.tar.zst, 23214696 bytes, 201 files
+program: /usr/bin/dvipdf --version gives 1: /usr/bin/dvipdf: line 27: basename: command not found
+program: /usr/bin/eps2eps --version gives 1: /usr/bin/eps2eps: line 7: dirname: command not found
+program: /usr/bin/gs --version gives 0: 10.08.0
+program: /usr/bin/gsbj --version gives 141: /usr/bin/gsbj: line 6: dirname: command not found
+program: /usr/bin/gsdj --version gives 141: /usr/bin/gsdj: line 6: dirname: command not found
+program: /usr/bin/gsdj500 --version gives 141: /usr/bin/gsdj500: line 6: dirname: command not found
+program: /usr/bin/gslj --version gives 141: /usr/bin/gslj: line 6: dirname: command not found
+program: /usr/bin/gslp --version gives 141: /usr/bin/gslp: line 6: dirname: command not found
+program: /usr/bin/gsnd --version gives 0: /usr/bin/gsnd: line 6: dirname: command not found
+program: /usr/bin/lprsetup.sh --version gives 1: usage: /usr/bin/lprsetup.sh [-p <gs install prefix>]
+program: /usr/bin/pdf2dsc --version gives 141: /usr/bin/pdf2dsc: line 11: dirname: command not found
+program: /usr/bin/pdf2ps --version gives 1: /usr/bin/pdf2ps: line 7: dirname: command not found
