@@ -1,25 +1,3 @@
-status: failed
+status: ok
 version: 1.5.1-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-Traceback (most recent call last):
-  File "/build/work/python-kiwisolver/build/setup.py", line 12, in <module>
-    from cppy import CppyBuildExt
-  File "/usr/lib/python3.14/site-packages/cppy/__init__.py", line 13, in <module>
-    from .version import __version__, __version_info__
-ModuleNotFoundError: No module named 'cppy.version'
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/build/work/python-kiwisolver/build/setup.py", line 14, in <module>
-    raise RuntimeError(
-    ...<2 lines>...
-    ) from e
-RuntimeError: Missing setup required dependencies: cppy. Installing through pip as recommended ensure one never hits this issue.
-emperor-build: python-kiwisolver: build failed
+package: python-kiwisolver-1.5.1-1-x86_64.emperor.tar.zst, 71792 bytes, 7 files

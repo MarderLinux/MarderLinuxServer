@@ -1,7 +1,39 @@
 status: failed
 version: 2.6.1-1
-failed at: packages for building
+failed at: build
 
 == check of the recipe
 == packages for building
-sdl2-mixer is not installed
+Already installed.
+== sources
+== build
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+    cdef public object image
+    cdef public Rect rect
+    cdef dict __dict__
+
+    def __cinit__(self):
+        self.__dict__ = {}
+            ^
+------------------------------------------------------------
+src_c/cython/pygame/_sprite.pyx:148:12: Illegal use of special attribute __dict__
+Compiling Cython files
+Compiling src_c/cython/pygame/_sprite.pyx because it changed.
+Compiling src_c/cython/pygame/pypm.pyx because it changed.
+Compiling src_c/cython/pygame/_sdl2/video.pyx because it changed.
+Compiling src_c/cython/pygame/_sdl2/mixer.pyx because it changed.
+Compiling src_c/cython/pygame/_sdl2/audio.pyx because it changed.
+Compiling src_c/cython/pygame/_sdl2/controller.pyx because it changed.
+Compiling src_c/cython/pygame/_sdl2/sdl2.pyx because it changed.
+[1/7] Cythonizing src_c/cython/pygame/_sprite.pyx
+Traceback (most recent call last):
+  File "/build/work/python-pygame/build/setup.py", line 324, in <module>
+    cythonize_one(**kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/Cython/Build/Dependencies.py", line 1265, in cythonize_one
+    raise CompileError(None, pyx_file)
+Cython.Compiler.Errors.CompileError: src_c/cython/pygame/_sprite.pyx
+emperor-build: python-pygame: build failed

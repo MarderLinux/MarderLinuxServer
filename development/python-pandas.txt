@@ -1,5 +1,5 @@
 status: failed
-version: 3.1.2-1
+version: 3.1.2-2
 failed at: build
 
 == check of the recipe
