@@ -1,3 +1,5 @@
 site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
 mkdir -p "$1$site"
 cp -R fasteners "$1$site/"
+mkdir -p "$1$site/fasteners-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: fasteners\nVersion: %s\n' "$version" > "$1$site/fasteners-$version.dist-info/METADATA"
