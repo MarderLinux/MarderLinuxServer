@@ -1,3 +1,11 @@
+python3 - <<'PYCODE'
+from pathlib import Path
+p = Path('lib/contourpy/util/meson.build')
+s = p.read_text()
+start = s.index("conf_data.set('mesonpy_version',")
+end = s.index("conf_data.set('pybind11_version'", start)
+p.write_text(s[:start] + "conf_data.set('mesonpy_version', 'unused')\n" + s[end:])
+PYCODE
 export PIP_NO_INDEX=1
 meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload 
 meson compile -C build

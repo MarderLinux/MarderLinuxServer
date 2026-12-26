@@ -1,3 +1,4 @@
+printf '__version__ = "%s"\n__git_version__ = "unknown"\n' "$version" > _version_meson.py
 export PIP_NO_INDEX=1
 meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload 
 meson compile -C build
