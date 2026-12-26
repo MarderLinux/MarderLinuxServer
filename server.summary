@@ -1,6 +1,12 @@
-commit 2e59d11923597f368c634823483dc7db6620a739
-ok 40, failed 0
+commit 57a4b03dec032878da88acead0d23190870e513a
+ok 40, failed 6
 
+failed apparmor 4.1.8-1 failed at: packages for building
+failed apparmor-profiles 4.1.8-1 failed at: packages for building
+failed apparmor-utils 4.1.8-1 failed at: packages for building
+failed at 3.2.5-1 failed at: build
+failed libapparmor 4.1.8-1 failed at: check of the recipe
+failed python-libapparmor 4.1.8-1 failed at: check of the recipe
 ok audit 4.2.1-2 
 ok autossh 1.4g-1 
 ok buildah 1.46.1-1 
