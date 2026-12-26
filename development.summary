@@ -1,7 +1,6 @@
-commit 8b5430dd8bfca1765391f707dc8c53f2c3804827
-ok 191, failed 1
+commit a8dd869f378dd1cc58c9de4e163b7dc6f7348f59
+ok 192, failed 0
 
-failed python-bleach 6.4.0-1 failed at: test in a clean system
 ok ccache 4.13.6-2 
 ok chrpath 0.18-1 
 ok cppzmq 4.11.0-1 
@@ -29,6 +28,7 @@ ok python-attrs 26.1.0-1
 ok python-babel 2.19.0-1 
 ok python-beautifulsoup4 4.15.0-1 
 ok python-billiard 4.3.2-1 
+ok python-bleach 6.4.0-2 
 ok python-blinker 1.9.0-1 
 ok python-boto3 1.43.91-2 
 ok python-botocore 1.43.91-2 
