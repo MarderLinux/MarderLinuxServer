@@ -1,0 +1,3 @@
+status: ok
+version: 0.7.0-1
+package: python-ptyprocess-0.7.0-1-any.emperor.tar.zst, 12261 bytes, 5 files

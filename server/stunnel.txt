@@ -1,0 +1,4 @@
+status: ok
+version: 5.82-1
+package: stunnel-5.82-1-x86_64.emperor.tar.zst, 128680 bytes, 5 files
+program: /usr/bin/stunnel --version gives 134: libgcc_s.so.1 must be installed for pthread_exit to work

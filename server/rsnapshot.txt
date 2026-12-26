@@ -1,0 +1,5 @@
+status: ok
+version: 1.5.1-1
+package: rsnapshot-1.5.1-1-x86_64.emperor.tar.zst, 67655 bytes, 6 files
+program: /usr/bin/rsnapshot --version gives 0: rsnapshot 1.5.1
+program: /usr/bin/rsnapshot-diff --version gives 255: /usr/bin/rsnapshot-diff version [unknown] calling Getopt::Std::getopts (version 1.15 [paranoid]),

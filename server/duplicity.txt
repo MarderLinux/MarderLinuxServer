@@ -1,0 +1,6 @@
+status: failed
+version: 3.1.0-1
+failed at: check of the recipe
+
+== check of the recipe
+duplicity: there is no recipe python-setuptools in builddepends

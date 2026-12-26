@@ -1,0 +1,4 @@
+status: ok
+version: 1.4g-1
+package: autossh-1.4g-1-x86_64.emperor.tar.zst, 24538 bytes, 6 files
+program: /usr/bin/autossh --version gives 1: /usr/bin/autossh: invalid option -- '-'
