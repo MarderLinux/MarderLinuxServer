@@ -1,0 +1,4 @@
+status: ok
+version: 1.5.6-1
+package: duckdb-1.5.6-1-x86_64.emperor.tar.zst, 50387491 bytes, 1364 files
+program: /usr/bin/duckdb --version gives 0: v0.0.1 (Unknown Version) 0123456789

@@ -1,0 +1,7 @@
+status: failed
+version: 8.9.1-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-pyzmq is not installed

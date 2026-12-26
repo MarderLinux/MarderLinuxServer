@@ -1,9 +1,14 @@
-commit 78fcbc3ed5d7cefaf7f9c15acf049914f1d7d21e
-ok 147, failed 0
+commit 65a47640e1538982e848004dd86c2389482d9a97
+ok 148, failed 4
 
+failed cppzmq 4.11.0-1 failed at: packages for building
+failed python-jupyter-client 8.9.1-1 failed at: packages for building
+failed python-pyzmq 27.2.0-1 failed at: packages for building
+failed zeromq 4.3.5-1 failed at: build
 ok ccache 4.13.6-2 
 ok chrpath 0.18-1 
 ok doxygen 1.18.0-1 
+ok duckdb 1.5.6-1 
 ok gdb 16.3-3 
 ok graphviz 16.1.3-2 
 ok httpie 3.2.4-1 
