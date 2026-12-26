@@ -1,0 +1,15 @@
+status: ok
+version: 2.26-1
+package: sloccount-2.26-1-x86_64.emperor.tar.zst, 58407 bytes, 42 files
+program: /usr/bin/ada_count --version gives 0: 0 --version
+program: /usr/bin/asm_count --version gives 0: readline() on closed filehandle CURRENTFILE at /usr/bin/asm_count line 83.
+program: /usr/bin/awk_count --version gives 0: 0 --version
+program: /usr/bin/break_filelist --version gives 1: Error: No directory names given.
+program: /usr/bin/c_count --version gives 139: 
+program: /usr/bin/cobol_count --version gives 0: 0 --version
+program: /usr/bin/compute_all --version gives 0: 
+program: /usr/bin/compute_sloc_lang --version gives 0: 
+program: /usr/bin/count_extensions --version gives 0: Can't open --version: No such file or directory at /usr/bin/count_extensions line 37.
+program: /usr/bin/count_unknown_ext --version gives 127: /usr/bin/count_unknown_ext: line 30: find: command not found
+program: /usr/bin/csh_count --version gives 0: 0 --version
+program: /usr/bin/exp_count --version gives 0: 0 --version

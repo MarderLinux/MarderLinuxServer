@@ -1,0 +1,17 @@
+status: failed
+version: 3.0.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -c -DVARDIR=\"/usr/local/var\" -DVERSION=\"3.0.0\" -std=c11 -pedantic -O3 -D_XOPEN_SOURCE=700 nsnake.c
+cc -o nsnake nsnake.o -lncurses 
+mkdir -p /build/work/nsnake/stage/usr/bin
+cp nsnake /build/work/nsnake/stage/usr/bin
+chown games:games /build/work/nsnake/stage/usr/bin/nsnake
+chown: invalid user: 'games:games'
+make: *** [Makefile:52: install] Error 1
+emperor-build: nsnake: build failed

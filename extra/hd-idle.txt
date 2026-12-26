@@ -1,0 +1,4 @@
+status: ok
+version: 1.22-1
+package: hd-idle-1.22-1-x86_64.emperor.tar.zst, 912380 bytes, 3 files
+program: /usr/bin/hd-idle --version gives 124: symlinkPolicy=0, defaultIdle=600, defaultCommand=scsi, defaultPowerCondition=0, debug=false, logFile=, devices=, ignoreSpinDownDetection=false

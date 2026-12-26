@@ -1,0 +1,4 @@
+status: ok
+version: 4.2.0-1
+package: privoxy-4.2.0-1-x86_64.emperor.tar.zst, 266253 bytes, 50 files
+program: /usr/bin/privoxy --version gives 0: Privoxy version 4.2.0 (https://www.privoxy.org/)

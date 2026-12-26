@@ -1,0 +1,3 @@
+status: ok
+version: 2.3.5-2
+package: miniupnpc-2.3.5-2-x86_64.emperor.tar.zst, 44598 bytes, 17 files

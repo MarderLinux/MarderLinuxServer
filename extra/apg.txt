@@ -1,0 +1,5 @@
+status: ok
+version: 2.2.3-1
+package: apg-2.2.3-1-x86_64.emperor.tar.zst, 45610 bytes, 5 files
+program: /usr/bin/apg --version gives 255: /usr/bin/apg: unknown option --
+program: /usr/bin/apgbfm --version gives 255: /usr/bin/apgbfm: unknown option --

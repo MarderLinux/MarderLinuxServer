@@ -1,0 +1,96 @@
+status: failed
+version: 1.1.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libaio 0.3.113-1
+  lvm2 2.03.44-1
+  parted 3.8-1
+3 packages, 2.3 MB to fetch at most
+Fetching libaio 0.3.113-1
+Fetching lvm2 2.03.44-1
+Fetching parted 3.8-1
+Installing libaio 0.3.113-1
+Installing lvm2 2.03.44-1
+Installing parted 3.8-1
+== sources
+== build
+configure.ac:5: warning: 'AM_CONFIG_HEADER': this macro is obsolete.
+configure.ac:5: You should use the 'AC_CONFIG_HEADERS' macro instead.
+aclocal.m4:1086: AM_CONFIG_HEADER is expanded from...
+configure.ac:5: the top level
+configure.ac:19: warning: The macro 'AC_LANG_C' is obsolete.
+configure.ac:19: You should run autoupdate.
+./lib/autoconf/c.m4:73: AC_LANG_C is expanded from...
+configure.ac:19: the top level
+configure.ac:20: installing './compile'
+configure: WARNING: unrecognized options: --disable-static
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... unsupported
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for ctype.h... yes
+checking for errno.h... yes
+checking for stdio.h... (cached) yes
+checking for getopt.h... yes
+checking for stdarg.h... yes
+checking for string.h... (cached) yes
+checking for stdlib.h... (cached) yes
+checking for unistd.h... (cached) yes
+checking for parted/parted.h... yes
+checking for memset... yes
+checking for strtoll... yes
+checking for gcc option to support large files... none needed
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for libparted >= 2.4... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+configure: WARNING: unrecognized options: --disable-static
+make  all-am
+make[1]: Entering directory '/build/work/fatresize/build'
+gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -std=gnu17 -D_FILE_OFFSET_BITS= -MT fatresize-fatresize.o -MD -MP -MF .deps/fatresize-fatresize.Tpo -c -o fatresize-fatresize.o `test -f 'fatresize.c' || echo './'`fatresize.c
+In file included from /usr/include/ctype.h:25,
+                 from fatresize.c:25:
+/usr/include/features.h:427:52: error: operator '&&' has no right operand
+  427 | #if defined _FILE_OFFSET_BITS && _FILE_OFFSET_BITS == 64
+      |                                                    ^~
+make[1]: *** [Makefile:457: fatresize-fatresize.o] Error 1
+make[1]: Leaving directory '/build/work/fatresize/build'
+make: *** [Makefile:329: all] Error 2
+emperor-build: fatresize: build failed
