@@ -1,10 +1,9 @@
-commit 46a9419eb83940a438344a4b7aa491a755fa34e0
-ok 37, failed 4
+commit d668ff5268842c154ea9e351f26969bf00598390
+ok 42, failed 3
 
-failed dolphin-emu 2606a-1 failed at: check of the recipe
+failed dolphin-emu 2606a-2 failed at: build
 failed ppsspp 1.19.3-3 failed at: build
-failed sfml 2.6.1-3 failed at: check of the recipe
-failed sndio 1.11.0-1 failed at: check of the recipe
+failed sndio 1.11.0-2 failed at: build
 ok angband 4.2.5-1 
 ok bsd-games 3.3-2 
 ok dosbox-staging 0.82.2-1 
@@ -18,8 +17,10 @@ ok hidapi 0.15.0-1
 ok iir 1.11.1-1 
 ok libaom 3.15.3-1 
 ok libavif 1.4.2-1 
+ok libbsd 0.12.2-1 
 ok libdecor 0.2.5-1 
 ok libliftoff 0.5.0-1 
+ok libmd 1.3.0-1 
 ok libmodplug 0.8.9.0-1 
 ok libretro-mgba 0.10.5-3 
 ok libsamplerate 0.2.2-1 
@@ -32,6 +33,7 @@ ok mgba 0.10.5-2
 ok miniupnpc 2.3.5-1 
 ok nethack 5.0.0-3 
 ok nlohmann-json 3.12.0-1 
+ok openal-soft 1.25.2-2 
 ok opusfile 0.12-1 
 ok pugixml 1.15-1 
 ok retroarch 1.22.2-3 
@@ -39,6 +41,8 @@ ok scummvm 2026.3.0-2
 ok sdl2-compat 2.32.76-3 
 ok sdl2-ttf 2.24.0-1 
 ok sdl3 3.4.22-3 
+ok sfml 2.6.1-4 
 ok snappy 1.2.2-1 
 ok spdlog 1.17.0-2 
 ok speexdsp 1.2.1-1 
+ok xxhash 0.8.3-1 

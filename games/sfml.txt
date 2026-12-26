@@ -1,6 +1,3 @@
-status: failed
-version: 2.6.1-3
-failed at: check of the recipe
-
-== check of the recipe
-sfml: there is no recipe openal-soft in depends
+status: ok
+version: 2.6.1-4
+package: sfml-2.6.1-4-x86_64.emperor.tar.zst, 611611 bytes, 128 files
