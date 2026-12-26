@@ -1,5 +1,5 @@
 mkdir -p dict "$1/usr/share/hunspell" "$1/usr/share/licenses/$name"
-unzip -q "$SOURCES/es_ES.oxt" -d dict
+python3 -m zipfile -e "$SOURCES/es_ES.oxt" dict
 for f in dict/es_*.aff dict/es_*.dic; do
     install -m 644 "$f" "$1/usr/share/hunspell/"
 done

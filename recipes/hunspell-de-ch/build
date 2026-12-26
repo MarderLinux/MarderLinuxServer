@@ -1,5 +1,5 @@
 mkdir -p dict "$1/usr/share/hunspell" "$1/usr/share/licenses/$name"
-unzip -q "$SOURCES/dict-de-ch-frami-2017-01-12.oxt" -d dict
+python3 -m zipfile -e "$SOURCES/dict-de-ch-frami-2017-01-12.oxt" dict
 install -m 644 "dict/de_CH_frami/de_CH_frami.aff" "$1/usr/share/hunspell/de_CH.aff"
 install -m 644 "dict/de_CH_frami/de_CH_frami.dic" "$1/usr/share/hunspell/de_CH.dic"
 find dict -type f \( -iname "*license*.txt" -o -iname "copying*" -o -iname "license" \) -exec cp --parents {} "$1/usr/share/licenses/$name/" \;
