@@ -1,0 +1,2 @@
+make -j "$JOBS" PREFIX=/usr X11INC=/usr/include X11LIB=/usr/lib FREETYPEINC=/usr/include/freetype2 MANPREFIX=/usr/share/man
+make PREFIX=/usr X11INC=/usr/include X11LIB=/usr/lib FREETYPEINC=/usr/include/freetype2 MANPREFIX=/usr/share/man DESTDIR="$1" install

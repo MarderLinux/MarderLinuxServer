@@ -1,0 +1,3 @@
+./configure prefix=/usr mandir=/usr/share/man CONFIG_ALSA=y CONFIG_PULSE=y CONFIG_FLAC=y CONFIG_VORBIS=y
+make -j "$JOBS"
+make DESTDIR="$1" install

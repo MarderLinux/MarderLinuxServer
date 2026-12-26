@@ -1,0 +1,4 @@
+[ ! -d easyrsa3 ] || cd easyrsa3
+install -D -m 755 easyrsa "$1/usr/bin/easyrsa"
+mkdir -p "$1/usr/share/easy-rsa"
+cp -r openssl-easyrsa.cnf vars.example x509-types "$1/usr/share/easy-rsa/"

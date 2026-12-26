@@ -1,0 +1,2 @@
+make -j "$JOBS" PREFIX=/usr MANPREFIX=/usr/share/man
+make PREFIX=/usr MANPREFIX=/usr/share/man DESTDIR="$1" install

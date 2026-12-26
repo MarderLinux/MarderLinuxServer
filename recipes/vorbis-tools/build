@@ -1,0 +1,3 @@
+CFLAGS="$CFLAGS -std=gnu17" ./configure $options --without-speex
+make -j "$JOBS"
+make DESTDIR="$1" install

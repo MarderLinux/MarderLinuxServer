@@ -1,0 +1,12 @@
+bash
+freetype
+gcc-libs
+glib
+glibc
+libx11
+libxext
+libxfixes
+libxft
+libxinerama
+libxrandr
+libxrender

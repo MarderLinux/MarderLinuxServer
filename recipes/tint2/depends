@@ -1,0 +1,15 @@
+cairo
+gdk-pixbuf
+glib
+glibc
+gtk3
+imlib2
+librsvg
+libx11
+libxcomposite
+libxdamage
+libxinerama
+libxrandr
+libxrender
+pango
+startup-notification

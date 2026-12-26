@@ -1,0 +1,7 @@
+autoconf
+automake
+libtool
+pkgconf
+intltool
+gettext
+perl-xml-parser

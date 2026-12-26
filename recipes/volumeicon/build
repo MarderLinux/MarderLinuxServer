@@ -1,0 +1,5 @@
+autoreconf -fi
+intltoolize --force
+CFLAGS="$CFLAGS -std=gnu17" ./configure $options --enable-notify
+make -j "$JOBS"
+make DESTDIR="$1" install

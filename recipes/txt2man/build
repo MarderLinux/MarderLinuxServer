@@ -1,0 +1,4 @@
+mkdir -p "$1/usr/bin" "$1/usr/share/man/man1"
+install -m 755 txt2man bookman src2man "$1/usr/bin/"
+./txt2man -t txt2man -s 1 txt2man.txt > txt2man.1
+install -m 644 txt2man.1 "$1/usr/share/man/man1/"

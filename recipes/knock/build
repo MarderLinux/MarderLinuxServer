@@ -1,0 +1,18 @@
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install
+mkdir -p "$1/usr/lib/systemd/system"
+cat > "$1/usr/lib/systemd/system/knockd.service" <<'EOF'
+[Unit]
+Description=Opens ports after a secret order of knocks
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/knockd
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+EOF

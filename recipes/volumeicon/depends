@@ -1,0 +1,5 @@
+alsa-lib
+glib
+glibc
+gtk3
+libnotify

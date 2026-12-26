@@ -1,0 +1,8 @@
+alsa-lib
+flac
+glibc
+libogg
+libpulse
+libvorbis
+ncurses
+systemd-libs
