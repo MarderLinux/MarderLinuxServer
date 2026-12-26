@@ -1,0 +1,4 @@
+mkdir -p "$1/usr/share/hunspell"
+for f in dictionaries/en/en_*.aff dictionaries/en/en_*.dic; do
+    install -m 644 "$f" "$1/usr/share/hunspell/"
+done

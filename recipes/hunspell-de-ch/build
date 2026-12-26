@@ -1,0 +1,3 @@
+mkdir -p "$1/usr/share/hunspell"
+install -m 644 dictionaries/de/de_CH_frami.aff "$1/usr/share/hunspell/de_CH.aff"
+install -m 644 dictionaries/de/de_CH_frami.dic "$1/usr/share/hunspell/de_CH.dic"
