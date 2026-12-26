@@ -1,31 +1,7 @@
-status: failed
-version: 1.31-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  popt 1.19-1
-  libnl 3.12.0-1
-2 packages, 0.5 MB to fetch at most
-Fetching popt 1.19-1
-Fetching libnl 3.12.0-1
-Installing popt 1.19-1
-Installing libnl 3.12.0-1
-== sources
-== build
-make -C libipvs
-make[1]: Entering directory '/build/work/ipvsadm/build/libipvs'
-gcc -Wall -Wunused -Wstrict-prototypes -g  -DVERSION=\"1.31\" -DSCHEDULERS=\""rr|wrr|lc|wlc|lblc|lblcr|dh|sh|sed|nq|fo|ovf|mh"\" -DPE_LIST=\""sip"\"  -DHAVE_NET_IP_VS_H -c -o ipvsadm.o ipvsadm.c
-gcc -Wall -Wunused -Wstrict-prototypes -g  -DVERSION=\"1.31\" -DSCHEDULERS=\""rr|wrr|lc|wlc|lblc|lblcr|dh|sh|sed|nq|fo|ovf|mh"\" -DPE_LIST=\""sip"\"  -DHAVE_NET_IP_VS_H -c -o config_stream.o config_stream.c
-gcc -Wall -Wunused -Wstrict-prototypes -g  -DVERSION=\"1.31\" -DSCHEDULERS=\""rr|wrr|lc|wlc|lblc|lblcr|dh|sh|sed|nq|fo|ovf|mh"\" -DPE_LIST=\""sip"\"  -DHAVE_NET_IP_VS_H -c -o dynamic_array.o dynamic_array.c
-make: *** No rule to make target 'libipvs/libipvs.a', needed by 'ipvsadm'.  Stop.
-make: *** Waiting for unfinished jobs....
-gcc -Wall -Wunused -Wstrict-prototypes -g -fPIC -DLIBIPVS_USE_NL -I/usr/include/libnl3  -DHAVE_NET_IP_VS_H  -c -o libipvs.o libipvs.c
-gcc -Wall -Wunused -Wstrict-prototypes -g -fPIC -DLIBIPVS_USE_NL -I/usr/include/libnl3  -DHAVE_NET_IP_VS_H  -c -o ip_vs_nl_policy.o ip_vs_nl_policy.c
-ar rv libipvs.a libipvs.o ip_vs_nl_policy.o
-gcc -shared -Wl,-soname,libipvs.so -o libipvs.so libipvs.o ip_vs_nl_policy.o
-ar: creating libipvs.a
-a - libipvs.o
-a - ip_vs_nl_policy.o
-make[1]: Leaving directory '/build/work/ipvsadm/build/libipvs'
-emperor-build: ipvsadm: build failed
+status: ok
+version: 1.31-2
+package: ipvsadm-1.31-2-x86_64.emperor.tar.zst, 37206 bytes, 2 files
+package: ipvsadm-scripts-1.31-2-x86_64.emperor.tar.zst, 1512 bytes, 4 files
+program: /usr/bin/ipvsadm --version gives 0: ipvsadm v1.31 2019/12/24 (compiled with popt and IPVS v1.2.1)
+program: /usr/bin/ipvsadm-restore --version gives 0: 
+program: /usr/bin/ipvsadm-save --version gives 1: ipvsadm-save: Script to save the IPVS table to stdout.
