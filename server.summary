@@ -1,8 +1,12 @@
-commit 525600576ed4e01683079ed8bd3b40fd7e58fa61
-ok 55, failed 2
+commit d5e0a846d60421aae628c52a1797a4802c7c599c
+ok 59, failed 6
 
-failed dtc 1.7.2-1 failed at: build
-failed yajl 2.1.0-1 failed at: build
+failed dtc 1.7.2-2 failed at: test in a clean system
+failed glib-networking 2.90.1-1 failed at: check of the recipe
+failed libiscsi 1.19.0-1 failed at: build
+failed libosinfo 1.12.0-1 failed at: packages for building
+failed libsoup3 3.6.6-1 failed at: packages for building
+failed libvirt 12.10.0-1 failed at: packages for building
 ok apparmor 4.1.8-2 
 ok apparmor-profiles 4.1.8-1 
 ok apparmor-utils 4.1.8-2 
@@ -23,6 +27,8 @@ ok iptables 1.8.13-2
 ok libapparmor 4.1.8-1 
 ok libb2 0.98.1-2 
 ok libbpf 1.8.0-1 
+ok libnfs 7.0.0-1 
+ok libpsl 0.21.5-4 
 ok librsync 2.3.4-2 
 ok lxc 7.0.0-3 
 ok monit 5.35.2-2 
@@ -57,4 +63,6 @@ ok skopeo 1.25.2-1
 ok stunnel 5.82-1 
 ok swig 4.5.1-2 
 ok tor 0.4.9.18-2 
+ok usbredir 0.14.0-1 
 ok xxhash 0.8.3-1 
+ok yajl 2.1.0-2 

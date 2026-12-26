@@ -1,22 +1,7 @@
 status: failed
-version: 1.7.2-1
-failed at: build
+version: 1.7.2-2
+failed at: test in a clean system
 
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-The Meson build system
-Version: 1.13.1
-Source dir: /build/work/dtc/build
-Build dir: /build/work/dtc/build/build
-Build type: native build
-Project name: dtc
-Project version: 1.7.2
-C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
-C linker for the host machine: cc ld.bfd 2.47.20260726
-Host machine cpu family: x86_64
 Host machine cpu: x86_64
 Compiler for C supports arguments -Wpointer-arith: YES 
 Compiler for C supports arguments -Wcast-qual: YES 
@@ -49,39 +34,91 @@ dtc 1.7.2
     python         : disabled
     tests          : false
     valgrind       : disabled
+    werror         : false
     yaml           : disabled
 
 Found ninja-1.13.2 at /usr/bin/ninja
 ninja: Entering directory `/build/work/dtc/build/build'
 [1/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_empty_tree.c.o
-[2/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_check.c.o
-[3/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_addresses.c.o
-[4/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt.c.o
-[5/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_strerror.c.o
-[6/45] Generating version_gen.h with a custom command
+[2/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_addresses.c.o
+[3/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_check.c.o
+[4/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_strerror.c.o
+[5/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_wip.c.o
+[6/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt.c.o
 [7/45] Generating 'convert-dtsv0.p/convert-dtsv0-lexer.l.lex.c'
-[8/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_rw.c.o
-[9/45] Generating 'dtc.p/dtc-lexer.l.lex.c'
-[10/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_wip.c.o
-[11/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_sw.c.o
-[12/45] Generating from 'dtc-parser.y'
-[13/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_overlay.c.o
-FAILED: [code=1] libfdt/libfdt.so.1.7.2.p/fdt_overlay.c.o 
-cc -Ilibfdt/libfdt.so.1.7.2.p -Ilibfdt -I../libfdt -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Werror -O3 -Wpointer-arith -Wcast-qual -Wnested-externs -Wstrict-prototypes -Wmissing-prototypes -Wredundant-decls -Wshadow -Wsuggest-attribute=format -Wwrite-strings -DFDT_ASSUME_MASK=0 -DNO_YAML -DNO_VALGRIND -O2 -pipe -fPIC -MD -MQ libfdt/libfdt.so.1.7.2.p/fdt_overlay.c.o -M
+[8/45] Generating 'dtc.p/dtc-lexer.l.lex.c'
+[9/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_overlay.c.o
 ../libfdt/fdt_overlay.c: In function 'overlay_fixup_phandle':
-../libfdt/fdt_overlay.c:424:21: error: assignment discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]
+../libfdt/fdt_overlay.c:424:21: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   424 |                 sep = memchr(fixup_str, ':', fixup_len);
       |                     ^
-../libfdt/fdt_overlay.c:434:21: error: assignment discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]
+../libfdt/fdt_overlay.c:434:21: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   434 |                 sep = memchr(name, ':', fixup_len);
       |                     ^
-cc1: all warnings being treated as errors
+[10/45] Generating version_gen.h with a custom command
+[11/45] Generating from 'dtc-parser.y'
+[12/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_sw.c.o
+[13/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_rw.c.o
 [14/45] Compiling C object libfdt/libfdt.so.1.7.2.p/fdt_ro.c.o
-[15/45] Compiling C object convert-dtsv0.p/srcpos.c.o
-[16/45] Compiling C object convert-dtsv0.p/util.c.o
-[17/45] Compiling C object convert-dtsv0.p/meson-generated_convert-dtsv0-lexer.l.lex.c.o
-[18/45] Compiling C object dtc.p/meson-generated_dtc-lexer.l.lex.c.o
-ninja: build stopped: subcommand failed.
+[15/45] Compiling C object convert-dtsv0.p/util.c.o
+[16/45] Linking target libfdt/libfdt.so.1.7.2
+[17/45] Compiling C object convert-dtsv0.p/srcpos.c.o
+[18/45] Compiling C object convert-dtsv0.p/meson-generated_convert-dtsv0-lexer.l.lex.c.o
+[19/45] Compiling C object dtc.p/data.c.o
+[20/45] Generating symbol file libfdt/libfdt.so.1.7.2.p/libfdt.so.1.7.2.symbols
+[21/45] Compiling C object dtc.p/dtc.c.o
+[22/45] Compiling C object dtc.p/fstree.c.o
+[23/45] Compiling C object dtc.p/meson-generated_dtc-parser.tab.c.o
+[24/45] Compiling C object dtc.p/flattree.c.o
+[25/45] Compiling C object dtc.p/meson-generated_dtc-lexer.l.lex.c.o
+[26/45] Compiling C object dtc.p/treesource.c.o
+[27/45] Compiling C object fdtdump.p/fdtdump.c.o
+[28/45] Compiling C object dtc.p/srcpos.c.o
+[29/45] Compiling C object dtc.p/livetree.c.o
+[30/45] Compiling C object fdtget.p/util.c.o
+[31/45] Compiling C object fdtget.p/fdtget.c.o
+[32/45] Compiling C object dtc.p/util.c.o
+[33/45] Compiling C object fdtdump.p/util.c.o
+[34/45] Linking static target libfdt/libfdt.a
+[35/45] Linking target convert-dtsv0
+[36/45] Linking target fdtdump
+[37/45] Compiling C object fdtput.p/fdtput.c.o
+../fdtput.c: In function 'create_node':
+../fdtput.c:235:11: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  235 |         p = strrchr(node_name, '/');
+      |           ^
+[38/45] Compiling C object fdtoverlay.p/fdtoverlay.c.o
+[39/45] Linking target fdtget
+[40/45] Compiling C object dtc.p/checks.c.o
+[41/45] Linking target dtc
+[42/45] Compiling C object fdtput.p/util.c.o
+[43/45] Compiling C object fdtoverlay.p/util.c.o
+[44/45] Linking target fdtput
+[45/45] Linking target fdtoverlay
 INFO: autodetecting backend as ninja
 INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/dtc/build/build
-emperor-build: dtc: build failed
+ninja: Entering directory `/build/work/dtc/build/build'
+[1/13] Generating version_gen.h with a custom command
+Installing libfdt/libfdt.so.1.7.2 to /build/work/dtc/stage/usr/lib
+Installing libfdt/libfdt.a to /build/work/dtc/stage/usr/lib
+Installing convert-dtsv0 to /build/work/dtc/stage/usr/bin
+Installing dtc to /build/work/dtc/stage/usr/bin
+Installing fdtdump to /build/work/dtc/stage/usr/bin
+Installing fdtget to /build/work/dtc/stage/usr/bin
+Installing fdtput to /build/work/dtc/stage/usr/bin
+Installing fdtoverlay to /build/work/dtc/stage/usr/bin
+Installing /build/work/dtc/build/libfdt/fdt.h to /build/work/dtc/stage/usr/include
+Installing /build/work/dtc/build/libfdt/libfdt.h to /build/work/dtc/stage/usr/include
+Installing /build/work/dtc/build/libfdt/libfdt_env.h to /build/work/dtc/stage/usr/include
+Installing /build/work/dtc/build/build/meson-private/libfdt.pc to /build/work/dtc/stage/usr/lib/pkgconfig
+Installing /build/work/dtc/build/dtdiff to /build/work/dtc/stage/usr/bin
+Installing symlink pointing to libfdt.so.1.7.2 to /build/work/dtc/stage/usr/lib/libfdt.so.1
+Installing symlink pointing to libfdt.so.1 to /build/work/dtc/stage/usr/lib/libfdt.so
+/build/output/dtc-1.7.2-2-x86_64.emperor.tar.zst
+== test in a clean system
+  dtc 1.7.2-2
+1 packages, 0.0 MB to fetch at most
+Installing dtc 1.7.2-2
+Installed without conflicts.
+missing program: /usr/bin/dtdiff needs /bin/bash
+Add the packages with these files to depends.

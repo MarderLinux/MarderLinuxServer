@@ -1,0 +1,4 @@
+status: ok
+version: 0.14.0-1
+package: usbredir-0.14.0-1-x86_64.emperor.tar.zst, 62730 bytes, 12 files
+program: /usr/bin/usbredirect --version gives 1: Could not parse arguments: Unknown option --version

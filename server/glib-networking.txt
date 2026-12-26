@@ -1,0 +1,6 @@
+status: failed
+version: 2.90.1-1
+failed at: check of the recipe
+
+== check of the recipe
+glib-networking: there is no recipe p11-kit in depends
