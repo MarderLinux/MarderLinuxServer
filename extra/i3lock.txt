@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 2.16-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-cairo is not installed
+package: i3lock-2.16-1-x86_64.emperor.tar.zst, 26524 bytes, 4 files
+program: /usr/bin/i3lock --version gives 0: i3lock: version 2.16 © 2010 Michael Stapelberg

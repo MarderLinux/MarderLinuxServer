@@ -1,17 +1,15 @@
-commit e3adac8cf33df3a6870769c85c26ec1e15725fab
-ok 86, failed 6
+commit fbeffe50d424e9df401ba528db63272732e4c96f
+ok 89, failed 3
 
-failed cairo 1.18.6-4 failed at: test in a clean system
-failed i3 4.24-1 failed at: packages for building
-failed i3lock 2.16-1 failed at: packages for building
-failed libdnet 1.18.2-1 failed at: build
-failed nsxiv 34-1 failed at: test in a clean system
+failed i3 4.24-1 failed at: build
+failed libdnet 1.18.2-1 failed at: test in a clean system
 failed tint2 17.1.3-1 failed at: packages for building
 ok acpid 2.0.34-1 
 ok aide 0.19.6-1 
 ok arp-scan 1.10.0-1 
 ok bolt 0.9.11-1 
 ok byacc 20260126-1 
+ok cairo 1.18.6-4 
 ok catdoc 0.95-1 
 ok catimg 2.8.0-1 
 ok ccid 1.8.4-1 
@@ -35,6 +33,7 @@ ok glm 1.0.3-1
 ok gpicview 0.3.1-1 
 ok herbstluftwm 0.9.6-1 
 ok html2text 2.4.0-1 
+ok i3lock 2.16-1 
 ok i3status 2.15-1 
 ok imlib2 1.12.6-2 
 ok ipset 7.24-1 
@@ -63,6 +62,7 @@ ok mpc 0.36-1
 ok ndisc6 1.0.9-1 
 ok net-tools 2.10-1 
 ok ngrep 1.49.0-1 
+ok nsxiv 34-1 
 ok nvtop 3.4.0-1 
 ok opendoas 6.8.2-1 
 ok opensc 0.27.1-1 
