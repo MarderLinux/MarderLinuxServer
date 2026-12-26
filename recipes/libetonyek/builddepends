@@ -8,3 +8,4 @@ liblangtag
 gperf
 mdds
 pkgconf
+cppunit

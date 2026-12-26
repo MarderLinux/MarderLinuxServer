@@ -7,3 +7,4 @@ zlib
 liblangtag
 gperf
 pkgconf
+cppunit
