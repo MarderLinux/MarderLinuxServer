@@ -1,0 +1,10 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload --auto-features=disabled -Dno_git=true -Dsystem=true -Dinit_script=systemd -Dunitdir=/usr/lib/systemd/system -Dsysusersdir=/usr/lib/sysusers.d -Drunstatedir=/run -Ddriver_remote=enabled -Ddriver_libvirtd=enabled -Dlibvirtd=enabled -Ddriver_qemu=enabled -Dcapng=enabled -Dlibnl=enabled -Dpciaccess=enabled -Dnumactl=enabled -Dlibiscsi=enabled -Dlibssh=enabled -Djson_c=enabled -Dqemu_user=libvirt-qemu -Dqemu_group=libvirt-qemu
+meson compile -C build
+DESTDIR="$1" meson install -C build
+rm -rf "$1/var" "$1/run"
+mkdir -p "$1/usr/lib/sysusers.d" "$1/usr/lib/systemd/system-preset"
+echo 'u libvirt-qemu - "Virtual machine processes"' > "$1/usr/lib/sysusers.d/libvirt-qemu.conf"
+for unit in "$1"/usr/lib/systemd/system/*.service "$1"/usr/lib/systemd/system/*.socket; do
+    if [ -f "$unit" ]; then printf 'disable %s
+' "${unit##*/}"; fi
+done > "$1/usr/lib/systemd/system-preset/80-libvirt.preset"
