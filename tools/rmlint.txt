@@ -1,7 +1,8 @@
 status: failed
-version: 2.10.3-1
+version: 2.10.3-2
 failed at: build
 
+Checking for C type struct fiemap... yes
 Checking for C function getxattr()... yes
 Checking for C function setxattr()... yes
 Checking for C function removexattr()... yes
@@ -112,9 +113,8 @@ Install file: "po/de.mo" as "/build/work/rmlint/stage/usr/share/locale/de/LC_MES
 msgfmt po/es.po -o po/es.mo
 Install file: "po/es.mo" as "/build/work/rmlint/stage/usr/share/locale/es/LC_MESSAGES/rmlint.mo"
 msgfmt po/fr.po -o po/fr.mo
-Install file: "po/fr.mo" as "/build/work/rmlint/stage/usr/share/locale/fr/LC_MESSAGES/rmlint.mo"
 msgfmt po/ru.po -o po/ru.mo
-Install file: "po/ru.mo" as "/build/work/rmlint/stage/usr/share/locale/ru/LC_MESSAGES/rmlint.mo"
+Install file: "po/fr.mo" as "/build/work/rmlint/stage/usr/share/locale/fr/LC_MESSAGES/rmlint.mo"
 Building manpage from rst...
 Unable to find sphinx binary in PATH
 Will be unable to build manpage or html docs

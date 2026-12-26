@@ -1,8 +1,7 @@
-commit 42d2bf95f3bbb4d8c57c0a158aea3d55361035ca
-ok 163, failed 2
+commit 5ffcd8c45258ef4c818eee6943be0c6dc9822382
+ok 165, failed 1
 
-failed ncompress 5.0-2 failed at: build
-failed rmlint 2.10.3-1 failed at: build
+failed rmlint 2.10.3-2 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -92,6 +91,7 @@ ok msgpack-c 7.0.2-1
 ok msmtp 1.8.34-1 
 ok multitail 7.1.6-3 
 ok ncdu 1.22-1 
+ok ncompress 5.0-3 
 ok neovim 0.12.2-2 
 ok nethogs 0.8.8-1 
 ok newt 0.52.25-1 
@@ -100,6 +100,7 @@ ok nnn 5.2-1
 ok parallel 20261022-5 
 ok partclone 0.3.56-4 
 ok pass 1.7.4-2 
+ok patool 4.1.0-1 
 ok pbzip2 1.1.13-1 
 ok pdlzip 1.15-1 
 ok perl-file-next 1.18-1 
