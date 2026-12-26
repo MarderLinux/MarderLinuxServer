@@ -1,13 +1,13 @@
-commit a889aa6644f3f84212fc3410668a550e372e6897
-ok 8, failed 4
+commit 79bcf39ab843be143a430efe2db082bcd8187274
+ok 11, failed 1
 
-failed graphicsmagick 1.3.50-1 failed at: test in a clean system
-failed imagemagick 7.1.2.38-1 failed at: test in a clean system
-failed rofi 2.0.0-1 failed at: test in a clean system
-failed thermald 2.5.13-1 failed at: build
+failed thermald 2.5.13-2 failed at: build
+ok graphicsmagick 1.3.50-2 
+ok imagemagick 7.1.2.38-2 
 ok libxaw 1.0.16-1 
 ok libxpm 3.5.20-1 
 ok playerctl 2.4.1-1 
+ok rofi 2.0.0-2 
 ok tlp 1.11.0-1 
 ok wayland-utils 1.3.0-1 
 ok xclip 0.13-2 
