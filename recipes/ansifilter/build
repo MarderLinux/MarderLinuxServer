@@ -1,3 +1,5 @@
+sed -i '/^qt_wrap_ui(/i if(FALSE)' CMakeLists.txt
+sed -i '/^install(TARGETS ansifilter-gui/a endif()' CMakeLists.txt
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_DISABLE_FIND_PACKAGE_Qt6=ON -DCMAKE_DISABLE_FIND_PACKAGE_Qt5=ON
 cmake --build build --parallel "$JOBS"
 DESTDIR="$1" cmake --install build

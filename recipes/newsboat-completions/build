@@ -1,0 +1,2 @@
+install -Dm644 contrib/completions/newsboat.fish "$1/usr/share/fish/vendor_completions.d/newsboat.fish"
+install -Dm644 contrib/completions/_newsboat "$1/usr/share/zsh/site-functions/_newsboat"

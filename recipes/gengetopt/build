@@ -1,4 +1,8 @@
 sed -i '/_GL_EXTERN_C void \*bsearch (/i #undef bsearch' gl/stdlib.in.h
+for name in memchr strchr strrchr strpbrk strstr memrchr rawmemchr; do
+    sed -i "/_GL_EXTERN_C .*${name} (/i #undef ${name}" gl/string.in.h
+done
+export CFLAGS="${CFLAGS:--O2} -std=gnu17"
 ./configure $options
 make
 make DESTDIR="$1" install

@@ -1,0 +1,11 @@
+rust
+pkgconf
+curl
+json-c
+libxml2
+ncurses
+openssl
+sqlite
+stfl
+zlib
+gettext
