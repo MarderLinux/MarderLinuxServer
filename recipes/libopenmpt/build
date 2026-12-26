@@ -1,0 +1,4 @@
+sed -i 's/+release.autotools//' configure
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install
