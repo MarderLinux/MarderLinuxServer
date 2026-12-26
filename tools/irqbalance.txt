@@ -1,5 +1,5 @@
 status: ok
-version: 1.9.5-2
-package: irqbalance-1.9.5-2-x86_64.emperor.tar.zst, 56010 bytes, 5 files
+version: 1.9.5-3
+package: irqbalance-1.9.5-3-x86_64.emperor.tar.zst, 56010 bytes, 5 files
 program: /usr/bin/irqbalance --version gives 0: irqbalance version 1.9.5
 program: /usr/bin/irqbalance-ui --version gives 22: PID must be a number
