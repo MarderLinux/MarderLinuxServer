@@ -1,0 +1,15 @@
+python
+python-beautifulsoup4
+python-defusedxml
+python-jinja
+python-jupyter-core
+python-jupyterlab-pygments
+python-markupsafe
+python-mistune
+python-nbclient
+python-nbformat
+python-packaging
+python-pandocfilters
+python-pygments
+python-traitlets
+python-turbohtml

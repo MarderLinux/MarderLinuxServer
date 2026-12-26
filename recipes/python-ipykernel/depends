@@ -1,0 +1,12 @@
+python
+python-comm
+python-debugpy
+python-ipython
+python-jupyter-client
+python-jupyter-core
+python-matplotlib-inline
+python-nest-asyncio2
+python-packaging
+python-pyzmq
+python-tornado
+python-traitlets

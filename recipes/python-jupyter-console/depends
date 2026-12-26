@@ -1,0 +1,9 @@
+python
+python-ipykernel
+python-ipython
+python-jupyter-client
+python-jupyter-core
+python-prompt-toolkit
+python-pygments
+python-pyzmq
+python-traitlets
