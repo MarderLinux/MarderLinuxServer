@@ -1,0 +1,3 @@
+./configure $options --with-openssl --with-default-snmp-version=3 --disable-embedded-perl --without-perl-modules --enable-shared
+make -j "$JOBS"
+make DESTDIR="$1" install

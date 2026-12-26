@@ -1,0 +1,6 @@
+patch -p1 < "$SOURCES/djvulibre-3.5.27-djvuport-stack-overflow.patch"
+patch -p1 < "$SOURCES/djvulibre-3.5.27-export-file.patch"
+autoreconf -fi
+./configure $options --disable-static
+make -j "$JOBS"
+make DESTDIR="$1" install
