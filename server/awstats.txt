@@ -1,0 +1,4 @@
+status: ok
+version: 8.0-1
+package: awstats-8.0-1-any.emperor.tar.zst, 606169 bytes, 745 files
+program: /usr/bin/awstats --version gives 2: Can't locate JSON/XS.pm in @INC (you may need to install the JSON::XS module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/vendor_pe

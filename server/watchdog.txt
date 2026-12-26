@@ -1,0 +1,6 @@
+status: ok
+version: 5.16-1
+package: watchdog-5.16-1-x86_64.emperor.tar.zst, 52381 bytes, 9 files
+program: /usr/bin/watchdog --version gives 1: /usr/bin/watchdog: unrecognized option '--version'
+program: /usr/bin/wd_identify --version gives 1: /usr/bin/wd_identify: unrecognized option '--version'
+program: /usr/bin/wd_keepalive --version gives 1: /usr/bin/wd_keepalive: unrecognized option '--version'
