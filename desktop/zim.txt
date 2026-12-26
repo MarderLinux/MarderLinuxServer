@@ -1,0 +1,124 @@
+status: failed
+version: 0.77.2-1
+failed at: build
+
+  libxdamage 1.1.7-1
+  libxinerama 1.1.6-1
+  xkeyboard-config 2.49-1
+  libxkbcommon 1.13.3-2
+  libxrandr 1.5.5-1
+  pango 1.59.0-1
+  wayland 1.26.0-1
+  gtk3 3.24.52-1
+27 packages, 22.2 MB to fetch at most
+Fetching dbus 1.16.6-2
+Fetching libxfixes 6.0.2-1
+Fetching libxi 1.8.4-1
+Fetching libxtst 1.2.6-1
+Fetching at-spi2-core 2.62.2-1
+Fetching dejavu-fonts 2.37-1
+Fetching desktop-file-utils 0.29-1
+Fetching fribidi 1.0.18-1
+Fetching libjpeg-turbo 3.2.2-1
+Fetching libtiff 4.7.2-1
+Fetching libxml2 2.15.4-1
+Fetching shared-mime-info 2.5.1-1
+Fetching gdk-pixbuf 2.44.8-1
+Fetching harfbuzz 15.2.0-1
+Fetching hicolor-icon-theme 0.18-1
+Fetching libglvnd 1.7.1-1
+Fetching libepoxy 1.5.10-1
+Fetching libxcomposite 0.4.7-1
+Fetching libxcursor 1.2.3-1
+Fetching libxdamage 1.1.7-1
+Fetching libxinerama 1.1.6-1
+Fetching xkeyboard-config 2.49-1
+Fetching libxkbcommon 1.13.3-2
+Fetching libxrandr 1.5.5-1
+Fetching pango 1.59.0-1
+Fetching wayland 1.26.0-1
+Fetching gtk3 3.24.52-1
+Installing dbus 1.16.6-2
+Installing libxfixes 6.0.2-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+Installing at-spi2-core 2.62.2-1
+Installing dejavu-fonts 2.37-1
+Installing desktop-file-utils 0.29-1
+Installing fribidi 1.0.18-1
+Installing libjpeg-turbo 3.2.2-1
+Installing libtiff 4.7.2-1
+Installing libxml2 2.15.4-1
+Installing shared-mime-info 2.5.1-1
+Installing gdk-pixbuf 2.44.8-1
+Installing harfbuzz 15.2.0-1
+Installing hicolor-icon-theme 0.18-1
+Installing libglvnd 1.7.1-1
+Installing libepoxy 1.5.10-1
+Installing libxcomposite 0.4.7-1
+Installing libxcursor 1.2.3-1
+Installing libxdamage 1.1.7-1
+Installing libxinerama 1.1.6-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing libxrandr 1.5.5-1
+Installing pango 1.59.0-1
+Installing wayland 1.26.0-1
+Installing gtk3 3.24.52-1
+== sources
+== build
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [36 lines of output]
+      Traceback (most recent call last):
+        File "/usr/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+          ~~~~^^
+        File "/usr/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 175, in prepare_metadata_for_build_wheel
+          return hook(metadata_directory, config_settings)
+        File "/usr/lib/python3.14/site-packages/setuptools/build_meta.py", line 380, in prepare_metadata_for_build_wheel
+          self.run_setup()
+          ~~~~~~~~~~~~~~^^
+        File "/usr/lib/python3.14/site-packages/setuptools/build_meta.py", line 520, in run_setup
+          super().run_setup(setup_script=setup_script)
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/lib/python3.14/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ~~~~^^^^^^^^^^^^^^^^
+        File "<string>", line 35, in <module>
+        File "/build/work/zim/build/makeman.py", line 13, in <module>
+          from zim.main import HelpCommand
+        File "/build/work/zim/build/zim/main/__init__.py", line 24, in <module>
+          from zim.notebook import Path, HRef, \
+                  get_notebook_list, resolve_notebook, build_notebook
+        File "/build/work/zim/build/zim/notebook/__init__.py", line 42, in <module>
+          from zim.formats import get_format
+        File "/build/work/zim/build/zim/formats/__init__.py", line 93, in <module>
+          from zim.plugins import PluginManager
+        File "/build/work/zim/build/zim/plugins/__init__.py", line 45, in <module>
+          from zim.actions import hasaction, get_actions
+        File "/build/work/zim/build/zim/actions.py", line 73, in <module>
+          PRIMARY_MODIFIER_MASK = _get_modifier_mask()
+        File "/build/work/zim/build/zim/actions.py", line 68, in _get_modifier_mask
+          assert Gtk
+                 ^^^
+      AssertionError
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> from file:///build/work/zim/build
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+emperor-build: zim: build failed

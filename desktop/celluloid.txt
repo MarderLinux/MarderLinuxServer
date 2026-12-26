@@ -1,0 +1,4 @@
+status: ok
+version: 0.30-1
+package: celluloid-0.30-1-x86_64.emperor.tar.zst, 349579 bytes, 60 files
+program: /usr/bin/celluloid --version gives 0: Celluloid 0.30
