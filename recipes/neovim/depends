@@ -10,3 +10,4 @@ libtermkey
 libvterm
 lua-luv
 lua-lpeg
+bash
