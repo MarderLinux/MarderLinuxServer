@@ -1,0 +1,6 @@
+python-setuptools
+python-cython
+sdl2-compat
+sdl2-image
+sdl2-mixer
+sdl2-ttf

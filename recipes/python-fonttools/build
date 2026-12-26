@@ -1,0 +1,8 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R Lib/fontTools "$1$site/"
+mkdir -p "$1$site/fonttools-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: fonttools\nVersion: %s\n' "$version" > "$1$site/fonttools-$version.dist-info/METADATA"
+mkdir -p "$1/usr/bin"
+printf '#!/usr/bin/python3\nfrom fontTools.__main__ import main\nraise SystemExit(main())\n' > "$1/usr/bin/fonttools"
+chmod 755 "$1/usr/bin/fonttools"

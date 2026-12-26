@@ -1,0 +1,5 @@
+python
+python-numpy
+python-dateutil
+glibc
+gcc-libs

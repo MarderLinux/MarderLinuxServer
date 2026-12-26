@@ -1,0 +1,14 @@
+python
+python-numpy
+python-contourpy
+python-cycler
+python-fonttools
+python-kiwisolver
+python-packaging
+python-pillow
+python-pyparsing
+python-dateutil
+freetype
+qhull
+glibc
+gcc-libs
