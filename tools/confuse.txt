@@ -1,0 +1,3 @@
+status: ok
+version: 3.4-1
+package: confuse-3.4-1-x86_64.emperor.tar.zst, 59021 bytes, 8 files
