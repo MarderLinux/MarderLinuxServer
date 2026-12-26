@@ -1,0 +1,12 @@
+cmake
+pkgconf
+libx11
+libxrandr
+libglvnd
+freetype
+libjpeg-turbo
+openal-soft
+flac
+libogg
+libvorbis
+xorgproto
