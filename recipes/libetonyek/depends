@@ -1,0 +1,8 @@
+glibc
+gcc-libs
+boost
+glm
+librevenge
+libxml2
+zlib
+liblangtag

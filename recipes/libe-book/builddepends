@@ -1,0 +1,9 @@
+patch
+boost
+icu
+librevenge
+libxml2
+zlib
+liblangtag
+gperf
+pkgconf
