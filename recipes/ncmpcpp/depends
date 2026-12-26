@@ -4,3 +4,4 @@ icu
 libmpdclient
 ncurses
 curl
+readline

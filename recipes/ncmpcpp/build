@@ -1,3 +1,4 @@
+sed -i '/^\[BOOST_FIND_LIB(\[system\]/,/^                \[boost::system::error_code e; e.clear();\])/c\[BOOST_FIND_HEADER([boost/system/error_code.hpp])' m4/boost.m4
 autoreconf -fi
 ./configure $options --without-fftw --without-taglib --without-lto
 make
