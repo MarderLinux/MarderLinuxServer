@@ -1,0 +1,4 @@
+scons
+glib
+json-glib
+pkgconf

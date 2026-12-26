@@ -1,0 +1,1 @@
+scons -j "$JOBS" --prefix="$1/usr" --actual-prefix=/usr --without-gui --without-compile-glib-schemas --without-libelf --without-blkid --without-gettext install
