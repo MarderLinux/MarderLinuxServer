@@ -1,8 +1,7 @@
-commit c4b3bf40562bbd2539ffbe4c070fd2e57d2099c8
-ok 63, failed 2
+commit 10437375d6424ff57250404649e564843c1c803f
+ok 64, failed 1
 
-failed libosinfo 1.12.0-1 failed at: build
-failed libvirt 12.10.0-2 failed at: build
+failed libvirt 12.10.0-3 failed at: build
 ok apparmor 4.1.8-2 
 ok apparmor-profiles 4.1.8-1 
 ok apparmor-utils 4.1.8-2 
@@ -27,6 +26,7 @@ ok libb2 0.98.1-2
 ok libbpf 1.8.0-1 
 ok libiscsi 1.19.0-2 
 ok libnfs 7.0.0-1 
+ok libosinfo 1.12.0-2 
 ok libpsl 0.21.5-4 
 ok librsync 2.3.4-2 
 ok libsoup3 3.6.6-1 

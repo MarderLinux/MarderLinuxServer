@@ -1,8 +1,7 @@
 status: failed
-version: 12.10.0-2
+version: 12.10.0-3
 failed at: build
 
-Installing /build/work/libvirt/build/src/conf/schemas/nwfilterbinding.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
 Installing /build/work/libvirt/build/src/conf/schemas/nwfilter_params.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
 Installing /build/work/libvirt/build/src/conf/schemas/nwfilter.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
 Installing /build/work/libvirt/build/src/conf/schemas/privatedata.rng to /build/work/libvirt/stage/usr/share/libvirt/schemas
@@ -121,4 +120,5 @@ Installing symlink pointing to libvirt-lxc.so.0 to /build/work/libvirt/stage/usr
 Installing symlink pointing to libvirt-admin.so.0.12010.0 to /build/work/libvirt/stage/usr/lib/libvirt-admin.so.0
 Installing symlink pointing to libvirt-admin.so.0 to /build/work/libvirt/stage/usr/lib/libvirt-admin.so
 Running custom install script '/build/work/libvirt/build/scripts/meson-python.sh /sbin/python3 /build/work/libvirt/build/scripts/meson-install-dirs.py /etc/libvirt /var/log/libvirt /run/libvirt /run/libvirt/common /var/lib/libvirt/lockd /var/lib/libvirt/lockd/files /run/libvirt/lockd /etc/libvirt/qemu /etc/libvirt/qemu/autostart /var/cache/libvirt/qemu /var/lib/libvirt/qemu /var/lib/libvirt/qemu/c
-emperor-build: libvirt: files in /usr/lib64 are not allowed
+rmdir: failed to remove '/build/work/libvirt/stage/usr/lib64': Directory not empty
+emperor-build: libvirt: build failed
