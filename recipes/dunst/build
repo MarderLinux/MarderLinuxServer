@@ -1,0 +1,3 @@
+make PREFIX=/usr SYSCONFDIR=/etc SYSTEMD=0 X11=0 WAYLAND=1 DUNSTIFY=1
+make PREFIX=/usr SYSCONFDIR=/etc SYSTEMD=0 X11=0 WAYLAND=1 DUNSTIFY=1 DESTDIR="$1" install
+rm -f "$1/usr/share/dbus-1/services/org.knopwob.dunst.service"

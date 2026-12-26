@@ -1,0 +1,16 @@
+glibc
+wlroots
+json-c
+pcre2
+wayland
+libxkbcommon
+cairo
+pango
+gdk-pixbuf
+pixman
+libevdev
+libinput
+libdrm
+systemd-libs
+libxcb
+xcb-util-wm

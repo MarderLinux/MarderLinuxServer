@@ -1,0 +1,9 @@
+glibc
+glib
+gdk-pixbuf
+pango
+cairo
+wayland
+libnotify
+dbus
+bash

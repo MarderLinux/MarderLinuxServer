@@ -1,0 +1,4 @@
+pkgconf
+wayland
+wayland-protocols
+libnotify

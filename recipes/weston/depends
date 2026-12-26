@@ -1,0 +1,14 @@
+glibc
+libdrm
+libinput
+libdisplay-info
+seatd
+pixman
+wayland
+libxkbcommon
+cairo
+pango
+libjpeg-turbo
+libwebp
+mesa
+systemd-libs
