@@ -1,0 +1,14 @@
+glibc
+babl
+glib
+json-glib
+libjpeg-turbo
+libpng
+lcms2
+gdk-pixbuf
+cairo
+pango
+librsvg
+libtiff
+libwebp
+gexiv2

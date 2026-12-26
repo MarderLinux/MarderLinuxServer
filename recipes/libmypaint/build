@@ -1,0 +1,3 @@
+./configure $options --with-glib --disable-i18n --disable-introspection
+make -j "$JOBS"
+make DESTDIR="$1" install

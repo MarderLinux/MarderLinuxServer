@@ -1,0 +1,3 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Ddocs=false -Dgtk-doc=false -Dgi-docgen=disabled -Dintrospection=false -Dvapigen=disabled -Dgdk-pixbuf=enabled -Dgexiv2=enabled -Dlcms=enabled -Dlibtiff=enabled -Dwebp=enabled -Dlibv4l=disabled -Dlibv4l2=disabled -Dlibav=disabled -Dlibraw=disabled -Dopenexr=disabled -Dlua=disabled -Dpoppler=disabled -Dsdl2=disabled -Dpygobject=disabled
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild

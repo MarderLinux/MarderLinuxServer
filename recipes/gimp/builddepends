@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+gobject-introspection
+libxslt
+gettext
+python

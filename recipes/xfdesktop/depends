@@ -10,5 +10,5 @@ garcon
 thunar
 libnotify
 libx11
-yaml
+libyaml
 hicolor-icon-theme
