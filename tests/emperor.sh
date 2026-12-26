@@ -172,6 +172,10 @@ cat > "$dir/mixed/curl" <<'EOF'
 for last; do :; done
 while [ "$1" != -o ]; do shift; done
 file=${last#http://mixed.example/}
+if [ "$file" = index ] && [ "$(cat "$MIXED/away" 2>/dev/null || echo 0)" -gt 0 ]; then
+	echo $(($(cat "$MIXED/away") - 1)) > "$MIXED/away"
+	exit "${CODE:-22}"
+fi
 if [ "$file" = index.sig ] && [ "$(cat "$MIXED/count")" -gt 0 ]; then
 	echo $(($(cat "$MIXED/count") - 1)) > "$MIXED/count"
 	file=index.old.sig
@@ -192,6 +196,17 @@ ok "also when the signature is missing for a moment" mixed 2
 unset GONE
 no "a signature that stays wrong is refused" mixed 9
 ok "with the reason" says "signature of the package index is not valid"
+echo 1 > "$dir/mixed/away"
+ok "an index that is missing for a moment gets another try" mixed 0
+ok "and says why" says "has no index"
+echo 9 > "$dir/mixed/away"
+no "an index that stays missing is an error" mixed 0
+ok "with the reason" says "cannot fetch the package index"
+ok "after two tries" [ "$(cat "$dir/mixed/away")" = 7 ]
+echo 9 > "$dir/mixed/away"; export CODE=6
+no "without a network there is no second try" mixed 0
+ok "it ends at once" [ "$(cat "$dir/mixed/away")" = 8 ]
+unset CODE; rm "$dir/mixed/away"
 mv "$dir/emperor.conf" "$root/etc/emperor/emperor.conf"
 recipe whole 2.0 half <<'EOF'
 mkdir -p "$1/usr/bin" "$1/usr/lib"

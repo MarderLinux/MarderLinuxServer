@@ -146,16 +146,24 @@ cmd_update() {
 	# A server in the network can have two versions for a moment while it gets new packages
 	case $server in http*) tries=4 ;; esac
 	while true; do
-		fetch "$server/index" "$tmp/new" || die "cannot fetch the package index"
-		problem="cannot fetch the signature of the index"
-		if fetch "$server/index.sig" "$tmp/new.sig"; then
+		problem="cannot fetch the package index"
+		wait=30 result=0
+		reason="The index and its signature do not belong together, maybe the server is being updated."
+		fetch "$server/index" "$tmp/new" || result=$?
+		if [ "$result" = 22 ]; then
+			# While a new index takes its place, there is none for some seconds
+			wait=10 tries=$((tries - 1))
+			reason="The server has no index, maybe it is being updated."
+		elif [ "$result" != 0 ]; then
+			die "$problem"
+		elif problem="cannot fetch the signature of the index"; fetch "$server/index.sig" "$tmp/new.sig"; then
 			! signed "$tmp/new" "$tmp/new.sig" || break
 			problem="the signature of the package index is not valid"
 		fi
 		tries=$((tries - 1))
 		[ "$tries" -gt 0 ] || die "$problem"
-		say "The index and its signature do not belong together, maybe the server is being updated. Trying again in 30 seconds."
-		sleep "${EMPEROR_WAIT:-30}"
+		say "$reason Trying again in $wait seconds."
+		sleep "${EMPEROR_WAIT:-$wait}"
 	done
 	read -r magic format for_channel for_arch time < "$tmp/new"
 	[ "$magic $format" = "emperor-index 1" ] || die "unknown index format"
