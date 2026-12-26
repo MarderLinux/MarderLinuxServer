@@ -1,0 +1,5 @@
+sh bootstrap
+sed -i 's|@VERSION@|0.99|' cxx/caca++.pc.in caca/caca.pc.in
+./configure $options --disable-static --disable-doc --disable-csharp --disable-java --disable-python --disable-ruby
+make -j "$JOBS"
+make DESTDIR="$1" install

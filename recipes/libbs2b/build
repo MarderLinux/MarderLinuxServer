@@ -1,0 +1,6 @@
+patch -p1 < "$SOURCES/format-security.patch"
+sed -i 's/dist-lzma//' configure.ac
+autoreconf -fi
+./configure $options --disable-static
+make -j "$JOBS"
+make DESTDIR="$1" install

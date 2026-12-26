@@ -1,3 +1,4 @@
+export CXXFLAGS="${CXXFLAGS:-} -std=c++17"
 patch -p1 < "$SOURCES/mdds3.patch"
 ./configure $options --disable-werror --with-mdds=3.0 --disable-static
 make -j "$JOBS"
