@@ -1,7 +1,7 @@
-commit 81444763945cce04f180b0d46cc9b295993bb583
+commit 36b70d4f03d4236271f576f3aee99c071a9bed3b
 ok 82, failed 5
 
-failed fcitx5 5.1.23-2 failed at: build
+failed fcitx5 5.1.23-3 failed at: build
 failed fcitx5-gtk 5.1.7-1 failed at: packages for building
 failed fcitx5-qt 5.1.16-1 failed at: packages for building
 failed ghostscript 10.08.0-2 failed at: test in a clean system
