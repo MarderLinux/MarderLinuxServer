@@ -1,4 +1,4 @@
-commit 6b23338e0c57029cd0c4628bd7ae2dbda3d84a0c
+commit 5f7b699856c5e5688a0ce0c5b125dd7db759f840
 ok 59, failed 0
 
 ok abseil-cpp 20260817.0-1 
@@ -27,7 +27,7 @@ ok libmaxminddb 1.13.3-1
 ok libmemcached 1.1.4-1 
 ok libmicrohttpd 1.0.5-2 
 ok libnotify 0.8.9-1 
-ok libpsl 0.21.5-3 
+ok libpsl 0.21.5-4 
 ok libsamplerate 0.2.2-1 
 ok libsigc++ 3.8.1-1 
 ok libssh2 1.11.1-1 
