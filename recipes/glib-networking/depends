@@ -2,5 +2,4 @@ glibc
 glib
 gnutls
 libgcrypt
-p11-kit
 ca-certificates

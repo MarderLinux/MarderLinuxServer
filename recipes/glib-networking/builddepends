@@ -3,4 +3,3 @@ pkgconf
 glib
 gnutls
 libgcrypt
-p11-kit
