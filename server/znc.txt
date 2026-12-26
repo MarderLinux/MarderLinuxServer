@@ -1,60 +1,45 @@
 status: failed
-version: 1.10.3-1
-failed at: build
+version: 1.10.3-2
+failed at: test in a clean system
 
--- Installing: /build/work/znc/stage/usr/lib64/znc/alias.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/autoattach.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/autocycle.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/autoop.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/autoreply.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/autovoice.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/awaynick.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/awaystore.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/block_motd.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/blockuser.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/bouncedcc.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/buffextras.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/cert.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/certauth.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/chansaver.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/clearbufferonmsg.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/clientnotify.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/controlpanel.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/corecaps.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/crypt.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/ctcpflood.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/dcc.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/disconkick.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/fail2ban.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/flooddetach.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/identfile.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/imapauth.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/keepnick.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/kickrejoin.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/lastseen.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/listsockets.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/log.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/missingmotd.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/modules_online.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/nickserv.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/notes.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/notify_connect.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/perform.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/raw.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/route_replies.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/sample.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/samplewebapi.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/sasl.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/saslplainauth.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/savebuff.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/schat.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/send_raw.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/shell.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/simple_away.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/stickychan.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/stripcontrols.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/watch.so
--- Installing: /build/work/znc/stage/usr/lib64/znc/webadmin.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/clearbufferonmsg.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/clientnotify.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/controlpanel.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/corecaps.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/crypt.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/ctcpflood.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/dcc.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/disconkick.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/fail2ban.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/flooddetach.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/identfile.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/imapauth.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/keepnick.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/kickrejoin.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/lastseen.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/listsockets.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/log.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/missingmotd.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/modules_online.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/nickserv.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/notes.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/notify_connect.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/perform.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/raw.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/route_replies.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/sample.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/samplewebapi.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/sasl.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/saslplainauth.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/savebuff.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/schat.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/send_raw.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/shell.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/simple_away.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/stickychan.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/stripcontrols.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/watch.so
+-- Installing: /build/work/znc/stage/usr/lib/znc/webadmin.so
 -- Installing: /build/work/znc/stage/usr/share/znc/modules
 -- Installing: /build/work/znc/stage/usr/share/znc/modules/certauth
 -- Installing: /build/work/znc/stage/usr/share/znc/modules/certauth/tmpl
@@ -121,4 +106,19 @@ failed at: build
 
  If you need help with using ZNC, please visit our wiki at:
    http://znc.in
-emperor-build: znc: files in /usr/lib64 are not allowed
+/build/output/znc-1.10.3-2-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  openssl 3.5.10-1
+  zlib 1.4-1
+  icu 78.3-1
+  znc 1.10.3-2
+5 packages, 19.1 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing openssl 3.5.10-1
+Installing zlib 1.4-1
+Installing icu 78.3-1
+Installing znc 1.10.3-2
+Installed without conflicts.
+missing program: /usr/bin/znc-buildmod needs /bin/sh
+Add the packages with these files to depends.

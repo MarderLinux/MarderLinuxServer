@@ -1,13 +1,12 @@
-commit d4ebfe8a8aba43d00bb73aa5510008446ce5b1fc
-ok 161, failed 7
+commit 695bd08a57c0845e0cf476b14bd42ab9c705eb9a
+ok 163, failed 6
 
-failed collectd 5.12.0-3 failed at: build
+failed cyrus-sasl 2.1.28-1 failed at: build
 failed libisoburn 1.5.8-3 failed at: packages for building
-failed minidlna 1.3.3-1 failed at: check of the recipe
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed sshuttle 1.3.2-1 failed at: packages for building
 failed sslh 2.3.2-2 failed at: packages for building
-failed znc 1.10.3-1 failed at: build
+failed znc 1.10.3-2 failed at: test in a clean system
 ok 3proxy 0.9.6-1 
 ok abseil-cpp 20260817.0-2 
 ok acme.sh 3.1.8-1 
@@ -43,6 +42,7 @@ ok dtc 1.7.2-3
 ok duplicity 3.1.0-2 
 ok etckeeper 1.18.23-1 
 ok fetchmail 6.6.6-2 
+ok flac 1.5.0-1 
 ok getmail6 6.21.04-2 
 ok glib-networking 2.90.1-3 
 ok goaccess 1.12-1 
@@ -88,6 +88,7 @@ ok lighttpd 1.4.85-3
 ok logwatch 7.15-1 
 ok lxc 7.0.0-3 
 ok mergerfs 2.41.1-2 
+ok minidlna 1.3.3-2 
 ok monit 5.35.2-2 
 ok mosh 1.4.0-2 
 ok msmtp 1.8.34-1 

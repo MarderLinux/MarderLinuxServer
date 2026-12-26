@@ -1,6 +1,4 @@
-status: failed
-version: 1.3.3-1
-failed at: check of the recipe
-
-== check of the recipe
-minidlna: there is no recipe flac in depends
+status: ok
+version: 1.3.3-2
+package: minidlna-1.3.3-2-x86_64.emperor.tar.zst, 174588 bytes, 17 files
+program: /usr/bin/minidlnad --version gives 1: [2026/12/26 22:46:59] minidlna.c:579: No MAC address found.  Falling back to generic UUID.

@@ -1,0 +1,124 @@
+status: failed
+version: 2.1.28-1
+failed at: build
+
+md5.c:320:13: warning: old-style function definition [-Wold-style-definition]
+  320 | static void MD5_memcpy (output, input, len)
+      |             ^~~~~~~~~~
+md5.c: In function 'MD5_memset':
+md5.c:334:13: warning: old-style function definition [-Wold-style-definition]
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c: In function '_sasl_hmac_md5_init':
+md5.c:382:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  382 |   MD5_memset((POINTER)k_ipad, '\0', sizeof k_ipad);
+      |   ^~~~~~~~~~ ~~~~~~~~~~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c:383:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  383 |   MD5_memset((POINTER)k_opad, '\0', sizeof k_opad);
+      |   ^~~~~~~~~~ ~~~~~~~~~~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c:384:3: error: too many arguments to function 'MD5_memcpy'; expected 0, have 3
+  384 |   MD5_memcpy( k_ipad, (POINTER)key, key_len);
+      |   ^~~~~~~~~~  ~~~~~~
+md5.c:320:13: note: declared here
+  320 | static void MD5_memcpy (output, input, len)
+      |             ^~~~~~~~~~
+md5.c:385:3: error: too many arguments to function 'MD5_memcpy'; expected 0, have 3
+  385 |   MD5_memcpy( k_opad, (POINTER)key, key_len);
+      |   ^~~~~~~~~~  ~~~~~~
+md5.c:320:13: note: declared here
+  320 | static void MD5_memcpy (output, input, len)
+      |             ^~~~~~~~~~
+md5.c:400:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  400 |   MD5_memset((POINTER)&k_ipad, 0, sizeof(k_ipad));
+      |   ^~~~~~~~~~ ~~~~~~~~~~~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c:401:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  401 |   MD5_memset((POINTER)&k_opad, 0, sizeof(k_opad));
+      |   ^~~~~~~~~~ ~~~~~~~~~~~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c:402:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  402 |   MD5_memset((POINTER)&tk, 0, sizeof(tk));
+      |   ^~~~~~~~~~ ~~~~~~~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c: In function '_sasl_hmac_md5_precalc':
+md5.c:427:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  427 |   MD5_memset((POINTER)&hmac, 0, sizeof(hmac));
+      |   ^~~~~~~~~~ ~~~~~~~~~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c: In function '_sasl_hmac_md5_import':
+md5.c:435:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  435 |   MD5_memset((POINTER)hmac, 0, sizeof(HMAC_MD5_CTX));
+      |   ^~~~~~~~~~ ~~~~~~~~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c: In function '_sasl_hmac_md5':
+md5.c:455:6: warning: old-style function definition [-Wold-style-definition]
+  455 | void _sasl_hmac_md5(text, text_len, key, key_len, digest)
+      |      ^~~~~~~~~~~~~~
+md5.c:497:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  497 |   MD5_memset(k_ipad, '\0', sizeof k_ipad);
+      |   ^~~~~~~~~~ ~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c:498:3: error: too many arguments to function 'MD5_memset'; expected 0, have 3
+  498 |   MD5_memset(k_opad, '\0', sizeof k_opad);
+      |   ^~~~~~~~~~ ~~~~~~
+md5.c:334:13: note: declared here
+  334 | static void MD5_memset (output, value, len)
+      |             ^~~~~~~~~~
+md5.c:499:3: error: too many arguments to function 'MD5_memcpy'; expected 0, have 3
+  499 |   MD5_memcpy( k_ipad, (POINTER)key, key_len);
+      |   ^~~~~~~~~~  ~~~~~~
+md5.c:320:13: note: declared here
+  320 | static void MD5_memcpy (output, input, len)
+      |             ^~~~~~~~~~
+md5.c:500:3: error: too many arguments to function 'MD5_memcpy'; expected 0, have 3
+  500 |   MD5_memcpy( k_opad, (POINTER)key, key_len);
+      |   ^~~~~~~~~~  ~~~~~~
+md5.c:320:13: note: declared here
+  320 | static void MD5_memcpy (output, input, len)
+      |             ^~~~~~~~~~
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -DLIBSASL_EXPORTS=1 -I../include -I../plugins -I../include -I../sasldb -I../common -DCONFIGDIR=\"/usr/lib/sasl2:/etc/sasl2\" -DPLUGINDIR=\"/usr/lib/sasl2\" -DOBSOLETE_CRAM_ATTR=1 -DOBSOLETE_DIGEST_ATTR=1 -Wall -W -O2 -pipe -MT saslutil.lo -MD -MP -MF .deps/saslutil.Tpo -c saslutil.c  -fPIC -DPIC -o .libs/saslutil.o
+make[3]: *** [Makefile:643: md5.lo] Error 1
+make[3]: *** Waiting for unfinished jobs....
+saslutil.c: In function 'sasl_mkchal':
+saslutil.c:280:3: error: implicit declaration of function 'time' [-Wimplicit-function-declaration]
+  280 |   time(&now);
+      |   ^~~~
+saslutil.c:66:1: note: 'time' is defined in header '<time.h>'; this is probably fixable by adding '#include <time.h>'
+   65 | #include "saslint.h"
+  +++ |+#include <time.h>
+   66 | #include <saslutil.h>
+saslutil.c: In function 'getranddata':
+saslutil.c:364:41: error: implicit declaration of function 'clock' [-Wimplicit-function-declaration]
+  364 |             ret[1] ^= (unsigned short) (clock() & 0xFFFF);
+      |                                         ^~~~~
+saslutil.c:364:41: note: 'clock' is defined in header '<time.h>'; this is probably fixable by adding '#include <time.h>'
+saslutil.c: In function 'get_fqhostname':
+saslutil.c:563:42: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+  563 |         || strlen (result->ai_canonname) > namelen -1) {
+      |                                          ^
+make[3]: *** [Makefile:643: saslutil.lo] Error 1
+make[3]: Leaving directory '/build/work/cyrus-sasl/build/lib'
+make[2]: *** [Makefile:507: all] Error 2
+make[2]: Leaving directory '/build/work/cyrus-sasl/build/lib'
+make[1]: *** [Makefile:679: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/cyrus-sasl/build'
+make: *** [Makefile:547: all] Error 2
+emperor-build: cyrus-sasl: build failed
