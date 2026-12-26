@@ -1,7 +1,0 @@
-status: ok
-version: 26.1.0-1
-package: xorg-server-26.1.0-1-x86_64.emperor.tar.zst, 2349750 bytes, 179 files
-program: /usr/bin/Xnest --version gives 1: Unrecognized option: --version
-program: /usr/bin/Xorg --version gives 1: Unrecognized option: --version
-program: /usr/bin/Xvfb --version gives 1: Unrecognized option: --version
-program: /usr/bin/gtf --version gives 1: 

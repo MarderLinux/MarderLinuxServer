@@ -1,0 +1,124 @@
+status: failed
+version: 4.20.1-1
+failed at: test in a clean system
+
+ /usr/bin/install -c -m 644 ./html/tumbler-Various-Enumeration-Types.html
+ /usr/bin/install -c -m 644 ./html/tumbler-Version-Information-and-Compatibility-Checks.html
+ /usr/bin/install -c -m 644 ./html/tumbler-tumbler-marshal.html
+ /usr/bin/install -c -m 644 ./html/tumbler-tumbler-util.html
+ /usr/bin/install -c -m 644 ./html/tumbler.devhelp2
+ /usr/bin/install -c -m 644 ./html/up-insensitive.png
+ /usr/bin/install -c -m 644 ./html/up.png
+make[4]: Leaving directory '/build/work/tumbler/build/docs/reference/tumbler'
+make[3]: Leaving directory '/build/work/tumbler/build/docs/reference/tumbler'
+make[3]: Entering directory '/build/work/tumbler/build/docs/reference'
+make[4]: Entering directory '/build/work/tumbler/build/docs/reference'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/tumbler/build/docs/reference'
+make[3]: Leaving directory '/build/work/tumbler/build/docs/reference'
+make[2]: Leaving directory '/build/work/tumbler/build/docs/reference'
+make[2]: Entering directory '/build/work/tumbler/build/docs'
+make[3]: Entering directory '/build/work/tumbler/build/docs'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/tumbler/build/docs'
+make[2]: Leaving directory '/build/work/tumbler/build/docs'
+make[1]: Leaving directory '/build/work/tumbler/build/docs'
+Making install in icons
+make[1]: Entering directory '/build/work/tumbler/build/icons'
+Making install in 32x32
+make[2]: Entering directory '/build/work/tumbler/build/icons/32x32'
+make[3]: Entering directory '/build/work/tumbler/build/icons/32x32'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/tumbler/stage/usr/share/icons/hicolor/32x32/apps'
+ /usr/bin/install -c -m 644 org.xfce.tumbler.png '/build/work/tumbler/stage/usr/share/icons/hicolor/32x32/apps'
+make[3]: Leaving directory '/build/work/tumbler/build/icons/32x32'
+make[2]: Leaving directory '/build/work/tumbler/build/icons/32x32'
+Making install in 64x64
+make[2]: Entering directory '/build/work/tumbler/build/icons/64x64'
+make[3]: Entering directory '/build/work/tumbler/build/icons/64x64'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/tumbler/stage/usr/share/icons/hicolor/64x64/apps'
+ /usr/bin/install -c -m 644 org.xfce.tumbler.png '/build/work/tumbler/stage/usr/share/icons/hicolor/64x64/apps'
+make[3]: Leaving directory '/build/work/tumbler/build/icons/64x64'
+make[2]: Leaving directory '/build/work/tumbler/build/icons/64x64'
+make[2]: Entering directory '/build/work/tumbler/build/icons'
+make[3]: Entering directory '/build/work/tumbler/build/icons'
+make[3]: Nothing to be done for 'install-exec-am'.
+make  install-data-hook
+make[4]: Entering directory '/build/work/tumbler/build/icons'
+*** Icon cache not updated. Remember to run:
+***
+***   gtk-update-icon-cache -f -t /usr/share/icons/hicolor
+***
+make[4]: Leaving directory '/build/work/tumbler/build/icons'
+make[3]: Leaving directory '/build/work/tumbler/build/icons'
+make[2]: Leaving directory '/build/work/tumbler/build/icons'
+make[1]: Leaving directory '/build/work/tumbler/build/icons'
+make[1]: Entering directory '/build/work/tumbler/build'
+make[2]: Entering directory '/build/work/tumbler/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/tumbler/build'
+make[1]: Leaving directory '/build/work/tumbler/build'
+/build/output/tumbler-4.20.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  libxfce4util 4.20.1-2
+  libjpeg-turbo 3.2.2-1
+  libpng 1.6.59-2
+  libtiff 4.7.2-1
+  libxml2 2.15.4-1
+  shared-mime-info 2.5.1-1
+  gdk-pixbuf 2.44.8-1
+  freetype 2.15.0-1
+  expat 2.11.0-1
+  dbus 1.16.6-2
+  tumbler 4.20.1-1
+26 packages, 20.9 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libxfce4util 4.20.1-2
+Installing libjpeg-turbo 3.2.2-1
+Installing libpng 1.6.59-2
+Installing libtiff 4.7.2-1
+Installing libxml2 2.15.4-1
+Installing shared-mime-info 2.5.1-1
+Installing gdk-pixbuf 2.44.8-1
+Installing freetype 2.15.0-1
+Installing expat 2.11.0-1
+Installing dbus 1.16.6-2
+Installing tumbler 4.20.1-1
+No schema files found: doing nothing.
+Installed without conflicts.
+missing library: /usr/lib/tumbler-1/plugins/tumbler-cover-thumbnailer.so
+/usr/lib/tumbler-1/plugins/tumbler-cover-thumbnailer.so: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

@@ -1,6 +1,5 @@
-status: failed
-version: 43.3-1
-failed at: check of the recipe
-
-== check of the recipe
-libwnck3: there is no recipe libxres in depends
+status: ok
+version: 43.3-2
+package: libwnck3-43.3-2-x86_64.emperor.tar.zst, 421735 bytes, 116 files
+program: /usr/bin/wnck-urgency-monitor --version gives 1: Error while parsing arguments: Unknown option --version
+program: /usr/bin/wnckprop --version gives 1: Error while parsing arguments: Unknown option --version

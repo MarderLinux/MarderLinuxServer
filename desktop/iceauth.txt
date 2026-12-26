@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.11-1
+package: iceauth-1.0.11-1-x86_64.emperor.tar.zst, 17730 bytes, 3 files
+program: /usr/bin/iceauth --version gives 0: iceauth 1.0.11

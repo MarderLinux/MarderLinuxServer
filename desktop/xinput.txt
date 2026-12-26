@@ -1,4 +1,0 @@
-status: ok
-version: 1.6.4-1
-package: xinput-1.6.4-1-x86_64.emperor.tar.zst, 32265 bytes, 3 files
-program: /usr/bin/xinput --version gives 1: xinput version 1.6.4
