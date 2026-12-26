@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/urllib3" ]; then
+    cp -R "src/urllib3" "$1$site/"
+else
+    cp -R "urllib3" "$1$site/"
+fi
+mkdir -p "$1$site/urllib3-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: urllib3\nVersion: %s\n' "$version" > "$1$site/urllib3-$version.dist-info/METADATA"
+

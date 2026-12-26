@@ -1,0 +1,14 @@
+mkdir vendor cargo
+while read -r url; do
+    name=${url##*/}
+    case $name in *.crate) ;; *) continue ;; esac
+    tar -xf "$SOURCES/$name" -C vendor --no-same-owner
+    printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor/${name%.crate}/.cargo-checksum.json"
+done < "$recipe/sources"
+export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true PYO3_PYTHON=/usr/bin/python3 OPENSSL_NO_VENDOR=1
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "%s/vendor"\n' "$PWD" > cargo/config.toml
+cargo build --manifest-path src/rust/Cargo.toml --release --frozen --lib --features pyo3/extension-module
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("platlib"))')
+mkdir -p "$1$site"
+cp -R src/cryptography "$1$site/"
+install -m 755 target/release/libcryptography_rust.so "$1$site/cryptography/hazmat/bindings/_rust.so"

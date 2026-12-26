@@ -1,0 +1,7 @@
+sed -i 's/^HIGHLEVEL_PACKAGE_MANAGER=.*/HIGHLEVEL_PACKAGE_MANAGER=emperor/; s/^LOWLEVEL_PACKAGE_MANAGER=.*/LOWLEVEL_PACKAGE_MANAGER=emperor/' etckeeper.conf
+make DESTDIR="$1" systemddir=/usr/lib/systemd/system HIGHLEVEL_PACKAGE_MANAGER=emperor LOWLEVEL_PACKAGE_MANAGER=emperor install
+rm -rf "$1/var"
+find "$1/etc/etckeeper" "$1/usr/bin/etckeeper" -type f -exec sed -i '1s|^#!/bin/sh|#!/usr/bin/sh|' {} +
+mkdir -p "$1/usr/lib/tmpfiles.d" "$1/usr/lib/systemd/system-preset"
+echo 'd /var/cache/etckeeper 0755 root root -' > "$1/usr/lib/tmpfiles.d/etckeeper.conf"
+echo 'disable etckeeper.timer' > "$1/usr/lib/systemd/system-preset/80-etckeeper.preset"

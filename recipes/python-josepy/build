@@ -1,0 +1,5 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R src/josepy "$1$site/"
+mkdir -p "$1$site/josepy-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: josepy\nVersion: %s\n' "$version" > "$1$site/josepy-$version.dist-info/METADATA"
