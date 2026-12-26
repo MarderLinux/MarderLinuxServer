@@ -1,0 +1,12 @@
+glibc
+gtk3
+glib
+curl
+pcre2
+json-glib
+libgcrypt
+libsodium
+openssl
+libssh
+freerdp
+libvncserver
