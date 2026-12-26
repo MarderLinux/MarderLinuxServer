@@ -1,0 +1,3 @@
+status: ok
+version: 3.0.52-1
+package: python-prompt-toolkit-3.0.52-1-any.emperor.tar.zst, 277871 bytes, 148 files

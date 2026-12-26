@@ -1,0 +1,83 @@
+status: failed
+version: 7.2.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+/usr/lib/python3.14/site-packages/setuptools/_distutils/dist.py:318: UserWarning: Unknown distribution option: 'python_requires'
+  warnings.warn(msg)
+/usr/lib/python3.14/site-packages/setuptools/_distutils/dist.py:318: UserWarning: Unknown distribution option: 'extras_require'
+  warnings.warn(msg)
+/usr/lib/python3.14/site-packages/setuptools/_distutils/dist.py:318: UserWarning: Unknown distribution option: 'zip_safe'
+  warnings.warn(msg)
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_psaix.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_pslinux.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_pssunos.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_psosx.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_common.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_psbsd.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_psposix.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/__init__.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_ntuples.py -> build/lib.linux-x86_64-cpython-314/psutil
+copying psutil/_pswindows.py -> build/lib.linux-x86_64-cpython-314/psutil
+running build_ext
+building 'psutil._psutil_linux' extension
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/_psutil_linux.c -o build/temp.linux-x86_64-cpython-314/psutil/_psutil_linux.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/all/errors.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/all/errors.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/all/init.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/all/init.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/all/pids.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/all/pids.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/all/str.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/all/str.o
+In file included from /usr/include/python3.14/Python.h:14,
+                 from psutil/arch/all/init.h:9,
+                 from psutil/arch/all/str.c:15:
+/usr/include/python3.14/pyconfig.h:2031:9: warning: '_POSIX_C_SOURCE' redefined
+ 2031 | #define _POSIX_C_SOURCE 200809L
+      |         ^~~~~~~~~~~~~~~
+In file included from /usr/include/bits/libc-header-start.h:33,
+                 from /usr/include/stdio.h:28,
+                 from psutil/arch/all/str.c:11:
+/usr/include/features.h:319:10: note: this is the location of the previous definition
+  319 | # define _POSIX_C_SOURCE        202405L
+      |          ^~~~~~~~~~~~~~~
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/linux/disk.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/linux/disk.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/linux/heap.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/linux/heap.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/linux/mem.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/linux/mem.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/linux/net.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/linux/net.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/linux/proc.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/linux/proc.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/posix/init.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/posix/init.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/posix/net.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/posix/net.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/posix/pids.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/posix/pids.o
+In file included from /usr/include/python3.14/Python.h:14,
+                 from psutil/arch/posix/../../arch/all/init.h:9,
+                 from psutil/arch/posix/pids.c:11:
+/usr/include/python3.14/pyconfig.h:2031:9: warning: '_POSIX_C_SOURCE' redefined
+ 2031 | #define _POSIX_C_SOURCE 200809L
+      |         ^~~~~~~~~~~~~~~
+In file included from /usr/include/sys/types.h:25,
+                 from psutil/arch/posix/pids.c:7:
+/usr/include/features.h:319:10: note: this is the location of the previous definition
+  319 | # define _POSIX_C_SOURCE        202405L
+      |          ^~~~~~~~~~~~~~~
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/posix/proc.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/posix/proc.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/posix/sysctl.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/posix/sysctl.o
+gcc -O2 -pipe -fPIC -DPSUTIL_POSIX=1 -DPSUTIL_SIZEOF_PID_T=4 -DPSUTIL_VERSION=722 -DPy_LIMITED_API=0x03060000 -DPSUTIL_LINUX=1 -I/usr/include/python3.14 -c psutil/arch/posix/users.c -o build/temp.linux-x86_64-cpython-314/psutil/arch/posix/users.o
+gcc -shared -O2 -pipe build/temp.linux-x86_64-cpython-314/psutil/_psutil_linux.o build/temp.linux-x86_64-cpython-314/psutil/arch/all/errors.o build/temp.linux-x86_64-cpython-314/psutil/arch/all/init.o build/temp.linux-x86_64-cpython-314/psutil/arch/all/pids.o build/temp.linux-x86_64-cpython-314/psutil/arch/all/str.o build/temp.linux-x86_64-cpython-314/psutil/arch/linux/disk.o build/temp.linux-x86_
+/usr/lib/python3.14/site-packages/setuptools/_distutils/dist.py:318: UserWarning: Unknown distribution option: 'python_requires'
+  warnings.warn(msg)
+/usr/lib/python3.14/site-packages/setuptools/_distutils/dist.py:318: UserWarning: Unknown distribution option: 'extras_require'
+  warnings.warn(msg)
+/usr/lib/python3.14/site-packages/setuptools/_distutils/dist.py:318: UserWarning: Unknown distribution option: 'zip_safe'
+  warnings.warn(msg)
+usage: setup.py [global_opts] cmd1 [cmd1_opts] [cmd2 [cmd2_opts] ...]
+   or: setup.py --help [cmd1 cmd2 ...]
+   or: setup.py --help-commands
+   or: setup.py cmd --help
+
+error: option --single-version-externally-managed not recognized
+emperor-build: python-psutil: build failed
