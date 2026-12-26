@@ -1,23 +1,7 @@
 status: failed
-version: 16.3-1
-failed at: test in a clean system
+version: 16.3-2
+failed at: installation for the next recipes
 
-  transformed_name=`t='s,y,y,'; \
-		    echo gstack | sed -e "$t"` ; \
-	  if test "x$transformed_name" = x; then \
-	    transformed_name=gstack ; \
-	  else \
-	    true ; \
-	  fi ; \
-	  /bin/sh ./../mkinstalldirs /build/work/gdb/stage/usr/bin ; \
-	  /usr/bin/install -c gstack \
-		  /build/work/gdb/stage/usr/bin/$transformed_name; \
-fi
-transformed_name=`t='s,y,y,'; \
-		  echo gdb-add-index | sed -e "$t"` ; \
-if test "x$transformed_name" = x; then \
-  transformed_name=gdb-add-index ; \
-else \
   true ; \
 fi ; \
 /usr/bin/install -c ./contrib/gdb-add-index.sh \
@@ -27,24 +11,24 @@ make[5]: Entering directory '/build/work/gdb/build/gdb/doc'
 /bin/sh ./../../mkinstalldirs /build/work/gdb/stage/usr/share/info
 test -z "/usr/share/man/man1" || /bin/sh ./../../mkinstalldirs "/build/work/gdb/stage/usr/share/man/man1"
 test -z "/usr/share/man/man5" || /bin/sh ./../../mkinstalldirs "/build/work/gdb/stage/usr/share/man/man5"
-mkdir -p -- /build/work/gdb/stage/usr/share/man/man1
  /usr/bin/install -c -m 644 ./gdb.info /build/work/gdb/stage/usr/share/info/gdb.info
+mkdir -p -- /build/work/gdb/stage/usr/share/man/man1
 mkdir -p -- /build/work/gdb/stage/usr/share/man/man5
  /usr/bin/install -c -m 644 ./gdb.info-1 /build/work/gdb/stage/usr/share/info/gdb.info-1
  /usr/bin/install -c -m 644 ./gdb.info-2 /build/work/gdb/stage/usr/share/info/gdb.info-2
  /usr/bin/install -c -m 644 ./gdb.info-3 /build/work/gdb/stage/usr/share/info/gdb.info-3
  /usr/bin/install -c -m 644 'gdb.1' '/build/work/gdb/stage/usr/share/man/man1/gdb.1'
- /usr/bin/install -c -m 644 'gdbinit.5' '/build/work/gdb/stage/usr/share/man/man5/gdbinit.5'
  /usr/bin/install -c -m 644 ./gdb.info-4 /build/work/gdb/stage/usr/share/info/gdb.info-4
+ /usr/bin/install -c -m 644 'gdbinit.5' '/build/work/gdb/stage/usr/share/man/man5/gdbinit.5'
  /usr/bin/install -c -m 644 ./gdb.info-5 /build/work/gdb/stage/usr/share/info/gdb.info-5
- /usr/bin/install -c -m 644 ./gdb.info-6 /build/work/gdb/stage/usr/share/info/gdb.info-6
  /usr/bin/install -c -m 644 'gdbserver.1' '/build/work/gdb/stage/usr/share/man/man1/gdbserver.1'
+ /usr/bin/install -c -m 644 ./gdb.info-6 /build/work/gdb/stage/usr/share/info/gdb.info-6
  /usr/bin/install -c -m 644 ./gdb.info-7 /build/work/gdb/stage/usr/share/info/gdb.info-7
- /usr/bin/install -c -m 644 ./gdb.info-8 /build/work/gdb/stage/usr/share/info/gdb.info-8
  /usr/bin/install -c -m 644 'gcore.1' '/build/work/gdb/stage/usr/share/man/man1/gcore.1'
+ /usr/bin/install -c -m 644 ./gdb.info-8 /build/work/gdb/stage/usr/share/info/gdb.info-8
  /usr/bin/install -c -m 644 ./gdb.info-9 /build/work/gdb/stage/usr/share/info/gdb.info-9
- /usr/bin/install -c -m 644 ./stabs.info /build/work/gdb/stage/usr/share/info/stabs.info
  /usr/bin/install -c -m 644 'gstack.1' '/build/work/gdb/stage/usr/share/man/man1/gstack.1'
+ /usr/bin/install -c -m 644 ./stabs.info /build/work/gdb/stage/usr/share/info/stabs.info
  /usr/bin/install -c -m 644 ./annotate.info /build/work/gdb/stage/usr/share/info/annotate.info
  /usr/bin/install -c -m 644 'gdb-add-index.1' '/build/work/gdb/stage/usr/share/man/man1/gdb-add-index.1'
  install-info --info-dir=/build/work/gdb/stage/usr/share/info /build/work/gdb/stage/usr/share/info/gdb.info
@@ -94,7 +78,7 @@ make[4]: Leaving directory '/build/work/gdb/build/gdb'
 make[3]: Leaving directory '/build/work/gdb/build/gdb'
 make[2]: Leaving directory '/build/work/gdb/build/gdb'
 make[1]: Leaving directory '/build/work/gdb/build'
-/build/output/gdb-16.3-1-x86_64.emperor.tar.zst
+/build/output/gdb-16.3-2-x86_64.emperor.tar.zst
 == test in a clean system
   gcc-libs 16.2.0-1
   expat 2.11.0-1
@@ -105,8 +89,9 @@ make[1]: Leaving directory '/build/work/gdb/build'
   zlib 1.4-1
   xz 5.8.5-1
   zstd 1.6.0-1
-  gdb 16.3-1
-10 packages, 4.8 MB to fetch at most
+  bash 5.3-3
+  gdb 16.3-2
+11 packages, 7.0 MB to fetch at most
 Installing gcc-libs 16.2.0-1
 Installing expat 2.11.0-1
 Installing gmp 6.3.0-1
@@ -116,9 +101,24 @@ Installing readline 8.3-2
 Installing zlib 1.4-1
 Installing xz 5.8.5-1
 Installing zstd 1.6.0-1
-Installing gdb 16.3-1
+Installing bash 5.3-3
+Installing gdb 16.3-2
 Installed without conflicts.
-missing program: /usr/bin/gcore needs /usr/bin/bash
-missing program: /usr/bin/gdb-add-index needs /bin/sh
-missing program: /usr/bin/gstack needs /usr/bin/bash
-Add the packages with these files to depends.
+== installation for the next recipes
+  gdb 16.3-2
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/include/ansidecl.h belongs to binutils and gdb
+emperor: /usr/include/bfd.h belongs to binutils and gdb
+emperor: /usr/include/bfdlink.h belongs to binutils and gdb
+emperor: /usr/include/ctf-api.h belongs to binutils and gdb
+emperor: /usr/include/ctf.h belongs to binutils and gdb
+emperor: /usr/include/diagnostics.h belongs to binutils and gdb
+emperor: /usr/include/dis-asm.h belongs to binutils and gdb
+emperor: /usr/include/plugin-api.h belongs to binutils and gdb
+emperor: /usr/include/sframe-api.h belongs to binutils and gdb
+emperor: /usr/include/sframe.h belongs to binutils and gdb
+emperor: /usr/include/symcat.h belongs to binutils and gdb
+emperor: /usr/share/info/bfd.info belongs to binutils and gdb
+emperor: /usr/share/info/ctf-spec.info belongs to binutils and gdb
+emperor: /usr/share/info/sframe-spec.info belongs to binutils and gdb
+emperor: nothing was changed

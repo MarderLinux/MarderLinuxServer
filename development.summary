@@ -1,9 +1,8 @@
-commit c6fad3d8e26a787d5fbe50defcde4fbe7df94fd6
-ok 45, failed 3
+commit 9d82e0a816a280ea80bd31cfd350a1365a2f8d18
+ok 48, failed 1
 
-failed ccache 4.13.6-1 failed at: check of the recipe
-failed gdb 16.3-1 failed at: test in a clean system
-failed valgrind 3.25.1-1 failed at: test in a clean system
+failed gdb 16.3-2 failed at: installation for the next recipes
+ok ccache 4.13.6-2 
 ok doxygen 1.18.0-1 
 ok libyaml 0.2.7-1 
 ok patchelf 0.19.3-1 
@@ -49,3 +48,5 @@ ok python-urllib3 2.8.1-1
 ok python-werkzeug 3.1.8-1 
 ok python-wheel 0.48.0-1 
 ok ruby 4.0.10-1 
+ok valgrind 3.25.1-2 
+ok xxhash 0.8.3-1 

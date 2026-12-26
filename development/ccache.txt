@@ -1,6 +1,4 @@
-status: failed
-version: 4.13.6-1
-failed at: check of the recipe
-
-== check of the recipe
-ccache: there is no recipe xxhash in depends
+status: ok
+version: 4.13.6-2
+package: ccache-4.13.6-2-x86_64.emperor.tar.zst, 733355 bytes, 2 files
+program: /usr/bin/ccache --version gives 0: ccache version 4.13.6
