@@ -1,7 +1,4 @@
-status: failed
-version: 1.7.2-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-libebml is not installed
+status: ok
+version: 1.7.2-2
+package: libmatroska-1.7.2-2-x86_64.emperor.tar.zst, 31515 bytes, 36 files
+package: libmatroska-libs-1.7.2-2-x86_64.emperor.tar.zst, 152924 bytes, 2 files
