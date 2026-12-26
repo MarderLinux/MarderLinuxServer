@@ -1,0 +1,4 @@
+make
+pkgconf
+sdl2-compat
+libglvnd

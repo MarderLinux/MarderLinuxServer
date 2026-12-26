@@ -1,0 +1,10 @@
+sdl2-compat
+iir
+opusfile
+libpng
+zlib
+speexdsp
+libglvnd
+alsa-lib
+glibc
+gcc-libs

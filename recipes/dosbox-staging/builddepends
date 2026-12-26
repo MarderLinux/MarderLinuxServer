@@ -1,0 +1,11 @@
+meson
+ninja
+pkgconf
+sdl2-compat
+iir
+opusfile
+libpng
+zlib
+speexdsp
+libglvnd
+alsa-lib

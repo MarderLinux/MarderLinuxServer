@@ -1,0 +1,5 @@
+cmake
+pkgconf
+sdl2-compat
+libpng
+zlib

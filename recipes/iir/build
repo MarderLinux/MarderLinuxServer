@@ -1,0 +1,3 @@
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DIIR1_BUILD_TESTING=OFF -DIIR1_BUILD_DEMO=OFF -DIIR1_INSTALL_STATIC=OFF
+cmake --build build --parallel "${JOBS:-2}"
+DESTDIR="$1" cmake --install build

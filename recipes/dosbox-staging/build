@@ -1,0 +1,3 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Duse_zlib_ng=false -Duse_sdl2_net=false -Duse_slirp=false -Duse_fluidsynth=false -Duse_mt32emu=false
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild
