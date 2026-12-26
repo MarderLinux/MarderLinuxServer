@@ -1,0 +1,3 @@
+status: ok
+version: 0.9.5-1
+package: libigloo-0.9.5-1-x86_64.emperor.tar.zst, 66307 bytes, 19 files
