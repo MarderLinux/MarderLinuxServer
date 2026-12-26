@@ -1,0 +1,4 @@
+status: ok
+version: 1.19-1
+package: enca-1.19-1-x86_64.emperor.tar.zst, 117974 bytes, 19 files
+program: /usr/bin/enca --version gives 0: enca 1.19

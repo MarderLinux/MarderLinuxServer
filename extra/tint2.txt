@@ -1,0 +1,124 @@
+status: failed
+version: 17.1.3-1
+failed at: build
+
+ 1148 |                          "Last update finished %s ago (took %s). Next update starting in %s.",
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1149 |                          time_to_string((int)(now - backend->last_update_finish_time), tmp_buf1, strlen_const(tmp_buf1)),
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1150 |                          time_to_string((int)backend->last_update_duration, tmp_buf2, strlen_const(tmp_buf2)),
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1151 |                          time_to_string((int)(backend->interval - (now - backend->last_update_finish_time)),
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1152 |                                         tmp_buf3, strlen_const(tmp_buf3)));
+      |                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[33/76] Building C object CMakeFiles/tint2.dir/src/util/fps_distribution.c.o
+[34/76] Building C object CMakeFiles/tint2.dir/src/util/strnatcmp.c.o
+[35/76] Building C object CMakeFiles/tint2.dir/src/util/cache.c.o
+[36/76] Building C object CMakeFiles/tint2.dir/src/util/color.c.o
+[37/76] Building C object CMakeFiles/tint2.dir/src/util/strlcat.c.o
+[38/76] Building C object CMakeFiles/tint2.dir/src/util/print.c.o
+[39/76] Building C object CMakeFiles/tint2.dir/src/util/gradient.c.o
+[40/76] Building C object CMakeFiles/tint2.dir/src/util/area.c.o
+[41/76] Building C object CMakeFiles/tint2.dir/src/util/test.c.o
+/build/work/tint2/build/src/util/test.c: In function 'run_all_tests':
+/build/work/tint2/build/src/util/test.c:134:23: warning: variable 'succeeded' set but not used [-Wunused-but-set-variable=]
+  134 |     size_t count = 0, succeeded = 0, failed = 0;
+      |                       ^~~~~~~~~
+[42/76] Building C object CMakeFiles/tint2.dir/src/util/common.c.o
+/build/work/tint2/build/src/util/common.c: In function 'load_image':
+/build/work/tint2/build/src/util/common.c:812:21: warning: 'rsvg_handle_get_pixbuf' is deprecated: Use 'rsvg_handle_get_pixbuf_and_error' instead [-Wdeprecated-declarations]
+  812 |                     GdkPixbuf *pixbuf = rsvg_handle_get_pixbuf(svg);
+      |                     ^~~~~~~~~
+In file included from /usr/include/librsvg-2.0/librsvg/rsvg.h:1338,
+                 from /build/work/tint2/build/src/util/common.c:48:
+/usr/include/librsvg-2.0/librsvg/rsvg-pixbuf.h:55:12: note: declared here
+   55 | GdkPixbuf *rsvg_handle_get_pixbuf (RsvgHandle *handle);
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+[43/76] Building C object CMakeFiles/tint2.dir/src/util/uevent.c.o
+[44/76] Building C object CMakeFiles/tint2.dir/src/battery/battery.c.o
+/build/work/tint2/build/src/battery/battery.c: In function 'battery_action':
+/build/work/tint2/build/src/battery/battery.c:497:9: warning: variable 'cmd_sink' set but not used [-Wunused-but-set-variable=]
+  497 |     int cmd_sink = -1;
+      |         ^~~~~~~~
+[45/76] Building C object CMakeFiles/tint2.dir/src/battery/linux.c.o
+/build/work/tint2/build/src/battery/linux.c: In function 'file_get_contents':
+/build/work/tint2/build/src/battery/linux.c:84:11: warning: variable 'p' set but not used [-Wunused-but-set-variable=]
+   84 |     char *p = data;
+      |           ^
+In file included from /usr/include/glib-2.0/glib/giochannel.h:36,
+                 from /usr/include/glib-2.0/glib.h:56,
+                 from /build/work/tint2/build/src/util/common.h:12,
+                 from /build/work/tint2/build/src/battery/linux.c:25:
+/build/work/tint2/build/src/battery/linux.c: In function 'battery_os_tooltip':
+/usr/include/glib-2.0/glib/gstring.h:80:5: warning: ignoring return value of 'g_string_free_and_steal' declared with attribute 'warn_unused_result' [-Wunused-result]
+   76 |   (__builtin_constant_p (free_segment) ?        \
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   77 |     ((free_segment) ?                           \
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   78 |       (g_string_free) ((str), (free_segment)) : \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   79 |       g_string_free_and_steal (str))            \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   80 |     :                                           \
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   81 |     (g_string_free) ((str), (free_segment)))
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/tint2/build/src/battery/linux.c:570:5: note: in expansion of macro 'g_string_free'
+  570 |     g_string_free(tooltip, FALSE);
+      |     ^~~~~~~~~~~~~
+[46/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/config-keys.c.o
+[47/76] Building C object CMakeFiles/tint2.dir/src/util/window.c.o
+/build/work/tint2/build/src/util/window.c: In function 'get_window_monitor':
+/build/work/tint2/build/src/util/window.c:190:23: warning: 'w' may be used uninitialized [-Wmaybe-uninitialized]
+  190 |         int commonx = get_interval_overlap(x, x + w, server.monitors[i].x, server.monitors[i].x + server.monitors[i].width);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/tint2/build/src/util/window.c:183:15: note: 'w' was declared here
+  183 |     int x, y, w, h;
+      |               ^
+/build/work/tint2/build/src/util/window.c:191:23: warning: 'h' may be used uninitialized [-Wmaybe-uninitialized]
+  191 |         int commony = get_interval_overlap(y, y + h, server.monitors[i].y, server.monitors[i].y + server.monitors[i].height);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/tint2/build/src/util/window.c:183:18: note: 'h' was declared here
+  183 |     int x, y, w, h;
+      |                  ^
+[48/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/bt.c.o
+[49/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/strnatcmp.c.o
+[50/76] Building C object CMakeFiles/tint2.dir/src/util/timer.c.o
+[51/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/cache.c.o
+[52/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/print.c.o
+[53/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/test.c.o
+/build/work/tint2/build/src/util/test.c: In function 'run_all_tests':
+/build/work/tint2/build/src/util/test.c:134:23: warning: variable 'succeeded' set but not used [-Wunused-but-set-variable=]
+  134 |     size_t count = 0, succeeded = 0, failed = 0;
+      |                       ^~~~~~~~~
+[54/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/signals.c.o
+[55/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/config.c.o
+[56/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/strlcat.c.o
+[57/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/common.c.o
+[58/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/launcher/apps-common.c.o
+[59/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/server.c.o
+[60/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/md4.c.o
+[61/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/launcher/icon-theme-common.c.o
+[62/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/__/util/timer.c.o
+[63/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/main.c.o
+[64/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/theme_view.c.o
+[65/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/background_gui.c.o
+[66/76] Linking C executable tint2
+[67/76] Linking C executable tint2-send
+[68/76] Generating fr.gmo
+[69/76] Generating hr.gmo
+[70/76] Generating pl.gmo
+[71/76] Generating ru.gmo
+[72/76] Generating sr.gmo
+[73/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/gradient_gui.c.o
+[74/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/properties_rw.c.o
+[75/76] Building C object src/tint2conf/CMakeFiles/tint2conf.dir/properties.c.o
+[76/76] Linking C executable src/tint2conf/tint2conf
+FAILED: [code=1] src/tint2conf/tint2conf 
+: && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -pthread -Wl,--dependency-file=src/tint2conf/CMakeFiles/tint2conf.dir/link.d src/tint2conf/CMakeFiles/tint2conf.dir/__/config-keys.c.o src/tint2conf/CMakeFiles/tint2conf.dir/__/util/common.c.o src/tint2conf/CMakeFiles/tint2conf.dir/__/util/bt.c.o src/tint2conf/CMakeFiles/tint2conf.dir/__/util/strnatcmp.c.o src/tint2conf/CMakeFiles/tint2conf.dir/__/util/cache
+/usr/bin/ld: src/tint2conf/CMakeFiles/tint2conf.dir/__/util/common.c.o: undefined reference to symbol 'log10@@GLIBC_2.2.5'
+/usr/bin/ld: /lib64/libm.so.6: error adding symbols: DSO missing from command line
+collect2: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.
+emperor-build: tint2: build failed

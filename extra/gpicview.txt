@@ -1,0 +1,4 @@
+status: ok
+version: 0.3.1-1
+package: gpicview-0.3.1-1-x86_64.emperor.tar.zst, 146811 bytes, 73 files
+program: /usr/bin/gpicview --version gives 1: option parsing failed: Cannot open display: 

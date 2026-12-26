@@ -2,6 +2,51 @@ status: failed
 version: 4.19.2-1
 failed at: test in a clean system
 
+  209 |   STRCPY(ssaddr, saddr0);
+      |   ^~~~~~
+In file included from src/client/ns_turn_msg.h:38,
+                 from src/client/ns_turn_msg.c:35:
+src/client/ns_turn_msg.c: In function 'convert_oauth_key_data':
+src/ns_turn_defs.h:248:9: warning: 'strncpy' output may be truncated copying 129 bytes from a string of length 479 [-Wstringop-truncation]
+  248 |         strncpy((char *)(dst), (const char *)(src), szdst);                                                            \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/client/ns_turn_msg.c:2414:5: note: in expansion of macro 'STRCPY'
+ 2414 |     STRCPY(key->kid, oakd->kid);
+      |     ^~~~~~
+In file included from src/client/ns_turn_ioaddr.h:38,
+                 from src/server/ns_turn_ratelimit.h:41,
+                 from src/server/ns_turn_server.h:38,
+                 from src/server/ns_turn_server.c:35:
+In function 'inc_quota',
+    inlined from 'inc_quota' at src/server/ns_turn_server.c:250:12:
+src/ns_turn_defs.h:248:9: warning: 'strncpy' specified bound 509 equals destination size [-Wstringop-truncation]
+  248 |         strncpy((char *)(dst), (const char *)(src), szdst);                                                            \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/server/ns_turn_server.c:265:7: note: in expansion of macro 'STRCPY'
+  265 |       STRCPY(ss->username, username);
+      |       ^~~~~~
+src/server/ns_turn_server.c: In function 'check_stun_auth.part.0':
+src/ns_turn_defs.h:248:9: warning: 'strncpy' output may be truncated copying 25 bytes from a string of length 763 [-Wstringop-truncation]
+  248 |         strncpy((char *)(dst), (const char *)(src), szdst);                                                            \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/server/ns_turn_server.c:3871:13: note: in expansion of macro 'STRCPY'
+ 3871 |             STRCPY(ss->nonce, nonce);
+      |             ^~~~~~
+src/server/ns_turn_server.c: In function 'turn_session_info_copy_from':
+src/ns_turn_defs.h:248:9: warning: 'strncpy' specified bound 17 equals destination size [-Wstringop-truncation]
+  248 |         strncpy((char *)(dst), (const char *)(src), szdst);                                                            \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/server/ns_turn_server.c:618:7: note: in expansion of macro 'STRCPY'
+  618 |       STRCPY(tsi->tls_method, get_ioa_socket_tls_method(ss->client_socket));
+      |       ^~~~~~
+src/ns_turn_defs.h:248:9: warning: 'strncpy' specified bound 65 equals destination size [-Wstringop-truncation]
+  248 |         strncpy((char *)(dst), (const char *)(src), szdst);                                                            \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/server/ns_turn_server.c:619:7: note: in expansion of macro 'STRCPY'
+  619 |       STRCPY(tsi->tls_cipher, get_ioa_socket_tls_cipher(ss->client_socket));
+      |       ^~~~~~
+cd bin; ln -s turnserver turnadmin
+install -d /build/work/coturn/stage/usr
 install -d /build/work/coturn/stage/usr/bin
 install -d /build/work/coturn/stage/var/lib/coturn
 install -d /build/work/coturn/stage/usr/share/man/man1
@@ -51,74 +96,29 @@ install -p -m 0644 include/turn/ns_turn_defs.h /build/work/coturn/stage/usr/incl
 cat /build/work/coturn/stage/usr/share/doc/turnserver/postinstall.txt
 See docs folder or go to https://github.com/coturn/coturn/docs/PostInstall.md/build/output/coturn-4.19.2-1-x86_64.emperor.tar.zst
 == test in a clean system
+  ncurses 6.6-1
+  bash 5.3-3
   openssl 3.5.10-1
   libevent 2.1.13-1
-  ncurses 6.6-1
   readline 8.3-2
   zlib 1.4-1
   sqlite 3.55.0-1
   coturn 4.19.2-1
-7 packages, 6.8 MB to fetch at most
+8 packages, 9.0 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
 Installing openssl 3.5.10-1
 Installing libevent 2.1.13-1
-Installing ncurses 6.6-1
 Installing readline 8.3-2
 Installing zlib 1.4-1
 Installing sqlite 3.55.0-1
 Installing coturn 4.19.2-1
 Installed without conflicts.
-missing program: /usr/share/examples/turnserver/scripts/basic/dos_attack.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/basic/relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/basic/tcp_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/basic/tcp_client_c2c_tcp_relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/basic/udp_c2c_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/basic/udp_client.sh needs /bin/sh
 missing program: /usr/share/examples/turnserver/scripts/dtls_plaintext/turn_over_dtls.py needs /usr/bin/python3
-missing program: /usr/share/examples/turnserver/scripts/loadbalance/master_relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/loadbalance/slave_relay_1.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/loadbalance/slave_relay_2.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/loadbalance/tcp_c2c_tcp_relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/loadbalance/udp_c2c.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_dos_attack.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_dtls_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_dtls_client_cert.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_relay_cert.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_sctp_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tcp_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tcp_client_c2c_tcp_relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tls_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tls_client_c2c_tcp_relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tls_client_cert.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_udp_c2c.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_udp_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_mongo.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_mysql.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_mysql_ssl.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_psql.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_redis.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_sqlite.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_dtls_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_tcp_client.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_tls_client_c2c_tcp_relay.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_udp_client.sh needs /bin/sh
 missing program: /usr/share/examples/turnserver/scripts/mobility_quota_flood.py needs /usr/bin/python3
 missing program: /usr/share/examples/turnserver/scripts/mobility_resume_flood.py needs /usr/bin/python3
-missing program: /usr/share/examples/turnserver/scripts/oauth.sh needs /bin/bash
-missing program: /usr/share/examples/turnserver/scripts/pack.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/peer.sh needs /bin/sh
 missing program: /usr/share/examples/turnserver/scripts/relay_ttl_probe.py needs /usr/bin/python3
-missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_mongo.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_mysql.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_psql.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_redis.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_sqlite.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/restapi/secure_udp_client_with_secret.sh needs /bin/sh
 missing program: /usr/share/examples/turnserver/scripts/restapi/shared_secret_maintainer.pl needs /usr/bin/perl
-missing program: /usr/share/examples/turnserver/scripts/selfloadbalance/secure_dos_attack.sh needs /bin/sh
-missing program: /usr/share/examples/turnserver/scripts/selfloadbalance/secure_relay.sh needs /bin/sh
 missing program: /usr/share/examples/turnserver/scripts/stateless_binding_probe.py needs /usr/bin/python3
 missing program: /usr/share/examples/turnserver/scripts/stateless_nonce_forged_mi.py needs /usr/bin/python3
 Add the packages with these files to depends.

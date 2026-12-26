@@ -1,6 +1,4 @@
-status: failed
+status: ok
 version: 1.12-1
-failed at: check of the recipe
-
-== check of the recipe
-redshift: there is no recipe libdrm in depends
+package: redshift-1.12-1-x86_64.emperor.tar.zst, 132905 bytes, 41 files
+program: /usr/bin/redshift --version gives 1: /usr/bin/redshift: invalid option -- '-'

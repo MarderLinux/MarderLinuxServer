@@ -1,7 +1,5 @@
-status: failed
+status: ok
 version: 1.4.5-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-cracklib is not installed
+package: libpwquality-1.4.5-1-x86_64.emperor.tar.zst, 92860 bytes, 65 files
+program: /usr/bin/pwmake --version gives 4: Usage: pwmake <entropy-bits>
+program: /usr/bin/pwscore --version gives 4: Error: Could not obtain the password to be scored

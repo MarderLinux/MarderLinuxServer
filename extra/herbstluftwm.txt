@@ -1,0 +1,5 @@
+status: ok
+version: 0.9.6-1
+package: herbstluftwm-0.9.6-1-x86_64.emperor.tar.zst, 907559 bytes, 34 files
+program: /usr/bin/herbstclient --version gives 0: herbstclient 0.9.6
+program: /usr/bin/herbstluftwm --version gives 0: herbstluftwm 0.9.6

@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.0-1
+package: scrot-2.0.0-1-x86_64.emperor.tar.zst, 82185 bytes, 12 files
+program: /usr/bin/scrot --version gives 0: scrot version 2.0.0

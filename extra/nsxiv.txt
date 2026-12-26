@@ -1,0 +1,41 @@
+status: failed
+version: 34-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  fontconfig 2.18.4-1
+  libtiff 4.7.2-1
+  libwebp 1.6.0-2
+  libxrender 0.9.13-1
+  libxft 2.3.9-1
+5 packages, 1.4 MB to fetch at most
+Fetching fontconfig 2.18.4-1
+Fetching libtiff 4.7.2-1
+Fetching libwebp 1.6.0-2
+Fetching libxrender 0.9.13-1
+Fetching libxft 2.3.9-1
+Installing fontconfig 2.18.4-1
+Installing libtiff 4.7.2-1
+Installing libwebp 1.6.0-2
+Installing libxrender 0.9.13-1
+Installing libxft 2.3.9-1
+== sources
+== build
+GEN config.h
+cp config.def.h config.h
+CC autoreload.o
+CC commands.o
+c99 -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o autoreload.o autoreload.c
+make: c99: No such file or directory
+make: *** [Makefile:35: autoreload.o] Error 127
+make: *** Waiting for unfinished jobs....
+c99 -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o commands.o commands.c
+make: c99: No such file or directory
+make: *** [Makefile:35: commands.o] Error 127
+CC image.o
+c99 -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o image.o image.c
+make: c99: No such file or directory
+make: *** [Makefile:35: image.o] Error 127
+GEN version.h
+emperor-build: nsxiv: build failed

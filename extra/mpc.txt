@@ -1,0 +1,113 @@
+status: failed
+version: 0.36-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+  libmpdclient 2.27-1
+1 packages, 0.1 MB to fetch at most
+Fetching libmpdclient 2.27-1
+Installing libmpdclient 2.27-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/mpc/build
+Build dir: /build/work/mpc/build/build
+Build type: native build
+Project name: mpc
+Project version: 0.36
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Checking for function "strndup" : YES 
+Checking for function "iconv" : YES 
+Configuring config.h using configuration
+Compiler for C supports link arguments -Wl,--gc-sections: YES 
+Compiler for C supports link arguments -Wl,--icf=all: NO 
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports arguments -Wcast-qual: YES 
+Compiler for C supports arguments -Wdouble-promotion: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES (cached)
+Compiler for C supports arguments -Wvla: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wno-deprecated-declarations: YES 
+Compiler for C supports arguments -ffunction-sections: YES 
+Compiler for C supports arguments -fdata-sections: YES 
+meson.build:87: WARNING: Project targets '>= 0.47' but uses feature introduced in '0.54.0': fallback arg in dependency.
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency libmpdclient found: YES 2.27
+Build targets in project: 1
+WARNING: Project specifies a minimum meson_version '>= 0.47' but uses features which were added in newer versions:
+ * 0.54.0: {'fallback arg in dependency'}
+
+mpc 0.36
+
+  User defined options
+    buildtype    : release
+    documentation: disabled
+    libdir       : lib
+    libexecdir   : lib
+    localstatedir: /var
+    prefix       : /usr
+    sbindir      : bin
+    sysconfdir   : /etc
+    test         : false
+    wrap_mode    : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `build'
+[1/27] Compiling C object mpc.p/src_password.c.o
+[2/27] Compiling C object mpc.p/src_list.c.o
+[3/27] Compiling C object mpc.p/src_status.c.o
+[4/27] Compiling C object mpc.p/src_main.c.o
+[5/27] Compiling C object mpc.p/src_song_format.c.o
+[6/27] Compiling C object mpc.p/src_args.c.o
+[7/27] Compiling C object mpc.p/src_format.c.o
+[8/27] Compiling C object mpc.p/src_audio_format.c.o
+[9/27] Compiling C object mpc.p/src_status_format.c.o
+[10/27] Compiling C object mpc.p/src_tags.c.o
+[11/27] Compiling C object mpc.p/src_util.c.o
+[12/27] Compiling C object mpc.p/src_binary.c.o
+[13/27] Compiling C object mpc.p/src_sticker.c.o
+[14/27] Compiling C object mpc.p/src_output.c.o
+[15/27] Compiling C object mpc.p/src_queue.c.o
+[16/27] Compiling C object mpc.p/src_tab.c.o
+[17/27] Compiling C object mpc.p/src_idle.c.o
+[18/27] Compiling C object mpc.p/src_message.c.o
+[19/27] Compiling C object mpc.p/src_neighbors.c.o
+[20/27] Compiling C object mpc.p/src_mount.c.o
+[21/27] Compiling C object mpc.p/src_path.c.o
+[22/27] Compiling C object mpc.p/src_search.c.o
+[23/27] Compiling C object mpc.p/src_group.c.o
+[24/27] Compiling C object mpc.p/src_options.c.o
+[25/27] Compiling C object mpc.p/src_charset.c.o
+[26/27] Compiling C object mpc.p/src_command.c.o
+[27/27] Linking target mpc
+ninja: Entering directory `build'
+[0/1] Installing files
+Installing mpc to /build/work/mpc/stage/usr/bin
+Installing /build/work/mpc/build/AUTHORS to /build/work/mpc/stage/usr/share/doc/mpc
+Installing /build/work/mpc/build/COPYING to /build/work/mpc/stage/usr/share/doc/mpc
+Installing /build/work/mpc/build/NEWS to /build/work/mpc/stage/usr/share/doc/mpc
+Installing /build/work/mpc/build/README.rst to /build/work/mpc/stage/usr/share/doc/mpc
+Installing /build/work/mpc/build/contrib/mpd-m3u-handler.sh to /build/work/mpc/stage/usr/share/doc/mpc/contrib
+Installing /build/work/mpc/build/contrib/mpd-pls-handler.sh to /build/work/mpc/stage/usr/share/doc/mpc/contrib
+Installing /build/work/mpc/build/contrib/mpc-completion.bash to /build/work/mpc/stage/usr/share/doc/mpc/contrib
+/build/output/mpc-0.36-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libmpdclient 2.27-1
+  mpc 0.36-1
+2 packages, 0.1 MB to fetch at most
+Installing libmpdclient 2.27-1
+Installing mpc 0.36-1
+Installed without conflicts.
+missing program: /usr/share/doc/mpc/contrib/mpd-m3u-handler.sh needs /bin/sh
+missing program: /usr/share/doc/mpc/contrib/mpd-pls-handler.sh needs /bin/sh
+Add the packages with these files to depends.

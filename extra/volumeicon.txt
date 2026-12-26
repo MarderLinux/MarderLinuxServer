@@ -1,0 +1,4 @@
+status: ok
+version: 0.5.1-1
+package: volumeicon-0.5.1-1-x86_64.emperor.tar.zst, 56966 bytes, 39 files
+program: /usr/bin/volumeicon --version gives 1: Cannot open display: 

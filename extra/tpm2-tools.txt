@@ -1,7 +1,5 @@
-status: failed
+status: ok
 version: 5.8-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-tpm2-tss is not installed
+package: tpm2-tools-5.8-1-x86_64.emperor.tar.zst, 368768 bytes, 182 files
+program: /usr/bin/tpm2 --version gives 0: tool="/usr/bin/tpm2" version="5.8" tctis="libtss2-tctildr" tcti-default=tcti-device
+program: /usr/bin/tss2 --version gives 1: --version: unknown tool. Available tss2 commands:

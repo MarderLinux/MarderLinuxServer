@@ -1,0 +1,9 @@
+status: ok
+version: 1.4.3-1
+package: vorbis-tools-1.4.3-1-x86_64.emperor.tar.zst, 329880 bytes, 37 files
+program: /usr/bin/ogg123 --version gives 0: ogg123 from vorbis-tools 1.4.3
+program: /usr/bin/oggdec --version gives 0: oggdec from vorbis-tools 1.4.3
+program: /usr/bin/oggenc --version gives 0: oggenc from vorbis-tools 1.4.3
+program: /usr/bin/ogginfo --version gives 1: /usr/bin/ogginfo: invalid option -- '-'
+program: /usr/bin/vcut --version gives 1: Usage: vcut infile.ogg outfile1.ogg outfile2.ogg [cutpoint | +cuttime]
+program: /usr/bin/vorbiscomment --version gives 0: vorbiscomment from vorbis-tools 1.4.3

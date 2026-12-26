@@ -1,0 +1,4 @@
+status: ok
+version: 2.8.0-1
+package: catimg-2.8.0-1-x86_64.emperor.tar.zst, 44982 bytes, 3 files
+program: /usr/bin/catimg --version gives 1: Usage: catimg [-hct] [-w width | -H height] [-l loops] [-r resolution] image-file

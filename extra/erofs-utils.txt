@@ -2,10 +2,6 @@ status: failed
 version: 1.9.4-1
 failed at: test in a clean system
 
-Making all in contrib
-make[2]: Entering directory '/build/work/erofs-utils/build/contrib'
-gcc -DHAVE_CONFIG_H -I. -I..   -DNDEBUG -Wall -I../include -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -MT stress-stress.o -MD -MP -MF .deps/stress-stress.Tpo -c -o stress-stress.o `test -f 'stress.c' || echo './'`stress.c
-mv -f .deps/stress-stress.Tpo .deps/stress-stress.Po
 /bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -I../include -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64   -o stress stress-stress.o  -lpthread 
 libtool: link: gcc -Wall -I../include -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -o stress stress-stress.o  -lpthread
 make[2]: Leaving directory '/build/work/erofs-utils/build/contrib'
@@ -98,8 +94,10 @@ make[1]: Leaving directory '/build/work/erofs-utils/build'
   readline 8.3-2
   systemd-libs 263-6
   util-linux 2.42.4-3
+  xz 5.8.5-1
+  zstd 1.6.0-1
   erofs-utils 1.9.4-1
-10 packages, 7.7 MB to fetch at most
+12 packages, 8.6 MB to fetch at most
 Installing fuse3 3.18.3-1
 Installing lz4 1.11.1-1
 Installing zlib 1.4-1
@@ -109,16 +107,18 @@ Installing ncurses 6.6-1
 Installing readline 8.3-2
 Installing systemd-libs 263-6
 Installing util-linux 2.42.4-3
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
 Installing erofs-utils 1.9.4-1
 Installed without conflicts.
 missing library: /usr/bin/dump.erofs
-/usr/bin/dump.erofs: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/dump.erofs: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/erofsfuse
-/usr/bin/erofsfuse: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/erofsfuse: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/fsck.erofs
-/usr/bin/fsck.erofs: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/fsck.erofs: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/mkfs.erofs
-/usr/bin/mkfs.erofs: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/mkfs.erofs: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/mount.erofs
-/usr/bin/mount.erofs: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/mount.erofs: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

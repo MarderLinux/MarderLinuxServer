@@ -1,6 +1,4 @@
-status: failed
+status: ok
 version: 3.4.0-1
-failed at: check of the recipe
-
-== check of the recipe
-nvtop: there is no recipe libdrm in depends
+package: nvtop-3.4.0-1-x86_64.emperor.tar.zst, 144755 bytes, 6 files
+program: /usr/bin/nvtop --version gives 0: nvtop version 3.4.0

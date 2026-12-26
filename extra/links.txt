@@ -1,0 +1,4 @@
+status: ok
+version: 2.30-1
+package: links-2.30-1-x86_64.emperor.tar.zst, 790583 bytes, 3 files
+program: /usr/bin/links --version gives 3: Unknown option --version

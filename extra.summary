@@ -1,67 +1,94 @@
-commit 18c384033ceee9362a505bc8114d3963a04d4539
-ok 40, failed 24
+commit d347465492c56b8b6e7c242f1fa955292d89cb13
+ok 76, failed 15
 
-failed byacc 20260126-1 failed at: sources
-failed ccid 1.8.4-1 failed at: packages for building
-failed clamav 1.5.5-1 failed at: test in a clean system
+failed catdoc 0.95-1 failed at: build
+failed cmus 2.13.1-1 failed at: test in a clean system
 failed coturn 4.19.2-1 failed at: test in a clean system
-failed cracklib 2.10.3-1 failed at: test in a clean system
+failed dmenu 5.4-1 failed at: test in a clean system
+failed dwm 6.8-1 failed at: packages for building
 failed erofs-utils 1.9.4-1 failed at: test in a clean system
-failed i3 4.24-1 failed at: check of the recipe
-failed i3lock 2.16-1 failed at: check of the recipe
-failed i3status 2.15-1 failed at: check of the recipe
-failed libpwquality 1.4.5-1 failed at: packages for building
-failed maim 5.8.1-1 failed at: check of the recipe
-failed nvtop 3.4.0-1 failed at: check of the recipe
-failed opensc 0.27.1-1 failed at: packages for building
-failed pcsc-lite 2.5.2-1 failed at: test in a clean system
-failed pdfgrep 2.2.0-1 failed at: check of the recipe
-failed picom 13-1 failed at: check of the recipe
-failed redshift 1.12-1 failed at: check of the recipe
-failed slop 7.7-1 failed at: check of the recipe
-failed sshguard 2.5.1-1 failed at: build
-failed startup-notification 0.12-1 failed at: check of the recipe
-failed tpm2-tools 5.8-1 failed at: packages for building
-failed tpm2-tss 4.1.2-1 failed at: build
-failed unclutter-xfixes 1.6-1 failed at: check of the recipe
-failed xdotool 4.20260303.1-1 failed at: check of the recipe
+failed i3 4.24-1 failed at: build
+failed i3lock 2.16-1 failed at: build
+failed libdnet 1.18.2-1 failed at: build
+failed mpc 0.36-1 failed at: test in a clean system
+failed ndisc6 1.0.9-1 failed at: test in a clean system
+failed nsxiv 34-1 failed at: build
+failed picom 13-1 failed at: test in a clean system
+failed sdparm 1.12-1 failed at: test in a clean system
+failed tint2 17.1.3-1 failed at: build
 ok acpid 2.0.34-1 
 ok aide 0.19.6-1 
 ok arp-scan 1.10.0-1 
 ok bolt 0.9.11-1 
+ok byacc 20260126-1 
+ok catimg 2.8.0-1 
+ok ccid 1.8.4-1 
+ok clamav 1.5.5-1 
 ok conntrack-tools 1.4.9-1 
+ok cracklib 2.10.3-1 
 ok datamash 1.9-1 
 ok dfc 3.1.1-1 
 ok dropbear 2026.95-1 
+ok enca 1.19-1 
 ok f2fs-tools 1.17.0-1 
 ok fping 5.5-1 
+ok giflib 6.1.3-1 
 ok gifsicle 1.100-1 
 ok glm 1.0.3-1 
+ok gpicview 0.3.1-1 
+ok herbstluftwm 0.9.6-1 
+ok html2text 2.4.0-1 
+ok i3status 2.15-1 
+ok imlib2 1.12.6-2 
 ok ipset 7.24-1 
 ok jpegoptim 1.5.7-1 
+ok libao 1.2.2-1 
 ok libconfig 1.8.3-1 
+ok libexif 0.6.26-1 
+ok libnet 1.3-1 
 ok libnetfilter-conntrack 1.1.1-1 
 ok libnetfilter-cthelper 1.0.1-1 
 ok libnetfilter-cttimeout 1.0.1-1 
 ok libnetfilter-queue 1.0.5-1 
 ok libnfnetlink 1.0.2-1 
+ok libpwquality 1.4.5-1 
 ok libsass 3.6.6-1 
+ok links 2.30-1 
 ok lnav 0.14.1-1 
+ok lxappearance 0.6.3-1 
 ok lynis 3.1.7-1 
+ok maim 5.8.1-1 
 ok masscan 1.3.2-1 
 ok mktorrent 1.1-1 
 ok mold 2.39.1-1 
 ok most 5.2.0-1 
 ok net-tools 2.10-1 
 ok ngrep 1.49.0-1 
+ok nvtop 3.4.0-1 
 ok opendoas 6.8.2-1 
+ok opensc 0.27.1-1 
 ok optipng 7.9.1-1 
 ok os-prober 1.85-1 
 ok pam-u2f 1.4.0-1 
+ok pcsc-lite 2.5.2-1 
+ok pdfgrep 2.2.0-1 
 ok ppp 2.5.5-1 
+ok redshift 1.12-1 
 ok sassc 3.6.2-1 
+ok scrot 2.0.0-1 
 ok slang 2.3.3-1 
+ok slock 1.7-1 
+ok slop 7.7-1 
 ok squashfuse 0.6.3-1 
+ok sshguard 2.5.1-1 
 ok sslscan 2.2.4-1 
+ok startup-notification 0.12-1 
 ok tcpreplay 4.6.4-1 
+ok tpm2-tools 5.8-1 
+ok tpm2-tss 4.1.2-1 
+ok unclutter-xfixes 1.6-1 
 ok uthash 2.3.0-1 
+ok volumeicon 0.5.1-1 
+ok vorbis-tools 1.4.3-1 
+ok xdo 0.5.7-1 
+ok xdotool 4.20260303.1-1 

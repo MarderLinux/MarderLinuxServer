@@ -1,6 +1,124 @@
 status: failed
 version: 13-1
-failed at: check of the recipe
+failed at: test in a clean system
 
-== check of the recipe
-picom: there is no recipe libepoxy in depends
+[7/46] Compiling C object src/picom.p/log.c.o
+[8/46] Compiling C object src/picom.p/config_libconfig.c.o
+[9/46] Compiling C object src/picom.p/c2.c.o
+[10/46] Compiling C object src/picom.p/options.c.o
+[11/46] Compiling C object src/picom.p/vblank.c.o
+../src/vblank.c: In function 'check_sgi_video_sync_extension':
+../src/vblank.c:122:23: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  122 |         char *found = strstr(glx_ext, needle);
+      |                       ^~~~~~
+[12/46] Compiling C object src/picom.p/rtkit.c.o
+[13/46] Compiling C object src/picom.p/x.c.o
+[14/46] Compiling C object src/picom.p/backend_dummy_dummy.c.o
+[15/46] Compiling C object src/picom.p/dbus.c.o
+[16/46] Compiling C object src/picom.p/backend_backend.c.o
+[17/46] Compiling C object src/picom.p/picom.c.o
+[18/46] Compiling C object src/picom.p/backend_driver.c.o
+[19/46] Compiling C object src/picom.p/backend_backend_common.c.o
+[20/46] Compiling C object src/picom.p/backend_gl_egl.c.o
+[21/46] Compiling C object src/picom.p/backend_gl_blur.c.o
+[22/46] Compiling C object src/picom.p/backend_xrender_xrender.c.o
+[23/46] Compiling C object src/picom.p/backend_gl_shaders.c.o
+[24/46] Compiling C object src/picom.p/backend_gl_glx.c.o
+[25/46] Compiling C object src/picom.p/backend_gl_gl_common.c.o
+[26/46] Compiling C object src/picom.p/wm_wm.c.o
+[27/46] Compiling C object src/picom.p/wm_tree.c.o
+[28/46] Compiling C object src/picom.p/renderer_damage.c.o
+[29/46] Compiling C object src/picom.p/renderer_command_builder.c.o
+[30/46] Compiling C object src/picom.p/renderer_layout.c.o
+[31/46] Compiling C object src/picom.p/wm_win.c.o
+[32/46] Compiling C object src/picom.p/transition_preset.c.o
+[33/46] Compiling C object src/picom.p/renderer_renderer.c.o
+[34/46] Compiling C object src/picom.p/transition_curve.c.o
+[35/46] Compiling C object src/picom.p/utils_dynarr.c.o
+[36/46] Compiling C object src/picom.p/utils_cache.c.o
+[37/46] Compiling C object src/picom.p/utils_file_watch.c.o
+[38/46] Compiling C object src/picom.p/utils_kernel.c.o
+[39/46] Compiling C object src/picom.p/utils_misc.c.o
+[40/46] Compiling C object src/picom.p/utils_statistics.c.o
+[41/46] Compiling C object src/picom.p/utils_str.c.o
+[42/46] Compiling C object src/picom.p/utils_process.c.o
+[43/46] Compiling C object src/picom.p/utils_ui.c.o
+[44/46] Compiling C object src/picom.p/transition_script.c.o
+../src/transition/script.c: In function 'parse_op':
+../src/transition/script.c:139:20: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  139 |         char *op = strchr(operators, input_str[0]);
+      |                    ^~~~~~
+../src/transition/script.c: In function 'char_to_op':
+../src/transition/script.c:152:20: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  152 |         char *op = strchr(operators, ch);
+      |                    ^~~~~~
+[45/46] Compiling C object src/picom.p/transition_generated_script_templates.c.o
+[46/46] Linking target src/picom
+ninja: Entering directory `build'
+[0/1] Installing files
+Linking picom to /build/work/picom/stage/usr/bin/compton
+Linking picom-trans to /build/work/picom/stage/usr/bin/compton-trans
+Installing src/picom to /build/work/picom/stage/usr/bin
+Installing /build/work/picom/build/include/picom/api.h to /build/work/picom/stage/usr/include/picom
+Installing /build/work/picom/build/include/picom/backend.h to /build/work/picom/stage/usr/include/picom
+Installing /build/work/picom/build/bin/picom-trans to /build/work/picom/stage/usr/bin
+Installing /build/work/picom/build/picom.desktop to /build/work/picom/stage/usr/share/applications
+Installing /build/work/picom/build/picom.desktop to /build/work/picom/stage/etc/xdg/autostart
+Installing /build/work/picom/build/build/meson-private/picom-api.pc to /build/work/picom/stage/usr/lib/pkgconfig
+Installing /build/work/picom/build/compton.desktop to /build/work/picom/stage/usr/share/applications
+Installing /build/work/picom/build/media/icons/48x48/compton.png to /build/work/picom/stage/usr/share/icons/hicolor/48x48/apps
+Installing /build/work/picom/build/media/compton.svg to /build/work/picom/stage/usr/share/icons/hicolor/scalable/apps
+Installing symlink pointing to picom to /build/work/picom/stage/usr/bin/picom-inspect
+Running custom install script '/build/work/picom/build/meson/install.sh'
+/build/output/picom-13-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  libconfig 1.8.3-1
+  expat 2.11.0-1
+  systemd-libs 263-6
+  dbus 1.16.6-2
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libglvnd 1.7.1-1
+  libepoxy 1.5.10-1
+  libev 4.33-2
+  zlib 1.4-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  pixman 0.46.4-1
+  xcb-util 0.4.1-1
+  xcb-util-image 0.4.1-1
+  xcb-util-renderutil 0.3.10-1
+  picom 13-1
+23 packages, 9.3 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing libconfig 1.8.3-1
+Installing expat 2.11.0-1
+Installing systemd-libs 263-6
+Installing dbus 1.16.6-2
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libglvnd 1.7.1-1
+Installing libepoxy 1.5.10-1
+Installing libev 4.33-2
+Installing zlib 1.4-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing pixman 0.46.4-1
+Installing xcb-util 0.4.1-1
+Installing xcb-util-image 0.4.1-1
+Installing xcb-util-renderutil 0.3.10-1
+Installing picom 13-1
+Installed without conflicts.
+missing program: /usr/bin/picom-trans needs /bin/sh
+Add the packages with these files to depends.

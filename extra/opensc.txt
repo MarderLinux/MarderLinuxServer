@@ -1,7 +1,15 @@
-status: failed
+status: ok
 version: 0.27.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-pcsc-lite is not installed
+package: opensc-0.27.1-1-x86_64.emperor.tar.zst, 1447340 bytes, 83 files
+program: /usr/bin/cardos-tool --version gives 2: /usr/bin/cardos-tool: unrecognized option '--version'
+program: /usr/bin/cryptoflex-tool --version gives 2: /usr/bin/cryptoflex-tool: unrecognized option '--version'
+program: /usr/bin/dnie-tool --version gives 255: No smart card readers found.
+program: /usr/bin/dtrust-tool --version gives 2: /usr/bin/dtrust-tool: unrecognized option '--version'
+program: /usr/bin/egk-tool --version gives 0: egk-tool 0.27.1
+program: /usr/bin/eidenv --version gives 0: eidenv - Belpic utility version 0.27.1
+program: /usr/bin/gids-tool --version gives 2: /usr/bin/gids-tool: unrecognized option '--version'
+program: /usr/bin/goid-tool --version gives 0: goid-tool 0.27.1
+program: /usr/bin/iasecc-tool --version gives 2: /usr/bin/iasecc-tool: unrecognized option '--version'
+program: /usr/bin/netkey-tool --version gives 1: /usr/bin/netkey-tool: unrecognized option '--version'
+program: /usr/bin/openpgp-tool --version gives 0: openpgp-tool - OpenPGP card utility version 0.27.1
+program: /usr/bin/opensc-asn1 --version gives 0: opensc-asn1 0.27.1

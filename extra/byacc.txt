@@ -1,9 +1,4 @@
-status: failed
+status: ok
 version: 20260126-1
-failed at: sources
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-wrong checksum: https://invisible-mirror.net/archives/byacc/byacc-20260126.tgz has 696ac8cbe41e8f60028133be250d65ee2d8fafbbef6e52fd0c1e05fedfa1201e
+package: byacc-20260126-1-x86_64.emperor.tar.zst, 81855 bytes, 3 files
+program: /usr/bin/byacc --version gives 0: /usr/bin/byacc - 2.0 20260126

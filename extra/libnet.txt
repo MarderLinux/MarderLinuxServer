@@ -1,0 +1,4 @@
+status: ok
+version: 1.3-1
+package: libnet-1.3-1-x86_64.emperor.tar.zst, 100941 bytes, 14 files
+program: /usr/bin/libnet-config --version gives 127: /usr/bin/libnet-config: line 24: cat: command not found

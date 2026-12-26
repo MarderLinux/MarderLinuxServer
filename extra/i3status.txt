@@ -1,6 +1,4 @@
-status: failed
+status: ok
 version: 2.15-1
-failed at: check of the recipe
-
-== check of the recipe
-i3status: there is no recipe alsa-lib in depends
+package: i3status-2.15-1-x86_64.emperor.tar.zst, 60256 bytes, 4 files
+program: /usr/bin/i3status --version gives 0: i3status 2.15-non-git © 2008 Michael Stapelberg and contributors
