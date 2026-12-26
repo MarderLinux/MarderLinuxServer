@@ -1,13 +1,14 @@
-commit b8ab86d195265879c07a03ca3e47aab77f2842c3
-ok 14, failed 3
+commit a682e62132a6278d18091b240d1618855530d7f8
+ok 16, failed 2
 
-failed brltty 6.9.1-2 failed at: build
-failed espeak-ng 1.52.0-2 failed at: build
-failed speech-dispatcher 0.12.1-2 failed at: packages for building
+failed brltty 6.9.1-3 failed at: test in a clean system
+failed speech-dispatcher 0.12.1-3 failed at: test in a clean system
+ok espeak-ng 1.52.0-3 
 ok graphicsmagick 1.3.50-2 
 ok imagemagick 7.1.2.38-2 
 ok libdotconf 1.4.1-1 
 ok liblouis 3.40.0-2 
+ok libsonic 0.2.0.20210316-1 
 ok libxaw 1.0.16-1 
 ok libxpm 3.5.20-1 
 ok pcaudiolib 1.3-2 

@@ -1,124 +1,124 @@
 status: failed
-version: 6.9.1-2
-failed at: build
+version: 6.9.1-3
+failed at: test in a clean system
 
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./color.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./scr_special.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./scr_frozen.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./scr_help.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./scr_menu.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./brl.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./brl_utils.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./brl_input.c
-./mkdrvtab BrailleDriver brl_driver_  >brl.auto.h
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./brl_base.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./io_log.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./serial.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC  -c ./serial_termios.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_hid.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_devices.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_serial.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_adapters.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_cdc_acm.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_belkin.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_ch341.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_cp2101.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_cp2110.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./usb_ftdi.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC  -c ./usb_linux.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./bluetooth.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./bluetooth_names.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC  -c ./bluetooth_none.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./hid.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./hid_items.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./hid_braille.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC  -c ./hid_linux.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./gio.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./gio_serial.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./gio_usb.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./gio_bluetooth.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./gio_hid.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./gio_null.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./mntpt.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC  -c ./mntpt_mntent.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC  -c ./mntfs_linux.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./crc_generate.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./ihex.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./ezusb.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./spk.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./spk_thread.c
-./mkdrvtab SpeechDriver spk_driver_  >spk.auto.h
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./spk_base.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./spk_input.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./api_control.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./brlapi_server.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./brlapi_keyranges.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC  -c ./auth.c
-gawk -f ./brlapi_keytab.awk -f ../Programs/brl_cmds.awk ../Headers/brl_cmds.h ../Headers/brl_custom.h >brlapi_keytab.auto.h
-for driver in Alva BrailleLite CombiBraille Festival GenericSay ExternalSpeech; \
-do (cd ./../Drivers/Speech/$driver && make module) || exit 1; \
-done
+/usr/bin/install -c -d /build/work/brltty/stage/usr/include/brltty
+for file in ./*-bg.h; do test -f $file && /usr/bin/install -c -m 644 $file /build/work/brltty/stage/usr/include/brltty; done || :
+make[2]: Leaving directory '/build/work/brltty/build/Drivers/Braille/B2G'
+set -- Alva BrailleLite CombiBraille Festival GenericSay ExternalSpeech; \
+for driver do (cd ./../Drivers/Speech/$driver && make install); done
 make[2]: Entering directory '/build/work/brltty/build/Drivers/Speech/Alva'
-gcc -I. -I. -I./../../../Programs -I../../../Programs -I../../../Headers -I./../../.. -I../../..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC '-DDRIVER_NAME=Alva' '-DDRIVER_CODE=al' '-DDRIVER_COMMENT=""' 
-for driver in Linux FileViewer Tmux Screen TerminalEmulator; \
-do (cd ./../Drivers/Screen/$driver && make module) || exit 1; \
-done
-make[2]: Entering directory '/build/work/brltty/build/Drivers/Screen/Linux'
-gcc -I. -I. -I./../../../Programs -I../../../Programs -I../../../Headers -I./../../.. -I../../..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC '-DDRIVER_NAME=Linux' '-DDRIVER_CODE=lx' '-DDRIVER_COMMENT=""'
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -c ./brltty-trtxt.c
-/usr/bin/install -c -d ../../../lib
-gcc -shared   -Wl,-export-dynamic -o ../../../lib/libbrlttysal.so speech.o 
+make[2]: Nothing to be done for 'install'.
 make[2]: Leaving directory '/build/work/brltty/build/Drivers/Speech/Alva'
 make[2]: Entering directory '/build/work/brltty/build/Drivers/Speech/BrailleLite'
-gcc -I. -I. -I./../../../Programs -I../../../Programs -I../../../Headers -I./../../.. -I../../..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC '-DDRIVER_NAME=BrailleLite' '-DDRIVER_CODE=bl' '-DDRIVER_COMME
-/usr/bin/install -c -d ../../../lib
-gcc -shared   -Wl,-export-dynamic -o ../../../lib/libbrlttysbl.so speech.o 
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation  -c ./brltty-ttb.c
+make[2]: Nothing to be done for 'install'.
 make[2]: Leaving directory '/build/work/brltty/build/Drivers/Speech/BrailleLite'
 make[2]: Entering directory '/build/work/brltty/build/Drivers/Speech/CombiBraille'
-gcc -I. -I. -I./../../../Programs -I../../../Programs -I../../../Headers -I./../../.. -I../../..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC '-DDRIVER_NAME=CombiBraille' '-DDRIVER_CODE=cb' '-DDRIVER_COMM
-/usr/bin/install -c -d ../../../lib
-gcc -shared   -Wl,-export-dynamic -o ../../../lib/libbrlttyscb.so speech.o 
+make[2]: Nothing to be done for 'install'.
 make[2]: Leaving directory '/build/work/brltty/build/Drivers/Speech/CombiBraille'
 make[2]: Entering directory '/build/work/brltty/build/Drivers/Speech/Festival'
-gcc -I. -I. -I./../../../Programs -I../../../Programs -I../../../Headers -I./../../.. -I../../..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC '-DDRIVER_NAME=Festival' '-DDRIVER_CODE=fv' '-DDRIVER_COMMENT=
-/usr/bin/install -c -d ../../../lib
-gcc -shared   -Wl,-export-dynamic -o ../../../lib/libbrlttysfv.so speech.o 
+make[2]: Nothing to be done for 'install'.
 make[2]: Leaving directory '/build/work/brltty/build/Drivers/Speech/Festival'
 make[2]: Entering directory '/build/work/brltty/build/Drivers/Speech/GenericSay'
-gcc -I. -I. -I./../../../Programs -I../../../Programs -I../../../Headers -I./../../.. -I../../..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC '-DDRIVER_NAME=GenericSay' '-DDRIVER_CODE=gs' '-DDRIVER_COMMEN
-/usr/bin/install -c -d ../../../lib
-gcc -shared   -Wl,-export-dynamic -o ../../../lib/libbrlttysgs.so speech.o 
+make[2]: Nothing to be done for 'install'.
 make[2]: Leaving directory '/build/work/brltty/build/Drivers/Speech/GenericSay'
 make[2]: Entering directory '/build/work/brltty/build/Drivers/Speech/ExternalSpeech'
-gcc -I. -I. -I./../../../Programs -I../../../Programs -I../../../Headers -I./../../.. -I../../..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC '-DDRIVER_NAME=ExternalSpeech' '-DDRIVER_CODE=xs' '-DDRIVER_CO
-/usr/bin/install -c -d ../../../lib
-gcc -shared   -Wl,-export-dynamic -o ../../../lib/libbrlttysxs.so speech.o 
+make[2]: Nothing to be done for 'install'.
 make[2]: Leaving directory '/build/work/brltty/build/Drivers/Speech/ExternalSpeech'
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./ttb_gnome.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./ttb_louis.c
-/usr/bin/install -c -d ../../../lib
-gcc -shared   -Wl,-export-dynamic -o ../../../lib/libbrlttyxlx.so screen.o 
+set -- Linux FileViewer Tmux Screen TerminalEmulator; \
+for driver do (cd ./../Drivers/Screen/$driver && make install); done
+make[2]: Entering directory '/build/work/brltty/build/Drivers/Screen/Linux'
+make[2]: Nothing to be done for 'install'.
 make[2]: Leaving directory '/build/work/brltty/build/Drivers/Screen/Linux'
 make[2]: Entering directory '/build/work/brltty/build/Drivers/Screen/FileViewer'
-gcc -I. -I. -I./../../../Programs -I../../../Programs -I../../../Headers -I./../../.. -I../../..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC '-DDRIVER_NAME=FileViewer' '-DDRIVER_CODE=fv' '-DDRIVER_COMMEN
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -c ./brltty-ctb.c
-./screen.c: In function 'setScreenContent':
-./screen.c:120:23: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  120 |       wchar_t *next = wcschr(current, WC_C('\n'));
-      |                       ^~~~~~
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -c ./brltty-atb.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -c ./brltty-ktb.c
-gcc -I. -I. -I./../Programs -I../Programs -I../Headers -I./.. -I..   -D_DEFAULT_SOURCE -D_POSIX_C_SOURCE=2 -D_BSD_SOURCE -D_XOPEN_SOURCE=500 -D_XOPEN_SOURCE_EXTENDED -D_GNU_SOURCE -DHAVE_CONFIG_H -O2 -pipe -std=gnu99 -Wall -Werror=format-security -Wno-address-of-packed-member -Wno-stringop-truncation -fPIC -c ./ktb_audit.c
-/usr/bin/install -c -d ../../../lib
-gcc -shared   -Wl,-export-dynamic -o ../../../lib/libbrlttyxfv.so screen.o -ltinfo
-/usr/bin/ld: cannot find -ltinfo: No such file or directory
-collect2: error: ld returned 1 exit status
-make[2]: *** [../../../driver.mk:36: ../../../lib/libbrlttyxfv.so] Error 1
+make[2]: Nothing to be done for 'install'.
 make[2]: Leaving directory '/build/work/brltty/build/Drivers/Screen/FileViewer'
-make[1]: *** [Makefile:1140: screen-drivers] Error 1
-make[1]: *** Waiting for unfinished jobs....
+make[2]: Entering directory '/build/work/brltty/build/Drivers/Screen/Tmux'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/brltty/build/Drivers/Screen/Tmux'
+make[2]: Entering directory '/build/work/brltty/build/Drivers/Screen/Screen'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/brltty/build/Drivers/Screen/Screen'
+make[2]: Entering directory '/build/work/brltty/build/Drivers/Screen/TerminalEmulator'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/brltty/build/Drivers/Screen/TerminalEmulator'
 make[1]: Leaving directory '/build/work/brltty/build/Programs'
-make: *** [Makefile:49: all] Error 2
-emperor-build: brltty: build failed
+/build/output/brltty-6.9.1-3-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  bash 5.3-3
+  perl 5.44.0-1
+  bzip2 1.0.8-1
+  expat 2.11.0-1
+  readline 8.3-2
+  gdbm 1.26-1
+  libffi 3.8.3-1
+  openssl 3.5.10-1
+  zlib 1.4-1
+  sqlite 3.55.0-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  python 3.14.11-2
+  liblouis 3.40.0-2
+  gcc-libs 16.2.0-1
+  icu 78.3-1
+  brltty 6.9.1-3
+22 packages, 56.5 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
+Installing perl 5.44.0-1
+Installing bzip2 1.0.8-1
+Installing expat 2.11.0-1
+Installing readline 8.3-2
+Installing gdbm 1.26-1
+Installing libffi 3.8.3-1
+Installing openssl 3.5.10-1
+Installing zlib 1.4-1
+Installing sqlite 3.55.0-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing python 3.14.11-2
+Installing liblouis 3.40.0-2
+Installing gcc-libs 16.2.0-1
+Installing icu 78.3-1
+Installing brltty 6.9.1-3
+Installed without conflicts.
+missing library: /usr/bin/brltty
+/usr/bin/brltty: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-atb
+/usr/bin/brltty-atb: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-cldr
+/usr/bin/brltty-cldr: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-clip
+/usr/bin/brltty-clip: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-cmdref
+/usr/bin/brltty-cmdref: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-ctb
+/usr/bin/brltty-ctb: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-hid
+/usr/bin/brltty-hid: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-ktb
+/usr/bin/brltty-ktb: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-lsinc
+/usr/bin/brltty-lsinc: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-morse
+/usr/bin/brltty-morse: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-trtxt
+/usr/bin/brltty-trtxt: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-ttb
+/usr/bin/brltty-ttb: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/brltty-tune
+/usr/bin/brltty-tune: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/vstp
+/usr/bin/vstp: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/lib/brltty/brltty-pty
+/usr/lib/brltty/brltty-pty: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

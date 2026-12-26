@@ -1,7 +1,124 @@
 status: failed
-version: 0.12.1-2
-failed at: packages for building
+version: 0.12.1-3
+failed at: test in a clean system
 
-== check of the recipe
-== packages for building
-espeak-ng is not installed
+Making install in doc
+make[2]: Entering directory '/build/work/speech-dispatcher/build/doc'
+make[3]: Entering directory '/build/work/speech-dispatcher/build/doc'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/speech-dispatcher/stage/usr/share/info'
+ /usr/bin/install -c -m 644 ./ssip.info ./speech-dispatcher.info ./spd-say.info ./speech-dispatcher-cs.info '/build/work/speech-dispatcher/stage/usr/share/info'
+ install-info --info-dir='/build/work/speech-dispatcher/stage/usr/share/info' '/build/work/speech-dispatcher/stage/usr/share/info/ssip.info'
+ install-info --info-dir='/build/work/speech-dispatcher/stage/usr/share/info' '/build/work/speech-dispatcher/stage/usr/share/info/speech-dispatcher.info'
+ install-info --info-dir='/build/work/speech-dispatcher/stage/usr/share/info' '/build/work/speech-dispatcher/stage/usr/share/info/spd-say.info'
+ install-info --info-dir='/build/work/speech-dispatcher/stage/usr/share/info' '/build/work/speech-dispatcher/stage/usr/share/info/speech-dispatcher-cs.info'
+make[3]: Leaving directory '/build/work/speech-dispatcher/build/doc'
+make[2]: Leaving directory '/build/work/speech-dispatcher/build/doc'
+make[2]: Entering directory '/build/work/speech-dispatcher/build'
+make[3]: Entering directory '/build/work/speech-dispatcher/build'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/speech-dispatcher/stage/usr/lib/systemd/system'
+ /usr/bin/mkdir -p '/build/work/speech-dispatcher/stage/usr/lib/systemd/user'
+ /usr/bin/mkdir -p '/build/work/speech-dispatcher/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 speech-dispatcher.service speech-dispatcher.socket '/build/work/speech-dispatcher/stage/usr/lib/systemd/user'
+ /usr/bin/install -c -m 644 speech-dispatcherd.service '/build/work/speech-dispatcher/stage/usr/lib/systemd/system'
+ /usr/bin/install -c -m 644 speech-dispatcher.pc '/build/work/speech-dispatcher/stage/usr/lib/pkgconfig'
+make[3]: Leaving directory '/build/work/speech-dispatcher/build'
+make[2]: Leaving directory '/build/work/speech-dispatcher/build'
+make[1]: Leaving directory '/build/work/speech-dispatcher/build'
+/build/output/speech-dispatcher-0.12.1-3-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  alsa-topology-conf 1.2.5.1-1
+  alsa-ucm-conf 1.2.16.1-1
+  alsa-lib 1.2.16.1-1
+  pcaudiolib 1.3-2
+  libsonic 0.2.0.20210316-1
+  espeak-ng 1.52.0-3
+  libdotconf 1.4.1-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  libsndfile 1.2.2-1
+  expat 2.11.0-1
+  dbus 1.16.6-2
+  libpulse 17.0-1
+  gdbm 1.26-1
+  openssl 3.5.10-1
+  sqlite 3.55.0-1
+  python 3.14.11-2
+  speech-dispatcher 0.12.1-3
+31 packages, 32.8 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing alsa-topology-conf 1.2.5.1-1
+Installing alsa-ucm-conf 1.2.16.1-1
+Installing alsa-lib 1.2.16.1-1
+Installing pcaudiolib 1.3-2
+Installing libsonic 0.2.0.20210316-1
+Installing espeak-ng 1.52.0-3
+Installing libdotconf 1.4.1-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libsndfile 1.2.2-1
+Installing expat 2.11.0-1
+Installing dbus 1.16.6-2
+Installing libpulse 17.0-1
+Installing gdbm 1.26-1
+Installing openssl 3.5.10-1
+Installing sqlite 3.55.0-1
+Installing python 3.14.11-2
+Installing speech-dispatcher 0.12.1-3
+No schema files found: doing nothing.
+Installed without conflicts.
+missing library: /usr/bin/spd-say
+/usr/bin/spd-say: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/bin/spdsend
+/usr/bin/spdsend: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/bin/speech-dispatcher
+/usr/bin/speech-dispatcher: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libspeechd.so.2.6.0
+/usr/lib/libspeechd.so.2.6.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libspeechd_module.so.0.0.0
+/usr/lib/libspeechd_module.so.0.0.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher-modules/sd_cicero
+/usr/lib/speech-dispatcher-modules/sd_cicero: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher-modules/sd_dummy
+/usr/lib/speech-dispatcher-modules/sd_dummy: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher-modules/sd_espeak-ng
+/usr/lib/speech-dispatcher-modules/sd_espeak-ng: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher-modules/sd_festival
+/usr/lib/speech-dispatcher-modules/sd_festival: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher-modules/sd_generic
+/usr/lib/speech-dispatcher-modules/sd_generic: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher-modules/sd_openjtalk
+/usr/lib/speech-dispatcher-modules/sd_openjtalk: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher/spd_alsa.so
+/usr/lib/speech-dispatcher/spd_alsa.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher/spd_oss.so
+/usr/lib/speech-dispatcher/spd_oss.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/speech-dispatcher/spd_pulse.so
+/usr/lib/speech-dispatcher/spd_pulse.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
