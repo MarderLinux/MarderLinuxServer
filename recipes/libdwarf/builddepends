@@ -1,0 +1,6 @@
+meson
+ninja
+python
+elfutils
+zlib
+zstd
