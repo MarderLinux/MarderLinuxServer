@@ -1,0 +1,3 @@
+status: ok
+version: 1.10.1-1
+package: python-configargparse-1.10.1-1-any.emperor.tar.zst, 38191 bytes, 3 files

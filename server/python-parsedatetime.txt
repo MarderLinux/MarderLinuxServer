@@ -1,0 +1,3 @@
+status: ok
+version: 2.7-1
+package: python-parsedatetime-2.7-1-any.emperor.tar.zst, 33671 bytes, 17 files

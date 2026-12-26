@@ -1,0 +1,3 @@
+status: ok
+version: 2.1.2-1
+package: python-pyrfc3339-2.1.2-1-any.emperor.tar.zst, 5023 bytes, 8 files

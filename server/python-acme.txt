@@ -1,0 +1,3 @@
+status: ok
+version: 5.12.1-1
+package: python-acme-5.12.1-1-any.emperor.tar.zst, 74056 bytes, 57 files

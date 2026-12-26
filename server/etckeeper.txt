@@ -1,0 +1,4 @@
+status: ok
+version: 1.18.23-1
+package: etckeeper-1.18.23-1-any.emperor.tar.zst, 18371 bytes, 46 files
+program: /usr/bin/etckeeper --version gives 0: Version: 1.18.23

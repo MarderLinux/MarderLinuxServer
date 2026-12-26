@@ -1,0 +1,3 @@
+status: ok
+version: 2.4.0-1
+package: python-josepy-2.4.0-1-any.emperor.tar.zst, 24513 bytes, 13 files

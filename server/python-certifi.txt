@@ -1,0 +1,3 @@
+status: ok
+version: 2026.11.20-1
+package: python-certifi-2026.11.20-1-any.emperor.tar.zst, 120042 bytes, 9 files
