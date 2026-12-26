@@ -1,0 +1,4 @@
+status: ok
+version: 3.4.0-1
+package: python-mistune-3.4.0-1-any.emperor.tar.zst, 51871 bytes, 50 files
+program: /usr/bin/mistune --version gives 0: mistune 3.4.0
