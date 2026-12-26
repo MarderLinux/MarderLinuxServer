@@ -1,6 +1,6 @@
 status: failed
 version: 34-1
-failed at: build
+failed at: test in a clean system
 
 == check of the recipe
 == packages for building
@@ -25,17 +25,99 @@ Installing libxft 2.3.9-1
 GEN config.h
 cp config.def.h config.h
 CC autoreload.o
+gcc -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o autoreload.o autoreload.c
 CC commands.o
-c99 -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o autoreload.o autoreload.c
-make: c99: No such file or directory
-make: *** [Makefile:35: autoreload.o] Error 127
-make: *** Waiting for unfinished jobs....
-c99 -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o commands.o commands.c
-make: c99: No such file or directory
-make: *** [Makefile:35: commands.o] Error 127
 CC image.o
-c99 -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o image.o image.c
-make: c99: No such file or directory
-make: *** [Makefile:35: image.o] Error 127
+gcc -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o image.o image.c
+gcc -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o commands.o commands.c
 GEN version.h
-emperor-build: nsxiv: build failed
+CC main.o
+gcc -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o main.o main.c
+autoreload.c: In function 'arl_add':
+autoreload.c:87:14: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   87 |         base = strrchr(filepath, '/');
+      |              ^
+CC options.o
+gcc -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o options.o options.c
+options.c: In function 'parse_options':
+options.c:265:27: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  265 |                         s = strchr(scalemodes, op.optarg[0]);
+      |                           ^
+CC thumbs.o
+gcc -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o thumbs.o thumbs.c
+CC util.o
+gcc -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o util.o util.c
+CC window.o
+gcc -Wall -pedantic -O2 -DNDEBUG -D_XOPEN_SOURCE=700  -DHAVE_LIBEXIF=1 -DHAVE_LIBFONTS=1  -DHAVE_INOTIFY=1 -I/usr/include/freetype2 -I/usr/include/freetype2   -c -o window.o window.c
+LINK nsxiv
+gcc  -o nsxiv autoreload.o commands.o image.o main.o options.o  thumbs.o util.o window.o -lImlib2 -lX11  -lexif -lXft -lfontconfig  
+INSTALL bin/nsxiv
+mkdir -p /build/work/nsxiv/stage/usr/bin
+cp nsxiv /build/work/nsxiv/stage/usr/bin/
+chmod 755 /build/work/nsxiv/stage/usr/bin/nsxiv
+INSTALL nsxiv.1
+mkdir -p /build/work/nsxiv/stage/usr/share/man/man1
+sed "s!EGPREFIX!/usr/share/doc/nsxiv/examples!g; s!PREFIX!/usr!g; s!VERSION!34!g" \
+	etc/nsxiv.1 >/build/work/nsxiv/stage/usr/share/man/man1/nsxiv.1
+chmod 644 /build/work/nsxiv/stage/usr/share/man/man1/nsxiv.1
+INSTALL share/nsxiv/
+mkdir -p /build/work/nsxiv/stage/usr/share/doc/nsxiv/examples
+cp etc/examples/* /build/work/nsxiv/stage/usr/share/doc/nsxiv/examples
+chmod 755 /build/work/nsxiv/stage/usr/share/doc/nsxiv/examples/*
+/build/output/nsxiv-34-1-x86_64.emperor.tar.zst
+== test in a clean system
+  giflib 6.1.3-1
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libjpeg-turbo 3.2.2-1
+  zlib 1.4-1
+  libpng 1.6.59-2
+  bzip2 1.0.8-1
+  freetype 2.15.0-1
+  xz 5.8.5-1
+  imlib2 1.12.6-2
+  libexif 0.6.26-1
+  expat 2.11.0-1
+  fontconfig 2.18.4-1
+  gcc-libs 16.2.0-1
+  zstd 1.6.0-1
+  libtiff 4.7.2-1
+  libwebp 1.6.0-2
+  libxrender 0.9.13-1
+  libxft 2.3.9-1
+  nsxiv 34-1
+24 packages, 7.8 MB to fetch at most
+Installing giflib 6.1.3-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libjpeg-turbo 3.2.2-1
+Installing zlib 1.4-1
+Installing libpng 1.6.59-2
+Installing bzip2 1.0.8-1
+Installing freetype 2.15.0-1
+Installing xz 5.8.5-1
+Installing imlib2 1.12.6-2
+Installing libexif 0.6.26-1
+Installing expat 2.11.0-1
+Installing fontconfig 2.18.4-1
+Installing gcc-libs 16.2.0-1
+Installing zstd 1.6.0-1
+Installing libtiff 4.7.2-1
+Installing libwebp 1.6.0-2
+Installing libxrender 0.9.13-1
+Installing libxft 2.3.9-1
+Installing nsxiv 34-1
+Installed without conflicts.
+missing program: /usr/share/doc/nsxiv/examples/image-info needs /bin/sh
+missing program: /usr/share/doc/nsxiv/examples/key-handler needs /bin/sh
+missing program: /usr/share/doc/nsxiv/examples/thumb-info needs /bin/sh
+missing program: /usr/share/doc/nsxiv/examples/win-title needs /bin/sh
+Add the packages with these files to depends.

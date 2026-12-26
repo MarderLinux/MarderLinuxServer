@@ -2,6 +2,84 @@ status: failed
 version: 1.18.2-1
 failed at: build
 
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for gcc... (cached) gcc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to enable C11 features... (cached) none needed
+checking whether gcc understands -c and -o together... (cached) yes
+checking dependency style of gcc... (cached) none
+checking for Python... no
+checking for gethostbyname... yes
+checking for socket... yes
+checking for putmsg in -lstr... no
+checking for open_mib in -lnm... no
+checking for Check... checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for check... yes
+yes
+checking for fcntl.h... yes
+checking for unistd.h... (cached) yes
+checking for sys/bufmod.h... no
+checking for sys/dlpi.h... no
+checking for sys/dlpihdr.h... no
+checking for sys/dlpi_ext.h... no
+checking for sys/ioctl.h... yes
+checking for sys/mib.h... no
+checking for sys/ndd_var.h... no
+checking for sys/socket.h... yes
+checking for sys/sockio.h... no
+checking for sys/sysctl.h... no
+checking for sys/time.h... yes
+checking for net/bpf.h... no
+checking for net/if.h... yes
+checking for net/if_var.h... no
+checking for net/if_arp.h... yes
+checking for net/if_dl.h... no
+checking for net/pfilt.h... no
+checking for net/pfvar.h... no
+checking for net/radix.h... no
+checking for net/raw.h... no
+checking for net/route.h... yes
+checking for netinet/in_var.h... no
+checking for net/if_tun.h... no
+checking for linux/if_tun.h... yes
+checking for netinet/ip_fw.h... no
+checking for linux/ip_fw.h... no
+checking for linux/ip_fwchains.h... no
+checking for linux/netfilter_ipv4/ipchains_core.h... no
+checking for ip_fil_compat.h... no
+checking for netinet/ip_fil_compat.h... no
+checking for ip_compat.h... no
+checking for netinet/ip_compat.h... no
+checking for ip_fil.h... no
+checking for netinet/ip_fil.h... no
+checking for hpsecurity.h... no
+checking for stropts.h... no
+checking for bsd/string.h... no
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking for pid_t... yes
+checking for size_t... yes
+checking for sockaddr_in6 struct in <netinet/in.h>... yes
+checking for sa_len in sockaddr struct... no
+checking for arp_dev in arpreq struct... yes
+checking for rt_msghdr struct in <net/route.h>... no
+checking for working memcmp... yes
 checking for err... yes
 checking for strlcat... yes
 checking for strlcpy... yes
@@ -36,89 +114,11 @@ Making all in include
 make[1]: Entering directory '/build/work/libdnet/build/include'
 make  all-recursive
 make[2]: Entering directory '/build/work/libdnet/build/include'
-Making all in dnet
-make[3]: Entering directory '/build/work/libdnet/build/include/dnet'
-make[3]: Nothing to be done for 'all'.
-make[3]: Leaving directory '/build/work/libdnet/build/include/dnet'
-make[3]: Entering directory '/build/work/libdnet/build/include'
-make[3]: Leaving directory '/build/work/libdnet/build/include'
+Making all in include
+/bin/sh: line 21: cd: include: No such file or directory
+make[2]: *** [Makefile:449: all-recursive] Error 1
 make[2]: Leaving directory '/build/work/libdnet/build/include'
+make[1]: *** [Makefile:366: all] Error 2
 make[1]: Leaving directory '/build/work/libdnet/build/include'
-Making all in man
-make[1]: Entering directory '/build/work/libdnet/build/man'
-make[1]: Nothing to be done for 'all'.
-make[1]: Leaving directory '/build/work/libdnet/build/man'
-Making all in src
-make[1]: Entering directory '/build/work/libdnet/build/src'
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o addr-util.lo addr-util.c
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o addr.lo addr.c
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o blob.lo blob.c
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o ip-util.lo ip-util.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c blob.c  -fPIC -DPIC -o .libs/blob.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c ip-util.c  -fPIC -DPIC -o .libs/ip-util.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c addr.c  -fPIC -DPIC -o .libs/addr.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c addr-util.c  -fPIC -DPIC -o .libs/addr-util.o
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o ip6.lo ip6.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c ip6.c  -fPIC -DPIC -o .libs/ip6.o
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o rand.lo rand.c
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o arp-ioctl.lo arp-ioctl.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c rand.c  -fPIC -DPIC -o .libs/rand.o
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o eth-linux.lo eth-linux.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c arp-ioctl.c  -fPIC -DPIC -o .libs/arp-ioctl.o
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o fw-none.lo fw-none.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c eth-linux.c  -fPIC -DPIC -o .libs/eth-linux.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c fw-none.c  -fPIC -DPIC -o .libs/fw-none.o
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o intf.lo intf.c
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o ip.lo ip.c
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o route-linux.lo route-linux.c
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o ndisc-linux.lo ndisc-linux.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c intf.c  -fPIC -DPIC -o .libs/intf.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c ip.c  -fPIC -DPIC -o .libs/ip.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c route-linux.c  -fPIC -DPIC -o .libs/route-linux.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c ndisc-linux.c  -fPIC -DPIC -o .libs/ndisc-linux.o
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../include  -I../include   -O2 -pipe -Wall -c -o tun-linux.lo tun-linux.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../include -I../include -O2 -pipe -Wall -c tun-linux.c  -fPIC -DPIC -o .libs/tun-linux.o
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe -Wall -version-info 1:2:0  -o libdnet.la -rpath /usr/lib addr-util.lo addr.lo blob.lo ip-util.lo ip6.lo rand.lo arp-ioctl.lo eth-linux.lo fw-none.lo intf.lo ip.lo route-linux.lo ndisc-linux.lo tun-linux.lo 
-libtool: link: gcc -shared  -fPIC -DPIC  .libs/addr-util.o .libs/addr.o .libs/blob.o .libs/ip-util.o .libs/ip6.o .libs/rand.o .libs/arp-ioctl.o .libs/eth-linux.o .libs/fw-none.o .libs/intf.o .libs/ip.o .libs/route-linux.o .libs/ndisc-linux.o .libs/tun-linux.o    -O2   -Wl,-soname -Wl,libdnet.so.1 -o .libs/libdnet.so.1.0.2
-libtool: link: (cd ".libs" && rm -f "libdnet.so.1" && ln -s "libdnet.so.1.0.2" "libdnet.so.1")
-libtool: link: (cd ".libs" && rm -f "libdnet.so" && ln -s "libdnet.so.1.0.2" "libdnet.so")
-libtool: link: ( cd ".libs" && rm -f "libdnet.la" && ln -s "../libdnet.la" "libdnet.la" )
-make[1]: Leaving directory '/build/work/libdnet/build/src'
-Making all in python
-make[1]: Entering directory '/build/work/libdnet/build/python'
-make[1]: Nothing to be done for 'all'.
-make[1]: Leaving directory '/build/work/libdnet/build/python'
-Making all in test
-make[1]: Entering directory '/build/work/libdnet/build/test'
-Making all in check
-make[2]: Entering directory '/build/work/libdnet/build/test/check'
-gcc -DHAVE_CONFIG_H -I. -I../../include  -I../../include -I.   -O2 -pipe -Wall -c -o check_addr.o check_addr.c
-gcc -DHAVE_CONFIG_H -I. -I../../include  -I../../include -I.   -O2 -pipe -Wall -c -o check_arp.o check_arp.c
-gcc -DHAVE_CONFIG_H -I. -I../../include  -I../../include -I.   -O2 -pipe -Wall -c -o check_blob.o check_blob.c
-gcc -DHAVE_CONFIG_H -I. -I../../include  -I../../include -I.   -O2 -pipe -Wall -c -o check_eth.o check_eth.c
-check_arp.c:10:10: fatal error: check.h: No such file or directory
-   10 | #include <check.h>
-      |          ^~~~~~~~~
-check_eth.c:10:10: fatal error: check.h: No such file or directory
-   10 | #include <check.h>
-      |          ^~~~~~~~~
-compilation terminated.
-compilation terminated.
-check_blob.c:10:10: fatal error: check.h: No such file or directory
-   10 | #include <check.h>
-      |          ^~~~~~~~~
-compilation terminated.
-check_addr.c:16:10: fatal error: check.h: No such file or directory
-   16 | #include <check.h>
-      |          ^~~~~~~~~
-compilation terminated.
-make[2]: *** [Makefile:670: check_arp.o] Error 1
-make[2]: *** Waiting for unfinished jobs....
-make[2]: *** [Makefile:670: check_eth.o] Error 1
-make[2]: *** [Makefile:670: check_blob.o] Error 1
-make[2]: *** [Makefile:670: check_addr.o] Error 1
-make[2]: Leaving directory '/build/work/libdnet/build/test/check'
-make[1]: *** [Makefile:379: all-recursive] Error 1
-make[1]: Leaving directory '/build/work/libdnet/build/test'
 make: *** [Makefile:493: all-recursive] Error 1
 emperor-build: libdnet: build failed

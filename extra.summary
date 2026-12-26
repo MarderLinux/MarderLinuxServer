@@ -1,35 +1,32 @@
-commit d347465492c56b8b6e7c242f1fa955292d89cb13
-ok 76, failed 15
+commit e3adac8cf33df3a6870769c85c26ec1e15725fab
+ok 86, failed 6
 
-failed catdoc 0.95-1 failed at: build
-failed cmus 2.13.1-1 failed at: test in a clean system
-failed coturn 4.19.2-1 failed at: test in a clean system
-failed dmenu 5.4-1 failed at: test in a clean system
-failed dwm 6.8-1 failed at: packages for building
-failed erofs-utils 1.9.4-1 failed at: test in a clean system
-failed i3 4.24-1 failed at: build
-failed i3lock 2.16-1 failed at: build
+failed cairo 1.18.6-4 failed at: test in a clean system
+failed i3 4.24-1 failed at: packages for building
+failed i3lock 2.16-1 failed at: packages for building
 failed libdnet 1.18.2-1 failed at: build
-failed mpc 0.36-1 failed at: test in a clean system
-failed ndisc6 1.0.9-1 failed at: test in a clean system
-failed nsxiv 34-1 failed at: build
-failed picom 13-1 failed at: test in a clean system
-failed sdparm 1.12-1 failed at: test in a clean system
-failed tint2 17.1.3-1 failed at: build
+failed nsxiv 34-1 failed at: test in a clean system
+failed tint2 17.1.3-1 failed at: packages for building
 ok acpid 2.0.34-1 
 ok aide 0.19.6-1 
 ok arp-scan 1.10.0-1 
 ok bolt 0.9.11-1 
 ok byacc 20260126-1 
+ok catdoc 0.95-1 
 ok catimg 2.8.0-1 
 ok ccid 1.8.4-1 
 ok clamav 1.5.5-1 
+ok cmus 2.13.1-1 
 ok conntrack-tools 1.4.9-1 
+ok coturn 4.19.2-1 
 ok cracklib 2.10.3-1 
 ok datamash 1.9-1 
 ok dfc 3.1.1-1 
+ok dmenu 5.4-1 
 ok dropbear 2026.95-1 
+ok dwm 6.8-1 
 ok enca 1.19-1 
+ok erofs-utils 1.9.4-1 
 ok f2fs-tools 1.17.0-1 
 ok fping 5.5-1 
 ok giflib 6.1.3-1 
@@ -62,6 +59,8 @@ ok masscan 1.3.2-1
 ok mktorrent 1.1-1 
 ok mold 2.39.1-1 
 ok most 5.2.0-1 
+ok mpc 0.36-1 
+ok ndisc6 1.0.9-1 
 ok net-tools 2.10-1 
 ok ngrep 1.49.0-1 
 ok nvtop 3.4.0-1 
@@ -72,10 +71,12 @@ ok os-prober 1.85-1
 ok pam-u2f 1.4.0-1 
 ok pcsc-lite 2.5.2-1 
 ok pdfgrep 2.2.0-1 
+ok picom 13-1 
 ok ppp 2.5.5-1 
 ok redshift 1.12-1 
 ok sassc 3.6.2-1 
 ok scrot 2.0.0-1 
+ok sdparm 1.12-1 
 ok slang 2.3.3-1 
 ok slock 1.7-1 
 ok slop 7.7-1 
