@@ -1,0 +1,124 @@
+status: failed
+version: 2.15-1
+failed at: installation for the next recipes
+
+make[2]: Leaving directory '/build/work/cpio/build/rmt'
+Making all in src
+make[2]: Entering directory '/build/work/cpio/build/src'
+  CC       copyin.o
+  CC       copyout.o
+  CC       copypass.o
+  CC       defer.o
+  CC       dstring.o
+  CC       global.o
+  CC       fatal.o
+  CC       main.o
+  CC       tar.o
+  CC       util.o
+  CC       filemode.o
+  CC       idcache.o
+  CC       makepath.o
+  CC       userspec.o
+  CCLD     cpio
+make[2]: Leaving directory '/build/work/cpio/build/src'
+Making all in po
+make[2]: Entering directory '/build/work/cpio/build/po'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/cpio/build/po'
+Making all in tests
+make[2]: Entering directory '/build/work/cpio/build/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/cpio/build/tests'
+make[2]: Entering directory '/build/work/cpio/build'
+make[2]: Leaving directory '/build/work/cpio/build'
+make[1]: Leaving directory '/build/work/cpio/build'
+Making install in doc
+make[1]: Entering directory '/build/work/cpio/build/doc'
+make[2]: Entering directory '/build/work/cpio/build/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/cpio/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/cpio/stage/usr/share/man/man8'
+ /usr/bin/mkdir -p '/build/work/cpio/stage/usr/share/info'
+ /usr/bin/install -c -m 644 cpio.1 '/build/work/cpio/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 rmt.8 '/build/work/cpio/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 ./cpio.info '/build/work/cpio/stage/usr/share/info'
+ install-info --info-dir='/build/work/cpio/stage/usr/share/info' '/build/work/cpio/stage/usr/share/info/cpio.info'
+make[2]: Leaving directory '/build/work/cpio/build/doc'
+make[1]: Leaving directory '/build/work/cpio/build/doc'
+Making install in gnu
+make[1]: Entering directory '/build/work/cpio/build/gnu'
+make  install-recursive
+make[2]: Entering directory '/build/work/cpio/build/gnu'
+make[3]: Entering directory '/build/work/cpio/build/gnu'
+make[4]: Entering directory '/build/work/cpio/build/gnu'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/cpio/build/gnu'
+make[3]: Leaving directory '/build/work/cpio/build/gnu'
+make[2]: Leaving directory '/build/work/cpio/build/gnu'
+make[1]: Leaving directory '/build/work/cpio/build/gnu'
+Making install in lib
+make[1]: Entering directory '/build/work/cpio/build/lib'
+make  install-am
+make[2]: Entering directory '/build/work/cpio/build/lib'
+make[3]: Entering directory '/build/work/cpio/build/lib'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/cpio/build/lib'
+make[2]: Leaving directory '/build/work/cpio/build/lib'
+make[1]: Leaving directory '/build/work/cpio/build/lib'
+Making install in rmt
+make[1]: Entering directory '/build/work/cpio/build/rmt'
+make[2]: Entering directory '/build/work/cpio/build/rmt'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/cpio/stage/usr/lib'
+  /usr/bin/install -c rmt '/build/work/cpio/stage/usr/lib'
+make[2]: Leaving directory '/build/work/cpio/build/rmt'
+make[1]: Leaving directory '/build/work/cpio/build/rmt'
+Making install in src
+make[1]: Entering directory '/build/work/cpio/build/src'
+make[2]: Entering directory '/build/work/cpio/build/src'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/cpio/stage/usr/bin'
+  /usr/bin/install -c cpio '/build/work/cpio/stage/usr/bin'
+make[2]: Leaving directory '/build/work/cpio/build/src'
+make[1]: Leaving directory '/build/work/cpio/build/src'
+Making install in po
+make[1]: Entering directory '/build/work/cpio/build/po'
+if test "cpio" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/cpio/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/cpio/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/cpio/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/build/work/cpio/build/po'
+Making install in tests
+make[1]: Entering directory '/build/work/cpio/build/tests'
+make[2]: Entering directory '/build/work/cpio/build/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/cpio/build/tests'
+make[1]: Leaving directory '/build/work/cpio/build/tests'
+make[1]: Entering directory '/build/work/cpio/build'
+make[2]: Entering directory '/build/work/cpio/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/cpio/build'
+make[1]: Leaving directory '/build/work/cpio/build'
+/build/output/cpio-2.15-1-x86_64.emperor.tar.zst
+== test in a clean system
+  cpio 2.15-1
+1 packages, 0.0 MB to fetch at most
+Installing cpio 2.15-1
+Installed without conflicts.
+== installation for the next recipes
+  cpio 2.15-1
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/lib/rmt belongs to tar and cpio
+emperor: nothing was changed

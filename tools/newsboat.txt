@@ -1,7 +1,5 @@
-status: failed
-version: 2.45.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-stfl is not installed
+status: ok
+version: 2.45.1-2
+package: newsboat-2.45.1-2-x86_64.emperor.tar.zst, 4635295 bytes, 4 files
+program: /usr/bin/newsboat --version gives 0: Newsboat 2.45.1 - https://newsboat.org/
+program: /usr/bin/podboat --version gives 141: XDG: configuration directory '/root/.config/newsboat' not accessible, using '/root' instead.
