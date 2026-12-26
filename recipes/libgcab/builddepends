@@ -4,3 +4,4 @@ pkgconf
 glib
 zlib
 gobject-introspection
+glib-introspection

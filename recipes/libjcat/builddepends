@@ -6,3 +6,4 @@ json-glib
 gnutls
 gpgme
 gobject-introspection
+glib-introspection

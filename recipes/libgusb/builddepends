@@ -5,3 +5,4 @@ glib
 libusb
 json-glib
 gobject-introspection
+glib-introspection

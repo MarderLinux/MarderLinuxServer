@@ -1,0 +1,11 @@
+meson
+ninja
+pkgconf
+python
+python-packaging
+gettext
+libffi
+pcre2
+util-linux
+zlib
+gobject-introspection
