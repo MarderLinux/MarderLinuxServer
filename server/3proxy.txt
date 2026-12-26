@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.6-1
+package: 3proxy-0.9.6-1-x86_64.emperor.tar.zst, 118176 bytes, 2 files
+program: /usr/bin/3proxy --version gives 1: Usage: /usr/bin/3proxy [conffile]

@@ -1,23 +1,7 @@
-status: failed
-version: 2.3.0-1
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-/build/output/sanoid-2.3.0-1-any.emperor.tar.zst
-== test in a clean system
-  perl 5.44.0-1
-  perl-capture-tiny 0.50-1
-  perl-config-inifiles 3.002000-1
-  sanoid 2.3.0-1
-4 packages, 16.0 MB to fetch at most
-Installing perl 5.44.0-1
-Installing perl-capture-tiny 0.50-1
-Installing perl-config-inifiles 3.002000-1
-Installing sanoid 2.3.0-1
-Installed without conflicts.
-missing program: /usr/bin/sleepymutex needs /bin/bash
-Add the packages with these files to depends.
+status: ok
+version: 2.3.0-2
+package: sanoid-2.3.0-2-any.emperor.tar.zst, 49318 bytes, 7 files
+program: /usr/bin/findoid --version gives 0: /usr/bin/findoid version 2.3.0
+program: /usr/bin/sanoid --version gives 0: /usr/bin/sanoid version 2.3.0
+program: /usr/bin/sleepymutex --version gives 127: /usr/bin/sleepymutex: line 9: sleep: command not found
+program: /usr/bin/syncoid --version gives 0: /usr/bin/syncoid version 2.3.0
