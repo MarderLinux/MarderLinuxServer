@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 1.3.2-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-libplist is not installed
+package: libimobiledevice-glue-1.3.2-1-x86_64.emperor.tar.zst, 52407 bytes, 14 files

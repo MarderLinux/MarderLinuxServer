@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 1.1.1_git20261123-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-libplist is not installed
+package: usbmuxd-1.1.1_git20261123-1-x86_64.emperor.tar.zst, 58786 bytes, 10 files
+program: /usr/bin/usbmuxd --version gives 0: usbmuxd 1.1.1
