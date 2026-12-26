@@ -1,0 +1,3 @@
+./configure --prefix=/usr --enable-release --disable-all-engines --enable-engine=scumm,sky,sword1,sword2
+make
+make DESTDIR="$1" install

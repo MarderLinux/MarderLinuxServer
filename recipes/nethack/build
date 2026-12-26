@@ -1,0 +1,18 @@
+sh sys/unix/setup.sh sys/unix/hints/linux-minimal
+make PREFIX=/usr HACKDIR=/usr/share/nethack INSTDIR=/usr/share/nethack VARDIR=/usr/share/nethack SHELLDIR=/usr/bin
+make -o rootcheck install PREFIX=/usr HACKDIR=/usr/share/nethack INSTDIR="$1/usr/share/nethack" VARDIR="$1/usr/share/nethack" SHELLDIR="$1/usr/bin"
+mkdir -p "$1/usr/lib/nethack"
+mv "$1/usr/share/nethack/nethack" "$1/usr/lib/nethack/nethack"
+cat > "$1/usr/bin/nethack" <<'EOF'
+#!/usr/bin/bash
+set -e
+dir="${XDG_DATA_HOME:-$HOME/.local/share}/nethack"
+mkdir -p "$dir"
+if [ ! -f "$dir/nhdat" ]; then
+    cp -R /usr/share/nethack/. "$dir/"
+    chmod -R u+rwX "$dir"
+fi
+export NETHACKDIR="$dir"
+exec /usr/lib/nethack/nethack "$@"
+EOF
+chmod 755 "$1/usr/bin/nethack"
