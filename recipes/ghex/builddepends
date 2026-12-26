@@ -1,0 +1,8 @@
+meson
+ninja
+gettext
+pkgconf
+glib
+gtk4
+libadwaita
+gobject-introspection

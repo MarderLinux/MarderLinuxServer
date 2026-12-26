@@ -7,3 +7,4 @@ libpulse
 alsa-lib
 libva
 pciutils
+speexdsp

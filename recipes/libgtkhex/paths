@@ -1,0 +1,5 @@
+usr/lib/libgtkhex-*.so*
+usr/include/gtkhex-*
+usr/lib/pkgconfig/gtkhex*.pc
+usr/share/gir-1.0/Hex-*.gir
+usr/lib/girepository-1.0/Hex-*.typelib

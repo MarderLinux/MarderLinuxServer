@@ -3,3 +3,4 @@ ninja
 qt6-base
 qt6-declarative
 qt6-tools
+qt6-shadertools

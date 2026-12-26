@@ -25,3 +25,4 @@ fontconfig
 freetype
 python
 extra-cmake-modules
+speexdsp
