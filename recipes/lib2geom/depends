@@ -1,0 +1,7 @@
+glibc
+gcc-libs
+boost
+cairo
+double-conversion
+gsl
+glib

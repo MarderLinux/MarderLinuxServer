@@ -1,0 +1,3 @@
+./configure $options --disable-static --without-aspell --with-hunspell --without-nuspell --without-voikko
+make -j "$JOBS"
+make DESTDIR="$1" install

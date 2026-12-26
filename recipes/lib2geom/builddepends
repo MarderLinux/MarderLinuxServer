@@ -1,0 +1,8 @@
+cmake
+ninja
+pkgconf
+boost
+cairo
+double-conversion
+gsl
+glib

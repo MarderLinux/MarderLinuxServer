@@ -1,0 +1,3 @@
+./configure $options --with-libpotrace
+make -j "$JOBS"
+make DESTDIR="$1" install

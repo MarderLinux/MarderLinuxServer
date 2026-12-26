@@ -1,0 +1,8 @@
+glibc
+gcc-libs
+librevenge
+boost
+icu
+lcms2
+zlib
+libxml2
