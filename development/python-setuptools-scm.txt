@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 9.2.2-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-setuptools is not installed
+package: python-setuptools-scm-9.2.2-2-any.emperor.tar.zst, 117592 bytes, 74 files
+program: /usr/bin/setuptools-scm --version gives 2: usage: python -m setuptools_scm [-h] [-r ROOT] [-c PATH] [--strip-dev] [-N]

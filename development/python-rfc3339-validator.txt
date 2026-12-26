@@ -1,0 +1,3 @@
+status: ok
+version: 0.1.4-1
+package: python-rfc3339-validator-0.1.4-1-any.emperor.tar.zst, 3618 bytes, 10 files
