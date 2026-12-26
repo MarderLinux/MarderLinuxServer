@@ -1,0 +1,10 @@
+pkgconf
+glib
+libdotconf
+libsndfile
+libtool
+espeak-ng
+libsonic
+alsa-lib
+python
+gettext

@@ -1,0 +1,23 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload -Dintrospection=enabled -Dman-pages=disabled -Ddocumentation=false -Dtests=false -Ddtrace=disabled -Dsystemtap=disabled -Dsysprof=disabled -Dselinux=disabled -Dlibmount=enabled
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild
+python3 - "$1" <<'PY'
+import os, pathlib, sys
+root = pathlib.Path(sys.argv[1])
+for base, dirs, files in os.walk(root, topdown=False):
+    for name in files:
+        p = pathlib.Path(base) / name
+        rel = p.relative_to(root).as_posix()
+        keep = (rel.startswith("usr/lib/libgirepository-2.0.so") or
+                rel == "usr/lib/pkgconfig/girepository-2.0.pc" or
+                rel.startswith("usr/include/glib-2.0/girepository/") or
+                rel.startswith("usr/bin/gi-"))
+        if not keep:
+            p.unlink()
+    for name in dirs:
+        p = pathlib.Path(base) / name
+        if p.is_symlink():
+            p.unlink()
+        elif not any(p.iterdir()):
+            p.rmdir()
+PY

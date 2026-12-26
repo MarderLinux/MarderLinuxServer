@@ -1,0 +1,8 @@
+meson
+ninja
+pkgconf
+glib-introspection
+gobject-introspection
+python-pycairo
+python
+libffi

@@ -1,0 +1,4 @@
+./configure $options --with-tables-directory=/usr/share/brltty
+make -j "$JOBS"
+make INSTALL_ROOT="$1" install
+install -Dm644 Documents/brltty.conf "$1/etc/brltty.conf"

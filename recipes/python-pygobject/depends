@@ -1,0 +1,7 @@
+glibc
+glib
+glib-introspection
+gobject-introspection
+python
+python-pycairo
+libffi

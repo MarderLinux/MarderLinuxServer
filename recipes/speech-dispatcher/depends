@@ -1,0 +1,11 @@
+glibc
+glib
+libdotconf
+libsndfile
+libtool
+espeak-ng
+libsonic
+alsa-lib
+python
+python-pyxdg
+gettext
