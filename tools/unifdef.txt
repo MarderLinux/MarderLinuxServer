@@ -1,29 +1,5 @@
-status: failed
-version: 2.12-1
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-patching file unifdef.c
-scripts/reversion.sh
-cc -O2 -pipe  -o unifdef unifdef.c
-scripts/reversion.sh
-: commands
-install -m 755 -d  /build/work/unifdef/stage/usr/bin
-install -m 755 unifdef  /build/work/unifdef/stage/usr/bin/
-install -m 755 unifdefall.sh  /build/work/unifdef/stage/usr/bin/unifdefall
-: manual
-install -m 755 -d  /build/work/unifdef/stage/usr/share/man/man1
-install -m 644 unifdef.1  /build/work/unifdef/stage/usr/share/man/man1/
-ln -s unifdef.1  /build/work/unifdef/stage/usr/share/man/man1/unifdefall.1
-/build/output/unifdef-2.12-1-x86_64.emperor.tar.zst
-== test in a clean system
-  unifdef 2.12-1
-1 packages, 0.0 MB to fetch at most
-Installing unifdef 2.12-1
-Installed without conflicts.
-missing program: /usr/bin/unifdefall needs /bin/sh
-Add the packages with these files to depends.
+status: ok
+version: 2.12-2
+package: unifdef-2.12-2-x86_64.emperor.tar.zst, 23332 bytes, 4 files
+program: /usr/bin/unifdef --version gives 2: /usr/bin/unifdef: invalid option -- '-'
+program: /usr/bin/unifdefall --version gives 127: /usr/bin/unifdefall: line 31: dirname: command not found

@@ -1,0 +1,124 @@
+status: failed
+version: 1.6.6-1
+failed at: test in a clean system
+
+make[1]: Entering directory '/build/work/enscript/build/afmlib'
+make[2]: Entering directory '/build/work/enscript/build/afmlib'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/enscript/build/afmlib'
+make[1]: Leaving directory '/build/work/enscript/build/afmlib'
+Making install in lib
+make[1]: Entering directory '/build/work/enscript/build/lib'
+make[2]: Entering directory '/build/work/enscript/build/lib'
+ /usr/bin/mkdir -p '/build/work/enscript/stage/etc'
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/share/enscript'
+ /usr/bin/install -c -m 644 enscript.cfg '/build/work/enscript/stage/etc'
+ /usr/bin/install -c -m 644 ascii.enc asciifise.enc asciidkno.enc hp8.enc ibmpc.enc koi8.enc 88591.enc 88592.enc 88593.enc 88594.enc 88595.enc 88597.enc 88599.enc 885910.enc mac.enc ps.enc pslatin1.enc vms.enc a2ps.hdr edd.hdr emacs.hdr enscript.hdr enscript-color.hdr frame.hdr mp.hdr simple.hdr squeeze.hdr enscript.pro '/build/work/enscript/stage/usr/share/enscript'
+make[2]: Leaving directory '/build/work/enscript/build/lib'
+make[1]: Leaving directory '/build/work/enscript/build/lib'
+Making install in scripts
+make[1]: Entering directory '/build/work/enscript/build/scripts'
+make[2]: Entering directory '/build/work/enscript/build/scripts'
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/share/man/man1'
+ /usr/bin/install -c diffpp sliceprint '/build/work/enscript/stage/usr/bin'
+ /usr/bin/install -c -m 644 diffpp.1 sliceprint.1 '/build/work/enscript/stage/usr/share/man/man1'
+make[2]: Leaving directory '/build/work/enscript/build/scripts'
+make[1]: Leaving directory '/build/work/enscript/build/scripts'
+Making install in src
+make[1]: Entering directory '/build/work/enscript/build/src'
+Making install in tests
+make[2]: Entering directory '/build/work/enscript/build/src/tests'
+make[3]: Entering directory '/build/work/enscript/build/src/tests'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/enscript/build/src/tests'
+make[2]: Leaving directory '/build/work/enscript/build/src/tests'
+make[2]: Entering directory '/build/work/enscript/build/src'
+make[3]: Entering directory '/build/work/enscript/build/src'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/bin'
+  /usr/bin/install -c enscript mkafmmap '/build/work/enscript/stage/usr/bin'
+make[3]: Leaving directory '/build/work/enscript/build/src'
+make[2]: Leaving directory '/build/work/enscript/build/src'
+make[1]: Leaving directory '/build/work/enscript/build/src'
+Making install in po
+make[1]: Entering directory '/build/work/enscript/build/po'
+if test "enscript" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/enscript/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/enscript/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/enscript/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/build/work/enscript/build/po'
+Making install in states
+make[1]: Entering directory '/build/work/enscript/build/states'
+Making install in hl
+make[2]: Entering directory '/build/work/enscript/build/states/hl'
+make[3]: Entering directory '/build/work/enscript/build/states/hl'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/share/enscript/hl'
+ /usr/bin/install -c -m 644 enscript.st describe_languages.st default_faces.st style_emacs.st style_emacs_verbose.st style_ifh.st style_a2ps.st style_msvc.st lang_ansi.st lang_enscript.st lang_html.st lang_overstrike.st lang_rtf.st lang_texinfo.st ada.st asm.st awk.st bash.st c.st c_comment.st c_ppline.st c_string.st changelog.st cpp.st csh.st delphi.st diff.st diffs.st diffu.st elisp.st fortran.s
+ /usr/bin/install -c -m 644 m4.st mail.st makefile.st matlab.st nroff.st objc.st outline.st pascal.st passthrough.st perl.st postscript.st python.st pyrex.st rfc.st scheme.st sh.st skill.st sql.st states.st synopsys.st tcl.st tcsh.st tex.st vba.st verilog.st vhdl.st vrml.st wmlscript.st zsh.st '/build/work/enscript/stage/usr/share/enscript/hl'
+make[3]: Leaving directory '/build/work/enscript/build/states/hl'
+make[2]: Leaving directory '/build/work/enscript/build/states/hl'
+Making install in tests
+make[2]: Entering directory '/build/work/enscript/build/states/tests'
+make[3]: Entering directory '/build/work/enscript/build/states/tests'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/enscript/build/states/tests'
+make[2]: Leaving directory '/build/work/enscript/build/states/tests'
+make[2]: Entering directory '/build/work/enscript/build/states'
+make[3]: Entering directory '/build/work/enscript/build/states'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/bin'
+ /usr/bin/install -c over '/build/work/enscript/stage/usr/bin'
+  /usr/bin/install -c states '/build/work/enscript/stage/usr/bin'
+make[3]: Leaving directory '/build/work/enscript/build/states'
+make[2]: Leaving directory '/build/work/enscript/build/states'
+make[1]: Leaving directory '/build/work/enscript/build/states'
+Making install in docs
+make[1]: Entering directory '/build/work/enscript/build/docs'
+make[2]: Entering directory '/build/work/enscript/build/docs'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/enscript/stage/usr/share/info'
+ /usr/bin/install -c -m 644 enscript.1 states.1 '/build/work/enscript/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 ./enscript.info '/build/work/enscript/stage/usr/share/info'
+ install-info --info-dir='/build/work/enscript/stage/usr/share/info' '/build/work/enscript/stage/usr/share/info/enscript.info'
+make[2]: Leaving directory '/build/work/enscript/build/docs'
+make[1]: Leaving directory '/build/work/enscript/build/docs'
+Making install in w32
+make[1]: Entering directory '/build/work/enscript/build/w32'
+make[2]: Entering directory '/build/work/enscript/build/w32'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/enscript/build/w32'
+make[1]: Leaving directory '/build/work/enscript/build/w32'
+make[1]: Entering directory '/build/work/enscript/build'
+make[2]: Entering directory '/build/work/enscript/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/enscript/build'
+make[1]: Leaving directory '/build/work/enscript/build'
+/build/output/enscript-1.6.6-1-x86_64.emperor.tar.zst
+== test in a clean system
+  enscript 1.6.6-1
+1 packages, 0.0 MB to fetch at most
+Installing enscript 1.6.6-1
+Installed without conflicts.
+missing program: /usr/bin/diffpp needs /usr/bin/perl
+missing program: /usr/bin/over needs /bin/sh
+missing program: /usr/bin/sliceprint needs /usr/bin/perl
+missing library: /usr/bin/states
+/usr/bin/states: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

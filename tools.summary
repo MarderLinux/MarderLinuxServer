@@ -1,7 +1,10 @@
-commit 0bc2e19b8d573b7f169dce5782abc4d0791a15fc
-ok 187, failed 1
+commit efd6844bb6bd475e94abd909218fab9b56b98495
+ok 188, failed 4
 
-failed unifdef 2.12-1 failed at: test in a clean system
+failed cvs 1.12.13-1 failed at: build
+failed dejagnu 1.6.3-1 failed at: check of the recipe
+failed enscript 1.6.6-1 failed at: test in a clean system
+failed expect 5.45.4-1 failed at: check of the recipe
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -166,6 +169,7 @@ ok time 1.10-1
 ok tree-sitter 0.27.1-1 
 ok ttfautohint 1.8.4-2 
 ok unibilium 2.1.4-1 
+ok unifdef 2.12-2 
 ok units 2.23-2 
 ok unpaper 7.0.0-2 
 ok unrar-free 0.8.0-1 

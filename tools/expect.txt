@@ -1,0 +1,6 @@
+status: failed
+version: 5.45.4-1
+failed at: check of the recipe
+
+== check of the recipe
+expect: there is no recipe tcl in depends

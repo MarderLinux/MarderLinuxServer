@@ -1,0 +1,124 @@
+status: failed
+version: 1.12.13-1
+failed at: build
+
+checking for msgmerge... /usr/bin/msgmerge
+checking build system type... x86_64-unknown-linux-gnu
+checking host system type... x86_64-unknown-linux-gnu
+checking for ld used by GCC... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for shared library run path origin... done
+checking for CFPreferencesCopyAppValue... no
+checking for CFLocaleCopyCurrent... no
+checking whether NLS is requested... yes
+checking for GNU gettext in libc... yes
+checking whether to use NLS... yes
+checking where the gettext function comes from... libc
+checking whether strerror_r is declared... (cached) yes
+checking for strerror_r... (cached) yes
+checking whether strerror_r returns char *... (cached) yes
+checking for glob.h... (cached) yes
+checking for GNU glob interface version 1... (cached) no
+checking for fchdir... (cached) yes
+checking for fchmod... yes
+checking for fsync... yes
+checking for ftime... yes
+checking for geteuid... yes
+checking for getgroups... yes
+checking for getpagesize... (cached) yes
+checking for gettimeofday... (cached) yes
+checking for initgroups... yes
+checking for login... yes
+checking for logout... yes
+checking for mknod... yes
+checking for regcomp... yes
+checking for regerror... yes
+checking for regexec... yes
+checking for regfree... yes
+checking for sigaction... yes
+checking for sigblock... yes
+checking for sigprocmask... yes
+checking for sigsetmask... yes
+checking for sigvec... no
+checking for timezone... yes
+checking for tzset... (cached) yes
+checking for vprintf... yes
+checking for wait3... yes
+checking for char... yes
+checking size of char... 1
+checking for uniquely sized char... yes(1)
+checking for short... yes
+checking size of short... 2
+checking for uniquely sized short... yes(2)
+checking for int... yes
+checking size of int... 4
+checking for uniquely sized int... yes(4)
+checking for long... yes
+checking size of long... 8
+checking for uniquely sized long... yes(8)
+checking for long long... (cached) yes
+checking size of long long... 8
+checking for uniquely sized long long... no
+checking for size_t... (cached) yes
+checking size of size_t... 8
+checking for uniquely sized size_t... no
+checking for ptrdiff_t... (cached) no
+checking size of ptrdiff_t... 0
+checking for uniquely sized ptrdiff_t... yes(0)
+checking for wint_t... yes
+checking size of wint_t... 4
+checking for uniquely sized wint_t... no
+checking for intmax_t... yes
+checking size of intmax_t... 8
+checking for uniquely sized intmax_t... no
+checking for float... yes
+checking size of float... 4
+checking for uniquely sized float... yes(4)
+checking for double... yes
+checking size of double... 8
+checking for uniquely sized double... yes(8)
+checking for long double... yes
+checking size of long double... 16
+checking for uniquely sized long double... yes(16)
+checking for unistd.h... (cached) yes
+checking vfork.h usability... no
+checking vfork.h presence... no
+checking for vfork.h... no
+checking for fork... yes
+checking for vfork... yes
+checking for working fork... no
+checking for working vfork... (cached) yes
+checking whether closedir returns void... yes
+checking for library containing getspnam... none required
+checking whether utime accepts a null argument... no
+checking for long file names... yes
+checking whether printf supports %p... no
+checking for main in -lnsl... no
+checking for library containing connect... none required
+checking for library containing gethostbyname... none required
+checking for KRB4 in no... 
+checking for krb.h... 
+checking for krb_get_err_text... no
+checking for GSSAPI... no
+checking for external ZLIB... 
+checking zlib.h usability... yes
+checking zlib.h presence... yes
+checking for zlib.h... yes
+checking for external ZLIB... yes
+checking selected ZLIB... package
+configure: WARNING: Found external ZLIB with a more recent version than the
+           package version (1.4 > 1.2.3).  configure with the
+           --with-external-zlib option to select the more recent version.
+checking for ssh... no
+checking for rsh... no
+checking for vim... no
+checking for vi... no
+checking for emacs... no
+checking for nano... no
+checking for pico... no
+checking for edit... no
+configure: error:
+    Failed to find a text file editor.  CVS cannot be compiled
+    without a default log message editor.  Searched for
+    `vim vi emacs nano pico edit'.  Try `configure --with-editor'.
+emperor-build: cvs: build failed
