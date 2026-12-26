@@ -1,0 +1,4 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --buildtype=release -Dapparmor=false -Dselinux=false -Ddbus=false -Dman=false -Dspecfile=false -Dinstall-init-files=false -Dinit-script=[]
+meson compile -C build
+DESTDIR="$1" meson install -C build
+rm -rf "$1/var" "$1/run"

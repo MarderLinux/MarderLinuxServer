@@ -1,0 +1,5 @@
+glibc
+libcap
+libseccomp
+openssl
+bash
