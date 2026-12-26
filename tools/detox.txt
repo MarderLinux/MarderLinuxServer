@@ -1,0 +1,5 @@
+status: ok
+version: 2.0.0-1
+package: detox-2.0.0-1-x86_64.emperor.tar.zst, 105097 bytes, 18 files
+program: /usr/bin/detox --version gives 0: /usr/bin/detox: unrecognized option '--version'
+program: /usr/bin/inline-detox --version gives 0: /usr/bin/inline-detox: unrecognized option '--version'

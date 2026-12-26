@@ -1,6 +1,9 @@
-commit 7cc799b90f417ab9ca79109ea1fde7c6b9efb2d8
-ok 147, failed 0
+commit b25536c913cb406d6b59be4101bcfd0c610e961c
+ok 151, failed 3
 
+failed byobu 7.25-1 failed at: test in a clean system
+failed datefudge 1.24-1 failed at: test in a clean system
+failed minicom 2.11.1-1 failed at: test in a clean system
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -20,6 +23,7 @@ ok confuse 3.4-1
 ok cowsay 3.04-1 
 ok cpupower 7.3.11-1 
 ok ddrescue 1.30-1 
+ok detox 2.0.0-1 
 ok dhex 0.69-4 
 ok dialog 1.3.20260721-1 
 ok direnv 2.38.2-1 
@@ -43,6 +47,7 @@ ok git-extras 7.4.0-1
 ok git-lfs 3.8.1-1 
 ok glances 5.0.1-1 
 ok glow 3.0.0-1 
+ok hexedit 1.6_git20230905-1 
 ok iftop 1.0_pre4-1 
 ok inotify-tools 4.25.9.0-1 
 ok inxi 3.3.39.1-2 
@@ -57,6 +62,7 @@ ok jo 1.9-1
 ok joe 4.8-1 
 ok jsoncpp 1.9.8-1 
 ok kakoune 2026.05.21-2 
+ok keychain 3.0.12-1 
 ok lazygit 0.67.0-1 
 ok lf 42-1 
 ok libtermkey 0.22-1 
@@ -91,6 +97,7 @@ ok perl-file-next 1.18-1
 ok perl-io-tty 1.20-1 
 ok perl-ipc-run 20260402.0-1 
 ok perl-timedate 2.40-1 
+ok picocom 2024.07-1 
 ok pigz 2.8-3 
 ok pixz 1.0.7-1 
 ok plocate 1.1.25-5 

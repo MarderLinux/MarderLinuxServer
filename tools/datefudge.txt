@@ -1,0 +1,31 @@
+status: failed
+version: 1.24-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+/bin/sh: line 1: dpkg-parsechangelog: command not found
+sed -e 's,@VERSION@,,g; s,@MULTIARCH_PATTERN@,,g; s,@LIBDIR@,/usr/lib,g;' \
+< datefudge.sh > datefudge
+cc  -O2 -pipe -Wall -Wextra -D_REENTRANT -fpic -c -o datefudge.o datefudge.c
+sed -e 's,@VERSION@,,g; s,@MULTIARCH_PATTERN@,,g; s,@LIBDIR@,/usr/lib,g;' \
+< datefudge.man > datefudge.1
+cc  -o datefudge.so -shared datefudge.o -ldl -lc
+/bin/sh: line 1: dpkg-parsechangelog: command not found
+install -d /build/work/datefudge/stage/usr/lib/lib/datefudge
+"install" -m 644 datefudge.so /build/work/datefudge/stage/usr/lib/lib/datefudge/datefudge.so
+install -d /build/work/datefudge/stage/usr/bin
+"install" -m 755 datefudge /build/work/datefudge/stage/usr/bin
+install -d /build/work/datefudge/stage/usr/share/man/man1
+install -m 644 datefudge.1 /build/work/datefudge/stage/usr/share/man/man1
+/build/output/datefudge-1.24-1-x86_64.emperor.tar.zst
+== test in a clean system
+  datefudge 1.24-1
+1 packages, 0.0 MB to fetch at most
+Installing datefudge 1.24-1
+Installed without conflicts.
+missing program: /usr/bin/datefudge needs /bin/sh
+Add the packages with these files to depends.

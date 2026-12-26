@@ -1,0 +1,4 @@
+status: ok
+version: 3.0.12-1
+package: keychain-3.0.12-1-any.emperor.tar.zst, 153443 bytes, 3 files
+program: /usr/bin/keychain --version gives 127: chroot: failed to run command '/usr/bin/keychain': No such file or directory (os error 2)
