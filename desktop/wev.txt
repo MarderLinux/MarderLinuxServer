@@ -1,36 +1,4 @@
-status: failed
-version: 1.1.0-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  libxml2 2.15.4-1
-  wayland 1.26.0-1
-  libxau 1.0.12-1
-  libxdmcp 1.1.5-1
-  libxcb 1.17.0-1
-  xkeyboard-config 2.49-1
-  libxkbcommon 1.13.3-2
-  wayland-protocols 1.50-1
-8 packages, 3.1 MB to fetch at most
-Fetching libxml2 2.15.4-1
-Fetching wayland 1.26.0-1
-Fetching libxau 1.0.12-1
-Fetching libxdmcp 1.1.5-1
-Fetching libxcb 1.17.0-1
-Fetching xkeyboard-config 2.49-1
-Fetching libxkbcommon 1.13.3-2
-Fetching wayland-protocols 1.50-1
-Installing libxml2 2.15.4-1
-Installing wayland 1.26.0-1
-Installing libxau 1.0.12-1
-Installing libxdmcp 1.1.5-1
-Installing libxcb 1.17.0-1
-Installing xkeyboard-config 2.49-1
-Installing libxkbcommon 1.13.3-2
-Installing wayland-protocols 1.50-1
-== sources
-== build
-
-ERROR: Neither directory 'build' nor directory None contain a build file meson.build.
-emperor-build: wev: build failed
+status: ok
+version: 1.1.0-2
+package: wev-1.1.0-2-x86_64.emperor.tar.zst, 19015 bytes, 3 files
+program: /usr/bin/wev --version gives 1: /usr/bin/wev: invalid option -- '-'
