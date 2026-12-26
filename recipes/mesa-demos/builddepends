@@ -8,3 +8,4 @@ wayland
 wayland-protocols
 libx11
 libxcb
+libxkbcommon

@@ -5,3 +5,4 @@ vulkan-loader
 wayland
 libx11
 libxcb
+libxkbcommon
