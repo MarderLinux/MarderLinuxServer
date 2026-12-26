@@ -1,10 +1,7 @@
-commit 3cf62e4bb3b3c1b6d577b9d517f84b0605d01eac
-ok 183, failed 4
+commit 0bc2e19b8d573b7f169dce5782abc4d0791a15fc
+ok 187, failed 1
 
-failed ttfautohint 1.8.4-1 failed at: build
-failed unpaper 7.0.0-1 failed at: build
-failed woff2 1.0.2-1 failed at: build
-failed yasm 1.3.0-1 failed at: build
+failed unifdef 2.12-1 failed at: test in a clean system
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -167,8 +164,10 @@ ok testdisk 7.2-1
 ok tig 2.6.1-1 
 ok time 1.10-1 
 ok tree-sitter 0.27.1-1 
+ok ttfautohint 1.8.4-2 
 ok unibilium 2.1.4-1 
 ok units 2.23-2 
+ok unpaper 7.0.0-2 
 ok unrar-free 0.8.0-1 
 ok unshield 1.6.2-2 
 ok vifm 0.14.5-4 
@@ -177,9 +176,11 @@ ok wdiff 1.2.3-1
 ok weechat 4.10.0-4 
 ok whois 5.6.6-1 
 ok wipe 2.3.1-1 
+ok woff2 1.0.2-2 
 ok xdelta3 3.2.2-2 
 ok xmlstarlet 1.7.0-1 
 ok xxhash 0.8.3-1 
+ok yasm 1.3.0-2 
 ok yq 4.4.5-1 
 ok yt-dlp 2026.12.12-1 
 ok zopfli 1.0.3_git20260213-2 

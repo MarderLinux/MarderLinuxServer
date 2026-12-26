@@ -1,31 +1,6 @@
-status: failed
-version: 1.0.2-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  brotli 1.2.1-1
-  cmake 4.5.2-1
-2 packages, 22.7 MB to fetch at most
-Fetching brotli 1.2.1-1
-Fetching cmake 4.5.2-1
-Installing brotli 1.2.1-1
-Installing cmake 4.5.2-1
-== sources
-== build
-patching file CMakeLists.txt
-patching file CMakeLists.txt
-Hunk #1 succeeded at 250 (offset -10 lines).
-patching file include/woff2/output.h
-CMake Error at CMakeLists.txt:10 (cmake_minimum_required):
-  Compatibility with CMake < 3.5 has been removed from CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-
-  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
-
-
--- Configuring incomplete, errors occurred!
-emperor-build: woff2: build failed
+status: ok
+version: 1.0.2-2
+package: woff2-1.0.2-2-x86_64.emperor.tar.zst, 70362 bytes, 13 files
+program: /usr/bin/woff2_compress --version gives 1: Parsing of the input font failed.
+program: /usr/bin/woff2_decompress --version gives 1: 
+program: /usr/bin/woff2_info --version gives 1: Processing --version => --version.woff2
