@@ -1,43 +1,7 @@
 status: failed
-version: 3.2.5-2
-failed at: build
+version: 3.2.5-3
+failed at: test in a clean system
 
-checking how to run the C preprocessor... gcc -E
-checking for grep that handles long lines and -e... /usr/bin/grep
-checking for egrep... /usr/bin/grep -E
-checking for ANSI C header files... yes
-checking for sys/types.h... yes
-checking for sys/stat.h... yes
-checking for stdlib.h... yes
-checking for string.h... yes
-checking for memory.h... yes
-checking for strings.h... yes
-checking for inttypes.h... yes
-checking for stdint.h... yes
-checking for unistd.h... yes
-checking minix/config.h usability... no
-checking minix/config.h presence... no
-checking for minix/config.h... no
-checking whether it is safe to define __EXTENSIONS__... yes
-checking for gcc option to accept ISO C99... none needed
-checking for gcc option to accept ISO Standard C... (cached) none needed
-checking for a BSD-compatible install... /usr/bin/install -c
-checking whether ln -s works... yes
-checking for bison... bison -y
-checking for flex... flex
-checking lex output file root... lex.yy
-checking lex library... -lfl
-checking whether yytext is a pointer... yes
-checking HP-UX -Aa... no
-checking __attribute__((noreturn))... yes
-checking for yywrap in -lfl... no
-checking for __secure_getenv... no
-checking for secure_getenv... yes
-checking for dirent.h that defines DIR... yes
-checking for library containing opendir... none required
-checking for ANSI C header files... (cached) yes
-checking for sys/wait.h that is POSIX.1 compatible... yes
-checking fcntl.h usability... yes
 checking fcntl.h presence... yes
 checking for fcntl.h... yes
 checking syslog.h usability... yes
@@ -81,7 +45,7 @@ checking for waitpid... yes
 checking security/pam_appl.h usability... no
 checking security/pam_appl.h presence... no
 checking for security/pam_appl.h... no
-checking for sendmail... no
+checking for sendmail... /usr/bin/sendmail
 checking etcdir... /etc
 checking location of pid file... /run
 checking location of spool directory... not found
@@ -111,14 +75,50 @@ gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOA
 bison -y -d parsetime.y
 bison -y -d parsetime.y
 gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall atd.c
-atd.c: In function 'run_file':
-atd.c:589:2: error: #error "No mail command specified."
-  589 | #error      "No mail command specified."
-      |  ^~~~~
 atd.c: In function 'run_loop':
 atd.c:607:10: warning: variable 'batch_queue' set but not used [-Wunused-but-set-variable=]
   607 |     char batch_queue = '\0';
       |          ^~~~~~~~~~~
-make: *** [Makefile:102: atd.o] Error 1
-make: *** Waiting for unfinished jobs....
-emperor-build: at: build failed
+gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall daemon.c
+cat atd.service.in | sed -e 's![@]sbindir[@]!/usr/bin!g' | sed -e 's![@]atjobdir[@]!/var/spool/atjobs!g' > atd.service
+gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall y.tab.c
+daemon.c: In function 'daemon_setup':
+daemon.c:124:12: warning: variable 'old_umask' set but not used [-Wunused-but-set-variable=]
+  124 |     mode_t old_umask;
+      |            ^~~~~~~~~
+parsetime.y:13:9: warning: '__isleap' redefined
+   13 | #define __isleap(y) \
+      |         ^~~~~~~~
+In file included from parsetime.y:2:
+/usr/include/time.h:248:9: note: this is the location of the previous definition
+  248 | #define __isleap(year)  \
+      |         ^~~~~~~~
+atd.c:738:17: warning: 'strncpy' output may be truncated copying 15 bytes from a string of length 255 [-Wstringop-truncation]
+  738 |                 strncpy(batch_name, dirent->d_name, sizeof(batch_name));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+flex -i parsetime.l
+gcc -c -I. -O2 -pipe -DHAVE_CONFIG_H -DVERSION=\"3.2.5\" -DETCDIR=\"/etc\" -DLOADAVG_MX=0.8 -DDAEMON_USERNAME=\"at\" -DDAEMON_GROUPNAME=\"at\" -DLFILE=\"/var/spool/atjobs/.SEQ\" -Wall lex.yy.c
+gcc  -o atd atd.o daemon.o    
+lex.yy.c:1550:16: warning: 'input' defined but not used [-Wunused-function]
+ 1550 | #else
+      |                ^    
+lex.yy.c:1507:17: warning: 'yyunput' defined but not used [-Wunused-function]
+ 1507 | 
+      |                 ^      
+gcc  -o at at.o panic.o perm.o posixtm.o y.tab.o lex.yy.o  -lfl
+rm -f atq atrm
+ln -s -f at atq
+ln -s -f at atrm
+/build/output/at-3.2.5-3-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  bash 5.3-3
+  at 3.2.5-3
+3 packages, 3.2 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
+Installing at 3.2.5-3
+Installed without conflicts.
+missing library: /usr/bin/at
+/usr/bin/at: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

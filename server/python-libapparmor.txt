@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 4.1.8-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-swig is not installed
+package: python-libapparmor-4.1.8-1-x86_64.emperor.tar.zst, 46943 bytes, 5 files
