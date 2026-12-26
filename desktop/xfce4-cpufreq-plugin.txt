@@ -1,0 +1,3 @@
+status: ok
+version: 1.3.0-1
+package: xfce4-cpufreq-plugin-1.3.0-1-x86_64.emperor.tar.zst, 135662 bytes, 61 files

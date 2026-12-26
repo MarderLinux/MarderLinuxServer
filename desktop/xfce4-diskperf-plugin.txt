@@ -1,0 +1,6 @@
+status: failed
+version: 2.8.0-1
+failed at: check of the recipe
+
+== check of the recipe
+xfce4-diskperf-plugin: there is no recipe intltool in builddepends
