@@ -1,0 +1,5 @@
+glib
+json-glib
+gnutls
+gpgme
+glib-introspection

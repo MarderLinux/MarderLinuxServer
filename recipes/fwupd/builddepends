@@ -19,3 +19,4 @@ xz
 efivar
 gobject-introspection
 bash-completion
+glib-introspection
