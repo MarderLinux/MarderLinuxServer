@@ -1,0 +1,4 @@
+status: ok
+version: 2.1_p20251030-1
+package: luajit-2.1_p20251030-1-x86_64.emperor.tar.zst, 488262 bytes, 31 files
+program: /usr/bin/luajit-2.1.1761786044 --version gives 1: usage: /usr/bin/luajit-2.1.1761786044 [options]... [script [args]...].

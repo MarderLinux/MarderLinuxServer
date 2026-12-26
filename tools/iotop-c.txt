@@ -1,0 +1,39 @@
+status: failed
+version: 1.33-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+DE bld/arr.o
+DE bld/checks.o
+DE bld/configfile.o
+DE bld/delayacct.o
+CC bld/arr.o
+CC bld/checks.o
+CC bld/delayacct.o
+CC bld/configfile.o
+DE bld/ioprio.o
+DE bld/main.o
+CC bld/ioprio.o
+CC bld/main.o
+DE bld/ucell.o
+DE bld/utils.o
+CC bld/ucell.o
+CC bld/utils.o
+DE bld/view_batch.o
+CC bld/view_batch.o
+DE bld/view_curses.o
+CC bld/view_curses.o
+DE bld/views.o
+CC bld/views.o
+DE bld/vmstat.o
+CC bld/vmstat.o
+DE bld/xxxid_info.o
+CC bld/xxxid_info.o
+LD iotop
+STRIP iotop
+INSTALL iotop
+emperor-build: iotop-c: the package is empty

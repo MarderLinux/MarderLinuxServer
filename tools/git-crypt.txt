@@ -1,0 +1,4 @@
+status: ok
+version: 0.7.0-1
+package: git-crypt-0.7.0-1-x86_64.emperor.tar.zst, 100751 bytes, 2 files
+program: /usr/bin/git-crypt --version gives 0: git-crypt 0.7.0

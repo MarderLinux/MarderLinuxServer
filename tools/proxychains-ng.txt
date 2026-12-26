@@ -1,0 +1,5 @@
+status: ok
+version: 4.18-1
+package: proxychains-ng-4.18-1-x86_64.emperor.tar.zst, 43939 bytes, 5 files
+program: /usr/bin/proxychains4 --version gives 1: [proxychains] config file found: /etc/proxychains.conf
+program: /usr/bin/proxychains4-daemon --version gives 1: Proxychains-NG remote dns daemon
