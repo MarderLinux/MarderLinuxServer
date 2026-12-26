@@ -1,6 +1,3 @@
-status: failed
-version: 0.10.24-1
-failed at: check of the recipe
-
-== check of the recipe
-suil: there is no recipe lv2 in builddepends
+status: ok
+version: 0.10.24-2
+package: suil-0.10.24-2-x86_64.emperor.tar.zst, 21613 bytes, 9 files

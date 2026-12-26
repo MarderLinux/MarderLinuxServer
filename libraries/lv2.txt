@@ -1,0 +1,4 @@
+status: ok
+version: 1.18.10-2
+package: lv2-1.18.10-2-x86_64.emperor.tar.zst, 128797 bytes, 153 files
+program: /usr/bin/lv2_validate --version gives 127: /usr/bin/lv2_validate: line 16: sord_validate: command not found

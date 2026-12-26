@@ -1,0 +1,9 @@
+status: ok
+version: 3.6.1-1
+package: libjwt-3.6.1-1-x86_64.emperor.tar.zst, 177423 bytes, 22 files
+program: /usr/bin/jwe-decrypt --version gives 1: /usr/bin/jwe-decrypt: unrecognized option '--version'
+program: /usr/bin/jwe-encrypt --version gives 1: /usr/bin/jwe-encrypt: unrecognized option '--version'
+program: /usr/bin/jwk2key --version gives 1: /usr/bin/jwk2key: unrecognized option '--version'
+program: /usr/bin/jwt-generate --version gives 1: /usr/bin/jwt-generate: unrecognized option '--version'
+program: /usr/bin/jwt-verify --version gives 1: /usr/bin/jwt-verify: unrecognized option '--version'
+program: /usr/bin/key2jwk --version gives 1: /usr/bin/key2jwk: unrecognized option '--version'
