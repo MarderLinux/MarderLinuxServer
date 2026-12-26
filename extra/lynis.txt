@@ -1,0 +1,4 @@
+status: ok
+version: 3.1.7-1
+package: lynis-3.1.7-1-x86_64.emperor.tar.zst, 258021 bytes, 96 files
+program: /usr/bin/lynis --version gives 0: 3.1.7

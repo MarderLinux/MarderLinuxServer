@@ -1,0 +1,9 @@
+status: failed
+version: 20260126-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+wrong checksum: https://invisible-mirror.net/archives/byacc/byacc-20260126.tgz has 696ac8cbe41e8f60028133be250d65ee2d8fafbbef6e52fd0c1e05fedfa1201e

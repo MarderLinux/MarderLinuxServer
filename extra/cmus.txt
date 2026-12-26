@@ -1,6 +1,0 @@
-status: failed
-version: 2.13.1-1
-failed at: check of the recipe
-
-== check of the recipe
-cmus: there is no recipe alsa-lib in depends

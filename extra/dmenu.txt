@@ -1,6 +1,0 @@
-status: failed
-version: 5.4-1
-failed at: check of the recipe
-
-== check of the recipe
-dmenu: there is no recipe fontconfig in depends

@@ -1,0 +1,6 @@
+status: failed
+version: 1.6-1
+failed at: check of the recipe
+
+== check of the recipe
+unclutter-xfixes: there is no recipe libx11 in depends

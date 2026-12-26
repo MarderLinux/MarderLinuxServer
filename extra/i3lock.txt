@@ -1,0 +1,6 @@
+status: failed
+version: 2.16-1
+failed at: check of the recipe
+
+== check of the recipe
+i3lock: there is no recipe cairo in depends

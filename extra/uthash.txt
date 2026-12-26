@@ -1,0 +1,3 @@
+status: ok
+version: 2.3.0-1
+package: uthash-2.3.0-1-x86_64.emperor.tar.zst, 21450 bytes, 7 files

@@ -1,4 +1,0 @@
-status: ok
-version: 1.8.0-1
-package: flashrom-1.8.0-1-x86_64.emperor.tar.zst, 546155 bytes, 7 files
-program: /usr/bin/flashrom --version gives 0: flashrom v1.8.0 on Linux 7.0.0-1024-azure (x86_64)

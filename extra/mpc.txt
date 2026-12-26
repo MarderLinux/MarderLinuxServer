@@ -1,6 +1,0 @@
-status: failed
-version: 0.36-1
-failed at: check of the recipe
-
-== check of the recipe
-mpc: there is no recipe libmpdclient in depends

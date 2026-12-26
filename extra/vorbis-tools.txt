@@ -1,6 +1,0 @@
-status: failed
-version: 1.4.3-1
-failed at: check of the recipe
-
-== check of the recipe
-vorbis-tools: there is no recipe flac in depends

@@ -1,7 +1,0 @@
-status: ok
-version: 1.2.6-1
-package: cdrdao-1.2.6-1-x86_64.emperor.tar.zst, 377568 bytes, 10 files
-program: /usr/bin/cdrdao --version gives 1: ERROR: Illegal command: --version
-program: /usr/bin/cue2toc --version gives 1: /usr/bin/cue2toc: illegal option -- -
-program: /usr/bin/toc2cddb --version gives 1: /usr/bin/toc2cddb: invalid option -- '-'
-program: /usr/bin/toc2cue --version gives 1: ERROR: Invalid option: -

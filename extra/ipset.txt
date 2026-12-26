@@ -1,0 +1,4 @@
+status: ok
+version: 7.24-1
+package: ipset-7.24-1-x86_64.emperor.tar.zst, 92012 bytes, 26 files
+program: /usr/bin/ipset --version gives 0: ipset v7.24, protocol version: 7

@@ -1,4 +1,0 @@
-status: ok
-version: 1.0.5-1
-package: microsocks-1.0.5-1-x86_64.emperor.tar.zst, 9480 bytes, 2 files
-program: /usr/bin/microsocks --version gives 1: MicroSocks SOCKS5 Server

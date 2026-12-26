@@ -1,0 +1,4 @@
+status: ok
+version: 6.8.2-1
+package: opendoas-6.8.2-1-x86_64.emperor.tar.zst, 24005 bytes, 5 files
+program: /usr/bin/doas --version gives 1: /usr/bin/doas: invalid option -- '-'

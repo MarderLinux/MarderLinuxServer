@@ -1,0 +1,4 @@
+status: ok
+version: 0.19.6-1
+package: aide-0.19.6-1-x86_64.emperor.tar.zst, 126609 bytes, 4 files
+program: /usr/bin/aide --version gives 0: AIDE 0.19.6

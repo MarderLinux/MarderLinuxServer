@@ -1,0 +1,4 @@
+status: ok
+version: 1.5.7-1
+package: jpegoptim-1.5.7-1-x86_64.emperor.tar.zst, 45850 bytes, 4 files
+program: /usr/bin/jpegoptim --version gives 0: jpegoptim v1.5.7  x86_64-pc-linux-gnu (Jan  1 1970)

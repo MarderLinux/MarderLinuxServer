@@ -1,0 +1,9 @@
+status: ok
+version: 1.17.0-1
+package: f2fs-tools-1.17.0-1-x86_64.emperor.tar.zst, 319579 bytes, 21 files
+program: /usr/bin/f2fs_io --version gives 0: Unknown command: --version
+program: /usr/bin/f2fscrypt --version gives 0: Unknown command: --version
+program: /usr/bin/fibmap.f2fs --version gives 255: --version: No such file or directory
+program: /usr/bin/fsck.f2fs --version gives 1: 	Error: Unknown option 
+program: /usr/bin/mkfs.f2fs --version gives 1: /usr/bin/mkfs.f2fs: unrecognized option '--version'
+program: /usr/bin/parse.f2fs --version gives 1: /usr/bin/parse.f2fs: invalid option -- '-'

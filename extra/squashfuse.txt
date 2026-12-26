@@ -1,0 +1,5 @@
+status: ok
+version: 0.6.3-1
+package: squashfuse-0.6.3-1-x86_64.emperor.tar.zst, 61350 bytes, 24 files
+program: /usr/bin/squashfuse --version gives 254: squashfuse 0.6.3 (c) 2012 Dave Vasilevsky
+program: /usr/bin/squashfuse_ll --version gives 2: squashfuse 0.6.3 (c) 2012 Dave Vasilevsky

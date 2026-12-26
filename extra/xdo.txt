@@ -1,6 +1,0 @@
-status: failed
-version: 0.5.7-1
-failed at: check of the recipe
-
-== check of the recipe
-xdo: there is no recipe xcb-util in depends

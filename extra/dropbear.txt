@@ -1,0 +1,7 @@
+status: ok
+version: 2026.95-1
+package: dropbear-2026.95-1-x86_64.emperor.tar.zst, 271950 bytes, 10 files
+program: /usr/bin/dbclient --version gives 0: WARNING: Ignoring unknown option --
+program: /usr/bin/dropbear --version gives 1: Invalid option --
+program: /usr/bin/dropbearconvert --version gives 1: All arguments must be specified
+program: /usr/bin/dropbearkey --version gives 1: Unknown argument --version

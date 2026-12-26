@@ -1,8 +1,0 @@
-status: ok
-version: 1.3.2-1
-package: squashfs-tools-ng-1.3.2-1-x86_64.emperor.tar.zst, 173110 bytes, 34 files
-program: /usr/bin/gensquashfs --version gives 0: gensquashfs (squashfs-tools-ng) 1.3.2
-program: /usr/bin/rdsquashfs --version gives 0: rdsquashfs (squashfs-tools-ng) 1.3.2
-program: /usr/bin/sqfs2tar --version gives 0: sqfs2tar (squashfs-tools-ng) 1.3.2
-program: /usr/bin/sqfsdiff --version gives 0: sqfsdiff (squashfs-tools-ng) 1.3.2
-program: /usr/bin/tar2sqfs --version gives 0: tar2sqfs (squashfs-tools-ng) 1.3.2

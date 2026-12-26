@@ -1,4 +1,0 @@
-status: ok
-version: 2.61-1
-package: yash-2.61-1-x86_64.emperor.tar.zst, 518747 bytes, 261 files
-program: /usr/bin/yash --version gives 0: Yet another shell, version 2.61

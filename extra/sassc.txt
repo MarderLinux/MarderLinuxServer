@@ -1,0 +1,4 @@
+status: ok
+version: 3.6.2-1
+package: sassc-3.6.2-1-x86_64.emperor.tar.zst, 7535 bytes, 2 files
+program: /usr/bin/sassc --version gives 0: sassc: 3.6.2

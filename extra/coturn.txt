@@ -1,0 +1,124 @@
+status: failed
+version: 4.19.2-1
+failed at: test in a clean system
+
+install -d /build/work/coturn/stage/usr/bin
+install -d /build/work/coturn/stage/var/lib/coturn
+install -d /build/work/coturn/stage/usr/share/man/man1
+install -d /build/work/coturn/stage/etc
+install -d /build/work/coturn/stage/usr/lib
+install -d /build/work/coturn/stage/usr/share/examples/turnserver
+install -d /build/work/coturn/stage/usr/share/doc/turnserver
+install -d /build/work/coturn/stage/usr/share/turnserver
+install -d /build/work/coturn/stage/usr/include/turn
+install -p bin/turnserver /build/work/coturn/stage/usr/bin
+install -p bin/turnadmin /build/work/coturn/stage/usr/bin
+install -p bin/turnutils_uclient /build/work/coturn/stage/usr/bin
+install -p bin/turnutils_peer /build/work/coturn/stage/usr/bin
+install -p bin/turnutils_stunclient /build/work/coturn/stage/usr/bin
+install -p bin/turnutils_oauth /build/work/coturn/stage/usr/bin
+install -p bin/turnutils_natdiscovery /build/work/coturn/stage/usr/bin
+install -p -m 0644 man/man1/turnserver.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p -m 0644 man/man1/turnadmin.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p -m 0644 man/man1/turnutils.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p -m 0644 man/man1/turnutils_uclient.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p -m 0644 man/man1/turnutils_stunclient.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p -m 0644 man/man1/turnutils_oauth.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p -m 0644 man/man1/turnutils_natdiscovery.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p -m 0644 man/man1/turnutils_peer.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p -m 0644 man/man1/coturn.1 /build/work/coturn/stage/usr/share/man/man1/
+install -p lib/libturnclient.a /build/work/coturn/stage/usr/lib
+install -p -m 0644 LICENSE /build/work/coturn/stage/usr/share/doc/turnserver
+install -p -m 0644 README.turnserver /build/work/coturn/stage/usr/share/doc/turnserver
+install -p -m 0644 README.turnadmin /build/work/coturn/stage/usr/share/doc/turnserver
+install -p -m 0644 README.turnutils /build/work/coturn/stage/usr/share/doc/turnserver
+install -p -m 0644 INSTALL /build/work/coturn/stage/usr/share/doc/turnserver
+install -p -m 0644 postinstall.txt /build/work/coturn/stage/usr/share/doc/turnserver
+install -p -m 0644 turndb/schema.sql /build/work/coturn/stage/usr/share/turnserver
+install -p -m 0644 turndb/schema.mongo.sh /build/work/coturn/stage/usr/share/turnserver
+install -p -m 0644 turndb/testredisdbsetup.sh /build/work/coturn/stage/usr/share/turnserver
+install -p -m 0644 turndb/testmongosetup.sh /build/work/coturn/stage/usr/share/turnserver
+install -p -m 0644 turndb/testsqldbsetup.sql /build/work/coturn/stage/usr/share/turnserver
+install -p -m 0644 turndb/schema.userdb.redis /build/work/coturn/stage/usr/share/turnserver
+install -p -m 0644 turndb/schema.stats.redis /build/work/coturn/stage/usr/share/turnserver
+if [ -f sqlite/turndb ] ; then install -p -m 0644 sqlite/turndb /build/work/coturn/stage/var/lib/coturn/turndb; fi
+install -p -m 0644 examples/etc/turnserver.conf /build/work/coturn/stage/etc/turnserver.conf.default
+cp -rpf examples/etc /build/work/coturn/stage/usr/share/examples/turnserver
+cp -rpf examples/scripts /build/work/coturn/stage/usr/share/examples/turnserver
+rm -rf /build/work/coturn/stage/usr/share/examples/turnserver/scripts/rfc5769.sh
+cp -rpf include/turn/client /build/work/coturn/stage/usr/include/turn
+install -p -m 0644 include/turn/ns_turn_defs.h /build/work/coturn/stage/usr/include/turn
+cat /build/work/coturn/stage/usr/share/doc/turnserver/postinstall.txt
+See docs folder or go to https://github.com/coturn/coturn/docs/PostInstall.md/build/output/coturn-4.19.2-1-x86_64.emperor.tar.zst
+== test in a clean system
+  openssl 3.5.10-1
+  libevent 2.1.13-1
+  ncurses 6.6-1
+  readline 8.3-2
+  zlib 1.4-1
+  sqlite 3.55.0-1
+  coturn 4.19.2-1
+7 packages, 6.8 MB to fetch at most
+Installing openssl 3.5.10-1
+Installing libevent 2.1.13-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing zlib 1.4-1
+Installing sqlite 3.55.0-1
+Installing coturn 4.19.2-1
+Installed without conflicts.
+missing program: /usr/share/examples/turnserver/scripts/basic/dos_attack.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/basic/relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/basic/tcp_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/basic/tcp_client_c2c_tcp_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/basic/udp_c2c_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/basic/udp_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/dtls_plaintext/turn_over_dtls.py needs /usr/bin/python3
+missing program: /usr/share/examples/turnserver/scripts/loadbalance/master_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/loadbalance/slave_relay_1.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/loadbalance/slave_relay_2.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/loadbalance/tcp_c2c_tcp_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/loadbalance/udp_c2c.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_dos_attack.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_dtls_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_dtls_client_cert.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_relay_cert.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_sctp_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tcp_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tcp_client_c2c_tcp_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tls_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tls_client_c2c_tcp_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_tls_client_cert.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_udp_c2c.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecure/secure_udp_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_mongo.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_mysql.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_mysql_ssl.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_psql.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_redis.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/longtermsecuredb/secure_relay_with_db_sqlite.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_dtls_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_tcp_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_tls_client_c2c_tcp_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/mobile/mobile_udp_client.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/mobility_quota_flood.py needs /usr/bin/python3
+missing program: /usr/share/examples/turnserver/scripts/mobility_resume_flood.py needs /usr/bin/python3
+missing program: /usr/share/examples/turnserver/scripts/oauth.sh needs /bin/bash
+missing program: /usr/share/examples/turnserver/scripts/pack.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/peer.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/relay_ttl_probe.py needs /usr/bin/python3
+missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_mongo.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_mysql.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_psql.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_redis.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/restapi/secure_relay_secret_with_db_sqlite.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/restapi/secure_udp_client_with_secret.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/restapi/shared_secret_maintainer.pl needs /usr/bin/perl
+missing program: /usr/share/examples/turnserver/scripts/selfloadbalance/secure_dos_attack.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/selfloadbalance/secure_relay.sh needs /bin/sh
+missing program: /usr/share/examples/turnserver/scripts/stateless_binding_probe.py needs /usr/bin/python3
+missing program: /usr/share/examples/turnserver/scripts/stateless_nonce_forged_mi.py needs /usr/bin/python3
+Add the packages with these files to depends.

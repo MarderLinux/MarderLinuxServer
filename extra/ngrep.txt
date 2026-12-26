@@ -1,0 +1,4 @@
+status: ok
+version: 1.49.0-1
+package: ngrep-1.49.0-1-x86_64.emperor.tar.zst, 28510 bytes, 3 files
+program: /usr/bin/ngrep --version gives 2: /usr/bin/ngrep: invalid option -- '-'

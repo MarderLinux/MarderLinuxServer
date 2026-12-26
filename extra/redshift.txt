@@ -1,0 +1,6 @@
+status: failed
+version: 1.12-1
+failed at: check of the recipe
+
+== check of the recipe
+redshift: there is no recipe libdrm in depends

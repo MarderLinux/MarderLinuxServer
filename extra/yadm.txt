@@ -1,4 +1,0 @@
-status: ok
-version: 3.5.0-1
-package: yadm-3.5.0-1-x86_64.emperor.tar.zst, 45497 bytes, 16 files
-program: /usr/bin/yadm --version gives 0: bash version 5.3.20(1)-release

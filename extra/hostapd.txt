@@ -1,5 +1,0 @@
-status: ok
-version: 2.12.2-1
-package: hostapd-2.12.2-1-x86_64.emperor.tar.zst, 813103 bytes, 6 files
-program: /usr/bin/hostapd --version gives 1: /usr/bin/hostapd: invalid option -- '-'
-program: /usr/bin/hostapd_cli --version gives 141: /usr/bin/hostapd_cli: invalid option -- '-'

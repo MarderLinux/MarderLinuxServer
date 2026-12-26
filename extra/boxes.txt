@@ -1,4 +1,0 @@
-status: ok
-version: 2.3.1-1
-package: boxes-2.3.1-1-x86_64.emperor.tar.zst, 100123 bytes, 4 files
-program: /usr/bin/boxes --version gives 0: boxes version 2.3.1

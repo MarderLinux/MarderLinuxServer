@@ -1,4 +1,0 @@
-status: ok
-version: 0.10.0-1
-package: reptyr-0.10.0-1-x86_64.emperor.tar.zst, 23846 bytes, 5 files
-program: /usr/bin/reptyr --version gives 1: /usr/bin/reptyr: invalid option -- '-'

@@ -1,5 +1,0 @@
-status: ok
-version: 0.4.7-1
-package: uptimed-0.4.7-1-x86_64.emperor.tar.zst, 31328 bytes, 7 files
-program: /usr/bin/uprecords --version gives 0: /usr/bin/uprecords: invalid option -- '-'
-program: /usr/bin/uptimed --version gives 0: /usr/bin/uptimed: invalid option -- '-'

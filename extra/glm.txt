@@ -1,0 +1,3 @@
+status: ok
+version: 1.0.3-1
+package: glm-1.0.3-1-x86_64.emperor.tar.zst, 300703 bytes, 437 files

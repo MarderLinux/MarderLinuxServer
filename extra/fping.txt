@@ -1,0 +1,4 @@
+status: ok
+version: 5.5-1
+package: fping-5.5-1-x86_64.emperor.tar.zst, 36780 bytes, 3 files
+program: /usr/bin/fping --version gives 4: /usr/bin/fping: icmp: unknown protocol

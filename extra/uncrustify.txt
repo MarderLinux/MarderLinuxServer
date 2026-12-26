@@ -1,4 +1,0 @@
-status: ok
-version: 0.84.0-1
-package: uncrustify-0.84.0-1-x86_64.emperor.tar.zst, 739593 bytes, 26 files
-program: /usr/bin/uncrustify --version gives 0: Uncrustify-0.84.0_f

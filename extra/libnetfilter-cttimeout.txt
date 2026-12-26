@@ -1,0 +1,3 @@
+status: ok
+version: 1.0.1-1
+package: libnetfilter-cttimeout-1.0.1-1-x86_64.emperor.tar.zst, 14388 bytes, 4 files

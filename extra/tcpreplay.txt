@@ -1,0 +1,10 @@
+status: ok
+version: 4.6.4-1
+package: tcpreplay-4.6.4-1-x86_64.emperor.tar.zst, 448011 bytes, 44 files
+program: /usr/bin/tcpbridge --version gives 0: tcpbridge version: 4.6.4 (build git:v4.6.4)
+program: /usr/bin/tcpcapinfo --version gives 0: tcpcapinfo version: 4.6.4 (build git:v4.6.4)
+program: /usr/bin/tcpliveplay --version gives 0: tcpliveplay version: 4.6.4 (build git:v4.6.4)
+program: /usr/bin/tcpprep --version gives 0: tcpprep version: 4.6.4 (build git:v4.6.4)
+program: /usr/bin/tcpreplay --version gives 0: tcpreplay version: 4.6.4 (build git:v4.6.4)
+program: /usr/bin/tcpreplay-edit --version gives 0: tcpreplay version: 4.6.4 (build git:v4.6.4)
+program: /usr/bin/tcprewrite --version gives 0: tcprewrite version: 4.6.4 (build git:v4.6.4)

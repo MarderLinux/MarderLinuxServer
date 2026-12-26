@@ -1,0 +1,8 @@
+status: ok
+version: 2.5.5-1
+package: ppp-2.5.5-1-x86_64.emperor.tar.zst, 354668 bytes, 54 files
+program: /usr/bin/chat --version gives 1: Usage: /usr/bin/chat [-e] [-E] [-v] [-V] [-t timeout] [-r report-file]
+program: /usr/bin/pppd --version gives 0: pppd version 2.5.5
+program: /usr/bin/pppdump --version gives 1: /usr/bin/pppdump: invalid option -- '-'
+program: /usr/bin/pppoe-discovery --version gives 1: /usr/bin/pppoe-discovery: invalid option -- '-'
+program: /usr/bin/pppstats --version gives 1: /usr/bin/pppstats: invalid option -- '-'

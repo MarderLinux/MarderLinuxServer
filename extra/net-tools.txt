@@ -1,0 +1,14 @@
+status: ok
+version: 2.10-1
+package: net-tools-2.10-1-x86_64.emperor.tar.zst, 163159 bytes, 24 files
+program: /usr/bin/arp --version gives 0: net-tools 2.10
+program: /usr/bin/ifconfig --version gives 0: net-tools 2.10
+program: /usr/bin/ipmaddr --version gives 0: net-tools 2.10
+program: /usr/bin/iptunnel --version gives 0: net-tools 2.10
+program: /usr/bin/mii-tool --version gives 0: net-tools 2.10
+program: /usr/bin/nameif --version gives 0: /usr/bin/nameif: unrecognized option '--version'
+program: /usr/bin/netstat --version gives 0: net-tools 2.10
+program: /usr/bin/plipconfig --version gives 0: net-tools 2.10
+program: /usr/bin/rarp --version gives 0: net-tools 2.10
+program: /usr/bin/route --version gives 0: net-tools 2.10
+program: /usr/bin/slattach --version gives 0: net-tools 2.10

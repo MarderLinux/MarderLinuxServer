@@ -1,6 +1,0 @@
-status: ok
-version: 1.7.1-1
-package: txt2man-1.7.1-1-x86_64.emperor.tar.zst, 15168 bytes, 5 files
-program: /usr/bin/bookman --version gives 0: NAME
-program: /usr/bin/src2man --version gives 0: NAME
-program: /usr/bin/txt2man --version gives 0: NAME

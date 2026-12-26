@@ -1,0 +1,7 @@
+status: ok
+version: 1.10.0-1
+package: arp-scan-1.10.0-1-x86_64.emperor.tar.zst, 520939 bytes, 11 files
+program: /usr/bin/arp-fingerprint --version gives 127: chroot: failed to run command '/usr/bin/arp-fingerprint': No such file or directory (os error 2)
+program: /usr/bin/arp-scan --version gives 0: arp-scan 1.10.0
+program: /usr/bin/get-iab --version gives 127: chroot: failed to run command '/usr/bin/get-iab': No such file or directory (os error 2)
+program: /usr/bin/get-oui --version gives 127: chroot: failed to run command '/usr/bin/get-oui': No such file or directory (os error 2)

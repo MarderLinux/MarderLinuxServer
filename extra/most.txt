@@ -1,0 +1,4 @@
+status: ok
+version: 5.2.0-1
+package: most-5.2.0-1-x86_64.emperor.tar.zst, 67827 bytes, 10 files
+program: /usr/bin/most --version gives 1: MOST version 5.2.0 (S-Lang version 2.3.3)

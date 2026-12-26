@@ -1,0 +1,4 @@
+status: ok
+version: 2.39.1-1
+package: mold-2.39.1-1-x86_64.emperor.tar.zst, 3218493 bytes, 5 files
+program: /usr/bin/mold --version gives 0: mold 2.39.1 (compatible with GNU ld)

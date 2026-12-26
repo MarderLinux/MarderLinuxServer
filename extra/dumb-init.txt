@@ -1,4 +1,0 @@
-status: ok
-version: 1.2.5-1
-package: dumb-init-1.2.5-1-x86_64.emperor.tar.zst, 389698 bytes, 2 files
-program: /usr/bin/dumb-init --version gives 0: dumb-init v1.2.5

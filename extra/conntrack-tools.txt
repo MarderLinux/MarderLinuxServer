@@ -1,0 +1,6 @@
+status: ok
+version: 1.4.9-1
+package: conntrack-tools-1.4.9-1-x86_64.emperor.tar.zst, 174824 bytes, 18 files
+program: /usr/bin/conntrack --version gives 0: conntrack v1.4.9 (conntrack-tools)
+program: /usr/bin/conntrackd --version gives 1: [Sat Dec 26 21:07:31 2026] (pid=48235) [ERROR] Unknown option: --version
+program: /usr/bin/nfct --version gives 1: Usage: /usr/bin/nfct command subsystem [parameters]...

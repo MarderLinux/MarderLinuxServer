@@ -1,0 +1,4 @@
+status: ok
+version: 7.9.1-1
+package: optipng-7.9.1-1-x86_64.emperor.tar.zst, 61205 bytes, 3 files
+program: /usr/bin/optipng --version gives 126: chroot: failed to run command '/usr/bin/optipng': Permission denied (os error 13)

@@ -1,4 +1,0 @@
-status: ok
-version: 0.21.13-1
-package: unrtf-0.21.13-1-x86_64.emperor.tar.zst, 66874 bytes, 10 files
-program: /usr/bin/unrtf --version gives 0: 0.21.13

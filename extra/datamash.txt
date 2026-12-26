@@ -1,0 +1,5 @@
+status: ok
+version: 1.9-1
+package: datamash-1.9-1-x86_64.emperor.tar.zst, 359723 bytes, 12 files
+program: /usr/bin/datamash --version gives 0: datamash (GNU datamash) 1.9
+program: /usr/bin/decorate --version gives 0: decorate (GNU datamash) 1.9

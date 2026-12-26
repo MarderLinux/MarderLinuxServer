@@ -1,0 +1,124 @@
+status: failed
+version: 2.5.1-1
+failed at: build
+
+## ----------------- ##
+## Library Functions ##
+## ----------------- ##
+checking for library containing gethostbyname... none required
+checking for library containing pthread_create... none required
+checking for library containing socket... none required
+checking for setresgid... yes
+checking for setresuid... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating src/blocker/Makefile
+config.status: creating src/fw/Makefile
+config.status: creating src/parser/Makefile
+config.status: creating src/common/config.h
+config.status: executing depfiles commands
+configure: WARNING: unrecognized options: --disable-static
+Making all in src
+make[1]: Entering directory '/build/work/sshguard/build/src'
+Making all in blocker
+make[2]: Entering directory '/build/work/sshguard/build/src/blocker'
+  CC       sandbox.o
+  CC       service_names.o
+  CC       simclist.o
+  CC       attack.o
+  CC       blocker.o
+  CC       blocklist.o
+  CC       hash_32a.o
+  CC       sshguard_blacklist.o
+  CC       sshguard_options.o
+  CC       sshguard_whitelist.o
+  CCLD     sshg-blocker
+make[2]: Leaving directory '/build/work/sshguard/build/src/blocker'
+Making all in fw
+make[2]: Entering directory '/build/work/sshguard/build/src/fw'
+cat sshg-fw-firewalld.sh ./sshg-fw.in > sshg-fw-firewalld
+cat sshg-fw-ipfilter.sh ./sshg-fw.in > sshg-fw-ipfilter
+  CC       hosts.o
+  CC       simclist.o
+cat sshg-fw-ipfw.sh ./sshg-fw.in > sshg-fw-ipfw
+cat sshg-fw-ipset.sh ./sshg-fw.in > sshg-fw-ipset
+cat sshg-fw-iptables.sh ./sshg-fw.in > sshg-fw-iptables
+cat sshg-fw-nft-sets.sh ./sshg-fw.in > sshg-fw-nft-sets
+cat sshg-fw-null.sh ./sshg-fw.in > sshg-fw-null
+cat sshg-fw-pf.sh ./sshg-fw.in > sshg-fw-pf
+  CCLD     sshg-fw-hosts
+make[2]: Leaving directory '/build/work/sshguard/build/src/fw'
+Making all in parser
+make[2]: Entering directory '/build/work/sshguard/build/src/parser'
+make  all-am
+make[3]: Entering directory '/build/work/sshguard/build/src/parser'
+  CC       metrics.o
+  CC       sandbox.o
+  CC       attack.o
+  CC       attack_parser.o
+  CC       attack_scanner.o
+  CC       parser.o
+  CCLD     sshg-parser
+make[3]: Leaving directory '/build/work/sshguard/build/src/parser'
+make[2]: Leaving directory '/build/work/sshguard/build/src/parser'
+make[2]: Entering directory '/build/work/sshguard/build/src'
+sed -e 's|@libexecdir[@]|/usr/lib|g' -e 's|@sysconfdir[@]|/etc|g' -e 's|@sshguardversion[@]|2.5.1|g' ./sshguard.in > sshguard
+make[2]: Leaving directory '/build/work/sshguard/build/src'
+make[1]: Leaving directory '/build/work/sshguard/build/src'
+make[1]: Entering directory '/build/work/sshguard/build'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/build/work/sshguard/build'
+Making install in src
+make[1]: Entering directory '/build/work/sshguard/build/src'
+Making install in blocker
+make[2]: Entering directory '/build/work/sshguard/build/src/blocker'
+make[3]: Entering directory '/build/work/sshguard/build/src/blocker'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/sshguard/stage/usr/lib'
+  /usr/bin/install -c sshg-blocker '/build/work/sshguard/stage/usr/lib'
+make[3]: Leaving directory '/build/work/sshguard/build/src/blocker'
+make[2]: Leaving directory '/build/work/sshguard/build/src/blocker'
+Making install in fw
+make[2]: Entering directory '/build/work/sshguard/build/src/fw'
+make[3]: Entering directory '/build/work/sshguard/build/src/fw'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/sshguard/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/sshguard/stage/usr/lib'
+ /usr/bin/install -c sshg-fw-firewalld sshg-fw-ipfilter sshg-fw-ipfw sshg-fw-ipset sshg-fw-iptables sshg-fw-nft-sets sshg-fw-null sshg-fw-pf '/build/work/sshguard/stage/usr/lib'
+  /usr/bin/install -c sshg-fw-hosts '/build/work/sshguard/stage/usr/lib'
+make[3]: Leaving directory '/build/work/sshguard/build/src/fw'
+make[2]: Leaving directory '/build/work/sshguard/build/src/fw'
+Making install in parser
+make[2]: Entering directory '/build/work/sshguard/build/src/parser'
+make  install-am
+make[3]: Entering directory '/build/work/sshguard/build/src/parser'
+make[4]: Entering directory '/build/work/sshguard/build/src/parser'
+make[4]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/sshguard/stage/usr/lib'
+  /usr/bin/install -c sshg-parser '/build/work/sshguard/stage/usr/lib'
+make[4]: Leaving directory '/build/work/sshguard/build/src/parser'
+make[3]: Leaving directory '/build/work/sshguard/build/src/parser'
+make[2]: Leaving directory '/build/work/sshguard/build/src/parser'
+make[2]: Entering directory '/build/work/sshguard/build/src'
+make[3]: Entering directory '/build/work/sshguard/build/src'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/sshguard/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/sshguard/stage/usr/bin'
+ /usr/bin/install -c sshg-logtail '/build/work/sshguard/stage/usr/lib'
+ /usr/bin/install -c sshguard '/build/work/sshguard/stage/usr/bin'
+make[3]: Leaving directory '/build/work/sshguard/build/src'
+make[2]: Leaving directory '/build/work/sshguard/build/src'
+make[1]: Leaving directory '/build/work/sshguard/build/src'
+make[1]: Entering directory '/build/work/sshguard/build'
+make[2]: Entering directory '/build/work/sshguard/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/sshguard/stage/usr/share/man/man7'
+ /usr/bin/mkdir -p '/build/work/sshguard/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 doc/sshguard.8 '/build/work/sshguard/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 doc/sshguard-setup.7 '/build/work/sshguard/stage/usr/share/man/man7'
+make[2]: Leaving directory '/build/work/sshguard/build'
+make[1]: Leaving directory '/build/work/sshguard/build'
+/build/repo/recipes/sshguard/build: line 4: /build/work/sshguard/stage/etc/sshguard.conf: No such file or directory
+emperor-build: sshguard: build failed

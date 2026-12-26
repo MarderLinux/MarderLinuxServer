@@ -1,5 +1,0 @@
-status: ok
-version: 10.0-1
-package: f3-10.0-1-x86_64.emperor.tar.zst, 35446 bytes, 4 files
-program: /usr/bin/f3read --version gives 0: F3 Read 10.0
-program: /usr/bin/f3write --version gives 0: F3 Write 10.0
