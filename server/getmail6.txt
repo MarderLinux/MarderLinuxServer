@@ -1,64 +1,9 @@
-status: failed
-version: 6.21.04-1
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-  python-setuptools 84.0.0-3
-1 packages, 0.7 MB to fetch at most
-Fetching python-setuptools 84.0.0-3
-Installing python-setuptools 84.0.0-3
-== sources
-== build
-Processing ./.
-  Preparing metadata (pyproject.toml): started
-  Preparing metadata (pyproject.toml): finished with status 'done'
-Building wheels for collected packages: getmail6
-  Building wheel for getmail6 (pyproject.toml): started
-  Building wheel for getmail6 (pyproject.toml): finished with status 'done'
-  Created wheel for getmail6: filename=getmail6-6.21.4-py3-none-any.whl size=236014 sha256=8760034c907a6e5fe85a6605cb0f1b41499528bf52119235ab4f8012ce4c400a
-  Stored in directory: /tmp/pip-ephem-wheel-cache-3c406xo5/wheels/67/f1/d0/28b380705d4a588a67a4d83f685c8b026f26d1b27c425bbec4
-Successfully built getmail6
-Installing collected packages: getmail6
-Successfully installed getmail6-6.21.4
-WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
-/build/output/getmail6-6.21.04-1-any.emperor.tar.zst
-== test in a clean system
-  bzip2 1.0.8-1
-  expat 2.11.0-1
-  ncurses 6.6-1
-  readline 8.3-2
-  gdbm 1.26-1
-  libffi 3.8.3-1
-  openssl 3.5.10-1
-  zlib 1.4-1
-  sqlite 3.55.0-1
-  file 5.48-1
-  libxcrypt 4.5.2-1
-  systemd-libs 263-6
-  util-linux 2.42.4-3
-  xz 5.8.5-1
-  zstd 1.6.0-1
-  python 3.14.11-2
-  getmail6 6.21.04-1
-17 packages, 22.7 MB to fetch at most
-Installing bzip2 1.0.8-1
-Installing expat 2.11.0-1
-Installing ncurses 6.6-1
-Installing readline 8.3-2
-Installing gdbm 1.26-1
-Installing libffi 3.8.3-1
-Installing openssl 3.5.10-1
-Installing zlib 1.4-1
-Installing sqlite 3.55.0-1
-Installing file 5.48-1
-Installing libxcrypt 4.5.2-1
-Installing systemd-libs 263-6
-Installing util-linux 2.42.4-3
-Installing xz 5.8.5-1
-Installing zstd 1.6.0-1
-Installing python 3.14.11-2
-Installing getmail6 6.21.04-1
-Installed without conflicts.
-missing program: /usr/bin/getmails needs /bin/sh
-Add the packages with these files to depends.
+status: ok
+version: 6.21.04-2
+package: getmail6-6.21.04-2-any.emperor.tar.zst, 167836 bytes, 44 files
+program: /usr/bin/getmail --version gives 0: getmail 6.21.04
+program: /usr/bin/getmail-gmail-xoauth-tokens --version gives 2: usage: getmail-gmail-xoauth-tokens [-h] [-i] [-p PORT] <token data file path>
+program: /usr/bin/getmail_fetch --version gives 0: getmail_fetch 6.21.04
+program: /usr/bin/getmail_maildir --version gives 1: Error: do not run this program as user root
+program: /usr/bin/getmail_mbox --version gives 1: Error: do not run this program as user root
+program: /usr/bin/getmails --version gives 127: /usr/bin/getmails: line 40: id: command not found
