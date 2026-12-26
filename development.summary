@@ -1,4 +1,4 @@
-commit fb89b8adc0470a735dfe15431115716d453964b7
+commit 08d50d00a5e213369b54e940f224625a02ce68f4
 ok 135, failed 6
 
 failed python-contourpy 1.4.0-1 failed at: build
@@ -74,7 +74,7 @@ ok python-markdown-it-py 3.0.0-1
 ok python-matplotlib-inline 0.2.2-1 
 ok python-mdurl 0.1.2-1 
 ok python-mpmath 1.4.1-1 
-ok python-multidict 7.3.0-1 
+ok python-multidict 7.3.0-2 
 ok python-numpy 2.5.5-2 
 ok python-opentelemetry-api 1.46.2-2 
 ok python-parso 0.8.7-1 
