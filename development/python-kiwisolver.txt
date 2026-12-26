@@ -1,3 +1,3 @@
 status: ok
 version: 1.5.1-1
-package: python-kiwisolver-1.5.1-1-x86_64.emperor.tar.zst, 71793 bytes, 7 files
+package: python-kiwisolver-1.5.1-1-x86_64.emperor.tar.zst, 71792 bytes, 7 files

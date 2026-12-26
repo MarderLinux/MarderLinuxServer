@@ -1,7 +1,4 @@
-status: failed
-version: 6.6.3-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-ipykernel is not installed
+status: ok
+version: 6.6.3-2
+package: python-jupyter-console-6.6.3-2-x86_64.emperor.tar.zst, 21514 bytes, 22 files
+program: /usr/bin/jupyter-console --version gives 0: 6.6.3

@@ -1,0 +1,5 @@
+status: ok
+version: 1.49-1
+package: python-jsonpatch-1.49-1-any.emperor.tar.zst, 26069 bytes, 14 files
+program: /usr/bin/jsondiff --version gives 0: jsondiff 1.49
+program: /usr/bin/jsonpatch --version gives 0: jsonpatch 1.49
