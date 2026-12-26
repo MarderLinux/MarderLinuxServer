@@ -1,3 +1,4 @@
 sa_lib_dir=/usr/lib/sa ./configure $options --disable-nls --disable-compress-manpg --enable-copy-only --with-systemdsystemunitdir=no --with-systemdsleepdir=no
 make
 make DESTDIR="$1" install
+sed -i "1s|^#!/bin/sh|#!/usr/bin/bash|" "$1/usr/lib/sa/sa1" "$1/usr/lib/sa/sa2"

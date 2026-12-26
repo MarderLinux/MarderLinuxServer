@@ -1,3 +1,6 @@
 glibc
 gcc-libs
 zlib
+curl
+python
+bash
