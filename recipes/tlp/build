@@ -1,0 +1,6 @@
+make TLP_SBIN=/usr/bin TLP_NO_INIT=1 TLP_WITH_SYSTEMD=1 TLP_WITH_ELOGIND=0
+make TLP_SBIN=/usr/bin TLP_NO_INIT=1 TLP_WITH_SYSTEMD=1 TLP_WITH_ELOGIND=0 DESTDIR="$1" install-tlp
+rm -rf "$1/var" "$1/run"
+rm -f "$1/usr/lib/udev/rules.d/85-tlp.rules"
+mkdir -p "$1/usr/lib/systemd/system-preset"
+echo 'disable tlp.service' > "$1/usr/lib/systemd/system-preset/80-tlp.preset"

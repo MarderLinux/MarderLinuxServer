@@ -1,0 +1,11 @@
+meson
+pkgconf
+glib
+cairo
+pango
+gdk-pixbuf
+libxkbcommon
+wayland
+wayland-protocols
+bison
+flex

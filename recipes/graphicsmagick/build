@@ -1,0 +1,3 @@
+./configure $options --without-x --without-perl --without-modules --disable-openmp --with-jpeg --with-png --with-webp --with-tiff --with-xml --with-ttf
+make
+make DESTDIR="$1" install
