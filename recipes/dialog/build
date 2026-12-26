@@ -1,0 +1,3 @@
+./configure $options --with-ncursesw
+make
+make DESTDIR="$1" install
