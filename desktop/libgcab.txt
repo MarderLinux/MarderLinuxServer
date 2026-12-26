@@ -1,0 +1,4 @@
+status: ok
+version: 1.6-3
+package: libgcab-1.6-3-x86_64.emperor.tar.zst, 90702 bytes, 47 files
+program: /usr/bin/gcab --version gives 0: gcab v1.6
