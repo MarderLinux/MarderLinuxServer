@@ -1,0 +1,4 @@
+status: ok
+version: 0.1.126-1
+package: babl-0.1.126-1-x86_64.emperor.tar.zst, 579436 bytes, 75 files
+program: /usr/bin/babl --version gives 0: 0.1.126

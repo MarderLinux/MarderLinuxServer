@@ -1,0 +1,3 @@
+status: ok
+version: 1.6.1-1
+package: libmypaint-1.6.1-1-x86_64.emperor.tar.zst, 72614 bytes, 21 files

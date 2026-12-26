@@ -1,0 +1,124 @@
+status: failed
+version: 3.2.4-1
+failed at: build
+
+Installing libxmu 1.3.1-1
+Installing libxslt 1.1.45-1
+Creating group 'adm' with GID 999.
+Creating group 'wheel' with GID 998.
+Creating group 'empower' with GID 997.
+Creating group 'utmp' with GID 996.
+Creating group 'audio' with GID 995.
+Creating group 'cdrom' with GID 994.
+Creating group 'clock' with GID 993.
+Creating group 'dialout' with GID 992.
+Creating group 'disk' with GID 991.
+Creating group 'input' with GID 990.
+Creating group 'kmem' with GID 989.
+Creating group 'kvm' with GID 988.
+Creating group 'lp' with GID 987.
+Creating group 'render' with GID 986.
+Creating group 'sgx' with GID 985.
+Creating group 'tape' with GID 984.
+Creating group 'video' with GID 983.
+Creating group 'users' with GID 982.
+Creating group 'systemd-journal' with GID 981.
+Creating group 'avahi' with GID 980.
+Creating user 'avahi' (Finds devices in the local network) with UID 980 and GID 980.
+Creating group 'cups' with GID 979.
+Creating user 'cups' (Printing) with UID 979 and GID 979.
+Creating group 'messagebus' with GID 978.
+Creating user 'messagebus' (System Message Bus) with UID 978 and GID 978.
+Creating group 'systemd-coredump' with GID 977.
+Creating user 'systemd-coredump' (systemd Core Dumper) with UID 977 and GID 977.
+Creating group 'systemd-imds' with GID 976.
+Creating user 'systemd-imds' (systemd Instance Metadata) with UID 976 and GID 976.
+Creating group 'systemd-network' with GID 975.
+Creating user 'systemd-network' (systemd Network Management) with UID 975 and GID 975.
+Creating group 'systemd-oom' with GID 974.
+Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 974 and GID 974.
+Creating group 'systemd-resolve' with GID 973.
+Creating user 'systemd-resolve' (systemd Resolver) with UID 973 and GID 973.
+Creating group 'systemd-timesync' with GID 972.
+Creating user 'systemd-timesync' (systemd Time Synchronization) with UID 972 and GID 972.
+Creating group 'uuidd' with GID 971.
+Creating user 'uuidd' (UUID generator helper daemon) with UID 971 and GID 971.
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/gimp/build
+Build dir: /build/work/gimp/build/build
+Build type: native build
+Project name: gimp
+Project version: 3.2.4
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+meson.build:139: WARNING: Module SIMD has no backwards or forwards compatibility and might not exist in future releases.
+Message: Host machine cpu family: x86_64
+Message: Host os: linux
+Compiler for C supports arguments -mmmx: YES 
+Compiler for C supports arguments -msse: YES 
+Compiler for C supports arguments -msse2: YES 
+Compiler for C supports arguments -msse4.1: YES 
+Compiler for C supports arguments -fdiagnostics-show-option: YES 
+Compiler for C supports arguments -fno-common: YES 
+Compiler for C supports arguments -Wformat: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wreturn-type: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wabsolute-value: YES 
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -Wenum-conversion: YES 
+Compiler for C supports arguments -Wliteral-conversion: NO 
+Compiler for C supports arguments -Wno-strict-prototypes: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wparentheses-equality: NO 
+Compiler for C supports arguments -W#pragma-messages: NO 
+Compiler for C supports arguments -Wsometimes-uninitialized: NO 
+Compiler for C supports arguments -Wtautological-unsigned-enum-zero-compare: NO 
+Compiler for C supports arguments -Wunneeded-internal-declaration: NO 
+Compiler for C supports arguments -Wunused-function: YES 
+Compiler for C supports arguments -Wunused-value: YES 
+Compiler for C supports arguments -Werror=implicit-function-declaration: YES 
+Library m found: YES
+Library dl found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency atk found: YES 2.62.2
+Run-time dependency babl-0.1 found: YES 0.1.126
+Run-time dependency cairo found: YES 1.18.6
+Run-time dependency fontconfig found: YES 2.18.4
+Run-time dependency freetype2 found: YES 26.7.20
+Run-time dependency gdk-pixbuf-2.0 found: YES 2.44.8
+Run-time dependency gegl-0.4 found: YES 0.4.70
+Run-time dependency exiv2 found: YES 0.28.9
+Run-time dependency gexiv2 found: YES 0.14.6
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency gio-unix-2.0 found: YES 2.90.3
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Run-time dependency gobject-2.0 found: YES 2.90.3
+Run-time dependency gmodule-no-export-2.0 found: YES 2.90.3
+Run-time dependency gtk+-3.0 found: YES 3.24.52
+Run-time dependency gdk-3.0 found: YES 3.24.52
+Run-time dependency harfbuzz found: YES 15.2.0
+Run-time dependency json-glib-1.0 found: YES 1.10.8
+Run-time dependency lcms2 found: YES 2.20
+Run-time dependency libmypaint found: YES 1.6.1
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency mypaint-brushes-2.0 found: NO  (tried pkg-config)
+
+meson.build:537:20: ERROR: Dependency "mypaint-brushes-2.0" not found (tried pkg-config)
+
+A full log can be found at /build/work/gimp/build/build/meson-logs/meson-log.txt
+emperor-build: gimp: build failed

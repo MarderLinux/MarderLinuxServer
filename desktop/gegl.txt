@@ -1,0 +1,5 @@
+status: ok
+version: 0.4.70-1
+package: gegl-0.4.70-1-x86_64.emperor.tar.zst, 3729700 bytes, 185 files
+program: /usr/bin/gegl --version gives 0: 
+program: /usr/bin/gegl-imgcmp --version gives 1: Usage: /usr/bin/gegl-imgcmp <imageA> <imageB> [<error-difference>]
