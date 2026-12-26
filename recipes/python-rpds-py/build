@@ -1,0 +1,20 @@
+mkdir vendor cargo
+while read -r url; do
+    name=${url##*/}
+    case $name in *.crate) ;; *) continue ;; esac
+    tar -xf "$SOURCES/$name" -C vendor --no-same-owner
+    printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor/${name%.crate}/.cargo-checksum.json"
+done < "$recipe/sources"
+export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true PYO3_PYTHON=/usr/bin/python3 RPDS_VERSION="$version"
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "%s/vendor"\n' "$PWD" > cargo/config.toml
+printf '[build-system]\nrequires = ["setuptools", "setuptools-rust"]\nbuild-backend = "setuptools.build_meta"\n' > pyproject.toml
+cat > setup.py <<'PY'
+import os
+from setuptools import setup
+from setuptools_rust import Binding, RustExtension
+setup(name="rpds-py", version=os.environ["RPDS_VERSION"],
+      rust_extensions=[RustExtension("rpds", "Cargo.toml", binding=Binding.PyO3, features=["pyo3/extension-module"])],
+      zip_safe=False)
+PY
+python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr .
+find "$1" -name direct_url.json -delete
