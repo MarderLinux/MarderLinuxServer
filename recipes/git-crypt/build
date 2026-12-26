@@ -1,0 +1,2 @@
+make CXXFLAGS="$CXXFLAGS -std=c++11 -DOPENSSL_API_COMPAT=0x30000000L"
+make PREFIX=/usr DESTDIR="$1" install
