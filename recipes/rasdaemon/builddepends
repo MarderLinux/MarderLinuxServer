@@ -1,0 +1,6 @@
+meson
+ninja
+libtraceevent
+sqlite
+pciutils
+systemd

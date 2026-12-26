@@ -1,0 +1,7 @@
+meson setup build --prefix=/usr --libdir=lib --sbindir=bin --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload -Dtests=false -Ddocs=false -Dmysql=disabled -Dpostgresql=disabled -Dsqlite3=enabled -Dabrt-report=disabled
+meson compile -C build -j "$JOBS"
+DESTDIR="$1" meson install -C build --no-rebuild
+rm -rf "$1/var"
+mkdir -p "$1/usr/lib/systemd/system-preset"
+printf 'disable rasdaemon.service\n' > "$1/usr/lib/systemd/system-preset/80-rasdaemon.preset"
+install -Dm644 "$recipe/tmpfiles" "$1/usr/lib/tmpfiles.d/rasdaemon.conf"
