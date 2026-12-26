@@ -2,3 +2,5 @@ glibc
 gcc-libs
 sdl2-compat
 libglvnd
+xz
+python
