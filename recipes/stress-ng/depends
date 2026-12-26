@@ -1,0 +1,5 @@
+glibc
+gcc-libs
+libxcrypt
+zlib
+xz

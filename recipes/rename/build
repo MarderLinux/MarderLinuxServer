@@ -1,0 +1,6 @@
+perl Makefile.PL INSTALLDIRS=vendor
+make
+make DESTDIR="$1" install
+mv "$1/usr/bin/rename" "$1/usr/bin/file-rename"
+rm -f "$1/usr/bin/unsafe-rename"
+find "$1/usr/lib/perl5" -name perllocal.pod -delete
