@@ -1,0 +1,3 @@
+status: ok
+version: 20260512-1
+package: opencl-headers-20260512-1-any.emperor.tar.zst, 54037 bytes, 23 files

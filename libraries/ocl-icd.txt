@@ -1,0 +1,6 @@
+status: failed
+version: 2.3.5-1
+failed at: check of the recipe
+
+== check of the recipe
+ocl-icd: there is no recipe ruby in builddepends
