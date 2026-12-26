@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 5.7.0-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-dateutil is not installed
+package: python-celery-5.7.0-1-any.emperor.tar.zst, 398648 bytes, 165 files
+program: /usr/bin/celery --version gives 120: Traceback (most recent call last):

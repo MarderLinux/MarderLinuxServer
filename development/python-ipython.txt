@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 9.18.1-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-pexpect is not installed
+package: python-ipython-9.18.1-2-any.emperor.tar.zst, 497855 bytes, 192 files
+program: /usr/bin/ipython --version gives 0: 9.18.1

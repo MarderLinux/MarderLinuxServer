@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 1.9.2-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-setuptools is not installed
+package: python-websocket-client-1.9.2-1-any.emperor.tar.zst, 68150 bytes, 47 files
+program: /usr/bin/wsdump --version gives 2: usage: wsdump [-h] [-p PROXY] [-v [VERBOSE]] [-n] [-r] [-s [SUBPROTOCOLS ...]]

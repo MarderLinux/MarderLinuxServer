@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 4.70.2-3
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-setuptools is not installed
+package: python-tqdm-4.70.2-3-x86_64.emperor.tar.zst, 62243 bytes, 43 files
+program: /usr/bin/tqdm --version gives 0: 4.70.2

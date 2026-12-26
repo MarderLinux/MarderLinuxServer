@@ -1,3 +1,0 @@
-status: ok
-version: 0.5.4-1
-package: python-jupyter-server-terminals-0.5.4-1-any.emperor.tar.zst, 11024 bytes, 17 files

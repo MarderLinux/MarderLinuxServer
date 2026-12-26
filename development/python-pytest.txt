@@ -1,7 +1,5 @@
-status: failed
+status: ok
 version: 9.1.1-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-iniconfig is not installed
+package: python-pytest-9.1.1-2-any.emperor.tar.zst, 305879 bytes, 94 files
+program: /usr/bin/py.test --version gives 0: pytest 9.1.1
+program: /usr/bin/pytest --version gives 0: pytest 9.1.1

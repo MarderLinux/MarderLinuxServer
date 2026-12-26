@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 3.10.9-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-numpy is not installed
+package: python-matplotlib-3.10.9-1-x86_64.emperor.tar.zst, 31135594 bytes, 3211 files

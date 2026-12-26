@@ -1,4 +1,0 @@
-status: ok
-version: 3.13-1
-package: python-jsonpointer-3.13-1-any.emperor.tar.zst, 9678 bytes, 12 files
-program: /usr/bin/jsonpointer --version gives 0: jsonpointer 3.13

@@ -1,7 +1,6 @@
-status: failed
+status: ok
 version: 3.2.4-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-pysocks is not installed
+package: httpie-3.2.4-1-any.emperor.tar.zst, 86868 bytes, 86 files
+program: /usr/bin/http --version gives 0: 3.2.4
+program: /usr/bin/httpie --version gives 0: 3.2.4
+program: /usr/bin/https --version gives 0: 3.2.4

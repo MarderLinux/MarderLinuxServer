@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-setuptools is not installed
+sdl2-mixer is not installed

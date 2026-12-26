@@ -1,3 +1,62 @@
-status: ok
+status: failed
 version: 2.24.0-1
-package: sdl2-ttf-2.24.0-1-x86_64.emperor.tar.zst, 59277 bytes, 9 files
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+  freetype 2.15.0-1
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
+  harfbuzz 15.2.0-1
+5 packages, 9.0 MB to fetch at most
+Fetching freetype 2.15.0-1
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
+Fetching harfbuzz 15.2.0-1
+Installing freetype 2.15.0-1
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
+Installing harfbuzz 15.2.0-1
+No schema files found: doing nothing.
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring SDL2_ttf 2.24.0
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test HAVE_WL_NO_UNDEFINED
+-- Performing Test HAVE_WL_NO_UNDEFINED - Success
+-- SDL2_ttf: Using system harfbuzz library
+-- Found harfbuzz: /usr/lib/libharfbuzz.so
+-- SDL2_ttf: Using system freetype library
+-- Found Freetype: /usr/lib/libfreetype.so (found version "2.15.0")
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/sdl2-ttf/build/build
+[ 50%] Building C object CMakeFiles/SDL2_ttf.dir/SDL_ttf.c.o
+[100%] Linking C shared library libSDL2_ttf-2.0.so
+[100%] Built target SDL2_ttf
+-- Install configuration: "Release"
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/libSDL2_ttf-2.0.so.0.2400.0
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/libSDL2_ttf-2.0.so.0
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/libSDL2_ttf-2.0.so
+-- Installing: /build/work/sdl2-ttf/stage/usr/include/SDL2/SDL_ttf.h
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/cmake/SDL2_ttf/SDL2_ttfConfig.cmake
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/cmake/SDL2_ttf/SDL2_ttfConfigVersion.cmake
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/cmake/SDL2_ttf/SDL2_ttf-shared-targets.cmake
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/cmake/SDL2_ttf/SDL2_ttf-shared-targets-release.cmake
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/pkgconfig/SDL2_ttf.pc
+-- Installing: /build/work/sdl2-ttf/stage/usr/lib/libSDL2_ttf.so
+-- Installing: /build/work/sdl2-ttf/stage/usr/share/licenses/SDL2_ttf/LICENSE.txt
+/build/output/sdl2-ttf-2.24.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+curl: (22) The requested URL returned error: 404
+emperor: cannot fetch the package index
