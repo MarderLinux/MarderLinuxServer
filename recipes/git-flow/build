@@ -1,0 +1,4 @@
+make prefix="$1/usr" install
+for f in "$1"/usr/bin/git-flow*; do
+    sed -i '1s|^#!/bin/sh|#!/usr/bin/bash|' "$f"
+done

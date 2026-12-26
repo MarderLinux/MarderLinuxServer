@@ -1,6 +1,0 @@
-export CFLAGS="${CFLAGS:-} -std=gnu17"
-export CPPFLAGS="${CPPFLAGS:-} -DSTDC_HEADERS=1"
-./configure $options --with-editor=/usr/bin/vi
-sed -i 's/^#define RETSIGTYPE .*/#define RETSIGTYPE void/' config.h
-make -j "$JOBS"
-make DESTDIR="$1" install
