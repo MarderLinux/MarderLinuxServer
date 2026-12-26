@@ -1,0 +1,5 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R nest_asyncio.py "$1$site/"
+mkdir -p "$1$site/nest_asyncio-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: nest-asyncio\nVersion: %s\n' "$version" > "$1$site/nest_asyncio-$version.dist-info/METADATA"

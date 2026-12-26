@@ -1,4 +1,17 @@
 printf '__version__ = "%s"\n__git_version__ = "unknown"\n' "$version" > _version_meson.py
+cat > generate_version.py <<'PYCODE'
+import argparse
+from pathlib import Path
+from _version_meson import __version__, __git_version__
+parser = argparse.ArgumentParser()
+parser.add_argument('-o', '--outfile')
+parser.add_argument('--print', action='store_true')
+args = parser.parse_args()
+if args.print:
+    print(__version__)
+if args.outfile:
+    Path(args.outfile).write_text(f'__version__ = {__version__!r}\n__git_version__ = {__git_version__!r}\n')
+PYCODE
 export PIP_NO_INDEX=1
 meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload 
 meson compile -C build
