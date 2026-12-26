@@ -1,14 +1,13 @@
-commit e606c98593c31154f1ae2ee50f4fccd891fb2e9f
-ok 50, failed 3
+commit 91b7d202bdb7b77e151012cf4bf204b03c4e60e2
+ok 52, failed 0
 
-failed apparmor-utils 4.1.8-1 failed at: build
-failed at 3.2.5-3 failed at: test in a clean system
-failed borgbackup 1.4.5-1 failed at: build
 ok apparmor 4.1.8-2 
 ok apparmor-profiles 4.1.8-1 
+ok apparmor-utils 4.1.8-2 
 ok audit 4.2.1-2 
 ok autoconf-archive 2026.11.11-1 
 ok autossh 1.4g-1 
+ok borgbackup 1.4.5-2 
 ok buildah 1.46.1-1 
 ok certbot 5.12.1-2 
 ok certbot-nginx 5.12.1-1 
