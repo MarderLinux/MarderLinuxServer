@@ -1,0 +1,4 @@
+status: ok
+version: 20230423-1
+package: libnatpmp-20230423-1-x86_64.emperor.tar.zst, 13812 bytes, 7 files
+program: /usr/bin/natpmpc --version gives 1: Unknown option --version
