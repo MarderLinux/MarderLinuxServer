@@ -1,0 +1,2 @@
+python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr . --config-settings=setup-args=-Dcpu-baseline=none --config-settings=setup-args=-Dblas=none --config-settings=setup-args=-Dlapack=none
+find "$1" -name direct_url.json -delete

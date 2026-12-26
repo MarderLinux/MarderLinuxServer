@@ -1,3 +1,0 @@
-./configure $options --disable-doc --with-espeak-ng --without-flite --without-pulse --without-pipewire --without-libao --with-alsa --with-default-audio-method=alsa
-make -j "$JOBS"
-make DESTDIR="$1" install
