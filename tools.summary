@@ -1,10 +1,15 @@
-commit 30f5cb85c248906213cdf9d0cddd656497c25caa
-ok 6, failed 1
+commit 36900259edb45c9c427e27ab8777614fafe3cc42
+ok 11, failed 1
 
 failed pv 1.12.7-1 failed at: test in a clean system
 ok bmon 5.0-1 
 ok confuse 3.4-1 
+ok dos2unix 7.5.8-1 
+ok entr 5.9-1 
 ok lzip 1.26-1 
 ok ncdu 1.22-1 
+ok pigz 2.8-1 
+ok pwgen 2.08-1 
 ok sl 5.02-1 
 ok stow 2.4.1-1 
+ok xxhash 0.8.3-1 

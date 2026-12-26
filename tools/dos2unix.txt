@@ -1,0 +1,5 @@
+status: ok
+version: 7.5.8-1
+package: dos2unix-7.5.8-1-x86_64.emperor.tar.zst, 77557 bytes, 13 files
+program: /usr/bin/dos2unix --version gives 0: dos2unix 7.5.8 (2026-12-09)
+program: /usr/bin/unix2dos --version gives 0: unix2dos 7.5.8 (2026-12-09)
