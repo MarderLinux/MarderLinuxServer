@@ -1,0 +1,3 @@
+./configure $options --disable-static --disable-gssapi --without-ldap --with-dblib=none
+make -j "$JOBS"
+make DESTDIR="$1" install

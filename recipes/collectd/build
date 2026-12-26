@@ -1,3 +1,0 @@
-./configure $options --sysconfdir=/etc/collectd --disable-werror --disable-python --disable-static
-make -j "$JOBS"
-make DESTDIR="$1" install
