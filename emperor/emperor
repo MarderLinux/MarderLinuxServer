@@ -3,6 +3,7 @@
 set -eu
 umask 022
 export LC_ALL=C
+emperor_version=1.0
 
 tab=$(printf '\t')
 root= yes= overwrite= unsigned= tmp= staged= stale= broken=
@@ -35,6 +36,7 @@ options:
   --root DIR           work on the system in DIR
   --overwrite          replace files that belong to no package
   --unsigned           allow installing local package files
+  --version            show the version of emperor
 EOF
 }
 
@@ -817,12 +819,24 @@ cmd_owns() {
 		path=$(cd "$root$(dirname "$path")" && pwd -P)/$(basename "$path")
 		real_root=$(cd "$root/" && pwd -P)
 		path=/${path#"${real_root%/}/"}
+		# The files of the real root directory begin with two slashes here
+		path=/${path#"${path%%[!/]*}"}
 	fi
-	all_files | path=$path awk -F "$tab" '$3 == ENVIRON["path"] && $2 != "d" { print $1; found = 1; exit }
+	all_files | path=$path awk -F "$tab" '$3 == ENVIRON["path"] && $2 != "d" { if (!found) print $1; found = 1 }
 		END { exit !found }' || die "$path belongs to no package"
 }
 
+# closed PATH: this user is not allowed to see or read it
+closed() {
+	[ ! -r "$1" ] || return 1
+	[ ! -e "$1" ] || return 0
+	above=$(dirname "$1")
+	while [ ! -d "$above" ]; do above=$(dirname "$above"); done
+	[ ! -x "$above" ]
+}
+
 cmd_check() {
+	: > "$tmp/closed"
 	if [ $# = 0 ]; then
 		# shellcheck disable=SC2046
 		set -- $(cut -f 1 "$tmp/installed")
@@ -832,23 +846,27 @@ cmd_check() {
 	for name; do
 		files=$db/installed/$name/files
 		awk -F "$tab" '$1 == "f" { print $3 }' "$files" | while IFS= read -r path; do
-			[ ! -f "$root$path" ] || printf '%s\0' "$root$path"
+			if closed "$root$path"; then printf '%s\n' "$root$path" >> "$tmp/closed"
+			elif [ -f "$root$path" ]; then printf '%s\0' "$root$path"; fi
 		done | xargs -0 -r sha256sum --zero | tr '\0' '\n' > "$tmp/sums"
 		root=$root awk -F "$tab" -v name="$name" '
 			FILENAME == ARGV[1] { sum[substr($0, 67)] = substr($0, 1, 64); next }
+			FILENAME == ARGV[2] { hidden[$0]; next }
 			$1 == "f" {
 				path = ENVIRON["root"] $3
+				if (path in hidden) next
 				if (!(path in sum)) print name ": missing " $3
 				else if (sum[path] != $2) print name ": changed " $3
-			}' "$tmp/sums" "$files"
+			}' "$tmp/sums" "$tmp/closed" "$files"
 		while IFS=$tab read -r type data path; do
 			case $type in
-			l) [ "$(readlink "$root$path" || true)" = "$data" ] || say "$name: changed $path" ;;
-			d) [ -d "$root$path" ] || say "$name: missing $path" ;;
+			l) [ "$(readlink "$root$path" || true)" = "$data" ] || { [ ! -L "$root$path" ] && closed "$root$path"; } || say "$name: changed $path" ;;
+			d) [ -d "$root$path" ] || closed "$root$path" || say "$name: missing $path" ;;
 			esac
 		done < "$files"
 	done > "$tmp/report"
 	cat "$tmp/report"
+	[ ! -s "$tmp/closed" ] || die "only root can read $(($(wc -l < "$tmp/closed"))) of the files, they were not checked"
 	[ ! -s "$tmp/report" ] || exit 1
 	say "All files are as installed."
 }
@@ -894,6 +912,7 @@ main() {
 		--overwrite) overwrite=1 ;;
 		--unsigned) unsigned=1 ;;
 		-h|--help) usage; exit 0 ;;
+		--version) say "emperor $emperor_version"; exit 0 ;;
 		--) plain=/ ;;
 		-*) die "unknown option: $arg" ;;
 		*) set -- "$@" "$arg" ;;

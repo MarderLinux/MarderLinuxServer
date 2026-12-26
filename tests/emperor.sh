@@ -270,9 +270,25 @@ ok "install again does nothing" e install app
 ok "install again says so" says "Already installed"
 e list
 ok "list marks dependencies" says "lib 1.0-1 (dependency)"
+ok "show the version" e --version
+[ ! -f "$top/recipes/emperor/version" ] || ok "which is the one of the package" [ "$(cat "$dir/out")" = "emperor $(cat "$top/recipes/emperor/version")" ]
 ok "owns" e owns /usr/bin/app
 ok "owns names the package" says "^app$"
 no "owns with a foreign file" e owns /usr/bin/none
+sh "$top/emperor/emperor" --root / owns /bin > "$dir/out" 2>&1
+no "owns understands files in the root directory" says "//"
+# As a user that may not read everything
+user() {
+	if [ "$(id -u)" = 0 ]; then chroot --userspec=65534:65534 / /usr/bin/env "PATH=$PATH" sh "$top/emperor/emperor" --root "$root" "$@"
+	else sh "$top/emperor/emperor" --root "$root" "$@"; fi > "$dir/out" 2>&1
+}
+chmod 755 "$dir"
+ok "check as a user" user check app
+chmod 700 "$root/etc/app"; [ "$(id -u)" = 0 ] || chmod 0 "$root/etc/app"
+no "check does not hide what it cannot read" user check app
+ok "and says so" says "only root can read"
+no "but does not call it missing" says "missing"
+chmod 755 "$root/etc/app"
 e files app
 ok "files" says "^/etc/app/a.conf$"
 ok "search" e search "PACKAGE LIB"
