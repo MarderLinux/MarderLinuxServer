@@ -1,0 +1,6 @@
+status: failed
+version: 1.0.2-1
+failed at: check of the recipe
+
+== check of the recipe
+libxpresent: there is no recipe util-macros in builddepends
