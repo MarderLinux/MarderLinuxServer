@@ -1,0 +1,5 @@
+meson
+ninja
+pkgconf
+wlr-protocols
+help2man
