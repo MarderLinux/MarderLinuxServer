@@ -1,0 +1,14 @@
+status: ok
+version: 3.4.19-1
+package: openexr-3.4.19-1-x86_64.emperor.tar.zst, 1448899 bytes, 193 files
+program: /usr/bin/exr2aces --version gives 0: exr2aces (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrenvmap --version gives 0: exrenvmap (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrheader --version gives 0: exrheader (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrinfo --version gives 0: exrinfo (OpenEXR) 3.4.19  https://openexr.com
+program: /usr/bin/exrmakepreview --version gives 0: exrmakepreview (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrmaketiled --version gives 0: exrmaketiled (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrmanifest --version gives 0: exrmanifest (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrmetrics --version gives 0: exrmetrics (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrmultipart --version gives 0: exrmultipart (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrmultiview --version gives 0: exrmultiview (OpenEXR) 3.4.19 https://openexr.com
+program: /usr/bin/exrstdattr --version gives 0: exrstdattr (OpenEXR) 3.4.19 https://openexr.com
