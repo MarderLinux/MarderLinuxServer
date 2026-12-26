@@ -1,0 +1,124 @@
+status: failed
+version: 7.4.0-1
+failed at: build
+
+  python-ipython 9.18.1-2
+  python-six 1.17.0-2 -> 1.17.0-1
+  python-packaging 26.4-3 -> 26.4-1
+  python-pluggy 1.6.0-3 -> 1.6.0-1
+  python-setuptools 84.0.0-3 -> 84.0.0-1
+  python-setuptools-scm 9.2.2-2 -> 9.2.2-1
+  python-platformdirs 4.12.0-2 -> 4.12.0-1
+  python-jupyter-core 5.9.1-2 -> 5.9.1-1
+  python-tornado 6.6-3 -> 6.6-1
+  python-pip 26.2.1-2 -> 26.2.1-1
+  python-wheel 0.48.0-3 -> 0.48.0-1
+27 packages, 7.3 MB to fetch at most
+Fetching python-comm 0.2.3-1
+Fetching python-wcwidth 0.6.0-1
+Fetching python-prompt-toolkit 3.0.52-1
+Fetching python-pygments 2.21.1-1
+Fetching python-ipython-pygments-lexers 1.1.1-1
+Fetching python-parso 0.8.7-1
+Fetching python-jedi 0.20.2-1
+Fetching python-traitlets 5.16.1-1
+Fetching python-matplotlib-inline 0.2.2-1
+Fetching python-ptyprocess 0.7.0-1
+Fetching python-pexpect 4.9.0-1
+Fetching python-psutil 7.2.2-2
+Fetching python-executing 2.3.0-1
+Fetching python-asttokens 3.0.2-1
+Fetching python-pure-eval 0.2.3-1
+Fetching python-stack-data 0.6.3-1
+Fetching python-ipython 9.18.1-2
+Fetching python-six 1.17.0-1
+Fetching python-packaging 26.4-1
+Fetching python-pluggy 1.6.0-1
+Fetching python-setuptools 84.0.0-1
+Fetching python-setuptools-scm 9.2.2-1
+Fetching python-platformdirs 4.12.0-1
+Fetching python-jupyter-core 5.9.1-1
+Fetching python-tornado 6.6-1
+Fetching python-pip 26.2.1-1
+Fetching python-wheel 0.48.0-1
+Installing python-comm 0.2.3-1
+Installing python-wcwidth 0.6.0-1
+Installing python-prompt-toolkit 3.0.52-1
+Installing python-pygments 2.21.1-1
+Installing python-ipython-pygments-lexers 1.1.1-1
+Installing python-parso 0.8.7-1
+Installing python-jedi 0.20.2-1
+Installing python-traitlets 5.16.1-1
+Installing python-matplotlib-inline 0.2.2-1
+Installing python-ptyprocess 0.7.0-1
+Installing python-pexpect 4.9.0-1
+Installing python-psutil 7.2.2-2
+Installing python-executing 2.3.0-1
+Installing python-asttokens 3.0.2-1
+Installing python-pure-eval 0.2.3-1
+Installing python-stack-data 0.6.3-1
+Installing python-ipython 9.18.1-2
+Installing python-six 1.17.0-1
+Installing python-packaging 26.4-1
+Installing python-pluggy 1.6.0-1
+Installing python-setuptools 84.0.0-1
+Installing python-setuptools-scm 9.2.2-1
+Installing python-platformdirs 4.12.0-1
+Installing python-jupyter-core 5.9.1-1
+Installing python-tornado 6.6-1
+Installing python-pip 26.2.1-1
+Installing python-wheel 0.48.0-1
+== sources
+== build
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [33 lines of output]
+      Traceback (most recent call last):
+        File "/usr/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+          ~~~~^^
+        File "/usr/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 178, in prepare_metadata_for_build_wheel
+          whl_basename = backend.build_wheel(metadata_directory, config_settings)
+        File "/usr/lib/python3.14/site-packages/hatchling/build.py", line 58, in build_wheel
+          return os.path.basename(next(builder.build(directory=wheel_directory, versions=["standard"])))
+                                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/lib/python3.14/site-packages/hatchling/builders/plugin/interface.py", line 149, in build
+          build_hook.initialize(version, build_data)
+          ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+        File "/build/work/python-ipykernel/build/hatch_build.py", line 17, in initialize
+          from ipykernel.kernelspec import make_ipkernel_cmd, write_kernel_spec
+        File "/build/work/python-ipykernel/build/ipykernel/__init__.py", line 7, in <module>
+          from .connect import *
+        File "/build/work/python-ipykernel/build/ipykernel/connect.py", line 12, in <module>
+          import jupyter_client
+        File "/usr/lib/python3.14/site-packages/jupyter_client/__init__.py", line 4, in <module>
+          from .asynchronous import AsyncKernelClient
+        File "/usr/lib/python3.14/site-packages/jupyter_client/asynchronous/__init__.py", line 1, in <module>
+          from .client import AsyncKernelClient  # noqa
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/lib/python3.14/site-packages/jupyter_client/asynchronous/client.py", line 13, in <module>
+          from ..client import KernelClient, reqrep
+        File "/usr/lib/python3.14/site-packages/jupyter_client/client.py", line 21, in <module>
+          from .connect import ConnectionFileMixin
+        File "/usr/lib/python3.14/site-packages/jupyter_client/connect.py", line 26, in <module>
+          from typing_extensions import TypedDict
+      ModuleNotFoundError: No module named 'typing_extensions'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> from file:///build/work/python-ipykernel/build
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+emperor-build: python-ipykernel: build failed

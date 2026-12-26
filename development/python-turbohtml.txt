@@ -1,0 +1,4 @@
+status: ok
+version: 1.18.1-1
+package: python-turbohtml-1.18.1-1-x86_64.emperor.tar.zst, 2228085 bytes, 70 files
+program: /usr/bin/turbohtml --version gives 2: usage: python -m turbohtml [-h]

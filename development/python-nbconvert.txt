@@ -1,0 +1,5 @@
+status: ok
+version: 7.18.0-1
+package: python-nbconvert-7.18.0-1-x86_64.emperor.tar.zst, 197673 bytes, 139 files
+program: /usr/bin/jupyter-dejavu --version gives 0: 7.18.0
+program: /usr/bin/jupyter-nbconvert --version gives 0: 7.18.0

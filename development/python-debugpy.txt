@@ -1,0 +1,5 @@
+status: ok
+version: 1.8.23-1
+package: python-debugpy-1.8.23-1-x86_64.emperor.tar.zst, 1608888 bytes, 295 files
+program: /usr/bin/debugpy --version gives 0: 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+program: /usr/bin/debugpy-adapter --version gives 2: usage: debugpy-adapter [-h] [--port PORT] [--host HOST]
