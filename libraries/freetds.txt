@@ -1,0 +1,12 @@
+status: ok
+version: 1.5.14-1
+package: freetds-1.5.14-1-x86_64.emperor.tar.zst, 1453998 bytes, 1407 files
+program: /usr/bin/bsqldb --version gives 1: /usr/bin/bsqldb: invalid option -- '-'
+program: /usr/bin/bsqlodbc --version gives 1: /usr/bin/bsqlodbc: invalid option -- '-'
+program: /usr/bin/datacopy --version gives 1: /usr/bin/datacopy: invalid option -- '-'
+program: /usr/bin/defncopy --version gives 1: /usr/bin/defncopy: invalid option -- '-'
+program: /usr/bin/fisql --version gives 1: usage: fisql [-e] [-F] [-g] [-p] [-n] [-v] [-X] [-Y]
+program: /usr/bin/freebcp --version gives 1: usage:  freebcp [[database_name.]owner.]table_name|query {in | out | queryout } datafile
+program: /usr/bin/osql --version gives 1: /usr/bin/osql: line 8: basename: command not found
+program: /usr/bin/tdspool --version gives 1: /usr/bin/tdspool: invalid option -- '-'
+program: /usr/bin/tsql --version gives 1: /usr/bin/tsql: invalid option -- '-'

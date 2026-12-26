@@ -1,0 +1,3 @@
+status: ok
+version: 0.1.3-1
+package: soxr-0.1.3-1-x86_64.emperor.tar.zst, 171646 bytes, 11 files

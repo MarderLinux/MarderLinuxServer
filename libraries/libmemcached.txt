@@ -1,0 +1,15 @@
+status: ok
+version: 1.1.4-1
+package: libmemcached-1.1.4-1-x86_64.emperor.tar.zst, 304313 bytes, 136 files
+program: /usr/bin/memcapable --version gives 0: /usr/bin/memcapable: invalid option -- '-'
+program: /usr/bin/memcat --version gives 0: memcat v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memcp --version gives 0: memcp v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memdump --version gives 0: memdump v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memerror --version gives 0: memerror v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memexist --version gives 0: memexist v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memflush --version gives 0: memflush v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memparse --version gives 1: Failed to parse argument #1 --version
+program: /usr/bin/memping --version gives 0: memping v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memrm --version gives 0: memrm v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memslap --version gives 0: memslap v1.1 (libmemcached v1.1.4)
+program: /usr/bin/memstat --version gives 0: memstat v1.1 (libmemcached v1.1.4)
