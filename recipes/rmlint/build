@@ -1,5 +1,3 @@
-mkdir -p docs/_build/man
-touch docs/_build/man/rmlint.1
+: > docs/SConscript
 scons -j "$JOBS" --prefix="$1/usr" --actual-prefix=/usr --without-gui --without-compile-glib-schemas --without-libelf --without-blkid --without-gettext install
-rm -f "$1/usr/share/man/man1/rmlint.1"
 install -Dm644 README.rst "$1/usr/share/doc/rmlint/README.rst"
