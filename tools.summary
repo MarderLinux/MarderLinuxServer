@@ -1,8 +1,8 @@
-commit 8b31ebfb68a650ba887e138174f9183bb55131e7
+commit a0cec248531573414c4c715397c9f991942108b3
 ok 46, failed 2
 
-failed plocate 1.1.25-2 failed at: build
-failed stress-ng 0.22.03-2 failed at: test in a clean system
+failed plocate 1.1.25-3 failed at: installation for the next recipes
+failed stress-ng 0.22.03-3 failed at: test in a clean system
 ok abduco 0.6-1 
 ok bmon 5.0-1 
 ok cabextract 1.12-2 
