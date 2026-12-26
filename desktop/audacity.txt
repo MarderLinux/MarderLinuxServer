@@ -1,7 +1,124 @@
 status: failed
 version: 3.7.8-1
-failed at: packages for building
+failed at: build
 
-== check of the recipe
-== packages for building
-wxwidgets is not installed
+-- Interface libsoxr:
+	include: 
+	Libraries: lib-string-utils;lib-strings;lib-utility;lib-uuid;lib-components;lib-basic-ui;lib-exceptions;lib-export-ui;lib-preferences;lib-math;lib-files;lib-import-export;lib-ipc;lib-registries;lib-xml;lib-audio-devices;lib-project;lib-screen-geometry;lib-project-rate;lib-file-formats;lib-theme;image-compiler;lib-theme-resources;lib-track;lib-transactions;lib-sample-track;lib-module-manager;lib-p
+-- ========== Configuring lib-math ==========
+-- ========== Configuring lib-files ==========
+-- ========== Configuring lib-import-export ==========
+-- ========== Configuring lib-ipc ==========
+-- ========== Configuring lib-registries ==========
+-- ========== Configuring lib-xml ==========
+-- ========== Configuring lib-audio-devices ==========
+-- ========== Configuring lib-project ==========
+-- ========== Configuring lib-screen-geometry ==========
+-- ========== Configuring lib-project-rate ==========
+-- ========== Configuring lib-file-formats ==========
+-- ========== Configuring lib-theme ==========
+-- ========== Configuring lib-theme-resources ==========
+-- ========== Configuring lib-track ==========
+-- ========== Configuring lib-transactions ==========
+-- ========== Configuring lib-sample-track ==========
+-- ========== Configuring lib-module-manager ==========
+-- ========== Configuring lib-project-history ==========
+-- ========== Configuring lib-graphics ==========
+-- ========== Configuring lib-audio-graph ==========
+-- ========== Configuring lib-tags ==========
+-- ========== Configuring lib-realtime-effects ==========
+-- ========== Configuring lib-audio-io ==========
+-- ========== Configuring lib-wave-track ==========
+-- ========== Configuring lib-wave-track-settings ==========
+-- ========== Configuring lib-wave-track-paint ==========
+-- ========== Configuring lib-track-selection ==========
+-- ========== Configuring sqlite ==========
+-- Checking for module 'sqlite3 >= 3.31.1'
+--   Found sqlite3, version 3.55.0
+-- Using 'sqlite' system library
+-- Interface sqlite:
+	include: 
+	Libraries: lib-string-utils;lib-strings;lib-utility;lib-uuid;lib-components;lib-basic-ui;lib-exceptions;lib-export-ui;lib-preferences;lib-math;lib-files;lib-import-export;lib-ipc;lib-registries;lib-xml;lib-audio-devices;lib-project;lib-screen-geometry;lib-project-rate;lib-file-formats;lib-theme;image-compiler;lib-theme-resources;lib-track;lib-transactions;lib-sample-track;lib-module-manager;lib-p
+-- ========== Configuring lib-project-file-io ==========
+-- ========== Configuring lib-command-parameters ==========
+-- ========== Configuring lib-numeric-formats ==========
+-- ========== Configuring lib-effects ==========
+-- ========== Configuring lib-time-frequency-selection ==========
+-- ========== Configuring lib-wx-wrappers ==========
+-- ========== Configuring lib-shuttlegui ==========
+-- ========== Configuring lib-wx-init ==========
+-- ========== Configuring lib-time-track ==========
+-- ========== Configuring lib-snapping ==========
+-- ========== Configuring lib-vst ==========
+-- ========== Configuring lib-ladspa ==========
+-- ========== Configuring lib-playable-track ==========
+-- ========== Configuring lib-time-and-pitch ==========
+-- ========== Configuring lib-mixer ==========
+-- ========== Configuring lib-channel ==========
+-- ========== Configuring lib-stretching-sequence ==========
+-- ========== Configuring lib-menus ==========
+-- ========== Configuring portsmf ==========
+-- Using 'portsmf' local library
+-- ========== Configuring lib-note-track ==========
+-- ========== Configuring lib-viewport ==========
+-- ========== Configuring lib-music-information-retrieval ==========
+-- ========== Configuring lib-crypto ==========
+-- ========== Configuring lib-fft ==========
+-- ========== Configuring lib-concurrency ==========
+-- ========== Configuring lib-sqlite-helpers ==========
+-- ========== Configuring lib-preference-pages ==========
+-- ========== Configuring lib-dynamic-range-processor ==========
+-- ========== Configuring lib-audacity-application-logic ==========
+-- ========== Configuring lib-builtin-effects ==========
+-- ========== Configuring lib-label-track ==========
+-- ========== Configuring lib-wave-track-fft ==========
+-- ========== Configuring lib-nyquist-effects ==========
+-- ========== Configuring locale ==========
+-- ========== Configuring Audacity ==========
+-- Looking for clock_gettime
+-- Looking for clock_gettime - found
+-- Using precompiled headers
+-- ========== Configuring mod-null ==========
+-- ========== Configuring mod-mp3 ==========
+-- ========== Configuring mod-pcm ==========
+-- ========== Configuring mod-cl ==========
+-- ========== Configuring mod-lof ==========
+-- ========== Configuring mod-aup ==========
+-- ========== Configuring mod-ogg ==========
+-- ========== Configuring mod-flac ==========
+-- ========== Configuring mod-mp2 ==========
+-- ========== Configuring mod-mpg123 ==========
+-- ========== Configuring lib-ffmpeg-support ==========
+-- ========== Configuring mod-ffmpeg ==========
+-- ========== Configuring mod-opus ==========
+-- ========== Configuring mod-midi-import-export ==========
+-- ========== Configuring mod-script-pipe ==========
+-- ========== Configuring mod-nyq-bench ==========
+-- ========== Configuring nyquist ==========
+-- ========== Configuring plug-ins ==========
+-- Configuring done (3.3s)
+CMake Error at cmake-proxies/cmake-modules/AudacityFunctions.cmake:576 (target_link_libraries):
+  Target "lib-note-track" links to:
+
+    portmidi::portmidi
+
+  but the target was not found.  Possible reasons include:
+
+    * There is a typo in the target name.
+    * A find_package call is missing for an IMPORTED target.
+    * An ALIAS target is missing.
+
+Call Stack (most recent call first):
+  cmake-proxies/cmake-modules/AudacityFunctions.cmake:641 (audacity_module_fn)
+  libraries/lib-note-track/CMakeLists.txt:22 (audacity_library)
+
+
+-- Generating done (0.4s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    audacity_use_pffft
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
+emperor-build: audacity: build failed

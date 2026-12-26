@@ -1,3 +1,0 @@
-status: ok
-version: 1.2.0-1
-package: xfce4-battery-plugin-1.2.0-1-x86_64.emperor.tar.zst, 120077 bytes, 105 files

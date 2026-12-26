@@ -1,7 +1,0 @@
-status: ok
-version: 1.7.0-1
-package: xfce4-clipman-plugin-1.7.0-1-x86_64.emperor.tar.zst, 207351 bytes, 73 files
-program: /usr/bin/xfce4-clipman --version gives 1: 
-program: /usr/bin/xfce4-clipman-history --version gives 1: Unknown option --version
-program: /usr/bin/xfce4-clipman-settings --version gives 1: 
-program: /usr/bin/xfce4-popup-clipman --version gives 1: 

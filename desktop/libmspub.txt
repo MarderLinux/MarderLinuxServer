@@ -1,7 +1,7 @@
 status: failed
-version: 0.12.1-1
+version: 0.1.5-1
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-pyxdg is not installed
+librevenge is not installed

@@ -1,7 +1,7 @@
 status: failed
-version: 3.58.2-1
+version: 0.10.3-1
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-glib-introspection is not installed
+librevenge is not installed

@@ -1,7 +1,7 @@
 status: failed
-version: 4.20.2-1
+version: 0.3.4-1
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-yaml is not installed
+librevenge is not installed

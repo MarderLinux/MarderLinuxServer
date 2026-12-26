@@ -1,6 +1,0 @@
-status: failed
-version: 0.28-1
-failed at: check of the recipe
-
-== check of the recipe
-python-pyxdg: there is no recipe python-pip in builddepends

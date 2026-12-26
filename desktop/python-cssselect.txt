@@ -1,0 +1,6 @@
+status: failed
+version: 1.6.0-1
+failed at: check of the recipe
+
+== check of the recipe
+python-cssselect: there is no recipe python-pip in builddepends

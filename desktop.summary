@@ -1,41 +1,41 @@
-commit 91bf8e3bf37f5d2563600996ed546d705a88d9f1
-ok 129, failed 16
+commit 8cdb9c20a9b75d5cea143e07035a0ce0773f22fc
+ok 137, failed 12
 
-failed audacity 3.7.8-1 failed at: packages for building
-failed brltty 6.9.1-1 failed at: check of the recipe
-failed glib-introspection 2.90.3-1 failed at: packages for building
-failed gobject-introspection 1.86.0-1 failed at: check of the recipe
-failed lilv 0.28.0-1 failed at: packages for building
-failed lv2 1.18.10-1 failed at: sources
-failed python-dasbus 1.7-1 failed at: check of the recipe
-failed python-pygobject 3.58.2-1 failed at: packages for building
-failed python-pyxdg 0.28-1 failed at: check of the recipe
-failed sord 0.16.22-1 failed at: packages for building
-failed speech-dispatcher 0.12.1-1 failed at: packages for building
-failed sratom 0.6.22-1 failed at: packages for building
-failed wxwidgets 3.2.9-1 failed at: test in a clean system
-failed xfdesktop 4.20.2-1 failed at: packages for building
-failed yaml 0.2.7-1 failed at: build
-failed zix 0.8.2-1 failed at: sources
+failed audacity 3.7.8-1 failed at: build
+failed enchant2 2.8.15-1 failed at: build
+failed gspell 1.14.6-1 failed at: packages for building
+failed inkscape 1.4.2-1 failed at: check of the recipe
+failed lib2geom 1.4-1 failed at: check of the recipe
+failed libcdr 0.1.9-1 failed at: packages for building
+failed libmspub 0.1.5-1 failed at: packages for building
+failed librevenge 0.0.6-1 failed at: build
+failed libvisio 0.1.11-1 failed at: packages for building
+failed libwpd 0.10.3-1 failed at: packages for building
+failed libwpg 0.3.4-1 failed at: packages for building
+failed python-cssselect 1.6.0-1 failed at: check of the recipe
+ok atkmm 2.28.5-1 
 ok autoconf-archive 2026.11.11-1 
 ok bcg729 1.1.2-1 
 ok c-ares 1.34.9-1 
 ok cairomm 1.18.1-1 
+ok cairomm1 1.14.6-1 
 ok dunst 1.13.2-1 
 ok espeak-ng 1.52.0-3 
 ok exo 4.20.0-2 
 ok fira-code 6.2-1 
 ok flac 1.5.0-1 
 ok flameshot 15.0.0-2 
-ok flite 2.2-1 
 ok fltk 1.3.11-3 
 ok font-util 1.4.2-1 
 ok garcon 4.20.0-2 
+ok gc 8.2.12-1 
 ok ghostscript 10.08.0-3 
 ok glibmm 2.90.0-1 
+ok glibmm2 2.66.10-1 
 ok graphene 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
 ok gtk4 4.24.2-2 
+ok gtkmm3 3.24.11-1 
 ok gtkmm4 4.24.0-1 
 ok hack 3.003-1 
 ok help2man 1.49.3-1 
@@ -68,6 +68,7 @@ ok libnotify 0.8.9-1
 ok libpaper 2.2.8-1 
 ok libscfg 0.2.0-1 
 ok libsigc++ 3.8.1-1 
+ok libsigc++2 2.12.2-1 
 ok libsonic 0.2.0_p20260314-1 
 ok libudfread 1.2.0-1 
 ok libvncserver 0.9.15-2 
@@ -78,12 +79,15 @@ ok libxfce4util 4.20.1-2
 ok libxfce4windowing 4.20.6-2 
 ok libxpm 3.5.20-1 
 ok libxres 1.2.3-1 
+ok lilv 0.28.0-1 
+ok lv2 1.18.10-2 
 ok mpg123 1.33.7-1 
 ok ncmpcpp 0.10.1-2 
 ok nlohmann-json 3.12.0-1 
 ok openjpeg 2.5.4-1 
 ok opusfile 0.12-1 
 ok pangomm 2.56.2-1 
+ok pangomm1 2.46.5-1 
 ok pavucontrol 6.2-1 
 ok pcaudiolib 1.3-2 
 ok perl-class-inspector 1.36-1 
@@ -94,7 +98,7 @@ ok perl-xml-parser 2.59-2
 ok playerctl 2.4.1-1 
 ok portaudio 19.7.0-2 
 ok portmidi 2.0.4-1 
-ok python-pycairo 1.28.0-1 
+ok potrace 1.16-1 
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
@@ -102,10 +106,12 @@ ok sane-backends 1.4.0-2
 ok scdoc 1.11.5-1 
 ok serd 0.32.10-1 
 ok snappy 1.2.2-1 
+ok sord 0.16.22-1 
 ok soundtouch 2.4.1-1 
 ok soxr 0.1.3-1 
 ok speex 1.2.1-1 
 ok speexdsp 1.2.1-1 
+ok sratom 0.6.22-1 
 ok sway 1.12-2 
 ok thunar 4.20.8-2 
 ok tlp 1.11.0-1 
@@ -119,14 +125,12 @@ ok wlr-protocols 0_git20250702-1
 ok wlrctl 0.2.2-1 
 ok wlsunset 0.4.0-1 
 ok wtype 0.5-1 
+ok wxwidgets 3.2.9-2 
 ok xcb-imdkit 1.0.9-1 
 ok xcb-util-xrm 1.3-1 
 ok xclip 0.13-2 
 ok xfce4-appfinder 4.20.0-1 
-ok xfce4-battery-plugin 1.2.0-1 
-ok xfce4-clipman-plugin 1.7.0-1 
 ok xfce4-cpufreq-plugin 1.3.0-1 
-ok xfce4-cpugraph-plugin 1.3.0-1 
 ok xfce4-dev-tools 4.20.0-4 
 ok xfce4-diskperf-plugin 2.8.0-4 
 ok xfce4-genmon-plugin 4.3.0-2 
@@ -139,10 +143,10 @@ ok xfce4-session 4.20.4-2
 ok xfce4-settings 4.20.5-2 
 ok xfce4-systemload-plugin 1.4.0-4 
 ok xfce4-taskmanager 1.6.0-1 
-ok xfce4-timer-plugin 1.8.0-1 
 ok xfce4-whiskermenu-plugin 2.10.1-1 
 ok xfconf 4.20.0-1 
 ok xfwm4 4.20.0-1 
 ok xinit 1.4.4-1 
 ok xsel 1.2.1-1 
 ok xterm 415-1 
+ok zix 0.8.2-1 

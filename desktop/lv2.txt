@@ -1,21 +1,4 @@
-status: failed
-version: 1.18.10-1
-failed at: sources
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30003 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-cannot fetch https://lv2plug.in/spec/lv2-1.18.10.tar.xz
+status: ok
+version: 1.18.10-2
+package: lv2-1.18.10-2-x86_64.emperor.tar.zst, 128797 bytes, 153 files
+program: /usr/bin/lv2_validate --version gives 127: /usr/bin/lv2_validate: line 16: sord_validate: command not found
