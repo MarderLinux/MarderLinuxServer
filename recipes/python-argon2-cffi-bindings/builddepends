@@ -1,0 +1,6 @@
+python-pip
+python-scikit-build-core
+python-setuptools-scm
+python-cffi
+cmake
+ninja

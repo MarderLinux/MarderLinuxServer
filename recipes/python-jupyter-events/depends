@@ -1,0 +1,9 @@
+python
+python-jsonschema
+python-packaging
+python-json-logger
+python-yaml
+python-referencing
+python-rfc3339-validator
+python-rfc3986-validator
+python-traitlets
