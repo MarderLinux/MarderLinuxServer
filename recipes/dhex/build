@@ -1,0 +1,3 @@
+make
+install -D -m 755 dhex "$1/usr/bin/dhex"
+install -D -m 644 dhex.1 "$1/usr/share/man/man1/dhex.1"
