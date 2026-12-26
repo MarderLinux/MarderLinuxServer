@@ -1,5 +1,5 @@
 status: failed
-version: 9.0.0-1
+version: 9.0.0-2
 failed at: build
 
 == check of the recipe
@@ -16,9 +16,11 @@ failed at: build
   vulkan-loader 1.4.370.0-1
   libxml2 2.15.4-1
   wayland 1.26.0-1
+  xkeyboard-config 2.49-1
+  libxkbcommon 1.13.3-2
   vulkan-headers 1.4.370.0-1
   wayland-protocols 1.50-1
-14 packages, 6.6 MB to fetch at most
+16 packages, 8.0 MB to fetch at most
 Fetching libxau 1.0.12-1
 Fetching libxdmcp 1.1.5-1
 Fetching libxcb 1.17.0-1
@@ -31,6 +33,8 @@ Fetching libdrm 2.4.134-2
 Fetching vulkan-loader 1.4.370.0-1
 Fetching libxml2 2.15.4-1
 Fetching wayland 1.26.0-1
+Fetching xkeyboard-config 2.49-1
+Fetching libxkbcommon 1.13.3-2
 Fetching vulkan-headers 1.4.370.0-1
 Fetching wayland-protocols 1.50-1
 Installing libxau 1.0.12-1
@@ -45,6 +49,8 @@ Installing libdrm 2.4.134-2
 Installing vulkan-loader 1.4.370.0-1
 Installing libxml2 2.15.4-1
 Installing wayland 1.26.0-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
 Installing vulkan-headers 1.4.370.0-1
 Installing wayland-protocols 1.50-1
 == sources
@@ -77,9 +83,20 @@ Run-time dependency vulkan found: YES 1.4.370
 Run-time dependency libdrm found: YES 2.4.134
 Run-time dependency x11, xext found: YES 1.8.14
 1.3.7
-Run-time dependency wayland-client, wayland-egl, xkbcommon found: NO  (tried pkg-config)
+Run-time dependency wayland-client, wayland-egl, xkbcommon found: YES 1.26.0
+18.1.0
+1.13.3
+Run-time dependency xcb, xkbcommon, xkbcommon-x11 found: YES 1.17.0
+1.13.3
+1.13.3
+Run-time dependency wayland-scanner found: YES 1.26.0
+Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
+Run-time dependency wayland-protocols found: YES 1.50
+Run-time dependency libdecor-0 found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency libdecor-0
+ERROR: Subproject libdecor-0 is buildable: NO
 
-meson.build:59:14: ERROR: Dependency "wayland-client, wayland-egl, xkbcommon" not found (tried pkg-config)
+meson.build:85:17: ERROR: Git program not found, cannot download libdecor-0.wrap via git.
 
 A full log can be found at /build/work/mesa-demos/build/build/meson-logs/meson-log.txt
 emperor-build: mesa-demos: build failed

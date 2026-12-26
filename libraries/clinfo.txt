@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 3.0.23.01.25-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-ocl-icd is not installed
+package: clinfo-3.0.23.01.25-1-x86_64.emperor.tar.zst, 64793 bytes, 3 files
+program: /usr/bin/clinfo --version gives 0: clinfo version 3.0.23.01.25

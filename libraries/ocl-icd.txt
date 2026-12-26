@@ -1,6 +1,4 @@
-status: failed
-version: 2.3.5-1
-failed at: check of the recipe
-
-== check of the recipe
-ocl-icd: there is no recipe ruby in builddepends
+status: ok
+version: 2.3.5-2
+package: ocl-icd-2.3.5-2-x86_64.emperor.tar.zst, 118431 bytes, 7 files
+program: /usr/bin/cllayerinfo --version gives 0: 

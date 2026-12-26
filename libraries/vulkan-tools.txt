@@ -1,45 +1,63 @@
 status: failed
-version: 1.4.372-1
+version: 1.4.372-2
 failed at: build
 
-== check of the recipe
-== packages for building
-  vulkan-loader 1.4.370.0-1
-  libxau 1.0.12-1
-  libxdmcp 1.1.5-1
-  libxcb 1.17.0-1
-  xorgproto 2026.1-1
-  libx11 1.8.14-1
-  libxml2 2.15.4-1
-  wayland 1.26.0-1
-  cmake 4.5.2-1
-  vulkan-headers 1.4.370.0-1
-  wayland-protocols 1.50-1
-11 packages, 28.0 MB to fetch at most
-Fetching vulkan-loader 1.4.370.0-1
-Fetching libxau 1.0.12-1
-Fetching libxdmcp 1.1.5-1
-Fetching libxcb 1.17.0-1
-Fetching xorgproto 2026.1-1
-Fetching libx11 1.8.14-1
-Fetching libxml2 2.15.4-1
-Fetching wayland 1.26.0-1
-Fetching cmake 4.5.2-1
-Fetching vulkan-headers 1.4.370.0-1
-Fetching wayland-protocols 1.50-1
-Installing vulkan-loader 1.4.370.0-1
-Installing libxau 1.0.12-1
-Installing libxdmcp 1.1.5-1
-Installing libxcb 1.17.0-1
-Installing xorgproto 2026.1-1
-Installing libx11 1.8.14-1
-Installing libxml2 2.15.4-1
-Installing wayland 1.26.0-1
-Installing cmake 4.5.2-1
-Installing vulkan-headers 1.4.370.0-1
-Installing wayland-protocols 1.50-1
-== sources
-== build
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_format_traits.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_shared.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_directfb.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_xcb.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_to_string.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_win32.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_beta.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_hash.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_ohos.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vk_platform.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_fuchsia.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_extension_inspection.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_vi.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_screen.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_wayland.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_video.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_raii.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan.cppm
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_enums.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_video.cppm
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_xlib_xrandr.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_ios.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vk_icd.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_structs.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_metal.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_ubm.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_core.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_handles.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_ggp.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_funcs.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_xlib.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_static_assertions.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan_hpp_macros.hpp
+-- Installing: /build/work/vulkan-tools/build/vkprefix/include/vulkan/vk_layer.h
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/vk.xml
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/base_generator.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/spec_tools
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/spec_tools/util.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/spec_tools/conventions.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/vkconventions.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/apiconventions.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/cgenerator.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/validusage.json
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/generator.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/parse_dependency.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/reg.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/vulkan_object.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/profiles
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/profiles/VP_KHR_roadmap.json
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/video.xml
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/vulkan/registry/stripAPI.py
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/cmake/VulkanHeaders/VulkanHeadersConfig.cmake
+-- Installing: /build/work/vulkan-tools/build/vkprefix/share/cmake/VulkanHeaders/VulkanHeadersConfigVersion.cmake
 -- The C compiler identification is GNU 16.2.0
 -- The CXX compiler identification is GNU 16.2.0
 -- Detecting C compiler ABI info
@@ -52,16 +70,55 @@ Installing wayland-protocols 1.50-1
 -- Check for working CXX compiler: /usr/bin/c++ - skipped
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
-CMake Error at CMakeLists.txt:59 (find_package):
-  Could not find a configuration file for package "VulkanHeaders" that is
-  compatible with requested version "1.4.372".
-
-  The following configuration files were considered but not accepted:
-
-    /usr/share/cmake/VulkanHeaders/VulkanHeadersConfig.cmake, version: 1.4.370
-      The version found is not compatible with the version requested.
-
-
-
--- Configuring incomplete, errors occurred!
+-- Could NOT find Git (missing: GIT_EXECUTABLE) 
+-- Checking for module 'wayland-client'
+--   Found wayland-client, version 1.26.0
+-- Checking for module 'wayland-scanner'
+--   Found wayland-scanner, version 1.26.0
+-- Checking for module 'wayland-protocols'
+--   Found wayland-protocols, version 1.50
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Looking for clock_gettime in rt
+-- Looking for clock_gettime in rt - found
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/vulkan-tools/build/build
+[  8%] Generating xdg-shell protocol dispatch data
+[  8%] Generating xdg-shell protocol dispatch data
+[ 16%] Building CXX object icd/CMakeFiles/VkICD_mock_icd.dir/mock_icd.cpp.o
+[ 16%] Building CXX object vulkaninfo/CMakeFiles/vulkaninfo.dir/vulkaninfo.cpp.o
+[ 25%] Generating wayland client protocol dispatch data
+[ 25%] Generating wayland client protocol dispatch data
+[ 33%] Generating xdg-decoration protocol header
+[ 33%] Generating xdg-decoration protocol header
+[ 41%] Generating xdg-decoration protocol dispatch data
+[ 41%] Generating xdg-decoration protocol dispatch data
+[ 50%] Generating xdg-shell protocol header
+[ 50%] Generating xdg-shell protocol header
+[ 58%] Building CXX object cube/CMakeFiles/vkcubepp.dir/cube.cpp.o
+[ 58%] Building C object cube/CMakeFiles/vkcube.dir/cube.c.o
+In file included from /build/work/vulkan-tools/build/icd/mock_icd.h:37,
+                 from /build/work/vulkan-tools/build/icd/mock_icd.cpp:17:
+/build/work/vulkan-tools/build/vkprefix/include/vulkan/vulkan.h:73:10: fatal error: X11/extensions/Xrandr.h: No such file or directory
+   73 | #include <X11/extensions/Xrandr.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [icd/CMakeFiles/VkICD_mock_icd.dir/build.make:79: icd/CMakeFiles/VkICD_mock_icd.dir/mock_icd.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:274: icd/CMakeFiles/VkICD_mock_icd.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+[ 62%] Building C object cube/CMakeFiles/vkcube.dir/wayland-client.c.o
+[ 66%] Building C object cube/CMakeFiles/vkcubepp.dir/wayland-client.c.o
+[ 70%] Building C object cube/CMakeFiles/vkcube.dir/xdg-shell-code.c.o
+[ 75%] Building C object cube/CMakeFiles/vkcube.dir/xdg-decoration-code.c.o
+[ 79%] Building C object cube/CMakeFiles/vkcubepp.dir/xdg-shell-code.c.o
+[ 83%] Building C object cube/CMakeFiles/vkcubepp.dir/xdg-decoration-code.c.o
+[ 87%] Linking C executable vkcube
+[ 87%] Built target vkcube
+[ 91%] Linking CXX executable vkcubepp
+[ 91%] Built target vkcubepp
+[ 95%] Linking CXX executable vulkaninfo
+[ 95%] Built target vulkaninfo
+make: *** [Makefile:136: all] Error 2
 emperor-build: vulkan-tools: build failed
