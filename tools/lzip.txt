@@ -1,0 +1,4 @@
+status: ok
+version: 1.26-1
+package: lzip-1.26-1-x86_64.emperor.tar.zst, 103111 bytes, 4 files
+program: /usr/bin/lzip --version gives 0: lzip 1.26

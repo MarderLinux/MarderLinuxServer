@@ -1,5 +1,10 @@
-commit 5e81b249ceb972dd9c3714b98cdad6c669f62699
-ok 2, failed 0
+commit 30f5cb85c248906213cdf9d0cddd656497c25caa
+ok 6, failed 1
 
+failed pv 1.12.7-1 failed at: test in a clean system
 ok bmon 5.0-1 
 ok confuse 3.4-1 
+ok lzip 1.26-1 
+ok ncdu 1.22-1 
+ok sl 5.02-1 
+ok stow 2.4.1-1 

@@ -1,0 +1,5 @@
+status: ok
+version: 2.4.1-1
+package: stow-2.4.1-1-x86_64.emperor.tar.zst, 117471 bytes, 43 files
+program: /usr/bin/chkstow --version gives 0: Unknown option: version
+program: /usr/bin/stow --version gives 0: stow (GNU Stow) version 2.4.1

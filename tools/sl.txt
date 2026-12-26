@@ -1,0 +1,4 @@
+status: ok
+version: 5.02-1
+package: sl-5.02-1-x86_64.emperor.tar.zst, 6826 bytes, 3 files
+program: /usr/bin/sl --version gives 0:                                                                                                                                                       
