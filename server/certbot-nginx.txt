@@ -1,7 +1,3 @@
-status: failed
+status: ok
 version: 5.12.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-certbot is not installed
+package: certbot-nginx-5.12.1-1-any.emperor.tar.zst, 5198 bytes, 6 files

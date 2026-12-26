@@ -1,11 +1,11 @@
-commit 0e893415880ee903962c6199735bdba8d12c1093
-ok 38, failed 2
+commit 51be812e2064bc090bfdbd4e12ba4376d5d78f9b
+ok 40, failed 0
 
-failed certbot 5.12.1-1 failed at: test in a clean system
-failed certbot-nginx 5.12.1-1 failed at: packages for building
 ok audit 4.2.1-2 
 ok autossh 1.4g-1 
 ok buildah 1.46.1-1 
+ok certbot 5.12.1-2 
+ok certbot-nginx 5.12.1-1 
 ok chrony 4.9-1 
 ok containerd 2.4.4-1 
 ok cronie 1.8.0-1 
