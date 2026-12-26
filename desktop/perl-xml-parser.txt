@@ -1,12 +1,3 @@
-status: failed
-version: 2.59-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-Can't locate File/ShareDir/Install.pm in @INC (you may need to install the File::ShareDir::Install module) (@INC entries checked: ./inc /usr/lib/perl5/site_perl /usr/lib/perl5/vendor_perl /usr/lib/perl5/core_perl) at Makefile.PL line 7.
-BEGIN failed--compilation aborted at Makefile.PL line 7.
-emperor-build: perl-xml-parser: build failed
+status: ok
+version: 2.59-2
+package: perl-xml-parser-2.59-2-x86_64.emperor.tar.zst, 154819 bytes, 41 files

@@ -1,10 +1,9 @@
-commit 1d94526f3865bc98255188745300df275c6c3e7d
-ok 100, failed 10
+commit 8d6ec60502163cf79feca662587d0fd5e15dc74e
+ok 105, failed 9
 
 failed fltk 1.3.11-1 failed at: build
-failed intltool 0.51.0-1 failed at: packages for building
+failed intltool 0.51.0-1 failed at: test in a clean system
 failed libgtop 2.41.5-1 failed at: packages for building
-failed perl-xml-parser 2.59-1 failed at: build
 failed tigervnc 1.16.2-1 failed at: packages for building
 failed xfce4-dev-tools 4.20.0-1 failed at: packages for building
 failed xfce4-diskperf-plugin 2.8.0-1 failed at: packages for building
@@ -72,6 +71,11 @@ ok openjpeg 2.5.4-1
 ok pangomm 2.56.2-1 
 ok pavucontrol 6.2-1 
 ok pcaudiolib 1.3-2 
+ok perl-class-inspector 1.36-1 
+ok perl-file-sharedir 1.118-1 
+ok perl-file-sharedir-install 0.14-1 
+ok perl-inc-latest 0.500-1 
+ok perl-xml-parser 2.59-2 
 ok playerctl 2.4.1-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 

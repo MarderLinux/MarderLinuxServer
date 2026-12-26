@@ -1,0 +1,3 @@
+status: ok
+version: 0.500-1
+package: perl-inc-latest-0.500-1-x86_64.emperor.tar.zst, 11132 bytes, 5 files
