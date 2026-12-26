@@ -1,4 +1,4 @@
 status: ok
 version: 0.12.1-1
-package: python-jupyter-events-0.12.1-1-x86_64.emperor.tar.zst, 16096 bytes, 24 files
+package: python-jupyter-events-0.12.1-1-x86_64.emperor.tar.zst, 16091 bytes, 24 files
 program: /usr/bin/jupyter-events --version gives 1: Traceback (most recent call last):

@@ -1,6 +1,6 @@
 status: ok
 version: 5.9.1-2
-package: python-jupyter-core-5.9.1-2-any.emperor.tar.zst, 26335 bytes, 22 files
+package: python-jupyter-core-5.9.1-2-any.emperor.tar.zst, 26333 bytes, 22 files
 program: /usr/bin/jupyter --version gives 0: Selected Jupyter core packages...
 program: /usr/bin/jupyter-migrate --version gives 0: 0.0
 program: /usr/bin/jupyter-troubleshoot --version gives 0: /usr/bin/python3: No module named pip

@@ -1,4 +1,4 @@
 status: ok
 version: 5.11.1-1
-package: python-nbformat-5.11.1-1-any.emperor.tar.zst, 44009 bytes, 58 files
+package: python-nbformat-5.11.1-1-any.emperor.tar.zst, 44010 bytes, 58 files
 program: /usr/bin/jupyter-trust --version gives 0: 5.11.1

@@ -1,3 +1,3 @@
 status: ok
 version: 1.5.1-1
-package: python-tinycss2-1.5.1-1-x86_64.emperor.tar.zst, 24434 bytes, 17 files
+package: python-tinycss2-1.5.1-1-x86_64.emperor.tar.zst, 24447 bytes, 17 files

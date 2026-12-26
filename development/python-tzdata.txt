@@ -1,0 +1,3 @@
+status: ok
+version: 2026.6-1
+package: python-tzdata-2026.6-1-x86_64.emperor.tar.zst, 133749 bytes, 636 files

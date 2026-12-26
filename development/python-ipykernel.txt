@@ -1,3 +1,3 @@
 status: ok
 version: 7.4.0-2
-package: python-ipykernel-7.4.0-2-x86_64.emperor.tar.zst, 92614 bytes, 61 files
+package: python-ipykernel-7.4.0-2-x86_64.emperor.tar.zst, 92609 bytes, 61 files
