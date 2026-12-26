@@ -1,0 +1,3 @@
+status: ok
+version: 0.7.1-1
+package: python-defusedxml-0.7.1-1-any.emperor.tar.zst, 8718 bytes, 13 files

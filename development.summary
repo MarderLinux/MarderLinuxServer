@@ -1,11 +1,14 @@
-commit ebd209dfde0e21769d634313afaff1c017c8df4b
-ok 118, failed 2
+commit 9aac9633ae685720d5f39e739f3acd2093db2416
+ok 124, failed 3
 
+failed graphviz 16.1.3-1 failed at: test in a clean system
 failed python-numpy 2.5.5-1 failed at: build
 failed python-pymongo 4.20.0-1 failed at: build
 ok ccache 4.13.6-2 
+ok chrpath 0.18-1 
 ok doxygen 1.18.0-1 
 ok gdb 16.3-3 
+ok httpie 3.2.4-1 
 ok libyaml 0.2.7-1 
 ok patchelf 0.19.3-1 
 ok python-aiohappyeyeballs 2.7.1-1 
@@ -35,9 +38,11 @@ ok python-click-didyoumean 0.3.1-1
 ok python-click-plugins 1.1.1.2-1 
 ok python-click-repl 0.4.1-1 
 ok python-cryptography 50.0.0-2 
+ok python-cycler 0.12.1-1 
 ok python-cython 3.3.1-1 
 ok python-dateutil 2.9.0-1 
 ok python-decorator 5.3.1-1 
+ok python-defusedxml 0.7.1-1 
 ok python-django 5.2.20-1 
 ok python-dnspython 2.8.0-1 
 ok python-docutils 0.23.2-1 
@@ -83,9 +88,11 @@ ok python-pydantic-core 2.50.5-1
 ok python-pygments 2.21.1-1 
 ok python-pyproject-hooks 1.2.0-1 
 ok python-pyserial 3.5-1 
+ok python-pysocks 1.7.1-1 
 ok python-pytest 9.1.1-1 
 ok python-redis 8.2.1-1 
 ok python-requests 2.34.2-1 
+ok python-requests-toolbelt 1.0.0-1 
 ok python-rich 15.0.0-1 
 ok python-roman-numerals 4.1.0-1 
 ok python-s3transfer 0.16.0-2 

@@ -1,0 +1,4 @@
+status: ok
+version: 0.18-1
+package: chrpath-0.18-1-x86_64.emperor.tar.zst, 26052 bytes, 9 files
+program: /usr/bin/chrpath --version gives 0: chrpath version 0.18

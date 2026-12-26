@@ -1,0 +1,3 @@
+status: ok
+version: 1.7.1-1
+package: python-pysocks-1.7.1-1-any.emperor.tar.zst, 10624 bytes, 3 files
