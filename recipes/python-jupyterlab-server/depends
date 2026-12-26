@@ -1,0 +1,8 @@
+python
+python-babel
+python-jinja2
+python-json5
+python-jsonschema
+python-jupyter-server
+python-packaging
+python-requests
