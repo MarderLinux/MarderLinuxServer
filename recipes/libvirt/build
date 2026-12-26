@@ -8,3 +8,6 @@ for unit in "$1"/usr/lib/systemd/system/*.service "$1"/usr/lib/systemd/system/*.
     if [ -f "$unit" ]; then printf 'disable %s
 ' "${unit##*/}"; fi
 done > "$1/usr/lib/systemd/system-preset/80-libvirt.preset"
+mkdir -p "$1/usr/lib/pkgconfig"
+mv "$1/usr/lib64/pkgconfig/"*.pc "$1/usr/lib/pkgconfig/"
+rmdir "$1/usr/lib64/pkgconfig" "$1/usr/lib64"
