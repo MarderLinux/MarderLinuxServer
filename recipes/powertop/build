@@ -1,0 +1,4 @@
+./autogen.sh
+./configure $options --disable-nls
+make
+make DESTDIR="$1" install
