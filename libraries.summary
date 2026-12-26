@@ -1,7 +1,6 @@
-commit 767ace7f767649688a949d889d5ab6b35e55766c
-ok 58, failed 1
+commit 6b23338e0c57029cd0c4628bd7ae2dbda3d84a0c
+ok 59, failed 0
 
-failed libunwind 1.8.3-1 failed at: test in a clean system
 ok abseil-cpp 20260817.0-1 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-1 
@@ -33,6 +32,7 @@ ok libsamplerate 0.2.2-1
 ok libsigc++ 3.8.1-1 
 ok libssh2 1.11.1-1 
 ok libtheora 1.2.0-1 
+ok libunwind 1.8.3-2 
 ok libwebsockets 4.3.5-4 
 ok libyaml 0.2.7-1 
 ok mpg123 1.33.7-1 
