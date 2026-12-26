@@ -1,0 +1,5 @@
+patch
+linux-headers
+autoconf
+automake
+libtool
