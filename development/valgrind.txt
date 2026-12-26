@@ -1,0 +1,124 @@
+status: failed
+version: 3.25.1-1
+failed at: test in a clean system
+
+      dsymutil $f; \
+  fi; \
+done
+mkdir -p ../.in_place; \
+for f in ; do \
+  rm -f ../.in_place/$f.dSYM; \
+  ln -f -s ../auxprogs/$f.dSYM ../.in_place; \
+done
+make[3]: Entering directory '/build/work/valgrind/build/auxprogs'
+/bin/sh /build/work/valgrind/build/install-sh -d /build/work/valgrind/stage/usr/lib/valgrind; \
+for f in getoff-amd64-linux ; do \
+  /usr/bin/install -c $f /build/work/valgrind/stage/usr/lib/valgrind; \
+done
+for f in ; do \
+  if [ ! -e $f.dSYM  -o  $f -nt $f.dSYM ] ; then \
+      echo "dsymutil $f"; \
+      dsymutil $f; \
+  fi; \
+done
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/valgrind/stage/usr/bin'
+/bin/sh /build/work/valgrind/build/install-sh -d /build/work/valgrind/stage/usr/lib/valgrind; \
+for f in ; do \
+  cp -R $f.dSYM /build/work/valgrind/stage/usr/lib/valgrind; \
+done
+  /usr/bin/install -c valgrind-listener valgrind-di-server '/build/work/valgrind/stage/usr/bin'
+make[3]: Leaving directory '/build/work/valgrind/build/auxprogs'
+make[2]: Leaving directory '/build/work/valgrind/build/auxprogs'
+Making install in mpi
+make[2]: Entering directory '/build/work/valgrind/build/mpi'
+mkdir -p ../.in_place; \
+for f in  ; do \
+  rm -f ../.in_place/$f; \
+  ln -f -s ../mpi/$f ../.in_place; \
+done
+for f in ; do \
+  if [ ! -e $f.dSYM  -o  $f -nt $f.dSYM ] ; then \
+      echo "dsymutil $f"; \
+      dsymutil $f; \
+  fi; \
+done
+mkdir -p ../.in_place; \
+for f in ; do \
+  rm -f ../.in_place/$f.dSYM; \
+  ln -f -s ../mpi/$f.dSYM ../.in_place; \
+done
+make[3]: Entering directory '/build/work/valgrind/build/mpi'
+/bin/sh /build/work/valgrind/build/install-sh -d /build/work/valgrind/stage/usr/lib/valgrind; \
+for f in ; do \
+  /usr/bin/install -c $f /build/work/valgrind/stage/usr/lib/valgrind; \
+done
+for f in ; do \
+  if [ ! -e $f.dSYM  -o  $f -nt $f.dSYM ] ; then \
+      echo "dsymutil $f"; \
+      dsymutil $f; \
+  fi; \
+done
+/bin/sh /build/work/valgrind/build/install-sh -d /build/work/valgrind/stage/usr/lib/valgrind; \
+for f in ; do \
+  cp -R $f.dSYM /build/work/valgrind/stage/usr/lib/valgrind; \
+done
+ /usr/bin/mkdir -p '/build/work/valgrind/stage/usr/lib/valgrind'
+make[3]: Leaving directory '/build/work/valgrind/build/mpi'
+make[2]: Leaving directory '/build/work/valgrind/build/mpi'
+Making install in solaris
+make[2]: Entering directory '/build/work/valgrind/build/solaris'
+make[3]: Entering directory '/build/work/valgrind/build/solaris'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/valgrind/build/solaris'
+make[2]: Leaving directory '/build/work/valgrind/build/solaris'
+Making install in docs
+make[2]: Entering directory '/build/work/valgrind/build/docs'
+make[3]: Entering directory '/build/work/valgrind/build/docs'
+make[3]: Nothing to be done for 'install-exec-am'.
+make  install-data-hook
+make[4]: Entering directory '/build/work/valgrind/build/docs'
+set -e; \
+if test -r html ; then \
+	mkdir -p /build/work/valgrind/stage/usr/share/doc/valgrind; \
+	cp -r html /build/work/valgrind/stage/usr/share/doc/valgrind; \
+fi
+for f in *.1 ; do \
+	if test -r $f ; then \
+		mkdir -p /build/work/valgrind/stage/usr/share/man/man1; \
+		cp $f /build/work/valgrind/stage/usr/share/man/man1; \
+	fi \
+done
+set -e; \
+if test -r index.pdf ; then \
+	mkdir -p /build/work/valgrind/stage/usr/share/doc/valgrind; \
+	cp index.pdf /build/work/valgrind/stage/usr/share/doc/valgrind/valgrind_manual.pdf; \
+fi
+set -e; \
+if test -r index.ps ; then \
+	mkdir -p /build/work/valgrind/stage/usr/share/doc/valgrind; \
+	cp index.ps /build/work/valgrind/stage/usr/share/doc/valgrind/valgrind_manual.ps; \
+fi
+make[4]: Leaving directory '/build/work/valgrind/build/docs'
+make[3]: Leaving directory '/build/work/valgrind/build/docs'
+make[2]: Leaving directory '/build/work/valgrind/build/docs'
+make[1]: Leaving directory '/build/work/valgrind/build'
+/build/output/valgrind-3.25.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  ncurses 6.6-1
+  bash 5.3-3
+  perl 5.44.0-1
+  valgrind 3.25.1-1
+5 packages, 20.6 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing ncurses 6.6-1
+Installing bash 5.3-3
+Installing perl 5.44.0-1
+Installing valgrind 3.25.1-1
+Installed without conflicts.
+missing program: /usr/bin/cg_annotate needs /usr/bin/python3
+missing program: /usr/bin/cg_diff needs /usr/bin/python3
+missing program: /usr/bin/cg_merge needs /usr/bin/python3
+Add the packages with these files to depends.

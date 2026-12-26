@@ -1,0 +1,124 @@
+status: failed
+version: 16.3-1
+failed at: test in a clean system
+
+  transformed_name=`t='s,y,y,'; \
+		    echo gstack | sed -e "$t"` ; \
+	  if test "x$transformed_name" = x; then \
+	    transformed_name=gstack ; \
+	  else \
+	    true ; \
+	  fi ; \
+	  /bin/sh ./../mkinstalldirs /build/work/gdb/stage/usr/bin ; \
+	  /usr/bin/install -c gstack \
+		  /build/work/gdb/stage/usr/bin/$transformed_name; \
+fi
+transformed_name=`t='s,y,y,'; \
+		  echo gdb-add-index | sed -e "$t"` ; \
+if test "x$transformed_name" = x; then \
+  transformed_name=gdb-add-index ; \
+else \
+  true ; \
+fi ; \
+/usr/bin/install -c ./contrib/gdb-add-index.sh \
+	/build/work/gdb/stage/usr/bin/$transformed_name
+make[4]: Entering directory '/build/work/gdb/build/gdb'
+make[5]: Entering directory '/build/work/gdb/build/gdb/doc'
+/bin/sh ./../../mkinstalldirs /build/work/gdb/stage/usr/share/info
+test -z "/usr/share/man/man1" || /bin/sh ./../../mkinstalldirs "/build/work/gdb/stage/usr/share/man/man1"
+test -z "/usr/share/man/man5" || /bin/sh ./../../mkinstalldirs "/build/work/gdb/stage/usr/share/man/man5"
+mkdir -p -- /build/work/gdb/stage/usr/share/man/man1
+ /usr/bin/install -c -m 644 ./gdb.info /build/work/gdb/stage/usr/share/info/gdb.info
+mkdir -p -- /build/work/gdb/stage/usr/share/man/man5
+ /usr/bin/install -c -m 644 ./gdb.info-1 /build/work/gdb/stage/usr/share/info/gdb.info-1
+ /usr/bin/install -c -m 644 ./gdb.info-2 /build/work/gdb/stage/usr/share/info/gdb.info-2
+ /usr/bin/install -c -m 644 ./gdb.info-3 /build/work/gdb/stage/usr/share/info/gdb.info-3
+ /usr/bin/install -c -m 644 'gdb.1' '/build/work/gdb/stage/usr/share/man/man1/gdb.1'
+ /usr/bin/install -c -m 644 'gdbinit.5' '/build/work/gdb/stage/usr/share/man/man5/gdbinit.5'
+ /usr/bin/install -c -m 644 ./gdb.info-4 /build/work/gdb/stage/usr/share/info/gdb.info-4
+ /usr/bin/install -c -m 644 ./gdb.info-5 /build/work/gdb/stage/usr/share/info/gdb.info-5
+ /usr/bin/install -c -m 644 ./gdb.info-6 /build/work/gdb/stage/usr/share/info/gdb.info-6
+ /usr/bin/install -c -m 644 'gdbserver.1' '/build/work/gdb/stage/usr/share/man/man1/gdbserver.1'
+ /usr/bin/install -c -m 644 ./gdb.info-7 /build/work/gdb/stage/usr/share/info/gdb.info-7
+ /usr/bin/install -c -m 644 ./gdb.info-8 /build/work/gdb/stage/usr/share/info/gdb.info-8
+ /usr/bin/install -c -m 644 'gcore.1' '/build/work/gdb/stage/usr/share/man/man1/gcore.1'
+ /usr/bin/install -c -m 644 ./gdb.info-9 /build/work/gdb/stage/usr/share/info/gdb.info-9
+ /usr/bin/install -c -m 644 ./stabs.info /build/work/gdb/stage/usr/share/info/stabs.info
+ /usr/bin/install -c -m 644 'gstack.1' '/build/work/gdb/stage/usr/share/man/man1/gstack.1'
+ /usr/bin/install -c -m 644 ./annotate.info /build/work/gdb/stage/usr/share/info/annotate.info
+ /usr/bin/install -c -m 644 'gdb-add-index.1' '/build/work/gdb/stage/usr/share/man/man1/gdb-add-index.1'
+ install-info --info-dir=/build/work/gdb/stage/usr/share/info /build/work/gdb/stage/usr/share/info/gdb.info
+ install-info --info-dir=/build/work/gdb/stage/usr/share/info /build/work/gdb/stage/usr/share/info/stabs.info
+ install-info --info-dir=/build/work/gdb/stage/usr/share/info /build/work/gdb/stage/usr/share/info/annotate.info
+make[5]: Leaving directory '/build/work/gdb/build/gdb/doc'
+make[5]: Entering directory '/build/work/gdb/build/gdb/testsuite'
+make[5]: Nothing to be done for 'install'.
+make[5]: Leaving directory '/build/work/gdb/build/gdb/testsuite'
+make[5]: Entering directory '/build/work/gdb/build/gdb/data-directory'
+make[6]: Entering directory '/build/work/gdb/build/gdb/data-directory'
+/bin/sh ./../../install-sh -d /build/work/gdb/stage/usr/share/gdb/syscalls
+files='' ; \
+if test "x$files" != x ; then \
+  for file in $files ; do \
+    dir=`echo "$file" | sed 's,/[^/]*$,,'` ; \
+    /bin/sh ./../../install-sh -d /build/work/gdb/stage/usr/share/gdb/python/$dir ; \
+    /usr/bin/install -c -m 644 ./python/$file /build/work/gdb/stage/usr/share/gdb/python/$dir ; \
+  done ; \
+fi
+files='' ; \
+if test "x$files" != x ; then \
+  for file in $files ; do \
+    dir=`echo "$file" | sed 's,/[^/]*$,,'` ; \
+    /bin/sh ./../../install-sh -d /build/work/gdb/stage/usr/share/gdb/guile/$dir ; \
+    /usr/bin/install -c -m 644 ./guile/$file /build/work/gdb/stage/usr/share/gdb/guile/$dir ; \
+  done ; \
+fi
+/bin/sh ./../../install-sh -d /build/work/gdb/stage/usr/share/gdb/system-gdbinit
+files='gdb-syscalls.dtd freebsd.xml netbsd.xml aarch64-linux.xml amd64-linux.xml arm-linux.xml i386-linux.xml loongarch-linux.xml mips-n32-linux.xml mips-n64-linux.xml mips-o32-linux.xml ppc-linux.xml ppc64-linux.xml s390-linux.xml s390x-linux.xml sparc-linux.xml sparc64-linux.xml' ; \
+for file in $files; do \
+  f=./../syscalls/$file ; \
+  if test -f $f ; then \
+    /usr/bin/install -c -m 644 $f /build/work/gdb/stage/usr/share/gdb/syscalls ; \
+  fi ; \
+done
+files='elinos.py wrs-linux.py' ; \
+for file in $files; do \
+  f=./../system-gdbinit/$file ; \
+  if test -f $f ; then \
+    /usr/bin/install -c -m 644 $f /build/work/gdb/stage/usr/share/gdb/system-gdbinit ; \
+  fi ; \
+done
+make[6]: Leaving directory '/build/work/gdb/build/gdb/data-directory'
+make[5]: Leaving directory '/build/work/gdb/build/gdb/data-directory'
+make[4]: Leaving directory '/build/work/gdb/build/gdb'
+make[3]: Leaving directory '/build/work/gdb/build/gdb'
+make[2]: Leaving directory '/build/work/gdb/build/gdb'
+make[1]: Leaving directory '/build/work/gdb/build'
+/build/output/gdb-16.3-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  expat 2.11.0-1
+  gmp 6.3.0-1
+  mpfr 4.2.2-1
+  ncurses 6.6-1
+  readline 8.3-2
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  gdb 16.3-1
+10 packages, 4.8 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing expat 2.11.0-1
+Installing gmp 6.3.0-1
+Installing mpfr 4.2.2-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing gdb 16.3-1
+Installed without conflicts.
+missing program: /usr/bin/gcore needs /usr/bin/bash
+missing program: /usr/bin/gdb-add-index needs /bin/sh
+missing program: /usr/bin/gstack needs /usr/bin/bash
+Add the packages with these files to depends.

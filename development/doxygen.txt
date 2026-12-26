@@ -1,0 +1,4 @@
+status: ok
+version: 1.18.0-1
+package: doxygen-1.18.0-1-x86_64.emperor.tar.zst, 7824777 bytes, 3 files
+program: /usr/bin/doxygen --version gives 0: 1.18.0

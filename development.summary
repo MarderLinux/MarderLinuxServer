@@ -1,6 +1,11 @@
-commit c8a10aa3ae01aca188adba17fcf2a20cba252749
-ok 42, failed 0
+commit c6fad3d8e26a787d5fbe50defcde4fbe7df94fd6
+ok 45, failed 3
 
+failed ccache 4.13.6-1 failed at: check of the recipe
+failed gdb 16.3-1 failed at: test in a clean system
+failed valgrind 3.25.1-1 failed at: test in a clean system
+ok doxygen 1.18.0-1 
+ok libyaml 0.2.7-1 
 ok patchelf 0.19.3-1 
 ok python-anyio 4.16.0-1 
 ok python-asgiref 3.12.1-1 
@@ -43,3 +48,4 @@ ok python-typing-extensions 4.16.0-1
 ok python-urllib3 2.8.1-1 
 ok python-werkzeug 3.1.8-1 
 ok python-wheel 0.48.0-1 
+ok ruby 4.0.10-1 
