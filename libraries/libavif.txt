@@ -1,0 +1,3 @@
+status: ok
+version: 1.4.2-1
+package: libavif-1.4.2-1-x86_64.emperor.tar.zst, 189718 bytes, 8 files

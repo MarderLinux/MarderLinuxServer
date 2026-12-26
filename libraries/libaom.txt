@@ -1,0 +1,5 @@
+status: ok
+version: 3.15.3-1
+package: libaom-3.15.3-1-x86_64.emperor.tar.zst, 6678014 bytes, 23 files
+program: /usr/bin/aomdec --version gives 1: Error: Unrecognized option --version
+program: /usr/bin/aomenc --version gives 1: Error: Unrecognized option --version
