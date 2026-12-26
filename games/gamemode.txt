@@ -1,82 +1,124 @@
 status: failed
-version: 1.8.2-1
-failed at: build
+version: 1.8.2-2
+failed at: test in a clean system
 
-== check of the recipe
-== packages for building
+
+    prefix:                                 /usr
+    bindir:                                 /usr/bin
+    datadir:                                /usr/share
+    libdir:                                 /usr/lib
+    libexecdir:                             /usr/libexec
+    includedir:                             /usr/include
+    systemd user unit directory:            /usr/lib/systemd/user
+    systemd group directory:                /usr/lib/sysusers.d
+    D-BUS service directory:                /usr/share/dbus-1/services
+    PolKit Action Directory:                /usr/share/polkit-1/actions
+
+    Options:
+    ========
+
+    sd-bus provier:                         systemd
+    examples:                               false
+    util:                                   true
+
+
+Build targets in project: 9
+WARNING: Deprecated features used:
+ * 0.56.0: {'meson.source_root'}
+ * 1.1.0: {'"boolean option" keyword argument "value" of type "str"'}
+
+gamemode 1.8.2
+
+  User defined options
+    buildtype                 : release
+    libdir                    : lib
+    prefix                    : /usr
+    with-examples             : false
+    with-pam-renicing         : false
+    with-systemd-group-dir    : /usr/lib/sysusers.d
+    with-systemd-user-unit-dir: /usr/lib/systemd/user
+    wrap_mode                 : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `/build/work/gamemode/build/build'
+[1/35] Compiling C object common/libdaemon-common.a.p/common-logging.c.o
+[2/35] Compiling C object common/libdaemon-common.a.p/common-governors.c.o
+[3/35] Compiling C object common/libdaemon-common.a.p/common-helpers.c.o
+[4/35] Compiling C object common/libdaemon-common.a.p/common-gpu.c.o
+[5/35] Compiling C object common/libdaemon-common.a.p/common-cpu.c.o
+[6/35] Compiling C object common/libdaemon-common.a.p/common-external.c.o
+[7/35] Compiling C object common/libdaemon-common.a.p/common-pidfds.c.o
+[8/35] Compiling C object common/liblib-common.a.p/common-helpers.c.o
+[9/35] Compiling C object common/libdaemon-common.a.p/common-power.c.o
+[10/35] Linking static target common/libdaemon-common.a
+[11/35] Compiling C object common/liblib-common.a.p/common-pidfds.c.o
+[12/35] Linking static target common/liblib-common.a
+[13/35] Compiling C object util/procsysctl.p/procsysctl.c.o
+[14/35] Compiling C object util/cpugovctl.p/cpugovctl.c.o
+[15/35] Compiling C object lib/libgamemode.so.0.0.0.p/client_impl.c.o
+[16/35] Compiling C object util/gpuclockctl.p/gpuclockctl.c.o
+[17/35] Compiling C object util/cpucorectl.p/cpucorectl.c.o
+[18/35] Compiling C object lib/libgamemodeauto.so.0.0.0.p/client_loader.c.o
+[19/35] Compiling C object daemon/gamemoded.p/gamemode-ioprio.c.o
+[20/35] Compiling C object daemon/gamemoded.p/gamemode-sched.c.o
+[21/35] Compiling C object daemon/gamemoded.p/gamemode-wine.c.o
+[22/35] Compiling C object daemon/gamemoded.p/gamemode-gpu.c.o
+[23/35] Compiling C object daemon/gamemoded.p/gamemode-cpu.c.o
+[24/35] Compiling C object daemon/gamemoded.p/gamemoded.c.o
+[25/35] Linking target lib/libgamemode.so.0.0.0
+[26/35] Linking target util/cpugovctl
+[27/35] Linking target lib/libgamemodeauto.so.0.0.0
+[28/35] Linking target util/gpuclockctl
+[29/35] Compiling C object daemon/gamemoded.p/gamemode-config.c.o
+[30/35] Linking target util/cpucorectl
+[31/35] Linking target util/procsysctl
+[32/35] Compiling C object daemon/gamemoded.p/gamemode-context.c.o
+[33/35] Compiling C object daemon/gamemoded.p/gamemode-dbus.c.o
+[34/35] Compiling C object daemon/gamemoded.p/gamemode-tests.c.o
+[35/35] Linking target daemon/gamemoded
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/gamemode/build/build
+Installing lib/libgamemode.so.0.0.0 to /build/work/gamemode/stage/usr/lib
+Installing lib/libgamemodeauto.so.0.0.0 to /build/work/gamemode/stage/usr/lib
+Installing util/cpugovctl to /build/work/gamemode/stage/usr/libexec
+Installing util/gpuclockctl to /build/work/gamemode/stage/usr/libexec
+Installing util/cpucorectl to /build/work/gamemode/stage/usr/libexec
+Installing util/procsysctl to /build/work/gamemode/stage/usr/libexec
+Installing daemon/gamemoded to /build/work/gamemode/stage/usr/bin
+Installing /build/work/gamemode/build/lib/gamemode_client.h to /build/work/gamemode/stage/usr/include
+Installing /build/work/gamemode/build/build/data/gamemoderun.1 to /build/work/gamemode/stage/usr/share/man/man1
+Installing /build/work/gamemode/build/build/data/gamemoded.8 to /build/work/gamemode/stage/usr/share/man/man8
+Installing /build/work/gamemode/build/build/data/gamemodelist.1 to /build/work/gamemode/stage/usr/share/man/man1
+Installing /build/work/gamemode/build/build/meson-private/gamemode.pc to /build/work/gamemode/stage/usr/lib/pkgconfig
+Installing /build/work/gamemode/build/build/meson-private/libgamemodeauto.pc to /build/work/gamemode/stage/usr/lib/pkgconfig
+Installing /build/work/gamemode/build/build/data/gamemoded.service to /build/work/gamemode/stage/usr/lib/systemd/user
+Installing /build/work/gamemode/build/build/data/gamemode.conf to /build/work/gamemode/stage/usr/lib/sysusers.d
+Installing /build/work/gamemode/build/build/data/com.feralinteractive.GameMode.service to /build/work/gamemode/stage/usr/share/dbus-1/services
+Installing /build/work/gamemode/build/build/data/com.feralinteractive.GameMode.policy to /build/work/gamemode/stage/usr/share/polkit-1/actions
+Installing /build/work/gamemode/build/build/data/gamemode.rules to /build/work/gamemode/stage/usr/share/polkit-1/rules.d
+Installing /build/work/gamemode/build/data/gamemoderun to /build/work/gamemode/stage/usr/bin
+Installing /build/work/gamemode/build/data/gamemodelist to /build/work/gamemode/stage/usr/bin
+Installing /build/work/gamemode/build/data/io.github.feralinteractive.gamemode.metainfo.xml to /build/work/gamemode/stage/usr/share/metainfo
+Installing symlink pointing to libgamemode.so.0.0.0 to /build/work/gamemode/stage/usr/lib/libgamemode.so.0
+Installing symlink pointing to libgamemode.so.0 to /build/work/gamemode/stage/usr/lib/libgamemode.so
+Installing symlink pointing to libgamemodeauto.so.0.0.0 to /build/work/gamemode/stage/usr/lib/libgamemodeauto.so.0
+Installing symlink pointing to libgamemodeauto.so.0 to /build/work/gamemode/stage/usr/lib/libgamemodeauto.so
+/build/output/gamemode-1.8.2-2-x86_64.emperor.tar.zst
+== test in a clean system
+  expat 2.11.0-1
+  systemd-libs 263-6
   dbus 1.16.6-2
+  gcc-libs 16.2.0-1
   inih 63-1
-2 packages, 0.5 MB to fetch at most
-Fetching dbus 1.16.6-2
-Fetching inih 63-1
+  gamemode 1.8.2-2
+6 packages, 2.8 MB to fetch at most
+Installing expat 2.11.0-1
+Installing systemd-libs 263-6
 Installing dbus 1.16.6-2
+Installing gcc-libs 16.2.0-1
 Installing inih 63-1
-== sources
-== build
-The Meson build system
-Version: 1.13.1
-Source dir: /build/work/gamemode/build
-Build dir: /build/work/gamemode/build/build
-Build type: native build
-meson_options.txt:2: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
-meson_options.txt:9: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
-meson_options.txt:11: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
-meson_options.txt:18: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
-meson_options.txt:19: WARNING: Project does not target a minimum version but uses feature deprecated since '1.1.0': "boolean option" keyword argument "value" of type "str". use a boolean, not a string
-Project name: gamemode
-Project version: 1.8.2
-C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
-C linker for the host machine: cc ld.bfd 2.47.20260726
-Host machine cpu family: x86_64
-Host machine cpu: x86_64
-Compiler for C supports arguments -Waggregate-return: YES 
-Compiler for C supports arguments -Wunused: YES 
-Compiler for C supports arguments -Warray-bounds: YES 
-Compiler for C supports arguments -Wcast-align: YES 
-Compiler for C supports arguments -Wclobbered: YES 
-Compiler for C supports arguments -Wempty-body: YES 
-Compiler for C supports arguments -Wformat=2: YES 
-Compiler for C supports arguments -Wformat-nonliteral: YES 
-Compiler for C supports arguments -Wformat-signedness: YES 
-Compiler for C supports arguments -Wignored-qualifiers: YES 
-Compiler for C supports arguments -Wimplicit-function-declaration: YES 
-Compiler for C supports arguments -Winit-self: YES 
-Compiler for C supports arguments -Wmissing-format-attribute: YES 
-Compiler for C supports arguments -Wmissing-include-dirs: YES 
-Compiler for C supports arguments -Wmissing-noreturn: YES 
-Compiler for C supports arguments -Wmissing-parameter-type: YES 
-Compiler for C supports arguments -Wnested-externs: YES 
-Compiler for C supports arguments -Wno-discarded-qualifiers: YES 
-Compiler for C supports arguments -Wno-missing-field-initializers: YES 
-Compiler for C supports arguments -Wno-suggest-attribute=format: YES 
-Compiler for C supports arguments -Wno-unused-parameter: YES 
-Compiler for C supports arguments -Wold-style-definition: YES 
-Compiler for C supports arguments -Woverride-init: YES 
-Compiler for C supports arguments -Wpointer-arith: YES 
-Compiler for C supports arguments -Wredundant-decls: YES 
-Compiler for C supports arguments -Wreturn-type: YES 
-Compiler for C supports arguments -Wshadow: YES 
-Compiler for C supports arguments -Wsign-compare: YES 
-Compiler for C supports arguments -Wstrict-aliasing=3: YES 
-Compiler for C supports arguments -Wstrict-prototypes: YES 
-Compiler for C supports arguments -Wstringop-overflow: YES 
-Compiler for C supports arguments -Wstringop-truncation: YES 
-Compiler for C supports arguments -Wtype-limits: YES 
-Compiler for C supports arguments -Wundef: YES 
-Compiler for C supports arguments -Wuninitialized: YES 
-Compiler for C supports arguments -Wunused-but-set-variable: YES 
-Compiler for C supports arguments -Wwrite-strings: YES 
-Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
-Run-time dependency libsystemd found: YES 263
-Run-time dependency dbus-1 found: YES 1.16.6
-Run-time dependency threads found: YES
-Library dl found: YES
-Message: Asking pkg-config for systemd's 'systemduserunitdir' directory
-Did not find CMake 'cmake'
-Found CMake: NO
-Run-time dependency systemd found: NO  (tried pkg-config)
-
-meson.build:114:32: ERROR: Dependency "systemd" not found (tried pkg-config)
-
-A full log can be found at /build/work/gamemode/build/build/meson-logs/meson-log.txt
-emperor-build: gamemode: build failed
+Installing gamemode 1.8.2-2
+Installed without conflicts.
+missing program: /usr/bin/gamemodelist needs /bin/bash
+missing program: /usr/bin/gamemoderun needs /bin/bash
+Add the packages with these files to depends.

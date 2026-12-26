@@ -1,24 +1,4 @@
-status: failed
-version: 0.10.5-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  libpng 1.6.59-2
-1 packages, 0.3 MB to fetch at most
-Fetching libpng 1.6.59-2
-Installing libpng 1.6.59-2
-== sources
-== build
-CMake Error at CMakeLists.txt:1 (cmake_minimum_required):
-  Compatibility with CMake < 3.5 has been removed from CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-
-  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
-
-
--- Configuring incomplete, errors occurred!
-emperor-build: mgba: build failed
+status: ok
+version: 0.10.5-2
+package: mgba-0.10.5-2-x86_64.emperor.tar.zst, 949480 bytes, 173 files
+program: /usr/bin/mgba --version gives 0: /usr/bin/mgba 0.10.5 ((unknown))

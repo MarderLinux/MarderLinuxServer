@@ -1,24 +1,124 @@
 status: failed
-version: 0.10.5-1
-failed at: build
+version: 0.10.5-2
+failed at: test in a clean system
 
-== check of the recipe
-== packages for building
-  cmake 4.5.2-1
-1 packages, 22.2 MB to fetch at most
-Fetching cmake 4.5.2-1
-Installing cmake 4.5.2-1
-== sources
-== build
-CMake Error at CMakeLists.txt:1 (cmake_minimum_required):
-  Compatibility with CMake < 3.5 has been removed from CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-
-  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
-
-
--- Configuring incomplete, errors occurred!
-emperor-build: libretro-mgba: build failed
+[ 91%] Building C object CMakeFiles/mgba.dir/src/third-party/lzma/Bra86.c.o
+[ 91%] Building C object CMakeFiles/mgba.dir/src/third-party/lzma/BraIA64.c.o
+[ 91%] Building C object CMakeFiles/mgba.dir/src/third-party/lzma/Bcj2.c.o
+[ 92%] Building C object CMakeFiles/mgba.dir/src/third-party/lzma/Ppmd7.c.o
+[ 92%] Building C object CMakeFiles/mgba.dir/src/third-party/lzma/Ppmd7Dec.c.o
+[ 93%] Building C object CMakeFiles/mgba.dir/src/third-party/lzma/7zFile.c.o
+[ 93%] Building C object CMakeFiles/mgba.dir/src/third-party/lzma/7zStream.c.o
+[ 93%] Building C object CMakeFiles/mgba.dir/src/gba/sio/dolphin.c.o
+[ 94%] Building C object CMakeFiles/mgba.dir/src/gba/sio/lockstep.c.o
+[ 94%] Building C object CMakeFiles/mgba.dir/src/gb/sio/lockstep.c.o
+[ 94%] Building C object CMakeFiles/mgba.dir/src/gb/sio/printer.c.o
+[ 95%] Building C object CMakeFiles/mgba.dir/src/feature/sqlite3/no-intro.c.o
+[ 95%] Building C object CMakeFiles/mgba.dir/src/script/context.c.o
+[ 95%] Building C object CMakeFiles/mgba.dir/src/script/socket.c.o
+In file included from /build/work/libretro-mgba/build/src/script/socket.c:6:
+/build/work/libretro-mgba/build/src/script/socket.c: In function 'mScriptContextAttachSocket':
+/build/work/libretro-mgba/build/src/script/socket.c:263:41: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  263 |                 mSCRIPT_KV_PAIR(create, &mScriptSocketCreate_Binding),
+      |                                         ^
+/build/work/libretro-mgba/build/include/mgba/script/context.h:18:45: note: in definition of macro 'mSCRIPT_KV_PAIR'
+   18 | #define mSCRIPT_KV_PAIR(KEY, VALUE) { #KEY, VALUE }
+      |                                             ^~~~~
+[ 96%] Building C object CMakeFiles/mgba.dir/src/script/stdlib.c.o
+In file included from /build/work/libretro-mgba/build/src/script/stdlib.c:6:
+/build/work/libretro-mgba/build/src/script/stdlib.c: In function 'mScriptContextAttachStdlib':
+/build/work/libretro-mgba/build/src/script/stdlib.c:154:46: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  154 |                 mSCRIPT_KV_PAIR(makeBitmask, &mScriptMakeBitmask_Binding),
+      |                                              ^
+/build/work/libretro-mgba/build/include/mgba/script/context.h:18:45: note: in definition of macro 'mSCRIPT_KV_PAIR'
+   18 | #define mSCRIPT_KV_PAIR(KEY, VALUE) { #KEY, VALUE }
+      |                                             ^~~~~
+/build/work/libretro-mgba/build/src/script/stdlib.c:155:48: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  155 |                 mSCRIPT_KV_PAIR(expandBitmask, &mScriptExpandBitmask_Binding),
+      |                                                ^
+/build/work/libretro-mgba/build/include/mgba/script/context.h:18:45: note: in definition of macro 'mSCRIPT_KV_PAIR'
+   18 | #define mSCRIPT_KV_PAIR(KEY, VALUE) { #KEY, VALUE }
+      |                                             ^~~~~
+[ 96%] Building C object CMakeFiles/mgba.dir/src/script/types.c.o
+[ 96%] Building C object CMakeFiles/mgba.dir/src/gba/extra/audio-mixer.c.o
+[ 97%] Building C object CMakeFiles/mgba.dir/src/gba/extra/battlechip.c.o
+[ 97%] Building C object CMakeFiles/mgba.dir/src/gba/extra/proxy.c.o
+[ 97%] Building C object CMakeFiles/mgba.dir/src/gb/extra/proxy.c.o
+[ 98%] Building C object CMakeFiles/mgba.dir/src/feature/commandline.c.o
+/build/work/libretro-mgba/build/src/feature/commandline.c: In function '_tableInsert':
+/build/work/libretro-mgba/build/src/feature/commandline.c:55:20: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   55 |         char* eq = strchr(pair, '=');
+      |                    ^~~~~~
+[ 98%] Building C object CMakeFiles/mgba.dir/src/feature/thread-proxy.c.o
+[ 98%] Building C object CMakeFiles/mgba.dir/src/feature/updater.c.o
+[100%] Building C object CMakeFiles/mgba.dir/src/feature/video-logger.c.o
+[100%] Building C object CMakeFiles/mgba.dir/src/core/scripting.c.o
+[100%] Linking C shared library libmgba.so
+/build/work/libretro-mgba/build/src/gba/cart/ereader.c: In function 'GBACartEReaderScan':
+/build/work/libretro-mgba/build/src/gba/cart/ereader.c:479:39: warning: 'block0' may be used uninitialized [-Wmaybe-uninitialized]
+  479 |                                 block0[0x2F] += fragmentChecksum;
+      |                                       ^
+/build/work/libretro-mgba/build/src/gba/cart/ereader.c:374:17: note: 'block0' declared here
+  374 |         uint8_t block0[0x30];
+      |                 ^
+[100%] Built target mgba_libretro
+/build/work/libretro-mgba/build/src/third-party/libpng/png.c: In function 'png_convert_to_rfc1123_buffer':
+/build/work/libretro-mgba/build/src/third-party/libpng/png.c:762:7: warning: 'number_buf' may be used uninitialized [-Wmaybe-uninitialized]
+  762 |       APPEND_NUMBER(PNG_NUMBER_FORMAT_u, (unsigned)ptime->day);
+      |       ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:133:1: note: by argument 1 of type 'const char *' to 'png_format_number' declared here
+  133 | png_format_number(png_const_charp start, png_charp end, int format,
+      | ^
+/build/work/libretro-mgba/build/src/third-party/libpng/png.c:755:12: note: 'number_buf' declared here
+  755 |       char number_buf[5]; /* enough for a four-digit year */
+      |            ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c: In function 'png_warning_parameter_unsigned':
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:259:37: warning: 'buffer' may be used uninitialized [-Wmaybe-uninitialized]
+  259 |    png_warning_parameter(p, number, PNG_FORMAT_NUMBER(buffer, format, value));
+      |                                     ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:133:1: note: by argument 1 of type 'const char *' to 'png_format_number' declared here
+  133 | png_format_number(png_const_charp start, png_charp end, int format,
+      | ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:258:9: note: 'buffer' declared here
+  258 |    char buffer[PNG_NUMBER_BUFFER_SIZE];
+      |         ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c: In function 'png_warning_parameter_signed':
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:275:10: warning: 'buffer' may be used uninitialized [-Wmaybe-uninitialized]
+  275 |    str = PNG_FORMAT_NUMBER(buffer, format, u);
+      |          ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:133:1: note: by argument 1 of type 'const char *' to 'png_format_number' declared here
+  133 | png_format_number(png_const_charp start, png_charp end, int format,
+      | ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:268:9: note: 'buffer' declared here
+  268 |    char buffer[PNG_NUMBER_BUFFER_SIZE];
+      |         ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:275:10: warning: 'buffer' may be used uninitialized [-Wmaybe-uninitialized]
+  275 |    str = PNG_FORMAT_NUMBER(buffer, format, u);
+      |          ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:133:1: note: by argument 1 of type 'const char *' to 'png_format_number' declared here
+  133 | png_format_number(png_const_charp start, png_charp end, int format,
+      | ^
+/build/work/libretro-mgba/build/src/third-party/libpng/pngerror.c:268:9: note: 'buffer' declared here
+  268 |    char buffer[PNG_NUMBER_BUFFER_SIZE];
+      |         ^
+/build/work/libretro-mgba/build/src/gba/cart/ereader.c: In function 'GBACartEReaderScan':
+/build/work/libretro-mgba/build/src/gba/cart/ereader.c:479:39: warning: 'block0' may be used uninitialized [-Wmaybe-uninitialized]
+  479 |                                 block0[0x2F] += fragmentChecksum;
+      |                                       ^
+/build/work/libretro-mgba/build/src/gba/cart/ereader.c:374:17: note: 'block0' declared here
+  374 |         uint8_t block0[0x30];
+      |                 ^
+[100%] Built target mgba
+-- Install configuration: "Release"
+-- Installing: /build/work/libretro-mgba/stage/usr/lib/libretro/mgba_libretro.so
+/build/output/libretro-mgba-0.10.5-2-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  libretro-mgba 0.10.5-2
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing libretro-mgba 0.10.5-2
+Installed without conflicts.
+missing library: /usr/lib/libretro/mgba_libretro.so
+/usr/lib/libretro/mgba_libretro.so: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
