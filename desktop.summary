@@ -1,4 +1,4 @@
-commit 4ca030edf774794bbc7ec5673eb31aaf00300163
+commit 5fe6c2e8e46a832c2c5c9397f4bc597a80a6d7f9
 ok 30, failed 0
 
 ok cairomm 1.18.1-1 
@@ -18,7 +18,7 @@ ok imagemagick 7.1.2.38-2
 ok libdotconf 1.4.1-1 
 ok liblouis 3.40.0-2 
 ok libsigc++ 3.8.1-1 
-ok libsonic 0.2.0.20210316-1 
+ok libsonic 0.2.0_p20260314-1 
 ok libxaw 1.0.16-1 
 ok libxpm 3.5.20-1 
 ok pangomm 2.56.2-1 
