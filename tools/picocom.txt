@@ -1,4 +1,20 @@
-status: ok
-version: 2024.07-1
-package: picocom-2024.07-1-x86_64.emperor.tar.zst, 50011 bytes, 3 files
-program: /usr/bin/picocom --version gives 0: picocom v2024-07
+status: failed
+version: 2024.07-2
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe -DNO_CUSTOM_BAUD -DVERSION_STR=\"2024-07\"  -DTTY_Q_SZ=0 -DHIGH_BAUD -DUSE_FLOCK -DHISTFILE=\".picocom_history\" -DLINENOISE -o linenoise-1.0/linenoise.o -c linenoise-1.0/linenoise.c
+cc -O2 -pipe -DNO_CUSTOM_BAUD -DVERSION_STR=\"2024-07\"  -DTTY_Q_SZ=0 -DHIGH_BAUD -DUSE_FLOCK -DHISTFILE=\".picocom_history\" -DLINENOISE -o picocom.o -c picocom.c
+cc -O2 -pipe -DNO_CUSTOM_BAUD -DVERSION_STR=\"2024-07\"  -DTTY_Q_SZ=0 -DHIGH_BAUD -DUSE_FLOCK -DHISTFILE=\".picocom_history\" -DLINENOISE -o term.o -c term.c
+cc -O2 -pipe -DNO_CUSTOM_BAUD -DVERSION_STR=\"2024-07\"  -DTTY_Q_SZ=0 -DHIGH_BAUD -DUSE_FLOCK -DHISTFILE=\".picocom_history\" -DLINENOISE -o fdio.o -c fdio.c
+cc -O2 -pipe -DNO_CUSTOM_BAUD -DVERSION_STR=\"2024-07\"  -DTTY_Q_SZ=0 -DHIGH_BAUD -DUSE_FLOCK -DHISTFILE=\".picocom_history\" -DLINENOISE -o split.o -c split.c
+cc -O2 -pipe -DNO_CUSTOM_BAUD -DVERSION_STR=\"2024-07\"  -DTTY_Q_SZ=0 -DHIGH_BAUD -DUSE_FLOCK -DHISTFILE=\".picocom_history\" -DLINENOISE -o custbaud.o -c custbaud.c
+cc -O2 -pipe -DNO_CUSTOM_BAUD -DVERSION_STR=\"2024-07\"  -DTTY_Q_SZ=0 -DHIGH_BAUD -DUSE_FLOCK -DHISTFILE=\".picocom_history\" -DLINENOISE -o termios2.o -c termios2.c
+cc -O2 -pipe -DNO_CUSTOM_BAUD -DVERSION_STR=\"2024-07\"  -DTTY_Q_SZ=0 -DHIGH_BAUD -DUSE_FLOCK -DHISTFILE=\".picocom_history\" -DLINENOISE -o custbaud_bsd.o -c custbaud_bsd.c
+cc -g -o picocom linenoise-1.0/linenoise.o picocom.o term.o fdio.o split.o custbaud.o termios2.o custbaud_bsd.o 
+install: omitting directory 'bash_completion'
+emperor-build: picocom: build failed

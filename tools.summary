@@ -1,9 +1,7 @@
-commit b25536c913cb406d6b59be4101bcfd0c610e961c
-ok 151, failed 3
+commit 1ca2ad56350df52a9d7b1582516987513a42657a
+ok 153, failed 1
 
-failed byobu 7.25-1 failed at: test in a clean system
-failed datefudge 1.24-1 failed at: test in a clean system
-failed minicom 2.11.1-1 failed at: test in a clean system
+failed picocom 2024.07-2 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -12,6 +10,7 @@ ok atop 2.13.0-1
 ok autoconf-archive 2026.11.11-1 
 ok bat 0.27.0-3 
 ok bmon 5.0-1 
+ok byobu 7.25-2 
 ok bzip3 1.5.5-3 
 ok cabextract 1.12-2 
 ok calcurse 4.9.1-2 
@@ -22,6 +21,7 @@ ok colordiff 1.0.22-3
 ok confuse 3.4-1 
 ok cowsay 3.04-1 
 ok cpupower 7.3.11-1 
+ok datefudge 1.24-2 
 ok ddrescue 1.30-1 
 ok detox 2.0.0-1 
 ok dhex 0.69-4 
@@ -62,7 +62,7 @@ ok jo 1.9-1
 ok joe 4.8-1 
 ok jsoncpp 1.9.8-1 
 ok kakoune 2026.05.21-2 
-ok keychain 3.0.12-1 
+ok keychain 3.0.12-2 
 ok lazygit 0.67.0-1 
 ok lf 42-1 
 ok libtermkey 0.22-1 
@@ -80,6 +80,7 @@ ok lziprecover 1.26-1
 ok lzlib 1.16-2 
 ok lzop 1.04-1 
 ok mc 4.8.33-2 
+ok minicom 2.11.1-2 
 ok msgpack-c 7.0.2-1 
 ok msmtp 1.8.34-1 
 ok multitail 7.1.6-3 
@@ -97,7 +98,6 @@ ok perl-file-next 1.18-1
 ok perl-io-tty 1.20-1 
 ok perl-ipc-run 20260402.0-1 
 ok perl-timedate 2.40-1 
-ok picocom 2024.07-1 
 ok pigz 2.8-3 
 ok pixz 1.0.7-1 
 ok plocate 1.1.25-5 
