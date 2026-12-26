@@ -1,3 +1,5 @@
 glibc
 gcc-libs
 libtool
+libmodbus
+net-snmp
