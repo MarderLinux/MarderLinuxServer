@@ -1,0 +1,124 @@
+status: failed
+version: 0.22.03-1
+failed at: test in a clean system
+
+CC stress-sctp.c
+CC stress-schedmix.c
+CC stress-schedpolicy.c
+CC stress-seal.c
+CC stress-seccomp.c
+CC stress-secretmem.c
+CC stress-seek.c
+CC stress-sem.c
+CC stress-sem-sysv.c
+CC stress-sendfile.c
+CC stress-session.c
+CC stress-set.c
+CC stress-shellsort.c
+CC stress-shm.c
+CC stress-shm-sysv.c
+CC stress-sigabrt.c
+CC stress-sigbus.c
+CC stress-sigchld.c
+CC stress-sigfd.c
+CC stress-sigfpe.c
+CC stress-sighup.c
+CC stress-sigill.c
+CC stress-sigio.c
+CC stress-signal.c
+CC stress-signest.c
+CC stress-sigpending.c
+CC stress-sigpipe.c
+CC stress-sigq.c
+CC stress-sigrt.c
+CC stress-sigsegv.c
+CC stress-sigstop.c
+CC stress-sigsuspend.c
+CC stress-sigtrap.c
+CC stress-sigurg.c
+CC stress-sigvtalrm.c
+CC stress-sigxcpu.c
+CC stress-sigxfsz.c
+CC stress-skiplist.c
+CC stress-sleep.c
+CC stress-sleepstorm.c
+CC stress-smi.c
+CC stress-snd-pcm.c
+CC stress-snd-timer.c
+CC stress-sock.c
+CC stress-sockabuse.c
+CC stress-sockdiag.c
+CC stress-sockfd.c
+CC stress-sockpair.c
+CC stress-sockmany.c
+CC stress-softlockup.c
+CC stress-spawn.c
+CC stress-sparsematrix.c
+CC stress-spec-rollback.c
+CC stress-spinmem.c
+CC stress-splice.c
+CC stress-stack.c
+CC stress-stackmmap.c
+CC stress-statmount.c
+CC stress-str.c
+CC stress-stream.c
+CC stress-strnum.c
+CC stress-swap.c
+CC stress-switch.c
+CC stress-syncload.c
+CC stress-sync-file.c
+CC stress-sysbadaddr.c
+CC stress-syscall.c
+CC stress-sysinfo.c
+CC stress-sysinval.c
+CC stress-sysfs.c
+CC stress-tee.c
+CC stress-timer.c
+CC stress-timerfd.c
+CC stress-timermix.c
+CC stress-time-warp.c
+CC stress-tlb-numa.c
+CC stress-tlb-shootdown.c
+CC stress-tmpfs.c
+CC stress-touch.c
+CC stress-tree.c
+CC stress-trig.c
+CC stress-tsc.c
+CC stress-tsearch.c
+CC stress-tun.c
+CC stress-udp.c
+CC stress-udp-flood.c
+CC stress-umask.c
+CC stress-umount.c
+CC stress-unlink.c
+CC stress-unshare.c
+CC stress-uprobe.c
+CC stress-urandom.c
+CC stress-userfaultfd.c
+CC stress-usersyscall.c
+CC stress-utime.c
+CC stress-v4l2.c
+CC stress-varyload.c
+CC stress-vdso.c
+CC stress-veccmp.c
+CC stress-vecfp.c
+LD stress-ng
+mkdir -p /build/work/stress-ng/stage/usr/bin
+cp stress-ng /build/work/stress-ng/stage/usr/bin
+mkdir -p /build/work/stress-ng/stage/usr/share/man/man1
+cp stress-ng.1.gz /build/work/stress-ng/stage/usr/share/man/man1
+mkdir -p /build/work/stress-ng/stage/usr/share/doc/stress-ng/example-jobs
+cp -r example-jobs/*.job /build/work/stress-ng/stage/usr/share/doc/stress-ng/example-jobs
+mkdir -p /build/work/stress-ng/stage/usr/share/bash-completion/completions
+cp bash-completion/stress-ng /build/work/stress-ng/stage/usr/share/bash-completion/completions
+/build/output/stress-ng-0.22.03-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  stress-ng 0.22.03-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing stress-ng 0.22.03-1
+Installed without conflicts.
+missing library: /usr/bin/stress-ng
+/usr/bin/stress-ng: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

@@ -1,0 +1,4 @@
+status: ok
+version: 1.7.4-1
+package: pass-1.7.4-1-x86_64.emperor.tar.zst, 20028 bytes, 3 files
+program: /usr/bin/pass --version gives 0: ============================================
