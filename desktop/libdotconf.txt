@@ -1,0 +1,3 @@
+status: ok
+version: 1.4.1-1
+package: libdotconf-1.4.1-1-x86_64.emperor.tar.zst, 45372 bytes, 53 files

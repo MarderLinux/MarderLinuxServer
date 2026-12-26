@@ -1,0 +1,124 @@
+status: failed
+version: 3.40.0-1
+failed at: test in a clean system
+
+make[3]: Entering directory '/build/work/liblouis/build/tests/tables'
+make[4]: Entering directory '/build/work/liblouis/build/tests/tables'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/liblouis/build/tests/tables'
+make[3]: Leaving directory '/build/work/liblouis/build/tests/tables'
+make[2]: Leaving directory '/build/work/liblouis/build/tests/tables'
+Making install in tablesWithMetadata
+make[2]: Entering directory '/build/work/liblouis/build/tests/tablesWithMetadata'
+make[3]: Entering directory '/build/work/liblouis/build/tests/tablesWithMetadata'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/tests/tablesWithMetadata'
+make[2]: Leaving directory '/build/work/liblouis/build/tests/tablesWithMetadata'
+Making install in yaml
+make[2]: Entering directory '/build/work/liblouis/build/tests/yaml'
+make[3]: Entering directory '/build/work/liblouis/build/tests/yaml'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/tests/yaml'
+make[2]: Leaving directory '/build/work/liblouis/build/tests/yaml'
+Making install in braille-specs
+make[2]: Entering directory '/build/work/liblouis/build/tests/braille-specs'
+make[3]: Entering directory '/build/work/liblouis/build/tests/braille-specs'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/tests/braille-specs'
+make[2]: Leaving directory '/build/work/liblouis/build/tests/braille-specs'
+Making install in fuzzing
+make[2]: Entering directory '/build/work/liblouis/build/tests/fuzzing'
+make[3]: Entering directory '/build/work/liblouis/build/tests/fuzzing'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/tests/fuzzing'
+make[2]: Leaving directory '/build/work/liblouis/build/tests/fuzzing'
+make[2]: Entering directory '/build/work/liblouis/build/tests'
+make[3]: Entering directory '/build/work/liblouis/build/tests'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/tests'
+make[2]: Leaving directory '/build/work/liblouis/build/tests'
+make[1]: Leaving directory '/build/work/liblouis/build/tests'
+Making install in python
+make[1]: Entering directory '/build/work/liblouis/build/python'
+Making install in louis
+make[2]: Entering directory '/build/work/liblouis/build/python/louis'
+make[3]: Entering directory '/build/work/liblouis/build/python/louis'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/python/louis'
+make[2]: Leaving directory '/build/work/liblouis/build/python/louis'
+Making install in tests
+make[2]: Entering directory '/build/work/liblouis/build/python/tests'
+make[3]: Entering directory '/build/work/liblouis/build/python/tests'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/python/tests'
+make[2]: Leaving directory '/build/work/liblouis/build/python/tests'
+Making install in examples
+make[2]: Entering directory '/build/work/liblouis/build/python/examples'
+make[3]: Entering directory '/build/work/liblouis/build/python/examples'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/python/examples'
+make[2]: Leaving directory '/build/work/liblouis/build/python/examples'
+make[2]: Entering directory '/build/work/liblouis/build/python'
+make[3]: Entering directory '/build/work/liblouis/build/python'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/python'
+make[2]: Leaving directory '/build/work/liblouis/build/python'
+make[1]: Leaving directory '/build/work/liblouis/build/python'
+Making install in windows
+make[1]: Entering directory '/build/work/liblouis/build/windows'
+Making install in include
+make[2]: Entering directory '/build/work/liblouis/build/windows/include'
+make[3]: Entering directory '/build/work/liblouis/build/windows/include'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/windows/include'
+make[2]: Leaving directory '/build/work/liblouis/build/windows/include'
+Making install in utils
+make[2]: Entering directory '/build/work/liblouis/build/windows/utils'
+make[3]: Entering directory '/build/work/liblouis/build/windows/utils'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/windows/utils'
+make[2]: Leaving directory '/build/work/liblouis/build/windows/utils'
+make[2]: Entering directory '/build/work/liblouis/build/windows'
+make[3]: Entering directory '/build/work/liblouis/build/windows'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/liblouis/build/windows'
+make[2]: Leaving directory '/build/work/liblouis/build/windows'
+make[1]: Leaving directory '/build/work/liblouis/build/windows'
+Making install in doc
+make[1]: Entering directory '/build/work/liblouis/build/doc'
+make[2]: Entering directory '/build/work/liblouis/build/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/liblouis/stage/usr/share/info'
+ /usr/bin/install -c -m 644 ./liblouis.info '/build/work/liblouis/stage/usr/share/info'
+ install-info --info-dir='/build/work/liblouis/stage/usr/share/info' '/build/work/liblouis/stage/usr/share/info/liblouis.info'
+make[2]: Leaving directory '/build/work/liblouis/build/doc'
+make[1]: Leaving directory '/build/work/liblouis/build/doc'
+make[1]: Entering directory '/build/work/liblouis/build'
+make[2]: Entering directory '/build/work/liblouis/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/liblouis/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 liblouis.pc '/build/work/liblouis/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/liblouis/build'
+make[1]: Leaving directory '/build/work/liblouis/build'
+/build/output/liblouis-3.40.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  liblouis 3.40.0-1
+1 packages, 0.0 MB to fetch at most
+Installing liblouis 3.40.0-1
+Installed without conflicts.
+missing program: /usr/bin/lou_maketable needs /usr/bin/bash
+missing program: /usr/bin/lou_maketable.d/substrings.pl needs /usr/bin/perl
+Add the packages with these files to depends.

@@ -1,0 +1,7 @@
+status: failed
+version: 0.12.1-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+espeak-ng is not installed
