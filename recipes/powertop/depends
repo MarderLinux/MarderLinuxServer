@@ -1,0 +1,5 @@
+glibc
+gcc-libs
+ncurses
+libnl
+pciutils

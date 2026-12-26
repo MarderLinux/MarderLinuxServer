@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/bs4" ]; then
+    cp -R "src/bs4" "$1$site/"
+else
+    cp -R "bs4" "$1$site/"
+fi
+mkdir -p "$1$site/bs4-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: beautifulsoup4\nVersion: %s\n' "$version" > "$1$site/bs4-$version.dist-info/METADATA"
+

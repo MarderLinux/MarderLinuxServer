@@ -1,0 +1,4 @@
+cmake
+pkgconf
+xxhash
+zstd

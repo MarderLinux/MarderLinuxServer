@@ -1,0 +1,4 @@
+./configure $options --sharedstatedir=/usr/share
+make CFLAGS="$CFLAGS -std=gnu17"
+make CFLAGS="$CFLAGS -std=gnu17" DESTDIR="$1" install
+rm -f "$1/usr/bin/units_cur"

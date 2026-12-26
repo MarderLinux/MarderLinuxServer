@@ -1,0 +1,15 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/build" ]; then
+    cp -R "src/build" "$1$site/"
+else
+    cp -R "build" "$1$site/"
+fi
+mkdir -p "$1$site/build-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: build\nVersion: %s\n' "$version" > "$1$site/build-$version.dist-info/METADATA"
+cat > "$1/usr/bin/pyproject-build" <<'EOF'
+#!/usr/bin/python3
+import runpy
+runpy.run_module("build", run_name="__main__")
+EOF
+chmod 755 "$1/usr/bin/pyproject-build"

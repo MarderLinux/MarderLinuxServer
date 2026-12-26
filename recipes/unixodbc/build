@@ -1,0 +1,3 @@
+./configure $options --disable-nls --enable-gui=no
+make
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+export GOPROXY=off GOTOOLCHAIN=local GOFLAGS="-mod=vendor -trimpath" GOCACHE="$PWD/../go-cache" GOPATH="$PWD/../go-path"
+CGO_ENABLED=1 go build -tags seccomp -o runc .
+install -D -m 755 runc "$1/usr/bin/runc"

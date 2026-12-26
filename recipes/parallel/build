@@ -1,0 +1,6 @@
+./configure $options
+make
+make DESTDIR="$1" install
+for f in "$1"/usr/bin/env_parallel.*; do
+    case "$f" in *.bash) sed -i '1s|^#!/bin/bash|#!/usr/bin/bash|' "$f" ;; *) chmod a-x "$f" ;; esac
+done

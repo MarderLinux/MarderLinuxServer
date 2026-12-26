@@ -1,0 +1,11 @@
+glibc
+gcc-libs
+expat
+gmp
+mpfr
+ncurses
+readline
+zlib
+zstd
+xz
+bash

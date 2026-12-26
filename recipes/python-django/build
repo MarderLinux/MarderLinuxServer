@@ -1,0 +1,16 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/django" ]; then
+    cp -R "src/django" "$1$site/"
+else
+    cp -R "django" "$1$site/"
+fi
+mkdir -p "$1$site/django-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: django\nVersion: %s\n' "$version" > "$1$site/django-$version.dist-info/METADATA"
+cat > "$1/usr/bin/django-admin" <<'EOF'
+#!/usr/bin/python3
+from django.core.management import execute_from_command_line
+execute_from_command_line()
+EOF
+chmod 755 "$1/usr/bin/django-admin"
+

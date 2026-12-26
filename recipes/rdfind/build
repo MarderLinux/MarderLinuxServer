@@ -1,0 +1,3 @@
+./configure --prefix=/usr
+make CXXFLAGS="$CXXFLAGS -std=gnu++17"
+make CXXFLAGS="$CXXFLAGS -std=gnu++17" DESTDIR="$1" install
