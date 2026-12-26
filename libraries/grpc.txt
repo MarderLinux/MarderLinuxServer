@@ -1,0 +1,92 @@
+status: failed
+version: 1.85.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Performing Test HAVE_STDC_FORMAT_MACROS
+-- Performing Test HAVE_STDC_FORMAT_MACROS - Success
+-- Found c-ares: /usr/lib64/cmake/c-ares/c-ares-config.cmake (found suitable version "1.34.9", minimum required is "1.13.0")
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Found RE2 via CMake.
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for module 'libsystemd>=233'
+--   Found libsystemd, version 263
+-- Found systemd via pkg-config.
+CMake Error at CMakeLists.txt:608 (file):
+  file COPY cannot find
+  "/build/work/grpc/build/third_party/grpc-proto/grpc/channelz/v1/channelz.proto":
+  No such file or directory.
+Call Stack (most recent call first):
+  CMakeLists.txt:701 (protobuf_generate_grpc_cpp_with_import_path_correction)
+
+
+CMake Error at CMakeLists.txt:608 (file):
+  file COPY cannot find
+  "/build/work/grpc/build/third_party/grpc-proto/grpc/health/v1/health.proto":
+  No such file or directory.
+Call Stack (most recent call first):
+  CMakeLists.txt:704 (protobuf_generate_grpc_cpp_with_import_path_correction)
+
+
+CMake Error at CMakeLists.txt:608 (file):
+  file COPY cannot find
+  "/build/work/grpc/build/third_party/grpc-proto/grpc/lb/v1/load_balancer.proto":
+  No such file or directory.
+Call Stack (most recent call first):
+  CMakeLists.txt:707 (protobuf_generate_grpc_cpp_with_import_path_correction)
+
+
+CMake Error at CMakeLists.txt:608 (file):
+  file COPY cannot find
+  "/build/work/grpc/build/third_party/grpc-proto/grpc/lookup/v1/rls.proto":
+  No such file or directory.
+Call Stack (most recent call first):
+  CMakeLists.txt:710 (protobuf_generate_grpc_cpp_with_import_path_correction)
+
+
+CMake Error at CMakeLists.txt:608 (file):
+  file COPY cannot find
+  "/build/work/grpc/build/third_party/grpc-proto/grpc/lookup/v1/rls_config.proto":
+  No such file or directory.
+Call Stack (most recent call first):
+  CMakeLists.txt:713 (protobuf_generate_grpc_cpp_with_import_path_correction)
+
+
+CMake Error at CMakeLists.txt:608 (file):
+  file COPY cannot find
+  "/build/work/grpc/build/third_party/grpc-proto/grpc/reflection/v1/reflection.proto":
+  No such file or directory.
+Call Stack (most recent call first):
+  CMakeLists.txt:716 (protobuf_generate_grpc_cpp_with_import_path_correction)
+
+
+CMake Error at CMakeLists.txt:608 (file):
+  file COPY cannot find
+  "/build/work/grpc/build/third_party/grpc-proto/grpc/reflection/v1alpha/reflection.proto":
+  No such file or directory.
+Call Stack (most recent call first):
+  CMakeLists.txt:719 (protobuf_generate_grpc_cpp_with_import_path_correction)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: grpc: build failed

@@ -1,6 +1,8 @@
-commit 5f7b699856c5e5688a0ce0c5b125dd7db759f840
-ok 59, failed 0
+commit c34474995eb1c6c67c3e5e2b479c85cdb754266d
+ok 62, failed 2
 
+failed grpc 1.85.4-1 failed at: build
+failed netcdf 4.10.1-1 failed at: build
 ok abseil-cpp 20260817.0-1 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-1 
@@ -30,10 +32,12 @@ ok libnotify 0.8.9-1
 ok libpsl 0.21.5-4 
 ok libsamplerate 0.2.2-1 
 ok libsigc++ 3.8.1-1 
+ok libslirp 4.9.8-1 
 ok libssh2 1.11.1-1 
 ok libtheora 1.2.0-1 
 ok libunwind 1.8.3-2 
 ok libwebsockets 4.3.5-4 
+ok libxmp 4.7.4-1 
 ok libyaml 0.2.7-1 
 ok mpg123 1.33.7-1 
 ok msgpack-c 7.0.2-1 
@@ -48,6 +52,7 @@ ok portaudio 19.7.0-2
 ok protobuf 31.1-1 
 ok protobuf-c 1.5.2-1 
 ok pugixml 1.15-1 
+ok re2 2026.12.08-1 
 ok ruby 4.0.10-1 
 ok sdl2-compat 2.32.76-3 
 ok sdl3 3.4.22-3 

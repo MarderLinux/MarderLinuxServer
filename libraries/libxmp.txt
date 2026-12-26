@@ -1,0 +1,3 @@
+status: ok
+version: 4.7.4-1
+package: libxmp-4.7.4-1-x86_64.emperor.tar.zst, 372669 bytes, 5 files

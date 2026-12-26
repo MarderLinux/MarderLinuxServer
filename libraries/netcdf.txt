@@ -1,0 +1,80 @@
+status: failed
+version: 4.10.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Checking for Deprecated Options
+CMake Warning at cmake/deprecated.cmake:17 (message):
+  ENABLE_DAP is deprecated and will be removed.  Please use NETCDF_ENABLE_DAP
+  in the future
+Call Stack (most recent call first):
+  cmake/deprecated.cmake:38 (check_depr_opt)
+  CMakeLists.txt:46 (include)
+
+
+CMake Warning at cmake/deprecated.cmake:17 (message):
+  ENABLE_HDF5 is deprecated and will be removed.  Please use
+  NETCDF_ENABLE_HDF5 in the future
+Call Stack (most recent call first):
+  cmake/deprecated.cmake:38 (check_depr_opt)
+  CMakeLists.txt:46 (include)
+
+
+CMake Warning at cmake/deprecated.cmake:17 (message):
+  ENABLE_NCZARR is deprecated and will be removed.  Please use
+  NETCDF_ENABLE_NCZARR in the future
+Call Stack (most recent call first):
+  cmake/deprecated.cmake:38 (check_depr_opt)
+  CMakeLists.txt:46 (include)
+
+
+CMake Warning at cmake/deprecated.cmake:17 (message):
+  ENABLE_TESTS is deprecated and will be removed.  Please use
+  NETCDF_ENABLE_TESTS in the future
+Call Stack (most recent call first):
+  cmake/deprecated.cmake:38 (check_depr_opt)
+  CMakeLists.txt:46 (include)
+
+
+-- Performing Test LIBTOOL_HAS_NO_UNDEFINED
+-- Performing Test LIBTOOL_HAS_NO_UNDEFINED - Success
+-- Performing Test CC_HAS_WCONVERSION
+-- Performing Test CC_HAS_WCONVERSION - Success
+-- Performing Test CC_HAS_SHORTEN_64_32
+-- Performing Test CC_HAS_SHORTEN_64_32 - Failed
+-- NETCDF_ENABLE_PLUGINS: ON
+-- Found HDF5: hdf5-shared (found version "2.2.0") found components: C HL
+-- Found HDF5 version: 2.2.0
+-- Using HDF5 include dir: /usr/include
+-- Found Threads: TRUE
+-- Checking for HDF5 config header
+-- Looking for H5public.h
+-- Looking for H5public.h - found
+-- Using H5public.h to check for feature macros
+-- Checking for H5_HAVE_ZLIB_H
+-- Performing Test _has_H5_HAVE_ZLIB_H
+-- Performing Test _has_H5_HAVE_ZLIB_H - Failed
+CMake Error at cmake/dependencies.cmake:161 (message):
+  HDF5 was built without zlib.  Rebuild HDF5 with zlib.
+Call Stack (most recent call first):
+  CMakeLists.txt:940 (include)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: netcdf: build failed
