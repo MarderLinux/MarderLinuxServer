@@ -1,8 +1,10 @@
-commit 4d89b49c4fc3615266302aeb6e0add69dfc8ce0b
-ok 61, failed 7
+commit 0802ef82fcfc071e6a05d50482a63c43d241e38c
+ok 65, failed 9
 
+failed ghostscript 10.08.0-1 failed at: build
 failed libxfce4windowing 4.20.6-1 failed at: build
 failed remmina 1.4.43-3 failed at: test in a clean system
+failed sane-backends 1.4.0-1 failed at: build
 failed thunar 4.20.8-1 failed at: packages for building
 failed tumbler 4.20.1-1 failed at: test in a clean system
 failed xfce4-notifyd 0.9.7-1 failed at: packages for building
@@ -21,6 +23,7 @@ ok graphicsmagick 1.3.50-2
 ok gtk4 4.24.2-2 
 ok gtkmm4 4.24.0-1 
 ok hack 3.003-1 
+ok help2man 1.49.3-1 
 ok hunspell-de 2017.01.12-4 
 ok hunspell-de-at 2017.01.12-4 
 ok hunspell-de-ch 2017.01.12-4 
@@ -30,6 +33,7 @@ ok hunspell-it 20221123-4
 ok iceauth 1.0.11-1 
 ok imagemagick 7.1.2.38-2 
 ok inter 4.1-1 
+ok jbig2dec 0.20-1 
 ok jetbrains-mono 2.304-1 
 ok kanshi 1.9.0-1 
 ok libdotconf 1.4.1-1 
@@ -37,6 +41,7 @@ ok liberation-fonts 2.1.5-1
 ok liblouis 3.40.0-2 
 ok libmpdclient 2.27-1 
 ok libnotify 0.8.9-1 
+ok libpaper 2.2.8-1 
 ok libscfg 0.2.0-1 
 ok libsigc++ 3.8.1-1 
 ok libsonic 0.2.0_p20260314-1 
@@ -48,6 +53,7 @@ ok libxfce4util 4.20.1-2
 ok libxpm 3.5.20-1 
 ok libxres 1.2.3-1 
 ok ncmpcpp 0.10.1-2 
+ok openjpeg 2.5.4-1 
 ok pangomm 2.56.2-1 
 ok pavucontrol 6.2-1 
 ok pcaudiolib 1.3-2 

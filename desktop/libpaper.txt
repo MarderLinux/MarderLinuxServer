@@ -1,0 +1,5 @@
+status: ok
+version: 2.2.8-1
+package: libpaper-2.2.8-1-x86_64.emperor.tar.zst, 54821 bytes, 11 files
+program: /usr/bin/paper --version gives 0: paper 2.2.8
+program: /usr/bin/paperconf --version gives 1: /usr/bin/paperconf: invalid option -- '-'

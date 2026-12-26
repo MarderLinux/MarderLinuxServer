@@ -1,0 +1,4 @@
+status: ok
+version: 0.20-1
+package: jbig2dec-0.20-1-x86_64.emperor.tar.zst, 86539 bytes, 7 files
+program: /usr/bin/jbig2dec --version gives 0: jbig2dec 0.20

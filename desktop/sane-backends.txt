@@ -1,0 +1,124 @@
+status: failed
+version: 1.4.0-1
+failed at: build
+
+installing sane-ricoh2.5 in /usr/share/man/man5/sane-ricoh2.5...
+installing sane-rts8891.5 in /usr/share/man/man5/sane-rts8891.5...
+installing sane-s9036.5 in /usr/share/man/man5/sane-s9036.5...
+installing sane-sceptre.5 in /usr/share/man/man5/sane-sceptre.5...
+installing sane-sharp.5 in /usr/share/man/man5/sane-sharp.5...
+installing sane-sm3600.5 in /usr/share/man/man5/sane-sm3600.5...
+installing sane-sm3840.5 in /usr/share/man/man5/sane-sm3840.5...
+installing sane-snapscan.5 in /usr/share/man/man5/sane-snapscan.5...
+installing sane-sp15c.5 in /usr/share/man/man5/sane-sp15c.5...
+installing sane-st400.5 in /usr/share/man/man5/sane-st400.5...
+installing sane-stv680.5 in /usr/share/man/man5/sane-stv680.5...
+installing sane-tamarack.5 in /usr/share/man/man5/sane-tamarack.5...
+installing sane-teco1.5 in /usr/share/man/man5/sane-teco1.5...
+installing sane-teco2.5 in /usr/share/man/man5/sane-teco2.5...
+installing sane-teco3.5 in /usr/share/man/man5/sane-teco3.5...
+installing sane-test.5 in /usr/share/man/man5/sane-test.5...
+installing sane-u12.5 in /usr/share/man/man5/sane-u12.5...
+installing sane-umax.5 in /usr/share/man/man5/sane-umax.5...
+installing sane-umax_pp.5 in /usr/share/man/man5/sane-umax_pp.5...
+installing sane-umax1220u.5 in /usr/share/man/man5/sane-umax1220u.5...
+installing sane-xerox_mfp.5 in /usr/share/man/man5/sane-xerox_mfp.5...
+installing sane-p5.5 in /usr/share/man/man5/sane-p5.5...
+installing sane-dll.5 in /usr/share/man/man5/sane-dll.5...
+installing sane-scsi.5 in /usr/share/man/man5/sane-scsi.5...
+installing sane-usb.5 in /usr/share/man/man5/sane-usb.5...
+make[3]: Leaving directory '/build/work/sane-backends/build/doc'
+make[2]: Leaving directory '/build/work/sane-backends/build/doc'
+Making install in po
+make[2]: Entering directory '/build/work/sane-backends/build/po'
+installing bg.gmo as /build/work/sane-backends/stage/usr/share/locale/bg/LC_MESSAGES/sane-backends.mo
+installing ca.gmo as /build/work/sane-backends/stage/usr/share/locale/ca/LC_MESSAGES/sane-backends.mo
+installing ca@valencia.gmo as /build/work/sane-backends/stage/usr/share/locale/ca@valencia/LC_MESSAGES/sane-backends.mo
+installing cs.gmo as /build/work/sane-backends/stage/usr/share/locale/cs/LC_MESSAGES/sane-backends.mo
+installing da.gmo as /build/work/sane-backends/stage/usr/share/locale/da/LC_MESSAGES/sane-backends.mo
+installing de.gmo as /build/work/sane-backends/stage/usr/share/locale/de/LC_MESSAGES/sane-backends.mo
+installing en@boldquot.gmo as /build/work/sane-backends/stage/usr/share/locale/en@boldquot/LC_MESSAGES/sane-backends.mo
+installing en@quot.gmo as /build/work/sane-backends/stage/usr/share/locale/en@quot/LC_MESSAGES/sane-backends.mo
+installing en_GB.gmo as /build/work/sane-backends/stage/usr/share/locale/en_GB/LC_MESSAGES/sane-backends.mo
+installing eo.gmo as /build/work/sane-backends/stage/usr/share/locale/eo/LC_MESSAGES/sane-backends.mo
+installing es.gmo as /build/work/sane-backends/stage/usr/share/locale/es/LC_MESSAGES/sane-backends.mo
+installing fi.gmo as /build/work/sane-backends/stage/usr/share/locale/fi/LC_MESSAGES/sane-backends.mo
+installing fr.gmo as /build/work/sane-backends/stage/usr/share/locale/fr/LC_MESSAGES/sane-backends.mo
+installing gl.gmo as /build/work/sane-backends/stage/usr/share/locale/gl/LC_MESSAGES/sane-backends.mo
+installing he.gmo as /build/work/sane-backends/stage/usr/share/locale/he/LC_MESSAGES/sane-backends.mo
+installing hu.gmo as /build/work/sane-backends/stage/usr/share/locale/hu/LC_MESSAGES/sane-backends.mo
+installing it.gmo as /build/work/sane-backends/stage/usr/share/locale/it/LC_MESSAGES/sane-backends.mo
+installing ja.gmo as /build/work/sane-backends/stage/usr/share/locale/ja/LC_MESSAGES/sane-backends.mo
+installing ka.gmo as /build/work/sane-backends/stage/usr/share/locale/ka/LC_MESSAGES/sane-backends.mo
+installing nb.gmo as /build/work/sane-backends/stage/usr/share/locale/nb/LC_MESSAGES/sane-backends.mo
+installing nl.gmo as /build/work/sane-backends/stage/usr/share/locale/nl/LC_MESSAGES/sane-backends.mo
+installing pl.gmo as /build/work/sane-backends/stage/usr/share/locale/pl/LC_MESSAGES/sane-backends.mo
+installing pt.gmo as /build/work/sane-backends/stage/usr/share/locale/pt/LC_MESSAGES/sane-backends.mo
+installing ru.gmo as /build/work/sane-backends/stage/usr/share/locale/ru/LC_MESSAGES/sane-backends.mo
+installing sv.gmo as /build/work/sane-backends/stage/usr/share/locale/sv/LC_MESSAGES/sane-backends.mo
+installing tr.gmo as /build/work/sane-backends/stage/usr/share/locale/tr/LC_MESSAGES/sane-backends.mo
+installing uk.gmo as /build/work/sane-backends/stage/usr/share/locale/uk/LC_MESSAGES/sane-backends.mo
+installing zh_CN.gmo as /build/work/sane-backends/stage/usr/share/locale/zh_CN/LC_MESSAGES/sane-backends.mo
+if test "sane-backends" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/sane-backends/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/sane-backends/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/sane-backends/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[2]: Leaving directory '/build/work/sane-backends/build/po'
+Making install in testsuite
+make[2]: Entering directory '/build/work/sane-backends/build/testsuite'
+Making install in backend
+make[3]: Entering directory '/build/work/sane-backends/build/testsuite/backend'
+Making install in genesys
+make[4]: Entering directory '/build/work/sane-backends/build/testsuite/backend/genesys'
+make[5]: Entering directory '/build/work/sane-backends/build/testsuite/backend/genesys'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/build/work/sane-backends/build/testsuite/backend/genesys'
+make[4]: Leaving directory '/build/work/sane-backends/build/testsuite/backend/genesys'
+make[4]: Entering directory '/build/work/sane-backends/build/testsuite/backend'
+make[5]: Entering directory '/build/work/sane-backends/build/testsuite/backend'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/build/work/sane-backends/build/testsuite/backend'
+make[4]: Leaving directory '/build/work/sane-backends/build/testsuite/backend'
+make[3]: Leaving directory '/build/work/sane-backends/build/testsuite/backend'
+Making install in sanei
+make[3]: Entering directory '/build/work/sane-backends/build/testsuite/sanei'
+make[4]: Entering directory '/build/work/sane-backends/build/testsuite/sanei'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/sane-backends/build/testsuite/sanei'
+make[3]: Leaving directory '/build/work/sane-backends/build/testsuite/sanei'
+Making install in tools
+make[3]: Entering directory '/build/work/sane-backends/build/testsuite/tools'
+make[4]: Entering directory '/build/work/sane-backends/build/testsuite/tools'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/sane-backends/build/testsuite/tools'
+make[3]: Leaving directory '/build/work/sane-backends/build/testsuite/tools'
+make[3]: Entering directory '/build/work/sane-backends/build/testsuite'
+make[4]: Entering directory '/build/work/sane-backends/build/testsuite'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/sane-backends/build/testsuite'
+make[3]: Leaving directory '/build/work/sane-backends/build/testsuite'
+make[2]: Leaving directory '/build/work/sane-backends/build/testsuite'
+make[2]: Entering directory '/build/work/sane-backends/build'
+make[3]: Entering directory '/build/work/sane-backends/build'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/sane-backends/stage/usr/share/doc/sane-backends/ChangeLogs'
+ /usr/bin/mkdir -p '/build/work/sane-backends/stage/usr/share/doc/sane-backends'
+ /usr/bin/install -c -m 644 ChangeLogs/ChangeLog-1.0.28 ChangeLogs/ChangeLog-1.0.27 ChangeLogs/ChangeLog-1.0.25 ChangeLogs/ChangeLog-1.0.24 ChangeLogs/ChangeLog-1.0.23 ChangeLogs/ChangeLog-1.0.22 ChangeLogs/ChangeLog-1.0.21 ChangeLogs/ChangeLog-1.0.20 ChangeLogs/ChangeLog-1.0.19 ChangeLogs/ChangeLog-1.0.18 ChangeLogs/ChangeLog-1.0.17 ChangeLogs/ChangeLog-1.0.16 ChangeLogs/ChangeLog-1.0.15 ChangeLo
+ /usr/bin/install -c -m 644 AUTHORS COPYING LICENSE NEWS PROBLEMS PROJECTS README README.aix README.beos README.darwin README.djpeg README.freebsd README.hp-ux README.linux README.netbsd README.openbsd README.os2 README.solaris README.unixware2 README.unixware7 README.windows README.zeta ChangeLog '/build/work/sane-backends/stage/usr/share/doc/sane-backends'
+make[3]: Leaving directory '/build/work/sane-backends/build'
+make[2]: Leaving directory '/build/work/sane-backends/build'
+make[1]: Leaving directory '/build/work/sane-backends/build'
+emperor-build: sane-backends: files in /var/lock are not allowed
