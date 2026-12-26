@@ -1,5 +1,5 @@
 status: failed
-version: 4.2.9-1
+version: 4.2.9-2
 failed at: build
 
 == check of the recipe
@@ -37,9 +37,9 @@ CMake Error at build/cmake/modules/InSourceBuild.cmake:27 (message):
 
   CMake source directory: /build/work/jasper/build
 
-  CMake binary directory: /build/work/jasper/build/build
+  CMake binary directory: /build/work/jasper/build/build-jasper
 
-  CMake binary directory root: /build/work/jasper/build/build
+  CMake binary directory root: /build/work/jasper/build/build-jasper
 
 Call Stack (most recent call first):
   build/cmake/modules/InSourceBuild.cmake:49 (prevent_in_source_build)
