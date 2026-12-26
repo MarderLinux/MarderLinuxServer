@@ -1,0 +1,3 @@
+./configure $options --without-v4l --without-avahi --without-snmp --without-systemd --without-libcurl --without-poppler-glib
+make
+make DESTDIR="$1" install

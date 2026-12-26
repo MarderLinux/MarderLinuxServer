@@ -1,0 +1,13 @@
+glibc
+zlib
+libpng
+libjpeg-turbo
+libtiff
+freetype
+fontconfig
+lcms2
+jbig2dec
+openjpeg
+libpaper
+libidn2
+dbus
