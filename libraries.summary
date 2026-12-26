@@ -1,9 +1,14 @@
-commit d95123cad8b8acf37f0db8b82837c0aabf10f449
-ok 178, failed 0
+commit 84b11ffc0fd45055b7e170b3c7ee73a0a9ab1d69
+ok 183, failed 0
 
 ok abseil-cpp 20260817.0-1 
 ok argon2 20190702-1 
 ok assimp 6.0.4-1 
+ok aws-c-cal 1.0.0-1 
+ok aws-c-common 1.0.3-1 
+ok aws-c-compression 1.0.0-1 
+ok aws-c-sdkutils 1.0.1-1 
+ok aws-checksums 1.0.1-1 
 ok blosc 1.21.7-1 
 ok boehm-gc 8.2.12-1 
 ok box2d 2.4.2-1 
