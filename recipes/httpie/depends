@@ -1,0 +1,11 @@
+python
+python-pip
+python-charset-normalizer
+python-defusedxml
+python-requests
+python-pysocks
+python-pygments
+python-requests-toolbelt
+python-multidict
+python-setuptools
+python-rich

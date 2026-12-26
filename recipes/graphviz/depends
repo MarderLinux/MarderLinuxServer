@@ -1,0 +1,11 @@
+glibc
+gcc-libs
+libtool
+expat
+cairo
+pango
+fontconfig
+freetype
+zlib
+libpng
+libjpeg-turbo
