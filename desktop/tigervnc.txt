@@ -1,124 +1,124 @@
 status: failed
-version: 1.16.2-2
+version: 1.16.2-3
 failed at: build
 
--- Looking for remove - found
--- Looking for shmat
--- Looking for shmat - found
--- Looking for IceConnectionNumber in ICE
--- Looking for IceConnectionNumber in ICE - found
--- Found ZLIB: /usr/lib/libz.so (found version "1.4")
--- Found Pixman: /usr/lib/libpixman-1.so
--- Found JPEG: /usr/lib/libjpeg.so (found version "80")
--- Performing Test FOUND_LIBJPEG_TURBO
--- Performing Test FOUND_LIBJPEG_TURBO - Success
--- Found FLTK: /usr/lib/libfltk_images.so;/usr/lib/libfltk.so
--- Performing Test OK_FLTK_VERSION
--- Performing Test OK_FLTK_VERSION - Success
--- Found GnuTLS: /usr/lib/libgnutls.so (found version "3.8.14")
--- Found Nettle: /usr/lib/libnettle.so
--- Found PAM: /usr/lib/libpam.so
--- Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR GTEST_MAIN_LIBRARY) 
--- Creating static libtool control file for target core
--- Creating static libtool control file for target rdr
--- Creating static libtool control file for target network
--- Creating static libtool control file for target rfb
--- Creating static libtool control file for target unixcommon
--- Configuring done (0.9s)
--- Generating done (0.1s)
--- Build files have been written to: /build/work/tigervnc/build
-[1/178] Building CXX object common/core/CMakeFiles/core.dir/Logger_stdio.cxx.o
-[2/178] Building CXX object common/core/CMakeFiles/core.dir/Logger_file.cxx.o
-[3/178] Building CXX object common/core/CMakeFiles/core.dir/Exception.cxx.o
-/build/work/tigervnc/build/common/core/Exception.cxx: In constructor 'core::getaddrinfo_error::getaddrinfo_error(const char*, int)':
-/build/work/tigervnc/build/common/core/Exception.cxx:47:45: warning: '<unknown>' may be used uninitialized [-Wmaybe-uninitialized]
-   47 |                                     strerror(err_).c_str(), err_)),
-      |                                     ~~~~~~~~^~~~~~
-/build/work/tigervnc/build/common/core/Exception.cxx:60:13: note: by argument 1 of type 'const core::getaddrinfo_error*' to 'std::string core::getaddrinfo_error::strerror(int) const' declared here
-   60 | std::string getaddrinfo_error::strerror(int err_) const noexcept
-      |             ^~~~~~~~~~~~~~~~~
-/build/work/tigervnc/build/common/core/Exception.cxx: In constructor 'core::getaddrinfo_error::getaddrinfo_error(const std::string&, int)':
-/build/work/tigervnc/build/common/core/Exception.cxx:55:45: warning: '<unknown>' may be used uninitialized [-Wmaybe-uninitialized]
-   55 |                                     strerror(err_).c_str(), err_)),
-      |                                     ~~~~~~~~^~~~~~
-/build/work/tigervnc/build/common/core/Exception.cxx:60:13: note: by argument 1 of type 'const core::getaddrinfo_error*' to 'std::string core::getaddrinfo_error::strerror(int) const' declared here
-   60 | std::string getaddrinfo_error::strerror(int err_) const noexcept
-      |             ^~~~~~~~~~~~~~~~~
-/build/work/tigervnc/build/common/core/Exception.cxx: In constructor 'core::posix_error::posix_error(const char*, int)':
-/build/work/tigervnc/build/common/core/Exception.cxx:76:45: warning: '<unknown>' may be used uninitialized [-Wmaybe-uninitialized]
-   76 |                                     strerror(err_).c_str(), err_)),
-      |                                     ~~~~~~~~^~~~~~
-/build/work/tigervnc/build/common/core/Exception.cxx:88:13: note: by argument 1 of type 'const core::posix_error*' to 'std::string core::posix_error::strerror(int) const' declared here
-   88 | std::string posix_error::strerror(int err_) const noexcept
-      |             ^~~~~~~~~~~
-/build/work/tigervnc/build/common/core/Exception.cxx: In constructor 'core::posix_error::posix_error(const std::string&, int)':
-/build/work/tigervnc/build/common/core/Exception.cxx:83:45: warning: '<unknown>' may be used uninitialized [-Wmaybe-uninitialized]
-   83 |                                     strerror(err_).c_str(), err_)),
-      |                                     ~~~~~~~~^~~~~~
-/build/work/tigervnc/build/common/core/Exception.cxx:88:13: note: by argument 1 of type 'const core::posix_error*' to 'std::string core::posix_error::strerror(int) const' declared here
-   88 | std::string posix_error::strerror(int err_) const noexcept
-      |             ^~~~~~~~~~~
-[4/178] Building CXX object common/core/CMakeFiles/core.dir/LogWriter.cxx.o
-[5/178] Building CXX object common/core/CMakeFiles/core.dir/time.cxx.o
-[6/178] Building CXX object common/core/CMakeFiles/core.dir/Logger.cxx.o
-[7/178] Building CXX object common/core/CMakeFiles/core.dir/Region.cxx.o
-[8/178] Building CXX object common/core/CMakeFiles/core.dir/Timer.cxx.o
-[9/178] Building CXX object common/core/CMakeFiles/core.dir/xdgdirs.cxx.o
-[10/178] Building CXX object common/rdr/CMakeFiles/rdr.dir/AESOutStream.cxx.o
-FAILED: [code=1] common/rdr/CMakeFiles/rdr.dir/AESOutStream.cxx.o 
+/usr/include/nettle/sha2.h:86:1: note: declared here
+   86 | sha256_digest(struct sha256_ctx *ctx,
+      | ^~~~~~~~~~~~~
+[93/178] Building CXX object common/rfb/CMakeFiles/rfb.dir/SSecurityRSAAES.cxx.o
+FAILED: [code=1] common/rfb/CMakeFiles/rfb.dir/SSecurityRSAAES.cxx.o 
 /usr/bin/c++ -DBUILD_TIMESTAMP="\"1970-01-01 00:00\"" -DHAVE_CONFIG_H -DHAVE_GNUTLS -DHAVE_NETTLE -DHAVE_XDAMAGE -DHAVE_XFIXES -DHAVE_XRANDR -DHAVE_XTEST -D_FORTIFY_SOURCE=2 -I/build/work/tigervnc/build -I/build/work/tigervnc/build/common -isystem /usr/include/pixman-1 -O2 -pipe -std=gnu++11 -Wall -Wextra -Wformat=2 -Wvla -Wzero-as-null-pointer-constant -Wsuggest-override -Wshadow -O3 -DNDEBUG -UN
-/build/work/tigervnc/build/common/rdr/AESOutStream.cxx:86:64: error: macro 'EAX_DIGEST' passed 4 arguments, but takes just 3
-   86 |     EAX_DIGEST(&eaxCtx128, aes128_encrypt, 16, msg + 2 + length);
-      |                                                                ^
-In file included from /build/work/tigervnc/build/common/rdr/AESOutStream.h:23,
-                 from /build/work/tigervnc/build/common/rdr/AESOutStream.cxx:27:
-/usr/include/nettle/eax.h:150:9: note: macro 'EAX_DIGEST' defined here
-  150 | #define EAX_DIGEST(ctx, encrypt, digest)                                \
-      |         ^~~~~~~~~~
-/build/work/tigervnc/build/common/rdr/AESOutStream.cxx:91:64: error: macro 'EAX_DIGEST' passed 4 arguments, but takes just 3
-   91 |     EAX_DIGEST(&eaxCtx256, aes256_encrypt, 16, msg + 2 + length);
-      |                                                                ^
-/usr/include/nettle/eax.h:150:9: note: macro 'EAX_DIGEST' defined here
-  150 | #define EAX_DIGEST(ctx, encrypt, digest)                                \
-      |         ^~~~~~~~~~
-/build/work/tigervnc/build/common/rdr/AESOutStream.cxx: In member function 'void rdr::AESOutStream::writeMessage(const uint8_t*, size_t)':
-/build/work/tigervnc/build/common/rdr/AESOutStream.cxx:86:5: error: 'EAX_DIGEST' was not declared in this scope
-   86 |     EAX_DIGEST(&eaxCtx128, aes128_encrypt, 16, msg + 2 + length);
-      |     ^~~~~~~~~~
-/build/work/tigervnc/build/common/rdr/AESOutStream.cxx:86:5: note: 'EAX_DIGEST' is a function-like macro and might be used incorrectly
-/build/work/tigervnc/build/common/rdr/AESOutStream.cxx:91:5: error: 'EAX_DIGEST' was not declared in this scope
-   91 |     EAX_DIGEST(&eaxCtx256, aes256_encrypt, 16, msg + 2 + length);
-      |     ^~~~~~~~~~
-/build/work/tigervnc/build/common/rdr/AESOutStream.cxx:91:5: note: 'EAX_DIGEST' is a function-like macro and might be used incorrectly
-[11/178] Building CXX object common/rdr/CMakeFiles/rdr.dir/BufferedInStream.cxx.o
-[12/178] Building CXX object common/rdr/CMakeFiles/rdr.dir/AESInStream.cxx.o
-FAILED: [code=1] common/rdr/CMakeFiles/rdr.dir/AESInStream.cxx.o 
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx: In member function 'void rfb::SSecurityRSAAES::setCipher()':
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:415:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  415 |     sha1_digest(&ctx, 16, key);
+      |                       ^~
+      |                       |
+      |                       int
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:415:16: error: too many arguments to function 'void nettle_sha1_digest(sha1_ctx*, uint8_t*)'
+  415 |     sha1_digest(&ctx, 16, key);
+      |                ^
+In file included from /build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:35:
+/usr/include/nettle/sha1.h:74:1: note: declared here
+   74 | sha1_digest(struct sha1_ctx *ctx,
+      | ^~~~~~~~~~~
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:420:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  420 |     sha1_digest(&ctx, 16, key);
+      |                       ^~
+      |                       |
+      |                       int
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:420:16: error: too many arguments to function 'void nettle_sha1_digest(sha1_ctx*, uint8_t*)'
+  420 |     sha1_digest(&ctx, 16, key);
+      |                ^
+/usr/include/nettle/sha1.h:74:1: note: declared here
+   74 | sha1_digest(struct sha1_ctx *ctx,
+      | ^~~~~~~~~~~
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:427:25: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  427 |     sha256_digest(&ctx, 32, key);
+      |                         ^~
+      |                         |
+      |                         int
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:427:18: error: too many arguments to function 'void nettle_sha256_digest(sha256_ctx*, uint8_t*)'
+  427 |     sha256_digest(&ctx, 32, key);
+      |                  ^
+In file included from /build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:36:
+/usr/include/nettle/sha2.h:86:1: note: declared here
+   86 | sha256_digest(struct sha256_ctx *ctx,
+      | ^~~~~~~~~~~~~
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:432:25: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  432 |     sha256_digest(&ctx, 32, key);
+      |                         ^~
+      |                         |
+      |                         int
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:432:18: error: too many arguments to function 'void nettle_sha256_digest(sha256_ctx*, uint8_t*)'
+  432 |     sha256_digest(&ctx, 32, key);
+      |                  ^
+/usr/include/nettle/sha2.h:86:1: note: declared here
+   86 | sha256_digest(struct sha256_ctx *ctx,
+      | ^~~~~~~~~~~~~
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx: In member function 'void rfb::SSecurityRSAAES::writeHash()':
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:467:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  467 |     sha1_digest(&ctx, hashSize, hash);
+      |                       ^~~~~~~~
+      |                       |
+      |                       int
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:467:16: error: too many arguments to function 'void nettle_sha1_digest(sha1_ctx*, uint8_t*)'
+  467 |     sha1_digest(&ctx, hashSize, hash);
+      |                ^
+/usr/include/nettle/sha1.h:74:1: note: declared here
+   74 | sha1_digest(struct sha1_ctx *ctx,
+      | ^~~~~~~~~~~
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:478:25: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  478 |     sha256_digest(&ctx, hashSize, hash);
+      |                         ^~~~~~~~
+      |                         |
+      |                         int
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:478:18: error: too many arguments to function 'void nettle_sha256_digest(sha256_ctx*, uint8_t*)'
+  478 |     sha256_digest(&ctx, hashSize, hash);
+      |                  ^
+/usr/include/nettle/sha2.h:86:1: note: declared here
+   86 | sha256_digest(struct sha256_ctx *ctx,
+      | ^~~~~~~~~~~~~
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx: In member function 'bool rfb::SSecurityRSAAES::readHash()':
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:515:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  515 |     sha1_digest(&ctx, hashSize, realHash);
+      |                       ^~~~~~~~
+      |                       |
+      |                       int
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:515:16: error: too many arguments to function 'void nettle_sha1_digest(sha1_ctx*, uint8_t*)'
+  515 |     sha1_digest(&ctx, hashSize, realHash);
+      |                ^
+/usr/include/nettle/sha1.h:74:1: note: declared here
+   74 | sha1_digest(struct sha1_ctx *ctx,
+      | ^~~~~~~~~~~
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:525:25: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  525 |     sha256_digest(&ctx, hashSize, realHash);
+      |                         ^~~~~~~~
+      |                         |
+      |                         int
+/build/work/tigervnc/build/common/rfb/SSecurityRSAAES.cxx:525:18: error: too many arguments to function 'void nettle_sha256_digest(sha256_ctx*, uint8_t*)'
+  525 |     sha256_digest(&ctx, hashSize, realHash);
+      |                  ^
+/usr/include/nettle/sha2.h:86:1: note: declared here
+   86 | sha256_digest(struct sha256_ctx *ctx,
+      | ^~~~~~~~~~~~~
+[94/178] Building CXX object common/rfb/CMakeFiles/rfb.dir/CSecurityDH.cxx.o
+FAILED: [code=1] common/rfb/CMakeFiles/rfb.dir/CSecurityDH.cxx.o 
 /usr/bin/c++ -DBUILD_TIMESTAMP="\"1970-01-01 00:00\"" -DHAVE_CONFIG_H -DHAVE_GNUTLS -DHAVE_NETTLE -DHAVE_XDAMAGE -DHAVE_XFIXES -DHAVE_XRANDR -DHAVE_XTEST -D_FORTIFY_SOURCE=2 -I/build/work/tigervnc/build -I/build/work/tigervnc/build/common -isystem /usr/include/pixman-1 -O2 -pipe -std=gnu++11 -Wall -Wextra -Wformat=2 -Wvla -Wzero-as-null-pointer-constant -Wsuggest-override -Wshadow -O3 -DNDEBUG -UN
-/build/work/tigervnc/build/common/rdr/AESInStream.cxx:65:59: error: macro 'EAX_DIGEST' passed 4 arguments, but takes just 3
-   65 |     EAX_DIGEST(&eaxCtx128, aes128_encrypt, 16, macComputed);
-      |                                                           ^
-In file included from /build/work/tigervnc/build/common/rdr/AESInStream.h:24,
-                 from /build/work/tigervnc/build/common/rdr/AESInStream.cxx:27:
-/usr/include/nettle/eax.h:150:9: note: macro 'EAX_DIGEST' defined here
-  150 | #define EAX_DIGEST(ctx, encrypt, digest)                                \
-      |         ^~~~~~~~~~
-/build/work/tigervnc/build/common/rdr/AESInStream.cxx:70:59: error: macro 'EAX_DIGEST' passed 4 arguments, but takes just 3
-   70 |     EAX_DIGEST(&eaxCtx256, aes256_encrypt, 16, macComputed);
-      |                                                           ^
-/usr/include/nettle/eax.h:150:9: note: macro 'EAX_DIGEST' defined here
-  150 | #define EAX_DIGEST(ctx, encrypt, digest)                                \
-      |         ^~~~~~~~~~
-/build/work/tigervnc/build/common/rdr/AESInStream.cxx: In member function 'virtual bool rdr::AESInStream::fillBuffer()':
-/build/work/tigervnc/build/common/rdr/AESInStream.cxx:65:5: error: 'EAX_DIGEST' was not declared in this scope
-   65 |     EAX_DIGEST(&eaxCtx128, aes128_encrypt, 16, macComputed);
-      |     ^~~~~~~~~~
-/build/work/tigervnc/build/common/rdr/AESInStream.cxx:65:5: note: 'EAX_DIGEST' is a function-like macro and might be used incorrectly
-/build/work/tigervnc/build/common/rdr/AESInStream.cxx:70:5: error: 'EAX_DIGEST' was not declared in this scope
-   70 |     EAX_DIGEST(&eaxCtx256, aes256_encrypt, 16, macComputed);
-      |     ^~~~~~~~~~
-/build/work/tigervnc/build/common/rdr/AESInStream.cxx:70:5: note: 'EAX_DIGEST' is a function-like macro and might be used incorrectly
-[13/178] Building CXX object common/core/CMakeFiles/core.dir/Logger_syslog.cxx.o
-[14/178] Building CXX object common/core/CMakeFiles/core.dir/string.cxx.o
-[15/178] Building CXX object common/core/CMakeFiles/core.dir/Configuration.cxx.o
+/build/work/tigervnc/build/common/rfb/CSecurityDH.cxx: In member function 'void rfb::CSecurityDH::writeCredentials()':
+/build/work/tigervnc/build/common/rfb/CSecurityDH.cxx:128:23: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  128 |   md5_digest(&md5Ctx, 16, key);
+      |                       ^~
+      |                       |
+      |                       int
+/build/work/tigervnc/build/common/rfb/CSecurityDH.cxx:128:13: error: too many arguments to function 'void nettle_md5_digest(md5_ctx*, uint8_t*)'
+  128 |   md5_digest(&md5Ctx, 16, key);
+      |             ^
+In file included from /build/work/tigervnc/build/common/rfb/CSecurityDH.cxx:35:
+/usr/include/nettle/md5.h:72:1: note: declared here
+   72 | md5_digest(struct md5_ctx *ctx,
+      | ^~~~~~~~~~
+[95/178] Building CXX object common/rfb/CMakeFiles/rfb.dir/CSecurityTLS.cxx.o
+[96/178] Building CXX object common/rfb/CMakeFiles/rfb.dir/CSecurityMSLogonII.cxx.o
+[97/178] Building CXX object unix/tx/CMakeFiles/tx.dir/TXWindow.cxx.o
 ninja: build stopped: subcommand failed.
 emperor-build: tigervnc: build failed

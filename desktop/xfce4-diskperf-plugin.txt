@@ -1,7 +1,3 @@
-status: failed
-version: 2.8.0-3
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-xfce4-dev-tools is not installed
+status: ok
+version: 2.8.0-4
+package: xfce4-diskperf-plugin-2.8.0-4-x86_64.emperor.tar.zst, 65534 bytes, 58 files
