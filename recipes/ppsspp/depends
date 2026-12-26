@@ -1,0 +1,10 @@
+glibc
+gcc-libs
+ffmpeg
+libpng
+sdl2-compat
+libzip
+miniupnpc
+snappy
+zstd
+mesa
