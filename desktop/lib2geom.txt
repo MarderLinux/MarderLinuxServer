@@ -1,6 +1,0 @@
-status: failed
-version: 1.4-1
-failed at: check of the recipe
-
-== check of the recipe
-lib2geom: there is no recipe gsl in depends
