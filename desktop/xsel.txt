@@ -1,0 +1,4 @@
+status: ok
+version: 1.2.1-1
+package: xsel-1.2.1-1-x86_64.emperor.tar.zst, 18270 bytes, 3 files
+program: /usr/bin/xsel --version gives 0: xsel version 1.2.1 by Conrad Parker <conrad@vergenet.net>

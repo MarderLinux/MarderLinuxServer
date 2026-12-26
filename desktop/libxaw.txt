@@ -1,0 +1,3 @@
+status: ok
+version: 1.0.16-1
+package: libxaw-1.0.16-1-x86_64.emperor.tar.zst, 404669 bytes, 123 files

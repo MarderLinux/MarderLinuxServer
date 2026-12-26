@@ -1,0 +1,7 @@
+status: ok
+version: 415-1
+package: xterm-415-1-x86_64.emperor.tar.zst, 482008 bytes, 27 files
+program: /usr/bin/koi8rxterm --version gives 141: /usr/bin/koi8rxterm: line 87: sed: command not found
+program: /usr/bin/resize --version gives 1: Usage: resize [-v] [-u] [-c] [-s [rows cols]]
+program: /usr/bin/uxterm --version gives 141: /usr/bin/uxterm: line 94: sed: command not found
+program: /usr/bin/xterm --version gives 1: xterm: bad command line option "--version"

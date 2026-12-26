@@ -1,0 +1,5 @@
+status: ok
+version: 2.4.1-1
+package: playerctl-2.4.1-1-x86_64.emperor.tar.zst, 98283 bytes, 13 files
+program: /usr/bin/playerctl --version gives 0: v2.4.1
+program: /usr/bin/playerctld --version gives 0: Unknown option --version

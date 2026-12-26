@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.0-1
+package: wayland-utils-1.3.0-1-x86_64.emperor.tar.zst, 25328 bytes, 3 files
+program: /usr/bin/wayland-info --version gives 1: Unknown option --version

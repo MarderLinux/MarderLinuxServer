@@ -1,0 +1,10 @@
+commit b454c0a68422eb8fe266bcaec2e3d997aaca8d5d
+ok 6, failed 1
+
+failed xclip 0.13-1 failed at: test in a clean system
+ok libxaw 1.0.16-1 
+ok libxpm 3.5.20-1 
+ok playerctl 2.4.1-1 
+ok wayland-utils 1.3.0-1 
+ok xsel 1.2.1-1 
+ok xterm 415-1 
