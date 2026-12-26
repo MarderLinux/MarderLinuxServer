@@ -1,0 +1,124 @@
+status: failed
+version: 0.48-1
+failed at: test in a clean system
+
+make[2]: Leaving directory '/build/work/rlwrap/build/doc'
+Making all in src
+make[2]: Entering directory '/build/work/rlwrap/build/src'
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT main.o -MD -MP -MF .deps/main.Tpo -c -o main.o main.c
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT signals.o -MD -MP -MF .deps/signals.Tpo -c -o signals.o signals.c
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT readline.o -MD -MP -MF .deps/readline.Tpo -c -o readline.o readline.c
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT pty.o -MD -MP -MF .deps/pty.Tpo -c -o pty.o pty.c
+mv -f .deps/pty.Tpo .deps/pty.Po
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT completion.o -MD -MP -MF .deps/completion.Tpo -c -o completion.o completion.c
+mv -f .deps/signals.Tpo .deps/signals.Po
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT term.o -MD -MP -MF .deps/term.Tpo -c -o term.o term.c
+mv -f .deps/main.Tpo .deps/main.Po
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT ptytty.o -MD -MP -MF .deps/ptytty.Tpo -c -o ptytty.o ptytty.c
+mv -f .deps/readline.Tpo .deps/readline.Po
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT utils.o -MD -MP -MF .deps/utils.Tpo -c -o utils.o utils.c
+mv -f .deps/ptytty.Tpo .deps/ptytty.Po
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT string_utils.o -MD -MP -MF .deps/string_utils.Tpo -c -o string_utils.o string_utils.c
+mv -f .deps/term.Tpo .deps/term.Po
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT malloc_debug.o -MD -MP -MF .deps/malloc_debug.Tpo -c -o malloc_debug.o malloc_debug.c
+string_utils.c: In function 'mystrstr':
+string_utils.c:521:10: warning: return discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  521 |   return strstr(haystack, needle);
+      |          ^~~~~~
+mv -f .deps/malloc_debug.Tpo .deps/malloc_debug.Po
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT multibyte.o -MD -MP -MF .deps/multibyte.Tpo -c -o multibyte.o multibyte.c
+mv -f .deps/completion.Tpo .deps/completion.Po
+gcc -DHAVE_CONFIG_H -I. -I..    -DDATADIR=\"/usr/share\"  -O2 -pipe -MT filter.o -MD -MP -MF .deps/filter.Tpo -c -o filter.o filter.c
+mv -f .deps/multibyte.Tpo .deps/multibyte.Po
+mv -f .deps/filter.Tpo .deps/filter.Po
+mv -f .deps/utils.Tpo .deps/utils.Po
+mv -f .deps/string_utils.Tpo .deps/string_utils.Po
+gcc -DDATADIR=\"/usr/share\"  -O2 -pipe   -o rlwrap main.o signals.o readline.o pty.o completion.o term.o ptytty.o utils.o string_utils.o malloc_debug.o multibyte.o filter.o  -lutil   -lreadline -lcurses
+make[2]: Leaving directory '/build/work/rlwrap/build/src'
+Making all in filters
+make[2]: Entering directory '/build/work/rlwrap/build/filters'
+pod2man --section=3pm RlwrapFilter.pm > RlwrapFilter.3pm
+make[2]: Leaving directory '/build/work/rlwrap/build/filters'
+make[2]: Entering directory '/build/work/rlwrap/build'
+make[2]: Leaving directory '/build/work/rlwrap/build'
+make[1]: Leaving directory '/build/work/rlwrap/build'
+Making install in doc
+make[1]: Entering directory '/build/work/rlwrap/build/doc'
+make[2]: Entering directory '/build/work/rlwrap/build/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/rlwrap/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 rlwrap.1 '/build/work/rlwrap/stage/usr/share/man/man1'
+make[2]: Leaving directory '/build/work/rlwrap/build/doc'
+make[1]: Leaving directory '/build/work/rlwrap/build/doc'
+Making install in src
+make[1]: Entering directory '/build/work/rlwrap/build/src'
+make[2]: Entering directory '/build/work/rlwrap/build/src'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/rlwrap/stage/usr/bin'
+  /usr/bin/install -c rlwrap '/build/work/rlwrap/stage/usr/bin'
+make[2]: Leaving directory '/build/work/rlwrap/build/src'
+make[1]: Leaving directory '/build/work/rlwrap/build/src'
+Making install in filters
+make[1]: Entering directory '/build/work/rlwrap/build/filters'
+make[2]: Entering directory '/build/work/rlwrap/build/filters'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/rlwrap/stage/usr/share/man/man3'
+ /usr/bin/install -c -m 644 RlwrapFilter.3pm '/build/work/rlwrap/stage/usr/share/man/man3'
+make[2]: Leaving directory '/build/work/rlwrap/build/filters'
+make[1]: Leaving directory '/build/work/rlwrap/build/filters'
+make[1]: Entering directory '/build/work/rlwrap/build'
+make[2]: Entering directory '/build/work/rlwrap/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/rlwrap/stage/usr/share/rlwrap'
+ /usr/bin/mkdir -p '/build/work/rlwrap/stage/usr/share/rlwrap/filters'
+ /usr/bin/install -c -m 644  filters/README filters/RlwrapFilter.pm filters/RlwrapFilter.3pm filters/count_in_prompt filters/pipeto filters/logger filters/null filters/unbackspace filters/pipeline filters/ftp_filter filters/handle_hotkeys filters/history_format filters/simple_macro filters/template filters/scrub_prompt filters/paint_prompt filters/censor_passwords filters/listing filters/paint_pro
+ /usr/bin/mkdir -p '/build/work/rlwrap/stage/usr/share/rlwrap/completions'
+ /usr/bin/install -c -m 644  completions/testclient completions/coqtop '/build/work/rlwrap/stage/usr/share/rlwrap/completions'
+make  install-data-hook
+make[3]: Entering directory '/build/work/rlwrap/build'
+chmod a+x /build/work/rlwrap/stage/usr/share/rlwrap/filters/* 
+make[3]: Leaving directory '/build/work/rlwrap/build'
+make[2]: Leaving directory '/build/work/rlwrap/build'
+make[1]: Leaving directory '/build/work/rlwrap/build'
+/build/output/rlwrap-0.48-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  readline 8.3-2
+  rlwrap 0.48-1
+3 packages, 1.3 MB to fetch at most
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing rlwrap 0.48-1
+Installed without conflicts.
+missing program: /usr/share/rlwrap/filters/censor_passwords needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/censor_passwords.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/count_in_prompt needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/count_in_prompt.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/debug_null needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/dissect_prompt needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/edit_history needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/ftp_filter needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/ftp_filter.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/handle_hotkeys needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/handle_hotkeys.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/handle_sigwinch needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/history_format needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/listing needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/logger needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/logger.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/makefilter needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/nl_and_then_prompt.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/null needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/null.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/outfilter needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/paint_prompt needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/paint_prompt.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/pipeline needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/pipeto needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/pipeto.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/rlwrapfilter.py needs /usr/bin/python3
+missing program: /usr/share/rlwrap/filters/scrub_prompt needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/simple_macro needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/template needs /usr/bin/perl
+missing program: /usr/share/rlwrap/filters/unbackspace needs /usr/bin/perl
+Add the packages with these files to depends.

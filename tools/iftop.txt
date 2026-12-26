@@ -1,0 +1,4 @@
+status: ok
+version: 1.0_pre4-1
+package: iftop-1.0_pre4-1-x86_64.emperor.tar.zst, 44654 bytes, 3 files
+program: /usr/bin/iftop --version gives 1: iftop: unknown option --

@@ -1,37 +1,4 @@
-status: failed
-version: 7.1.6-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  cmake 4.5.2-1
-1 packages, 22.2 MB to fetch at most
-Fetching cmake 4.5.2-1
-Installing cmake 4.5.2-1
-== sources
-== build
--- The C compiler identification is GNU 16.2.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/bin/cc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Project version: 7.1.5
--- CMAKE_C_PLATFORM_ID=Linux
--- PANEL_LIBRARY=/usr/lib/libpanelw.so
--- Looking for wsyncup in /usr/lib/libcurses.so
--- Looking for wsyncup in /usr/lib/libcurses.so - found
--- Looking for cbreak in /usr/lib/libncursesw.so
--- Looking for cbreak in /usr/lib/libncursesw.so - found
--- Looking for nodelay in /usr/lib/libncursesw.so
--- Looking for nodelay in /usr/lib/libncursesw.so - found
-CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
-  Could NOT find Curses (missing: CURSES_INCLUDE_PATH)
-Call Stack (most recent call first):
-  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
-  /usr/share/cmake/Modules/FindCurses.cmake:338 (find_package_handle_standard_args)
-  CMakeLists.txt:152 (find_package)
-
-
--- Configuring incomplete, errors occurred!
-emperor-build: multitail: build failed
+status: ok
+version: 7.1.6-2
+package: multitail-7.1.6-2-x86_64.emperor.tar.zst, 160483 bytes, 12 files
+program: /usr/bin/multitail --version gives 1:                                                                                                                                                       

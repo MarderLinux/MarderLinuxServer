@@ -1,0 +1,5 @@
+status: ok
+version: 4.25.9.0-1
+package: inotify-tools-4.25.9.0-1-x86_64.emperor.tar.zst, 54131 bytes, 13 files
+program: /usr/bin/inotifywait --version gives 1: /usr/bin/inotifywait: unrecognized option '--version'
+program: /usr/bin/inotifywatch --version gives 1: /usr/bin/inotifywatch: unrecognized option '--version'

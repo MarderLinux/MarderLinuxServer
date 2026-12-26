@@ -1,28 +1,4 @@
-status: failed
-version: 1.0.22-2
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-  less 710-1
-1 packages, 0.2 MB to fetch at most
-Fetching less 710-1
-Installing less 710-1
-== sources
-== build
-/build/output/colordiff-1.0.22-2-x86_64.emperor.tar.zst
-== test in a clean system
-  perl 5.44.0-1
-  diffutils 3.12-1
-  ncurses 6.6-1
-  less 710-1
-  colordiff 1.0.22-2
-5 packages, 17.6 MB to fetch at most
-Installing perl 5.44.0-1
-Installing diffutils 3.12-1
-Installing ncurses 6.6-1
-Installing less 710-1
-Installing colordiff 1.0.22-2
-Installed without conflicts.
-missing program: /usr/bin/cdiff needs /bin/sh
-Add the packages with these files to depends.
+status: ok
+version: 1.0.22-3
+package: colordiff-1.0.22-3-x86_64.emperor.tar.zst, 13533 bytes, 3 files
+program: /usr/bin/colordiff --version gives 0: diff (GNU diffutils) 3.12[0;0m
