@@ -1,0 +1,4 @@
+status: ok
+version: 4.0.0-1
+package: ddclient-4.0.0-1-any.emperor.tar.zst, 73496 bytes, 8 files
+program: /usr/bin/ddclient --version gives 0: ddclient version 4.0.0

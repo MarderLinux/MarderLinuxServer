@@ -1,0 +1,124 @@
+status: failed
+version: 6.6.6-1
+failed at: test in a clean system
+
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT servport.o -MD -MP -MF $depbase.Tpo -c -o servport.o servport.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo smbdes.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT smbdes.o -MD -MP -MF $depbase.Tpo -c -o smbdes.o smbdes.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo smbencrypt.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT smbencrypt.o -MD -MP -MF $depbase.Tpo -c -o smbencrypt.o smbencrypt.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo smbmd4.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT smbmd4.o -MD -MP -MF $depbase.Tpo -c -o smbmd4.o smbmd4.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo smbutil.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT smbutil.o -MD -MP -MF $depbase.Tpo -c -o smbutil.o smbutil.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo fm_getaddrinfo.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT fm_getaddrinfo.o -MD -MP -MF $depbase.Tpo -c -o fm_getaddrinfo.o fm_getaddrinfo.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo starttls.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT starttls.o -MD -MP -MF $depbase.Tpo -c -o starttls.o starttls.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo rfc822valid.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT rfc822valid.o -MD -MP -MF $depbase.Tpo -c -o rfc822valid.o rfc822valid.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo sdump.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT sdump.o -MD -MP -MF $depbase.Tpo -c -o sdump.o sdump.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo x509_name_match.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT x509_name_match.o -MD -MP -MF $depbase.Tpo -c -o x509_name_match.o x509_name_match.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo getpass.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT getpass.o -MD -MP -MF $depbase.Tpo -c -o getpass.o getpass.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo md5c.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT md5c.o -MD -MP -MF $depbase.Tpo -c -o md5c.o md5c.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo tls-aux.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT tls-aux.o -MD -MP -MF $depbase.Tpo -c -o tls-aux.o tls-aux.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo regex_helper.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT regex_helper.o -MD -MP -MF $depbase.Tpo -c -o regex_helper.o regex_helper.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo daemon.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT daemon.o -MD -MP -MF $depbase.Tpo -c -o daemon.o daemon.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo util.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT util.o -MD -MP -MF $depbase.Tpo -c -o util.o util.c &&\
+mv -f $depbase.Tpo $depbase.Po
+( echo '#! /bin/sh' && echo 'exec /usr/bin/python /usr/lib/python3.14/site-packages/fetchmailconf.py "$@"' ) >fetchmailconf && chmod +x fetchmailconf
+depbase=`echo ucs/norm_charmap.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -DLOCALEDIR=\"/usr/share/locale\" -I.     -O2 -pipe -I/usr/kerberos/include -MT ucs/norm_charmap.o -MD -MP -MF $depbase.Tpo -c -o ucs/norm_charmap.o ucs/norm_charmap.c &&\
+mv -f $depbase.Tpo $depbase.Po
+rm -f libfm.a
+ar cr libfm.a xmalloc.o base64.o rfc822.o report.o rfc2047e.o servport.o smbdes.o smbencrypt.o smbmd4.o smbutil.o fm_getaddrinfo.o starttls.o rfc822valid.o sdump.o x509_name_match.o getpass.o md5c.o tls-aux.o regex_helper.o daemon.o util.o  
+ranlib libfm.a
+gcc  -O2 -pipe -I/usr/kerberos/include   -o fetchmail socket.o fetchmail.o env.o idle.o options.o driver.o transact.o sink.o smtp.o idlist.o uid.o mxget.o md5ify.o cram.o gssapi.o opie.o interface.o netrc.o unmime.o conf.o checkalias.o uid_db.o lock.o rcfile_l.o rcfile_y.o ucs/norm_charmap.o fm_realpath.o  pop3.o imap.o etrn.o odmr.o   libfm.a   -lssl -lcrypto
+make[2]: Leaving directory '/build/work/fetchmail/build'
+Making all in po
+make[2]: Entering directory '/build/work/fetchmail/build/po'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/fetchmail/build/po'
+make[1]: Leaving directory '/build/work/fetchmail/build'
+make  install-recursive
+make[1]: Entering directory '/build/work/fetchmail/build'
+Making install in .
+make[2]: Entering directory '/build/work/fetchmail/build'
+make[3]: Entering directory '/build/work/fetchmail/build'
+ /usr/bin/mkdir -p '/build/work/fetchmail/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/fetchmail/stage/usr/lib/python3.14/site-packages'
+ /usr/bin/mkdir -p '/build/work/fetchmail/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/fetchmail/stage/usr/bin'
+ /usr/bin/install -c fetchmailconf '/build/work/fetchmail/stage/usr/bin'
+  /usr/bin/install -c fetchmail '/build/work/fetchmail/stage/usr/bin'
+ /usr/bin/install -c -m 644 'fetchmail.man' '/build/work/fetchmail/stage/usr/share/man/man1/fetchmail.1'
+ /usr/bin/install -c -m 644 'fetchmailconf.man' '/build/work/fetchmail/stage/usr/share/man/man1/fetchmailconf.1'
+ /usr/bin/install -c -m 644 fetchmailconf.py '/build/work/fetchmail/stage/usr/lib/python3.14/site-packages'
+Byte-compiling python modules...
+fetchmailconf.py 
+Byte-compiling python modules (optimized versions) ...
+fetchmailconf.py 
+Byte-compiling python modules (more optimized versions) ...
+fetchmailconf.py 
+make[3]: Leaving directory '/build/work/fetchmail/build'
+make[2]: Leaving directory '/build/work/fetchmail/build'
+Making install in po
+make[2]: Entering directory '/build/work/fetchmail/build/po'
+installing cs.gmo as /build/work/fetchmail/stage/usr/share/locale/cs/LC_MESSAGES/fetchmail.mo
+installing de.gmo as /build/work/fetchmail/stage/usr/share/locale/de/LC_MESSAGES/fetchmail.mo
+installing eo.gmo as /build/work/fetchmail/stage/usr/share/locale/eo/LC_MESSAGES/fetchmail.mo
+installing es.gmo as /build/work/fetchmail/stage/usr/share/locale/es/LC_MESSAGES/fetchmail.mo
+installing fr.gmo as /build/work/fetchmail/stage/usr/share/locale/fr/LC_MESSAGES/fetchmail.mo
+installing it.gmo as /build/work/fetchmail/stage/usr/share/locale/it/LC_MESSAGES/fetchmail.mo
+installing ja.gmo as /build/work/fetchmail/stage/usr/share/locale/ja/LC_MESSAGES/fetchmail.mo
+installing pl.gmo as /build/work/fetchmail/stage/usr/share/locale/pl/LC_MESSAGES/fetchmail.mo
+installing ro.gmo as /build/work/fetchmail/stage/usr/share/locale/ro/LC_MESSAGES/fetchmail.mo
+installing sq.gmo as /build/work/fetchmail/stage/usr/share/locale/sq/LC_MESSAGES/fetchmail.mo
+installing sv.gmo as /build/work/fetchmail/stage/usr/share/locale/sv/LC_MESSAGES/fetchmail.mo
+if test "fetchmail" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/fetchmail/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sed quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sed Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/fetchmail/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/fetchmail/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[2]: Leaving directory '/build/work/fetchmail/build/po'
+make[1]: Leaving directory '/build/work/fetchmail/build'
+/build/output/fetchmail-6.6.6-1-x86_64.emperor.tar.zst
+== test in a clean system
+  openssl 3.5.10-1
+  fetchmail 6.6.6-1
+2 packages, 3.4 MB to fetch at most
+Installing openssl 3.5.10-1
+Installing fetchmail 6.6.6-1
+Installed without conflicts.
+missing program: /usr/bin/fetchmailconf needs /bin/sh
+Add the packages with these files to depends.

@@ -1,8 +1,11 @@
-commit 0d8acf0bcec3448f18ea0d9eef4e5e8331f1449e
-ok 125, failed 2
+commit 44eb027ee39686a3d734c7f2dcc540e26f2b00d8
+ok 128, failed 5
 
+failed fetchmail 6.6.6-1 failed at: test in a clean system
+failed getmail6 6.21.04-1 failed at: test in a clean system
 failed libisoburn 1.5.8-3 failed at: packages for building
 failed sslh 2.3.2-2 failed at: packages for building
+failed supervisor 4.3.0-1 failed at: test in a clean system
 ok abseil-cpp 20260817.0-2 
 ok acme.sh 3.1.8-1 
 ok acpica 20250807-1 
@@ -25,6 +28,7 @@ ok chrony 4.9-1
 ok civetweb 1.16-3 
 ok containerd 2.4.4-1 
 ok cronie 1.8.0-1 
+ok ddclient 4.0.0-1 
 ok dhcpcd 10.5.3-3 
 ok docker 29.10.2-2 
 ok docker-cli 29.10.2-1 
@@ -34,6 +38,7 @@ ok dtc 1.7.2-3
 ok duplicity 3.1.0-2 
 ok etckeeper 1.18.23-1 
 ok glib-networking 2.90.1-3 
+ok goaccess 1.12-1 
 ok gtk-vnc 1.5.0-1 
 ok iptables 1.8.13-2 
 ok keepalived 2.3.4-3 
@@ -77,6 +82,7 @@ ok openldap 2.6.16-3
 ok opensmtpd 7.9.0p0-2 
 ok osinfo-db 20260812-1 
 ok osinfo-db-tools 1.12.0-1 
+ok perl-digest-sha1 2.13-1 
 ok protobuf 31.1-2 
 ok python-acme 5.12.1-1 
 ok python-certifi 2026.11.20-1 
