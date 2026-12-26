@@ -1,0 +1,5 @@
+libevent
+openssl
+zlib
+libseccomp
+pkgconf

@@ -1,0 +1,18 @@
+./configure $options --sbindir=/usr/bin --sysconfdir=/etc --localstatedir=/var --without-pam --without-selinux --with-inotify SPOOL_DIR=/var/spool/cron
+make
+make DESTDIR="$1" install
+mkdir -p "$1/etc/cron.d" "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
+echo 'disable crond.service' > "$1/usr/lib/systemd/system-preset/80-crond.preset"
+cat > "$1/usr/lib/systemd/system/crond.service" <<'EOF'
+[Unit]
+Description=Periodic job scheduler
+After=systemd-user-sessions.service
+
+[Service]
+ExecStart=/usr/bin/crond -n
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+EOF
+rm -rf "$1/var" "$1/run" 

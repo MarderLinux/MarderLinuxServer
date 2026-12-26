@@ -1,0 +1,4 @@
+./configure $options --sbindir=/usr/bin --sysconfdir=/etc --enable-nft --disable-legacy --disable-static
+make
+make DESTDIR="$1" install
+rm -rf "$1/var" "$1/run" 

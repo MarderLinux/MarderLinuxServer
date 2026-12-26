@@ -1,0 +1,26 @@
+./configure $options --sbindir=/usr/bin --sysconfdir=/etc/chrony --with-user=chrony --disable-readline --enable-scfilter
+make
+make DESTDIR="$1" install
+mkdir -p "$1/etc/chrony" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/systemd/system-preset"
+printf 'pool pool.ntp.org iburst
+port 0
+' > "$1/etc/chrony/chrony.conf"
+echo 'u chrony - "Time synchronization" /var/lib/chrony' > "$1/usr/lib/sysusers.d/chrony.conf"
+echo 'disable chronyd.service' > "$1/usr/lib/systemd/system-preset/80-chronyd.preset"
+cat > "$1/usr/lib/systemd/system/chronyd.service" <<'EOF'
+[Unit]
+Description=Time synchronization
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/chronyd -n -f /etc/chrony/chrony.conf
+RuntimeDirectory=chrony
+StateDirectory=chrony
+Restart=on-failure
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF
+rm -rf "$1/var" "$1/run" 

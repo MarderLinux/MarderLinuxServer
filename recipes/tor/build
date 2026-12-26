@@ -1,0 +1,30 @@
+./configure $options --sysconfdir=/etc --localstatedir=/var --enable-gpl --disable-html-manual --disable-lzma --disable-zstd
+make
+make DESTDIR="$1" install
+mkdir -p "$1/etc/tor" "$1/usr/lib/systemd/system" "$1/usr/lib/sysusers.d" "$1/usr/lib/systemd/system-preset"
+printf 'User tor
+DataDirectory /var/lib/tor
+SocksPort 127.0.0.1:9050
+' > "$1/etc/tor/torrc"
+echo 'u tor - "Tor service" /var/lib/tor' > "$1/usr/lib/sysusers.d/tor.conf"
+echo 'disable tor.service' > "$1/usr/lib/systemd/system-preset/80-tor.preset"
+cat > "$1/usr/lib/systemd/system/tor.service" <<'EOF'
+[Unit]
+Description=Tor network service
+After=network.target
+
+[Service]
+User=tor
+StateDirectory=tor
+StateDirectoryMode=0700
+ExecStart=/usr/bin/tor -f /etc/tor/torrc
+Restart=on-failure
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target
+EOF
+rm -rf "$1/var" "$1/run" 
