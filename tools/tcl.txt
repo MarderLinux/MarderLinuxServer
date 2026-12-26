@@ -1,0 +1,5 @@
+status: ok
+version: 8.6.18-1
+package: tcl-8.6.18-1-x86_64.emperor.tar.zst, 3047537 bytes, 1746 files
+program: /usr/bin/sqlite3_analyzer --version gives 0: 3.53.0 2026-04-09 11:41:38 4525003a53a7fc63ca75c59b22c79608659ca12f0131f52c18637f829977f20b
+program: /usr/bin/tclsh8.6 --version gives 0: 

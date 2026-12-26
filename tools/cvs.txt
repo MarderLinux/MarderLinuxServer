@@ -1,124 +1,124 @@
 status: failed
-version: 1.12.13-1
+version: 1.12.13-2
 failed at: build
 
-checking for msgmerge... /usr/bin/msgmerge
-checking build system type... x86_64-unknown-linux-gnu
-checking host system type... x86_64-unknown-linux-gnu
-checking for ld used by GCC... /usr/bin/ld
-checking if the linker (/usr/bin/ld) is GNU ld... yes
-checking for shared library run path origin... done
-checking for CFPreferencesCopyAppValue... no
-checking for CFLocaleCopyCurrent... no
-checking whether NLS is requested... yes
-checking for GNU gettext in libc... yes
-checking whether to use NLS... yes
-checking where the gettext function comes from... libc
-checking whether strerror_r is declared... (cached) yes
-checking for strerror_r... (cached) yes
-checking whether strerror_r returns char *... (cached) yes
-checking for glob.h... (cached) yes
-checking for GNU glob interface version 1... (cached) no
-checking for fchdir... (cached) yes
-checking for fchmod... yes
-checking for fsync... yes
-checking for ftime... yes
-checking for geteuid... yes
-checking for getgroups... yes
-checking for getpagesize... (cached) yes
-checking for gettimeofday... (cached) yes
-checking for initgroups... yes
-checking for login... yes
-checking for logout... yes
-checking for mknod... yes
-checking for regcomp... yes
-checking for regerror... yes
-checking for regexec... yes
-checking for regfree... yes
-checking for sigaction... yes
-checking for sigblock... yes
-checking for sigprocmask... yes
-checking for sigsetmask... yes
-checking for sigvec... no
-checking for timezone... yes
-checking for tzset... (cached) yes
-checking for vprintf... yes
-checking for wait3... yes
-checking for char... yes
-checking size of char... 1
-checking for uniquely sized char... yes(1)
-checking for short... yes
-checking size of short... 2
-checking for uniquely sized short... yes(2)
-checking for int... yes
-checking size of int... 4
-checking for uniquely sized int... yes(4)
-checking for long... yes
-checking size of long... 8
-checking for uniquely sized long... yes(8)
-checking for long long... (cached) yes
-checking size of long long... 8
-checking for uniquely sized long long... no
-checking for size_t... (cached) yes
-checking size of size_t... 8
-checking for uniquely sized size_t... no
-checking for ptrdiff_t... (cached) no
-checking size of ptrdiff_t... 0
-checking for uniquely sized ptrdiff_t... yes(0)
-checking for wint_t... yes
-checking size of wint_t... 4
-checking for uniquely sized wint_t... no
-checking for intmax_t... yes
-checking size of intmax_t... 8
-checking for uniquely sized intmax_t... no
-checking for float... yes
-checking size of float... 4
-checking for uniquely sized float... yes(4)
-checking for double... yes
-checking size of double... 8
-checking for uniquely sized double... yes(8)
-checking for long double... yes
-checking size of long double... 16
-checking for uniquely sized long double... yes(16)
-checking for unistd.h... (cached) yes
-checking vfork.h usability... no
-checking vfork.h presence... no
-checking for vfork.h... no
-checking for fork... yes
-checking for vfork... yes
-checking for working fork... no
-checking for working vfork... (cached) yes
-checking whether closedir returns void... yes
-checking for library containing getspnam... none required
-checking whether utime accepts a null argument... no
-checking for long file names... yes
-checking whether printf supports %p... no
-checking for main in -lnsl... no
-checking for library containing connect... none required
-checking for library containing gethostbyname... none required
-checking for KRB4 in no... 
-checking for krb.h... 
-checking for krb_get_err_text... no
-checking for GSSAPI... no
-checking for external ZLIB... 
-checking zlib.h usability... yes
-checking zlib.h presence... yes
-checking for zlib.h... yes
-checking for external ZLIB... yes
-checking selected ZLIB... package
 configure: WARNING: Found external ZLIB with a more recent version than the
            package version (1.4 > 1.2.3).  configure with the
            --with-external-zlib option to select the more recent version.
 checking for ssh... no
 checking for rsh... no
-checking for vim... no
-checking for vi... no
-checking for emacs... no
-checking for nano... no
-checking for pico... no
-checking for edit... no
-configure: error:
-    Failed to find a text file editor.  CVS cannot be compiled
-    without a default log message editor.  Searched for
-    `vim vi emacs nano pico edit'.  Try `configure --with-editor'.
+checking for an editor... /usr/bin/vi
+checking for temporary directory... /tmp
+checking for library containing crypt... -lcrypt
+checking for a case sensitive file system... yes
+checking for cygwin32... no
+configure: creating ./config.status
+config.status: creating contrib/validate_repo
+config.status: creating contrib/clmerge
+config.status: creating contrib/cln_hist
+config.status: creating contrib/commit_prep
+config.status: creating contrib/cvs_acls
+config.status: creating contrib/log
+config.status: creating contrib/log_accum
+config.status: creating contrib/mfpipe
+config.status: creating contrib/pvcs2rcs
+config.status: creating contrib/rcs2log
+config.status: creating contrib/rcslock
+config.status: creating contrib/sccs2rcs
+config.status: creating doc/mkman
+config.status: creating src/cvsbug
+config.status: creating Makefile
+config.status: creating contrib/Makefile
+config.status: creating contrib/pam/Makefile
+config.status: creating cvs.spec
+config.status: creating diff/Makefile
+config.status: creating doc/Makefile
+config.status: creating doc/i18n/Makefile
+config.status: creating doc/i18n/pt_BR/Makefile
+config.status: creating emx/Makefile
+config.status: creating lib/Makefile
+config.status: creating maint-aux/Makefile
+config.status: creating man/Makefile
+config.status: creating os2/Makefile
+config.status: creating src/Makefile
+config.status: creating src/sanity.config.sh
+config.status: creating tools/Makefile
+config.status: creating vms/Makefile
+config.status: creating windows-NT/Makefile
+config.status: creating windows-NT/SCC/Makefile
+config.status: creating zlib/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing default-1 commands
+make  all-recursive
+make[1]: Entering directory '/build/work/cvs/build'
+Making all in lib
+make[2]: Entering directory '/build/work/cvs/build/lib'
+cp ./alloca_.h alloca.h-t
+cp ./glob_.h glob.h-t
+sed -e 's/@''HAVE__BOOL''@/1/g' \
+	< ./stdbool_.h > stdbool.h-t
+mv alloca.h-t alloca.h
+mv glob.h-t glob.h
+mv stdbool.h-t stdbool.h
+make  all-am
+make[3]: Entering directory '/build/work/cvs/build/lib'
+if gcc -DHAVE_CONFIG_H -I. -I. -I..   -Ino/include  -O2 -pipe -MT sighandle.o -MD -MP -MF ".deps/sighandle.Tpo" -c -o sighandle.o sighandle.c; \
+then mv -f ".deps/sighandle.Tpo" ".deps/sighandle.Po"; else rm -f ".deps/sighandle.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I..   -Ino/include  -O2 -pipe -MT allocsa.o -MD -MP -MF ".deps/allocsa.Tpo" -c -o allocsa.o allocsa.c; \
+then mv -f ".deps/allocsa.Tpo" ".deps/allocsa.Po"; else rm -f ".deps/allocsa.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I..   -Ino/include  -O2 -pipe -MT cycle-check.o -MD -MP -MF ".deps/cycle-check.Tpo" -c -o cycle-check.o cycle-check.c; \
+then mv -f ".deps/cycle-check.Tpo" ".deps/cycle-check.Po"; else rm -f ".deps/cycle-check.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I..   -Ino/include  -O2 -pipe -MT basename.o -MD -MP -MF ".deps/basename.Tpo" -c -o basename.o basename.c; \
+then mv -f ".deps/basename.Tpo" ".deps/basename.Po"; else rm -f ".deps/basename.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I..   -Ino/include  -O2 -pipe -MT stripslash.o -MD -MP -MF ".deps/stripslash.Tpo" -c -o stripslash.o stripslash.c; \
+then mv -f ".deps/stripslash.Tpo" ".deps/stripslash.Po"; else rm -f ".deps/stripslash.Tpo"; exit 1; fi
+sighandle.c:44:7: error: conflicting types for 'calloc'; have 'char *(unsigned int,  unsigned int)'
+   44 | char *calloc(unsigned nelem, unsigned size);
+      |       ^~~~~~
+In file included from system.h:39,
+                 from sighandle.c:34:
+/usr/include/stdlib.h:679:14: note: previous declaration of 'calloc' with type 'void *(long unsigned int,  long unsigned int)'
+  679 | extern void *calloc (size_t __nmemb, size_t __size)
+      |              ^~~~~~
+sighandle.c:45:7: error: conflicting types for 'malloc'; have 'char *(unsigned int)'
+   45 | char *malloc(unsigned size);
+      |       ^~~~~~
+/usr/include/stdlib.h:676:14: note: previous declaration of 'malloc' with type 'void *(long unsigned int)'
+  676 | extern void *malloc (size_t __size) __THROW __attribute_malloc__
+      |              ^~~~~~
+sighandle.c: In function 'SIG_handle':
+sighandle.c:207:18: error: too many arguments to function 'this->handler'; expected 0, have 1
+  207 |                 (*this->handler)(sig);
+      |                 ~^~~~~~~~~~~~~~~ ~~~
+sighandle.c:59:35: note: declared here
+   59 |         RETSIGTYPE              (*handler)();
+      |                                   ^~~~~~~
+sighandle.c:212:9: error: 'return' with no value, in function returning non-void [-Wreturn-mismatch]
+  212 |         return;
+      |         ^~~~~~
+sighandle.c:194:19: note: declared here
+  194 | static RETSIGTYPE SIG_handle (int sig)
+      |                   ^~~~~~~~~~
+sighandle.c: In function 'SIG_register':
+sighandle.c:273:40: error: assignment to '__sighandler_t' {aka 'void (*)(int)'} from incompatible pointer type 'int (*)(int)' [-Wincompatible-pointer-types]
+  273 |                         act.sa_handler = SIG_handle;
+      |                                        ^
+sighandle.c:194:19: note: 'SIG_handle' declared here
+  194 | static RETSIGTYPE SIG_handle (int sig)
+      |                   ^~~~~~~~~~
+In file included from system.h:29:
+/usr/include/signal.h:72:16: note: '__sighandler_t' declared here
+   72 | typedef void (*__sighandler_t) (int);
+      |                ^~~~~~~~~~~~~~
+if gcc -DHAVE_CONFIG_H -I. -I. -I..   -Ino/include  -O2 -pipe -MT getnline.o -MD -MP -MF ".deps/getnline.Tpo" -c -o getnline.o getnline.c; \
+then mv -f ".deps/getnline.Tpo" ".deps/getnline.Po"; else rm -f ".deps/getnline.Tpo"; exit 1; fi
+make[3]: *** [Makefile:502: sighandle.o] Error 1
+make[3]: *** Waiting for unfinished jobs....
+make[3]: Leaving directory '/build/work/cvs/build/lib'
+make[2]: *** [Makefile:352: all] Error 2
+make[2]: Leaving directory '/build/work/cvs/build/lib'
+make[1]: *** [Makefile:394: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/cvs/build'
+make: *** [Makefile:324: all] Error 2
 emperor-build: cvs: build failed

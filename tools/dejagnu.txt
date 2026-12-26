@@ -1,6 +1,7 @@
 status: failed
-version: 1.6.3-1
-failed at: check of the recipe
+version: 1.6.3-2
+failed at: packages for building
 
 == check of the recipe
-dejagnu: there is no recipe tcl in depends
+== packages for building
+expect is not installed
