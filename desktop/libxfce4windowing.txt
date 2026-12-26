@@ -1,0 +1,7 @@
+status: failed
+version: 4.20.6-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libwnck3 is not installed

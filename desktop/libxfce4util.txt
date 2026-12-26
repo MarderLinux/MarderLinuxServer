@@ -2,29 +2,29 @@ status: failed
 version: 4.20.1-1
 failed at: build
 
-[67/92] Building translation po/ro/LC_MESSAGES/libxfce4util-ro.mo
-[68/92] Building translation po/pt/LC_MESSAGES/libxfce4util-pt.mo
-[69/92] Building translation po/ru/LC_MESSAGES/libxfce4util-ru.mo
-[70/92] Building translation po/si/LC_MESSAGES/libxfce4util-si.mo
-[71/92] Building translation po/sk/LC_MESSAGES/libxfce4util-sk.mo
-[72/92] Building translation po/sl/LC_MESSAGES/libxfce4util-sl.mo
-[73/92] Building translation po/sq/LC_MESSAGES/libxfce4util-sq.mo
-[74/92] Building translation po/sr/LC_MESSAGES/libxfce4util-sr.mo
-[75/92] Building translation po/sv/LC_MESSAGES/libxfce4util-sv.mo
-[76/92] Building translation po/te/LC_MESSAGES/libxfce4util-te.mo
-[77/92] Building translation po/th/LC_MESSAGES/libxfce4util-th.mo
-[78/92] Building translation po/tr/LC_MESSAGES/libxfce4util-tr.mo
-[79/92] Building translation po/ug/LC_MESSAGES/libxfce4util-ug.mo
-[80/92] Building translation po/uk/LC_MESSAGES/libxfce4util-uk.mo
-[81/92] Building translation po/ur_PK/LC_MESSAGES/libxfce4util-ur_PK.mo
-[82/92] Building translation po/ur/LC_MESSAGES/libxfce4util-ur.mo
-[83/92] Building translation po/zh_CN/LC_MESSAGES/libxfce4util-zh_CN.mo
-[84/92] Building translation po/uz/LC_MESSAGES/libxfce4util-uz.mo
-[85/92] Building translation po/zh_HK/LC_MESSAGES/libxfce4util-zh_HK.mo
-[86/92] Building translation po/zh_TW/LC_MESSAGES/libxfce4util-zh_TW.mo
-[87/92] Compiling C object libxfce4util/libxfce4util.so.7.0.0.p/xfce-resource.c.o
-[88/92] Compiling C object libxfce4util/libxfce4util.so.7.0.0.p/xfce-systemd.c.o
-[89/92] Compiling C object xfce4-kiosk-query/xfce4-kiosk-query.p/main.c.o
+[67/92] Building translation po/pt_BR/LC_MESSAGES/libxfce4util-pt_BR.mo
+[68/92] Compiling C object libxfce4util/libxfce4util.so.7.0.0.p/xfce-utf8.c.o
+[69/92] Building translation po/pt/LC_MESSAGES/libxfce4util-pt.mo
+[70/92] Building translation po/ro/LC_MESSAGES/libxfce4util-ro.mo
+[71/92] Compiling C object xfce4-kiosk-query/xfce4-kiosk-query.p/main.c.o
+[72/92] Building translation po/ru/LC_MESSAGES/libxfce4util-ru.mo
+[73/92] Building translation po/si/LC_MESSAGES/libxfce4util-si.mo
+[74/92] Building translation po/sk/LC_MESSAGES/libxfce4util-sk.mo
+[75/92] Building translation po/sl/LC_MESSAGES/libxfce4util-sl.mo
+[76/92] Building translation po/sq/LC_MESSAGES/libxfce4util-sq.mo
+[77/92] Building translation po/sv/LC_MESSAGES/libxfce4util-sv.mo
+[78/92] Building translation po/te/LC_MESSAGES/libxfce4util-te.mo
+[79/92] Building translation po/sr/LC_MESSAGES/libxfce4util-sr.mo
+[80/92] Building translation po/tr/LC_MESSAGES/libxfce4util-tr.mo
+[81/92] Building translation po/ug/LC_MESSAGES/libxfce4util-ug.mo
+[82/92] Building translation po/uk/LC_MESSAGES/libxfce4util-uk.mo
+[83/92] Building translation po/uz/LC_MESSAGES/libxfce4util-uz.mo
+[84/92] Building translation po/th/LC_MESSAGES/libxfce4util-th.mo
+[85/92] Building translation po/ur/LC_MESSAGES/libxfce4util-ur.mo
+[86/92] Building translation po/ur_PK/LC_MESSAGES/libxfce4util-ur_PK.mo
+[87/92] Building translation po/zh_CN/LC_MESSAGES/libxfce4util-zh_CN.mo
+[88/92] Building translation po/zh_HK/LC_MESSAGES/libxfce4util-zh_HK.mo
+[89/92] Building translation po/zh_TW/LC_MESSAGES/libxfce4util-zh_TW.mo
 [90/92] Linking target libxfce4util/libxfce4util.so.7.0.0
 [91/92] Generating symbol file libxfce4util/libxfce4util.so.7.0.0.p/libxfce4util.so.7.0.0.symbols
 [92/92] Linking target xfce4-kiosk-query/xfce4-kiosk-query

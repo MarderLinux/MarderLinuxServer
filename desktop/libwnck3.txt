@@ -1,0 +1,6 @@
+status: failed
+version: 43.3-1
+failed at: check of the recipe
+
+== check of the recipe
+libwnck3: there is no recipe libxres in depends
