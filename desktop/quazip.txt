@@ -1,0 +1,3 @@
+status: ok
+version: 1.7.2-1
+package: quazip-1.7.2-1-x86_64.emperor.tar.zst, 173282 bytes, 28 files

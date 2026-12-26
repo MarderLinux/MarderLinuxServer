@@ -1,0 +1,3 @@
+status: ok
+version: 6.12.1-1
+package: qt6-charts-6.12.1-1-x86_64.emperor.tar.zst, 980928 bytes, 405 files

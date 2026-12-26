@@ -1,6 +1,7 @@
-commit 886465942c546ee5bc294356a1df6921390dc181
-ok 209, failed 51
+commit 16edf32a78bf06ea6457157cfd91eeab3595bf97
+ok 214, failed 52
 
+failed corectrl 1.5.2-1 failed at: build
 failed doxygen 1.18.0-1 failed at: sources
 failed exo 4.20.0-2 failed at: packages for building
 failed fwupd 2.1.10-2 failed at: build
@@ -61,6 +62,7 @@ ok babl 0.1.126-1
 ok bcg729 1.1.2-1 
 ok bemenu 0.6.23-1 
 ok blueman 2.4.6-4 
+ok botan 3.14.1-1 
 ok brltty 6.9.1-4 
 ok c-ares 1.34.9-1 
 ok cairomm 1.18.1-1 
@@ -184,6 +186,7 @@ ok poppler-data 0.4.12-1
 ok portaudio 19.7.0-2 
 ok portmidi 2.0.4-1 
 ok potrace 1.16-1 
+ok pugixml 1.15-1 
 ok python-dasbus 1.7-1 
 ok python-dbus-python 1.5.1-1 
 ok python-evdev 2.0.0-1 
@@ -209,6 +212,8 @@ ok python-setuptools-scm 9.2.2-2
 ok python-tomlkit 0.15.3-1 
 ok python-trove-classifiers 2026.9.21.13-2 
 ok python-wheel 0.48.0-3 
+ok qt6-charts 6.12.1-1 
+ok quazip 1.7.2-1 
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
@@ -224,6 +229,7 @@ ok snappy 1.2.2-1
 ok sord 0.16.22-1 
 ok soundtouch 2.4.1-1 
 ok soxr 0.1.3-1 
+ok spdlog 1.17.0-2 
 ok speex 1.2.1-1 
 ok speexdsp 1.2.1-1 
 ok sratom 0.6.22-1 
