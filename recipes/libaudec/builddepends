@@ -1,0 +1,4 @@
+libsamplerate
+libsndfile
+meson
+ninja
