@@ -1,6 +1,10 @@
-commit efffcbe345e2f11b671679dc5be9836e5b734167
-ok 193, failed 0
+commit 8d41f05c38b95460f86bf9f4462f88d403326127
+ok 194, failed 4
 
+failed aom 3.15.3-1 failed at: test in a clean system
+failed bullet 3.25-1 failed at: build
+failed libportal 0.11.0-1 failed at: check of the recipe
+failed libxml++ 5.6.1-1 failed at: check of the recipe
 ok abseil-cpp 20260817.0-1 
 ok argon2 20190702-1 
 ok assimp 6.0.4-1 
@@ -82,6 +86,7 @@ ok libdwarf 2.1.0-1
 ok libe-book 0.1.3-2 
 ok libebml 1.4.7-2 
 ok libebur128 1.2.6-2 
+ok libeconf 0.8.8-1 
 ok libedit 20260512.3.1-2 
 ok libepubgen 0.1.1-2 
 ok libetonyek 0.1.12-3 

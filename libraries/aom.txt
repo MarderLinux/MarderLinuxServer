@@ -1,0 +1,124 @@
+status: failed
+version: 3.15.3-1
+failed at: test in a clean system
+
+[318/400] Building C object CMakeFiles/aom_av1_encoder_sse4_intrinsics.dir/av1/encoder/x86/highbd_fwd_txfm_sse4.c.o
+[319/400] Building C object CMakeFiles/aom_av1_encoder_sse4_intrinsics.dir/av1/encoder/x86/pickrst_sse4.c.o
+[320/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/cfl_avx2.c.o
+[321/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/av1_inv_txfm_avx2.c.o
+[322/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/cdef_block_avx2.c.o
+[323/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/convolve_2d_avx2.c.o
+[324/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/convolve_avx2.c.o
+[325/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/reconinter_avx2.c.o
+[326/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/jnt_convolve_avx2.c.o
+[327/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/resize_avx2.c.o
+[328/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/selfguided_avx2.c.o
+[329/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/highbd_inv_txfm_avx2.c.o
+[330/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/wiener_convolve_avx2.c.o
+[331/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/highbd_convolve_2d_avx2.c.o
+[332/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/warp_plane_avx2.c.o
+[333/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/highbd_wiener_convolve_avx2.c.o
+[334/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/highbd_jnt_convolve_avx2.c.o
+[335/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/av1_quantize_avx2.c.o
+[336/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/error_intrin_avx2.c.o
+[337/400] Building C object CMakeFiles/aom_av1_common_avx2_intrinsics.dir/av1/common/x86/highbd_warp_affine_avx2.c.o
+[338/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/wedge_utils_avx2.c.o
+[339/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/encodetxb_avx2.c.o
+[340/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/rdopt_avx2.c.o
+[341/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/av1_k_means_avx2.c.o
+[342/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/av1_fwd_txfm2d_avx2.c.o
+[343/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/highbd_fwd_txfm_avx2.c.o
+[344/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/temporal_filter_avx2.c.o
+[345/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/cnn_avx2.c.o
+[346/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/av1_highbd_quantize_avx2.c.o
+[347/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/ml_avx2.c.o
+[348/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/highbd_block_error_intrin_avx2.c.o
+[349/400] Building C object CMakeFiles/aom_encoder_stats.dir/stats/aomstats.c.o
+[350/400] Building C object CMakeFiles/aom_encoder_stats.dir/stats/rate_hist.c.o
+[351/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/highbd_temporal_filter_avx2.c.o
+[352/400] Building C object CMakeFiles/aom_decoder_app_util.dir/common/obudec.c.o
+[353/400] Building C object CMakeFiles/aom_decoder_app_util.dir/common/video_reader.c.o
+[354/400] Building CXX object CMakeFiles/aom_decoder_app_util.dir/common/webmdec.cc.o
+[355/400] Building C object CMakeFiles/aom_encoder_app_util.dir/common/warnings.c.o
+[356/400] Building CXX object CMakeFiles/aom_av1_rc.dir/av1/ratectrl_rtc.cc.o
+[357/400] Building C object CMakeFiles/aom_encoder_app_util.dir/examples/encoder_util.c.o
+[358/400] Building C object CMakeFiles/aom_av1_encoder_avx2_intrinsics.dir/av1/encoder/x86/pickrst_avx2.c.o
+[359/400] Building C object CMakeFiles/aom_encoder_app_util.dir/common/y4minput.c.o
+[360/400] Building CXX object CMakeFiles/aom_encoder_app_util.dir/common/webmenc.cc.o
+[361/400] Building C object CMakeFiles/aomdec.dir/apps/aomdec.c.o
+[362/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/cpu_id.cc.o
+[363/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/convert_argb.cc.o
+[364/400] Building CXX object CMakeFiles/aom_encoder_app_util.dir/examples/multilayer_metadata.cc.o
+[365/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/planar_functions.cc.o
+[366/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/row_gcc.cc.o
+[367/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/row_mips.cc.o
+[368/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/row_neon.cc.o
+[369/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/row_neon64.cc.o
+[370/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/row_win.cc.o
+[371/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale.cc.o
+[372/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale_any.cc.o
+[373/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/row_any.cc.o
+[374/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale_gcc.cc.o
+[375/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale_mips.cc.o
+[376/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale_neon.cc.o
+[377/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale_neon64.cc.o
+[378/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale_win.cc.o
+[379/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale_uv.cc.o
+[380/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/scale_common.cc.o
+[381/400] Building C object CMakeFiles/aomenc.dir/apps/aomenc.c.o
+[382/400] Building CXX object CMakeFiles/dump_obu.dir/tools/dump_obu.cc.o
+[383/400] Building CXX object CMakeFiles/dump_obu.dir/tools/obu_parser.cc.o
+[384/400] Building CXX object CMakeFiles/webm.dir/third_party/libwebm/common/hdr_util.cc.o
+[385/400] Building CXX object CMakeFiles/webm.dir/third_party/libwebm/mkvmuxer/mkvmuxerutil.cc.o
+[386/400] Building CXX object CMakeFiles/webm.dir/third_party/libwebm/mkvmuxer/mkvwriter.cc.o
+[387/400] Building CXX object CMakeFiles/webm.dir/third_party/libwebm/mkvmuxer/mkvmuxer.cc.o
+[388/400] Building CXX object CMakeFiles/webm.dir/third_party/libwebm/mkvparser/mkvreader.cc.o
+[389/400] Building C object CMakeFiles/aom_pc.dir/gen_src/aom_pc_no_op.c.o
+[390/400] Linking C shared library libaom_pc.so
+[391/400] Building CXX object CMakeFiles/webm.dir/third_party/libwebm/mkvparser/mkvparser.cc.o
+[392/400] Building CXX object CMakeFiles/yuv.dir/third_party/libyuv/source/row_common.cc.o
+[393/400] Building C object CMakeFiles/aom_av1_encoder.dir/third_party/fastfeat/fast_9.c.o
+[394/400] Linking C shared library libaom.so.3.15.3
+[395/400] Creating library symlink libaom.so.3 libaom.so
+[396/400] Linking C static library libaom.a
+[397/400] Linking CXX executable dump_obu
+[398/400] Linking CXX executable aomdec
+[399/400] Linking CXX executable aomenc
+[400/400] Linking CXX shared library libaom_av1_rc.so
+-- Install configuration: "Release"
+-- Installing: /build/work/aom/stage/usr/lib/cmake/AOM/AOMConfig.cmake
+-- Installing: /build/work/aom/stage/usr/lib/cmake/AOM/AOMConfigVersion.cmake
+-- Installing: /build/work/aom/stage/usr/lib/cmake/AOM/AOMTargets.cmake
+-- Installing: /build/work/aom/stage/usr/lib/cmake/AOM/AOMTargets-release.cmake
+-- Installing: /build/work/aom/stage/usr/include/aom/aom.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_codec.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_frame_buffer.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_image.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_integer.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_decoder.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aomdx.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aomcx.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_encoder.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_ext_ratectrl.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_external_partition.h
+-- Installing: /build/work/aom/stage/usr/include/aom/aom_tpl.h
+-- Installing: /build/work/aom/stage/usr/lib/pkgconfig/aom.pc
+-- Installing: /build/work/aom/stage/usr/lib/libaom.so.3.15.3
+-- Installing: /build/work/aom/stage/usr/lib/libaom.so.3
+-- Installing: /build/work/aom/stage/usr/lib/libaom.so
+-- Installing: /build/work/aom/stage/usr/lib/libaom.a
+-- Installing: /build/work/aom/stage/usr/bin/aomdec
+-- Set non-toolchain portion of runtime path of "/build/work/aom/stage/usr/bin/aomdec" to ""
+-- Installing: /build/work/aom/stage/usr/bin/aomenc
+-- Set non-toolchain portion of runtime path of "/build/work/aom/stage/usr/bin/aomenc" to ""
+/build/output/aom-3.15.3-1-x86_64.emperor.tar.zst
+== test in a clean system
+  aom 3.15.3-1
+1 packages, 0.0 MB to fetch at most
+Installing aom 3.15.3-1
+Installed without conflicts.
+missing library: /usr/bin/aomdec
+/usr/bin/aomdec: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/bin/aomenc
+/usr/bin/aomenc: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

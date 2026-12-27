@@ -1,0 +1,6 @@
+status: failed
+version: 5.6.1-1
+failed at: check of the recipe
+
+== check of the recipe
+libxml++: there is no recipe glibmm in depends
