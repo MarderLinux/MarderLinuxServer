@@ -1,0 +1,5 @@
+meson
+ninja
+glibmm
+libsigc++
+libxml2

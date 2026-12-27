@@ -1,0 +1,7 @@
+meson
+ninja
+glib2
+gtk3
+gtk4
+gobject-introspection
+vala
