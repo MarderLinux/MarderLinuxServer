@@ -1,4 +1,0 @@
-mkdir -p "$1/usr/local/bin"
-patch -Np1 -i "$recipe/fix-makefile.patch"
-make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install

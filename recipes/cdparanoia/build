@@ -1,6 +1,0 @@
-patch -Np1 -i "$recipe/format-security.patch"
-patch -Np1 -i "$recipe/gcc.patch"
-patch -Np1 -i "$recipe/fix-includes.patch"
-./configure $options
-make -j "$JOBS"
-make DESTDIR="$1" install

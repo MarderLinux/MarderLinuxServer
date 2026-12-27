@@ -3,3 +3,4 @@ glibc
 jansson
 libxml2
 libyaml
+pcre2

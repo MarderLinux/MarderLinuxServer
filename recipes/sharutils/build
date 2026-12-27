@@ -1,8 +1,0 @@
-patch -Np1 -i "$recipe/format-security.patch"
-patch -Np1 -i "$recipe/gcc-10.patch"
-patch -Np1 -i "$recipe/Backport-stdbool.m4-from-gnulib-devel-0-52.2.patch"
-patch -Np1 -i "$recipe/Port-getcwd.m4-to-ISO-C23.patch"
-patch -Np1 -i "$recipe/Port-the-code-to-ISO-C23.patch"
-./configure $options --disable-dependency-tracking
-make -j "$JOBS"
-make DESTDIR="$1" install

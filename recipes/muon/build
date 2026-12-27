@@ -1,5 +1,0 @@
-patch -Np1 -i "$recipe/fix-rpath-fixer.patch"
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload -Dauto_features=disabled -Dwrap_mode=nodownload -Dlibcurl=disabled -Dlibarchive=disabled -Dlibpkgconf=enabled -Dsamurai=disabled -Dtracy=disabled -Dman-pages=disabled -Dmeson-docs=disabled -Dmeson-tests=disabled -Dwebsite=disabled -Dlibcurl=disabled -Dlibarchive=disabled -Dlibpkgconf=enabled -Dsamurai=disabled -Dtracy=disabled -Dman-pages=disabled -Dmeson-docs=disabled -Dwebsite=disabled -Dlibcurl=enabled -Dlibarchive=enabled -Dlibpkgconf=enabled -Dsamurai=disabled -Dtracy=disabled -Ddocs=enabled -Dman-pages=enabled -Dmeson-docs=enabled -Dwebsite=disabled
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install

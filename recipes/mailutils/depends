@@ -1,8 +1,10 @@
+bash
 gcc-libs
 gdbm
 glibc
 gnutls
 libunistring
 libxcrypt
+pam
 python
 readline

@@ -3,3 +3,4 @@ glibc
 libpcap
 lksctp-tools
 ncurses
+openssl

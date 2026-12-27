@@ -1,3 +1,0 @@
-./configure $options --with-fontdir=/usr/share/fonts/misc
-make -j "$JOBS"
-make DESTDIR="$1" install

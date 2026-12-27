@@ -1,4 +1,0 @@
-patch -Np1 -i "$recipe/fix-crash-on-memcpy.patch"
-./configure $options --enable-bz2
-make -j "$JOBS"
-make DESTDIR="$1" install

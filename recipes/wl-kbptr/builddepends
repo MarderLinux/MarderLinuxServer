@@ -1,5 +1,0 @@
-cmake
-meson
-ninja
-pkgconf
-wayland-protocols

@@ -1,4 +1,5 @@
 glibc
+libcap
 libnet
 libpcap
 libseccomp

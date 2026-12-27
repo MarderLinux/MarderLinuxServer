@@ -2,3 +2,4 @@ gcc-libs
 glib
 glibc
 lksctp-tools
+openssl

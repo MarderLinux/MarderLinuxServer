@@ -1,5 +1,0 @@
-patch -Np1 -i "$recipe/modernc.patch"
-patch -Np1 -i "$recipe/gcc15.patch"
-./configure $options --with-httpddir=/var/www --with-cgidir=/var/www/cgi-bin
-make -j "$JOBS"
-make DESTDIR="$1" install

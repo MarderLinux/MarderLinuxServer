@@ -1,7 +1,0 @@
-gdk-pixbuf
-glibc
-gobject-introspection
-graphene
-libdrm
-libxkbcommon
-vulkan-loader

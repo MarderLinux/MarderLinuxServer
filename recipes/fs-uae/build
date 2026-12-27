@@ -1,3 +1,0 @@
-./configure $options --enable-sdl2
-make -j "$JOBS"
-make DESTDIR="$1" install

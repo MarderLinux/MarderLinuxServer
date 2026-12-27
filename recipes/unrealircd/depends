@@ -1,9 +1,11 @@
 argon2
+bash
 c-ares
 curl
 glibc
 jansson
 libnsl
 libsodium
+libxcrypt
 openssl
 pcre2

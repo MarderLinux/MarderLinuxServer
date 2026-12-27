@@ -1,8 +1,0 @@
-autoconf
-automake
-bash
-libtool
-libxslt
-python
-python-setuptools
-python-yaml

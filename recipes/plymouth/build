@@ -1,9 +1,0 @@
-patch -Np1 -i "$recipe/libintl.patch"
-patch -Np1 -i "$recipe/plymouth-rpmatch.patch"
-patch -Np1 -i "$recipe/systemd-units.patch"
-patch -Np1 -i "$recipe/0003-ply-device-manager-fix-default-XKB-keymap-fallback-o.patch"
-patch -Np1 -i "$recipe/fix-fbcon.patch"
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload -Dsystemd-integration=false -Dsystemd-units=true
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install

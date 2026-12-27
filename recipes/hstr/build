@@ -1,4 +1,0 @@
-autoreconf -fi
-./configure $options
-make -j "$JOBS"
-make DESTDIR="$1" install

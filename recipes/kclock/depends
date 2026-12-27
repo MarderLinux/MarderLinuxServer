@@ -9,6 +9,7 @@ kirigami-addons
 knotifications
 kstatusnotifieritem
 libplasma
+plasma-wayland-protocols
 qt6-base
 qt6-declarative
 qt6-multimedia

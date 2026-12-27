@@ -1,4 +1,0 @@
-mkdir -p "$1/usr/bin" "$1/usr/lib" "$1/usr/share/man/man1" "$1/usr/share/man/man8"
-patch -Np1 -i "$recipe/gcc14.patch"
-make -j "$JOBS" PREFIX=/usr
-make PREFIX="$1/usr" prefix="$1/usr" install

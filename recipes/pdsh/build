@@ -1,5 +1,0 @@
-patch -Np1 -i "$recipe/without-rresvport.patch"
-autoreconf -fi
-./configure $options --without-rsh --with-ssh --with-readline
-make -j "$JOBS"
-make DESTDIR="$1" install

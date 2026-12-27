@@ -1,2 +1,4 @@
 make CC=gcc -j "$JOBS" PREFIX=/usr
 make CC=gcc PREFIX=/usr DESTDIR="$1" install
+find "$1/usr/share/doc" -type f -exec chmod 644 {} +
+for x in man doc info; do [ ! -d "$1/usr/$x" ] || { mkdir -p "$1/usr/share"; cp -a "$1/usr/$x" "$1/usr/share/"; rm -r "$1/usr/$x"; }; done

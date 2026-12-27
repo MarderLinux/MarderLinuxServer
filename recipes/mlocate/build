@@ -1,4 +1,0 @@
-patch -Np1 -i "$recipe/01-fortify-source-compat.patch"
-./configure $options
-make -j "$JOBS"
-make DESTDIR="$1" install

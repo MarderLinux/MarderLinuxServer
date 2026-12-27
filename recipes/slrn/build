@@ -1,6 +1,0 @@
-mkdir -p "$1/usr/bin" "$1/usr/share/man/man1" "$1/usr/share/slrn/slang"
-patch -Np1 -i "$recipe/terminfo.patch"
-patch -Np1 -i "$recipe/gcc14.patch"
-./configure $options --enable-setgid-code --with-slrnpull --with-ssl --enable-spoilers
-make -j "$JOBS"
-make DESTDIR="$1" install

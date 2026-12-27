@@ -1,9 +1,0 @@
-patch -Np1 -i "$recipe/CVE-2021-20314.patch"
-patch -Np1 -i "$recipe/CVE-2023-42118.patch"
-patch -Np1 -i "$recipe/00001.patch"
-patch -Np1 -i "$recipe/00002.patch"
-patch -Np1 -i "$recipe/netdb_success.patch"
-patch -Np1 -i "$recipe/implicit.patch"
-./configure $options
-make -j "$JOBS"
-make DESTDIR="$1" install

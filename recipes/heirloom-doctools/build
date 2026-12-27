@@ -1,4 +1,0 @@
-patch -Np1 -i "$recipe/true.patch"
-./configure $options
-make -j "$JOBS"
-make DESTDIR="$1" install

@@ -481,6 +481,7 @@ sdl2-ttf
 sdl3
 seatd
 serd
+setxkbmap
 sfml
 sfwbar
 shared-mime-info
@@ -524,6 +525,7 @@ utf8proc
 utfcpp
 util-macros
 vala
+vdesk
 virt-viewer
 vitetris
 vte3

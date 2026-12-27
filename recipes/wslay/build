@@ -1,5 +1,0 @@
-patch -Np1 -i "$recipe/sphinx.patch"
-autoreconf -fi
-./configure $options
-make -j "$JOBS"
-make DESTDIR="$1" install

@@ -3,5 +3,6 @@ glu
 libice
 libx11
 libxi
+libxrandr
 libxxf86vm
 mesa

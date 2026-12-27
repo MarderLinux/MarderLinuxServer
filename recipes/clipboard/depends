@@ -1,5 +1,0 @@
-gcc-libs
-glibc
-libx11
-openssl
-wayland

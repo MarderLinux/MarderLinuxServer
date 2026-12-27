@@ -1,7 +1,0 @@
-curl
-glibc
-libmaxminddb
-libnet
-libpcap
-ncurses
-pcre2

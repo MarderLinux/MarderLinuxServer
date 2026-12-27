@@ -1,3 +1,0 @@
-export CFLAGS="$CFLAGS -Wno-error" CXXFLAGS="$CXXFLAGS -Wno-error"
-make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install

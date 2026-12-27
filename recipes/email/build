@@ -1,5 +1,0 @@
-export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
-patch -Np1 -i "$recipe/gcc15.patch"
-./configure $options
-make -j "$JOBS"
-make DESTDIR="$1" install

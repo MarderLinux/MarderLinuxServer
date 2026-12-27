@@ -2,3 +2,4 @@ bzip2
 glibc
 xz
 zlib
+zstd

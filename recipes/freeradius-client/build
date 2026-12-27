@@ -1,3 +1,0 @@
-./configure $options --with-nettle
-make -j "$JOBS"
-make DESTDIR="$1" install

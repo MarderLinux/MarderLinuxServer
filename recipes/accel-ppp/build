@@ -4,3 +4,4 @@ cmake --build build --parallel "$JOBS"
 DESTDIR="$1" cmake --install build
 move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
 move "$1/usr/sbin" "$1/usr/bin"
+move "$1/usr/lib64" "$1/usr/lib"
