@@ -29,6 +29,22 @@ DESTDIR="$PWD/../parts" cmake --install ../server
 mkdir -p "$1/usr/lib"
 mv ../parts/usr/lib/ollama "$1/usr/lib/ollama"
 [ -x "$1/usr/lib/ollama/llama-server" ]
+# The part for graphics chips becomes the package ollama-vulkan
+mkdir ../llama.cpp-vulkan ../shaderc
+tar -xf "$SOURCES/llama.cpp-b13448.tar.gz" -C ../llama.cpp-vulkan --strip-components=1
+tar -xf "$SOURCES/shaderc-2026.5.tar.gz" -C ../shaderc --strip-components=1
+for part in glslang SPIRV-Tools SPIRV-Headers; do
+	dir=../shaderc/third_party/$(echo "$part" | tr A-Z a-z)
+	mkdir -p "$dir"
+	tar -xf "$SOURCES/$part-vulkan-sdk-1.4.370.0.tar.gz" -C "$dir" --strip-components=1
+done
+cmake -S llama/server -B ../vulkan -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr \
+	-DFETCHCONTENT_SOURCE_DIR_LLAMA_CPP="$PWD/../llama.cpp-vulkan" -DFETCHCONTENT_FULLY_DISCONNECTED=ON \
+	-DBUILD_SHARED_LIBS=ON -DGGML_BACKEND_DL=ON -DGGML_NATIVE=OFF -DGGML_OPENMP=OFF -DGGML_VULKAN=ON \
+	-DGGML_VULKAN_SHADERC_SOURCE_DIR="$(cd ../shaderc && pwd)" \
+	-DOLLAMA_RUNNER_DIR=vulkan -DOLLAMA_GPU_BACKEND=vulkan -DOLLAMA_LIB_DIR=lib/ollama -Wno-dev
+cmake --build ../vulkan --target ggml-vulkan
+install -D -m 755 ../vulkan/bin/libggml-vulkan.so "$1/usr/lib/ollama/vulkan/libggml-vulkan.so"
 unset SOURCES
 export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOFLAGS="-mod=vendor -trimpath" GOTOOLCHAIN=local HOME="$PWD/.."
 go build -o ollama -ldflags "-X github.com/ollama/ollama/version.Version=$version -X github.com/ollama/ollama/server.mode=release" .

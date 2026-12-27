@@ -55,3 +55,7 @@ https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.zip#/golang.org+x+term@v0.
 https://proxy.golang.org/golang.org/x/text/@v/v0.44.0.zip#/golang.org+x+text@v0.44.0.zip
 https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip#/google.golang.org+protobuf@v1.36.12.zip
 https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip#/gopkg.in+yaml.v3@v3.0.1.zip
+https://github.com/google/shaderc/archive/v2026.5/shaderc-2026.5.tar.gz
+https://github.com/KhronosGroup/glslang/archive/vulkan-sdk-1.4.370.0/glslang-vulkan-sdk-1.4.370.0.tar.gz
+https://github.com/KhronosGroup/SPIRV-Tools/archive/vulkan-sdk-1.4.370.0/SPIRV-Tools-vulkan-sdk-1.4.370.0.tar.gz
+https://github.com/KhronosGroup/SPIRV-Headers/archive/vulkan-sdk-1.4.370.0/SPIRV-Headers-vulkan-sdk-1.4.370.0.tar.gz

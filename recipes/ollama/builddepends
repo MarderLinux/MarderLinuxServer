@@ -3,4 +3,7 @@ git
 go
 ninja
 patch
+pkgconf
 python
+vulkan-headers
+vulkan-loader
