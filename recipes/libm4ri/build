@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/pkgconfig.patch"
+autoreconf -fi
+./configure $options --enable-thread-safe --enable-openmp
+make -j "$JOBS"
+make DESTDIR="$1" install
