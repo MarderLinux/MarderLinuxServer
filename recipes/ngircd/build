@@ -1,0 +1,3 @@
+./configure $options --without-ident --with-openssl --with-pam --enable-ipv6
+make -j "$JOBS"
+make DESTDIR="$1" install
