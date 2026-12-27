@@ -1,0 +1,15 @@
+gcc-libs
+glibc
+kconfig
+kcoreaddons
+kdbusaddons
+ki18n
+kirigami
+kirigami-addons
+knotifications
+kstatusnotifieritem
+libplasma
+qt6-base
+qt6-declarative
+qt6-multimedia
+qt6-svg

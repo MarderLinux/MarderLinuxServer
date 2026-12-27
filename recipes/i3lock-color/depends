@@ -1,0 +1,9 @@
+cairo
+glibc
+libevdev
+libjpeg-turbo
+libxkbcommon
+pam
+xcb-util-image
+xcb-util-xrm
+xkeyboard-config

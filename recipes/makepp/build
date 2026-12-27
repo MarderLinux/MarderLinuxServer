@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/perl-5.44-goto.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

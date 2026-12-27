@@ -1,2 +1,5 @@
 make -j "$JOBS" PREFIX=/usr
 make PREFIX=/usr DESTDIR="$1" install
+for x in man doc info; do [ ! -d "$1/usr/$x" ] || { mkdir -p "$1/usr/share"; cp -a "$1/usr/$x" "$1/usr/share/"; rm -r "$1/usr/$x"; }; done
+for x in man doc info; do [ ! -d "$1/usr/$x" ] || { mkdir -p "$1/usr/share"; cp -a "$1/usr/$x" "$1/usr/share/"; rm -r "$1/usr/$x"; }; done
+for x in man doc info; do [ ! -d "$1/usr/$x" ] || { mkdir -p "$1/usr/share"; cp -a "$1/usr/$x" "$1/usr/share/"; rm -r "$1/usr/$x"; }; done

@@ -1,0 +1,12 @@
+gcc-libs
+glibc
+kconfigwidgets
+kcoreaddons
+kcrash
+ki18n
+kio
+kwidgetsaddons
+kxmlgui
+purpose
+qt6-base
+zxing-cpp

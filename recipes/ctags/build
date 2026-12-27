@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --disable-external-sort --enable-json --enable-yaml
+make -j "$JOBS"
+make DESTDIR="$1" install

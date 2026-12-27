@@ -1,0 +1,5 @@
+bison
+flex
+openssl
+pkgconf
+python-docutils

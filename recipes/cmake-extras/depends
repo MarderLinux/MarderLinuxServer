@@ -1,3 +1,5 @@
+bash
 cmake
 gcc-libs
 glibc
+python

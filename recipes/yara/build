@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --with-crypto --enable-magic
+make -j "$JOBS"
+make DESTDIR="$1" install

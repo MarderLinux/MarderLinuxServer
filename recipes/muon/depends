@@ -1,0 +1,6 @@
+curl
+gcc-libs
+glibc
+libarchive
+ninja
+pkgconf

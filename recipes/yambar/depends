@@ -1,0 +1,14 @@
+alsa-lib
+fcft
+glibc
+json-c
+libmpdclient
+libyaml
+pipewire
+pixman
+systemd-libs
+tllist
+wayland
+xcb-util
+xcb-util-cursor
+xcb-util-wm

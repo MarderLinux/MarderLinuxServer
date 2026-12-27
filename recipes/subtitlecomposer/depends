@@ -1,0 +1,16 @@
+ffmpeg
+gcc-libs
+glibc
+kauth
+kcodecs
+kconfig
+kconfigwidgets
+kcoreaddons
+ki18n
+kio
+ktextwidgets
+kwidgetsaddons
+kxmlgui
+openal-soft
+qt6-base
+sonnet

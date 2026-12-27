@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+libsndfile
+libx11
+libxext
+lv2

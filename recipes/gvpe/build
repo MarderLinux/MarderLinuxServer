@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/compile-fix.patch"
+./configure $options --enable-cipher=aes-128 --enable-dns
+make -j "$JOBS"
+make DESTDIR="$1" install

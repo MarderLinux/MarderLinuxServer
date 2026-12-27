@@ -1,0 +1,4 @@
+intltool
+meson
+ninja
+pkgconf

@@ -1,0 +1,12 @@
+gcc-libs
+glibc
+gmp
+kconfig
+kcoreaddons
+ki18n
+kirigami
+kunitconversion
+libqalculate
+mpfr
+qt6-base
+qt6-declarative

@@ -1,0 +1,8 @@
+patch -Np1 -i "$recipe/partimage-0.6.9-zlib-1.2.6.patch"
+patch -Np1 -i "$recipe/partimage-0.6.9-common.patch"
+patch -Np1 -i "$recipe/partimage-include-sysmacros.patch"
+patch -Np1 -i "$recipe/Use-SSLv3-by-default.patch"
+patch -Np1 -i "$recipe/openssl-1.1.patch"
+./configure $options --disable-nls
+make -j "$JOBS"
+make DESTDIR="$1" install

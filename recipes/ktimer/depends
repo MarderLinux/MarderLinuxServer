@@ -1,6 +1,7 @@
 gcc-libs
 glibc
 kconfig
+kconfigwidgets
 kdbusaddons
 kdoctools
 ki18n

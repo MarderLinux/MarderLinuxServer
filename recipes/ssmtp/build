@@ -1,0 +1,9 @@
+patch -Np1 -i "$recipe/cast.patch"
+patch -Np1 -i "$recipe/generate_config.patch"
+patch -Np1 -i "$recipe/libcrypto-underlinking.patch"
+patch -Np1 -i "$recipe/inet6-getaddrinfo.patch"
+patch -Np1 -i "$recipe/basename.patch"
+patch -Np1 -i "$recipe/c23.patch"
+./configure $options --enable-ssl --enable-inet6
+make -j "$JOBS"
+make DESTDIR="$1" install

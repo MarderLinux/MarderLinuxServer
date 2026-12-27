@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/drop-libstdcxx-dependency.patch"
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

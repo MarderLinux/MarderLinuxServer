@@ -1,0 +1,6 @@
+bison
+cmake
+extra-cmake-modules
+flex
+ninja
+pkgconf

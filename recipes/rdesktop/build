@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc14-configure.patch"
+patch -Np1 -i "$recipe/rdssl-rkey-get-exp-mod.patch"
+./configure $options --with-sound=libao --disable-smartcard --disable-credssp
+make -j "$JOBS"
+make DESTDIR="$1" install

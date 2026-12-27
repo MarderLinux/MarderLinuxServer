@@ -1,0 +1,12 @@
+cairo
+gcc-libs
+glib
+glibc
+gtk3
+libinput
+libx11
+libxi
+libxrandr
+libxtst
+pugixml
+systemd-libs

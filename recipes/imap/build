@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/fix-linking.patch"
+patch -Np1 -i "$recipe/c-client-2006k_KOLAB_Annotations.patch"
+patch -Np1 -i "$recipe/1006_openssl1.1_autoverify.patch"
+patch -Np1 -i "$recipe/2014_openssl1.1.1_sni.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

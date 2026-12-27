@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-uninitialized.patch"
+./configure $options --without-x
+make -j "$JOBS"
+make DESTDIR="$1" install

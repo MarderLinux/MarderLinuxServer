@@ -1,0 +1,10 @@
+accountsservice
+dconf
+glibc
+gobject-introspection
+gtk3
+iso-codes
+libpulse
+libxkbfile
+systemd-libs
+xkeyboard-config

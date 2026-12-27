@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/zlib-1.2.8-minizip-include.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

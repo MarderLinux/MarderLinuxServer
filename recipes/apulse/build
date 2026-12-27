@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
 	-DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TESTING=OFF -DUSE_BUNDLED_PULSEAUDIO_HEADERS=0 -DBUILD_SHARED_LIBS=True
 cmake --build build --parallel "$JOBS"

@@ -2,4 +2,5 @@ glibc
 libgcrypt
 libpcap
 ncurses
+openssl
 pcre2

@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/gcc13.patch"
+./configure $options --enable-lv2 --disable-cli --disable-sse --without-nls
+make -j "$JOBS"
+make DESTDIR="$1" install

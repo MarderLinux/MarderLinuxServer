@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --enable-shared
+make -j "$JOBS"
+make DESTDIR="$1" install

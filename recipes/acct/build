@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/gcc15.patch"
+./configure $options --enable-linux-multiformat
+make -j "$JOBS"
+make DESTDIR="$1" install

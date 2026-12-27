@@ -1,0 +1,6 @@
+alsa-lib
+gcc-libs
+glibc
+pipewire
+qt6-base
+qt6-svg

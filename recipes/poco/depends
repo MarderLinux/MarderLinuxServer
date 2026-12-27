@@ -1,0 +1,12 @@
+expat
+gcc-libs
+glibc
+libpng
+mariadb
+openssl
+pcre2
+postgresql
+sqlite
+unixodbc
+utf8proc
+zlib

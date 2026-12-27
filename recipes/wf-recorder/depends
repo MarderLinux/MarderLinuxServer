@@ -1,0 +1,7 @@
+ffmpeg
+gcc-libs
+glibc
+libpulse
+mesa
+pipewire
+wayland

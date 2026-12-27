@@ -1,0 +1,13 @@
+curl
+fluidsynth
+fontconfig
+freetype
+gcc-libs
+glibc
+harfbuzz
+icu
+libpng
+lzo
+sdl2-compat
+xz
+zlib

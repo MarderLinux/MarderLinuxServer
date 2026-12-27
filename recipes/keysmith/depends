@@ -1,0 +1,13 @@
+gcc-libs
+glibc
+kdbusaddons
+ki18n
+kirigami
+kirigami-addons
+libsodium
+prison
+qqc2-desktop-style
+qt6-5compat
+qt6-base
+qt6-declarative
+qt6-svg

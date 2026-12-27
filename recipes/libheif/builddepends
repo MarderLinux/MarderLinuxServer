@@ -1,0 +1,5 @@
+cmake
+libde265
+libjpeg-turbo
+libpng
+dav1d

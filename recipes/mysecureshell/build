@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/0001-include-types.h.patch"
+patch -Np1 -i "$recipe/0002-prototype-dostat.patch"
+./configure $options --with-shutfile=/var/lib/misc/sftp.shut
+make -j "$JOBS"
+make DESTDIR="$1" install

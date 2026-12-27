@@ -1,0 +1,8 @@
+patch -Np1 -i "$recipe/CVE-2019-15522.patch"
+patch -Np1 -i "$recipe/CVE-2019-15523.patch"
+patch -Np1 -i "$recipe/fix-format-specifier.patch"
+patch -Np1 -i "$recipe/fix-sqlite-lib-name.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

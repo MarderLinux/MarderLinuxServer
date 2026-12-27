@@ -1,0 +1,5 @@
+flac
+gcc-libs
+glibc
+libpulse
+zlib

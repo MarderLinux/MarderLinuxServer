@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --disable-gtk-doc-html --with-python --disable-rpath --with-python=/usr/bin/python3
+make -j "$JOBS"
+make DESTDIR="$1" install

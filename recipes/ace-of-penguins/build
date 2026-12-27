@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/ace.patch"
+patch -Np1 -i "$recipe/fix-font.patch"
+patch -Np1 -i "$recipe/gcc14.patch"
+patch -Np1 -i "$recipe/gcc15.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

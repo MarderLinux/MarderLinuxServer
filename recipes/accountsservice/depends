@@ -1,0 +1,8 @@
+dbus
+glib
+glibc
+json-c
+libxcrypt
+polkit
+shadow
+systemd

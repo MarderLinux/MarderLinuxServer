@@ -1,0 +1,4 @@
+cairo
+gcc-libs
+glibc
+libsigc++

@@ -1,4 +1,0 @@
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload -Dlibdrm=enabled -Dlibdrm_amdgpu=enabled -Dlibdrm_nouveau=enabled -Ddrm_xe=disabled -Dgtk_doc=true -Dsystemdsystemunitdir=/usr/lib/systemd/system/
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install

@@ -1,0 +1,14 @@
+gcc-libs
+glibc
+kcompletion
+kconfig
+kconfigwidgets
+kcoreaddons
+kcrash
+kdoctools
+ki18n
+kio
+kwidgetsaddons
+kxmlgui
+qt6-base
+qt6-speech

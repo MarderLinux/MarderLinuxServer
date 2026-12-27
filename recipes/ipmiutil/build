@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/ipmiutil-3.0.7-fix-sha256.patch"
+./configure $options --disable-systemd --enable-sha256 --enable-gpl
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/fix-format-string.patch"
+patch -Np1 -i "$recipe/fix-implicit.patch"
+patch -Np1 -i "$recipe/gcc15.patch"
+./configure $options --enable-recursive
+make -j "$JOBS"
+make DESTDIR="$1" install

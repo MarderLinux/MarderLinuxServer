@@ -1,0 +1,6 @@
+glibc
+libevent
+libssh
+msgpack-c
+ncurses
+zlib

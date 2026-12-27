@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/gcc15.patch"
+patch -Np1 -i "$recipe/inline.patch"
+patch -Np1 -i "$recipe/fix-musl-and-strcpy-overflow.patch"
+patch -Np1 -i "$recipe/fix-ctype.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

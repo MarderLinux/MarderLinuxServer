@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-debug=no --disable-builddir --disable-sanitizers
+make -j "$JOBS"
+make DESTDIR="$1" install

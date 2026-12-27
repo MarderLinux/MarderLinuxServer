@@ -1,0 +1,5 @@
+cmake
+ninja
+nlohmann-json
+pkgconf
+python

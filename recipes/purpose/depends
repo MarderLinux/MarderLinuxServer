@@ -1,0 +1,15 @@
+gcc-libs
+glibc
+kcmutils
+kconfig
+kcoreaddons
+ki18n
+kio
+kirigami
+kitemmodels
+knotifications
+kservice
+kwidgetsaddons
+prison
+qt6-base
+qt6-declarative

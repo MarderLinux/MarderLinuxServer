@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --with-gsfontdir=/usr/share/fonts/Type1 --with-fontdir=/usr/share/fonts/Type1 --with-gsfontmap=/usr/share/ghostscript/9.10/lib/Fontmap.GS
+make -j "$JOBS"
+make DESTDIR="$1" install

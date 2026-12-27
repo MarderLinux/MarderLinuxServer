@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc14.patch"
+patch -Np1 -i "$recipe/0001-fix-wrong-math.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/add-missing-setuser-man-page.patch"
+patch -Np1 -i "$recipe/gcc-15.patch"
+patch -Np1 -i "$recipe/use-posix-complaint-functions.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

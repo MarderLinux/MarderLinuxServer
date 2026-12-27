@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/wput-destdir.patch"
+./configure $options --disable-g-switch
+make -j "$JOBS"
+make DESTDIR="$1" install

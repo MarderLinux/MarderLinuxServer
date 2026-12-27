@@ -2,3 +2,4 @@ NOCONFIGURE=1 ./autogen.sh
 ./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install
+rm -r "$1/var/run"

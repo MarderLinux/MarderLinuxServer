@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-chunk-size.patch"
+patch -Np1 -i "$recipe/gnutls.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/rename.patch"
+./configure $options --with-fuse --with-ntfs-3g
+make -j "$JOBS"
+make DESTDIR="$1" install

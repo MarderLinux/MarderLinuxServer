@@ -1,0 +1,11 @@
+bash
+fuse3
+gcc-libs
+glibc
+libjpeg-turbo
+libx11
+libxfixes
+libxrandr
+opus
+pam
+xinit

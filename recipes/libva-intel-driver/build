@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/make_wl_drm_optional.patch"
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload -Dwith_wayland=yes -Dwith_x11=yes
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

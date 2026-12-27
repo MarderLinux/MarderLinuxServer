@@ -1,3 +1,5 @@
+bash
 glibc
 libusb
+python
 systemd-libs

@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/10-posix-close.patch"
+patch -Np1 -i "$recipe/20-u_int-to-uint.patch"
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+./configure $options --with-readline=yes --enable-xspice --enable-cider --enable-openmp --with-ngshared --with-ngshared
+make -j "$JOBS"
+make DESTDIR="$1" install

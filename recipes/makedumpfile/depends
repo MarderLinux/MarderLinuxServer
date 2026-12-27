@@ -1,0 +1,8 @@
+bzip2
+elfutils
+glibc
+kexec-tools
+lzo
+xz
+zlib
+zstd

@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/no-txt-man-pages.patch"
+patch -Np1 -i "$recipe/update-x-sys.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

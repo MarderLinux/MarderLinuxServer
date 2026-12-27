@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/DEFFILEMODE.patch"
+patch -Np1 -i "$recipe/define-byte-order.patch"
+patch -Np1 -i "$recipe/include-pthread.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

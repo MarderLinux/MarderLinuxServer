@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/incompatible-pointer-types.patch"
+patch -Np1 -i "$recipe/incompatible-pointer-types-2.patch"
+patch -Np1 -i "$recipe/missing-prototypes.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --with-gtk3
+make -j "$JOBS"
+make DESTDIR="$1" install

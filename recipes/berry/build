@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix_prefix.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

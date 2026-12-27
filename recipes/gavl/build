@@ -1,0 +1,3 @@
+./configure $options --with-cpuflags=none
+make -j "$JOBS"
+make DESTDIR="$1" install

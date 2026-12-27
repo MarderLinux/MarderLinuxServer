@@ -1,0 +1,9 @@
+alsa-lib
+gcc-libs
+glibc
+lame
+libsamplerate
+libsndfile
+mpg123
+ncurses
+readline

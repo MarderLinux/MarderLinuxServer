@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/uint.patch"
+./configure $options --enable-fcplay
+make -j "$JOBS"
+make DESTDIR="$1" install

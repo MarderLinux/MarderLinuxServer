@@ -1,0 +1,9 @@
+glibc
+gnutls
+libao
+libsamplerate
+libtasn1
+libx11
+libxcursor
+libxrandr
+nettle

@@ -1,0 +1,5 @@
+ffmpeg
+gcc-libs
+glibc
+libjpeg-turbo
+libpng

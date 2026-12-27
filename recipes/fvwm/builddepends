@@ -1,0 +1,5 @@
+autoconf
+automake
+libxslt
+perl
+pkgconf

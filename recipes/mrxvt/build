@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/mrxvt-0.5.4-002-fix-segfault-when-wd-empty.patch"
+patch -Np1 -i "$recipe/gcc-10.patch"
+patch -Np1 -i "$recipe/CVE-2021-33477.patch"
+./configure $options --enable-xft --enable-text-shadow --enable-transparency --enable-smart-resize --enable-menubar --disable-ourstrings --enable-linespace --enable-256colors --enable-xim --enable-thai --enable-greek --enable-cjk --enable-backspace-key --with-save-lines=2048
+make -j "$JOBS"
+make DESTDIR="$1" install

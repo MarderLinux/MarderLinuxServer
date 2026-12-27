@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/openssl-1.1.patch"
+autoreconf -fi
+./configure $options --disable-utmp
+make -j "$JOBS"
+make DESTDIR="$1" install

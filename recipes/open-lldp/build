@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/reopenstdout.patch"
+patch -Np1 -i "$recipe/string-header.patch"
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

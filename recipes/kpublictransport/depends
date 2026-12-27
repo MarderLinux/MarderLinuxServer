@@ -1,0 +1,13 @@
+gcc-libs
+glibc
+ki18n
+kirigami
+kirigami-addons
+kitemmodels
+networkmanager-qt
+protobuf
+qt6-5compat
+qt6-base
+qt6-declarative
+qt6-location
+zlib

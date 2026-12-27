@@ -1,0 +1,5 @@
+glibc
+libinput
+libx11
+systemd-libs
+wayland

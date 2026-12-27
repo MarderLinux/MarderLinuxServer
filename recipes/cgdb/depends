@@ -1,0 +1,5 @@
+gcc-libs
+gdb
+glibc
+ncurses
+readline

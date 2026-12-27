@@ -1,0 +1,7 @@
+cmake
+git
+ninja
+perl
+pkgconf
+python
+qt6-declarative

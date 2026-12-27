@@ -1,0 +1,12 @@
+fribidi
+gcc-libs
+glibc
+harfbuzz
+libunistring
+libwebp
+mpg123
+openssl
+opusfile
+pcre2
+sdl3
+zlib

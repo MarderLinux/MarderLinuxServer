@@ -1,0 +1,8 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload --auto-features=disabled
+meson compile -C build
+DESTDIR="$1" meson install -C build
+if [ -d "$1/etc/bash_completion.d" ]; then
+    mkdir -p "$1/usr/share/bash-completion/completions"
+    mv "$1/etc/bash_completion.d/"* "$1/usr/share/bash-completion/completions/"
+    rmdir "$1/etc/bash_completion.d" "$1/etc" 2>/dev/null || true
+fi

@@ -1,0 +1,3 @@
+./configure $options --with-guis=gtk3 --enable-ssl --enable-visibility
+make -j "$JOBS"
+make DESTDIR="$1" install

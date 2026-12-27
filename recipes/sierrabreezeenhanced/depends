@@ -1,0 +1,12 @@
+gcc-libs
+glibc
+kcmutils
+kconfigwidgets
+kcoreaddons
+kdecoration
+kguiaddons
+ki18n
+kiconthemes
+kwindowsystem
+qt6-5compat
+qt6-base

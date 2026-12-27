@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/sample-config.patch"
+./configure $options --with-logdir=/var/log --with-need-dh=no --with-init-type=openrc --enable-command-args
+make -j "$JOBS"
+make DESTDIR="$1" install

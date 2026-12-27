@@ -1,0 +1,7 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload \
+	-Dqmi=false -Dmbim=false -Dqrtr=false -Dintrospection=false -Dvapi=false -Dman=false -Dgtk_doc=false -Dbash_completion=false \
+	-Dexamples=false -Dtests=false -Dudevdir=/usr/lib/udev -Dsystemdsystemunitdir=/usr/lib/systemd/system \
+	-Ddbus_policy_dir=/usr/share/dbus-1/system.d
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

@@ -1,0 +1,5 @@
+cmake
+libzip
+ncurses
+ninja
+pkgconf

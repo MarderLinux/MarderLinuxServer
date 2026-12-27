@@ -1,0 +1,11 @@
+fontconfig
+freetype
+gcc-libs
+glibc
+libavif
+libjpeg-turbo
+libpng
+libtiff
+libwebp
+libxpm
+zlib

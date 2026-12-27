@@ -1,0 +1,4 @@
+linux-headers
+meson
+ninja
+pkgconf

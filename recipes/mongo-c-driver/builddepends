@@ -1,0 +1,6 @@
+cmake
+libtool
+ninja
+openssl
+pkgconf
+python-sphinx

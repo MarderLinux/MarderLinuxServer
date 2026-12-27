@@ -1,3 +1,3 @@
-./configure $options --enable-release --with-libacl --with-libcap --with-liburing --with-oniguruma
+./configure --prefix=/usr --enable-release --with-libacl --with-libcap --with-liburing --with-oniguruma
 make -j "$JOBS"
 make DESTDIR="$1" install

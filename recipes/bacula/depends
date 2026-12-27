@@ -1,0 +1,9 @@
+acl
+gcc-libs
+glibc
+lzo
+mariadb
+ncurses
+postgresql
+sqlite
+zlib

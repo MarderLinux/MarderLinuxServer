@@ -1,0 +1,7 @@
+cairo
+freetype
+glibc
+harfbuzz
+libxkbcommon
+pango
+wayland

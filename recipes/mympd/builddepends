@@ -1,0 +1,7 @@
+cmake
+gzip
+jq
+libcap
+ninja
+perl
+pkgconf

@@ -1,0 +1,7 @@
+autoconf
+automake
+bison
+flex
+git
+libtool
+pkgconf

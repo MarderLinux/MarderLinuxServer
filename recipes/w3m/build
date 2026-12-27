@@ -1,0 +1,3 @@
+./configure $options --enable-image=fb --with-ssl --disable-nntp --disable-dict --disable-help-cgi --with-imagelib=imlib2 --with-termlib=ncurses --disable-w3mmailer --disable-help-cgi --disable-help-cgi --disable-w3mmailer
+make -j "$JOBS"
+make DESTDIR="$1" install

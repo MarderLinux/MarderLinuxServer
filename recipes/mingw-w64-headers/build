@@ -1,0 +1,3 @@
+./configure $options --enable-sdk=all
+make -j "$JOBS"
+make DESTDIR="$1" install

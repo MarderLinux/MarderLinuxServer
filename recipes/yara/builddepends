@@ -1,0 +1,5 @@
+autoconf
+automake
+flex
+libtool
+pkgconf

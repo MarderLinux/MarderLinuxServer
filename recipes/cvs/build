@@ -1,0 +1,9 @@
+patch -Np1 -i "$recipe/cvs_1.12.13+real-26.patch"
+patch -Np1 -i "$recipe/install-sh.patch"
+patch -Np1 -i "$recipe/mktime-configure.patch"
+patch -Np1 -i "$recipe/getcwd.patch"
+patch -Np1 -i "$recipe/add-libbsd.patch"
+patch -Np1 -i "$recipe/gcc15.patch"
+./configure $options --with-external-zlib --with-tmpdir=/tmp
+make -j "$JOBS"
+make DESTDIR="$1" install

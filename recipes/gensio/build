@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/gensio-install-dir.patch"
+./configure $options --without-go --without-python --without-all-gensios --with-dgram=yes --with-mux=yes --with-net=yes --with-pty=yes --with-serialdev=yes --with-stdio=yes --with-telnet=yes
+make -j "$JOBS"
+make DESTDIR="$1" install

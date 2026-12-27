@@ -1,3 +1,4 @@
 glibc
 libcap-ng
+systemd-libs
 zlib

@@ -1,0 +1,3 @@
+./configure $options --with-drivers=all --disable-rpath
+make -j "$JOBS"
+make DESTDIR="$1" install

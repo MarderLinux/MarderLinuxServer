@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/gcc11.patch"
+./configure $options --enable-imlib2 --disable-nls
+make -j "$JOBS"
+make DESTDIR="$1" install

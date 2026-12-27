@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/libressl.patch"
+patch -Np1 -i "$recipe/ncurses-opaque.patch"
+./configure $options --enable-cookies --enable-local-cgi --enable-ipv6
+make -j "$JOBS"
+make DESTDIR="$1" install

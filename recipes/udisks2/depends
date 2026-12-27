@@ -1,0 +1,11 @@
+acl
+dbus
+dosfstools
+e2fsprogs
+glib
+glibc
+libblockdev
+libgudev
+polkit
+systemd-libs
+util-linux

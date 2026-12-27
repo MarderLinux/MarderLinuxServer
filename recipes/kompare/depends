@@ -1,0 +1,13 @@
+gcc-libs
+glibc
+kcodecs
+kconfig
+kcoreaddons
+kdoctools
+kiconthemes
+kjobwidgets
+kparts
+ktexteditor
+kwidgetsaddons
+libkomparediff2
+qt6-base

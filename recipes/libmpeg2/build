@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/arm-private-symbols.patch"
+patch -Np1 -i "$recipe/arm-textrel.patch"
+patch -Np1 -i "$recipe/gcc-15.patch"
+./configure $options --with-pic --enable-shared
+make -j "$JOBS"
+make DESTDIR="$1" install

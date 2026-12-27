@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/log-hook-syslog.patch"
+patch -Np1 -i "$recipe/config-example.patch"
+patch -Np1 -i "$recipe/bugsnag-panicwrap.patch"
+patch -Np1 -i "$recipe/go-1.26-vet-fix-formatstring-arg.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

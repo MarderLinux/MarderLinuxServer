@@ -1,0 +1,8 @@
+curl
+expat
+glibc
+gnutls
+json-c
+libxml2
+libxslt
+openssl

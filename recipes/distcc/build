@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/distcc-hardened.patch"
+patch -Np1 -i "$recipe/gcc-10.patch"
+patch -Np1 -i "$recipe/dcc_gcc_rewrite_fqn-avoid-heap-corruption.patch"
+./configure $options --without-gtk --disable-Werror --without-libiberty
+make -j "$JOBS"
+make DESTDIR="$1" install

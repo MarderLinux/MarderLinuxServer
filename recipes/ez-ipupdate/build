@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/errno.patch"
+patch -Np1 -i "$recipe/implicit.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-x86_64.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

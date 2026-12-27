@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gnu-source.patch"
+patch -Np1 -i "$recipe/python-3.14.patch"
+./configure $options --enable-atcp --enable-gmcp --enable-option102 --enable-python
+make -j "$JOBS"
+make DESTDIR="$1" install

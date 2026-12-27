@@ -1,0 +1,9 @@
+freetype
+gcc-libs
+glibc
+imlib2
+libxft
+libxinerama
+libxpm
+libxrandr
+libxrender

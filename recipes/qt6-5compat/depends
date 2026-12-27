@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+icu
+qt6-base
+qt6-declarative
+qt6-shadertools

@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/gcc14.patch"
+./configure $options --disable-perllib --disable-bidi
+make -j "$JOBS"
+make DESTDIR="$1" install

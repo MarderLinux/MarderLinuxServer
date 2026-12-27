@@ -1,0 +1,3 @@
+patch -Np1 -i "$recipe/use-system-strlcpy.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

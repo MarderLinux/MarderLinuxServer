@@ -2,3 +2,4 @@ gcc-libs
 glib
 glibc
 gtk3
+libqalculate

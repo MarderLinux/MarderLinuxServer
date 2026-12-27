@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/statserial-1.patch"
+patch -Np1 -i "$recipe/statserial-c.patch"
+patch -Np1 -i "$recipe/makefile.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

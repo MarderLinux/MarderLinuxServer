@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/gross-1.0.1-default-conf.patch"
+patch -Np1 -i "$recipe/gross-grey_tuple.patch"
+patch -Np1 -i "$recipe/gcc15-bool.patch"
+patch -Np1 -i "$recipe/gcc15-conflicting-types.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

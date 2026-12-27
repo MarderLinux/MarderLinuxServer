@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/format-security.patch"
+patch -Np1 -i "$recipe/gcc14-implicit-function-declaration.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

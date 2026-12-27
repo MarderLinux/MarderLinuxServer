@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/0001-allow-command-line-argument-order-used-by-mount-8.patch"
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

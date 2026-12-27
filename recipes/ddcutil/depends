@@ -1,0 +1,11 @@
+acl
+dbus
+glib
+glibc
+i2c-tools
+jansson
+kmod
+libdrm
+libusb
+libxrandr
+systemd-libs

@@ -1,0 +1,11 @@
+boost
+gcc-libs
+glibc
+gmp
+karchive
+kcrash
+ki18n
+kio
+qca
+qt6-base
+solid

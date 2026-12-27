@@ -1,0 +1,5 @@
+dbus
+gcc-libs
+glibc
+libnl
+pcsc-lite

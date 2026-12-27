@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/0001-lirc.org-Remove-non-free-advertising.patch"
+patch -Np1 -i "$recipe/0002-lirc-setup-Fix-crash-on-start-on-missing-lirc.config.patch"
+patch -Np1 -i "$recipe/0010-lirc-add-include-for-major.patch"
+patch -Np1 -i "$recipe/rundir.patch"
+./configure $options --enable-devinput --enable-uinput
+make -j "$JOBS"
+make DESTDIR="$1" install

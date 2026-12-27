@@ -1,0 +1,3 @@
+./configure $options --with-default-sys-path=/usr/share/mk --with-mksrc=/usr/share/mk
+make -j "$JOBS"
+make DESTDIR="$1" install

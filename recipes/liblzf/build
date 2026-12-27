@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/liblzf-3.6-autoconf-20140314.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,14 @@
+gcc-libs
+glibc
+karchive
+kconfig
+kcrash
+kdoctools
+ki18n
+kirigami
+kitemmodels
+knewstuff
+kxmlgui
+qt6-base
+qt6-declarative
+qt6-multimedia

@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/getopt-gcc15.patch"
+./configure $options --without-xkb --without-xft --without-xrandr
+make -j "$JOBS"
+make DESTDIR="$1" install

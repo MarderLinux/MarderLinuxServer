@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/dynamic-link.patch"
+patch -Np1 -i "$recipe/remove-werror.patch"
+./configure $options --enable-fuse --enable-ipv6 --enable-opus --enable-pam --enable-tests --enable-tjpeg --enable-vsock --with-systemdsystemunitdir=/usr/lib/systemd/system
+make -j "$JOBS"
+make DESTDIR="$1" install

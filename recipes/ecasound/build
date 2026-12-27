@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/0001-ecasignalview.cpp-always-use-s-style-format-for-prin.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

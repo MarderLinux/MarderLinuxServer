@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/fish.patch"
+patch -Np1 -i "$recipe/default-layout.patch"
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

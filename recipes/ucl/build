@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/0001-Static-assert.patch"
+./configure $options --enable-shared
+make -j "$JOBS"
+make DESTDIR="$1" install

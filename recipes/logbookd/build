@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/0001-Move-logread-binary-to-sbin.patch"
+patch -Np1 -i "$recipe/0002-Check-text-columns-for-NULL-when-processing-log-mess.patch"
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload -Dfd-activation=true
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

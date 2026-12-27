@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/nc-set-log-level.patch"
+patch -Np1 -i "$recipe/fix-enum-addmember-bigendian.patch"
+./configure $options --enable-shared --enable-extra-tests --enable-large-file-tests
+make -j "$JOBS"
+make DESTDIR="$1" install

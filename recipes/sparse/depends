@@ -1,2 +1,4 @@
 glibc
 libxml2
+perl
+sqlite

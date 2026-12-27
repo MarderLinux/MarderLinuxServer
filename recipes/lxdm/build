@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/fix-msghdr-usage.patch"
+patch -Np1 -i "$recipe/poweroff.patch"
+./configure $options --without-pam --with-xconn=xcb --enable-gtk3
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+./configure $options --disable-rpath --disable-nls --enable-test --enable-openssl-backend --with-docbook-xsl-stylesheets=/usr/share/xml/docbook/xsl-stylesheets --with-libcurl
+make -j "$JOBS"
+make DESTDIR="$1" install

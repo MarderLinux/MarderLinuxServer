@@ -1,0 +1,9 @@
+cmake
+libx11
+libxcb
+libxrandr
+ninja
+pkgconf
+python
+vulkan-headers
+wayland

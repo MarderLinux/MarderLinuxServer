@@ -1,0 +1,6 @@
+dbus
+gcc-libs
+glib
+glibc
+libcap
+systemd-libs

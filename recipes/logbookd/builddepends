@@ -1,0 +1,5 @@
+cmake
+meson
+ninja
+pkgconf
+scdoc
