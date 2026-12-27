@@ -1,0 +1,7 @@
+patch -p1 < "$SOURCES/sasl2-m4.patch"
+patch -p1 < "$SOURCES/time-h-gcc14.patch"
+patch -p1 < "$SOURCES/gcc15.patch"
+autoreconf -fi
+./configure $options --disable-static --disable-gssapi --without-ldap --with-dblib=none
+make -j "$JOBS"
+make DESTDIR="$1" install

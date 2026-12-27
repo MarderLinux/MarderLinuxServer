@@ -1,0 +1,6 @@
+openssl
+libtool
+pkgconf
+autoconf
+automake
+patch
