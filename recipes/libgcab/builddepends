@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+glib
+zlib
+gobject-introspection
+glib-introspection

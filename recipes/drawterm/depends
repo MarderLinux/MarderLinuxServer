@@ -1,0 +1,8 @@
+gcc-libs
+glibc
+libdecor
+libx11
+libxkbcommon
+libxt
+pipewire
+wayland

@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+openssl
+qt6-base
+qt6-tools

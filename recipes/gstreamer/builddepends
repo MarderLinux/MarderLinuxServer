@@ -1,0 +1,7 @@
+bison
+flex
+gettext
+meson
+ninja
+pkgconf
+python

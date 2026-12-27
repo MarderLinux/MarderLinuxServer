@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc14.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --disable-maintainer-mode --enable-lto --enable-vte-2.91 --disable-rpath
+make -j "$JOBS"
+make DESTDIR="$1" install

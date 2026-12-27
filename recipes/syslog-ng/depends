@@ -1,0 +1,14 @@
+curl
+eventlog
+gcc-libs
+glib
+glibc
+hiredis
+ivykis
+json-c
+libdbi
+libmaxminddb
+openssl
+pcre2
+python
+rabbitmq-c

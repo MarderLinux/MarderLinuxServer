@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/CVE-2026-129833.patch"
+patch -Np1 -i "$recipe/CVE-2026-129836.patch"
+patch -Np1 -i "$recipe/CVE-2026-129837.patch"
+./configure $options --disable-rfc3195 --enable-largefile --enable-libcap-ng --enable-gssapi-krb5 --enable-kmsg --enable-usertools --enable-mysql --enable-pgsql --enable-libdbi --enable-snmp --enable-elasticsearch --enable-clickhouse --enable-omhttp --enable-openssl --enable-gnutls --enable-libzstd --enable-mail --disable-imdiag --enable-mmnormalize --enable-mmjsonparse --enable-mmjsontransform --enable-mmaudit --enable-mmanon --enable-mmrm1stspace --enable-mmutf8fix --enable-mmcount --enable-mmsequence --enable-mmdblookup --enable-mmfields --enable-mmpstrucdata --enable-mmaitag --enable-relp --enable-imfile --enable-imdocker --enable-improg --enable-imptcp --enable-impstats --disable-impstats-push --enable-impcap --enable-omprog --enable-omudpspoof --enable-omstdout --enable-pmcisconames --enable-pmciscoios --enable-pmlastmsg --enable-pmnormalize --enable-pmaixforwardedfrom --enable-pmsnare --enable-omruleset --enable-omuxsock --enable-mmsnmptrapd --enable-omotel --enable-imdtls --enable-omdtls --enable-imczmq --enable-omczmq --enable-omrabbitmq --enable-omhiredis --enable-mmkubernetes --enable-mmtaghostname --enable-omkinesis
+make -j "$JOBS"
+make DESTDIR="$1" install

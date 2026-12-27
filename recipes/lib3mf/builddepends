@@ -1,0 +1,4 @@
+cmake
+fast-float
+ninja
+pkgconf

@@ -1,0 +1,13 @@
+gcc-libs
+glibc
+kdoctools
+kguiaddons
+ki18n
+kiconthemes
+kio
+kitemmodels
+ktextwidgets
+kwidgetsaddons
+kxmlgui
+libksane
+qt6-base

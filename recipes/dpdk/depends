@@ -1,0 +1,11 @@
+dtc
+gcc-libs
+glibc
+isa-l
+jansson
+libarchive
+libpcap
+numactl
+openssl
+rdma-core
+zlib

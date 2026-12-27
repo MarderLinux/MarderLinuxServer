@@ -1,0 +1,5 @@
+./configure $options --disable-static --enable-introspection=no
+make -j "$JOBS"
+make DESTDIR="$1" install
+# Linux does not need the helper with rights of root
+chmod a-s "$1/usr/lib/libgtop_server2"

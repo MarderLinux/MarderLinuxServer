@@ -1,0 +1,10 @@
+boost
+gcc-libs
+glibc
+gnutls
+gtk3
+libfilezilla
+libidn
+pugixml
+sqlite
+wxwidgets

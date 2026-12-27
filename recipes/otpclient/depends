@@ -1,0 +1,13 @@
+glibc
+gtk4
+jansson
+libadwaita
+libcotp
+libgcrypt
+libpng
+libqrencode
+libsecret
+libzip
+protobuf
+protobuf-c
+zbar

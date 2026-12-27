@@ -1,0 +1,3 @@
+./configure $options --without-bundled-catch --without-bundled-pegtl --without-dbus --without-polkit --with-crypto-library=sodium --without-bundled-catch --without-bundled-pegtl --with-dbus --with-polkit --with-crypto-library=sodium
+make -j "$JOBS"
+make DESTDIR="$1" install

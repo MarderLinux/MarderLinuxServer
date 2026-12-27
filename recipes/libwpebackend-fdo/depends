@@ -1,0 +1,7 @@
+gcc-libs
+glib
+glibc
+libepoxy
+libwpe
+mesa
+wayland

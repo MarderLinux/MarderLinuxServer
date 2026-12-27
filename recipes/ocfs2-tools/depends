@@ -1,0 +1,7 @@
+e2fsprogs
+glib
+glibc
+libaio
+libtirpc
+ncurses
+readline

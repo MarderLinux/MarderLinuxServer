@@ -1,0 +1,9 @@
+gcc-libs
+glibc
+gnome-desktop
+gtkmm4
+libadwaita
+libgtop
+librsvg
+libxml2
+polkit

@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --enable-opensslcoexist --enable-aesni --enable-intelasm --enable-armasm --enable-sp --enable-sp-asm --enable-bigcache --enable-opensslcoexist --enable-sp --enable-jni --enable-shared --enable-reproducible-build --disable-opensslall --disable-opensslextra --enable-aescbc-length-checks --enable-curve25519 --enable-ed25519 --enable-ed25519-stream --disable-oldtls --enable-base64encode --enable-tlsx --enable-scrypt --enable-examples --enable-keygen --enable-wolfssh
+make -j "$JOBS"
+make DESTDIR="$1" install

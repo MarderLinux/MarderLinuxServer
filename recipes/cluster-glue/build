@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --enable-fatal-warnings=no
+make -j "$JOBS"
+make DESTDIR="$1" install

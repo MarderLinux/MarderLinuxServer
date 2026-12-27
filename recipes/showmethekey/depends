@@ -1,0 +1,7 @@
+glibc
+gtk4
+json-glib
+libadwaita
+libevdev
+libinput
+systemd-libs

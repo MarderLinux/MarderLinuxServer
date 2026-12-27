@@ -1,0 +1,17 @@
+boost
+gcc-libs
+glibc
+gnupg
+gpgme
+gpgmepp
+kcodecs
+kcompletion
+kconfig
+kcoreaddons
+ki18n
+kitemmodels
+kpimtextedit
+kwidgetsaddons
+kwindowsystem
+qgpgme
+qt6-base

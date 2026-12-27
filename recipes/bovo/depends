@@ -1,0 +1,10 @@
+gcc-libs
+glibc
+kcoreaddons
+kcrash
+kdbusaddons
+kdoctools
+kxmlgui
+libkdegames
+qt6-base
+qt6-svg

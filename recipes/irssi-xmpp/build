@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/irssi-1.3-compat.patch"
+patch -Np1 -i "$recipe/g_const_return.patch"
+patch -Np1 -i "$recipe/pointer-comparison.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

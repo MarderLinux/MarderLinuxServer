@@ -1,0 +1,9 @@
+gcc-libs
+glib
+glibc
+gobject-introspection
+libgudev
+libgusb
+openssl
+pixman
+systemd-libs

@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/0001-Fix-cached-thumbnails-not-being-used.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --with-gtk=3 --with-gnu-ld
+make -j "$JOBS"
+make DESTDIR="$1" install

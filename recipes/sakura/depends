@@ -1,0 +1,7 @@
+gettext
+glib
+glibc
+gtk3
+pango
+pcre2
+vte3

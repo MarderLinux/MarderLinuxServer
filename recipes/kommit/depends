@@ -1,0 +1,17 @@
+dolphin
+gcc-libs
+glibc
+kconfigwidgets
+kcoreaddons
+kcrash
+kdbusaddons
+kdoctools
+ki18n
+kio
+ktexteditor
+ktextwidgets
+kxmlgui
+libgit2
+qt6-base
+qt6-charts
+syntax-highlighting

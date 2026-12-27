@@ -1,0 +1,9 @@
+babeltrace
+gcc-libs
+glibc
+kmod
+libxml2
+lttng-ust
+popt
+userspace-rcu
+util-linux

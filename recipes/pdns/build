@@ -1,0 +1,3 @@
+./configure $options --enable-tools --enable-unit-tests --enable-remotebackend-zeromq --with-libcrypto=/usr
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,14 @@
+curl
+fontconfig
+freetype
+gcc-libs
+gdk-pixbuf
+glib
+glibc
+gobject-introspection
+gsettings-desktop-schemas
+gtk3
+json-glib
+libarchive
+libgcab
+yaml

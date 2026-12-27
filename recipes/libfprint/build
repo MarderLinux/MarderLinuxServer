@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/hack-generate-rules-instead-of-hwdb.patch"
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload -Dgtk-examples=false -Ddoc=false -Dudev_hwdb=disabled -Dudev_rules=enabled -Dinstalled-tests=false
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

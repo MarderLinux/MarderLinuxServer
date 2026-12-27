@@ -1,0 +1,7 @@
+autoconf
+automake
+intltool
+libxslt
+pkgconf
+python
+vala

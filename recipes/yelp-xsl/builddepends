@@ -1,0 +1,8 @@
+bash
+intltool
+itstool
+libxml2
+libxslt
+meson
+ninja
+pkgconf

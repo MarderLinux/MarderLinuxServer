@@ -1,0 +1,5 @@
+cairo
+gcc-libs
+glibc
+poppler
+wxwidgets

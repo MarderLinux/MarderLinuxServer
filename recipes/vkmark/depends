@@ -1,0 +1,7 @@
+assimp
+gcc-libs
+glibc
+glm
+vulkan-loader
+wayland
+xcb-util-wm

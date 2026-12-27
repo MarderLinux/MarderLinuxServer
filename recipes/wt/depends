@@ -1,0 +1,13 @@
+boost
+fcgi
+gcc-libs
+glibc
+glu
+graphicsmagick
+harfbuzz
+libharu
+mesa
+pango
+postgresql
+sqlite
+zlib

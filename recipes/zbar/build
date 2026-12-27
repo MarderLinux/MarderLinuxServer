@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --disable-video --without-gtk --without-qt --without-python --without-imagemagick
+make -j "$JOBS"
+make DESTDIR="$1" install

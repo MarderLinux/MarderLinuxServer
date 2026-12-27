@@ -1,0 +1,8 @@
+autoconf
+automake
+bison
+docbook-xml
+docbook-xsl
+libtool
+libxslt
+pkgconf

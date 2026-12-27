@@ -1,0 +1,7 @@
+appstream-glib
+desktop-file-utils
+glibmm
+itstool
+meson
+ninja
+pkgconf

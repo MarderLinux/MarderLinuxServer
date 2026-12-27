@@ -1,0 +1,9 @@
+ffmpeg
+gcc-libs
+glibc
+gsl
+gtk3
+libusb
+portaudio
+systemd-libs
+v4l-utils

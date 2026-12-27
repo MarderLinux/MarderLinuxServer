@@ -1,0 +1,12 @@
+gcc-libs
+giflib
+glibc
+gtk3
+gtkmm3
+libspiro
+libtiff
+libxml2
+pango
+python
+readline
+woff2

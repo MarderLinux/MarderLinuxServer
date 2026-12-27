@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/avoid-bash-in-hivexget.patch"
+./configure $options --disable-rpath --disable-ruby --disable-ocaml
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,9 @@
+dpdk
+fuse3
+gcc-libs
+glibc
+isa-l
+isa-l_crypto
+libaio
+ncurses
+util-linux

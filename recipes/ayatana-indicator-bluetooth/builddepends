@@ -1,0 +1,6 @@
+cmake
+cmake-extras
+intltool
+ninja
+pkgconf
+vala

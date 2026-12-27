@@ -1,0 +1,7 @@
+glib
+glibc
+gtk-layer-shell
+gtk-session-lock
+gtk3
+pam
+wayland

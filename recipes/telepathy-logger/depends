@@ -1,0 +1,7 @@
+dbus-glib
+glib
+glibc
+gobject-introspection
+libxml2
+sqlite
+telepathy-glib

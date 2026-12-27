@@ -1,0 +1,4 @@
+cmake
+ninja
+pkgconf
+python-docutils

@@ -1,0 +1,5 @@
+gdk-pixbuf
+glib
+glibc
+gobject-introspection
+glib-introspection

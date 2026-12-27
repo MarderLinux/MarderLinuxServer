@@ -1,0 +1,6 @@
+dbus
+dbus-glib
+glib
+glibc
+networkmanager
+telepathy-glib

@@ -1,0 +1,13 @@
+cairo
+giflib
+glib
+glibc
+libdrm
+libexif
+libinput
+libjpeg-turbo
+libpng
+libtiff
+libxkbcommon
+motif
+pixman

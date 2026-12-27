@@ -1,0 +1,11 @@
+abseil-cpp
+audit
+dbus
+gcc-libs
+glibc
+libcap-ng
+libqb
+libseccomp
+libsodium
+polkit
+protobuf

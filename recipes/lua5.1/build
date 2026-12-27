@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/lua-5.1-make.patch"
+patch -Np1 -i "$recipe/lua-5.1-module_paths.patch"
+patch -Np1 -i "$recipe/lua-5.1-readline.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

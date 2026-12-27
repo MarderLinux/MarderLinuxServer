@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/python3.patch"
+patch -Np1 -i "$recipe/gcc14.patch"
+patch -Np1 -i "$recipe/gcc14-time-t.patch"
+./configure $options --enable-introspection
+make -j "$JOBS"
+make DESTDIR="$1" install

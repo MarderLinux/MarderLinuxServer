@@ -1,0 +1,6 @@
+autoconf
+automake
+intltool
+libtool
+pkgconf
+vala

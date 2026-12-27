@@ -1,0 +1,8 @@
+gtk3
+glib
+gdk-pixbuf-introspection
+pango-introspection
+at-spi2-core-introspection
+glibc
+gobject-introspection
+glib-introspection

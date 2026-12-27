@@ -1,0 +1,5 @@
+cmake
+ninja
+pkgconf
+potrace
+python-setuptools

@@ -1,0 +1,3 @@
+./configure $options --with-ucdsnmp --without-python
+make -j "$JOBS"
+make DESTDIR="$1" install

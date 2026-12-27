@@ -1,0 +1,12 @@
+fontconfig
+gdk-pixbuf
+glib
+glibc
+gobject-introspection
+gsettings-desktop-schemas
+gtk3
+gtk4
+iso-codes
+libseccomp
+systemd-libs
+xkeyboard-config

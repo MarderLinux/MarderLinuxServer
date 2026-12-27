@@ -1,0 +1,5 @@
+glib
+glibc
+gobject-introspection
+libgee
+ncurses

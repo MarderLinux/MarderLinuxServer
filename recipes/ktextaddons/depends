@@ -1,0 +1,11 @@
+gcc-libs
+glibc
+karchive
+kconfigwidgets
+kcoreaddons
+ki18n
+kio
+kxmlgui
+qt6-base
+qtkeychain
+syntax-highlighting

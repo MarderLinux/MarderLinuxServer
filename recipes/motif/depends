@@ -1,0 +1,12 @@
+gcc-libs
+glibc
+libpng
+libx11
+libxcursor
+libxext
+libxft
+libxmu
+libxpm
+libxrandr
+libxt
+xbitmaps

@@ -1,0 +1,7 @@
+glib
+glibc
+gobject-introspection
+gsettings-desktop-schemas
+gtk3
+hicolor-icon-theme
+libgee

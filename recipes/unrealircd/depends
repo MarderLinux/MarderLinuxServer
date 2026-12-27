@@ -1,0 +1,9 @@
+argon2
+c-ares
+curl
+glibc
+jansson
+libnsl
+libsodium
+openssl
+pcre2

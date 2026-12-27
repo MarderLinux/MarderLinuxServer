@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/eventfd.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

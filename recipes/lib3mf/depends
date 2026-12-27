@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+libzip
+openssl
+util-linux
+zlib

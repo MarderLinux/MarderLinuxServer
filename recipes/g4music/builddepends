@@ -1,0 +1,6 @@
+cmake
+desktop-file-utils
+meson
+ninja
+pkgconf
+vala

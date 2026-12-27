@@ -1,0 +1,11 @@
+enet
+faad2
+gcc-libs
+glibc
+libarchive
+libepoxy
+libslirp
+qt6-base
+qt6-multimedia
+sdl2-compat
+wayland

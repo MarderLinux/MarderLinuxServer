@@ -1,0 +1,4 @@
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload -Db_lto=true -Dappchooser=enabled -Ddatarootdir=/usr/lib/pkgconfig -Ddbus-service-dir=/usr/share/dbus-1/services/ -Dlockdown=enabled -Dsettings=enabled -Dwallpaper=enabled
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

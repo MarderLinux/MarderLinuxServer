@@ -1,0 +1,3 @@
+./configure $options --with-startup-path=/usr/share/vile --with-builtin-filters --with-screen=ncursesw --with-perl --without-x --with-ncurses --enable-plugins --disable-stripping --with-locale --with-iconv --with-startup-path=/usr/share/xvile --with-builtin-filters --with-screen=X11 --with-perl --with-x --with-xpm --enable-freetype --enable-colored-menus --enable-plugins --disable-stripping --with-locale --with-iconv
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,9 @@
+meson
+ninja
+pkgconf
+python
+gobject-introspection
+glib-introspection
+harfbuzz
+glib
+freetype

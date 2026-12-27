@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-gst-glib-gen_mak.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

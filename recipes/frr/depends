@@ -1,0 +1,14 @@
+bash
+c-ares
+elfutils
+gcc-libs
+glibc
+iproute2
+json-c
+libcap
+libyang
+net-snmp
+protobuf-c
+python
+readline
+rtrlib

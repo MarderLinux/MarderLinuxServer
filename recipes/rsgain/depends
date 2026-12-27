@@ -1,0 +1,8 @@
+ffmpeg
+fmt
+gcc-libs
+glibc
+inih
+libebur128
+taglib
+zlib

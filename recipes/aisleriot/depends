@@ -1,0 +1,8 @@
+gcc-libs
+glibc
+gmp
+gtk3
+guile
+libcanberra
+librsvg
+libxml2

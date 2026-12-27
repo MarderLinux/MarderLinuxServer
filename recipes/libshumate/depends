@@ -1,0 +1,6 @@
+glibc
+gobject-introspection
+gtk4
+json-glib
+libsoup3
+protobuf-c

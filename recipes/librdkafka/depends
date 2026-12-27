@@ -1,0 +1,8 @@
+curl
+cyrus-sasl
+gcc-libs
+glibc
+lz4
+rapidjson
+zlib
+zstd

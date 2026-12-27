@@ -1,0 +1,5 @@
+gengetopt
+glibc
+openssl
+pcsc-lite
+zlib

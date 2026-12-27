@@ -1,0 +1,16 @@
+aml
+cyrus-sasl
+ffmpeg
+glibc
+gnutls
+libdrm
+libgcrypt
+libjpeg-turbo
+libpng
+libxkbcommon
+lzo
+mesa
+openssl
+pixman
+wayland
+zlib

@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/eggdrop-langdir.patch"
+patch -Np1 -i "$recipe/utf8.patch"
+./configure $options --with-tcllib=/usr/lib/libtcl8.6.so --with-tclinc=/usr/include/tcl.h
+make -j "$JOBS"
+make DESTDIR="$1" install

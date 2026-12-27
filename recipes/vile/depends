@@ -1,0 +1,10 @@
+fontconfig
+freetype
+gcc-libs
+glibc
+libx11
+libxft
+libxpm
+libxt
+ncurses
+perl

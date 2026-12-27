@@ -1,0 +1,3 @@
+./configure $options --without-dbus --disable-manualupdatecheck --disable-autoupdatecheck
+make -j "$JOBS"
+make DESTDIR="$1" install

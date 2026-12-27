@@ -1,0 +1,12 @@
+patch -Np1 -i "$recipe/fix-memmove.patch"
+patch -Np1 -i "$recipe/disable_upgrade.patch"
+patch -Np1 -i "$recipe/more-imageprocessor-removes.patch"
+patch -Np1 -i "$recipe/no-empty-glob.patch"
+patch -Np1 -i "$recipe/add-missing-headers-and-macros.patch"
+patch -Np1 -i "$recipe/add-missing-prototypes.patch"
+patch -Np1 -i "$recipe/dont-return-value-from-void-func.patch"
+patch -Np1 -i "$recipe/use-correct-macro.patch"
+patch -Np1 -i "$recipe/hplip-no-urlopener.patch"
+./configure $options --disable-doc-build --disable-gui-build --disable-fax-build --disable-imageProcessor-build --enable-cups-drv-install --enable-cups-ppd-install
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+./configure $options --enable-conduits --enable-libusb --with-libiconv --with-libpng --enable-xsltproc
+make -j "$JOBS"
+make DESTDIR="$1" install

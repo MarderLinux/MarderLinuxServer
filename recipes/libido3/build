@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/ubuntu-private.patch"
+autoreconf -fi
+./configure $options --disable-ubuntu-private-api
+make -j "$JOBS"
+make DESTDIR="$1" install

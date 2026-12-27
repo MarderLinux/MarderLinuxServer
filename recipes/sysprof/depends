@@ -1,0 +1,12 @@
+dex
+elfutils
+gcc-libs
+glib
+glibc
+gtk4
+json-glib
+libadwaita
+libpanel
+libunwind
+polkit
+systemd-libs

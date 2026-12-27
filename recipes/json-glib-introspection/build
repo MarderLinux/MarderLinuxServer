@@ -1,0 +1,18 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dintrospection=enabled -Ddocumentation=disabled -Dman=false -Dtests=false -Dinstalled_tests=false
+meson compile -C build -j "$JOBS"
+meson install -C build --destdir "$1" --no-rebuild
+python3 - "$1" <<'PY'
+import os, pathlib, sys
+root = pathlib.Path(sys.argv[1])
+for base, dirs, files in os.walk(root, topdown=False):
+    for name in files:
+        p = pathlib.Path(base) / name
+        if not p.name.endswith((".gir", ".typelib")):
+            p.unlink()
+    for name in dirs:
+        p = pathlib.Path(base) / name
+        if p.is_symlink():
+            p.unlink()
+        elif not any(p.iterdir()):
+            p.rmdir()
+PY

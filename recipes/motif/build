@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --disable-/--without- --disable-demos --disable-tests --without-jpeg
+make -j "$JOBS"
+make DESTDIR="$1" install

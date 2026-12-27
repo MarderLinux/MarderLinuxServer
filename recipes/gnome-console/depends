@@ -1,0 +1,9 @@
+dbus
+glib
+glibc
+gsettings-desktop-schemas
+gtk4
+libadwaita
+libgtop
+pcre2
+vte3

@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-build.patch"
+patch -Np1 -i "$recipe/nedit-5.7-missingargs.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

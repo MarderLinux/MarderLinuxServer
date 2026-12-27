@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/json-c-0.14.patch"
+./configure $options --enable-tests
+make -j "$JOBS"
+make DESTDIR="$1" install

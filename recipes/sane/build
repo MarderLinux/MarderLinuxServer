@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/include.patch"
+patch -Np1 -i "$recipe/pidfile.patch"
+patch -Np1 -i "$recipe/check.patch"
+./configure $options --with-usb --enable-avahi --disable-rpath --disable-locking
+make -j "$JOBS"
+make DESTDIR="$1" install

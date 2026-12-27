@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/net-dns-1.49.patch"
+patch -Np1 -i "$recipe/net-dns-1.53.patch"
+patch -Np1 -i "$recipe/cast.patch"
+./configure $options --with-rundir=/run --enable-fast-install
+make -j "$JOBS"
+make DESTDIR="$1" install

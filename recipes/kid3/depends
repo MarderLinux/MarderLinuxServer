@@ -1,0 +1,15 @@
+chromaprint
+ffmpeg
+flac
+gcc-libs
+glibc
+id3lib
+libvorbis
+qt6-base
+qt6-declarative
+qt6-multimedia
+qt6-svg
+qt6-tools
+readline
+taglib
+zlib

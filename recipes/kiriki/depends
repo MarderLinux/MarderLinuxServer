@@ -1,0 +1,13 @@
+gcc-libs
+glibc
+kconfig
+kconfigwidgets
+kcoreaddons
+kcrash
+kdbusaddons
+kdoctools
+ki18n
+kiconthemes
+kxmlgui
+libkdegames
+qt6-base

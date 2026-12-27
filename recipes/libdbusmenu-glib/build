@@ -1,0 +1,3 @@
+./configure $options --disable-dumper --enable-tests --enable-vala --enable-introspection
+make -j "$JOBS"
+make DESTDIR="$1" install

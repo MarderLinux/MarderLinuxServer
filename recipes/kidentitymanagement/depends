@@ -1,0 +1,14 @@
+gcc-libs
+glibc
+kcodecs
+kcompletion
+kconfig
+kcoreaddons
+kiconthemes
+kio
+kirigami-addons
+kpimtextedit
+ktextwidgets
+kxmlgui
+qt6-base
+qt6-declarative

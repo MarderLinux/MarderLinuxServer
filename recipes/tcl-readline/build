@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/manpage.patch"
+patch -Np1 -i "$recipe/gcc15.patch"
+./configure $options --without-tk
+make -j "$JOBS"
+make DESTDIR="$1" install

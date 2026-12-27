@@ -1,0 +1,7 @@
+bash
+openssl
+patchelf
+pkgconf
+python
+python-pip
+python-setuptools

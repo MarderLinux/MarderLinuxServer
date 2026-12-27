@@ -1,0 +1,10 @@
+meson
+ninja
+pkgconf
+python
+gettext
+glibc
+glib
+gtk3
+gtk3-introspection
+libxml2

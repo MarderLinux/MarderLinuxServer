@@ -1,0 +1,6 @@
+dbus
+glibc
+gnome-desktop
+gsettings-desktop-schemas
+gtk3
+xdg-desktop-portal

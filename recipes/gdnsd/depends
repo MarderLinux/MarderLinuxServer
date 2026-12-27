@@ -1,0 +1,6 @@
+glibc
+libcap
+libevdev
+libmaxminddb
+libsodium
+userspace-rcu

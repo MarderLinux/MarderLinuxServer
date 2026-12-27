@@ -1,0 +1,8 @@
+gcc-libs
+glibc
+gspell
+gtkmm4
+libadwaita
+libsecret
+libxslt
+util-linux

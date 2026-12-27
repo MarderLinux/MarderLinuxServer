@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/cmdline.patch"
+autoreconf -fi
+./configure $options --with-openssl --with-poll --enable-binstatusfile --enable-statusfile --enable-chillixml --enable-ipwhitelist --enable-redirinject --enable-redirdnsreq --enable-redirinject --enable-debug --enable-debug2 --enable-miniportal --enable-sessgarden --enable-shared --enable-chilliredir --enable-chilliscript --enable-layer3 --enable-dhcpopt --enable-largelimits
+make -j "$JOBS"
+make DESTDIR="$1" install

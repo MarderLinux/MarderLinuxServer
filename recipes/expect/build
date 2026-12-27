@@ -1,0 +1,13 @@
+patch -Np1 -i "$recipe/07-file-handle.patch"
+patch -Np1 -i "$recipe/09-unsafe-traps.patch"
+patch -Np1 -i "$recipe/10-manpage.patch"
+patch -Np1 -i "$recipe/12-fdout.patch"
+patch -Np1 -i "$recipe/22-segfault-with-stubs.patch"
+patch -Np1 -i "$recipe/24-format.patch"
+patch -Np1 -i "$recipe/expect-5.45.4-covscan-fixes.patch"
+patch -Np1 -i "$recipe/expect-c99.patch"
+patch -Np1 -i "$recipe/expect-configure-c99.patch"
+patch -Np1 -i "$recipe/gcc15.patch"
+./configure $options --with-tcl=/usr/lib --with-tclinclude=/usr/include --disable-rpath
+make -j "$JOBS"
+make DESTDIR="$1" install

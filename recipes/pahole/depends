@@ -1,0 +1,5 @@
+elfutils
+glibc
+libbpf
+libdwarf
+zlib

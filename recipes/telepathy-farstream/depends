@@ -1,0 +1,5 @@
+dbus-glib
+farstream
+glibc
+gobject-introspection
+telepathy-glib

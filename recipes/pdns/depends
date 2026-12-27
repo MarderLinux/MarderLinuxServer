@@ -1,0 +1,17 @@
+boost
+curl
+gcc-libs
+geoip
+glibc
+krb5
+libmaxminddb
+libsodium
+lmdb
+mariadb
+openldap
+postgresql
+protobuf
+sqlite
+unixodbc
+yaml-cpp
+zeromq

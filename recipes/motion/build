@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --without-pgsql --without-mysql --without-sqlite3 --without-optimizecpu
+make -j "$JOBS"
+make DESTDIR="$1" install

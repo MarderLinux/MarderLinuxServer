@@ -1,0 +1,14 @@
+cairo
+file
+gcc-libs
+glibc
+hyprutils
+libdrm
+libheif
+libjpeg-turbo
+libjxl
+libpng
+librsvg
+libwebp
+mesa
+pixman

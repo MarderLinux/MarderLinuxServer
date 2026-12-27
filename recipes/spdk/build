@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/isal.patch"
+patch -Np1 -i "$recipe/remove-stupid.patch"
+./configure $options --with-shared --with-dpdk --with-system-isal --without-crypto
+make -j "$JOBS"
+make DESTDIR="$1" install

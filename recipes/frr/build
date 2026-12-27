@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/allow-invalid-nlri-attributes.patch"
+autoreconf -fi
+./configure $options --with-moduledir=/usr/lib/frr/modules --disable-dependency-tracking --enable-rpki --with-libpam --enable-doc --enable-doc-html --enable-snmp --enable-fpm --disable-protobuf --disable-zeromq --enable-ospfapi --enable-bgp-vnc --enable-multipath=256 --enable-vty-group=frrvty --enable-configfile-mask=0640 --enable-logfile-mask=0640
+make -j "$JOBS"
+make DESTDIR="$1" install

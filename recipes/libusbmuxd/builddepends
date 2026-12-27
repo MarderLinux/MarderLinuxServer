@@ -1,0 +1,5 @@
+libplist
+libimobiledevice-glue
+autoconf
+automake
+libtool

@@ -1,0 +1,14 @@
+avahi
+curl
+gcc-libs
+glibc
+libgphoto2
+libieee1284
+libjpeg-turbo
+libpng
+libtiff
+libusb
+libxml2
+net-snmp
+poppler
+v4l-utils

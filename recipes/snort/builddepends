@@ -1,0 +1,4 @@
+bison
+cmake
+ninja
+pkgconf
