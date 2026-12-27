@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/bacula-7.4.0-path-mounted.patch"
+patch -Np1 -i "$recipe/bacula-11.0.6-pthread-double-detach-fix.patch"
+patch -Np1 -i "$recipe/termios.patch"
+./configure $options --with-subsys-dir=/run/lock/subsys --enable-largefile --enable-smartalloc --disable-nls --with-openssl=/usr/include/openssl --with-postgresql --with-mysql --with-sqlite3 --with-fd-user=root --with-fd-group=root --with-sbin-perm=0755
+make -j "$JOBS"
+make DESTDIR="$1" install
+rmdir "$1/tmp"
