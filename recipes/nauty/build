@@ -1,0 +1,3 @@
+./configure $options --enable-generic
+make -j "$JOBS"
+make DESTDIR="$1" install
