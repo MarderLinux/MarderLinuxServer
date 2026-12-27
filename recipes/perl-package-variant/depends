@@ -1,0 +1,6 @@
+perl
+perl-import-into
+perl-module-runtime
+perl-moo
+perl-strictures
+perl-test-fatal
