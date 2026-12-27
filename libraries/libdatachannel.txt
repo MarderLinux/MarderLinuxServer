@@ -1,7 +1,3 @@
-status: failed
-version: 0.24.8-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-plog is not installed
+status: ok
+version: 0.24.8-2
+package: libdatachannel-0.24.8-2-x86_64.emperor.tar.zst, 903147 bytes, 44 files
