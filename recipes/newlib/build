@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/0001-msp430-enable-syscalls.patch"
+patch -Np1 -i "$recipe/0002-or1k-missing-include.patch"
+./configure $options --disable-newlib-fseek-optimization --disable-newlib-fvwrite-in-streamio --disable-newlib-supplied-syscalls --disable-newlib-unbuf-stream-opt --disable-newlib-wide-orient --disable-nls --enable-lite-exit --enable-newlib-global-atexit --enable-newlib-nano-formatted-io --enable-newlib-nano-malloc --enable-newlib-reent-small --enable-newlib-retargetable-locking --disable-newlib-supplied-syscalls --disable-nls --enable-newlib-io-c99-formats --enable-newlib-io-long-long --enable-newlib-register-fini --enable-newlib-retargetable-locking
+make -j "$JOBS"
+make DESTDIR="$1" install
