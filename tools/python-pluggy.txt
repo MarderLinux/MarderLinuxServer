@@ -1,0 +1,3 @@
+status: ok
+version: 1.6.0-3
+package: python-pluggy-1.6.0-3-any.emperor.tar.zst, 17198 bytes, 11 files

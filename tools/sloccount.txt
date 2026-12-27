@@ -1,50 +1,15 @@
-status: failed
-version: 2.26-1
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-gcc -Wall c_count.c -o c_count
-gcc -Wall lexcount1.c -o lexcount1
-flex -Cfe -t pascal_count.l > pascal_count.c
-gcc -Wall php_count.c -o php_count
-flex -Cfe -t jsp_count.l > jsp_count.c
-gcc -Wall ml_count.c -o ml_count
-gcc -Wall pascal_count.c -o pascal_count
-gcc -Wall jsp_count.c -o jsp_count
-cp -p c_count java_count
-<stdout>:1331:16: warning: 'input' defined but not used [-Wunused-function]
-<stdout>:1396:16: warning: 'input' defined but not used [-Wunused-function]
-install ada_count asm_count awk_count break_filelist cobol_count compute_all compute_sloc_lang count_extensions count_unknown_ext csh_count exp_count fortran_count f90_count generic_count get_sloc get_sloc_details haskell_count lex_count lisp_count make_filelists makefile_count modula3_count objc_count perl_count print_sum python_count ruby_count sed_count sh_count show_filecount sloccount sql_cou
-install -d /build/work/sloccount/stage/usr/share/man/man1
-install sloccount.1.gz /build/work/sloccount/stage/usr/share/man/man1
-install -d /build/work/sloccount/stage/usr/share/doc/sloccount
-install sloccount.html README TODO ChangeLog /build/work/sloccount/stage/usr/share/doc/sloccount
-/build/output/sloccount-2.26-1-x86_64.emperor.tar.zst
-== test in a clean system
-  perl 5.44.0-1
-  sloccount 2.26-1
-2 packages, 16.0 MB to fetch at most
-Installing perl 5.44.0-1
-Installing sloccount 2.26-1
-Installed without conflicts.
-missing program: /usr/bin/ada_count needs /bin/sh
-missing program: /usr/bin/awk_count needs /bin/sh
-missing program: /usr/bin/compute_all needs /bin/sh
-missing program: /usr/bin/compute_sloc_lang needs /bin/sh
-missing program: /usr/bin/count_unknown_ext needs /bin/sh
-missing program: /usr/bin/csh_count needs /bin/sh
-missing program: /usr/bin/exp_count needs /bin/sh
-missing program: /usr/bin/lisp_count needs /bin/sh
-missing program: /usr/bin/make_filelists needs /bin/sh
-missing program: /usr/bin/makefile_count needs /bin/sh
-missing program: /usr/bin/ruby_count needs /bin/sh
-missing program: /usr/bin/sed_count needs /bin/sh
-missing program: /usr/bin/sh_count needs /bin/sh
-missing program: /usr/bin/show_filecount needs /bin/sh
-missing program: /usr/bin/sloccount needs /bin/sh
-missing program: /usr/bin/tcl_count needs /bin/sh
-Add the packages with these files to depends.
+status: ok
+version: 2.26-2
+package: sloccount-2.26-2-x86_64.emperor.tar.zst, 106187 bytes, 46 files
+program: /usr/bin/ada_count --version gives 0: 0 --version
+program: /usr/bin/asm_count --version gives 0: readline() on closed filehandle CURRENTFILE at /usr/bin/asm_count line 83.
+program: /usr/bin/awk_count --version gives 0: 0 --version
+program: /usr/bin/break_filelist --version gives 1: Error: No directory names given.
+program: /usr/bin/c_count --version gives 139: 
+program: /usr/bin/cobol_count --version gives 0: 0 --version
+program: /usr/bin/compute_all --version gives 0: 
+program: /usr/bin/compute_sloc_lang --version gives 0: 
+program: /usr/bin/count_extensions --version gives 0: Can't open --version: No such file or directory at /usr/bin/count_extensions line 37.
+program: /usr/bin/count_unknown_ext --version gives 127: /usr/bin/count_unknown_ext: line 30: find: command not found
+program: /usr/bin/csh_count --version gives 0: 0 --version
+program: /usr/bin/exp_count --version gives 0: 0 --version

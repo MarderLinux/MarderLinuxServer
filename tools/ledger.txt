@@ -1,0 +1,124 @@
+status: failed
+version: 3.4.1-1
+failed at: test in a clean system
+
+-- Installing: /build/work/ledger/stage/usr/share/contrib/ti
+-- Installing: /build/work/ledger/stage/usr/share/contrib/repl.sh
+-- Installing: /build/work/ledger/stage/usr/share/contrib/trend
+-- Installing: /build/work/ledger/stage/usr/share/contrib/ledger-du
+-- Installing: /build/work/ledger/stage/usr/share/contrib/raw
+-- Installing: /build/work/ledger/stage/usr/share/contrib/raw/dotemacs.el
+-- Installing: /build/work/ledger/stage/usr/share/contrib/raw/README
+-- Installing: /build/work/ledger/stage/usr/share/contrib/raw/ledger-shell-environment-functions
+-- Installing: /build/work/ledger/stage/usr/share/contrib/raw/VerifyImages.sh
+-- Installing: /build/work/ledger/stage/usr/share/contrib/raw/MetadataExample.dat
+-- Installing: /build/work/ledger/stage/usr/share/contrib/raw/GenerateLatexExpeneseReport.pl
+-- Installing: /build/work/ledger/stage/usr/share/contrib/raw/ledger-matching.el
+-- Installing: /build/work/ledger/stage/usr/share/contrib/getquote.pl
+-- Installing: /build/work/ledger/stage/usr/share/contrib/html
+-- Installing: /build/work/ledger/stage/usr/share/contrib/html/README
+-- Installing: /build/work/ledger/stage/usr/share/contrib/html/ledger.xsl
+-- Installing: /build/work/ledger/stage/usr/share/contrib/tc
+-- Installing: /build/work/ledger/stage/usr/share/contrib/entry
+-- Installing: /build/work/ledger/stage/usr/share/contrib/ledger-completion.bash
+-- Installing: /build/work/ledger/stage/usr/share/contrib/iso4127-commodities
+-- Installing: /build/work/ledger/stage/usr/share/contrib/iso4127-commodities/iso4217ledger.xsl
+-- Installing: /build/work/ledger/stage/usr/share/contrib/iso4127-commodities/iso4217ledger.sh
+-- Installing: /build/work/ledger/stage/usr/share/contrib/bal
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/README
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/general-ledger-report.plx
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/fund-report.plx
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/ooolib2
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/ooolib2/__init__.py
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/demo.sh
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/GPLv3
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/bank-reconcilation.plx
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/csv2ods.py
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/non-profit-test-data_chart-of-accounts.csv
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Blah
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Blah/Expenses
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Blah/Expenses/hosting
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Blah/Expenses/hosting/AprilHostingReceipt.pdf
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Blah/Expenses/hosting/april-invoice.pdf
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Foo
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Foo/earmark-record.txt
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Foo/Invoices
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Foo/Invoices/Invoice20100101.pdf
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Foo/Expenses
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Foo/Expenses/hosting
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Foo/Expenses/hosting/AprilHostingReceipt.txt
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Projects/Foo/Expenses/hosting/AprilHostingReceipt.pdf
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/non-profit-test-data_general-ledger.ods
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/non-profit-test-data.ledger
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/non-profit-test-data_MANIFEST
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Financial
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Financial/BankStuff
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Financial/BankStuff/bank-statement.pdf
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Financial/Invoices
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Financial/Invoices/Invoice20110510.pdf
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/tests/Financial/Invoices/Invoice20110510.txt
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/summary-reports.plx
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/unpaid-accruals-report.plx
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/cash-receipts-and-disbursments-journals.plx
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/readcsv.py
+-- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/LICENSE
+-- Installing: /build/work/ledger/stage/usr/share/contrib/bal-huquq
+-- Installing: /build/work/ledger/stage/usr/share/contrib/getquote-uk.py
+/build/output/ledger-3.4.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  bzip2 1.0.8-1
+  icu 78.3-1
+  openssl 3.5.10-1
+  xz 5.8.5-1
+  zlib 1.4-1
+  zstd 1.6.0-1
+  boost 1.92.0-2
+  gmp 6.3.0-1
+  mpfr 4.2.2-1
+  ledger 3.4.1-1
+11 packages, 37.6 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing bzip2 1.0.8-1
+Installing icu 78.3-1
+Installing openssl 3.5.10-1
+Installing xz 5.8.5-1
+Installing zlib 1.4-1
+Installing zstd 1.6.0-1
+Installing boost 1.92.0-2
+Installing gmp 6.3.0-1
+Installing mpfr 4.2.2-1
+Installing ledger 3.4.1-1
+Installed without conflicts.
+missing library: /usr/bin/ledger
+/usr/bin/ledger: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libledger.so.3
+/usr/lib/libledger.so.3: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing program: /usr/share/contrib/bal needs /bin/sh
+missing program: /usr/share/contrib/bal-huquq needs /bin/sh
+missing program: /usr/share/contrib/entry needs /bin/sh
+missing program: /usr/share/contrib/getquote-uk.py needs /usr/bin/python3
+missing program: /usr/share/contrib/getquote.pl needs /usr/bin/perl
+missing program: /usr/share/contrib/iso4127-commodities/iso4217ledger.sh needs /bin/sh
+missing program: /usr/share/contrib/ledger-du needs /usr/bin/python3
+missing program: /usr/share/contrib/non-profit-audit-reports/bank-reconcilation.plx needs /usr/bin/perl
+missing program: /usr/share/contrib/non-profit-audit-reports/cash-receipts-and-disbursments-journals.plx needs /usr/bin/perl
+missing program: /usr/share/contrib/non-profit-audit-reports/csv2ods.py needs /usr/bin/python3
+missing program: /usr/share/contrib/non-profit-audit-reports/demo.sh needs /bin/sh
+missing program: /usr/share/contrib/non-profit-audit-reports/fund-report.plx needs /usr/bin/perl
+missing program: /usr/share/contrib/non-profit-audit-reports/general-ledger-report.plx needs /usr/bin/perl
+missing program: /usr/share/contrib/non-profit-audit-reports/readcsv.py needs /usr/bin/python3
+missing program: /usr/share/contrib/non-profit-audit-reports/summary-reports.plx needs /usr/bin/perl
+missing program: /usr/share/contrib/non-profit-audit-reports/unpaid-accruals-report.plx needs /usr/bin/perl
+missing program: /usr/share/contrib/raw/GenerateLatexExpeneseReport.pl needs /usr/bin/perl
+missing program: /usr/share/contrib/raw/VerifyImages.sh needs /bin/sh
+missing program: /usr/share/contrib/repl.sh needs /bin/bash
+missing program: /usr/share/contrib/report needs /bin/sh
+missing program: /usr/share/contrib/tc needs /bin/sh
+missing program: /usr/share/contrib/ti needs /bin/sh
+missing program: /usr/share/contrib/to needs /bin/sh
+missing program: /usr/share/contrib/trend needs /bin/sh
+Add the packages with these files to depends.
