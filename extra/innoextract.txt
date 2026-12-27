@@ -25,7 +25,7 @@ failed at: build
 -- Checking compiler flag: -Wno-maybe-uninitialized
 -- Checking linker flag: -Wl,--as-needed
 -- Checking compiler flag: -ffast-math
--- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Found Doxygen: /usr/bin/doxygen (found version "1.18.0") found components: doxygen missing components: dot
 CMake Warning (policy) at cmake/StyleCheck.cmake:20 (find_package):
   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
@@ -85,7 +85,7 @@ Configuration:
  - File time precision: nanoseconds
  - Charset conversion: iconv, builtin
 
--- Configuring done (5.3s)
+-- Configuring done (6.8s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:

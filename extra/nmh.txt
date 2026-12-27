@@ -1,124 +1,15 @@
-status: failed
+status: ok
 version: 1.8-1
-failed at: test in a clean system
-
-cc  -O2 -pipe -Wall -Wextra   -o uip/rmm uip/rmm.o sbr/libmh.a  
-cc  -O2 -pipe -Wall -Wextra   -o uip/scan uip/scan.o uip/scansbr.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/send uip/send.o uip/sendsbr.o uip/annosbr.o uip/distsbr.o uip/aliasbr.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/show uip/show.o uip/mhlsbr.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/sortm uip/sortm.o sbr/libmh.a  
-cc  -O2 -pipe -Wall -Wextra   -o uip/whatnow uip/whatnow.o uip/whatnowsbr.o uip/sendsbr.o uip/annosbr.o uip/distsbr.o uip/aliasbr.o sbr/libmh.a -lreadline  -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/whom uip/whom.o uip/distsbr.o sbr/libmh.a  
-cc  -O2 -pipe -Wall -Wextra   -o uip/ap uip/ap.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/dp uip/dp.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/fmtdump uip/fmtdump.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/mhl uip/mhl.o uip/mhlsbr.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/mkstemp uip/mkstemp.o sbr/libmh.a  
-cc  -O2 -pipe -Wall -Wextra   -o uip/post uip/post.o uip/aliasbr.o mts/libmts.a sbr/libmh.a  -lcurl -lssl -lcrypto  
-cc  -O2 -pipe -Wall -Wextra   -o uip/rcvdist uip/rcvdist.o uip/distsbr.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/rcvpack uip/rcvpack.o uip/dropsbr.o sbr/libmh.a  
-cc  -O2 -pipe -Wall -Wextra   -o uip/rcvstore uip/rcvstore.o sbr/libmh.a  
-cc  -O2 -pipe -Wall -Wextra   -o uip/rcvtty uip/rcvtty.o uip/scansbr.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/slocal uip/slocal.o uip/aliasbr.o uip/dropsbr.o sbr/libmh.a -lgdbm_compat -lgdbm  
-cc  -O2 -pipe -Wall -Wextra   -o uip/viamail uip/viamail.o uip/mhmisc.o uip/sendsbr.o uip/annosbr.o uip/distsbr.o uip/aliasbr.o sbr/libmh.a -lcurses   
-cc  -O2 -pipe -Wall -Wextra   -o uip/imaptest uip/imaptest.o sbr/libmh.a  -lcurl -lssl -lcrypto  
-cc  -O2 -pipe -Wall -Wextra   -o uip/mhlogin uip/mhlogin.o mts/libmts.a sbr/libmh.a -lcurl  
-make[1]: Leaving directory '/build/work/nmh/build'
-make[1]: Entering directory '/build/work/nmh/build'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/lib/nmh'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/share/doc/nmh'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/share/doc/nmh/contrib'
- /usr/bin/install -c etc/sendfiles uip/mhmail '/build/work/nmh/stage/usr/bin'
- /usr/bin/install -c uip/spost '/build/work/nmh/stage/usr/lib/nmh'
- /usr/bin/install -c -m 644 COPYRIGHT INSTALL NEWS README VERSION docs/COMPLETION-TCSH docs/COMPLETION-ZSH docs/DIFFERENCES docs/FAQ docs/MAIL.FILTERING docs/MAILING-LISTS docs/README-ATTACHMENTS docs/README-HOOKS docs/README-components docs/README.SASL docs/README.about docs/README.developers docs/README.manpages docs/TODO '/build/work/nmh/stage/usr/share/doc/nmh'
- /usr/bin/install -c -m 644 docs/contrib/replaliases '/build/work/nmh/stage/usr/share/doc/nmh/contrib'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/share/doc/nmh/contrib'
- /usr/bin/mkdir -p '/build/work/nmh/stage/etc/nmh'
- /usr/bin/mkdir -p '/build/work/nmh/stage/etc/nmh'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/share/man/man1'
- /usr/bin/install -c docs/contrib/localpostproc docs/contrib/ml docs/contrib/replyfilter docs/contrib/vpick '/build/work/nmh/stage/usr/share/doc/nmh/contrib'
- /usr/bin/install -c -m 644 etc/MailAliases etc/components etc/digestcomps etc/distcomps etc/forwcomps etc/mhical.12hour etc/mhical.24hour etc/mhl.body etc/mhl.digest etc/mhl.format etc/mhl.forward etc/mhl.headers etc/mhl.reply etc/mhl.replywithoutbody etc/mhshow.marker etc/rcvdistcomps etc/rcvdistcomps.outbox etc/replcomps etc/replgroupcomps etc/scan.MMDDYY etc/scan.YYYYMMDD etc/scan.curses etc/s
- /usr/bin/install -c etc/rmmproc.messageid '/build/work/nmh/stage/etc/nmh'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/share/man/man5'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/share/man/man7'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/share/man/man8'
- /usr/bin/install -c -m 644 man/ali.1 man/anno.1 man/burst.1 man/comp.1 man/dist.1 man/flist.1 man/flists.1 man/fmttest.1 man/fnext.1 man/folder.1 man/folders.1 man/forw.1 man/fprev.1 man/inc.1 man/install-mh.1 man/mark.1 man/mh-mkstemp.1 man/mhbuild.1 man/mhfixmsg.1 man/mhical.1 man/mhl.1 man/mhlist.1 man/mhlogin.1 man/mhmail.1 man/mhn.1 man/mhparam.1 man/mhpath.1 man/mhshow.1 man/mhstore.1 man/m
- /usr/bin/install -c -m 644 man/MH.7 man/mh-chart.7 man/mh-mime.7 man/nmh.7 '/build/work/nmh/stage/usr/share/man/man7'
- /usr/bin/install -c -m 644 man/ap.8 man/dp.8 man/fmtdump.8 man/post.8 '/build/work/nmh/stage/usr/share/man/man8'
- /usr/bin/install -c -m 644 man/refile.1 man/repl.1 man/rmf.1 man/rmm.1 man/scan.1 man/send.1 man/sendfiles.1 man/show.1 man/slocal.1 man/sortm.1 man/unseen.1 man/whatnow.1 man/whom.1 '/build/work/nmh/stage/usr/share/man/man1'
- /usr/bin/install -c -m 644 man/mh-alias.5 man/mh-draft.5 man/mh-folders.5 man/mh-format.5 man/mh-mail.5 man/mh-profile.5 man/mh-sequence.5 man/mh-tailor.5 man/mh_profile.5 man/mts.conf.5 '/build/work/nmh/stage/usr/share/man/man5'
- /usr/bin/mkdir -p '/build/work/nmh/stage/etc/nmh'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/nmh/stage/usr/lib/nmh'
- /usr/bin/install -c -m 644 etc/bash_completion_nmh etc/mhn.defaults etc/mts.conf '/build/work/nmh/stage/etc/nmh'
-  /usr/bin/install -c uip/ali uip/anno uip/burst uip/comp uip/dist uip/flist uip/fmttest uip/folder uip/forw uip/inc uip/install-mh uip/mark uip/mhbuild uip/mhfixmsg uip/mhical uip/mhlist uip/mhlogin uip/mhn uip/mhparam uip/mhpath uip/mhshow uip/mhstore uip/msgchk uip/new uip/packf uip/pick uip/prompter uip/refile uip/repl uip/rmf uip/rmm uip/scan uip/send uip/show uip/sortm uip/whatnow uip/whom '
-  /usr/bin/install -c uip/ap uip/dp uip/fmtdump uip/mhl uip/mkstemp uip/post uip/rcvdist uip/rcvpack uip/rcvstore uip/rcvtty uip/slocal uip/viamail '/build/work/nmh/stage/usr/lib/nmh'
-make  install-exec-hook
-make[2]: Entering directory '/build/work/nmh/build'
-ln /build/work/nmh/stage/usr/bin/flist /build/work/nmh/stage/usr/bin/flists
-ln /build/work/nmh/stage/usr/bin/folder /build/work/nmh/stage/usr/bin/folders
-ln /build/work/nmh/stage/usr/bin/new /build/work/nmh/stage/usr/bin/fnext
-ln /build/work/nmh/stage/usr/bin/new /build/work/nmh/stage/usr/bin/fprev
-ln /build/work/nmh/stage/usr/bin/new /build/work/nmh/stage/usr/bin/unseen
-ln /build/work/nmh/stage/usr/bin/show /build/work/nmh/stage/usr/bin/prev
-ln /build/work/nmh/stage/usr/bin/show /build/work/nmh/stage/usr/bin/next
-if test x != x; then \
-	chgrp root /build/work/nmh/stage/usr/bin/inc && \
-	chmod 2755 /build/work/nmh/stage/usr/bin/inc; \
-fi
-make[2]: Leaving directory '/build/work/nmh/build'
-make[1]: Leaving directory '/build/work/nmh/build'
-/build/output/nmh-1.8-1-x86_64.emperor.tar.zst
-== test in a clean system
-  ncurses 6.6-1
-  readline 8.3-2
-  gdbm 1.26-1
-  brotli 1.2.1-1
-  openssl 3.5.10-1
-  ca-certificates 20261203-1
-  gcc-libs 16.2.0-1
-  gmp 6.3.0-1
-  libtasn1 4.21.0-1
-  libunistring 1.5-1
-  nettle 4.0-1
-  zlib 1.4-1
-  xz 5.8.5-1
-  zstd 1.6.0-1
-  gnutls 3.8.14-1
-  nmh 1.8-1
-16 packages, 11.1 MB to fetch at most
-Installing ncurses 6.6-1
-Installing readline 8.3-2
-Installing gdbm 1.26-1
-Installing brotli 1.2.1-1
-Installing openssl 3.5.10-1
-Installing ca-certificates 20261203-1
-Installing gcc-libs 16.2.0-1
-Installing gmp 6.3.0-1
-Installing libtasn1 4.21.0-1
-Installing libunistring 1.5-1
-Installing nettle 4.0-1
-Installing zlib 1.4-1
-Installing xz 5.8.5-1
-Installing zstd 1.6.0-1
-Installing gnutls 3.8.14-1
-Installing nmh 1.8-1
-Installed without conflicts.
-missing program: /etc/nmh/rmmproc.messageid needs /bin/sh
-missing library: /usr/bin/inc
-/usr/bin/inc: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/mhlogin
-/usr/bin/mhlogin: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing program: /usr/bin/mhmail needs /bin/sh
-missing library: /usr/bin/msgchk
-/usr/bin/msgchk: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing program: /usr/bin/sendfiles needs /bin/sh
-missing library: /usr/lib/nmh/post
-/usr/lib/nmh/post: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing program: /usr/lib/nmh/spost needs /bin/sh
-missing program: /usr/share/doc/nmh/contrib/localpostproc needs /bin/sh
-missing program: /usr/share/doc/nmh/contrib/ml needs /bin/bash
-missing program: /usr/share/doc/nmh/contrib/replyfilter needs /usr/bin/perl
-missing program: /usr/share/doc/nmh/contrib/vpick needs /usr/bin/perl
-Add the packages with these files to depends.
+package: nmh-1.8-1-x86_64.emperor.tar.zst, 1336452 bytes, 189 files
+program: /usr/bin/ali --version gives 1: ali: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/anno --version gives 1: anno: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/burst --version gives 1: burst: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/comp --version gives 1: comp: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/dist --version gives 1: dist: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/flist --version gives 1: flist: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/flists --version gives 1: flists: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/fmttest --version gives 1: fmttest: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/fnext --version gives 1: fnext: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/folder --version gives 1: folder: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/folders --version gives 1: folders: Doesn't look like nmh is installed.  Run install-mh to do so.
+program: /usr/bin/forw --version gives 1: forw: Doesn't look like nmh is installed.  Run install-mh to do so.

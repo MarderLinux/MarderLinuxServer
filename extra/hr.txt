@@ -1,0 +1,17 @@
+status: failed
+version: 1.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+install -Dm755 hr -t /usr/bin
+gzip hr.1
+install -Dm644 hr.1.gz -t /usr/share/man/man1
+install -Dm755 hr -t /usr/bin
+gzip hr.1
+gzip: hr.1: No such file or directory
+make: *** [Makefile:9: install] Error 1
+emperor-build: hr: build failed

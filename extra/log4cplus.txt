@@ -1,0 +1,3 @@
+status: ok
+version: 2.2.1-1
+package: log4cplus-2.2.1-1-x86_64.emperor.tar.zst, 429000 bytes, 85 files

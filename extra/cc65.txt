@@ -1,6 +1,6 @@
 status: ok
 version: 2.19-1
-package: cc65-2.19-1-x86_64.emperor.tar.zst, 2718161 bytes, 478 files
+package: cc65-2.19-1-x86_64.emperor.tar.zst, 2726477 bytes, 478 files
 program: /usr/bin/ar65 --version gives 1: Unknown option: --version
 program: /usr/bin/ca65 --version gives 0: ca65 V2.18 - N/A
 program: /usr/bin/cc65 --version gives 0: cc65 V2.18 - N/A

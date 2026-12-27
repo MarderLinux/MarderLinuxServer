@@ -1,0 +1,3 @@
+status: ok
+version: 0.9.6-1
+package: rttr-0.9.6-1-x86_64.emperor.tar.zst, 360985 bytes, 136 files

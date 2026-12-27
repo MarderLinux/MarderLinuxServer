@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.0-1
+package: xinput_calibrator-0.8.0-1-x86_64.emperor.tar.zst, 45104 bytes, 6 files
+program: /usr/bin/xinput_calibrator --version gives 0: Unknown option: --version

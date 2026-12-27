@@ -1,0 +1,4 @@
+status: ok
+version: 0.4-1
+package: igmpproxy-0.4-1-x86_64.emperor.tar.zst, 27772 bytes, 5 files
+program: /usr/bin/igmpproxy --version gives 1: /usr/bin/igmpproxy: invalid option -- '-'

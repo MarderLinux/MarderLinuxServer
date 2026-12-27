@@ -1,0 +1,4 @@
+status: ok
+version: 24.0.1-1
+package: varlink-24.0.1-1-x86_64.emperor.tar.zst, 63635 bytes, 9 files
+program: /usr/bin/varlink --version gives 0: 24.0.0

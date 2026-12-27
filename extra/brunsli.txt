@@ -1,0 +1,5 @@
+status: ok
+version: 0.1-1
+package: brunsli-0.1-1-x86_64.emperor.tar.zst, 161659 bytes, 14 files
+program: /usr/bin/cbrunsli --version gives 1: Failed to open input file.
+program: /usr/bin/dbrunsli --version gives 1: Failed to open input file.

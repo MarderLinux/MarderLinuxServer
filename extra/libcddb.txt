@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.2-1
+package: libcddb-1.3.2-1-x86_64.emperor.tar.zst, 62976 bytes, 14 files
+program: /usr/bin/cddb_query --version gives 0: Usage: cddb_query [OPTION] COMMAND [ARG]

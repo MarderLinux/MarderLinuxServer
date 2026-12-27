@@ -1,0 +1,14 @@
+status: failed
+version: 191015-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file troff/n5.c
+./configure: --prefix=/usr: Unknown option
+Usage: ./configure [-s]
+	-s	Silence output
+emperor-build: heirloom-doctools: build failed

@@ -1,0 +1,53 @@
+status: failed
+version: 3.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  fuse3 3.18.3-1
+1 packages, 0.2 MB to fetch at most
+Fetching fuse3 3.18.3-1
+Installing fuse3 3.18.3-1
+== sources
+== build
+patching file src/unionfs.c
+Hunk #1 succeeded at 15 with fuzz 2 (offset -18 lines).
+make -C src/
+make[1]: Entering directory '/build/work/unionfs-fuse/build/src'
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o unionfs.o unionfs.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o fuse_ops.o fuse_ops.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o opts.o opts.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o debug.o debug.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o findbranch.o findbranch.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o readdir.o readdir.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o general.o general.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o unlink.o unlink.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o rmdir.o rmdir.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o cow.o cow.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o cow_utils.o cow_utils.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o string.o string.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o usyslog.o usyslog.c
+string.c: In function 'whiteout_tag':
+string.c:34:21: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   34 |         char *tag = strstr(fname, HIDETAG);
+      |                     ^~~~~~
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o hashtable.o hashtable.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o hashtable_itr.o hashtable_itr.c
+cc -O2 -pipe -W -Wall -fPIC -I/usr/include/fuse3 -DFUSE_USE_VERSION=35 -DLIBC_XATTR   -c -o unionfsctl.o unionfsctl.c
+cc  -o unionfsctl unionfsctl.o
+ar rc libunionfs.a fuse_ops.o opts.o debug.o findbranch.o readdir.o general.o unlink.o rmdir.o cow.o cow_utils.o string.o usyslog.o hashtable.o hashtable_itr.o
+cc  -o unionfs unionfs.o libunionfs.a -lfuse3 -lpthread
+cc -shared -o libunionfs.so fuse_ops.o opts.o debug.o findbranch.o readdir.o general.o unlink.o rmdir.o cow.o cow_utils.o string.o usyslog.o hashtable.o hashtable_itr.o -lfuse3 -lpthread
+make[1]: Leaving directory '/build/work/unionfs-fuse/build/src'
+make -C src/
+make[1]: Entering directory '/build/work/unionfs-fuse/build/src'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/build/work/unionfs-fuse/build/src'
+install -d /build/work/unionfs-fuse/stage/usr/bin
+install -d /build/work/unionfs-fuse/stage/usr/sbin
+install -d /build/work/unionfs-fuse/stage/usr/share/man/man8
+install -m 0755 src/unionfs /build/work/unionfs-fuse/stage/usr/bin
+install -m 0755 src/unionfsctl /build/work/unionfs-fuse/stage/usr/bin
+install -m 0755 mount.unionfs /build/work/unionfs-fuse/stage/usr/sbin
+install -m 0644 man/unionfs.8 /build/work/unionfs-fuse/stage/usr/share/man/man8/
+emperor-build: unionfs-fuse: files in /usr/sbin are not allowed

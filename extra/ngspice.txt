@@ -1,0 +1,3 @@
+status: ok
+version: 47-1
+package: ngspice-47-1-x86_64.emperor.tar.zst, 3189609 bytes, 32 files

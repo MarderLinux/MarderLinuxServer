@@ -1,0 +1,12 @@
+status: failed
+version: 302-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Running in original shell.
+./configure: nonexistent option: '--sbindir=/usr/bin'
+emperor-build: txr: build failed

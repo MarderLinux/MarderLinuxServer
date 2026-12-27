@@ -1,0 +1,124 @@
+status: failed
+version: 0.26-1
+failed at: installation for the next recipes
+
+  CCLD     isl_schedule_cmp
+  CXXLD    isl_test_cpp17
+  CXXLD    isl_test_cpp17-checked
+  CXXLD    isl_test2
+  CXXLD    isl_test_cpp
+make[2]: Leaving directory '/build/work/isl26/build'
+Making all in doc
+make[2]: Entering directory '/build/work/isl26/build/doc'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/isl26/build/doc'
+make[1]: Leaving directory '/build/work/isl26/build'
+make  install-recursive
+make[1]: Entering directory '/build/work/isl26/build'
+Making install in .
+make[2]: Entering directory '/build/work/isl26/build'
+make[3]: Entering directory '/build/work/isl26/build'
+ /usr/bin/mkdir -p '/build/work/isl26/stage/usr/include/isl'
+ /usr/bin/mkdir -p '/build/work/isl26/stage/usr/lib/pkgconfig'
+/usr/bin/install -c -m 644 ./libisl-gdb.py /build/work/isl26/stage/usr/lib/libisl.so.23.3.0-gdb.py
+ /usr/bin/mkdir -p '/build/work/isl26/stage/usr/include/isl'
+ /usr/bin/install -c -m 644 include/isl/stdint.h '/build/work/isl26/stage/usr/include/isl'
+ /usr/bin/install -c -m 644 isl.pc '/build/work/isl26/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/isl26/stage/usr/lib'
+ /usr/bin/install -c -m 644 include/isl/cpp.h include/isl/typed_cpp.h include/isl/val_gmp.h include/isl/aff.h include/isl/aff_type.h include/isl/arg.h include/isl/ast.h include/isl/ast_type.h include/isl/ast_build.h include/isl/constraint.h include/isl/ctx.h include/isl/fixed_box.h include/isl/flow.h include/isl/id.h include/isl/id_type.h include/isl/id_to_ast_expr.h include/isl/id_to_id.h include
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libisl.la '/build/work/isl26/stage/usr/lib'
+ /usr/bin/install -c -m 644 include/isl/polynomial_type.h include/isl/printer.h include/isl/printer_type.h include/isl/schedule.h include/isl/schedule_node.h include/isl/schedule_type.h include/isl/set.h include/isl/set_type.h include/isl/space.h include/isl/space_type.h include/isl/stream.h include/isl/stride_info.h include/isl/union_map.h include/isl/union_map_type.h include/isl/union_set.h incl
+libtool: install: /usr/bin/install -c .libs/libisl.so.23.3.0 /build/work/isl26/stage/usr/lib/libisl.so.23.3.0
+libtool: install: (cd /build/work/isl26/stage/usr/lib && { ln -s -f libisl.so.23.3.0 libisl.so.23 || { rm -f libisl.so.23 && ln -s libisl.so.23.3.0 libisl.so.23; }; })
+libtool: install: (cd /build/work/isl26/stage/usr/lib && { ln -s -f libisl.so.23.3.0 libisl.so || { rm -f libisl.so && ln -s libisl.so.23.3.0 libisl.so; }; })
+libtool: install: /usr/bin/install -c .libs/libisl.lai /build/work/isl26/stage/usr/lib/libisl.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[3]: Leaving directory '/build/work/isl26/build'
+make[2]: Leaving directory '/build/work/isl26/build'
+Making install in doc
+make[2]: Entering directory '/build/work/isl26/build/doc'
+make[3]: Entering directory '/build/work/isl26/build/doc'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/isl26/build/doc'
+make[2]: Leaving directory '/build/work/isl26/build/doc'
+make[1]: Leaving directory '/build/work/isl26/build'
+/build/output/isl26-0.26-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  gmp 6.3.0-1
+  isl26 0.26-1
+3 packages, 1.9 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing gmp 6.3.0-1
+Installing isl26 0.26-1
+Installed without conflicts.
+== installation for the next recipes
+  isl26 0.26-1
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/include/isl/aff.h belongs to isl25 and isl26
+emperor: /usr/include/isl/aff_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/arg.h belongs to isl25 and isl26
+emperor: /usr/include/isl/ast.h belongs to isl25 and isl26
+emperor: /usr/include/isl/ast_build.h belongs to isl25 and isl26
+emperor: /usr/include/isl/ast_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/constraint.h belongs to isl25 and isl26
+emperor: /usr/include/isl/cpp.h belongs to isl25 and isl26
+emperor: /usr/include/isl/ctx.h belongs to isl25 and isl26
+emperor: /usr/include/isl/fixed_box.h belongs to isl25 and isl26
+emperor: /usr/include/isl/flow.h belongs to isl25 and isl26
+emperor: /usr/include/isl/hash.h belongs to isl25 and isl26
+emperor: /usr/include/isl/hmap.h belongs to isl25 and isl26
+emperor: /usr/include/isl/hmap_templ.c belongs to isl25 and isl26
+emperor: /usr/include/isl/id.h belongs to isl25 and isl26
+emperor: /usr/include/isl/id_to_ast_expr.h belongs to isl25 and isl26
+emperor: /usr/include/isl/id_to_id.h belongs to isl25 and isl26
+emperor: /usr/include/isl/id_to_pw_aff.h belongs to isl25 and isl26
+emperor: /usr/include/isl/id_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/ilp.h belongs to isl25 and isl26
+emperor: /usr/include/isl/list.h belongs to isl25 and isl26
+emperor: /usr/include/isl/local_space.h belongs to isl25 and isl26
+emperor: /usr/include/isl/lp.h belongs to isl25 and isl26
+emperor: /usr/include/isl/map.h belongs to isl25 and isl26
+emperor: /usr/include/isl/map_to_basic_set.h belongs to isl25 and isl26
+emperor: /usr/include/isl/map_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/mat.h belongs to isl25 and isl26
+emperor: /usr/include/isl/maybe.h belongs to isl25 and isl26
+emperor: /usr/include/isl/maybe_ast_expr.h belongs to isl25 and isl26
+emperor: /usr/include/isl/maybe_basic_set.h belongs to isl25 and isl26
+emperor: /usr/include/isl/maybe_id.h belongs to isl25 and isl26
+emperor: /usr/include/isl/maybe_pw_aff.h belongs to isl25 and isl26
+emperor: /usr/include/isl/maybe_templ.h belongs to isl25 and isl26
+emperor: /usr/include/isl/multi.h belongs to isl25 and isl26
+emperor: /usr/include/isl/obj.h belongs to isl25 and isl26
+emperor: /usr/include/isl/options.h belongs to isl25 and isl26
+emperor: /usr/include/isl/point.h belongs to isl25 and isl26
+emperor: /usr/include/isl/polynomial.h belongs to isl25 and isl26
+emperor: /usr/include/isl/polynomial_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/printer.h belongs to isl25 and isl26
+emperor: /usr/include/isl/printer_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/schedule.h belongs to isl25 and isl26
+emperor: /usr/include/isl/schedule_node.h belongs to isl25 and isl26
+emperor: /usr/include/isl/schedule_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/set.h belongs to isl25 and isl26
+emperor: /usr/include/isl/set_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/space.h belongs to isl25 and isl26
+emperor: /usr/include/isl/space_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/stdint.h belongs to isl25 and isl26
+emperor: /usr/include/isl/stream.h belongs to isl25 and isl26
+emperor: /usr/include/isl/stride_info.h belongs to isl25 and isl26
+emperor: /usr/include/isl/typed_cpp.h belongs to isl25 and isl26
+emperor: /usr/include/isl/union_map.h belongs to isl25 and isl26
+emperor: /usr/include/isl/union_map_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/union_set.h belongs to isl25 and isl26
+emperor: /usr/include/isl/union_set_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/val.h belongs to isl25 and isl26
+emperor: /usr/include/isl/val_gmp.h belongs to isl25 and isl26
+emperor: /usr/include/isl/val_type.h belongs to isl25 and isl26
+emperor: /usr/include/isl/vec.h belongs to isl25 and isl26
+emperor: /usr/include/isl/version.h belongs to isl25 and isl26
+emperor: /usr/include/isl/vertices.h belongs to isl25 and isl26
+emperor: /usr/lib/libisl.so belongs to isl25 and isl26
+emperor: /usr/lib/libisl.so.23 belongs to isl25 and isl26
+emperor: /usr/lib/pkgconfig/isl.pc belongs to isl25 and isl26
+emperor: nothing was changed

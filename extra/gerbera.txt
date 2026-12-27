@@ -2,34 +2,29 @@ status: failed
 version: 2.6.1-1
 failed at: build
 
-  brotli 1.2.1-1
+== check of the recipe
+== packages for building
+  e2fsprogs 1.47.4-1
   inih 63-1
   exiv2 0.28.9-1
   fmt 12.2.1-1
-  icu 78.3-1
   inotify-tools 4.25.9.0-1
   pugixml 1.15-1
   spdlog 1.17.0-2
   taglib 2.3.2-1
-11 packages, 18.6 MB to fetch at most
-Fetching duktape 2.7.0-1
+8 packages, 3.8 MB to fetch at most
 Fetching e2fsprogs 1.47.4-1
-Fetching brotli 1.2.1-1
 Fetching inih 63-1
 Fetching exiv2 0.28.9-1
 Fetching fmt 12.2.1-1
-Fetching icu 78.3-1
 Fetching inotify-tools 4.25.9.0-1
 Fetching pugixml 1.15-1
 Fetching spdlog 1.17.0-2
 Fetching taglib 2.3.2-1
-Installing duktape 2.7.0-1
 Installing e2fsprogs 1.47.4-1
-Installing brotli 1.2.1-1
 Installing inih 63-1
 Installing exiv2 0.28.9-1
 Installing fmt 12.2.1-1
-Installing icu 78.3-1
 Installing inotify-tools 4.25.9.0-1
 Installing pugixml 1.15-1
 Installing spdlog 1.17.0-2

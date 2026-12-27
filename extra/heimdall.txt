@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.2-1
+package: heimdall-2.2.2-1-x86_64.emperor.tar.zst, 54983 bytes, 2 files
+program: /usr/bin/heimdall --version gives 0: Usage: heimdall <action> <action arguments>

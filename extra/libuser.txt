@@ -1,0 +1,32 @@
+status: failed
+version: 0.64-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
+  pam 1.7.4-2
+  popt 1.19-1
+  git 2.98.0-1
+6 packages, 12.7 MB to fetch at most
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
+Fetching pam 1.7.4-2
+Fetching popt 1.19-1
+Fetching git 2.98.0-1
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
+Installing pam 1.7.4-2
+Installing popt 1.19-1
+Installing git 2.98.0-1
+No schema files found: doing nothing.
+== sources
+== build
++ mkdir -p admin m4
++ gtkdocize --docdir docs/reference
+./autogen.sh: line 4: gtkdocize: command not found
+emperor-build: libuser: build failed

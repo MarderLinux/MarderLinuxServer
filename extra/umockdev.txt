@@ -4,10 +4,7 @@ failed at: build
 
 == check of the recipe
 == packages for building
-  libpcap 1.11.1-1
-1 packages, 0.2 MB to fetch at most
-Fetching libpcap 1.11.1-1
-Installing libpcap 1.11.1-1
+Already installed.
 == sources
 == build
 The Meson build system
@@ -46,8 +43,7 @@ Run-time dependency gio-unix-2.0 found: YES 2.90.3
 Run-time dependency libudev found: YES 263
 Run-time dependency libpcap found: YES 1.11.1
 Library pthread found: YES
-Found CMake: /usr/bin/cmake (4.5.2)
-Run-time dependency gudev-1.0 found: NO  (tried pkg-config and cmake)
+Run-time dependency gudev-1.0 found: YES 238
 Program python3 found: YES (/usr/bin/python3)
 Library posix found: YES
 Library linux found: YES

@@ -1,0 +1,5 @@
+status: ok
+version: 1.9-1
+package: mpvpaper-1.9-1-x86_64.emperor.tar.zst, 46472 bytes, 3 files
+program: /usr/bin/mpvpaper --version gives 1: /usr/bin/mpvpaper: unrecognized option '--version'
+program: /usr/bin/mpvpaper-holder --version gives 1: /usr/bin/mpvpaper-holder: unrecognized option '--version'

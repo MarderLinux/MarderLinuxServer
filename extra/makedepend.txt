@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.9-1
+package: makedepend-1.0.9-1-x86_64.emperor.tar.zst, 23081 bytes, 3 files
+program: /usr/bin/makedepend --version gives 1: /usr/bin/makedepend: error:  [mM]akefile is not present

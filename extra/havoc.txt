@@ -1,0 +1,4 @@
+status: ok
+version: 0.7.0-1
+package: havoc-0.7.0-1-x86_64.emperor.tar.zst, 72257 bytes, 2 files
+program: /usr/bin/havoc --version gives 0: havoc 0.7.0

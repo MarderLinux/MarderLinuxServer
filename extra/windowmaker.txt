@@ -1,0 +1,124 @@
+status: failed
+version: 0.96.0-1
+failed at: test in a clean system
+
+ /usr/bin/install -c -m 644 WPrefs.tiff WPrefs.xpm '/build/work/windowmaker/stage/usr/share/WPrefs'
+libtool: warning: '../WINGs/libWINGs.la' has not been installed in '/usr/lib'
+libtool: warning: '../WINGs/libWUtil.la' has not been installed in '/usr/lib'
+libtool: warning: '../wrlib/libwraster.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/WPrefs /build/work/windowmaker/stage/usr/bin/WPrefs
+make[4]: Leaving directory '/build/work/windowmaker/build/WPrefs.app'
+make[3]: Leaving directory '/build/work/windowmaker/build/WPrefs.app'
+make[2]: Leaving directory '/build/work/windowmaker/build/WPrefs.app'
+Making install in doc
+make[2]: Entering directory '/build/work/windowmaker/build/doc'
+Making install in build
+make[3]: Entering directory '/build/work/windowmaker/build/doc/build'
+make[4]: Entering directory '/build/work/windowmaker/build/doc/build'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/windowmaker/build/doc/build'
+make[3]: Leaving directory '/build/work/windowmaker/build/doc/build'
+make[3]: Entering directory '/build/work/windowmaker/build/doc'
+make[4]: Entering directory '/build/work/windowmaker/build/doc'
+make[4]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/windowmaker/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 geticonset.1 getstyle.1 seticons.1 setstyle.1 wdread.1 wdwrite.1 WindowMaker.1 wmagnify.1 wmgenmenu.1 wmiv.1 wmmenugen.1 WPrefs.1 wxcopy.1 wxpaste.1 wmaker.1 wmsetbg.1 '/build/work/windowmaker/stage/usr/share/man/man1'
+make[4]: Leaving directory '/build/work/windowmaker/build/doc'
+make[3]: Leaving directory '/build/work/windowmaker/build/doc'
+make[2]: Leaving directory '/build/work/windowmaker/build/doc'
+make[2]: Entering directory '/build/work/windowmaker/build'
+make[3]: Entering directory '/build/work/windowmaker/build'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/windowmaker/build'
+make[2]: Leaving directory '/build/work/windowmaker/build'
+make[1]: Leaving directory '/build/work/windowmaker/build'
+/build/output/windowmaker-0.96.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libjpeg-turbo 3.2.2-1
+  gcc-libs 16.2.0-1
+  xz 5.8.5-1
+  zlib 1.4-1
+  zstd 1.6.0-1
+  libtiff 4.7.2-1
+  libpng 1.6.59-2
+  libwebp 1.6.0-2
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  expat 2.11.0-1
+  bzip2 1.0.8-1
+  freetype 2.15.0-1
+  fontconfig 2.18.4-1
+  libxrender 0.9.13-1
+  libxft 2.3.9-1
+  libxext 1.3.7-1
+  libxinerama 1.1.6-1
+  libice 1.1.2-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  ncurses 6.6-1
+  readline 8.3-2
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  libsm 1.2.6-1
+  libxt 1.3.1-1
+  libxmu 1.3.1-1
+  libxrandr 1.5.5-1
+  windowmaker 0.96.0-1
+33 packages, 15.6 MB to fetch at most
+Installing libjpeg-turbo 3.2.2-1
+Installing gcc-libs 16.2.0-1
+Installing xz 5.8.5-1
+Installing zlib 1.4-1
+Installing zstd 1.6.0-1
+Installing libtiff 4.7.2-1
+Installing libpng 1.6.59-2
+Installing libwebp 1.6.0-2
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing expat 2.11.0-1
+Installing bzip2 1.0.8-1
+Installing freetype 2.15.0-1
+Installing fontconfig 2.18.4-1
+Installing libxrender 0.9.13-1
+Installing libxft 2.3.9-1
+Installing libxext 1.3.7-1
+Installing libxinerama 1.1.6-1
+Installing libice 1.1.2-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing libsm 1.2.6-1
+Installing libxt 1.3.1-1
+Installing libxmu 1.3.1-1
+Installing libxrandr 1.5.5-1
+Installing windowmaker 0.96.0-1
+Installed without conflicts.
+missing library: /usr/bin/WPrefs
+/usr/bin/WPrefs: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
+missing program: /usr/bin/wkdemenu.pl needs /usr/bin/perl
+missing program: /usr/bin/wm-oldmenu2new needs /bin/sh
+missing library: /usr/bin/wmagnify
+/usr/bin/wmagnify: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
+missing library: /usr/bin/wmaker
+/usr/bin/wmaker: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
+missing program: /usr/bin/wmaker.inst needs /bin/sh
+missing library: /usr/bin/wmiv
+/usr/bin/wmiv: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
+missing library: /usr/bin/wmsetbg
+/usr/bin/wmsetbg: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libWINGs.so.3.2.0
+/usr/lib/libWINGs.so.3.2.0: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libwraster.so.6.1.0
+/usr/lib/libwraster.so.6.1.0: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

@@ -1,0 +1,15 @@
+status: failed
+version: 0git20120119-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+rm -f czech.dict
+perl glob.p cat/hlavni.cat cat/nepravid.cat cat/nesklon.cat cat/zajmena.cat cat/cislovk.cat cat/prislovc.cat cat/predlozk.cat cat/spojky.cat cat/citoslov.cat cat/castice.cat cat/zkratky.cat cat/nezaraz.cat cat/krestni.cat cat/prijmeni.cat cat/narstjaz.cat cat/obce.cat cat/geogr.cat cat/jmena.cat cat/hovor.cat cat/chybej.cat | LC_ALL=C sort -u > czech.dict
+buildhash czech.dict czech.affix czech.hash
+make: buildhash: No such file or directory
+make: *** [Makefile:18: czech.hash] Error 127
+emperor-build: postgresql-tsearch-czech: build failed

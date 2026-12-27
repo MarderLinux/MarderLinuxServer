@@ -1,22 +1,4 @@
-status: failed
+status: ok
 version: 0.9.6-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
-cc -O2 -pipe -o tayga nat64.c addrmap.c dynamic.c tayga.c conffile.c log.c -flto=auto 
-conffile.c: In function 'parse_prefix':
-conffile.c:29:11: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-   29 |         p = strchr(src, '/');
-      |           ^
-mkdir -p /build/work/tayga/stage/usr/local/sbin /build/work/tayga/stage/usr/local/share/man/man5 /build/work/tayga/stage/usr/local/share/man/man8
-install tayga /build/work/tayga/stage/usr/local/sbin/tayga
-install -m 644 tayga.conf.5 /build/work/tayga/stage/usr/local/share/man/man5
-install -m 644 tayga.8 /build/work/tayga/stage/usr/local/share/man/man8
-emperor-build: tayga: files in /usr/local are not allowed
+package: tayga-0.9.6-1-x86_64.emperor.tar.zst, 45700 bytes, 4 files
+program: /usr/bin/tayga --version gives 1: /usr/bin/tayga: unrecognized option '--version'

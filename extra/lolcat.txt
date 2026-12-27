@@ -1,0 +1,3 @@
+status: ok
+version: 1.4-1
+package: lolcat-1.4-1-x86_64.emperor.tar.zst, 9889 bytes, 3 files

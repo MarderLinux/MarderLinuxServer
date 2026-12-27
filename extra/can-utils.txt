@@ -1,0 +1,15 @@
+status: ok
+version: 2025.01-1
+package: can-utils-2025.01-1-x86_64.emperor.tar.zst, 231382 bytes, 41 files
+program: /usr/bin/asc2log --version gives 0: /usr/bin/asc2log: invalid option -- '-'
+program: /usr/bin/bcmserver --version gives 124: 
+program: /usr/bin/can-calc-bit-timing --version gives 1: /usr/bin/can-calc-bit-timing: unrecognized option '--version'
+program: /usr/bin/canbusload --version gives 1: /usr/bin/canbusload: invalid option -- '-'
+program: /usr/bin/candump --version gives 1: /usr/bin/candump: invalid option -- '-'
+program: /usr/bin/canfdtest --version gives 1: /usr/bin/canfdtest: invalid option -- '-'
+program: /usr/bin/cangen --version gives 1: /usr/bin/cangen: unrecognized option '--version'
+program: /usr/bin/cangw --version gives 0: /usr/bin/cangw: invalid option -- '-'
+program: /usr/bin/canlogserver --version gives 1: /usr/bin/canlogserver: invalid option -- '-'
+program: /usr/bin/canplayer --version gives 1: /usr/bin/canplayer: invalid option -- '-'
+program: /usr/bin/cansend --version gives 1: /usr/bin/cansend - send CAN-frames via CAN_RAW sockets.
+program: /usr/bin/cansequence --version gives 0: /usr/bin/cansequence: unrecognized option '--version'

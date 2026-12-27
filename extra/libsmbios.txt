@@ -1,0 +1,7 @@
+status: ok
+version: 2.4.3-1
+package: libsmbios-2.4.3-1-x86_64.emperor.tar.zst, 120389 bytes, 50 files
+program: /usr/bin/smbios-get-ut-data --version gives 0: 2.4.3
+program: /usr/bin/smbios-state-byte-ctl --version gives 0: 2.4.3
+program: /usr/bin/smbios-sys-info-lite --version gives 0: 2.4.3
+program: /usr/bin/smbios-upflag-ctl --version gives 0: 2.4.3

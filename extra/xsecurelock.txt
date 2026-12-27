@@ -8,16 +8,16 @@ mv -f $depbase.Tpo $depbase.Po
 gcc -DPACKAGE_NAME=\"xsecurelock\" -DPACKAGE_TARNAME=\"xsecurelock\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"xsecurelock\ 1.9.0\" -DPACKAGE_BUGREPORT=\"rpolzer@google.com\" -DPACKAGE_URL=\"\" -DPACKAGE=\"xsecurelock\" -DVERSION=\"1.9.0\" -D_POSIX_C_SOURCE=200112L -D_XOPEN_SOURCE=600 -DHAVE_STDIO_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_STRINGS_H=1
 gcc -DPACKAGE_NAME=\"xsecurelock\" -DPACKAGE_TARNAME=\"xsecurelock\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"xsecurelock\ 1.9.0\" -DPACKAGE_BUGREPORT=\"rpolzer@google.com\" -DPACKAGE_URL=\"\" -DPACKAGE=\"xsecurelock\" -DVERSION=\"1.9.0\" -D_POSIX_C_SOURCE=200112L -D_XOPEN_SOURCE=600 -DHAVE_STDIO_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_STRINGS_H=1
 mv -f test/.deps/nvidia_break_compositor-nvidia_break_compositor.Tpo test/.deps/nvidia_break_compositor-nvidia_break_compositor.Po
-mv -f helpers/.deps/auth_x11-auth_x11.Tpo helpers/.deps/auth_x11-auth_x11.Po
 gcc -DPACKAGE_NAME=\"xsecurelock\" -DPACKAGE_TARNAME=\"xsecurelock\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"xsecurelock\ 1.9.0\" -DPACKAGE_BUGREPORT=\"rpolzer@google.com\" -DPACKAGE_URL=\"\" -DPACKAGE=\"xsecurelock\" -DVERSION=\"1.9.0\" -D_POSIX_C_SOURCE=200112L -D_XOPEN_SOURCE=600 -DHAVE_STDIO_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_STRINGS_H=1
-gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o pgrp_placeholder helpers/pgrp_placeholder.o  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
 mv -f test/.deps/get_compositor-get_compositor.Tpo test/.deps/get_compositor-get_compositor.Po
-gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o auth_x11 auth_x11-env_info.o auth_x11-env_settings.o helpers/auth_x11-authproto.o helpers/auth_x11-auth_x11.o helpers/auth_x11-monitors.o auth_x11-logging.o auth_x11-util.o auth_x11-wait_pgrp.o auth_x11-wm_properties.o auth_x11-xscreensaver_api.o -lfontconfig -lXft  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
-gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o cat_authproto logging.o helpers/authproto.o test/cat_authproto.o  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
+gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o pgrp_placeholder helpers/pgrp_placeholder.o  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
 mv -f test/.deps/remap_all-remap_all.Tpo test/.deps/remap_all-remap_all.Po
+gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o cat_authproto logging.o helpers/authproto.o test/cat_authproto.o  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
+mv -f helpers/.deps/auth_x11-auth_x11.Tpo helpers/.deps/auth_x11-auth_x11.Po
 gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o nvidia_break_compositor test/nvidia_break_compositor-nvidia_break_compositor.o  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
 gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o get_compositor test/get_compositor-get_compositor.o  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
 gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o remap_all test/remap_all-remap_all.o remap_all-unmap_all.o  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
+gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o auth_x11 auth_x11-env_info.o auth_x11-env_settings.o helpers/auth_x11-authproto.o helpers/auth_x11-auth_x11.o helpers/auth_x11-monitors.o auth_x11-logging.o auth_x11-util.o auth_x11-wait_pgrp.o auth_x11-wm_properties.o auth_x11-xscreensaver_api.o -lfontconfig -lXft  -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
 mv -f .deps/xsecurelock-main.Tpo .deps/xsecurelock-main.Po
 gcc  -O2 -pipe -Wall -Wextra  -Wl,--as-needed -o xsecurelock xsecurelock-auth_child.o xsecurelock-env_settings.o xsecurelock-logging.o xsecurelock-main.o xsecurelock-saver_child.o xsecurelock-unmap_all.o xsecurelock-util.o xsecurelock-version.o xsecurelock-wait_pgrp.o xsecurelock-wm_properties.o xsecurelock-xscreensaver_api.o   -lXfixes -lXrandr -lpam -lXcomposite -lXss -lXext -lm -lXmuu -lX11 
 if [ -n "" ]; then \
@@ -47,12 +47,12 @@ fi
  /usr/bin/mkdir -p '/build/work/xsecurelock/stage/usr/share/doc/xsecurelock/examples'
  /usr/bin/mkdir -p '/build/work/xsecurelock/stage/usr/share/doc/xsecurelock'
 const char *const git_version = "v1.9.0";
- /usr/bin/install -c -m 644 CONTRIBUTING LICENSE README.md '/build/work/xsecurelock/stage/usr/share/doc/xsecurelock'
  /usr/bin/install -c -m 644 doc/examples/saver_livestreams '/build/work/xsecurelock/stage/usr/share/doc/xsecurelock/examples'
+ /usr/bin/install -c -m 644 CONTRIBUTING LICENSE README.md '/build/work/xsecurelock/stage/usr/share/doc/xsecurelock'
  /usr/bin/mkdir -p '/build/work/xsecurelock/stage/usr/lib/xsecurelock'
  /usr/bin/mkdir -p '/build/work/xsecurelock/stage/usr/lib/xsecurelock'
-  /usr/bin/install -c pgrp_placeholder saver_multiplex dimmer until_nonidle auth_x11 authproto_pam '/build/work/xsecurelock/stage/usr/lib/xsecurelock'
  /usr/bin/mkdir -p '/build/work/xsecurelock/stage/usr/bin'
+  /usr/bin/install -c pgrp_placeholder saver_multiplex dimmer until_nonidle auth_x11 authproto_pam '/build/work/xsecurelock/stage/usr/lib/xsecurelock'
  /usr/bin/install -c helpers/saver_blank '/build/work/xsecurelock/stage/usr/lib/xsecurelock'
   /usr/bin/install -c xsecurelock '/build/work/xsecurelock/stage/usr/bin'
 make[1]: Leaving directory '/build/work/xsecurelock/build'

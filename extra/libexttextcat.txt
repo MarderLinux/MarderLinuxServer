@@ -1,0 +1,4 @@
+status: ok
+version: 3.4.6-1
+package: libexttextcat-3.4.6-1-x86_64.emperor.tar.zst, 235523 bytes, 191 files
+program: /usr/bin/createfp --version gives 255: There was an error creating the fingerprint

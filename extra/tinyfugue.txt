@@ -1,0 +1,124 @@
+status: failed
+version: 5.2.2-1
+failed at: build
+
+    Include Dir: -I/usr/include/python3.14 -I/usr/include/python3.14
+checking for library containing tgetent... -lncurses
+checking for library containing sqrt... -lm
+checking for inflate in -lz... yes
+checking for pcre2-config... /usr/bin/pcre2-config
+configure: using pcre2-config to find extra flags
+configure:    ... CFLAGS: -O2 -pipe -DTFPYTHON 
+configure:    ... LIBS: -lz -lm -lncurses  -lssl -lcrypto -lpcre2-8 -pthread -lpthread
+checking for unistd.h... (cached) yes
+checking for memory.h... yes
+checking for sys/select.h... yes
+checking for sys/wait.h that is POSIX.1 compatible... yes
+checking for locale.h... yes
+checking for pwd.h... yes
+checking for zlib.h... yes
+checking for netinet/in.h... yes
+checking for arpa/inet.h... yes
+checking for netdb.h... yes
+checking whether struct sockaddr has sa_len... no
+checking for termios.h... yes
+checking how to run the C preprocessor... gcc -E
+checking for egrep -e... /usr/bin/grep -E
+checking for strftime... yes
+checking for h_errno... no
+checking for strstr... yes
+checking for strtol... yes
+checking for bcopy... yes
+checking for bzero... yes
+checking for connect... yes
+checking for fileno... yes
+checking for getcwd... yes
+checking for gethostname... yes
+checking for gethostbyname... yes
+checking for getipnodebyname... no
+checking for getpwnam... yes
+checking for gettimeofday... yes
+checking for getwd... yes
+checking for hstrerror... yes
+checking for index... yes
+checking for inet_aton... yes
+checking for getaddrinfo... yes
+checking for gai_strerror... yes
+checking for kill... yes
+checking for memcpy... yes
+checking for memset... yes
+checking for raise... yes
+checking for setlocale... yes
+checking for setrlimit... yes
+checking for sigaction... yes
+checking for srand... yes
+checking for srandom... yes
+checking for strcasecmp... yes
+checking for strchr... yes
+checking for strcmpi... no
+checking for strcspn... yes
+checking for strerror... yes
+checking for stricmp... no
+checking for strtod... yes
+checking for tzset... yes
+checking for waitpid... yes
+checking for IPv6 address structure... in6_addr
+checking location of mail directory... 
+checking for icu-config... /usr/bin/icu-config
+checking for pkg-config... /usr/bin/pkg-config
+checking for ICU >= 1 via icu-config... yes
+checking ICU_CPPFLAGS... -I/usr/include 
+checking ICU_CFLAGS... -std=c11  
+checking ICU_CXXFLAGS... -std=c++17 
+checking ICU_LIBS...  -L/usr/lib -licui18n -licuuc -licudata  
+configure: LUA scripting disabled.
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating unix/vars.mak
+config.status: WARNING:  'unix/vars.mak.in' seems to ignore the --datarootdir setting
+config.status: creating src/tfdefs.h
+config.status: creating src/tfconfig.h
+config.status: executing default commands
+configure: WARNING: unrecognized options: --disable-static
+configure:
+#####################################################
+## prefix: /usr
+## exec_prefix: ${prefix}
+## bindir: ${exec_prefix}/bin
+## datadir: ${datarootdir}
+## executable: ${bindir}/tf
+## library: ${datadir}/tf-lib
+##
+## TinyFugue configuration successful.
+## Use "make" to build.
+
+make[1]: Entering directory '/build/work/tinyfugue/build/src'
+gcc -O2 -pipe -DTFPYTHON   -DDATADIR=/usr/share   -I/usr/include/python3.14 -I/usr/include/python3.14 -std=c11     -c -o attr.o attr.c
+gcc -O2 -pipe -DTFPYTHON   -DDATADIR=/usr/share   -I/usr/include/python3.14 -I/usr/include/python3.14 -std=c11     -c -o command.o command.c
+gcc -O2 -pipe -DTFPYTHON   -DDATADIR=/usr/share   -I/usr/include/python3.14 -I/usr/include/python3.14 -std=c11     -c -o dstring.o dstring.c
+gcc -O2 -pipe -DTFPYTHON   -DDATADIR=/usr/share   -I/usr/include/python3.14 -I/usr/include/python3.14 -std=c11     -c -o expand.o expand.c
+In file included from expand.c:19:
+expand.c: In function 'prog_interpret':
+port.h:224:30: error: implicit declaration of function 'random'; did you mean 'rand'? [-Wimplicit-function-declaration]
+  224 | # define RAND()         (int)random()
+      |                              ^~~~~~
+port.h:226:26: note: in expansion of macro 'RAND'
+  226 | # define RRAND(lo,hi)   (RAND() % ((hi)-(lo)+1) + (lo))
+      |                          ^~~~
+expand.c:883:27: note: in expansion of macro 'RRAND'
+  883 |             n = tf_argc ? RRAND(0, tf_argc - 1) : -1;
+      |                           ^~~~~
+make[1]: *** [<builtin>: expand.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+command.c: In function 'do_file_load':
+command.c:551:29: error: implicit declaration of function 'strdup'; did you mean 'strcmp'? [-Wimplicit-function-declaration]
+  551 |                 *savename = strdup( file->name );
+      |                             ^~~~~~
+      |                             strcmp
+command.c:551:27: error: assignment to 'char *' from 'int' makes pointer from integer without a cast [-Wint-conversion]
+  551 |                 *savename = strdup( file->name );
+      |                           ^
+make[1]: *** [<builtin>: command.o] Error 1
+make[1]: Leaving directory '/build/work/tinyfugue/build/src'
+make: *** [Makefile:18: files] Error 2
+emperor-build: tinyfugue: build failed

@@ -1,0 +1,10 @@
+status: ok
+version: 1.8.12-1
+package: alembic-1.8.12-1-x86_64.emperor.tar.zst, 1483077 bytes, 136 files
+program: /usr/bin/abcconvert --version gives 1: Usage (single file conversion):
+program: /usr/bin/abcdiff --version gives 1: Usage:
+program: /usr/bin/abcecho --version gives 0: HDF5-DIAG: Error detected in HDF5 (2.2.0):
+program: /usr/bin/abcechobounds --version gives 255: HDF5-DIAG: Error detected in HDF5 (2.2.0):
+program: /usr/bin/abcls --version gives 0: 
+program: /usr/bin/abcstitcher --version gives 255: USAGE: /usr/bin/abcstitcher [-v] [-hold] outFile.abc inFile1.abc inFile2.abc (inFile3.abc ...)
+program: /usr/bin/abctree --version gives 0: 

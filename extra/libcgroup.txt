@@ -1,0 +1,15 @@
+status: ok
+version: 3.2.0-1
+package: libcgroup-3.2.0-1-x86_64.emperor.tar.zst, 159512 bytes, 43 files
+program: /usr/bin/cgclassify --version gives 129: /usr/bin/cgclassify: unrecognized option '--version'
+program: /usr/bin/cgconfigparser --version gives 0: /usr/bin/cgconfigparser: libcgroup initialization failed: Cgroup is not mounted
+program: /usr/bin/cgcreate --version gives 129: /usr/bin/cgcreate: unrecognized option '--version'
+program: /usr/bin/cgdelete --version gives 81: /usr/bin/cgdelete: libcgroup initialization failed: Cgroup is not mounted
+program: /usr/bin/cgexec --version gives 129: /usr/bin/cgexec: unrecognized option '--version'
+program: /usr/bin/cgget --version gives 81: /usr/bin/cgget: libcgroup initialization failed: Cgroup is not mounted
+program: /usr/bin/cgrulesengd --version gives 2: /usr/bin/cgrulesengd: unrecognized option '--version'
+program: /usr/bin/cgset --version gives 81: /usr/bin/cgset: libcgroup initialization failed: Cgroup is not mounted
+program: /usr/bin/cgsnapshot --version gives 129: /usr/bin/cgsnapshot: unrecognized option '--version'
+program: /usr/bin/cgxget --version gives 81: /usr/bin/cgxget: libcgroup initialization failed: Cgroup is not mounted
+program: /usr/bin/cgxset --version gives 81: /usr/bin/cgxset: libcgroup initialization failed: Cgroup is not mounted
+program: /usr/bin/lscgroup --version gives 129: /usr/bin/lscgroup: unrecognized option '--version'

@@ -1,0 +1,124 @@
+status: failed
+version: 7.9.33-1
+failed at: build
+
+	cc:	                                ex/ex_cd.o
+	cc:	                               ex/ex_cmd.o
+	cc:	                            ex/ex_delete.o
+	cc:	                           ex/ex_display.o
+	cc:	                              ex/ex_edit.o
+	cc:	                             ex/ex_equal.o
+	cc:	                              ex/ex_file.o
+	cc:	                            ex/ex_filter.o
+	cc:	                            ex/ex_global.o
+	cc:	                              ex/ex_init.o
+	cc:	                              ex/ex_join.o
+	cc:	                               ex/ex_map.o
+	cc:	                              ex/ex_mark.o
+	cc:	                            ex/ex_mkexrc.o
+	cc:	                              ex/ex_move.o
+	cc:	                              ex/ex_open.o
+	cc:	                          ex/ex_preserve.o
+	cc:	                             ex/ex_print.o
+	cc:	                               ex/ex_put.o
+	cc:	                              ex/ex_quit.o
+	cc:	                              ex/ex_read.o
+	cc:	                            ex/ex_screen.o
+	cc:	                            ex/ex_script.o
+	cc:	                               ex/ex_set.o
+	cc:	                             ex/ex_shell.o
+	cc:	                             ex/ex_shift.o
+	cc:	                            ex/ex_source.o
+	cc:	                              ex/ex_stop.o
+	cc:	                             ex/ex_subst.o
+	cc:	                               ex/ex_tag.o
+	cc:	                               ex/ex_txt.o
+	cc:	                              ex/ex_undo.o
+	cc:	                             ex/ex_usage.o
+	cc:	                              ex/ex_util.o
+	cc:	                           ex/ex_version.o
+	cc:	                            ex/ex_visual.o
+	cc:	                             ex/ex_write.o
+	cc:	                              ex/ex_yank.o
+	cc:	                                 ex/ex_z.o
+	cc:	                        openbsd/basename.o
+	cc:	                             openbsd/err.o
+	cc:	                            openbsd/errx.o
+	cc:	                     openbsd/getopt_long.o
+	cc:	                     openbsd/getprogname.o
+	cc:	                       openbsd/issetugid.o
+	cc:	                            openbsd/open.o
+	cc:	                          openbsd/pledge.o
+	cc:	                    openbsd/reallocarray.o
+	cc:	                         openbsd/strlcpy.o
+	cc:	                        openbsd/strtonum.o
+	cc:	                            openbsd/verr.o
+	cc:	                           openbsd/verrx.o
+	cc:	                           openbsd/vwarn.o
+	cc:	                          openbsd/vwarnx.o
+	cc:	                            openbsd/warn.o
+	cc:	                           openbsd/warnx.o
+	cc:	                           regex/regcomp.o
+	cc:	                          regex/regerror.o
+	cc:	                           regex/regexec.o
+	cc:	                           regex/regfree.o
+	cc:	                                 vi/getc.o
+	cc:	                                 vi/v_at.o
+	cc:	                                 vi/v_ch.o
+	cc:	                                vi/v_cmd.o
+	cc:	                             vi/v_delete.o
+	cc:	                                 vi/v_ex.o
+	cc:	                                   vi/vi.o
+	cc:	                          vi/v_increment.o
+	cc:	                               vi/v_init.o
+	cc:	                               vi/v_itxt.o
+	cc:	                               vi/v_left.o
+	cc:	                               vi/v_mark.o
+	cc:	                              vi/v_match.o
+	cc:	                          vi/v_paragraph.o
+	cc:	                                vi/v_put.o
+	cc:	                             vi/v_redraw.o
+	cc:	                            vi/v_replace.o
+	cc:	                              vi/v_right.o
+	cc:	                             vi/v_screen.o
+	cc:	                             vi/v_scroll.o
+	cc:	                             vi/v_search.o
+	cc:	                            vi/v_section.o
+	cc:	                           vi/v_sentence.o
+	cc:	                              vi/vs_line.o
+	cc:	                               vi/vs_msg.o
+	cc:	                           vi/vs_refresh.o
+	cc:	                          vi/vs_relative.o
+	cc:	                              vi/vs_smap.o
+	cc:	                             vi/vs_split.o
+	cc:	                             vi/v_status.o
+	cc:	                                vi/v_txt.o
+	cc:	                             vi/v_ulcase.o
+	cc:	                               vi/v_undo.o
+	cc:	                               vi/v_util.o
+	cc:	                               vi/v_word.o
+	cc:	                              vi/v_xchar.o
+	cc:	                               vi/v_yank.o
+	cc:	                                  vi/v_z.o
+	cc:	                              vi/v_zexit.o
+	cc:	                         openbsd/dirname.o
+	cc:	                            openbsd/errc.o
+	cc:	                      openbsd/minpwcache.o
+	cc:	                         openbsd/setmode.o
+	cc:	                         openbsd/strlcat.o
+	cc:	                           openbsd/verrc.o
+	cc:	                          openbsd/vwarnc.o
+	cc:	                           openbsd/warnc.o
+	cc:	                       xinstall/xinstall.o
+	ld:	                              bin/xinstall
+	ld:	                                    bin/vi
+	ln:	                                    bin/ex
+	ln:	                                  bin/view
+	mkdir:	          /build/work/openvi/stage/usr/bin
+	mkdir:	      /build/work/openvi/stage/usr/libexec
+	mkdir:	/build/work/openvi/stage/usr/share/man/man1
+	mkdir:	/build/work/openvi/stage/usr/share/man/man8
+	cp:	      /build/work/openvi/stage/usr/bin/ovi
+chown: invalid group: 'root:bin'
+make: *** [GNUmakefile:618: install] Error 1
+emperor-build: openvi: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.1-1
+package: tofi-0.9.1-1-x86_64.emperor.tar.zst, 57188 bytes, 6 files
+program: /usr/bin/tofi --version gives 1: [ERROR]: Unknown option --version.

@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: knetwalk-26.08.3-1-x86_64.emperor.tar.zst, 1272845 bytes, 141 files
-program: /usr/bin/knetwalk --version gives 134: 
+program: /usr/bin/knetwalk --version gives 6: 

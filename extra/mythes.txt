@@ -101,8 +101,8 @@ test -z "/usr/lib" || /usr/bin/mkdir -p "/build/work/mythes/stage/usr/lib"
 test -z "/usr/include" || /usr/bin/mkdir -p "/build/work/mythes/stage/usr/include"
 test -z "/usr/lib/pkgconfig" || /usr/bin/mkdir -p "/build/work/mythes/stage/usr/lib/pkgconfig"
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libmythes-1.2.la '/build/work/mythes/stage/usr/lib'
- /usr/bin/install -c -m 644 mythes.hxx '/build/work/mythes/stage/usr/include'
  /usr/bin/install -c -m 644 mythes.pc '/build/work/mythes/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 mythes.hxx '/build/work/mythes/stage/usr/include'
  /usr/bin/install -c th_gen_idx.pl '/build/work/mythes/stage/usr/bin'
 libtool: install: /usr/bin/install -c .libs/libmythes-1.2.so.0.0.0 /build/work/mythes/stage/usr/lib/libmythes-1.2.so.0.0.0
 libtool: install: (cd /build/work/mythes/stage/usr/lib && { ln -s -f libmythes-1.2.so.0.0.0 libmythes-1.2.so.0 || { rm -f libmythes-1.2.so.0 && ln -s libmythes-1.2.so.0.0.0 libmythes-1.2.so.0; }; })

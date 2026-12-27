@@ -1,0 +1,5 @@
+status: ok
+version: 20250223-1
+package: udpcast-20250223-1-x86_64.emperor.tar.zst, 50198 bytes, 6 files
+program: /usr/bin/udp-receiver --version gives 1: /usr/bin/udp-receiver: unrecognized option '--version'
+program: /usr/bin/udp-sender --version gives 1: /usr/bin/udp-sender: unrecognized option '--version'

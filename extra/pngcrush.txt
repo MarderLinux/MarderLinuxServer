@@ -1,0 +1,4 @@
+status: ok
+version: 1.8.13-1
+package: pngcrush-1.8.13-1-x86_64.emperor.tar.zst, 53621 bytes, 2 files
+program: /usr/bin/pngcrush --version gives 0:  pngcrush 1.8.13, uses libpng 1.6.59 and zlib 1.4

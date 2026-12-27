@@ -1,0 +1,35 @@
+status: failed
+version: 1.16-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file header.h
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c command.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c display.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c gap.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c key.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c search.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c buffer.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c replace.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c window.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c complete.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c hilite.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c util.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c shell.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c register.c
+cc -O2 -pipe -Os -ffunction-sections -fdata-sections -c main.c
+cc  `if [ "$(uname)" = Darwin ]; then echo -Wl,-dead_strip; else echo -Wl,--gc-sections; fi` -o ait command.o display.o gap.o key.o search.o buffer.o replace.o window.o complete.o hilite.o util.o shell.o register.o main.o 
+install -m755 ait /build/work/ait/stage/usr/bin/
+install: cannot create regular file '/build/work/ait/stage/usr/bin/': No such file or directory
+make: [makefile:97: install] Error 1 (ignored)
+install -m644 ait.1 /build/work/ait/stage/usr/man/man1/
+install: cannot create regular file '/build/work/ait/stage/usr/man/man1/': No such file or directory
+make: [makefile:98: install] Error 1 (ignored)
+strip /build/work/ait/stage/usr/bin//ait
+strip: '/build/work/ait/stage/usr/bin//ait': No such file
+make: [makefile:99: install] Error 1 (ignored)
+emperor-build: ait: the package is empty

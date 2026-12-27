@@ -1,0 +1,3 @@
+status: ok
+version: 1.4-1
+package: rlog-1.4-1-x86_64.emperor.tar.zst, 280470 bytes, 88 files

@@ -1,0 +1,18 @@
+status: failed
+version: 1.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+perl Makefile.pl -install -prefix "/usr"
+INSTALL PREFIX: /usr
+-- Installing /usr/bin/abi-dumper
+perl Makefile.pl -install -prefix "/usr"
+ERROR: you should create installation directory first (destdir + prefix):
+  mkdir -p /build/work/abi-dumper/stage/usr
+Using DESTDIR environment variable
+make: *** [Makefile:5: install] Error 1
+emperor-build: abi-dumper: build failed

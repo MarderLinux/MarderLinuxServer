@@ -1,0 +1,15 @@
+status: ok
+version: 1.4-1
+package: ace-of-penguins-1.4-1-x86_64.emperor.tar.zst, 165377 bytes, 15 files
+program: /usr/bin/canfield --version gives 1: Unrecognized option `--version'
+program: /usr/bin/freecell --version gives 1: Unrecognized option `--version'
+program: /usr/bin/golf --version gives 1: Unrecognized option `--version'
+program: /usr/bin/mastermind --version gives 1: Unrecognized option `--version'
+program: /usr/bin/merlin --version gives 1: Unrecognized option `--version'
+program: /usr/bin/minesweeper --version gives 1: Unrecognized option `--version'
+program: /usr/bin/pegged --version gives 1: Unrecognized option `--version'
+program: /usr/bin/penguins --version gives 1: Unrecognized option `--version'
+program: /usr/bin/solitaire --version gives 1: Unrecognized option `--version'
+program: /usr/bin/spider --version gives 1: Unrecognized option `--version'
+program: /usr/bin/taipedit --version gives 1: Unrecognized option `--version'
+program: /usr/bin/taipei --version gives 1: Unrecognized option `--version'

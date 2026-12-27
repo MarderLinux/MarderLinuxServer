@@ -1,0 +1,14 @@
+status: failed
+version: 2.0.99.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file makepplog
+config.pl: unknown option --sbindir=/usr/bin
+Using perl in /usr/bin/perl.
+If you want another, please set environment variable PERL to it & reconfigure.
+emperor-build: makepp: build failed

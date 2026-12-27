@@ -1,0 +1,3 @@
+status: ok
+version: 1.6.6-1
+package: libxaw3d-1.6.6-1-x86_64.emperor.tar.zst, 215504 bytes, 79 files

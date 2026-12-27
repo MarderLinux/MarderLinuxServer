@@ -1,0 +1,4 @@
+status: ok
+version: 32-1
+package: signify-32-1-x86_64.emperor.tar.zst, 75165 bytes, 3 files
+program: /usr/bin/signify --version gives 1: /usr/bin/signify: invalid option -- '-'

@@ -1,0 +1,5 @@
+status: ok
+version: 4.6.0-1
+package: yara-4.6.0-1-x86_64.emperor.tar.zst, 271166 bytes, 42 files
+program: /usr/bin/yara --version gives 0: 4.6.0
+program: /usr/bin/yarac --version gives 0: 4.6.0

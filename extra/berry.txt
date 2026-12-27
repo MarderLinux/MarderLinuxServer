@@ -1,0 +1,5 @@
+status: ok
+version: 0.1.13-1
+package: berry-0.1.13-1-x86_64.emperor.tar.zst, 27038 bytes, 5 files
+program: /usr/bin/berry --version gives 0: /usr/bin/berry: invalid option -- '-'
+program: /usr/bin/berryc --version gives 1: /usr/bin/berryc: invalid option -- '-'

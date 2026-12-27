@@ -1,0 +1,4 @@
+status: ok
+version: 4.0.3-1
+package: spotify-qt-4.0.3-1-x86_64.emperor.tar.zst, 1145444 bytes, 4 files
+program: /usr/bin/spotify-qt --version gives 6: 

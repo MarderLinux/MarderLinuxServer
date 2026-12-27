@@ -1,0 +1,114 @@
+status: failed
+version: 14.0.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether to build the headers... yes
+checking whether to build the crt... yes
+checking whether to build the optional libraries... no
+checking whether to build the optional tools... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+=== configuring in mingw-w64-headers (/build/work/mingw-w64-headers/build/mingw-w64-headers)
+configure: running /bin/sh ./configure --disable-option-checking '--prefix=/usr'  '--sbindir=/usr/bin' '--libdir=/usr/lib' '--libexecdir=/usr/lib' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-static' '--enable-sdk=all' --cache-file=/dev/null --srcdir=.
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether to rebuild headers with widl... no
+checking whether to build a w32api package for Cygwin... no
+checking for c-runtime headers... yes
+checking for optional sdk headers... ddk
+checking if installing idl files is enabled... no
+checking default _WIN32_WINNT version... 0xa00
+checking default msvcrt... ucrt (0xE00)
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating crt/_mingw.h
+config.status: creating config.h
+=== configuring in mingw-w64-crt (/build/work/mingw-w64-headers/build/mingw-w64-crt)
+configure: running /bin/sh ./configure --disable-option-checking '--prefix=/usr'  '--sbindir=/usr/bin' '--libdir=/usr/lib' '--libexecdir=/usr/lib' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-static' '--enable-sdk=all' --cache-file=/dev/null --srcdir=.
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for sysroot... /usr
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for gawk... (cached) gawk
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... -std=gnu++11
+checking dependency style of g++ -std=gnu++11... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for ranlib... ranlib
+checking for dlltool... no
+checking for ar... ar
+checking the archiver (ar) interface... ar
+checking dependency style of gcc... gcc3
+checking for as... as
+checking whether dlltool supports --temp-prefix... yes
+checking whether to build a w32api package for Cygwin... no
+checking whether to build the Win32 libraries... yes
+checking whether to build the Win64 libraries... yes
+checking whether to build the WinARM32 libraries... no
+checking whether to build the WinARM64 libraries... no
+checking whether to enable globbing... no
+checking whether to enable private exports... no
+checking whether to enable delay import libs... no
+checking what to provide as libmsvcrt.a... ucrt
+checking whether to include support for Control Flow Guard... no
+checking whether to enable experimental features... no
+checking whether the compiler supports -municode... no
+checking whether the linker provides __ImageBase symbol... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for _mingw_mac.h... no
+configure: error: Please check if the mingw-w64 header set and the build/host option are set properly.
+configure: error: ./configure failed for mingw-w64-crt
+emperor-build: mingw-w64-headers: build failed

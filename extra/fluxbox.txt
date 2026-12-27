@@ -1,0 +1,124 @@
+status: failed
+version: 1.3.7-1
+failed at: test in a clean system
+
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/BlueFlux'
+ /usr/bin/install -c -m 644 data/styles/BlueFlux/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/BlueFlux'
+ /usr/bin/install -c -m 644 data/styles/BlueFlux/pixmaps/button_close_active.xpm data/styles/BlueFlux/pixmaps/button_close_pressed.xpm data/styles/BlueFlux/pixmaps/button_close_unfocus.xpm data/styles/BlueFlux/pixmaps/button_max_active.xpm data/styles/BlueFlux/pixmaps/button_max_pressed.xpm data/styles/BlueFlux/pixmaps/button_max_unfocus.xpm data/styles/BlueFlux/pixmaps/button_min_active.xpm data/
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_black'
+
+Warning: I can't find any terminal-emulators in your PATH.  Please fix
+your PATH or specify your favourite terminal-emulator with the -t option
+
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_blue'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_green'
+ /usr/bin/install -c -m 644 data/styles/bora_black/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_black'
+ /usr/bin/install -c -m 644 data/styles/bora_blue/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_blue'
+ /usr/bin/install -c -m 644 data/styles/bora_green/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_green'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/carp'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/Emerge/pixmaps'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/Emerge'
+ /usr/bin/install -c -m 644 data/styles/Emerge/pixmaps/bullet.xpm data/styles/Emerge/pixmaps/close-pressed.xpm data/styles/Emerge/pixmaps/close-unfocus.xpm data/styles/Emerge/pixmaps/close.xpm data/styles/Emerge/pixmaps/icon-pressed.xpm data/styles/Emerge/pixmaps/icon-unfocus.xpm data/styles/Emerge/pixmaps/icon.xpm data/styles/Emerge/pixmaps/max-pressed.xpm data/styles/Emerge/pixmaps/max-unfocus.x
+ /usr/bin/install -c -m 644 data/styles/carp/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/carp'
+ /usr/bin/install -c -m 644 data/styles/Emerge/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/Emerge'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/ostrich'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/green_tea'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bloe/pixmaps'
+ /usr/bin/install -c -m 644 data/styles/ostrich/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/ostrich'
+ /usr/bin/install -c -m 644 data/styles/green_tea/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/green_tea'
+ /usr/bin/install -c -m 644 data/styles/bloe/pixmaps/bullet.xpm data/styles/bloe/pixmaps/closefcs.xpm data/styles/bloe/pixmaps/closepr.xpm data/styles/bloe/pixmaps/closeufcs.xpm data/styles/bloe/pixmaps/frame.xpm data/styles/bloe/pixmaps/maxfcs.xpm data/styles/bloe/pixmaps/maxpr.xpm data/styles/bloe/pixmaps/maxufcs.xpm data/styles/bloe/pixmaps/menuiconfcs.xpm data/styles/bloe/pixmaps/menuiconpr.xp
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_bisque'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_darkblue'
+ /usr/bin/install -c -m 644 data/styles/zimek_bisque/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_bisque'
+ /usr/bin/install -c -m 644 data/styles/zimek_darkblue/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_darkblue'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_green'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 data/styles/zimek_green/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_green'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles'
+ /usr/bin/install -c -m 644 data/styles/Artwiz data/styles/BlueNight data/styles/Flux data/styles/LemonSpace data/styles/Makro data/styles/MerleyKay data/styles/Meta data/styles/Nyz data/styles/Operation data/styles/Outcomes data/styles/Results data/styles/Shade data/styles/Twice data/styles/qnx-photon '/build/work/fluxbox/stage/usr/share/fluxbox/styles'
+ /usr/bin/install -c -m 644 doc/fbrun.1 doc/fbsetbg.1 doc/fbsetroot.1 doc/fluxbox-remote.1 doc/fluxbox.1 doc/startfluxbox.1 '/build/work/fluxbox/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 doc/fluxbox-apps.5 doc/fluxbox-keys.5 doc/fluxbox-menu.5 doc/fluxbox-style.5 '/build/work/fluxbox/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/bin'
+  /usr/bin/install -c fluxbox fbsetroot fluxbox-remote fluxbox-update_configs fbrun '/build/work/fluxbox/stage/usr/bin'
+Installing menu file in /build/work/fluxbox/stage/usr/share/fluxbox/menu
+/bin/sh /build/work/fluxbox/build/build-aux/install-sh -d /build/work/fluxbox/stage/usr/share/fluxbox/
+/usr/bin/install -c -m 644 ./data/menu /build/work/fluxbox/stage/usr/share/fluxbox/menu
+Installing keys file in /build/work/fluxbox/stage/usr/share/fluxbox/keys
+/bin/sh /build/work/fluxbox/build/build-aux/install-sh -d /build/work/fluxbox/stage/usr/share/fluxbox/
+/usr/bin/install -c -m 644 ./data/keys /build/work/fluxbox/stage/usr/share/fluxbox/keys
+Installing apps file in /build/work/fluxbox/stage/usr/share/fluxbox/apps
+/bin/sh /build/work/fluxbox/build/build-aux/install-sh -d /build/work/fluxbox/stage/usr/share/fluxbox/
+/usr/bin/install -c -m 644 ./data/apps /build/work/fluxbox/stage/usr/share/fluxbox/apps
+Installing overlay file in /build/work/fluxbox/stage/usr/share/fluxbox/overlay
+/bin/sh /build/work/fluxbox/build/build-aux/install-sh -d /build/work/fluxbox/stage/usr/share/fluxbox/
+/usr/bin/install -c -m 644 ./data/overlay /build/work/fluxbox/stage/usr/share/fluxbox/overlay
+Installing init file in /build/work/fluxbox/stage/usr/share/fluxbox/init
+/bin/sh /build/work/fluxbox/build/build-aux/install-sh -d /build/work/fluxbox/stage/usr/share/fluxbox/
+/usr/bin/install -c -m 644 ./data/init /build/work/fluxbox/stage/usr/share/fluxbox/init
+Installing windowmenu file in /build/work/fluxbox/stage/usr/share/fluxbox/windowmenu
+/bin/sh /build/work/fluxbox/build/build-aux/install-sh -d /build/work/fluxbox/stage/usr/share/fluxbox/
+/usr/bin/install -c -m 644 ./data/windowmenu /build/work/fluxbox/stage/usr/share/fluxbox/windowmenu
+make[3]: Leaving directory '/build/work/fluxbox/build'
+make[2]: Leaving directory '/build/work/fluxbox/build'
+make[1]: Leaving directory '/build/work/fluxbox/build'
+/build/output/fluxbox-1.3.7-1-x86_64.emperor.tar.zst
+== test in a clean system
+  bzip2 1.0.8-1
+  zlib 1.4-1
+  libpng 1.6.59-2
+  freetype 2.15.0-1
+  gcc-libs 16.2.0-1
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libjpeg-turbo 3.2.2-1
+  xz 5.8.5-1
+  imlib2 1.12.6-2
+  expat 2.11.0-1
+  fontconfig 2.18.4-1
+  libxrender 0.9.13-1
+  libxft 2.3.9-1
+  libxinerama 1.1.6-1
+  libxpm 3.5.20-1
+  libxrandr 1.5.5-1
+  fluxbox 1.3.7-1
+22 packages, 6.4 MB to fetch at most
+Installing bzip2 1.0.8-1
+Installing zlib 1.4-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing gcc-libs 16.2.0-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libjpeg-turbo 3.2.2-1
+Installing xz 5.8.5-1
+Installing imlib2 1.12.6-2
+Installing expat 2.11.0-1
+Installing fontconfig 2.18.4-1
+Installing libxrender 0.9.13-1
+Installing libxft 2.3.9-1
+Installing libxinerama 1.1.6-1
+Installing libxpm 3.5.20-1
+Installing libxrandr 1.5.5-1
+Installing fluxbox 1.3.7-1
+Installed without conflicts.
+missing library: /usr/bin/fbrun
+/usr/bin/fbrun: error while loading shared libraries: libfribidi.so.0: cannot open shared object file: No such file or directory
+missing program: /usr/bin/fbsetbg needs /bin/sh
+missing library: /usr/bin/fbsetroot
+/usr/bin/fbsetroot: error while loading shared libraries: libfribidi.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/fluxbox
+/usr/bin/fluxbox: error while loading shared libraries: libfribidi.so.0: cannot open shared object file: No such file or directory
+missing program: /usr/bin/fluxbox-generate_menu needs /bin/sh
+missing library: /usr/bin/fluxbox-update_configs
+/usr/bin/fluxbox-update_configs: error while loading shared libraries: libfribidi.so.0: cannot open shared object file: No such file or directory
+missing program: /usr/bin/startfluxbox needs /bin/sh
+Add the packages with these files to depends.

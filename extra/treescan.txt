@@ -1,0 +1,4 @@
+status: ok
+version: 0.1-1
+package: treescan-0.1-1-x86_64.emperor.tar.zst, 3440 bytes, 2 files
+program: /usr/bin/treescan --version gives 1: scanning --version: No such file or directory

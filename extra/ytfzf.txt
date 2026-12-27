@@ -1,6 +1,6 @@
 status: failed
 version: 2.6.2-1
-failed at: test in a clean system
+failed at: installation for the next recipes
 
 == check of the recipe
 == packages for building
@@ -36,6 +36,8 @@ cp ytfzf.bak /build/work/ytfzf/stage/usr/bin/ytfzf
 rm ytfzf.bak
 /build/output/ytfzf-2.6.2-1-x86_64.emperor.tar.zst
 == test in a clean system
+  ncurses 6.6-1
+  bash 5.3-3
   openssl 3.5.10-1
   ca-certificates 20261203-1
   libunistring 1.5-1
@@ -48,7 +50,9 @@ rm ytfzf.bak
   oniguruma 6.9.10-1
   jq 1.8.2-2
   ytfzf 2.6.2-1
-12 packages, 7.2 MB to fetch at most
+14 packages, 10.3 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
 Installing openssl 3.5.10-1
 Installing ca-certificates 20261203-1
 Installing libunistring 1.5-1
@@ -62,5 +66,9 @@ Installing oniguruma 6.9.10-1
 Installing jq 1.8.2-2
 Installing ytfzf 2.6.2-1
 Installed without conflicts.
-missing program: /usr/bin/ytfzf needs /usr/bin/sh
-Add the packages with these files to depends.
+== installation for the next recipes
+  ytfzf 2.6.2-1
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/bin/ytfzf exists but belongs to no package
+emperor: /usr/share/licenses/ytfzf/LICENSE exists but belongs to no package
+emperor: nothing was changed

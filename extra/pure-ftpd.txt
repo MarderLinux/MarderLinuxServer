@@ -2,8 +2,6 @@ status: failed
 version: 1.0.54-1
 failed at: test in a clean system
 
-  CCLD     pure-certd
-  CCLD     pure-ftpwho
   CCLD     pure-mrtginfo
   CCLD     pure-quotacheck
   CCLD     pure-uploadscript
@@ -96,29 +94,31 @@ make[1]: Leaving directory '/build/work/pure-ftpd/build'
 /build/output/pure-ftpd-1.0.54-1-x86_64.emperor.tar.zst
 == test in a clean system
   libsodium 1.0.22-1
+  openssl 3.5.10-1
   pure-ftpd 1.0.54-1
-2 packages, 0.2 MB to fetch at most
+3 packages, 3.7 MB to fetch at most
 Installing libsodium 1.0.22-1
+Installing openssl 3.5.10-1
 Installing pure-ftpd 1.0.54-1
 Installed without conflicts.
 missing library: /usr/bin/pure-authd
-/usr/bin/pure-authd: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-authd: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-certd
-/usr/bin/pure-certd: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-certd: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-ftpd
-/usr/bin/pure-ftpd: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-ftpd: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-ftpwho
-/usr/bin/pure-ftpwho: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-ftpwho: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-mrtginfo
-/usr/bin/pure-mrtginfo: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-mrtginfo: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-pw
-/usr/bin/pure-pw: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-pw: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-pwconvert
-/usr/bin/pure-pwconvert: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-pwconvert: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-quotacheck
-/usr/bin/pure-quotacheck: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-quotacheck: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-statsdecode
-/usr/bin/pure-statsdecode: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-statsdecode: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pure-uploadscript
-/usr/bin/pure-uploadscript: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/pure-uploadscript: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

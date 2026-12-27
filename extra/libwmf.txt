@@ -1,0 +1,124 @@
+status: failed
+version: 0.2.15-1
+failed at: test in a clean system
+
+make[2]: Entering directory '/build/work/libwmf/build/src/ipa'
+make[3]: Entering directory '/build/work/libwmf/build/src/ipa'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libwmf/build/src/ipa'
+make[2]: Leaving directory '/build/work/libwmf/build/src/ipa'
+Making install in .
+make[2]: Entering directory '/build/work/libwmf/build/src'
+make[3]: Entering directory '/build/work/libwmf/build/src'
+ /usr/bin/mkdir -p '/build/work/libwmf/stage/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libwmflite.la libwmf.la '/build/work/libwmf/stage/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libwmflite-0.2.so.7.0.8 /build/work/libwmf/stage/usr/lib/libwmflite-0.2.so.7.0.8
+libtool: install: (cd /build/work/libwmf/stage/usr/lib && { ln -s -f libwmflite-0.2.so.7.0.8 libwmflite-0.2.so.7 || { rm -f libwmflite-0.2.so.7 && ln -s libwmflite-0.2.so.7.0.8 libwmflite-0.2.so.7; }; })
+libtool: install: (cd /build/work/libwmf/stage/usr/lib && { ln -s -f libwmflite-0.2.so.7.0.8 libwmflite.so || { rm -f libwmflite.so && ln -s libwmflite-0.2.so.7.0.8 libwmflite.so; }; })
+libtool: install: /usr/bin/install -c .libs/libwmflite.lai /build/work/libwmf/stage/usr/lib/libwmflite.la
+libtool: warning: relinking 'libwmf.la'
+libtool: install: (cd /build/work/libwmf/build/src; /bin/sh "/build/work/libwmf/build/libtool"  --tag CC --mode=relink gcc -I/usr/include/freetype2 -I/usr/include/libpng16 -O2 -pipe -no-undefined -version-info 8:7:1 -release 0.2 -export-dynamic -o libwmf.la -rpath /usr/lib font.lo stream.lo wmf.lo xml.lo ipa/libipa.la libwmflite.la extra/gd/libgd.la -inst-prefix-dir /build/work/libwmf/stage)
+libtool: relink: gcc -shared  -fPIC -DPIC  .libs/font.o .libs/stream.o .libs/wmf.o .libs/xml.o  -Wl,--whole-archive ipa/.libs/libipa.a extra/gd/.libs/libgd.a -Wl,--no-whole-archive  -L/build/work/libwmf/stage/usr/lib -L/usr/lib -lwmflite -lfreetype -lX11 -lexpat -ljpeg -lpng -lz -lm  -O2   -Wl,-soname -Wl,libwmf-0.2.so.7 -o .libs/libwmf-0.2.so.7.1.7
+libtool: install: /usr/bin/install -c .libs/libwmf-0.2.so.7.1.7T /build/work/libwmf/stage/usr/lib/libwmf-0.2.so.7.1.7
+libtool: install: (cd /build/work/libwmf/stage/usr/lib && { ln -s -f libwmf-0.2.so.7.1.7 libwmf-0.2.so.7 || { rm -f libwmf-0.2.so.7 && ln -s libwmf-0.2.so.7.1.7 libwmf-0.2.so.7; }; })
+libtool: install: (cd /build/work/libwmf/stage/usr/lib && { ln -s -f libwmf-0.2.so.7.1.7 libwmf.so || { rm -f libwmf.so && ln -s libwmf-0.2.so.7.1.7 libwmf.so; }; })
+libtool: install: /usr/bin/install -c .libs/libwmf.lai /build/work/libwmf/stage/usr/lib/libwmf.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[3]: Leaving directory '/build/work/libwmf/build/src'
+make[2]: Leaving directory '/build/work/libwmf/build/src'
+Making install in convert
+make[2]: Entering directory '/build/work/libwmf/build/src/convert'
+make[3]: Entering directory '/build/work/libwmf/build/src/convert'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/libwmf/stage/usr/bin'
+  /bin/sh ../../libtool   --mode=install /usr/bin/install -c wmf2eps wmf2fig wmf2svg wmf2gd wmf2x '/build/work/libwmf/stage/usr/bin'
+libtool: warning: '../libwmf.la' has not been installed in '/usr/lib'
+libtool: warning: '/build/work/libwmf/build/src/libwmflite.la' has not been installed in '/usr/lib'
+libtool: warning: '../libwmflite.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/wmf2eps /build/work/libwmf/stage/usr/bin/wmf2eps
+libtool: warning: '../libwmf.la' has not been installed in '/usr/lib'
+libtool: warning: '/build/work/libwmf/build/src/libwmflite.la' has not been installed in '/usr/lib'
+libtool: warning: '../libwmflite.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/wmf2fig /build/work/libwmf/stage/usr/bin/wmf2fig
+libtool: warning: '../libwmf.la' has not been installed in '/usr/lib'
+libtool: warning: '/build/work/libwmf/build/src/libwmflite.la' has not been installed in '/usr/lib'
+libtool: warning: '../libwmflite.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/wmf2svg /build/work/libwmf/stage/usr/bin/wmf2svg
+libtool: warning: '../libwmf.la' has not been installed in '/usr/lib'
+libtool: warning: '/build/work/libwmf/build/src/libwmflite.la' has not been installed in '/usr/lib'
+libtool: warning: '../libwmflite.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/wmf2gd /build/work/libwmf/stage/usr/bin/wmf2gd
+libtool: warning: '../libwmf.la' has not been installed in '/usr/lib'
+libtool: warning: '/build/work/libwmf/build/src/libwmflite.la' has not been installed in '/usr/lib'
+libtool: warning: '../libwmflite.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/wmf2x /build/work/libwmf/stage/usr/bin/wmf2x
+make[3]: Leaving directory '/build/work/libwmf/build/src/convert'
+make[2]: Leaving directory '/build/work/libwmf/build/src/convert'
+make[1]: Leaving directory '/build/work/libwmf/build/src'
+Making install in include
+make[1]: Entering directory '/build/work/libwmf/build/include'
+Making install in libwmf
+make[2]: Entering directory '/build/work/libwmf/build/include/libwmf'
+make[3]: Entering directory '/build/work/libwmf/build/include/libwmf'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libwmf/stage/usr/include/libwmf'
+ /usr/bin/install -c -m 644 api.h color.h defs.h fund.h ipa.h types.h macro.h font.h canvas.h foreign.h eps.h fig.h svg.h gd.h x.h '/build/work/libwmf/stage/usr/include/libwmf'
+make[3]: Leaving directory '/build/work/libwmf/build/include/libwmf'
+make[2]: Leaving directory '/build/work/libwmf/build/include/libwmf'
+make[2]: Entering directory '/build/work/libwmf/build/include'
+make[3]: Entering directory '/build/work/libwmf/build/include'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libwmf/build/include'
+make[2]: Leaving directory '/build/work/libwmf/build/include'
+make[1]: Leaving directory '/build/work/libwmf/build/include'
+Making install in fonts
+make[1]: Entering directory '/build/work/libwmf/build/fonts'
+make[2]: Entering directory '/build/work/libwmf/build/fonts'
+ /usr/bin/mkdir -p '/build/work/libwmf/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/libwmf/stage/usr/share/fonts/Type1'
+ /usr/bin/install -c -m 644 NimbusMonoPS-Bold.afm NimbusMonoPS-Bold.t1 NimbusMonoPS-BoldItalic.afm NimbusMonoPS-BoldItalic.t1 NimbusMonoPS-Italic.afm NimbusMonoPS-Italic.t1 NimbusMonoPS-Regular.afm NimbusMonoPS-Regular.t1 NimbusRoman-Bold.afm NimbusRoman-BoldItalic.t1 NimbusRoman-BoldItalic.afm NimbusRoman-Bold.t1 NimbusRoman-Italic.afm NimbusRoman-Italic.t1 NimbusRoman-Regular.afm NimbusRoman-Reg
+ /usr/bin/install -c libwmf-fontmap '/build/work/libwmf/stage/usr/bin'
+make[2]: Leaving directory '/build/work/libwmf/build/fonts'
+make[1]: Leaving directory '/build/work/libwmf/build/fonts'
+Making install in tests
+make[1]: Entering directory '/build/work/libwmf/build/tests'
+make[2]: Entering directory '/build/work/libwmf/build/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libwmf/build/tests'
+make[1]: Leaving directory '/build/work/libwmf/build/tests'
+/build/output/libwmf-0.2.15-1-x86_64.emperor.tar.zst
+== test in a clean system
+  expat 2.11.0-1
+  bzip2 1.0.8-1
+  zlib 1.4-1
+  libpng 1.6.59-2
+  freetype 2.15.0-1
+  libjpeg-turbo 3.2.2-1
+  libwmf 0.2.15-1
+7 packages, 1.8 MB to fetch at most
+Installing expat 2.11.0-1
+Installing bzip2 1.0.8-1
+Installing zlib 1.4-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing libjpeg-turbo 3.2.2-1
+Installing libwmf 0.2.15-1
+Installed without conflicts.
+missing program: /usr/bin/libwmf-config needs /bin/sh
+missing program: /usr/bin/libwmf-fontmap needs /bin/sh
+missing library: /usr/bin/wmf2eps
+/usr/bin/wmf2eps: error while loading shared libraries: libX11.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/bin/wmf2fig
+/usr/bin/wmf2fig: error while loading shared libraries: libX11.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/bin/wmf2gd
+/usr/bin/wmf2gd: error while loading shared libraries: libX11.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/bin/wmf2svg
+/usr/bin/wmf2svg: error while loading shared libraries: libX11.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/bin/wmf2x
+/usr/bin/wmf2x: error while loading shared libraries: libX11.so.6: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libwmf-0.2.so.7.1.7
+/usr/lib/libwmf-0.2.so.7.1.7: error while loading shared libraries: libX11.so.6: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

@@ -11,9 +11,9 @@ done
 libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
 libtool: warning: './libldns.la' has not been installed in '/usr/lib'
 libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
-libtool: warning: './libldns.la' has not been installed in '/usr/lib'
 for i in common.h util.h net.h; do \
 	./install-sh -c -m 644 ldns/$i /build/work/ldns/stage/usr/include/ldns/; done
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
 libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
 libtool: warning: './libldns.la' has not been installed in '/usr/lib'
 libtool: warning: 'libldns.la' has not been installed in '/usr/lib'

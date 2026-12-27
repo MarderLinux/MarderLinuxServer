@@ -1,0 +1,32 @@
+status: failed
+version: 2.26.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+rm -f version
+make -C po4a/
+dpkg-parsechangelog -SVersion > version
+make[1]: Entering directory '/build/work/debian-devscripts/build/po4a'
+# po4a translate and clean need ../doc/devscripts.7, rebuild it
+/bin/sh: line 1: dpkg-parsechangelog: command not found
+make: *** [Makefile:11: version] Error 127
+make: *** Waiting for unfinished jobs....
+make -C ../doc devscripts.7
+make[2]: Entering directory '/build/work/debian-devscripts/build/doc'
+cat devscripts.7.in > devscripts.7.tmp.116790-116789
+cat ../README.md | \
+	awk '/^- annotate-output/,/^  mailing lists./'|sed -e '/^[[:space:]]*$/d' -e 's/^/ /g' | \
+	perl genmanpage.pl \
+	>> devscripts.7.tmp.116790-116789
+mv devscripts.7.tmp.116790-116789 devscripts.7
+make[2]: Leaving directory '/build/work/debian-devscripts/build/doc'
+po4a --previous --no-backups --keep=0 devscripts-po4a.conf
+make[1]: po4a: No such file or directory
+make[1]: *** [Makefile:18: translate] Error 127
+make[1]: Leaving directory '/build/work/debian-devscripts/build/po4a'
+make: *** [Makefile:19: translated_manpages] Error 2
+emperor-build: debian-devscripts: build failed

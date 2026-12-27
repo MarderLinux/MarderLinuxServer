@@ -1,0 +1,4 @@
+status: ok
+version: 2-1
+package: xisxwayland-2-1-x86_64.emperor.tar.zst, 4459 bytes, 3 files
+program: /usr/bin/xisxwayland --version gives 2: Usage: xisxwayland [-v|--verbose]

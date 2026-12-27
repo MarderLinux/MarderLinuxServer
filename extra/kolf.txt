@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: kolf-26.08.3-1-x86_64.emperor.tar.zst, 1554453 bytes, 139 files
-program: /usr/bin/kolf --version gives 134: 
+program: /usr/bin/kolf --version gives 6: 

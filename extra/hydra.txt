@@ -1,7 +1,7 @@
 status: ok
 version: 9.6-1
 package: hydra-9.6-1-x86_64.emperor.tar.zst, 513473 bytes, 12 files
-program: /usr/bin/dpl4hydra.sh --version gives 141: /usr/bin/dpl4hydra.sh: line 170: tr: command not found
+program: /usr/bin/dpl4hydra.sh --version gives 13: /usr/bin/dpl4hydra.sh: line 170: tr: command not found
 program: /usr/bin/hydra --version gives 255: Hydra v9.6 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this 
 program: /usr/bin/hydra-wizard.sh --version gives 1: 
 program: /usr/bin/pw-inspector --version gives 255: /usr/bin/pw-inspector: invalid option -- '-'

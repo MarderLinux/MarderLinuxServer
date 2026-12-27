@@ -1,0 +1,3 @@
+status: ok
+version: 2.0.2-1
+package: fdk-aac-2.0.2-1-x86_64.emperor.tar.zst, 589524 bytes, 13 files

@@ -1,0 +1,124 @@
+status: failed
+version: 1.4.0-1
+failed at: test in a clean system
+
+checking if gcc supports -Wstrict-prototypes... yes
+checking if gcc supports -Wmissing-prototypes... yes
+checking if gcc supports -Wnested-externs... yes
+checking if gcc supports -Wbad-function-cast... yes
+checking if gcc supports -Wold-style-definition... yes
+checking if gcc supports -Wunused... yes
+checking if gcc supports -Wuninitialized... yes
+checking if gcc supports -Wshadow... yes
+checking if gcc supports -Wmissing-noreturn... yes
+checking if gcc supports -Wmissing-format-attribute... yes
+checking if gcc supports -Wredundant-decls... yes
+checking if gcc supports -Wlogical-op... yes
+checking if gcc supports -Werror=implicit... yes
+checking if gcc supports -Werror=nonnull... yes
+checking if gcc supports -Werror=init-self... yes
+checking if gcc supports -Werror=main... yes
+checking if gcc supports -Werror=missing-braces... yes
+checking if gcc supports -Werror=sequence-point... yes
+checking if gcc supports -Werror=return-type... yes
+checking if gcc supports -Werror=trigraphs... yes
+checking if gcc supports -Werror=array-bounds... yes
+checking if gcc supports -Werror=write-strings... yes
+checking if gcc supports -Werror=address... yes
+checking if gcc supports -Werror=int-to-pointer-cast... yes
+checking if gcc supports -Werror=pointer-to-int-cast... yes
+checking if gcc supports -pedantic... yes
+checking if gcc supports -Werror... yes
+checking if gcc supports -Werror=attributes... yes
+Package xorg-macros was not found in the pkg-config search path.
+Perhaps you should add the directory containing `xorg-macros.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'xorg-macros' not found
+checking for XDPYINFO... yes
+checking for DPY_X11... yes
+checking for DPY_XEXT... yes
+checking for X11/extensions/multibuf.h... yes
+checking for X11/extensions/XShm.h... yes
+checking for DPY_XKB... yes
+checking for X11/extensions/XKB.h... yes
+checking for X11/XKBlib.h... yes
+checking for DPY_XF86VIDMODE... yes
+checking for X11/extensions/xf86vmode.h... yes
+checking for X11/extensions/xf86vmstr.h... yes
+checking for X11/extensions/xf86vmproto.h... yes
+checking for DPY_XF86DGA... no
+not found
+without xf86misc
+checking for DPY_XINPUT... yes
+checking for X11/extensions/XInput.h... yes
+checking for DPY_XRENDER... yes
+checking for X11/extensions/Xrender.h... yes
+checking for DPY_XCOMPOSITE... yes
+checking for X11/extensions/Xcomposite.h... yes
+checking for DPY_XINERAMA... yes
+checking for X11/extensions/Xinerama.h... yes
+without dmx
+checking for DPY_XTST... yes
+checking for X11/extensions/record.h... yes
+checking for DPY_XPRESENT... no
+not found
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating man/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+configure: WARNING: unrecognized options: --disable-static
+make  all-recursive
+make[1]: Entering directory '/build/work/xdpyinfo/build'
+Making all in man
+make[2]: Entering directory '/build/work/xdpyinfo/build/man'
+  GEN      xdpyinfo.1
+make[2]: Leaving directory '/build/work/xdpyinfo/build/man'
+make[2]: Entering directory '/build/work/xdpyinfo/build'
+  CC       xdpyinfo.o
+  CCLD     xdpyinfo
+make[2]: Leaving directory '/build/work/xdpyinfo/build'
+make[1]: Leaving directory '/build/work/xdpyinfo/build'
+Making install in man
+make[1]: Entering directory '/build/work/xdpyinfo/build/man'
+make[2]: Entering directory '/build/work/xdpyinfo/build/man'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/xdpyinfo/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 xdpyinfo.1 '/build/work/xdpyinfo/stage/usr/share/man/man1'
+make[2]: Leaving directory '/build/work/xdpyinfo/build/man'
+make[1]: Leaving directory '/build/work/xdpyinfo/build/man'
+make[1]: Entering directory '/build/work/xdpyinfo/build'
+make[2]: Entering directory '/build/work/xdpyinfo/build'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/xdpyinfo/stage/usr/bin'
+  /usr/bin/install -c xdpyinfo '/build/work/xdpyinfo/stage/usr/bin'
+make[2]: Leaving directory '/build/work/xdpyinfo/build'
+make[1]: Leaving directory '/build/work/xdpyinfo/build'
+/build/output/xdpyinfo-1.4.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libxfixes 6.0.2-1
+  libxi 1.8.4-1
+  libxtst 1.2.6-1
+  xdpyinfo 1.4.0-1
+10 packages, 2.5 MB to fetch at most
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxfixes 6.0.2-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+Installing xdpyinfo 1.4.0-1
+Installed without conflicts.
+missing library: /usr/bin/xdpyinfo
+/usr/bin/xdpyinfo: error while loading shared libraries: libXxf86vm.so.1: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

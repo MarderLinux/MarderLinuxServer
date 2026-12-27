@@ -1,0 +1,124 @@
+status: failed
+version: 0.4-1
+failed at: test in a clean system
+
+sed -f man.sed rcvstore.man1 > rcvstore.1
+sed -f man.sed refile.man1 > refile.1
+sed -f man.sed repl.man1 > repl.1
+sed -f man.sed rmf.man1 > rmf.1
+sed -f man.sed rmm.man1 > rmm.1
+sed -f man.sed scan.man1 > scan.1
+sed -f man.sed send.man1 > send.1
+sed -f man.sed sendfiles.man1 > sendfiles.1
+sed -f man.sed show.man1 > show.1
+sed -f man.sed slocal.man1 > slocal.1
+sed -f man.sed sortm.man1 > sortm.1
+sed -f man.sed whatnow.man1 > whatnow.1
+sed -f man.sed whom.man1 > whom.1
+sed -f man.sed whatnow2.man1 > whatnow2.1
+sed -f man.sed mh-alias.man5 > mh-alias.5
+sed -f man.sed mh-format.man5 > mh-format.5
+sed -f man.sed mh-mail.man5 > mh-mail.5
+sed -f man.sed mh-profile.man5 > mh-profile.5
+sed -f man.sed mmh-intro.man7 > mmh-intro.7
+sed -f man.sed spost.man8 > spost.8
+sed -f man.sed ap.man8 > ap.8
+sed -f man.sed dp.man8 > dp.8
+sed -f man.sed fmtdump.man8 > fmtdump.8
+sed -f man.sed mh-draft.man7 > mh-draft.7
+sed -f man.sed mh-sequence.man7 > mh-sequence.7
+./mh-chart-gen.sh ali.1 anno.1 burst.1 comp.1 dist.1 flist.1 flists.1 folder.1 folders.1 forw.1 inc.1 mark.1 mhbuild.1 mhl.1 mhlist.1 mhsign.1 mhpgp.1 mmh.1 mmhwrap.1 mhmail.1 mhparam.1 mhpath.1 mhstore.1 new.1 fnext.1 fprev.1 unseen.1 next.1 packf.1 pick.1 prev.1 prompter.1 rcvdist.1 rcvpack.1 rcvstore.1 refile.1 repl.1 rmf.1 rmm.1 scan.1 send.1 sendfiles.1 show.1 slocal.1 sortm.1 whatnow.1 whom.
+sed -f man.sed mh-chart.man7 > mh-chart.7
+make[1]: Leaving directory '/build/work/mmh/build/man'
+for subdir in h config sbr uip etc man; do \
+  (cd $subdir && make CC='gcc' CPPFLAGS='' DEFS='-DHAVE_CONFIG_H  -D_GNU_SOURCE' CFLAGS='-O2 -pipe' LDFLAGS='' LIBS='' prefix='/usr' exec_prefix='/usr' bindir='/usr/bin' etcdir='/etc' libdir='/usr/lib' mandir='/usr/share/man' mailspool='/dev/null' sendmailpath='/usr/sbin/sendmail' install) || exit 1; \
+done
+make[1]: Entering directory '/build/work/mmh/build/h'
+make[1]: Nothing to be done for 'install'.
+make[1]: Leaving directory '/build/work/mmh/build/h'
+make[1]: Entering directory '/build/work/mmh/build/config'
+make[1]: Nothing to be done for 'install'.
+make[1]: Leaving directory '/build/work/mmh/build/config'
+make[1]: Entering directory '/build/work/mmh/build/sbr'
+make[1]: Nothing to be done for 'install'.
+make[1]: Leaving directory '/build/work/mmh/build/sbr'
+make[1]: Entering directory '/build/work/mmh/build/uip'
+mkdir -p /build/work/mmh/stage/usr/bin
+mkdir -p /build/work/mmh/stage/usr/lib
+if test x != x; then \
+  /usr/bin/install -c -g root -m 2755 inc /build/work/mmh/stage/usr/bin/$cmd; \
+else \
+  /usr/bin/install -c                 inc /build/work/mmh/stage/usr/bin/$cmd; \
+fi
+for cmd in ali anno burst comp dist flist folder forw mmh mark mhbuild mhl mhsign mhpgp mhlist mhmail mhparam mhpath mhstore new packf pick print-mimetype prompter rcvdist rcvpack rcvstore refile repl rmf rmm send sendfiles show slocal sortm spost whatnow whatnow2 whom; do \
+  /usr/bin/install -c $cmd /build/work/mmh/stage/usr/bin/$cmd; \
+done
+for misc in ap dp fmtdump mhtest mmhwrap; do \
+  /usr/bin/install -c $misc /build/work/mmh/stage/usr/lib/$misc; \
+done
+rm -f /build/work/mmh/stage/usr/bin/flists
+rm -f /build/work/mmh/stage/usr/bin/folders
+rm -f /build/work/mmh/stage/usr/bin/fnext
+rm -f /build/work/mmh/stage/usr/bin/fprev
+rm -f /build/work/mmh/stage/usr/bin/unseen
+rm -f /build/work/mmh/stage/usr/bin/prev
+rm -f /build/work/mmh/stage/usr/bin/next
+rm -f /build/work/mmh/stage/usr/bin/scan
+ln -s flist  /build/work/mmh/stage/usr/bin/flists
+ln -s folder /build/work/mmh/stage/usr/bin/folders
+ln -s new    /build/work/mmh/stage/usr/bin/fnext
+ln -s new    /build/work/mmh/stage/usr/bin/fprev
+ln -s new    /build/work/mmh/stage/usr/bin/unseen
+ln -s show   /build/work/mmh/stage/usr/bin/prev
+ln -s show   /build/work/mmh/stage/usr/bin/next
+ln -s pick   /build/work/mmh/stage/usr/bin/scan
+make[1]: Leaving directory '/build/work/mmh/build/uip'
+make[1]: Entering directory '/build/work/mmh/build/etc'
+mkdir -p /build/work/mmh/stage/etc
+for file in components digestcomps distcomps forwcomps mhl.body mhl.format mhl.forward mhl.headers mhl.reply mhl.whatnow2 rcvdistcomps rcvdistcomps.outbox replcomps replgroupcomps scan.MMDDYY scan.YYYYMMDD scan.nmh scan.mailx scan.nomime scan.size scan.time scan.timely scan.unseen scan.meillo scan.default mhn.defaults repllistcomps pick.default; do \
+  if [ -f "/build/work/mmh/stage/etc/$file" ]; then \
+    if cmp -s "./$file" "/build/work/mmh/stage/etc/$file" ; then \
+      :; \
+    else \
+      /usr/bin/install -c -m 644 "./$file" "/build/work/mmh/stage/etc/$file.dist"; \
+      echo "/build/work/mmh/stage/etc/$file has local modifications; installing with .dist suffix"; \
+    fi; \
+  else \
+    /usr/bin/install -c -m 644 ./$file /build/work/mmh/stage/etc/$file; \
+  fi; \
+done
+make[1]: Leaving directory '/build/work/mmh/build/etc'
+make[1]: Entering directory '/build/work/mmh/build/man'
+mkdir -p /build/work/mmh/stage/usr/share/man/man1
+mkdir -p /build/work/mmh/stage/usr/share/man/man5
+mkdir -p /build/work/mmh/stage/usr/share/man/man7
+mkdir -p /build/work/mmh/stage/usr/share/man/man8
+for file in ali.1 anno.1 burst.1 comp.1 dist.1 flist.1 flists.1 folder.1 folders.1 forw.1 inc.1 mark.1 mhbuild.1 mhl.1 mhlist.1 mhsign.1 mhpgp.1 mmh.1 mmhwrap.1 mhmail.1 mhparam.1 mhpath.1 mhstore.1 new.1 fnext.1 fprev.1 unseen.1 next.1 packf.1 pick.1 prev.1 prompter.1 rcvdist.1 rcvpack.1 rcvstore.1 refile.1 repl.1 rmf.1 rmm.1 scan.1 send.1 sendfiles.1 show.1 slocal.1 sortm.1 whatnow.1 whom.1 what
+  /usr/bin/install -c -m 644 $file /build/work/mmh/stage/usr/share/man/man1 ; \
+done
+for file in mh-alias.5 mh-format.5 mh-mail.5 mh-profile.5; do \
+  /usr/bin/install -c -m 644 $file /build/work/mmh/stage/usr/share/man/man5 ; \
+done
+for file in mmh-intro.7 mh-chart.7 mh-draft.7 mh-sequence.7; do \
+  /usr/bin/install -c -m 644 $file /build/work/mmh/stage/usr/share/man/man7 ; \
+done
+for file in spost.8 ap.8 dp.8 fmtdump.8; do \
+  /usr/bin/install -c -m 644 $file /build/work/mmh/stage/usr/share/man/man8 ; \
+done
+make[1]: Leaving directory '/build/work/mmh/build/man'
+/build/output/mmh-0.4-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  mmh 0.4-1
+2 packages, 1.0 MB to fetch at most
+Installing ncurses 6.6-1
+Installing mmh 0.4-1
+Installed without conflicts.
+missing program: /usr/bin/mhpgp needs /bin/sh
+missing program: /usr/bin/mhsign needs /bin/sh
+missing program: /usr/bin/mmh needs /bin/sh
+missing program: /usr/bin/print-mimetype needs /bin/sh
+missing program: /usr/bin/sendfiles needs /bin/sh
+missing program: /usr/bin/whatnow2 needs /bin/sh
+missing program: /usr/lib/mmhwrap needs /bin/sh
+Add the packages with these files to depends.

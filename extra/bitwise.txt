@@ -1,0 +1,4 @@
+status: ok
+version: 0.50-1
+package: bitwise-0.50-1-x86_64.emperor.tar.zst, 34137 bytes, 3 files
+program: /usr/bin/bitwise --version gives 0: bitwise v0.50

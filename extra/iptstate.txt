@@ -1,0 +1,29 @@
+status: failed
+version: 2.3.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
++------------------------------------------------------------+
+| Welcome to IP Tables State by Phil Dibowitz                |
+|                                                            |
+| PLEASE read the LICENSE and the README for important info. |
+|                                                            |
+| You may also wish to read the README for install info,     |
+| the WISHLIST for upcoming features, BUGS for known bugs    |
+| and info on bug reports, and the Changelog to find out     |
+| what's new.                                                |
+|                                                            |
+| Let's compile...                                           |
++------------------------------------------------------------+
+
+g++  -O2 -pipe  iptstate.cc -o iptstate -lncursesw -lnetfilter_conntrack -lnfnetlink
+
+All done. Do 'make install' as root and you should be set to go!
+
+/usr/bin/install -D --mode=755 iptstate /usr/sbin/iptstate
+/usr/bin/install -D --mode=444 iptstate.8 /usr/share/man/man8/iptstate.8
+emperor-build: iptstate: the package is empty

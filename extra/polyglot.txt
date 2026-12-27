@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.4-1
+package: polyglot-2.0.4-1-x86_64.emperor.tar.zst, 125941 bytes, 9 files
+program: /usr/bin/polyglot --version gives 0: PolyGlot 2.0.4 by Fabien Letouzey.

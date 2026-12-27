@@ -1,0 +1,124 @@
+status: failed
+version: 1.4.12-1
+failed at: build
+
+    │
+    │beep-main.c:443:5:
+    │  443 | int main(const int argc, char *const argv[])
+    │      |     ^~~~
+    │      |     |
+    │      |     (1) entry to 'main'
+    │
+  'main': event 2
+    │
+    │beep-main.c:471:8:
+    │  471 |     if ((getuid() != geteuid()) || (getgid() != getegid())) {
+    │      |        ^
+    │      |        |
+    │      |        (2) following 'false' branch... ─>─┐
+    │      |                                           │
+    │
+  'main': event 3
+    │
+    │beep-main.c:480:10:
+    │      |                                           │
+    │      |┌──────────────────────────────────────────┘
+    │  480 |│    if ((getuid() == 0) || (geteuid() == 0) ||
+    │      |│         ^~~~~~~~
+    │      |│         |
+    │      |└────────>(3) ...to here
+    │
+  'main': event 4
+    │
+    │beep-main.c:496:8:
+    │  496 |     if (NULL == parms) {
+    │      |        ^
+    │      |        |
+    │      |        (4) following 'false' branch (when 'parms' is non-NULL)... ─>─┐
+    │      |                                                                      │
+    │
+  'main': event 5
+    │
+    │beep-main.c:500:17:
+    │      |                                                                      │
+    │      |┌─────────────────────────────────────────────────────────────────────┘
+    │  500 |│    parms->freq       = 0;
+    │      |│    ~~~~~~~~~~~~^~~
+    │      |│                |
+    │      |└───────────────>(5) ...to here
+    │
+  'main': event 6
+    │
+    │beep-main.c:508:5:
+    │  508 |     parse_command_line(argc, argv, parms);
+    │      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    │      |     |
+    │      |     (6) calling 'parse_command_line' from 'main'
+    │
+    └──> 'parse_command_line': event 7
+           │
+           │beep-main.c:227:6:
+           │  227 | void parse_command_line(const int argc, char *const argv[], beep_parms_T *result)
+           │      |      ^~~~~~~~~~~~~~~~~~
+           │      |      |
+           │      |      (7) entry to 'parse_command_line'
+           │
+         'parse_command_line': event 8
+           │
+           │beep-main.c:243:12:
+           │  243 |            != EOF) {
+           │
+         'parse_command_line': event 9
+           │
+           │beep-main.c:245:13:
+           │  245 |         int          argval_i = -1;
+           │      |             ^~~~~~~~
+           │      |             |
+           │      |└───────────>(9) ...to here
+           │
+         'parse_command_line': events 10-13
+           │
+           │beep-main.c:314:16:
+           │  314 |             if (result->freq == 0) {
+           │      |                ^
+           │      |                |
+           │      |                (10) following 'true' branch... ─>─┐
+           │      |                                                   │
+           │      |                                                   │
+           │      |┌──────────────────────────────────────────────────┘
+           │  315 |│                result->freq = DEFAULT_FREQ;
+           │      |│                ~~~~~~~~~~~~~~~~~~
+           │      |│                             |
+           │      |└────────────────────────────>(11) ...to here
+           │  316 |             }
+           │  317 |             result->next = (beep_parms_T *)malloc(sizeof(beep_parms_T));
+           │      |                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+           │      |                                            |
+           │      |                                            (12) this call could return NULL
+           │  318 |             result->next->freq       = 0;
+           │      |             ~~~~~~~~~~~~~~~~~~~~~~
+           │      |                                |
+           │      |                                (13) ⚠️  '*result.next' could be NULL: unchecked value from (12)
+           │
+cc -Wl,-Map=beep.map,--cref -fasynchronous-unwind-tables -fanalyzer -fstack-protector-strong -fstack-clash-protection -fcf-protection -save-temps=obj -g -std=gnu99 -pedantic -Wall -Wextra -Wno-padded -Wno-format-nonliteral   -o beep beep-log.o beep-main.o beep-library.o beep-usage.o beep-drivers.o beep-driver-console.o beep-driver-evdev.o   
+#=======================================================================
+# common_CFLAGS=-g -std=gnu99 -pedantic -Wall -Wextra -Wno-padded -Wno-format-nonliteral
+# CFLAGS=-fasynchronous-unwind-tables -fanalyzer -fstack-protector-strong -fstack-clash-protection -fcf-protection -save-temps=obj
+# CPPFLAGS=-D_FORTIFY_SOURCE=2 -D_GLIBCXX_ASSERTIONS
+#=======================================================================
+install -d -m 0755 /build/work/beep/stage/usr/local/bin
+install -d -m 0755 /build/work/beep/stage/usr/local/share/man/man1
+install -d -m 0755 /build/work/beep/stage/usr/local/share/doc/beep
+install -d -m 0755 /build/work/beep/stage/usr/local/share/doc/beep/contrib
+install -p -m 0755 beep /build/work/beep/stage/usr/local/bin/beep
+install -p -m 0644 beep.1 /build/work/beep/stage/usr/local/share/man/man1/beep.1
+install -p -m 0644 COPYING /build/work/beep/stage/usr/local/share/doc/beep/COPYING
+install -p -m 0644 CREDITS.md /build/work/beep/stage/usr/local/share/doc/beep/CREDITS.md
+install -p -m 0644 NEWS.md /build/work/beep/stage/usr/local/share/doc/beep/NEWS.md
+install -p -m 0644 README.md /build/work/beep/stage/usr/local/share/doc/beep/README.md
+install -p -m 0644 PERMISSIONS.md /build/work/beep/stage/usr/local/share/doc/beep/PERMISSIONS.md
+install -p -m 0755 contrib/failure-beeps /build/work/beep/stage/usr/local/share/doc/beep/contrib/failure-beeps
+install -p -m 0755 contrib/success-beeps /build/work/beep/stage/usr/local/share/doc/beep/contrib/success-beeps
+install -p -m 0755 contrib/morse/morse2beep.pl /build/work/beep/stage/usr/local/share/doc/beep/contrib/morse2beep.pl
+install -p -m 0755 contrib/morse/morse2beep.sed /build/work/beep/stage/usr/local/share/doc/beep/contrib/morse2beep.sed
+emperor-build: beep: files in /usr/local are not allowed

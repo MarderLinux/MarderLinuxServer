@@ -1,0 +1,4 @@
+status: ok
+version: 2.4.6-1
+package: sdb-2.4.6-1-x86_64.emperor.tar.zst, 203234 bytes, 29 files
+program: /usr/bin/sdb --version gives 1: usage: sdb [-0cCdDehjJrtv|-D A B] [-|db] [.file]|[-=]|==||[-+][(idx)key[:json|=value] ..]

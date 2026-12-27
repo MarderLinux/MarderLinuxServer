@@ -1,0 +1,3 @@
+status: ok
+version: 0.9.9.9-1
+package: libmhash-0.9.9.9-1-x86_64.emperor.tar.zst, 128958 bytes, 10 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.1.6-1
+package: opencore-amr-0.1.6-1-x86_64.emperor.tar.zst, 163614 bytes, 9 files

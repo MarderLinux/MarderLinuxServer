@@ -1,0 +1,8 @@
+status: ok
+version: 3.26.1-1
+package: nbd-3.26.1-1-x86_64.emperor.tar.zst, 84491 bytes, 6 files
+program: /usr/bin/min-nbd-client --version gives 0: This is min-nbd-client, from nbd 3.26.1
+program: /usr/bin/nbd-client --version gives 0: This is nbd-client, from nbd 3.26.1
+program: /usr/bin/nbd-server --version gives 0: This is nbd-server version 3.26.1
+program: /usr/bin/nbd-trdump --version gives 1: E: unknown option --version.
+program: /usr/bin/nbd-trplay --version gives 0: /usr/bin/nbd-trplay: invalid option -- '-'

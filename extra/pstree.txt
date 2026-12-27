@@ -1,0 +1,12 @@
+status: failed
+version: 2.40-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O    pstree.c   -o pstree
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: pstree: build failed

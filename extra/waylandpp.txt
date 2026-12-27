@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.0-1
+package: waylandpp-1.0.0-1-x86_64.emperor.tar.zst, 687540 bytes, 61 files
+program: /usr/bin/wayland-scanner++ --version gives 1: Usage:

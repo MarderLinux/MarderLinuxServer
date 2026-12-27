@@ -1,0 +1,3 @@
+status: ok
+version: 3.11.5-1
+package: robin-hood-hashing-3.11.5-1-x86_64.emperor.tar.zst, 22528 bytes, 4 files

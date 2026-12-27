@@ -1,0 +1,58 @@
+status: failed
+version: 0.2.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc  -g -Wall -Wformat-security -Werror -O2 -fwrapv -fno-strict-aliasing -O2 -pipe -c rewrite-time.c
+GNUmakefile:22: warning: undefined variable 'LDLIBS'
+cc -o rewrite-time  rewrite-time.o -llockfile 
+set -ex; \
+date="$(./changelog-date)"; \
+ver="$(./changelog-version)"; \
+echo '#pragma once' > config.h.tmp; \
+echo "#define LOCKFILE_PROGS_DATE \"$date\"" >> config.h.tmp; \
+echo "#define LOCKFILE_PROGS_VERSION \"$ver\"" >> config.h.tmp; \
+mv config.h.tmp config.h
+mkdir -p man
+set -ex; \
+date="$(./changelog-date)"; \
+ver="$(./changelog-version)"; \
+sed -E -e "s/@DATE@/$date/" -e "s/@VERSION@/$ver/;" lockfile-progs.1.in >  man/lockfile-progs.1.tmp; \
+mv man/lockfile-progs.1.tmp man/lockfile-progs.1
+++ ./changelog-date
+++ ./changelog-date
++ date=2024-12-10
+++ ./changelog-version
++ date=2024-12-10
+++ ./changelog-version
++ ver=0.2.0
++ echo '#pragma once'
++ echo '#define LOCKFILE_PROGS_DATE "2024-12-10"'
++ echo '#define LOCKFILE_PROGS_VERSION "0.2.0"'
++ mv config.h.tmp config.h
++ ver=0.2.0
++ sed -E -e s/@DATE@/2024-12-10/ -e 's/@VERSION@/0.2.0/;' lockfile-progs.1.in
+cc  -g -Wall -Wformat-security -Werror -O2 -fwrapv -fno-strict-aliasing -O2 -pipe -c lockfile-progs.c
++ mv man/lockfile-progs.1.tmp man/lockfile-progs.1
+echo .so lockfile-progs.1 > man/lockfile-check.1
+echo .so lockfile-progs.1 > man/lockfile-create.1
+echo .so lockfile-progs.1 > man/lockfile-remove.1
+echo .so lockfile-progs.1 > man/lockfile-touch.1
+echo .so lockfile-progs.1 > man/mail-lock.1
+echo .so lockfile-progs.1 > man/mail-touchlock.1
+echo .so lockfile-progs.1 > man/mail-unlock.1
+mkdir -p bin
+cc -o bin/lockfile-create  lockfile-progs.o -llockfile
+ln bin/lockfile-create bin/lockfile-check
+ln bin/lockfile-create bin/lockfile-remove
+ln bin/lockfile-create bin/lockfile-touch
+cp -p bin/lockfile-create bin/mail-lock
+ln bin/mail-lock bin/mail-touchlock
+ln bin/mail-lock bin/mail-unlock
+rm rewrite-time.o
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: lockfile-progs: build failed

@@ -1,0 +1,17 @@
+status: failed
+version: 0.4git20260202-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  qt6-tools 6.12.1-2
+1 packages, 7.7 MB to fetch at most
+Fetching qt6-tools 6.12.1-2
+Installing qt6-tools 6.12.1-2
+== sources
+== build
+mkdir -p build
+cd build;  qmake "CONFIG+=" ../src/kristall.pro && make
+/bin/sh: line 1: qmake: command not found
+make: *** [Makefile:44: build/kristall] Error 127
+emperor-build: kristall: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 1.7.0-1
+package: kontainer-1.7.0-1-x86_64.emperor.tar.zst, 389555 bytes, 15 files
+program: /usr/bin/kontainer --version gives 6: 

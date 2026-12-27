@@ -1,0 +1,3 @@
+status: ok
+version: 0.9.20-1
+package: drumgizmo-0.9.20-1-x86_64.emperor.tar.zst, 579500 bytes, 7 files

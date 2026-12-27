@@ -1,0 +1,16 @@
+status: failed
+version: 1.0.93-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  lua 5.5.1-1
+1 packages, 0.3 MB to fetch at most
+Fetching lua 5.5.1-1
+Installing lua 5.5.1-1
+== sources
+== build
+Makefile is deprecated ;)
+see INSTALL for details on how to build tolua++
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: tolua++: build failed

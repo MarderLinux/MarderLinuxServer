@@ -1,0 +1,13 @@
+status: failed
+version: 0.8.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file Makefile
+Hunk #1 succeeded at 153 (offset 26 lines).
+Usage: ./configure [--prefix=PATH] [--use-tower] [--use-unicode] [--use-enhanced-tty] [--use-all]
+emperor-build: skint: build failed

@@ -1,0 +1,5 @@
+status: ok
+version: 0.20-1
+package: neard-0.20-1-x86_64.emperor.tar.zst, 185775 bytes, 22 files
+program: /usr/bin/nciattach --version gives 1: /usr/bin/nciattach: invalid option -- '-'
+program: /usr/bin/nfctool --version gives 0: 0.20

@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.2-1
+package: cmph-2.0.2-1-x86_64.emperor.tar.zst, 67657 bytes, 9 files
+program: /usr/bin/cmph --version gives 1: /usr/bin/cmph: invalid option -- '-'

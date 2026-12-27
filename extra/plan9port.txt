@@ -1,0 +1,27 @@
+status: failed
+version: 0git20260826-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libice 1.1.2-1
+  libsm 1.2.6-1
+  libxt 1.3.1-1
+3 packages, 0.4 MB to fetch at most
+Fetching libice 1.1.2-1
+Fetching libsm 1.2.6-1
+Fetching libxt 1.3.1-1
+Installing libice 1.1.2-1
+Installing libsm 1.2.6-1
+Installing libxt 1.3.1-1
+== sources
+== build
+patching file INSTALL
+Hunk #1 succeeded at 199 (offset 11 lines).
+patching file bin/9l
+Hunk #1 succeeded at 27 with fuzz 2 (offset 2 lines).
+patching file src/cmd/9pfuse/main.c
+patching file INSTALL
+read the README file.
+make: *** No targets.  Stop.
+emperor-build: plan9port: build failed

@@ -1,0 +1,124 @@
+status: failed
+version: 1.15.0-1
+failed at: test in a clean system
+
+make[3]: Entering directory '/build/work/augeas/build/src'
+echo '#define DATADIR "/usr/share"' > datadir.h1
+../build/ac-aux/move-if-change datadir.h1 datadir.h
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/share/bash-completion/completions'
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/include'
+ /usr/bin/install -c -m 644 bash-completion/augtool bash-completion/augmatch bash-completion/augprint '/build/work/augeas/stage/usr/share/bash-completion/completions'
+ /usr/bin/install -c -m 644 augeas.h fa.h '/build/work/augeas/stage/usr/include'
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libfa.la libaugeas.la '/build/work/augeas/stage/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libfa.so.1.5.3 /build/work/augeas/stage/usr/lib/libfa.so.1.5.3
+libtool: install: (cd /build/work/augeas/stage/usr/lib && { ln -s -f libfa.so.1.5.3 libfa.so.1 || { rm -f libfa.so.1 && ln -s libfa.so.1.5.3 libfa.so.1; }; })
+libtool: install: (cd /build/work/augeas/stage/usr/lib && { ln -s -f libfa.so.1.5.3 libfa.so || { rm -f libfa.so && ln -s libfa.so.1.5.3 libfa.so; }; })
+libtool: install: /usr/bin/install -c .libs/libfa.lai /build/work/augeas/stage/usr/lib/libfa.la
+libtool: warning: relinking 'libaugeas.la'
+libtool: install: (cd /build/work/augeas/build/src; /bin/sh "/build/work/augeas/build/libtool"  --silent --tag CC --mode=relink gcc -std=gnu99 -Wall -Wformat -Wformat-security -Wmissing-prototypes -Wnested-externs -Wpointer-arith -Wextra -Wshadow -Wcast-align -Wwrite-strings -Waggregate-return -Wstrict-prototypes -Wredundant-decls -Wno-sign-compare -fexceptions -fasynchronous-unwind-tables -I ../g
+libtool: install: /usr/bin/install -c .libs/libaugeas.so.0.25.0T /build/work/augeas/stage/usr/lib/libaugeas.so.0.25.0
+libtool: install: (cd /build/work/augeas/stage/usr/lib && { ln -s -f libaugeas.so.0.25.0 libaugeas.so.0 || { rm -f libaugeas.so.0 && ln -s libaugeas.so.0.25.0 libaugeas.so.0; }; })
+libtool: install: (cd /build/work/augeas/stage/usr/lib && { ln -s -f libaugeas.so.0.25.0 libaugeas.so || { rm -f libaugeas.so && ln -s libaugeas.so.0.25.0 libaugeas.so; }; })
+libtool: install: /usr/bin/install -c .libs/libaugeas.lai /build/work/augeas/stage/usr/lib/libaugeas.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c augtool augparse augmatch augprint '/build/work/augeas/stage/usr/bin'
+libtool: warning: 'libaugeas.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/augtool /build/work/augeas/stage/usr/bin/augtool
+libtool: warning: 'libaugeas.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/augparse /build/work/augeas/stage/usr/bin/augparse
+libtool: warning: 'libaugeas.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/augmatch /build/work/augeas/stage/usr/bin/augmatch
+libtool: warning: 'libaugeas.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/augprint /build/work/augeas/stage/usr/bin/augprint
+make[3]: Leaving directory '/build/work/augeas/build/src'
+make[2]: Leaving directory '/build/work/augeas/build/src'
+make[1]: Leaving directory '/build/work/augeas/build/src'
+Making install in tests
+make[1]: Entering directory '/build/work/augeas/build/tests'
+make[2]: Entering directory '/build/work/augeas/build/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/augeas/build/tests'
+make[1]: Leaving directory '/build/work/augeas/build/tests'
+Making install in man
+make[1]: Entering directory '/build/work/augeas/build/man'
+make[2]: Entering directory '/build/work/augeas/build/man'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 augtool.1 augparse.1 augmatch.1 augprint.1 '/build/work/augeas/stage/usr/share/man/man1'
+make[2]: Leaving directory '/build/work/augeas/build/man'
+make[1]: Leaving directory '/build/work/augeas/build/man'
+Making install in doc
+make[1]: Entering directory '/build/work/augeas/build/doc'
+Making install in naturaldocs
+make[2]: Entering directory '/build/work/augeas/build/doc/naturaldocs'
+make[3]: Entering directory '/build/work/augeas/build/doc/naturaldocs'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/augeas/build/doc/naturaldocs'
+make[2]: Leaving directory '/build/work/augeas/build/doc/naturaldocs'
+make[2]: Entering directory '/build/work/augeas/build/doc'
+make[3]: Entering directory '/build/work/augeas/build/doc'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/share/vim/vimfiles'
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/share/vim/vimfiles/ftdetect'
+ /usr/bin/install -c -m 644  ftdetect/augeas.vim '/build/work/augeas/stage/usr/share/vim/vimfiles/ftdetect'
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/share/vim/vimfiles/syntax'
+ /usr/bin/install -c -m 644  syntax/augeas.vim '/build/work/augeas/stage/usr/share/vim/vimfiles/syntax'
+make[3]: Leaving directory '/build/work/augeas/build/doc'
+make[2]: Leaving directory '/build/work/augeas/build/doc'
+make[1]: Leaving directory '/build/work/augeas/build/doc'
+Making install in examples
+make[1]: Entering directory '/build/work/augeas/build/examples'
+make[2]: Entering directory '/build/work/augeas/build/examples'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c fadot '/build/work/augeas/stage/usr/bin'
+libtool: warning: '../src/libfa.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/fadot /build/work/augeas/stage/usr/bin/fadot
+make[2]: Leaving directory '/build/work/augeas/build/examples'
+make[1]: Leaving directory '/build/work/augeas/build/examples'
+make[1]: Entering directory '/build/work/augeas/build'
+make[2]: Entering directory '/build/work/augeas/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/share/augeas/lenses/dist'
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/augeas/stage/usr/share/augeas/lenses/dist/tests'
+ /usr/bin/install -c -m 644 lenses/access.aug lenses/activemq_conf.aug lenses/activemq_xml.aug lenses/afs_cellalias.aug lenses/aliases.aug lenses/anaconda.aug lenses/anacron.aug lenses/approx.aug lenses/apt_update_manager.aug lenses/aptcacherngsecurity.aug lenses/aptconf.aug lenses/aptpreferences.aug lenses/aptsources.aug lenses/aptsources822.aug lenses/authinfo2.aug lenses/authorized_keys.aug len
+ /usr/bin/install -c -m 644 augeas.pc '/build/work/augeas/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 lenses/crypttab.aug lenses/csv.aug lenses/cups.aug lenses/cyrus_imapd.aug lenses/darkice.aug lenses/debctrl.aug lenses/desktop.aug lenses/devfsrules.aug lenses/device_map.aug lenses/dhclient.aug lenses/dhcpd.aug lenses/dns_zone.aug lenses/dnsmasq.aug lenses/dovecot.aug lenses/dpkg.aug lenses/dput.aug lenses/erlang.aug lenses/ethers.aug lenses/exports.aug lenses/fai_disk
+ /usr/bin/install -c -m 644 lenses/tests/test_access.aug lenses/tests/test_activemq_conf.aug lenses/tests/test_activemq_xml.aug lenses/tests/test_afs_cellalias.aug lenses/tests/test_aliases.aug lenses/tests/test_anaconda.aug lenses/tests/test_anacron.aug lenses/tests/test_approx.aug lenses/tests/test_apt_update_manager.aug lenses/tests/test_aptcacherngsecurity.aug lenses/tests/test_aptconf.aug len
+ /usr/bin/install -c -m 644 lenses/inputrc.aug lenses/interfaces.aug lenses/iproute2.aug lenses/iptables.aug lenses/iscsid.aug lenses/jaas.aug lenses/jettyrealm.aug lenses/jmxaccess.aug lenses/jmxpassword.aug lenses/json.aug lenses/kdump.aug lenses/keepalived.aug lenses/known_hosts.aug lenses/koji.aug lenses/krb5.aug lenses/ldif.aug lenses/ldso.aug lenses/lightdm.aug lenses/limits.aug lenses/login
+ /usr/bin/install -c -m 644 lenses/tests/test_crypttab.aug lenses/tests/test_csv.aug lenses/tests/test_cups.aug lenses/tests/test_cyrus_imapd.aug lenses/tests/test_darkice.aug lenses/tests/test_debctrl.aug lenses/tests/test_desktop.aug lenses/tests/test_devfsrules.aug lenses/tests/test_device_map.aug lenses/tests/test_dhclient.aug lenses/tests/test_dhcpd.aug lenses/tests/test_dns_zone.aug lenses/t
+ /usr/bin/install -c -m 644 lenses/netmasks.aug lenses/networkmanager.aug lenses/networks.aug lenses/nginx.aug lenses/nrpe.aug lenses/nslcd.aug lenses/nsswitch.aug lenses/ntp.aug lenses/ntpd.aug lenses/odbc.aug lenses/opendkim.aug lenses/openshift_config.aug lenses/openshift_http.aug lenses/openshift_quickstarts.aug lenses/openvpn.aug lenses/oz.aug lenses/pagekite.aug lenses/pam.aug lenses/pamconf
+ /usr/bin/install -c -m 644 lenses/tests/test_inputrc.aug lenses/tests/test_interfaces.aug lenses/tests/test_iproute2.aug lenses/tests/test_iptables.aug lenses/tests/test_iscsid.aug lenses/tests/test_jaas.aug lenses/tests/test_jettyrealm.aug lenses/tests/test_jmxaccess.aug lenses/tests/test_jmxpassword.aug lenses/tests/test_json.aug lenses/tests/test_kdump.aug lenses/tests/test_keepalived.aug lens
+ /usr/bin/install -c -m 644 lenses/pythonpaste.aug lenses/qpid.aug lenses/quote.aug lenses/rabbitmq.aug lenses/radicale.aug lenses/rancid.aug lenses/redis.aug lenses/reprepro_uploaders.aug lenses/resolv.aug lenses/rhsm.aug lenses/rmt.aug lenses/rsyncd.aug lenses/rsyslog.aug lenses/rtadvd.aug lenses/rx.aug lenses/samba.aug lenses/schroot.aug lenses/securetty.aug lenses/semanage.aug lenses/sep.aug l
+ /usr/bin/install -c -m 644 lenses/tests/test_nagiosobjects.aug lenses/tests/test_netmasks.aug lenses/tests/test_networkmanager.aug lenses/tests/test_networks.aug lenses/tests/test_nginx.aug lenses/tests/test_nrpe.aug lenses/tests/test_nslcd.aug lenses/tests/test_nsswitch.aug lenses/tests/test_ntp.aug lenses/tests/test_ntpd.aug lenses/tests/test_odbc.aug lenses/tests/test_opendkim.aug lenses/tests
+ /usr/bin/install -c -m 644 lenses/strongswan.aug lenses/stunnel.aug lenses/subversion.aug lenses/sudoers.aug lenses/sysconfig.aug lenses/sysconfig_route.aug lenses/sysctl.aug lenses/syslog.aug lenses/systemd.aug lenses/termcap.aug lenses/thttpd.aug lenses/tinc.aug lenses/tmpfiles.aug lenses/toml.aug lenses/trapperkeeper.aug lenses/tuned.aug lenses/up2date.aug lenses/updatedb.aug lenses/util.aug l
+ /usr/bin/install -c -m 644 lenses/tests/test_pylonspaste.aug lenses/tests/test_pythonpaste.aug lenses/tests/test_qpid.aug lenses/tests/test_quote.aug lenses/tests/test_rabbitmq.aug lenses/tests/test_radicale.aug lenses/tests/test_rancid.aug lenses/tests/test_redis.aug lenses/tests/test_reprepro_uploaders.aug lenses/tests/test_resolv.aug lenses/tests/test_rhsm.aug lenses/tests/test_rmt.aug lenses/
+ /usr/bin/install -c -m 644 lenses/tests/test_strongswan.aug lenses/tests/test_stunnel.aug lenses/tests/test_subversion.aug lenses/tests/test_sudoers.aug lenses/tests/test_sysconfig.aug lenses/tests/test_sysconfig_route.aug lenses/tests/test_sysctl.aug lenses/tests/test_syslog.aug lenses/tests/test_systemd.aug lenses/tests/test_termcap.aug lenses/tests/test_thttpd.aug lenses/tests/test_tinc.aug le
+make[2]: Leaving directory '/build/work/augeas/build'
+make[1]: Leaving directory '/build/work/augeas/build'
+/build/output/augeas-1.15.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  readline 8.3-2
+  augeas 1.15.0-1
+3 packages, 1.3 MB to fetch at most
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing augeas 1.15.0-1
+Installed without conflicts.
+missing library: /usr/bin/augmatch
+/usr/bin/augmatch: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+missing library: /usr/bin/augparse
+/usr/bin/augparse: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+missing library: /usr/bin/augprint
+/usr/bin/augprint: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+missing library: /usr/bin/augtool
+/usr/bin/augtool: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libaugeas.so.0.25.0
+/usr/lib/libaugeas.so.0.25.0: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

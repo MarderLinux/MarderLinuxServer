@@ -1,0 +1,4 @@
+status: ok
+version: 2.3.3-1
+package: opencl-icd-loader-2.3.3-1-x86_64.emperor.tar.zst, 114239 bytes, 7 files
+program: /usr/bin/cllayerinfo --version gives 0: 

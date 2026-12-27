@@ -1,0 +1,124 @@
+status: failed
+version: 1.1.1-1
+failed at: build
+
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... yes
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking dependency style of g++... gcc3
+checking whether ln -s works... yes
+checking whether make sets $(MAKE)... (cached) yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.20... yes
+checking for sphinx-build... /usr/bin/sphinx-build
+checking for nettle >= 2.4... yes
+checking for CU_initialize_registry in -lcunit... no
+checking for arpa/inet.h... yes
+checking for netinet/in.h... yes
+checking for stddef.h... yes
+checking for stdint.h... (cached) yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for unistd.h... (cached) yes
+checking for size_t... yes
+checking for ssize_t... yes
+checking for uint8_t... yes
+checking for uint16_t... yes
+checking for uint32_t... yes
+checking for uint64_t... yes
+checking for ptrdiff_t... yes
+checking whether byte ordering is bigendian... no
+checking for memmove... yes
+checking for memset... yes
+checking for ntohl... yes
+checking for ntohs... yes
+checking for htons... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating lib/Makefile
+config.status: creating lib/libwslay.pc
+config.status: creating lib/includes/Makefile
+config.status: creating lib/includes/wslay/wslayver.h
+config.status: creating tests/Makefile
+config.status: creating examples/Makefile
+config.status: creating doc/Makefile
+config.status: creating doc/sphinx/conf.py
+config.status: creating config.h
+config.status: executing libtool commands
+config.status: executing depfiles commands
+configure: summary of build options:
+
+    version:        1.1.1 shared 1:1:1
+    Host type:      x86_64-pc-linux-gnu
+    Install prefix: /usr
+    C compiler:     gcc
+    CFlags:         -O2 -pipe
+    Library types:  Shared=yes, Static=no
+    CUnit:          no
+    Nettle:         yes
+    Build examples: yes
+
+make  all-recursive
+make[1]: Entering directory '/build/work/wslay/build'
+Making all in lib
+make[2]: Entering directory '/build/work/wslay/build/lib'
+Making all in includes
+make[3]: Entering directory '/build/work/wslay/build/lib/includes'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/build/work/wslay/build/lib/includes'
+make[3]: Entering directory '/build/work/wslay/build/lib'
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..  -DHAVE_CONFIG_H -I./includes -I./includes  -Wall -O2 -pipe -MT wslay_frame.lo -MD -MP -MF .deps/wslay_frame.Tpo -c -o wslay_frame.lo wslay_frame.c
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..  -DHAVE_CONFIG_H -I./includes -I./includes  -Wall -O2 -pipe -MT wslay_event.lo -MD -MP -MF .deps/wslay_event.Tpo -c -o wslay_event.lo wslay_event.c
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..  -DHAVE_CONFIG_H -I./includes -I./includes  -Wall -O2 -pipe -MT wslay_queue.lo -MD -MP -MF .deps/wslay_queue.Tpo -c -o wslay_queue.lo wslay_queue.c
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..  -DHAVE_CONFIG_H -I./includes -I./includes  -Wall -O2 -pipe -MT wslay_net.lo -MD -MP -MF .deps/wslay_net.Tpo -c -o wslay_net.lo wslay_net.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -DHAVE_CONFIG_H -I./includes -I./includes -Wall -O2 -pipe -MT wslay_net.lo -MD -MP -MF .deps/wslay_net.Tpo -c wslay_net.c  -fPIC -DPIC -o .libs/wslay_net.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -DHAVE_CONFIG_H -I./includes -I./includes -Wall -O2 -pipe -MT wslay_frame.lo -MD -MP -MF .deps/wslay_frame.Tpo -c wslay_frame.c  -fPIC -DPIC -o .libs/wslay_frame.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -DHAVE_CONFIG_H -I./includes -I./includes -Wall -O2 -pipe -MT wslay_queue.lo -MD -MP -MF .deps/wslay_queue.Tpo -c wslay_queue.c  -fPIC -DPIC -o .libs/wslay_queue.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -DHAVE_CONFIG_H -I./includes -I./includes -Wall -O2 -pipe -MT wslay_event.lo -MD -MP -MF .deps/wslay_event.Tpo -c wslay_event.c  -fPIC -DPIC -o .libs/wslay_event.o
+mv -f .deps/wslay_net.Tpo .deps/wslay_net.Plo
+mv -f .deps/wslay_queue.Tpo .deps/wslay_queue.Plo
+mv -f .deps/wslay_frame.Tpo .deps/wslay_frame.Plo
+mv -f .deps/wslay_event.Tpo .deps/wslay_event.Plo
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -O2 -pipe -no-undefined -version-info 1:1:1  -o libwslay.la -rpath /usr/lib  wslay_frame.lo wslay_event.lo wslay_queue.lo wslay_net.lo  
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/wslay_frame.o .libs/wslay_event.o .libs/wslay_queue.o .libs/wslay_net.o    -Wall -O2   -Wl,-soname -Wl,libwslay.so.0 -o .libs/libwslay.so.0.1.1
+libtool: link: (cd ".libs" && rm -f "libwslay.so.0" && ln -s "libwslay.so.0.1.1" "libwslay.so.0")
+libtool: link: (cd ".libs" && rm -f "libwslay.so" && ln -s "libwslay.so.0.1.1" "libwslay.so")
+libtool: link: ( cd ".libs" && rm -f "libwslay.la" && ln -s "../libwslay.la" "libwslay.la" )
+make[3]: Leaving directory '/build/work/wslay/build/lib'
+make[2]: Leaving directory '/build/work/wslay/build/lib'
+Making all in tests
+make[2]: Entering directory '/build/work/wslay/build/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/wslay/build/tests'
+Making all in examples
+make[2]: Entering directory '/build/work/wslay/build/examples'
+gcc -DHAVE_CONFIG_H -I. -I..  -Wall -I../lib/includes -I../lib/includes  -DHAVE_CONFIG_H   -O2 -pipe -MT fork-echoserv.o -MD -MP -MF .deps/fork-echoserv.Tpo -c -o fork-echoserv.o fork-echoserv.c
+g++ -DHAVE_CONFIG_H -I. -I..  -Wall -I../lib/includes -I../lib/includes  -DHAVE_CONFIG_H   -O2 -pipe -MT echoserv.o -MD -MP -MF .deps/echoserv.Tpo -c -o echoserv.o echoserv.cc
+g++ -DHAVE_CONFIG_H -I. -I..  -Wall -I../lib/includes -I../lib/includes  -DHAVE_CONFIG_H   -O2 -pipe -MT testclient.o -MD -MP -MF .deps/testclient.Tpo -c -o testclient.o testclient.cc
+fork-echoserv.c:56:10: fatal error: nettle/sha.h: No such file or directory
+   56 | #include <nettle/sha.h>
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [Makefile:494: fork-echoserv.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+testclient.cc:52:10: fatal error: nettle/sha.h: No such file or directory
+   52 | #include <nettle/sha.h>
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [Makefile:515: testclient.o] Error 1
+echoserv.cc:53:10: fatal error: nettle/sha.h: No such file or directory
+   53 | #include <nettle/sha.h>
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [Makefile:515: echoserv.o] Error 1
+make[2]: Leaving directory '/build/work/wslay/build/examples'
+make[1]: *** [Makefile:451: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/wslay/build'
+make: *** [Makefile:379: all] Error 2
+emperor-build: wslay: build failed

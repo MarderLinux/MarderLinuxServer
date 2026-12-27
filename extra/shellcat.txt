@@ -1,0 +1,4 @@
+status: ok
+version: 1.2-1
+package: shellcat-1.2-1-x86_64.emperor.tar.zst, 6900 bytes, 2 files
+program: /usr/bin/shellcat --version gives 0: shellcat 1.2

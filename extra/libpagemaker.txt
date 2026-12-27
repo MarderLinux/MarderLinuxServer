@@ -1,0 +1,6 @@
+status: ok
+version: 0.0.4-1
+package: libpagemaker-0.0.4-1-x86_64.emperor.tar.zst, 87474 bytes, 8 files
+program: /usr/bin/pmd2raw --version gives 0: pmd2raw 0.0.4
+program: /usr/bin/pmd2svg --version gives 0: pmd2svg 0.0.4
+program: /usr/bin/pmd2text --version gives 0: pmd2text 0.0.4

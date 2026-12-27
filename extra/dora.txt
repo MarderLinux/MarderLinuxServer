@@ -1,0 +1,16 @@
+status: failed
+version: 0git20220621-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file dora.c
+make dora CFLAGS="-O3"
+make[1]: Entering directory '/build/work/dora/build'
+cc -O3 -Wall -Werror -s -Wno-format-truncation    dora.c options.c bitarray.c   -o dora
+make[1]: Leaving directory '/build/work/dora/build'
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: dora: build failed

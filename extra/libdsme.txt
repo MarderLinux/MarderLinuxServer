@@ -1,0 +1,28 @@
+status: failed
+version: 0.67.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -o protocol.pic.o -c protocol.c -fPIC  -O2 -pipe -std=c99 -O2 -Wall -Wwrite-strings -Wmissing-prototypes -Werror -g $(pkg-config --cflags glib-2.0)
+cc -o message.pic.o -c message.c -fPIC  -O2 -pipe -std=c99 -O2 -Wall -Wwrite-strings -Wmissing-prototypes -Werror -g $(pkg-config --cflags glib-2.0)
+cc -o alarm_limit.pic.o -c alarm_limit.c -fPIC  -O2 -pipe -std=c99 -O2 -Wall -Wwrite-strings -Wmissing-prototypes -Werror -g $(pkg-config --cflags glib-2.0)
+cc -o modules/dsme_dbus_if.pic.o -c modules/dsme_dbus_if.c -fPIC  -O2 -pipe -std=c99 -O2 -Wall -Wwrite-strings -Wmissing-prototypes -Werror -g
+cc -o modules/thermalmanager_dbus_if.pic.o -c modules/thermalmanager_dbus_if.c -fPIC  -O2 -pipe -std=c99 -O2 -Wall -Wwrite-strings -Wmissing-prototypes -Werror -g
+cc -o tests/ut_libdsme.o -c tests/ut_libdsme.c  -O2 -pipe -std=c99 -O2 -Wall -Wwrite-strings -Wmissing-prototypes -Werror -g $(pkg-config --cflags glib-2.0 check)
+cc -o libdsme_dbus_if.so.0.3.0 -shared -Wl,-soname,libdsme_dbus_if.so.0 modules/dsme_dbus_if.pic.o -g -Wl,--as-needed 
+Package check was not found in the pkg-config search path.
+Perhaps you should add the directory containing `check.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'check' not found
+cc -o libthermalmanager_dbus_if.so.0.3.0 -shared -Wl,-soname,libthermalmanager_dbus_if.so.0 modules/thermalmanager_dbus_if.pic.o -g -Wl,--as-needed 
+tests/ut_libdsme.c:49:10: fatal error: check.h: No such file or directory
+   49 | #include <check.h>
+      |          ^~~~~~~~~
+compilation terminated.
+make: *** [Makefile:90: tests/ut_libdsme.o] Error 1
+make: *** Waiting for unfinished jobs....
+emperor-build: libdsme: build failed

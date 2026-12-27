@@ -1,0 +1,3 @@
+status: ok
+version: 3.3.4-1
+package: rapidfuzz-3.3.4-1-x86_64.emperor.tar.zst, 53691 bytes, 44 files

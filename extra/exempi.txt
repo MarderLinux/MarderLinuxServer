@@ -1,0 +1,4 @@
+status: ok
+version: 2.6.6-1
+package: exempi-2.6.6-1-x86_64.emperor.tar.zst, 750677 bytes, 9 files
+program: /usr/bin/exempi --version gives 255: /usr/bin/exempi: invalid option -- '-'

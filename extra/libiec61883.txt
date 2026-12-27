@@ -1,0 +1,5 @@
+status: ok
+version: 1.2.0-1
+package: libiec61883-1.2.0-1-x86_64.emperor.tar.zst, 46364 bytes, 8 files
+program: /usr/bin/plugctl --version gives 14: raw1394 - couldn't get handle: Invalid argument
+program: /usr/bin/plugreport --version gives 0: 

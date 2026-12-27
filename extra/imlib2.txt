@@ -1,12 +1,12 @@
 status: ok
 version: 1.12.6-2
 package: imlib2-1.12.6-2-x86_64.emperor.tar.zst, 610015 bytes, 57 files
-program: /usr/bin/imlib2_bumpmap --version gives 139: Cannot open display
-program: /usr/bin/imlib2_colorspace --version gives 139: Cannot open display
+program: /usr/bin/imlib2_bumpmap --version gives 11: Cannot open display
+program: /usr/bin/imlib2_colorspace --version gives 11: Cannot open display
 program: /usr/bin/imlib2_conv --version gives 0: /usr/bin/imlib2_conv: invalid option -- '-'
 program: /usr/bin/imlib2_grab --version gives 1: Usage: imlib2_grab [-v] [-id <drawable id>] [-width <width>] [-height <height>] [-noshape] <output file>
 program: /usr/bin/imlib2_load --version gives 1: /usr/bin/imlib2_load: invalid option -- '-'
-program: /usr/bin/imlib2_poly --version gives 139: Cannot open display
-program: /usr/bin/imlib2_show --version gives 139: Cannot open display
-program: /usr/bin/imlib2_test --version gives 139: Cannot open display
+program: /usr/bin/imlib2_poly --version gives 11: Cannot open display
+program: /usr/bin/imlib2_show --version gives 11: Cannot open display
+program: /usr/bin/imlib2_test --version gives 11: Cannot open display
 program: /usr/bin/imlib2_view --version gives 1: /usr/bin/imlib2_view: invalid option -- '-'

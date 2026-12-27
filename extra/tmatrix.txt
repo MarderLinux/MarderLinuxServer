@@ -1,0 +1,4 @@
+status: ok
+version: 1.4-1
+package: tmatrix-1.4-1-x86_64.emperor.tar.zst, 57893 bytes, 5 files
+program: /usr/bin/tmatrix --version gives 0: tmatrix version 1.4

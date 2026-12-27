@@ -1,0 +1,124 @@
+status: failed
+version: 3.2.1-1
+failed at: build
+
+make[1]: Leaving directory '/build/work/ipmiutil/build'
+Making install in scripts
+make[1]: Entering directory '/build/work/ipmiutil/build/scripts'
+sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/ipmiutil
+mkdir -p -- /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/sbin
+mkdir -p -- /build/work/ipmiutil/stage/usr/sbin
+sh ../mkinstalldirs  /build/work/ipmiutil/stage/etc/init.d
+mkdir -p -- /build/work/ipmiutil/stage/etc/init.d
+sh ../mkinstalldirs  /build/work/ipmiutil/stage/var/lib/ipmiutil
+mkdir -p -- /build/work/ipmiutil/stage/var/lib/ipmiutil
+sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 755 ipmi_if.sh   /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 755 evt.sh       /build/work/ipmiutil/stage/usr/share/ipmiutil
+if [ -f /etc/debian_version ]; then \
+   sysvinit=/build/work/ipmiutil/stage/etc/init.d; fi
+sh ../install-sh -c -m 755 ipmiutil_wdt /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmiutil_wdt
+sh ../install-sh -c -m 755 ipmiutil_asy /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmiutil_asy
+sh ../install-sh -c -m 755 ipmiutil_evt /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmiutil_evt
+sh ../install-sh -c -m 755 ipmi_port.sh /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmi_port
+sh ../install-sh -c -m 755 ipmi_info    /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmi_info
+sh ../install-sh -c -m 755 checksel     /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 644 ipmiutil_wdt.service /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 644 ipmiutil_asy.service /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 644 ipmiutil_evt.service /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 644 ipmi_port.service    /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 755 ipmiutil.env.template    /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 755 ipmiutil.pre     /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 755 ipmiutil.setup   /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../install-sh -c -m 755 ipmi.init.basic  /build/work/ipmiutil/stage/usr/share/ipmiutil
+for f in ialarms ihealth ifru igetevent ireset icmd isol ilan isensor isel iserial iwdt iconfig ipicmg ifirewall ifwum ihpm iuser; do \
+    sh ../install-sh -c -m 755 $f /build/work/ipmiutil/stage/usr/sbin; done
+make[1]: Leaving directory '/build/work/ipmiutil/build/scripts'
+Making install in lib
+make[1]: Entering directory '/build/work/ipmiutil/build/lib'
+case "-DHAVE_LANPLUS -DHAVE_SHA256" in \
+    "-DHAVE_LANPLUS"*) \
+       sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/ipmiutil ; \
+       cd lanplus; make install ;; \
+esac
+make[2]: Entering directory '/build/work/ipmiutil/build/lib/lanplus'
+make[3]: Entering directory '/build/work/ipmiutil/build/lib/lanplus'
+test -z "/usr/lib" || /usr/bin/mkdir -p "/build/work/ipmiutil/stage/usr/lib"
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/ipmiutil/build/lib/lanplus'
+make[2]: Leaving directory '/build/work/ipmiutil/build/lib/lanplus'
+make[1]: Leaving directory '/build/work/ipmiutil/build/lib'
+Making install in util
+make[1]: Entering directory '/build/work/ipmiutil/build/util'
+make[2]: Entering directory '/build/work/ipmiutil/build/util'
+test -z "/usr/bin" || /usr/bin/mkdir -p "/build/work/ipmiutil/stage/usr/bin"
+test -z "/usr/bin" || /usr/bin/mkdir -p "/build/work/ipmiutil/stage/usr/bin"
+mkdir -p /build/work/ipmiutil/stage/usr/share/ipmiutil
+mkdir -p /build/work/ipmiutil/stage/usr/lib
+mkdir -p /build/work/ipmiutil/stage/usr/include
+cp -f ipmi_sample.c /build/work/ipmiutil/stage/usr/share/ipmiutil
+cp -f ipmi_sample_evt.c /build/work/ipmiutil/stage/usr/share/ipmiutil
+cp -f ipmicmd.h   /build/work/ipmiutil/stage/usr/include
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmi_port iseltime '/build/work/ipmiutil/stage/usr/bin'
+cp -f isensor.c ievents.c /build/work/ipmiutil/stage/usr/share/ipmiutil
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmiutil ievents idiscover '/build/work/ipmiutil/stage/usr/bin'
+cp -f isensor.h ievents.h /build/work/ipmiutil/stage/usr/share/ipmiutil
+cp -f Makefile.sample /build/work/ipmiutil/stage/usr/share/ipmiutil/Makefile
+cp -f libipmiutil.a      /build/work/ipmiutil/stage/usr/lib
+if [ "xlibipmiutil.so.1" != "x" ]; then \
+    cp -f libipmiutil.so.1     /build/work/ipmiutil/stage/usr/lib ; \
+    cd /build/work/ipmiutil/stage; ln -sf /usr/lib/libipmiutil.so.1 /build/work/ipmiutil/stage/usr/lib/libipmiutil.so;  \
+ fi
+libtool: install: /usr/bin/install -c ipmi_port /build/work/ipmiutil/stage/usr/bin/ipmi_port
+libtool: install: /usr/bin/install -c ipmiutil /build/work/ipmiutil/stage/usr/bin/ipmiutil
+libtool: install: /usr/bin/install -c iseltime /build/work/ipmiutil/stage/usr/bin/iseltime
+libtool: install: /usr/bin/install -c ievents /build/work/ipmiutil/stage/usr/bin/ievents
+libtool: install: /usr/bin/install -c idiscover /build/work/ipmiutil/stage/usr/bin/idiscover
+make[2]: Leaving directory '/build/work/ipmiutil/build/util'
+make[1]: Leaving directory '/build/work/ipmiutil/build/util'
+Making install in doc
+make[1]: Entering directory '/build/work/ipmiutil/build/doc'
+sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/man/man8
+mkdir -p -- /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/ipmiutil
+sh ../mkinstalldirs  /build/work/ipmiutil/stage/var/lib/ipmiutil
+sh ../install-sh -c -m 644 isel.8      /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 isensor.8   /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ireset.8    /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ialarms.8   /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 iwdt.8      /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ifru.8      /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ilan.8      /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 iserial.8   /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 icmd.8      /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 igetevent.8 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ihealth.8   /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ipmiutil.8  /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 isol.8      /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 idiscover.8 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ievents.8   /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 iconfig.8   /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ipmi_port.8 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ipicmg.8    /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ifirewall.8 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ifwum.8     /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ihpm.8      /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 isunoem.8     /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 itsol.8    	 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 iekanalyzer.8 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 idelloem.8    /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 idcmi.8 	 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 ismcoem.8 	 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 iuser.8 	 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 iseltime.8 	 /build/work/ipmiutil/stage/usr/share/man/man8
+sh ../install-sh -c -m 644 bmclanpet.mib /build/work/ipmiutil/stage/usr/share/ipmiutil
+cd /build/work/ipmiutil/stage/usr/share/man/man8; gzip -nf *.8
+make[1]: Leaving directory '/build/work/ipmiutil/build/doc'
+make[1]: Entering directory '/build/work/ipmiutil/build'
+make[2]: Entering directory '/build/work/ipmiutil/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/ipmiutil/build'
+make[1]: Leaving directory '/build/work/ipmiutil/build'
+emperor-build: ipmiutil: files in /usr/sbin are not allowed

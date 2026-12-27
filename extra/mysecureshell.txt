@@ -1,0 +1,124 @@
+status: failed
+version: 2.00-1
+failed at: test in a clean system
+
+      |             ^~~~~~~~~
+SftpServer/Encode.c:223:13: warning: 'EncodeACLCallBack' defined but not used [-Wunused-function]
+  223 | static void EncodeACLCallBack(void *data, int type, u_int32_t id, u_int32_t mode)
+      |             ^~~~~~~~~~~~~~~~~
+Compile		[SftpServer/Send.c]
+Compile		[SftpServer/Sftp.c]
+Compile		[SftpServer/Util.c]
+Compile		[SftpServer/Log.c]
+Compile		[SftpServer/Encoding.c]
+Compile		[SftpServer/Admin.c]
+Compile		[SftpServer/SftpWho.c]
+Compile		[SftpServer/SftpExt.c]
+Compile		[SftpServer/SftpServer.c]
+Compile		[SftpServer/GetUsersInfos.c]
+Compile		[SftpServer/Stats.c]
+Compile		[SftpServer/Access.c]
+Compile		[SftpServer/FileSystem.c]
+Compile		[SftpServer/FileSystemAcl.c]
+Compile		[SftpWho/Main.c]
+Compile		[SftpState/Main.c]
+In file included from SftpServer/Buffer.h:23,
+                 from SftpServer/Global.h:23,
+                 from SftpServer/FileSystem.c:31:
+SftpServer/FileSystem.c: In function 'FSCheckSecurity':
+SftpServer/Sftp.h:184:65: warning: statement with no effect [-Wunused-value]
+  184 | #define SSH2_FX_OK                                              0
+      |                                                                 ^
+SftpServer/FileSystemAcl.h:37:41: note: in expansion of macro 'SSH2_FX_OK'
+   37 | #define FSEnumAcl(_A, _B, _C, _D, _E)   SSH2_FX_OK
+      |                                         ^~~~~~~~~~
+SftpServer/FileSystem.c:247:17: note: in expansion of macro 'FSEnumAcl'
+  247 |                 FSEnumAcl(fullPath, 0, FSCheckSecurityACL, &result, &nbEntries);
+      |                 ^~~~~~~~~
+SftpServer/FileSystem.c:244:27: warning: unused variable 'nbEntries' [-Wunused-variable]
+  244 |                 u_int32_t nbEntries;
+      |                           ^~~~~~~~~
+SftpServer/FileSystem.c: At top level:
+SftpServer/FileSystem.c:209:13: warning: 'FSCheckSecurityACL' defined but not used [-Wunused-function]
+  209 | static void FSCheckSecurityACL(void *data, int type, u_int32_t id, u_int32_t mode)
+      |             ^~~~~~~~~~~~~~~~~~
+Compile		[SftpAdmin/Main.c]
+Compile binary	[utils/sftp-state]
+Compile binary	[utils/sftp-who]
+Compile binary	[utils/sftp-admin]
+Compile binary	[mysecureshell]
+#########################################
+#		MySecureShell		#
+#########################################
+
+Welcome to the MySecureShell installation script !
+
+Detecting needed files for installation:
+Existing file mysecureshell			[ OK ]
+Existing file sftp_config			[ OK ]
+
+Do you want to test MySecureShell (check libraries requirement) ? (Y/n)
+Test MySecureShell...
+Test ending
+
+
+This script will made a few operations:
+- Install MySecureShell in /bin
+- Make a configuration file in /etc/ssh/sftp_config
+- Introduce if which MySecureShell as a valid shell
+- Install utilities in /usr/bin
+
+WARNING: The server will shutdown and all sftp connected clients will be killed !
+- Do you want to continue installation ? (Y/n)
+MySecureShell Installation
+
+
+No default ssh folders found. Do you want to create /etc/ssh ? (Y/n)
+Created /etc/ssh folder				[ OK ]
+MySecureShell file created				[ OK ]
+
+MySecureShell file created				[ OK ]
+
+No file /etc/shells. Do you want to create /etc/shells ? (y/N)
+
+Installation of tool sftp-who			[ OK ]
+Installation of tool sftp-kill			[ OK ]
+Installation of tool sftp-state			[ OK ]
+Installation of tool sftp-admin			[ OK ]
+Installation of tool sftp-verif			[ OK ]
+Installation of tool sftp-user			[ OK ]
+
+Do you want to automatically rotate MySecureShell logs ? (Y/n)
+Initialisation of MySecureShell rotation logs	[ OK ]
+Installation of Manuals				[ OK ]
+
+Installation Finished !
+
+Note: If you run on Mac OS X, don't forget to copy MSS folder in Applications !
+
+/build/output/mysecureshell-2.00-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libcbor 0.14.0-1
+  openssl 3.5.10-1
+  systemd-libs 263-6
+  zlib 1.4-1
+  libfido2 1.17.0-2
+  libxcrypt 4.5.2-1
+  pam 1.7.4-2
+  openssh 10.6p2-3
+  mysecureshell 2.00-1
+9 packages, 6.5 MB to fetch at most
+Installing libcbor 0.14.0-1
+Installing openssl 3.5.10-1
+Installing systemd-libs 263-6
+Installing zlib 1.4-1
+Installing libfido2 1.17.0-2
+Installing libxcrypt 4.5.2-1
+Installing pam 1.7.4-2
+Installing openssh 10.6p2-3
+Installing mysecureshell 2.00-1
+Installed without conflicts.
+missing program: /usr/bin/sftp-kill needs /bin/sh
+missing program: /usr/bin/sftp-user needs /bin/sh
+missing program: /usr/bin/sftp-verif needs /usr/bin/perl
+Add the packages with these files to depends.

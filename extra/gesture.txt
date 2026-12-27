@@ -1,0 +1,28 @@
+status: failed
+version: 0.8-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+gcc gesture.c -ggdb -o gesture
+gcc injectkeys.c -o injectkeys
+mkdir -p /build/work/gesture/stage/usr/bin
+mkdir -p /build/work/gesture/stage/var/lib/gesture
+mkdir -p /build/work/gesture/stage/etc/init.d
+cp -f gesture /build/work/gesture/stage/usr/bin
+cp -f gesture.conf /build/work/gesture/stage/var/lib/gesture/
+cp -f gesture2tty /build/work/gesture/stage/usr/bin
+cp -f injectkeys /build/work/gesture/stage/usr/bin
+cp -f gesture.openrc /build/work/gesture/stage/etc/init.d/gesture
+/build/output/gesture-0.8-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gesture 0.8-1
+1 packages, 0.0 MB to fetch at most
+Installing gesture 0.8-1
+Installed without conflicts.
+missing program: /etc/init.d/gesture needs /sbin/openrc-run
+missing program: /usr/bin/gesture2tty needs /bin/sh
+Add the packages with these files to depends.

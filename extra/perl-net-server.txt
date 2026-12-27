@@ -1,4 +1,4 @@
 status: ok
 version: 2.018-1
 package: perl-net-server-2.018-1-x86_64.emperor.tar.zst, 113063 bytes, 50 files
-program: /usr/bin/net-server --version gives 141: 2026/12/27-01:00:55 net_server (type Net::Server::Fork -> MultiType -> Net::Server::Fork) starting! pid(110298)
+program: /usr/bin/net-server --version gives 13: 2026/12/27-02:44:59 net_server (type Net::Server::Fork -> MultiType -> Net::Server::Fork) starting! pid(2)

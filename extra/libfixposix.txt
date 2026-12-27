@@ -1,0 +1,3 @@
+status: ok
+version: 0.5.1-1
+package: libfixposix-0.5.1-1-x86_64.emperor.tar.zst, 21660 bytes, 25 files

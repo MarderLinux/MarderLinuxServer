@@ -1,0 +1,4 @@
+status: ok
+version: 1.1.2-1
+package: xapp-symbolic-icons-1.1.2-1-x86_64.emperor.tar.zst, 187336 bytes, 676 files
+program: /usr/bin/xsi-replace-adwaita-symbolic --version gives 2: usage: xsi-replace-adwaita-symbolic [-h] [--fix] [path]

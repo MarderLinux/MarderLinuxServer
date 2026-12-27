@@ -1,0 +1,48 @@
+status: failed
+version: 0.9.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+-- Found version.txt with 0.9.2
+-- Could NOT find Git (missing: GIT_EXECUTABLE) 
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found no annotated tags.
+-- SEXPP_VERSION: 0.9.2
+-- SEXPP_VERSION_NCOMMITS: 0
+-- SEXPP_VERSION_GIT_REV: 0
+-- SEXPP_VERSION_IS_DIRTY: FALSE
+-- SEXPP_VERSION_COMMIT_TIMESTAMP: 0
+-- SEXPP_MAJOR_VERSION: 0
+-- SEXPP_VERSION_SUFFIX: 
+-- SEXPP_VERSION_FULL: 0.9.2
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Building STATIC library
+-- Building Release configuration
+-- Performing Test CAN_USE_NEW_GTEST
+-- Performing Test CAN_USE_NEW_GTEST - Success
+CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
+  Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR
+  GTEST_MAIN_LIBRARY)
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
+  /usr/share/cmake/Modules/FindGTest.cmake:421 (find_package_handle_standard_args)
+  CMakeLists.txt:260 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: sexpp: build failed

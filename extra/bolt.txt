@@ -1,4 +1,4 @@
 status: ok
 version: 0.9.11-1
-package: bolt-0.9.11-1-x86_64.emperor.tar.zst, 177142 bytes, 10 files
+package: bolt-0.9.11-1-x86_64.emperor.tar.zst, 178268 bytes, 10 files
 program: /usr/bin/boltctl --version gives 0: bolt 0.9.11

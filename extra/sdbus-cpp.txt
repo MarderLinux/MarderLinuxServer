@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.1-1
+package: sdbus-cpp-2.2.1-1-x86_64.emperor.tar.zst, 376044 bytes, 41 files
+program: /usr/bin/sdbus-c++-xml2cpp --version gives 0: Version: 2.2.1

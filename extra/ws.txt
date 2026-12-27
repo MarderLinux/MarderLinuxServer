@@ -1,0 +1,105 @@
+status: failed
+version: 11.4.6-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  fmt 12.2.1-1
+  spdlog 1.17.0-2
+2 packages, 0.4 MB to fetch at most
+Fetching fmt 12.2.1-1
+Fetching spdlog 1.17.0-2
+Installing fmt 12.2.1-1
+Installing spdlog 1.17.0-2
+== sources
+== build
+patching file CMakeLists.txt
+Hunk #1 succeeded at 302 (offset 5 lines).
+patching file ws/CMakeLists.txt
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- TLS configured to use openssl
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
+-- OpenSSL: 3.5.10
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /build/work/ws/build/build
+[1/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXCancellationRequest.cpp.o
+[2/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXExponentialBackoff.cpp.o
+[3/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXBench.cpp.o
+[4/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXConnectionState.cpp.o
+[5/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXGzipCodec.cpp.o
+[6/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXGetFreePort.cpp.o
+[7/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXDNSLookup.cpp.o
+[8/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXNetSystem.cpp.o
+[9/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterrupt.cpp.o
+[10/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterruptFactory.cpp.o
+[11/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXHttp.cpp.o
+[12/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterruptPipe.cpp.o
+[13/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSetThreadName.cpp.o
+[14/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterruptEvent.cpp.o
+[15/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXHttpServer.cpp.o
+[16/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocket.cpp.o
+[17/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketConnect.cpp.o
+[18/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketFactory.cpp.o
+[19/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketTLSOptions.cpp.o
+[20/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXStrCaseCompare.cpp.o
+[21/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXHttpClient.cpp.o
+[22/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUdpSocket.cpp.o
+[23/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUserAgent.cpp.o
+[24/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUrlParser.cpp.o
+[25/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUuid.cpp.o
+[26/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketServer.cpp.o
+[27/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketCloseConstants.cpp.o
+[28/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflate.cpp.o
+[29/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketHttpHeaders.cpp.o
+[30/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflateCodec.cpp.o
+[31/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflateOptions.cpp.o
+[32/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocket.cpp.o
+[33/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketServer.cpp.o
+[34/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketProxyServer.cpp.o
+[35/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketHandshake.cpp.o
+[36/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketTransport.cpp.o
+[37/43] Building CXX object ws/CMakeFiles/ws.dir/ws.cpp.o
+FAILED: [code=1] ws/CMakeFiles/ws.dir/ws.cpp.o 
+/usr/bin/c++ -DIXWEBSOCKET_USE_OPEN_SSL -DIXWEBSOCKET_USE_TLS -DIXWEBSOCKET_USE_ZLIB -I/build/work/ws/build/ws/ws -I/build/work/ws/build/ws/. -I/build/work/ws/build/ws/.. -I/build/work/ws/build/ws/../third_party/cpp-linenoise -I/build/work/ws/build/ws/../third_party/cli11 -I/build/work/ws/build/ws/../third_party/msgpack11 -I/build/work/ws/build -O2 -pipe -Wall -Wextra -pedantic -Wall -Wextra -peda
+In file included from /usr/include/spdlog/common.h:50,
+                 from /usr/include/spdlog/details/file_helper.h:6,
+                 from /usr/include/spdlog/sinks/basic_file_sink.h:6,
+                 from /build/work/ws/build/ws/ws.cpp:36:
+/usr/include/spdlog/fmt/fmt.h:23:10: fatal error: spdlog/fmt/bundled/format.h: No such file or directory
+   23 | #include <spdlog/fmt/bundled/format.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[38/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketOpenSSL.cpp.o
+/build/work/ws/build/ixwebsocket/IXSocketOpenSSL.cpp: In member function 'bool ix::SocketOpenSSL::checkHost(const std::string&, const char*)':
+/build/work/ws/build/ixwebsocket/IXSocketOpenSSL.cpp:295:54: warning: unused parameter 'host' [-Wunused-parameter]
+  295 |     bool SocketOpenSSL::checkHost(const std::string& host, const char* pattern)
+      |                                   ~~~~~~~~~~~~~~~~~~~^~~~
+/build/work/ws/build/ixwebsocket/IXSocketOpenSSL.cpp:295:72: warning: unused parameter 'pattern' [-Wunused-parameter]
+  295 |     bool SocketOpenSSL::checkHost(const std::string& host, const char* pattern)
+      |                                                            ~~~~~~~~~~~~^~~~~~~
+[39/43] Building CXX object ws/CMakeFiles/ws.dir/__/third_party/cpp-linenoise/linenoise.cpp.o
+[40/43] Building CXX object ws/CMakeFiles/ws.dir/__/third_party/msgpack11/msgpack11.cpp.o
+ninja: build stopped: subcommand failed.
+emperor-build: ws: build failed

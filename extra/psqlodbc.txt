@@ -1,0 +1,3 @@
+status: ok
+version: 16.00.0005-1
+package: psqlodbc-16.00.0005-1-x86_64.emperor.tar.zst, 358790 bytes, 3 files

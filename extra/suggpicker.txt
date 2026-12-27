@@ -1,0 +1,4 @@
+status: ok
+version: 0.1.4-1
+package: suggpicker-0.1.4-1-x86_64.emperor.tar.zst, 27274 bytes, 5 files
+program: /usr/bin/suggpicker --version gives 0: suggpicker-0.1.4

@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.2git20260118-1
+package: es-shell-0.9.2git20260118-1-x86_64.emperor.tar.zst, 125402 bytes, 8 files
+program: /usr/bin/es --version gives 1: usage: es [-c command] [-silevxnpo] [file [args ...]]

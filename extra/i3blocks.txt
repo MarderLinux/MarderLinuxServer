@@ -1,0 +1,4 @@
+status: ok
+version: 1.5-1
+package: i3blocks-1.5-1-x86_64.emperor.tar.zst, 34469 bytes, 6 files
+program: /usr/bin/i3blocks --version gives 1: /usr/bin/i3blocks: invalid option -- '-'

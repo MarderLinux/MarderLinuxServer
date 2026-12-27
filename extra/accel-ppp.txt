@@ -4,14 +4,13 @@ failed at: build
 
 [110/147] Building C object accel-pppd/extra/net-snmp/CMakeFiles/net-snmp.dir/statSSTP.c.o
 [111/147] Building C object accel-pppd/extra/net-snmp/CMakeFiles/net-snmp.dir/shutdown.c.o
-[112/147] Building C object accel-pppd/extra/net-snmp/CMakeFiles/net-snmp.dir/exec_cli.c.o
-[113/147] Building C object accel-pppd/extra/net-snmp/CMakeFiles/net-snmp.dir/terminate.c.o
-[114/147] Building C object accel-pppd/ipv6/CMakeFiles/ipv6_dhcp.dir/dhcpv6_packet.c.o
-[115/147] Building C object accel-pppd/ipv6/CMakeFiles/ipv6_nd.dir/nd.c.o
+[112/147] Building C object accel-pppd/extra/net-snmp/CMakeFiles/net-snmp.dir/terminate.c.o
+[113/147] Building C object accel-pppd/extra/net-snmp/CMakeFiles/net-snmp.dir/exec_cli.c.o
+[114/147] Building C object accel-pppd/ipv6/CMakeFiles/ipv6_nd.dir/nd.c.o
+[115/147] Building C object accel-pppd/ipv6/CMakeFiles/ipv6_dhcp.dir/dhcpv6_packet.c.o
 [116/147] Building C object accel-pppd/ipv6/CMakeFiles/ipv6_dhcp.dir/dhcpv6.c.o
 [117/147] Building C object accel-pppd/shaper/CMakeFiles/shaper.dir/leaf_qdisc.c.o
-[118/147] Building C object accel-pppd/shaper/CMakeFiles/shaper.dir/limiter.c.o
-[119/147] Building C object accel-pppd/shaper/CMakeFiles/shaper.dir/shaper.c.o
+[118/147] Building C object accel-pppd/shaper/CMakeFiles/shaper.dir/shaper.c.o
 /build/work/accel-ppp/build/accel-pppd/shaper/shaper.c: In function 'parse_string_cisco':
 /build/work/accel-ppp/build/accel-pppd/shaper/shaper.c:267:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   267 |                 str1 = strstr(str, "rate-limit output access-group");
@@ -25,32 +24,33 @@ failed at: build
 /build/work/accel-ppp/build/accel-pppd/shaper/shaper.c:297:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   297 |                 str1 = strstr(str, "rate-limit input");
       |                      ^
-[120/147] Building C object accel-pppd/shaper/CMakeFiles/shaper.dir/tc_core.c.o
-[121/147] Linking C shared library accel-pppd/ctrl/pptp/libpptp.so
-[122/147] Linking C executable accel-pppd/accel-pppd
-[123/147] Linking C shared library accel-pppd/radius/libradius.so
+[119/147] Building C object accel-pppd/shaper/CMakeFiles/shaper.dir/limiter.c.o
+[120/147] Linking C executable accel-pppd/accel-pppd
+[121/147] Building C object accel-pppd/shaper/CMakeFiles/shaper.dir/tc_core.c.o
+[122/147] Linking C shared library accel-pppd/radius/libradius.so
+[123/147] Linking C shared library accel-pppd/ctrl/pptp/libpptp.so
 [124/147] Linking C shared library accel-pppd/ctrl/pppoe/libpppoe.so
-[125/147] Building C object accel-cmd/CMakeFiles/accel-cmd.dir/accel_cmd.c.o
-[126/147] Linking C shared library accel-pppd/ctrl/l2tp/libl2tp.so
-[127/147] Linking C shared library accel-pppd/ctrl/sstp/libsstp.so
+[125/147] Linking C shared library accel-pppd/ctrl/l2tp/libl2tp.so
+[126/147] Linking C shared library accel-pppd/ctrl/sstp/libsstp.so
+[127/147] Linking C shared library accel-pppd/auth/libauth_pap.so
 [128/147] Linking C shared library accel-pppd/ctrl/ipoe/libipoe.so
-[129/147] Linking C shared library accel-pppd/auth/libauth_pap.so
-[130/147] Linking C shared library accel-pppd/logs/liblog_file.so
-[131/147] Linking C shared library accel-pppd/auth/libauth_chap_md5.so
+[129/147] Building C object accel-cmd/CMakeFiles/accel-cmd.dir/accel_cmd.c.o
+[130/147] Linking C shared library accel-pppd/auth/libauth_chap_md5.so
+[131/147] Linking C shared library accel-pppd/logs/liblog_file.so
 [132/147] Linking C shared library accel-pppd/auth/libauth_mschap_v1.so
 [133/147] Linking C shared library accel-pppd/logs/liblog_tcp.so
-[134/147] Linking C shared library accel-pppd/auth/libauth_mschap_v2.so
-[135/147] Linking C shared library accel-pppd/logs/liblog_syslog.so
-[136/147] Linking C shared library accel-pppd/extra/libpppd_compat.so
+[134/147] Linking C shared library accel-pppd/logs/liblog_syslog.so
+[135/147] Linking C shared library accel-pppd/extra/libpppd_compat.so
+[136/147] Linking C shared library accel-pppd/auth/libauth_mschap_v2.so
 [137/147] Linking C shared library accel-pppd/extra/libippool.so
 [138/147] Linking C shared library accel-pppd/extra/libipv6pool.so
 [139/147] Linking C shared library accel-pppd/extra/liblogwtmp.so
 [140/147] Linking C shared library accel-pppd/extra/libconnlimit.so
 [141/147] Linking C shared library accel-pppd/extra/libmetrics.so
-[142/147] Linking C shared library accel-pppd/ipv6/libipv6_dhcp.so
-[143/147] Linking C shared library accel-pppd/ipv6/libipv6_nd.so
-[144/147] Linking C shared library accel-pppd/extra/net-snmp/libnet-snmp.so
-[145/147] Linking C shared library accel-pppd/extra/libchap-secrets.so
+[142/147] Linking C shared library accel-pppd/extra/net-snmp/libnet-snmp.so
+[143/147] Linking C shared library accel-pppd/ipv6/libipv6_dhcp.so
+[144/147] Linking C shared library accel-pppd/extra/libchap-secrets.so
+[145/147] Linking C shared library accel-pppd/ipv6/libipv6_nd.so
 [146/147] Linking C shared library accel-pppd/shaper/libshaper.so
 [147/147] Linking C executable accel-cmd/accel-cmd
 -- Install configuration: "Release"

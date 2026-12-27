@@ -1,0 +1,124 @@
+status: failed
+version: 0.93-1
+failed at: build
+
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for gcc... (cached) gcc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to enable C23 features... (cached) none needed
+checking whether gcc understands -c and -o together... (cached) yes
+checking dependency style of gcc... (cached) gcc3
+checking for supported compiler flags...  -Wall -Wextra -Wno-missing-field-initializers -Wno-sign-compare -Wno-pointer-sign -Wno-unused-parameter -Wno-unused-const-variable -Werror=pointer-to-int-cast -Wdeclaration-after-statement -Werror-implicit-function-declaration -Wformat-security -Winit-self -Wno-missing-declarations -Wmissing-include-dirs -Wnested-externs -Wpointer-arith -Wwrite-strings
+checking for mlockall... yes
+checking for mkstemps... yes
+checking for strcasestr... yes
+checking for asprintf... yes
+checking for gmtime_r... yes
+checking for timegm... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gtk+-3.0... no
+checking for libxml-2.0... yes
+checking if libtomcrypt is usable... no
+checking whether libtomcrypt uses newer LTC_PKCS_1_V1_5 naming convention... no
+checking for nettle >= 2.4... yes
+checking for hogweed >= 2.4... yes
+checking for gmp >= 6.0... yes
+checking linker version script flag... --version-script
+checking if version scripts can use complex wildcards... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating stoken.pc
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-am
+make[1]: Entering directory '/build/work/stoken/build'
+  CC       src/cli.o
+  CC       src/common.o
+  CC       src/libstoken_la-library.lo
+  CC       src/libstoken_la-securid.lo
+In function 'request_devid',
+    inlined from 'unlock_token' at src/cli.c:334:3:
+src/cli.c:220:33: warning: 'strncpy' specified bound 2048 equals destination size [-Wstringop-truncation]
+  220 |                                 strncpy(devid, glist[i].guid, BUFLEN);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'xstrncpy',
+    inlined from 'decode_rc_token' at src/common.c:367:5,
+    inlined from 'common_init' at src/common.c:428:8:
+src/common.c:113:9: warning: 'strncpy' specified bound 9 equals destination size [-Wstringop-truncation]
+  113 |         strncpy(dest, src, n);
+      |         ^~~~~~~~~~~~~~~~~~~~~
+src/library.c: In function 'stoken_import_rcfile':
+src/library.c:358:33: warning: 'strncpy' specified bound 9 equals destination size [-Wstringop-truncation]
+  358 |                                 strncpy(tmp.pin, ctx->cfg.rc_pin,
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  359 |                                         MAX_PIN + 1);
+      |                                         ~~~~~~~~~~~~
+  CC       src/libstoken_la-sdtid.lo
+src/securid.c: In function 'v3_derive_key':
+src/securid.c:487:17: warning: 'strncpy' output truncated before terminating nul copying as many bytes from a string as its length [-Wstringop-truncation]
+  487 |                 strncpy(buf0, pass, pass_len);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/securid.c:473:31: note: length computed here
+  473 |         int pass_len = pass ? strlen(pass) : 0;
+      |                               ^~~~~~~~~~~~
+src/library.c: In function 'stoken_compute_tokencode':
+src/library.c:477:25: warning: 'strncpy' specified bound 9 equals destination size [-Wstringop-truncation]
+  477 |                         strncpy(ctx->t->pin, pin, MAX_PIN + 1);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  CC       src/libstoken_la-compat.lo
+  CC       src/libstoken_la-stc-nettle.lo
+In function 'v3_compute_hash',
+    inlined from 'v3_decrypt_seed' at src/securid.c:624:2:
+src/securid.c:584:17: warning: 'strncpy' output may be truncated copying 48 bytes from a string of length 48 [-Wstringop-truncation]
+  584 |                 strncpy(&hash_buf[V3_NONCE_BYTES], devid, V3_DEVID_CHARS);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/stc-nettle.c:38:10: fatal error: nettle/sha.h: No such file or directory
+   38 | #include <nettle/sha.h>
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+make[1]: *** [Makefile:973: src/libstoken_la-stc-nettle.lo] Error 1
+make[1]: *** Waiting for unfinished jobs....
+In function 'v3_compute_hash',
+    inlined from 'v3_encode_token' at src/securid.c:700:2,
+    inlined from 'securid_encode_token' at src/securid.c:845:10:
+src/securid.c:584:17: warning: 'strncpy' output may be truncated copying 48 bytes from a string of length 48 [-Wstringop-truncation]
+  584 |                 strncpy(&hash_buf[V3_NONCE_BYTES], devid, V3_DEVID_CHARS);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'hash_password',
+    inlined from 'generate_all_keys' at src/sdtid.c:768:2:
+src/sdtid.c:676:9: warning: 'strncpy' specified bound 16 equals destination size [-Wstringop-truncation]
+  676 |         strncpy(key, salt1, sizeof(key));
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'decrypt_secret',
+    inlined from 'generate_all_keys' at src/sdtid.c:769:2:
+src/sdtid.c:695:9: warning: 'strncpy' specified bound 8 equals destination size [-Wstringop-truncation]
+  695 |         strncpy(&result[8], str0, 8);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'calc_key',
+    inlined from 'generate_all_keys' at src/sdtid.c:771:2:
+src/sdtid.c:717:9: warning: 'strncpy' specified bound 32 equals destination size [-Wstringop-truncation]
+  717 |         strncpy(&buf[0x20], str1, 0x20);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'calc_key',
+    inlined from 'generate_all_keys' at src/sdtid.c:772:2:
+src/sdtid.c:717:9: warning: 'strncpy' specified bound 32 equals destination size [-Wstringop-truncation]
+  717 |         strncpy(&buf[0x20], str1, 0x20);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'calc_key',
+    inlined from 'generate_all_keys' at src/sdtid.c:773:2:
+src/sdtid.c:717:9: warning: 'strncpy' specified bound 32 equals destination size [-Wstringop-truncation]
+  717 |         strncpy(&buf[0x20], str1, 0x20);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+make[1]: Leaving directory '/build/work/stoken/build'
+make: *** [Makefile:714: all] Error 2
+emperor-build: stoken: build failed

@@ -119,6 +119,6 @@ cc  -O2 -pipe -std=gnu11 -D_CRT_SECURE_NO_WARNINGS -Wno-discarded-qualifiers -O3
 strings "mupen64plus-core/src/asm_defines/asm_defines.o" | tr -d '\r' | awk -v dest_dir="./mupen64plus-core/src/asm_defines" -f ./mupen64plus-core/tools/gen_asm_defines.awk
 nasm -i./mupen64plus-core/src/asm_defines/ -f elf64 -d ELF_TYPE mupen64plus-core/src/device/r4300/new_dynarec/x64/linkage_x64.asm -o mupen64plus-core/src/device/r4300/new_dynarec/x64/linkage_x64.o
 g++ -o mupen64plus_next_libretro.so ./GLideN64/src/Combiner.o ./GLideN64/src/CombinerKey.o ./GLideN64/src/CommonPluginAPI.o ./GLideN64/src/Config.o ./GLideN64/src/convert.o ./GLideN64/src/DebugDump.o ./GLideN64/src/Debugger.o ./GLideN64/src/DepthBuffer.o ./GLideN64/src/DisplayWindow.o ./GLideN64/src/Graphics/OpenGLContext/mupen64plus/mupen64plus_DisplayWindow.o ./GLideN64/src/DisplayLoadProgress.o
-/bin/sh: line 1: git: command not found
+fatal: not a git repository (or any of the parent directories): .git
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-mupen64plus: build failed

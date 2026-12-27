@@ -1,0 +1,12 @@
+status: failed
+version: 20250524-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+make: Nothing to be done for 'all'.
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: dnssec-root: build failed

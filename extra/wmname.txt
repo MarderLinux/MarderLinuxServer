@@ -1,0 +1,4 @@
+status: ok
+version: 0.1-1
+package: wmname-0.1-1-x86_64.emperor.tar.zst, 3885 bytes, 2 files
+program: /usr/bin/wmname --version gives 1: wmname: cannot open display

@@ -1,0 +1,4 @@
+status: ok
+version: 1.2-1
+package: vdesk-1.2-1-x86_64.emperor.tar.zst, 5107 bytes, 2 files
+program: /usr/bin/vdesk --version gives 20: vdesk 1.2 by Adam Sampson

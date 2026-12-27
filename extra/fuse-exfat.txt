@@ -1,0 +1,9 @@
+status: ok
+version: 1.4.0-1
+package: fuse-exfat-1.4.0-1-x86_64.emperor.tar.zst, 68322 bytes, 13 files
+program: /usr/bin/dumpexfat --version gives 1: /usr/bin/dumpexfat: invalid option -- '-'
+program: /usr/bin/exfatattrib --version gives 1: /usr/bin/exfatattrib: invalid option -- '-'
+program: /usr/bin/exfatfsck --version gives 1: /usr/bin/exfatfsck: invalid option -- '-'
+program: /usr/bin/exfatlabel --version gives 1: ERROR: failed to open '--version' in read-only mode: No such file or directory.
+program: /usr/bin/mkexfatfs --version gives 1: /usr/bin/mkexfatfs: invalid option -- '-'
+program: /usr/bin/mount.exfat-fuse --version gives 1: /usr/bin/mount.exfat-fuse: invalid option -- '-'

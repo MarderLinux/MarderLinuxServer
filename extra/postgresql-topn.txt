@@ -1,0 +1,3 @@
+status: ok
+version: 2.7.1-1
+package: postgresql-topn-2.7.1-1-x86_64.emperor.tar.zst, 23425 bytes, 15 files

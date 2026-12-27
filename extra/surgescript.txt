@@ -1,0 +1,4 @@
+status: ok
+version: 0.5.6.1-1
+package: surgescript-0.5.6.1-1-x86_64.emperor.tar.zst, 233026 bytes, 37 files
+program: /usr/bin/surgescript --version gives 0: 0.5.6.1

@@ -1,0 +1,15 @@
+status: ok
+version: 0.3.0-1
+package: libusbgx-0.3.0-1-x86_64.emperor.tar.zst, 90833 bytes, 33 files
+program: /usr/bin/gadget-acm-ecm --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-export --version gives 234: Usage: gadget-export gadget_name file_name
+program: /usr/bin/gadget-ffs --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-hid --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-import --version gives 234: Usage: gadget-import gadget_name file_name
+program: /usr/bin/gadget-midi --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-ms --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-printer --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-rndis-os-desc --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-uac2 --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-uvc --version gives 234: usbg_init()  No such file or directory: couldn't init gadget state
+program: /usr/bin/gadget-vid-pid-remove --version gives 234: Usage: gadget-vid-pid-remove vid:pid

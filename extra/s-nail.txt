@@ -1,16 +1,3 @@
-status: failed
+status: ok
 version: 14.9.25-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-Program not configured, nothing to do
-Use one of the targets: config, all, tangerine, citron
-Program not configured, nothing to do
-Use one of the targets: config, all, tangerine, citron
-Program not configured, nothing to do
-Use one of the targets: config, all, tangerine, citron
-emperor-build: s-nail: the package is empty
+package: s-nail-14.9.25-1-x86_64.emperor.tar.zst, 2694 bytes, 1 files

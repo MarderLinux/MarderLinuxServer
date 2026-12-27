@@ -1,0 +1,12 @@
+status: failed
+version: 1.17-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe  `[ \`uname\` = "SunOS" ] && echo -lsocket -lnsl -lsendfile` darkhttpd.c -o darkhttpd
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: darkhttpd: build failed

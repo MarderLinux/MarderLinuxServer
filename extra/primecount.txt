@@ -1,0 +1,4 @@
+status: ok
+version: 8.7-1
+package: primecount-8.7-1-x86_64.emperor.tar.zst, 365392 bytes, 14 files
+program: /usr/bin/primecount --version gives 0: primecount 8.7, <https://github.com/kimwalisch/primecount>

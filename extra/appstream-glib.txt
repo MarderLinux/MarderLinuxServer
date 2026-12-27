@@ -14,11 +14,11 @@ failed at: build
 [15/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-enums.c.o
 [16/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-content-rating.c.o
 [17/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-icon.c.o
-[18/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-image.c.o
-[19/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-inf.c.o
+[18/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-inf.c.o
+[19/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-image.c.o
 [20/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-launchable.c.o
-[21/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-monitor.c.o
-[22/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-markup.c.o
+[21/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-markup.c.o
+[22/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-monitor.c.o
 [23/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-agreement.c.o
 [24/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-problem.c.o
 [25/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-node.c.o
@@ -45,7 +45,8 @@ failed at: build
 [38/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-version.c.o
 [39/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-translation.c.o
 [40/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-store.c.o
-[41/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-utils.c.o
+[41/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-yaml.c.o
+[42/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-utils.c.o
 ../libappstream-glib/as-utils.c: In function 'as_utils_iso8601_to_datetime':
 ../libappstream-glib/as-utils.c:1829:9: warning: 'GTimeVal' is deprecated: Use 'GDateTime' instead [-Wdeprecated-declarations]
  1829 |         GTimeVal tv;
@@ -74,35 +75,34 @@ In file included from /usr/include/glib-2.0/glib/gbookmarkfile.h:28,
 /usr/include/glib-2.0/glib/gdatetime.h:150:25: note: declared here
   150 | GDateTime *             g_date_time_new_from_timeval_utc                (const GTimeVal *tv);
       |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-[42/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-yaml.c.o
-[43/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-package.c.o
-[44/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-package-cab.c.o
+[43/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-package-cab.c.o
+[44/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-package.c.o
 [45/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-package-deb.c.o
-[46/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-task.c.o
+[46/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-utils.c.o
+[47/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-task.c.o
 ../libappstream-builder/asb-task.c: In function 'asb_task_process':
 ../libappstream-builder/asb-task.c:309:15: warning: variable 'nr_added' set but not used [-Wunused-but-set-variable=]
   309 |         guint nr_added = 0;
       |               ^~~~~~~~
-[47/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-utils.c.o
-[48/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-plugin.c.o
-[49/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-plugin-loader.c.o
+[48/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-plugin-loader.c.o
+[49/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-plugin.c.o
 [50/113] Linking static target libappstream-builder/libappstream-builder.a
 [51/113] Compiling C object libappstream-builder/plugins/libasb_plugin_icon.so.p/asb-plugin-icon.c.o
-[52/113] Compiling C object libappstream-builder/plugins/libasb_plugin_gettext.so.p/asb-plugin-gettext.c.o
-[53/113] Compiling C object libappstream-builder/plugins/libasb_plugin_desktop.so.p/asb-plugin-desktop.c.o
-[54/113] Compiling C object libappstream-builder/plugins/libasb_plugin_hardcoded.so.p/asb-plugin-hardcoded.c.o
+[52/113] Compiling C object libappstream-builder/plugins/libasb_plugin_hardcoded.so.p/asb-plugin-hardcoded.c.o
+[53/113] Compiling C object libappstream-builder/plugins/libasb_plugin_gettext.so.p/asb-plugin-gettext.c.o
+[54/113] Compiling C object libappstream-builder/plugins/libasb_plugin_desktop.so.p/asb-plugin-desktop.c.o
 [55/113] Compiling C object libappstream-builder/plugins/libasb_plugin_appdata.so.p/asb-plugin-appdata.c.o
 [56/113] Compiling C object libappstream-builder/plugins/libasb_plugin_shell_extension.so.p/asb-plugin-shell-extension.c.o
 [57/113] Compiling C object libappstream-glib/as-self-test.p/as-self-test.c.o
-[58/113] Compiling C object client/appstream-builder.p/as-builder.c.o
-[59/113] Compiling C object libappstream-builder/plugins/libasb_plugin_font.so.p/asb-plugin-font.c.o
-[60/113] Compiling C object libappstream-builder/asb-self-test.p/asb-self-test.c.o
+[58/113] Compiling C object libappstream-builder/plugins/libasb_plugin_font.so.p/asb-plugin-font.c.o
+[59/113] Compiling C object libappstream-builder/asb-self-test.p/asb-self-test.c.o
 ../libappstream-builder/asb-self-test.c:45:1: warning: 'asb_test_compare_lines' defined but not used [-Wunused-function]
    45 | asb_test_compare_lines (const gchar *txt1, const gchar *txt2, GError **error)
       | ^~~~~~~~~~~~~~~~~~~~~~
 ../libappstream-builder/asb-self-test.c:28:1: warning: 'asb_test_get_filename' defined but not used [-Wunused-function]
    28 | asb_test_get_filename (const gchar *filename)
       | ^~~~~~~~~~~~~~~~~~~~~
+[60/113] Compiling C object client/appstream-builder.p/as-builder.c.o
 [61/113] Generating data/appstream-util-man with a custom command
 FAILED: [code=4] data/appstream-util.1 
 /usr/bin/xsltproc --nonet --stringparam man.output.quietly 1 --stringparam funcsynopsis.style ansi --stringparam man.th.extra1.suppress 1 --stringparam man.authors.section.enabled 0 --stringparam man.copyright.section.enabled 0 -o data/appstream-util.1 http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl ../data/appstream-util.xml

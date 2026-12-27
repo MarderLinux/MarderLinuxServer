@@ -1,0 +1,4 @@
+status: ok
+version: 0.6.2-1
+package: libcypher-parser-0.6.2-1-x86_64.emperor.tar.zst, 152842 bytes, 6 files
+program: /usr/bin/cypher-lint --version gives 0: cypher-lint: 0.6.2

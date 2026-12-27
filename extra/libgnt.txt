@@ -1,0 +1,42 @@
+status: failed
+version: 2.14.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/libgnt/build
+Build dir: /build/work/libgnt/build/build
+Build type: native build
+Project name: libgnt
+Project version: 2.14.4
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gobject-2.0 found: YES 2.90.3
+Run-time dependency gmodule-2.0 found: YES 2.90.3
+Run-time dependency libxml-2.0 found: YES 2.15.4
+Library ncursesw found: YES
+Library panelw found: YES
+Library tinfow found: NO
+Header "/usr/include/ncursesw/ncurses.h" has symbol "get_wch" : NO 
+Header "/usr/include/ncurses.h" has symbol "get_wch" : YES 
+Configuring gntconfig.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency glib-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-genmarshal found: YES (/usr/bin/glib-genmarshal)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Configuring version.xml using configuration
+Program gtkdoc-scan found: NO
+
+doc/meson.build:31:6: ERROR: Program 'gtkdoc-scan' not found or not executable
+
+A full log can be found at /build/work/libgnt/build/build/meson-logs/meson-log.txt
+emperor-build: libgnt: build failed

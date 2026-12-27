@@ -17,8 +17,8 @@ make[2]: Entering directory '/build/work/gd/build/src'
  /usr/bin/mkdir -p '/build/work/gd/stage/usr/bin'
  /usr/bin/mkdir -p '/build/work/gd/stage/usr/include'
  /usr/bin/mkdir -p '/build/work/gd/stage/usr/lib'
- /bin/sh ../libtool   --mode=install /usr/bin/install -c   libgd.la '/build/work/gd/stage/usr/lib'
  /usr/bin/install -c bdftogd '/build/work/gd/stage/usr/bin'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libgd.la '/build/work/gd/stage/usr/lib'
  /usr/bin/install -c -m 644 gd.h gdfx.h gd_io.h gdcache.h gdfontg.h gdfontl.h gdfontmb.h gdfonts.h gdfontt.h gd_color_map.h gd_errors.h gdpp.h '/build/work/gd/stage/usr/include'
 libtool: install: /usr/bin/install -c .libs/libgd.so.3.0.11 /build/work/gd/stage/usr/lib/libgd.so.3.0.11
 libtool: install: (cd /build/work/gd/stage/usr/lib && { ln -s -f libgd.so.3.0.11 libgd.so.3 || { rm -f libgd.so.3 && ln -s libgd.so.3.0.11 libgd.so.3; }; })

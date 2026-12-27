@@ -2,7 +2,7 @@ status: ok
 version: 4.15.7-1
 package: a2ps-4.15.7-1-x86_64.emperor.tar.zst, 623045 bytes, 269 files
 program: /usr/bin/a2ps --version gives 0: GNU a2ps 4.15.7
-program: /usr/bin/a2ps-lpr-wrapper --version gives 1: /usr/bin/a2ps-lpr-wrapper: illegal option -- -
+program: /usr/bin/a2ps-lpr-wrapper --version gives 13: /usr/bin/a2ps-lpr-wrapper: illegal option -- -
 program: /usr/bin/card --version gives 127: chroot: failed to run command '/usr/bin/card': No such file or directory (os error 2)
 program: /usr/bin/composeglyphs --version gives 255: composeglyphs v. 0.7.10 by J. Chroboczek
 program: /usr/bin/fixps --version gives 127: chroot: failed to run command '/usr/bin/fixps': No such file or directory (os error 2)

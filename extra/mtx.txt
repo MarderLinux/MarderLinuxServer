@@ -1,0 +1,124 @@
+status: failed
+version: 1.3.12-1
+failed at: build
+
+checking for stdlib.h... (cached) yes
+checking errno.h usability... yes
+checking errno.h presence... yes
+checking for errno.h... yes
+checking fcntl.h usability... yes
+checking fcntl.h presence... yes
+checking for fcntl.h... yes
+checking stdarg.h usability... yes
+checking stdarg.h presence... yes
+checking for stdarg.h... yes
+checking for string.h... (cached) yes
+checking scsi/scsi.h usability... yes
+checking scsi/scsi.h presence... yes
+checking for scsi/scsi.h... yes
+checking scsi/scsi_ioctl.h usability... yes
+checking scsi/scsi_ioctl.h presence... yes
+checking for scsi/scsi_ioctl.h... yes
+checking scsi/sg.h usability... yes
+checking scsi/sg.h presence... yes
+checking for scsi/sg.h... yes
+checking sys/gscdds.h usability... no
+checking sys/gscdds.h presence... no
+checking for sys/gscdds.h... no
+checking camlib.h usability... no
+checking camlib.h presence... no
+checking for camlib.h... no
+checking cam/cam_ccb.h usability... no
+checking cam/cam_ccb.h presence... no
+checking for cam/cam_ccb.h... no
+checking cam/scsi/scsi_message.h usability... no
+checking cam/scsi/scsi_message.h presence... no
+checking for cam/scsi/scsi_message.h... no
+checking sys/fsid.h usability... no
+checking sys/fsid.h presence... no
+checking for sys/fsid.h... no
+checking sys/fstyp.h usability... no
+checking sys/fstyp.h presence... no
+checking for sys/fstyp.h... no
+checking for sys/stat.h... (cached) yes
+checking for sys/types.h... (cached) yes
+checking sys/mnttab.h usability... no
+checking sys/mnttab.h presence... no
+checking for sys/mnttab.h... no
+checking sys/param.h usability... yes
+checking sys/param.h presence... yes
+checking for sys/param.h... yes
+checking sys/time.h usability... yes
+checking sys/time.h presence... yes
+checking for sys/time.h... yes
+checking sys/scsi/impl/uscsi.h usability... no
+checking sys/scsi/impl/uscsi.h presence... no
+checking for sys/scsi/impl/uscsi.h... no
+checking sys/scsi.h usability... no
+checking sys/scsi.h presence... no
+checking for sys/scsi.h... no
+checking sys/scsi_ctl.h usability... no
+checking sys/scsi_ctl.h presence... no
+checking for sys/scsi_ctl.h... no
+checking sys/ioctl.h usability... yes
+checking sys/ioctl.h presence... yes
+checking for sys/ioctl.h... yes
+checking sys/mtio.h usability... yes
+checking sys/mtio.h presence... yes
+checking for sys/mtio.h... yes
+checking for sys/param.h... (cached) yes
+checking dslib.h usability... no
+checking dslib.h presence... no
+checking for dslib.h... no
+checking du/defs.h usability... no
+checking du/defs.h presence... no
+checking for du/defs.h... no
+checking ddk/ntddscsi.h usability... no
+checking ddk/ntddscsi.h presence... no
+checking for ddk/ntddscsi.h... no
+checking for an ANSI C-conforming const... yes
+checking for size_t... yes
+checking for pid_t... yes
+checking whether time.h and sys/time.h may both be included... yes
+checking whether struct tm is in sys/time.h or time.h... time.h
+checking for int... yes
+checking size of int... 4
+checking for long... yes
+checking size of long... 8
+checking whether byte ordering is bigendian... no
+checking return type of signal handlers... void
+checking for vprintf... yes
+checking for _doprnt... no
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: WARNING:  Makefile.in seems to ignore the --datarootdir setting
+config.status: creating config.h
+gcc -O2 -pipe -Wall -DVERSION="\"1.3.12\"" -I. -I. -DLONG_PRINT_REQUEST_SENSE=1  -c -o mtx.o mtx.c
+gcc -O2 -pipe -Wall -DVERSION="\"1.3.12\"" -I. -I. -DLONG_PRINT_REQUEST_SENSE=1  -c -o mtxl.o mtxl.c
+gcc -O2 -pipe -Wall -DVERSION="\"1.3.12\"" -I. -I. -DLONG_PRINT_REQUEST_SENSE=1  -c -o tapeinfo.o tapeinfo.c
+gcc -O2 -pipe -Wall -DVERSION="\"1.3.12\"" -I. -I. -DLONG_PRINT_REQUEST_SENSE=1  -c -o loaderinfo.o loaderinfo.c
+gcc -O2 -pipe -Wall -DVERSION="\"1.3.12\"" -I. -I. -DLONG_PRINT_REQUEST_SENSE=1  -c -o scsitape.o scsitape.c
+scsitape.c: In function 'execute_command':
+scsitape.c:149:30: warning: comparison of constant '-1' with boolean expression is always false [-Wbool-compare]
+  149 |         if (!MediumChangerFD == -1)
+      |                              ^~
+scsitape.c:149:30: warning: logical not is only applied to the left hand side of comparison [-Wlogical-not-parentheses]
+scsitape.c:149:13: note: add parentheses around left hand side expression to silence this warning
+  149 |         if (!MediumChangerFD == -1)
+      |             ^~~~~~~~~~~~~~~~
+      |             (               )
+gcc -O2 -pipe -Wall -DVERSION="\"1.3.12\"" -I. -I. -DLONG_PRINT_REQUEST_SENSE=1  -c -o scsieject.o scsieject.c
+gcc  -o mtx mtx.o mtxl.o  
+gcc  -o tapeinfo tapeinfo.o mtxl.o  
+gcc  -o loaderinfo loaderinfo.o mtxl.o  
+gcc  -o scsitape scsitape.o mtxl.o  
+gcc  -o scsieject scsieject.o mtxl.o  
+/usr/bin/install -c -m 755 -d /usr/bin
+for file in mtx tapeinfo loaderinfo scsitape scsieject; do \
+/usr/bin/install -c -m 755 "$file" /usr/bin ; \
+done	
+/usr/bin/install -c -m 755 -d /usr/share/man /usr/share/man/man1
+for file in mtx.1 tapeinfo.1 scsitape.1 scsieject.1 loaderinfo.1 ; do \
+/usr/bin/install -c -m 644 "$file"  /usr/share/man/man1 ; \
+done
+emperor-build: mtx: the package is empty

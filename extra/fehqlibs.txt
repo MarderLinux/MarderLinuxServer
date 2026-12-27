@@ -1,0 +1,11 @@
+status: failed
+version: 31-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+./configure: line 5: ../conf-build: No such file or directory
+emperor-build: fehqlibs: build failed

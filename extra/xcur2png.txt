@@ -1,0 +1,4 @@
+status: ok
+version: 0.7.1-1
+package: xcur2png-0.7.1-1-x86_64.emperor.tar.zst, 23427 bytes, 3 files
+program: /usr/bin/xcur2png --version gives 0: xcur2png version 0.7.1

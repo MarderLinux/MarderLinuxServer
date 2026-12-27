@@ -1,0 +1,4 @@
+status: ok
+version: 1.43.1-1
+package: janet-1.43.1-1-x86_64.emperor.tar.zst, 2490241 bytes, 8 files
+program: /usr/bin/janet --version gives 0: 1.43.1-meson

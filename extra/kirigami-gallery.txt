@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kirigami-gallery-26.08.3-1-x86_64.emperor.tar.zst, 356414 bytes, 46 files
+program: /usr/bin/kirigami2gallery --version gives 6: QML debugging is enabled. Only use this in a safe environment.

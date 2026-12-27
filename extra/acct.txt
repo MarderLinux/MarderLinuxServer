@@ -1,0 +1,124 @@
+status: failed
+version: 6.6.4-1
+failed at: installation for the next recipes
+
+      |                                                                  ^~~~
+last.c:701:56: note: directive argument in the range [-35791394, 35791394]
+  701 |             (void)snprintf (temp_str, sizeof(temp_str),"(%d+%02d:%02d)", days, hours, minutes);
+      |                                                        ^~~~~~~~~~~~~~~~
+last.c:701:19: note: 'snprintf' output between 10 and 27 bytes into a destination of size 16
+  701 |             (void)snprintf (temp_str, sizeof(temp_str),"(%d+%02d:%02d)", days, hours, minutes);
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+last.c:698:67: warning: '%02d' directive output may be truncated writing between 2 and 9 bytes into a region of size between 0 and 10 [-Wformat-truncation=]
+  698 |             (void)snprintf (temp_str, sizeof(temp_str), "(%d+%02d:%02d:%02d)",
+      |                                                                   ^~~~
+last.c:698:57: note: directive argument in the range [-35791394, 35791394]
+  698 |             (void)snprintf (temp_str, sizeof(temp_str), "(%d+%02d:%02d:%02d)",
+      |                                                         ^~~~~~~~~~~~~~~~~~~~~
+last.c:698:19: note: 'snprintf' output between 13 and 39 bytes into a destination of size 16
+  698 |             (void)snprintf (temp_str, sizeof(temp_str), "(%d+%02d:%02d:%02d)",
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  699 |                             days, hours, minutes, seconds);
+      |                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+depbase=`echo pacct_rd.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./lib -I./lib   -O2 -pipe -Wall -Wmissing-prototypes -MT pacct_rd.o -MD -MP -MF $depbase.Tpo -c -o pacct_rd.o pacct_rd.c &&\
+mv -f $depbase.Tpo $depbase.Po
+dev_hash.c: In function 'setup_devices':
+dev_hash.c:115:30: warning: '%d' directive writing between 1 and 10 bytes into a region of size 5 [-Wformat-overflow=]
+  115 |       sprintf (dd.name, "pts/%d", i);
+      |                              ^~
+In function 'setup_pts_devices',
+    inlined from 'setup_devices' at dev_hash.c:142:7:
+dev_hash.c:115:25: note: directive argument in the range [0, 2147483646]
+  115 |       sprintf (dd.name, "pts/%d", i);
+      |                         ^~~~~~~~
+dev_hash.c:115:7: note: 'sprintf' output between 6 and 15 bytes into a destination of size 9
+  115 |       sprintf (dd.name, "pts/%d", i);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+depbase=`echo uid_hash.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./lib -I./lib   -O2 -pipe -Wall -Wmissing-prototypes -MT uid_hash.o -MD -MP -MF $depbase.Tpo -c -o uid_hash.o uid_hash.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo dump-utmp.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./lib -I./lib   -O2 -pipe -Wall -Wmissing-prototypes -MT dump-utmp.o -MD -MP -MF $depbase.Tpo -c -o dump-utmp.o dump-utmp.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo dump-acct.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./lib -I./lib   -O2 -pipe -Wall -Wmissing-prototypes -MT dump-acct.o -MD -MP -MF $depbase.Tpo -c -o dump-acct.o dump-acct.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo accton.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./lib -I./lib   -O2 -pipe -Wall -Wmissing-prototypes -MT accton.o -MD -MP -MF $depbase.Tpo -c -o accton.o accton.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo sa.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./lib -I./lib   -O2 -pipe -Wall -Wmissing-prototypes -MT sa.o -MD -MP -MF $depbase.Tpo -c -o sa.o sa.c &&\
+mv -f $depbase.Tpo $depbase.Po
+/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o ac ac.o common.o file_rd.o hashtab.o utmp_rd.o lib/libgnu.la 
+/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o last last.o common.o file_rd.o hashtab.o utmp_rd.o lib/libgnu.la 
+/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o dump-utmp dump-utmp.o common.o dev_hash.o file_rd.o hashtab.o utmp_rd.o lib/libgnu.la 
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o ac ac.o common.o file_rd.o hashtab.o utmp_rd.o  lib/.libs/libgnu.a
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o last last.o common.o file_rd.o hashtab.o utmp_rd.o  lib/.libs/libgnu.a
+/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o dump-acct dump-acct.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o lib/libgnu.la -lm 
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o dump-utmp dump-utmp.o common.o dev_hash.o file_rd.o hashtab.o utmp_rd.o  lib/.libs/libgnu.a
+/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o accton accton.o common.o lib/libgnu.la 
+/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o lastcomm lastcomm.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o uid_hash.o lib/libgnu.la -lm 
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o dump-acct dump-acct.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o  lib/.libs/libgnu.a -lm
+sa.c: In function 'write_usracct_file':
+sa.c:1080:7: warning: 'strncpy' specified bound 32 equals destination size [-Wstringop-truncation]
+ 1080 |       strncpy (ua.name, name, NAME_LEN);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o accton accton.o common.o  lib/.libs/libgnu.a
+sa.c: In function 'update_command_list':
+sa.c:1289:3: warning: 'strncpy' specified bound 16 equals destination size [-Wstringop-truncation]
+ 1289 |   strncpy (ck.comm, comm, COMM_LEN);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o lastcomm lastcomm.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o uid_hash.o  lib/.libs/libgnu.a -lm
+/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o sa sa.o common.o file_rd.o dev_hash.o hashtab.o pacct_rd.o uid_hash.o lib/libgnu.la -lm 
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o sa sa.o common.o file_rd.o dev_hash.o hashtab.o pacct_rd.o uid_hash.o  lib/.libs/libgnu.a -lm
+make[2]: Leaving directory '/build/work/acct/build'
+make[1]: Leaving directory '/build/work/acct/build'
+Making install in lib
+make[1]: Entering directory '/build/work/acct/build/lib'
+make  install-recursive
+make[2]: Entering directory '/build/work/acct/build/lib'
+make[3]: Entering directory '/build/work/acct/build/lib'
+make[4]: Entering directory '/build/work/acct/build/lib'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/acct/build/lib'
+make[3]: Leaving directory '/build/work/acct/build/lib'
+make[2]: Leaving directory '/build/work/acct/build/lib'
+make[1]: Leaving directory '/build/work/acct/build/lib'
+make[1]: Entering directory '/build/work/acct/build'
+make[2]: Entering directory '/build/work/acct/build'
+ /usr/bin/mkdir -p '/build/work/acct/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/acct/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/acct/stage/usr/share/man/man8'
+ /usr/bin/mkdir -p '/build/work/acct/stage/usr/share/info'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c ac last lastcomm '/build/work/acct/stage/usr/bin'
+ /usr/bin/install -c -m 644 ac.1 last.1 lastcomm.1 '/build/work/acct/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 dump-utmp.8 dump-acct.8 accton.8 sa.8 '/build/work/acct/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 ./accounting.info '/build/work/acct/stage/usr/share/info'
+ /usr/bin/mkdir -p '/build/work/acct/stage/usr/bin'
+ install-info --info-dir='/build/work/acct/stage/usr/share/info' '/build/work/acct/stage/usr/share/info/accounting.info'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c dump-utmp dump-acct accton sa '/build/work/acct/stage/usr/bin'
+libtool: install: /usr/bin/install -c ac /build/work/acct/stage/usr/bin/ac
+libtool: install: /usr/bin/install -c last /build/work/acct/stage/usr/bin/last
+libtool: install: /usr/bin/install -c lastcomm /build/work/acct/stage/usr/bin/lastcomm
+libtool: install: /usr/bin/install -c dump-utmp /build/work/acct/stage/usr/bin/dump-utmp
+libtool: install: /usr/bin/install -c dump-acct /build/work/acct/stage/usr/bin/dump-acct
+libtool: install: /usr/bin/install -c accton /build/work/acct/stage/usr/bin/accton
+libtool: install: /usr/bin/install -c sa /build/work/acct/stage/usr/bin/sa
+make[2]: Leaving directory '/build/work/acct/build'
+make[1]: Leaving directory '/build/work/acct/build'
+/build/output/acct-6.6.4-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  acct 6.6.4-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing acct 6.6.4-1
+Installed without conflicts.
+== installation for the next recipes
+  acct 6.6.4-1
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/bin/last belongs to util-linux and acct
+emperor: /usr/share/man/man1/last.1 belongs to util-linux and acct
+emperor: nothing was changed

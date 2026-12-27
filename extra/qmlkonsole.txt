@@ -1,0 +1,124 @@
+status: failed
+version: 26.08.3-1
+failed at: build
+
+Fetching kglobalaccel 6.33.0-1
+Fetching breeze-icons 6.33.0-1
+Fetching karchive 6.33.0-1
+Fetching kwidgetsaddons 6.33.0-1
+Fetching kiconthemes 6.33.0-1
+Fetching kitemmodels 6.33.0-2
+Fetching ksvg 6.33.0-2
+Fetching qt6-quicktimeline 6.12.1-1
+Fetching qt6-quick3d 6.12.1-1
+Fetching qt6-multimedia 6.12.1-3
+Fetching hunspell 1.7.6-1
+Fetching sonnet 6.33.0-2
+Fetching kirigami-addons 1.16.2-1
+Fetching kpty 6.33.0-1
+Fetching extra-cmake-modules 6.33.0-1
+Installing ki18n 6.33.0-2
+Installing kirigami 6.33.0-1
+Installing kconfig 6.33.0-1
+Installing kguiaddons 6.33.0-2
+Installing kcolorscheme 6.33.0-1
+Installing kcoreaddons 6.33.0-2
+Installing kcrash 6.33.0-1
+Installing kglobalaccel 6.33.0-1
+Installing breeze-icons 6.33.0-1
+Installing karchive 6.33.0-1
+Installing kwidgetsaddons 6.33.0-1
+Installing kiconthemes 6.33.0-1
+Installing kitemmodels 6.33.0-2
+Installing ksvg 6.33.0-2
+Installing qt6-quicktimeline 6.12.1-1
+Installing qt6-quick3d 6.12.1-1
+Installing qt6-multimedia 6.12.1-3
+Installing hunspell 1.7.6-1
+Installing sonnet 6.33.0-2
+Installing kirigami-addons 1.16.2-1
+Installing kpty 6.33.0-1
+Installing extra-cmake-modules 6.33.0-1
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_SBINDIR got its value from CMAKE_INSTALL_SBINDIR.  In most
+  cases this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_SBINDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_SBINDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:258 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:25 (include)
+
+
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_LIBDIR got its value from CMAKE_INSTALL_LIBDIR.  In most cases
+  this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_LIBDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_LIBDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:261 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:25 (include)
+
+
+-- Installing in the same prefix as Qt, adopting their path scheme.
+-- Found Python3: /usr/bin/python3.14 (found version "3.14.11") found components: Interpreter
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test _OFFT_IS_64BIT
+-- Performing Test _OFFT_IS_64BIT - Success
+-- Performing Test HAVE_DATE_TIME
+-- Performing Test HAVE_DATE_TIME - Success
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Found OpenMP_C: -fopenmp (found version "5.2")
+-- Found OpenMP_CXX: -fopenmp (found version "5.2")
+-- Found OpenMP: TRUE (found version "5.2")
+-- Found KF6Kirigami: /usr/lib64/cmake/KF6Kirigami/KF6KirigamiConfig.cmake (found version "6.33.0")
+-- Found Gettext: /usr/bin/msgmerge (found version "1.0")
+-- Found KF6I18n: /usr/lib64/cmake/KF6I18n/KF6I18nConfig.cmake (found version "6.33.0")
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Found KF6Config: /usr/lib64/cmake/KF6Config/KF6ConfigConfig.cmake (found version "6.33.0")
+-- Found KF6CoreAddons: /usr/lib64/cmake/KF6CoreAddons/KF6CoreAddonsConfig.cmake (found version "6.33.0")
+-- Could NOT find KF6WindowSystem (missing: KF6WindowSystem_DIR)
+-- Could NOT find KF6WindowSystem: found neither KF6WindowSystemConfig.cmake nor kf6windowsystem-config.cmake 
+-- Found KF6Pty: /usr/lib64/cmake/KF6Pty/KF6PtyConfig.cmake (found version "6.33.0")
+CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
+  Could NOT find KF6 (missing: WindowSystem) (found suitable version
+  "6.33.0", minimum required is "5.240.0")
+
+      Reason given by package: Missing the following required components: WindowSystem
+
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
+  /usr/share/ECM/find-modules/FindKF6.cmake:100 (find_package_handle_standard_args)
+  CMakeLists.txt:48 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: qmlkonsole: build failed

@@ -1,0 +1,15 @@
+status: ok
+version: 1.7-1
+package: wmutils-1.7-1-x86_64.emperor.tar.zst, 21349 bytes, 33 files
+program: /usr/bin/atomx --version gives 255: /usr/bin/atomx [-d] atom[=value] wid
+program: /usr/bin/chwb --version gives 1: usage: /usr/bin/chwb <-sc ...> <wid> [wid...]
+program: /usr/bin/chwso --version gives 1: usage: /usr/bin/chwso -rli <wid>
+program: /usr/bin/ignw --version gives 1: usage: /usr/bin/ignw [-sr] <wid> [wid..]
+program: /usr/bin/killw --version gives 1: usage: /usr/bin/killw [-p] <wid> [wid...]
+program: /usr/bin/lsw --version gives 1: usage: /usr/bin/lsw [-houra] [wid...]
+program: /usr/bin/mapw --version gives 1: usage: /usr/bin/mapw [-h] [-mut <wid> [wid..]]
+program: /usr/bin/pdw --version gives 1: pdw: unable connect to the X server
+program: /usr/bin/pfw --version gives 1: pfw: unable connect to the X server
+program: /usr/bin/slw --version gives 1: slw: unable connect to the X server
+program: /usr/bin/wattr --version gives 1: wattr: unable connect to the X server
+program: /usr/bin/wmp --version gives 1: usage: /usr/bin/wmp [-ar <x> <y>] [wid]

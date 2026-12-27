@@ -1,0 +1,6 @@
+status: ok
+version: 0.5.4-1
+package: libavc1394-0.5.4-1-x86_64.emperor.tar.zst, 42409 bytes, 13 files
+program: /usr/bin/dvcont --version gives 1: couldn't set port: Invalid argument
+program: /usr/bin/mkrfc2734 --version gives 1: couldn't set port: Invalid argument
+program: /usr/bin/panelctl --version gives 0: panelctl  0.2

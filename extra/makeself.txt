@@ -1,0 +1,15 @@
+status: failed
+version: 2.5.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file makeself.sh
+Hunk #1 succeeded at 147 (offset -61 lines).
+./make-release.sh
+Unable to open header file: /usr/bin/makeself-header
+make: *** [Makefile:9: makeself-2.5.0.run] Error 1
+emperor-build: makeself: build failed

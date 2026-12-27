@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.8-1
+package: slirp4netns-1.3.8-1-x86_64.emperor.tar.zst, 47105 bytes, 3 files
+program: /usr/bin/slirp4netns --version gives 0: slirp4netns version 1.3.8

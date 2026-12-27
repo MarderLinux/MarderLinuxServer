@@ -65,9 +65,9 @@ make[2]: Entering directory '/build/work/swish-e/build'
 test -z "/usr/bin" || mkdir -p -- "/build/work/swish-e/stage/usr/bin"
 test -z "/usr/share/doc/swish-e" || mkdir -p -- "/build/work/swish-e/stage/usr/share/doc/swish-e"
 test -z "/usr/lib/pkgconfig" || mkdir -p -- "/build/work/swish-e/stage/usr/lib/pkgconfig"
+ /usr/bin/install -c 'swish-config' '/build/work/swish-e/stage/usr/bin/swish-config'
  /usr/bin/install -c -m 644 './INSTALL' '/build/work/swish-e/stage/usr/share/doc/swish-e/INSTALL'
  /usr/bin/install -c -m 644 'swish-e.pc' '/build/work/swish-e/stage/usr/lib/pkgconfig/swish-e.pc'
- /usr/bin/install -c 'swish-config' '/build/work/swish-e/stage/usr/bin/swish-config'
  /usr/bin/install -c -m 644 './README' '/build/work/swish-e/stage/usr/share/doc/swish-e/README'
  /usr/bin/install -c -m 644 'README.cvs' '/build/work/swish-e/stage/usr/share/doc/swish-e/README.cvs'
 make[2]: Leaving directory '/build/work/swish-e/build'
@@ -118,7 +118,7 @@ Installing swish-e 2.4.7-1
 Installed without conflicts.
 missing program: /usr/bin/swish-config needs /bin/sh
 missing library: /usr/bin/swish-e
-/usr/bin/swish-e: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+/usr/bin/swish-e: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libswish-e.so.2.0.0
 /usr/lib/libswish-e.so.2.0.0: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

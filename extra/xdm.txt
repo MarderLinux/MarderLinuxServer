@@ -2,12 +2,6 @@ status: failed
 version: 1.1.17-1
 failed at: test in a clean system
 
- /usr/bin/install -c Xreset Xsession Xstartup '/build/work/xdm/stage/usr/lib/X11/xdm'
-make[3]: Leaving directory '/build/work/xdm/build/config'
-make[2]: Leaving directory '/build/work/xdm/build/config'
-make[1]: Leaving directory '/build/work/xdm/build/config'
-Making install in greeter
-make[1]: Entering directory '/build/work/xdm/build/greeter'
 make[2]: Entering directory '/build/work/xdm/build/greeter'
 make[2]: Nothing to be done for 'install-exec-am'.
  /usr/bin/mkdir -p '/build/work/xdm/stage/usr/lib/X11/xdm'
@@ -50,6 +44,8 @@ make[1]: Leaving directory '/build/work/xdm/build/xdmshell'
 make[1]: Entering directory '/build/work/xdm/build'
 make[2]: Entering directory '/build/work/xdm/build'
 make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/xdm/stage/usr/lib/systemd/system'
+ /usr/bin/install -c -m 644 xdm.service '/build/work/xdm/stage/usr/lib/systemd/system'
 make[2]: Leaving directory '/build/work/xdm/build'
 make[1]: Leaving directory '/build/work/xdm/build'
 /build/output/xdm-1.1.17-1-x86_64.emperor.tar.zst
@@ -121,4 +117,8 @@ missing program: /usr/lib/X11/xdm/Xsession needs /bin/sh
 missing program: /usr/lib/X11/xdm/Xsetup_0 needs /bin/sh
 missing program: /usr/lib/X11/xdm/Xstartup needs /bin/sh
 missing program: /usr/lib/X11/xdm/Xwilling needs /bin/sh
+missing library: /usr/lib/X11/xdm/chooser
+/usr/lib/X11/xdm/chooser: error while loading shared libraries: libXinerama.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/lib/X11/xdm/libXdmGreet.so
+/usr/lib/X11/xdm/libXdmGreet.so: error while loading shared libraries: libXinerama.so.1: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

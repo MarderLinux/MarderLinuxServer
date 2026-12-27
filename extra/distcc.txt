@@ -1,0 +1,124 @@
+status: failed
+version: 3.4-1
+failed at: test in a clean system
+
+mkdir /build/work/distcc/stage/etc/default
+config.status: creating Makefile
+/usr/bin/install -c -m 644 ./packaging/RedHat/conf/hosts /build/work/distcc/stage/etc/distcc/hosts
+/usr/bin/install -c -m 644 ./packaging/RedHat/conf/clients.allow /build/work/distcc/stage/etc/distcc/clients.allow
+/usr/bin/install -c -m 644 ./packaging/RedHat/conf/commands.allow.sh /build/work/distcc/stage/etc/distcc/commands.allow.sh
+/usr/bin/install -c -m 644 ./packaging/RedHat/default/distcc /build/work/distcc/stage/etc/default/distcc
+config.status: creating popt/.stamp-conf
+config.status: creating lzo/.stamp-conf
+config.status: creating pump
+config.status: creating src/config.h
+config.status: src/config.h is unchanged
+touch src/config.h.stamp
+/bin/sh ./mkinstalldirs "/build/work/distcc/stage/usr/bin"
+mkdir /build/work/distcc/stage/usr/bin
+/bin/sh ./mkinstalldirs "/build/work/distcc/stage/usr/bin"
+for p in distcc distccd distccmon-text lsdistcc ; do \
+  /usr/bin/install -c  "$p" "/build/work/distcc/stage/usr/bin" || exit 1; \
+done
+for p in update-distcc-symlinks; do \
+  /usr/bin/install -c  "$p" "/build/work/distcc/stage/usr/bin" || exit 1; \
+done
+if test -z "/usr/bin/python"; then	\
+  echo "Not building install-include-server: No suitable python found"; \
+else						\
+  mkdir -p "./_include_server" &&      \
+  DESTDIR=`cd "/build/work/distcc/stage/" && pwd` &&            \
+  DISTCC_VERSION="3.4"			\
+  SRCDIR="."                            \
+  CFLAGS="-O2 -pipe -MD -W -Wall -Wimplicit -Wshadow -Wpointer-arith -Wcast-align -Wwrite-strings -Waggregate-return -Wstrict-prototypes -Wmissing-prototypes -Wnested-externs -Wmissing-declarations -Wuninitialized -D_REENTRANT -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -pthread -Wno-missing-prototypes -Wno-missing-declarations -Wno-write-strings"           \
+  CPPFLAGS="-DMINILZO_HAVE_CONFIG_H -DHAVE_CONFIG_H -D_GNU_SOURCE -DLIBDIR="\"/usr/lib\"" -DSYSCONFDIR="\"/etc\"" -DICONDIR="\"/usr/share/pixmaps\"" -Isrc -I"./src" -I"./lzo" "                        \
+  /usr/bin/python "./include_server/setup.py" \
+      build 					\
+        --build-base="./_include_server" \
+        --build-temp="./_include_server" \
+      install 					\
+         --prefix="/usr" 			\
+         --record="./_include_server/install.log.pre" \
+         --root="$DESTDIR"                     \
+    || exit 1; \
+  sed -e '/^[^\/]/ s,^,/,' \
+      -e 's/\r$//' \
+      "./_include_server/install.log.pre" \
+      > "./_include_server/install.log"; \
+  if test -n ""; then \
+    cp -f "./_include_server/install.log" ""; \
+  fi; \
+  /bin/sh ./mkinstalldirs "/build/work/distcc/stage/usr/bin" && \
+  INCLUDE_SERVER=`grep '/include_server.py$' "./_include_server/install.log"` && \
+  sed "s,^include_server='',include_server='$INCLUDE_SERVER'," \
+    pump > "./_include_server/pump" && \
+  /usr/bin/install -c "./_include_server/pump" "/build/work/distcc/stage/usr/bin"; \
+fi
+/usr/lib/python3.14/site-packages/setuptools/_distutils/cmd.py:90: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` directly.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+/usr/lib/python3.14/site-packages/include_server/parse_command.py:126: SyntaxWarning: "\." is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\."? A raw string is also an option.
+/usr/lib/python3.14/site-packages/include_server/parse_command.py:127: SyntaxWarning: "\[" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\["? A raw string is also an option.
+/build/output/distcc-3.4-1-x86_64.emperor.tar.zst
+== test in a clean system
+  popt 1.19-1
+  bzip2 1.0.8-1
+  expat 2.11.0-1
+  ncurses 6.6-1
+  readline 8.3-2
+  gdbm 1.26-1
+  libffi 3.8.3-1
+  openssl 3.5.10-1
+  zlib 1.4-1
+  sqlite 3.55.0-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  python 3.14.11-2
+  distcc 3.4-1
+18 packages, 22.7 MB to fetch at most
+Installing popt 1.19-1
+Installing bzip2 1.0.8-1
+Installing expat 2.11.0-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing gdbm 1.26-1
+Installing libffi 3.8.3-1
+Installing openssl 3.5.10-1
+Installing zlib 1.4-1
+Installing sqlite 3.55.0-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing python 3.14.11-2
+Installing distcc 3.4-1
+Installed without conflicts.
+missing library: /usr/bin/distcc
+/usr/bin/distcc: error while loading shared libraries: libavahi-common.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/distccd
+/usr/bin/distccd: error while loading shared libraries: libavahi-common.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/distccmon-text
+/usr/bin/distccmon-text: error while loading shared libraries: libavahi-common.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/lsdistcc
+/usr/bin/lsdistcc: error while loading shared libraries: libavahi-common.so.3: cannot open shared object file: No such file or directory
+missing program: /usr/bin/pump needs /bin/sh
+Add the packages with these files to depends.

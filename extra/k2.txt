@@ -1,0 +1,19 @@
+status: failed
+version: 0git20260430-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+g++ -c -std=c++0x -Werror -Wall -Wextra -Wpedantic -Wcast-align -Wcast-qual -Wconversion -Wsign-conversion -Wctor-dtor-privacy -Wnon-virtual-dtor -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wsign-promo -Wshadow -Weffc++ -Wuninitialized -O3 -DNDEBUG -DUSE_THREAD=true -flto utils.cpp
+g++ -c -std=c++0x -Werror -Wall -Wextra -Wpedantic -Wcast-align -Wcast-qual -Wconversion -Wsign-conversion -Wctor-dtor-privacy -Wnon-virtual-dtor -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wsign-promo -Wshadow -Weffc++ -Wuninitialized -O3 -DNDEBUG -DUSE_THREAD=true -flto bitboards.cpp
+g++ -c -std=c++0x -Werror -Wall -Wextra -Wpedantic -Wcast-align -Wcast-qual -Wconversion -Wsign-conversion -Wctor-dtor-privacy -Wnon-virtual-dtor -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wsign-promo -Wshadow -Weffc++ -Wuninitialized -O3 -DNDEBUG -DUSE_THREAD=true -flto board.cpp
+g++ -c -std=c++0x -Werror -Wall -Wextra -Wpedantic -Wcast-align -Wcast-qual -Wconversion -Wsign-conversion -Wctor-dtor-privacy -Wnon-virtual-dtor -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wsign-promo -Wshadow -Weffc++ -Wuninitialized -O3 -DNDEBUG -DUSE_THREAD=true -flto chess.cpp
+g++ -c -std=c++0x -Werror -Wall -Wextra -Wpedantic -Wcast-align -Wcast-qual -Wconversion -Wsign-conversion -Wctor-dtor-privacy -Wnon-virtual-dtor -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wsign-promo -Wshadow -Weffc++ -Wuninitialized -O3 -DNDEBUG -DUSE_THREAD=true -flto eval.cpp
+g++ -c -std=c++0x -Werror -Wall -Wextra -Wpedantic -Wcast-align -Wcast-qual -Wconversion -Wsign-conversion -Wctor-dtor-privacy -Wnon-virtual-dtor -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wsign-promo -Wshadow -Weffc++ -Wuninitialized -O3 -DNDEBUG -DUSE_THREAD=true -flto engine.cpp
+g++ -c -std=c++0x -Werror -Wall -Wextra -Wpedantic -Wcast-align -Wcast-qual -Wconversion -Wsign-conversion -Wctor-dtor-privacy -Wnon-virtual-dtor -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wsign-promo -Wshadow -Weffc++ -Wuninitialized -O3 -DNDEBUG -DUSE_THREAD=true -flto k2.cpp
+g++ -O3 -DNDEBUG -DUSE_THREAD=true -flto utils.o bitboards.o board.o chess.o eval.o engine.o k2.o -o k2
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: k2: build failed

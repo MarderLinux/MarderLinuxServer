@@ -1,0 +1,124 @@
+status: failed
+version: 1.4.3-1
+failed at: build
+
+-- Using src='https://github.com/catchorg/Catch2/archive/refs/tags/v3.4.0.tar.gz'
+CMake Error at catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/download-catch2-populate.cmake:163 (message):
+  Each download failed!
+
+    error: downloading 'https://github.com/catchorg/Catch2/archive/refs/tags/v3.4.0.tar.gz' failed
+          status_code: 6
+          status_string: "Could not resolve hostname"
+          log:
+          --- LOG BEGIN ---
+          Could not resolve host: github.com
+
+  Could not resolve host: github.com
+
+  Could not resolve: github.com:443
+
+  closing connection #0
+
+
+
+          --- LOG END ---
+          error: downloading 'https://github.com/catchorg/Catch2/archive/refs/tags/v3.4.0.tar.gz' failed
+          status_code: 6
+          status_string: "Could not resolve hostname"
+          log:
+          --- LOG BEGIN ---
+          Could not resolve host: github.com
+
+  Could not resolve host: github.com
+
+  Could not resolve: github.com:443
+
+  closing connection #0
+
+
+
+          --- LOG END ---
+          error: downloading 'https://github.com/catchorg/Catch2/archive/refs/tags/v3.4.0.tar.gz' failed
+          status_code: 6
+          status_string: "Could not resolve hostname"
+          log:
+          --- LOG BEGIN ---
+          Could not resolve host: github.com
+
+  Could not resolve host: github.com
+
+  Could not resolve: github.com:443
+
+  closing connection #0
+
+
+
+          --- LOG END ---
+          error: downloading 'https://github.com/catchorg/Catch2/archive/refs/tags/v3.4.0.tar.gz' failed
+          status_code: 6
+          status_string: "Could not resolve hostname"
+          log:
+          --- LOG BEGIN ---
+          Could not resolve host: github.com
+
+  Could not resolve host: github.com
+
+  Could not resolve: github.com:443
+
+  closing connection #0
+
+
+
+          --- LOG END ---
+          error: downloading 'https://github.com/catchorg/Catch2/archive/refs/tags/v3.4.0.tar.gz' failed
+          status_code: 6
+          status_string: "Could not resolve hostname"
+          log:
+          --- LOG BEGIN ---
+          Could not resolve host: github.com
+
+  Could not resolve host: github.com
+
+  Could not resolve: github.com:443
+
+  closing connection #0
+
+
+
+          --- LOG END ---
+          error: downloading 'https://github.com/catchorg/Catch2/archive/refs/tags/v3.4.0.tar.gz' failed
+          status_code: 6
+          status_string: "Could not resolve hostname"
+          log:
+          --- LOG BEGIN ---
+          Could not resolve host: github.com
+
+  Could not resolve host: github.com
+
+  Could not resolve: github.com:443
+
+  closing connection #0
+
+
+
+          --- LOG END ---
+          
+    
+
+
+FAILED: [code=1] catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-download /build/work/boxed-cpp/build/build/3rdparty/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-download 
+cd /build/work/boxed-cpp/build/build/3rdparty && /usr/bin/cmake -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /build/work/boxed-cpp/build/build/3rdparty/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/download-catch2-populate.cmake && /usr/bin/cmake -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /build/work/boxed-cpp/build/build/3rdparty/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-sta
+ninja: build stopped: subcommand failed.
+CMake Error at /usr/share/cmake/Modules/FetchContent.cmake:1933 (message):
+  Build step for catch2 failed: 1
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)
+  /usr/share/cmake/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)
+  /usr/share/cmake/Modules/FetchContent.cmake:2160 (cmake_language)
+  /usr/share/cmake/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)
+  cmake/ThirdParties.cmake:69 (FetchContent_MakeAvailable)
+  CMakeLists.txt:59 (ThirdPartiesAdd_Catch2)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: boxed-cpp: build failed

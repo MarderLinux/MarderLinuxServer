@@ -1,0 +1,12 @@
+status: failed
+version: 0.3-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe -o su-exec su-exec.c 
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: su-exec: build failed

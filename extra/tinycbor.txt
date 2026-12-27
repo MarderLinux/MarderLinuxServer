@@ -1,0 +1,5 @@
+status: ok
+version: 7.1-1
+package: tinycbor-7.1-1-x86_64.emperor.tar.zst, 47069 bytes, 12 files
+program: /usr/bin/cbordump --version gives 1: /usr/bin/cbordump: invalid option -- '-'
+program: /usr/bin/json2cbor --version gives 1: /usr/bin/json2cbor: invalid option -- '-'

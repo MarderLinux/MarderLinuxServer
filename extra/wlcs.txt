@@ -1,0 +1,73 @@
+status: failed
+version: 1.8.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  icu 78.3-1
+  boost 1.92.0-2
+2 packages, 30.9 MB to fetch at most
+Fetching icu 78.3-1
+Fetching boost 1.92.0-2
+Installing icu 78.3-1
+Installing boost 1.92.0-2
+== sources
+== build
+CMake Warning (deprecated) at CMakeLists.txt:19 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Performing Test HAVE_W_GNU_VARIADIC_MACROS
+-- Performing Test HAVE_W_GNU_VARIADIC_MACROS - Failed
+-- Looking for INSTANTIATE_TEST_SUITE_P
+-- Looking for INSTANTIATE_TEST_SUITE_P - not found
+CMake Warning (policy) at CMakeLists.txt:78 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /usr/lib64/cmake/Boost-1.92.0/BoostConfig.cmake (found version "1.92.0")
+-- Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR GTEST_MAIN_LIBRARY) 
+CMake Error at /usr/share/cmake/Modules/ExternalProject/shared_internal_commands.cmake:1332 (message):
+  No download info given for 'GTest' and its source directory:
+
+   /build/work/wlcs/build/build/gtest/src/GTest
+
+  is not an existing non-empty directory.  Please specify one of:
+
+   * SOURCE_DIR with an existing non-empty directory
+   * DOWNLOAD_COMMAND
+   * URL
+   * GIT_REPOSITORY
+   * SVN_REPOSITORY
+   * HG_REPOSITORY
+   * CVS_REPOSITORY and CVS_MODULE
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/ExternalProject.cmake:3313 (_ep_add_download_command)
+  cmake/FindGtestGmock.cmake:13 (ExternalProject_Add)
+  CMakeLists.txt:79 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: wlcs: build failed

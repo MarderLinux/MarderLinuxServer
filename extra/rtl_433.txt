@@ -5,8 +5,8 @@ failed at: test in a clean system
 [256/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_bmw_g3.c.o
 [257/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_citroen.c.o
 [258/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_eezrv.c.o
-[259/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_elantra2012.c.o
-[260/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_gm.c.o
+[259/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_gm.c.o
+[260/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_elantra2012.c.o
 [261/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_ford.c.o
 [262/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_hyundai_vdo.c.o
 [263/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_jansite.c.o
@@ -16,8 +16,8 @@ failed at: test in a clean system
 [267/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_pmv107j.c.o
 [268/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_porsche.c.o
 [269/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_renault.c.o
-[270/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_toyota.c.o
-[271/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_renault_0435r.c.o
+[270/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_renault_0435r.c.o
+[271/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_toyota.c.o
 [272/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_truck.c.o
 [273/298] Building C object src/CMakeFiles/r_433.dir/devices/ts_ft002.c.o
 [274/298] Building C object src/CMakeFiles/r_433.dir/devices/tpms_tyreguard400.c.o
@@ -31,8 +31,8 @@ failed at: test in a clean system
 [282/298] Building C object src/CMakeFiles/r_433.dir/devices/wec2103.c.o
 [283/298] Building C object src/CMakeFiles/r_433.dir/devices/wg_pb12v1.c.o
 [284/298] Building C object src/CMakeFiles/r_433.dir/devices/waveman.c.o
-[285/298] Building C object src/CMakeFiles/r_433.dir/devices/ws2032.c.o
-[286/298] Building C object src/CMakeFiles/r_433.dir/devices/wssensor.c.o
+[285/298] Building C object src/CMakeFiles/r_433.dir/devices/wssensor.c.o
+[286/298] Building C object src/CMakeFiles/r_433.dir/devices/ws2032.c.o
 [287/298] Building C object src/CMakeFiles/r_433.dir/devices/wt0124.c.o
 [288/298] Building C object src/CMakeFiles/r_433.dir/devices/wt450.c.o
 [289/298] Building C object src/CMakeFiles/r_433.dir/devices/x10_rf.c.o

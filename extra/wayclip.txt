@@ -1,0 +1,16 @@
+status: failed
+version: 0.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+wayland-scanner client-header protocol/ext-data-control-v1.xml protocol/ext-data-control-v1-client-protocol.h
+wayland-scanner private-code protocol/ext-data-control-v1.xml protocol/ext-data-control-v1.c
+c99 -Wall -Wpedantic -O2 -pipe -c common.c -o common.o
+make: c99: No such file or directory
+make: *** [Makefile:27: common.o] Error 127
+make: *** Waiting for unfinished jobs....
+emperor-build: wayclip: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.5-1
+package: dzen-0.9.5-1-x86_64.emperor.tar.zst, 22359 bytes, 2 files
+program: /usr/bin/dzen2 --version gives 1: dzen: cannot open display

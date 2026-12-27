@@ -1,0 +1,4 @@
+status: ok
+version: 2.4.0-1
+package: tmate-2.4.0-1-x86_64.emperor.tar.zst, 307287 bytes, 3 files
+program: /usr/bin/tmate --version gives 1: Usage: tmate [options] [tmux-command [flags]]

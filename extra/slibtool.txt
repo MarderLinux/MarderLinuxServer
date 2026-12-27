@@ -1,0 +1,124 @@
+status: failed
+version: 0.7.4-1
+failed at: test in a clean system
+
+cc -o bin/slibtool-default src/arbits/slbt_archive_ctx.o src/arbits/slbt_archive_dlsyms.o src/arbits/slbt_archive_mapfile.o src/arbits/slbt_archive_mapstrv.o src/arbits/slbt_archive_merge.o src/arbits/slbt_archive_meta.o src/arbits/slbt_archive_store.o src/arbits/slbt_archive_symfile.o src/arbits/slbt_archive_syminfo.o src/arbits/slbt_armap_bsd_32.o src/arbits/slbt_armap_bsd_64.o src/arbits/slbt_a
+rm -f lib/libslibtool.so.0.tmp
+rm -f lib/libslibtool.so.tmp
+ln -s libslibtool.so.0.7.4 lib/libslibtool.so.0.tmp
+ln -s libslibtool.so.0.7.4 lib/libslibtool.so.tmp
+mv lib/libslibtool.so.0.tmp lib/libslibtool.so.0
+mv lib/libslibtool.so.tmp lib/libslibtool.so
+cp bin/slibtool-default bin/slibtool
+touch app.tag
+mkdir -p /build/work/slibtool/stage/usr/share/slibtool
+mkdir -p /build/work/slibtool/stage/usr/share/slibtool
+cp -p ./m4/slibtool.m4            /build/work/slibtool/stage/usr/share/slibtool
+mkdir -p /build/work/slibtool/stage/usr/lib
+mkdir -p /build/work/slibtool/stage/usr/include/slibtool
+cp -p ./m4/sltdl.m4               /build/work/slibtool/stage/usr/share/slibtool
+PKGCONF_NAME='slibtool' \
+	PKGCONF_DESC='a strong libtool implementation, written in C' \
+	PKGCONF_USRC='https://dl.foss21.org/slibtool/' \
+	PKGCONF_REPO='https://git.foss21.org/slibtool' \
+	PKGCONF_PSRC='' \
+	PKGCONF_DURL='' \
+	PKGCONF_BUGS='' \
+	PKGCONF_HOME='' \
+	PKGCONF_DEFS='' \
+	PKGCONF_LIBS='' \
+				  \
+	PKGCONF_EXEC_PREFIX='/usr' \
+	PKGCONF_PREFIX='/usr'           \
+	PKGCONF_LIBDIR='/usr/lib'           \
+	PKGCONF_INCLUDEDIR='/usr/include'   \
+	PKGCONF_VERSION='0.7.4' \
+./sofort/tools/pkgconf.sh > build/slibtool.pc
+cp lib/libslibtool.so.0.7.4 /build/work/slibtool/stage/usr/lib
+cp ./include/slibtool/slibtool.h  ./include/slibtool/slibtool_api.h  ./include/slibtool/slibtool_arbits.h  ./include/slibtool/slibtool_output.h   /build/work/slibtool/stage/usr/include/slibtool
+cp -p ./aux/ltmain.sh             /build/work/slibtool/stage/usr/share/slibtool
+rm -f lib/libslibtool.so.0.tmp
+cp -p ./aux/slibtool.sh           /build/work/slibtool/stage/usr/share/slibtool
+rm -f lib/libslibtool.so.tmp
+ln -s libslibtool.so.0.7.4 lib/libslibtool.so.0.tmp
+cp -p ./aux/ar-lib                /build/work/slibtool/stage/usr/share/slibtool
+ln -s libslibtool.so.0.7.4 lib/libslibtool.so.tmp
+mv lib/libslibtool.so.0.tmp /build/work/slibtool/stage/usr/lib/libslibtool.so.0
+cp -p ./aux/sltdl.h.in            /build/work/slibtool/stage/usr/share/slibtool
+mv lib/libslibtool.so.tmp /build/work/slibtool/stage/usr/lib/libslibtool.so
+cp -p ./aux/sltdl.mk.in           /build/work/slibtool/stage/usr/share/slibtool
+mkdir -p /build/work/slibtool/stage/usr/bin
+rm -f bin/slibtool-shared.tmp
+rm -f bin/slibtool-static.tmp
+rm -f bin/slibtool-ar.tmp
+rm -f bin/dlibtool.tmp
+rm -f bin/dlibtool-shared.tmp
+rm -f bin/dlibtool-static.tmp
+rm -f bin/dlibtool-ar.tmp
+rm -f bin/clibtool.tmp
+rm -f bin/clibtool-shared.tmp
+mkdir -p /build/work/slibtool/stage/usr/lib/pkgconfig
+rm -f bin/clibtool-static.tmp
+cp -p build/slibtool.pc    /build/work/slibtool/stage/usr/lib/pkgconfig
+rm -f bin/clibtool-ar.tmp
+rm -f bin/dclibtool.tmp
+rm -f bin/dclibtool-shared.tmp
+rm -f bin/dclibtool-static.tmp
+rm -f bin/dclibtool-ar.tmp
+rm -f bin/rlibtool.tmp
+rm -f bin/rclibtool.tmp
+rm -f bin/rdlibtool.tmp
+rm -f bin/rdclibtool.tmp
+rm -f bin/slibtoolize.tmp
+ln -s ./slibtool bin/slibtool-shared.tmp
+ln -s ./slibtool bin/slibtool-static.tmp
+ln -s ./slibtool bin/slibtool-ar.tmp
+ln -s ./slibtool bin/dlibtool.tmp
+ln -s ./slibtool bin/dlibtool-shared.tmp
+ln -s ./slibtool bin/dlibtool-static.tmp
+ln -s ./slibtool bin/dlibtool-ar.tmp
+ln -s ./slibtool bin/clibtool.tmp
+ln -s ./slibtool bin/clibtool-shared.tmp
+ln -s ./slibtool bin/clibtool-static.tmp
+ln -s ./slibtool bin/clibtool-ar.tmp
+ln -s ./slibtool bin/dclibtool.tmp
+ln -s ./slibtool bin/dclibtool-shared.tmp
+ln -s ./slibtool bin/dclibtool-static.tmp
+ln -s ./slibtool bin/dclibtool-ar.tmp
+ln -s ./slibtool bin/rlibtool.tmp
+ln -s ./slibtool bin/rclibtool.tmp
+ln -s ./slibtool bin/rdlibtool.tmp
+ln -s ./slibtool bin/rdclibtool.tmp
+ln -s ./slibtool bin/slibtoolize.tmp
+mv bin/slibtool-shared.tmp /build/work/slibtool/stage/usr/bin/slibtool-shared
+mv bin/slibtool-static.tmp /build/work/slibtool/stage/usr/bin/slibtool-static
+mv bin/slibtool-ar.tmp     /build/work/slibtool/stage/usr/bin/slibtool-ar
+mv bin/dlibtool.tmp         /build/work/slibtool/stage/usr/bin/dlibtool
+mv bin/dlibtool-shared.tmp  /build/work/slibtool/stage/usr/bin/dlibtool-shared
+mv bin/dlibtool-static.tmp  /build/work/slibtool/stage/usr/bin/dlibtool-static
+mv bin/dlibtool-ar.tmp      /build/work/slibtool/stage/usr/bin/dlibtool-ar
+mv bin/clibtool.tmp        /build/work/slibtool/stage/usr/bin/clibtool
+mv bin/clibtool-shared.tmp /build/work/slibtool/stage/usr/bin/clibtool-shared
+mv bin/clibtool-static.tmp /build/work/slibtool/stage/usr/bin/clibtool-static
+mv bin/clibtool-ar.tmp     /build/work/slibtool/stage/usr/bin/clibtool-ar
+mv bin/dclibtool.tmp        /build/work/slibtool/stage/usr/bin/dclibtool
+mv bin/dclibtool-shared.tmp /build/work/slibtool/stage/usr/bin/dclibtool-shared
+mv bin/dclibtool-static.tmp /build/work/slibtool/stage/usr/bin/dclibtool-static
+mv bin/dclibtool-ar.tmp     /build/work/slibtool/stage/usr/bin/dclibtool-ar
+mv bin/rlibtool.tmp        /build/work/slibtool/stage/usr/bin/rlibtool
+mv bin/rclibtool.tmp        /build/work/slibtool/stage/usr/bin/rclibtool
+mv bin/rdlibtool.tmp        /build/work/slibtool/stage/usr/bin/rdlibtool
+mv bin/rdclibtool.tmp        /build/work/slibtool/stage/usr/bin/rdclibtool
+mv bin/slibtoolize.tmp         /build/work/slibtool/stage/usr/bin/slibtoolize
+mkdir -p /build/work/slibtool/stage/usr/bin
+cp bin/slibtool /build/work/slibtool/stage/usr/bin
+/build/output/slibtool-0.7.4-1-x86_64.emperor.tar.zst
+== test in a clean system
+  slibtool 0.7.4-1
+1 packages, 0.0 MB to fetch at most
+Installing slibtool 0.7.4-1
+Installed without conflicts.
+missing program: /usr/share/slibtool/ar-lib needs /bin/sh
+missing program: /usr/share/slibtool/ltmain.sh needs /dev/null
+missing program: /usr/share/slibtool/slibtool.sh needs /bin/sh
+Add the packages with these files to depends.

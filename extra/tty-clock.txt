@@ -1,10 +1,4 @@
-status: failed
-version: ${pkgbase}git$pkgsnap-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-emperor-build: tty-clock: not a valid version
+status: ok
+version: pkgbase.git.pkgsnap-1
+package: tty-clock-pkgbase.git.pkgsnap-1-x86_64.emperor.tar.zst, 11192 bytes, 3 files
+program: /usr/bin/tty-clock --version gives 0: /usr/bin/tty-clock: invalid option -- '-'

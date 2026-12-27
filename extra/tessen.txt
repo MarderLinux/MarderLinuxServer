@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.1-1
+package: tessen-2.2.1-1-x86_64.emperor.tar.zst, 18975 bytes, 7 files
+program: /usr/bin/tessen --version gives 127: chroot: failed to run command '/usr/bin/tessen': No such file or directory (os error 2)

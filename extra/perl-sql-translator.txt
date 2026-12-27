@@ -3,7 +3,7 @@ version: 1.66-1
 package: perl-sql-translator-1.66-1-x86_64.emperor.tar.zst, 246999 bytes, 182 files
 program: /usr/bin/sqlt --version gives 0: Use of uninitialized value $from in pattern match (m//) at /usr/bin/sqlt line 255.
 program: /usr/bin/sqlt-diagram --version gives 2: Unknown option: version
-program: /usr/bin/sqlt-diff --version gives 141: Unknown option: version
+program: /usr/bin/sqlt-diff --version gives 13: Unknown option: version
 program: /usr/bin/sqlt-diff-old --version gives 2: Unknown argument '--version'
 program: /usr/bin/sqlt-dumper --version gives 2: Unknown option: version
 program: /usr/bin/sqlt-graph --version gives 2: Can't locate GraphViz.pm in @INC (you may need to install the GraphViz module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/vendor_p

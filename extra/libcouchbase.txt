@@ -1,0 +1,9 @@
+status: ok
+version: 3.3.18-1
+package: libcouchbase-3.3.18-1-x86_64.emperor.tar.zst, 1159864 bytes, 73 files
+program: /usr/bin/cbc --version gives 1: Unknown command --version
+program: /usr/bin/cbc-gen --version gives 1: Couldn't parse options: Unknown option
+program: /usr/bin/cbc-n1qlback --version gives 1: Couldn't parse options: Unknown option
+program: /usr/bin/cbc-pillowfight --version gives 1: Couldn't parse options: Unknown option
+program: /usr/bin/cbc-proxy --version gives 1: Couldn't parse options: Unknown option
+program: /usr/bin/cbc-subdoc --version gives 1: Couldn't parse options: Unknown option

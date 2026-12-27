@@ -1,0 +1,3 @@
+status: ok
+version: 1.4.5-1
+package: postgresql-hypopg-1.4.5-1-x86_64.emperor.tar.zst, 24237 bytes, 16 files

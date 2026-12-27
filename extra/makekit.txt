@@ -1,0 +1,93 @@
+status: failed
+version: 0.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+./mk/command/configure.sh: line 810: cd: null directory
+           [makekit] initializing
+          [platform] build operating system: linux
+          [platform] build distribution: unknown
+          [platform] build distribution version: unknown
+          [platform] build processor architecture: x86_64
+          [platform] build instruction set architectures: x86_64 x86_32
+          [platform] build multiarchitecture binary style: separate
+          [platform] host operating system: linux
+          [platform] host distribution: unknown
+          [platform] host distribution version: unknown
+          [platform] host processor architecture: x86_64
+          [platform] host instruction set architectures: x86_64 x86_32
+          [platform] host multiarchitecture binary style: separate
+          [platform] cross compiling: no
+./mk/command/configure.sh: line 220: configure: command not found
+              [core] program gawk: /usr/bin/gawk
+              [path] prefix: /usr
+              [path] exec prefix: /usr
+              [path] library dir (x86_64): /usr/lib
+              [path] library dir (x86_32): /usr/lib
+              [path] include dir: /usr/include
+              [path] binary dir: /usr/bin
+              [path] system binary dir: /usr/bin
+              [path] system config dir: /etc
+              [path] local state dir: /var
+              [path] data root dir: /usr/share
+              [path] data dir: /usr/share/build
+              [path] documentation dir: /usr/share/doc/build
+              [path] HTML documentation dir: /usr/share/doc/build/html
+              [path] manpage dir: /usr/share/man
+          [compiler] default C compiler: gcc
+          [compiler] default C++ compiler: g++
+          [compiler] global C preprocessor flags: 
+          [compiler] global C compiler flags: -O2 -pipe
+          [compiler] global C++ compiler flags: -O2 -pipe
+          [compiler] global linker flags: 
+          [compiler] C compiler (build/x86_64): gcc
+          [compiler] C++ compiler (build/x86_64): g++
+          [compiler] C preprocessor flags (build/x86_64): 
+          [compiler] C compiler flags (build/x86_64): -m64
+          [compiler] C++ compiler flags (build/x86_64): -m64
+          [compiler] linker flags (build/x86_64): 
+          [compiler] C compiler (build/x86_32): gcc
+          [compiler] C++ compiler (build/x86_32): g++
+          [compiler] C preprocessor flags (build/x86_32): 
+          [compiler] C compiler flags (build/x86_32): -m32
+          [compiler] C++ compiler flags (build/x86_32): -m32
+          [compiler] linker flags (build/x86_32): 
+          [compiler] C compiler (host/x86_64): gcc
+          [compiler] C++ compiler (host/x86_64): g++
+          [compiler] C preprocessor flags (host/x86_64): 
+          [compiler] C compiler flags (host/x86_64): -m64
+          [compiler] C++ compiler flags (host/x86_64): -m64
+          [compiler] linker flags (host/x86_64): 
+          [compiler] C compiler (host/x86_32): gcc
+          [compiler] C++ compiler (host/x86_32): g++
+          [compiler] C preprocessor flags (host/x86_32): 
+          [compiler] C compiler flags (host/x86_32): -m32
+          [compiler] C++ compiler flags (host/x86_32): -m32
+          [compiler] linker flags (host/x86_32): 
+          [compiler] C compiler style (build/x86_64): gcc
+          [compiler] C++ compiler style (build/x86_64): gcc
+          [compiler] C compiler linker style (build/x86_64): gnu
+          [compiler] C++ compiler linker style (build/x86_64): gnu
+          [compiler] C compiler style (build/x86_32): gcc
+          [compiler] C++ compiler style (build/x86_32): gcc
+          [compiler] C compiler linker style (build/x86_32): gnu
+          [compiler] C++ compiler linker style (build/x86_32): gnu
+          [compiler] C compiler style (host/x86_64): gcc
+          [compiler] C++ compiler style (host/x86_64): gcc
+          [compiler] C compiler linker style (host/x86_64): gnu
+          [compiler] C++ compiler linker style (host/x86_64): gnu
+          [compiler] C compiler style (host/x86_32): gcc
+          [compiler] C++ compiler style (host/x86_32): gcc
+          [compiler] C compiler linker style (host/x86_32): gnu
+          [compiler] C++ compiler linker style (host/x86_32): gnu
+          [compiler] rpath flags (build/x86_64): -Wl,-rpath,/build/work/makekit/build/run/lib -Wl,-rpath-link,/build/work/makekit/build/run/lib
+          [compiler] rpath flags (build/x86_32): -Wl,-rpath,/build/work/makekit/build/run/lib -Wl,-rpath-link,/build/work/makekit/build/run/lib
+          [compiler] rpath flags (host/x86_64): -Wl,-rpath,/usr/lib -Wl,-rpath-link,/build/work/makekit/build/stage/usr/lib
+          [compiler] rpath flags (host/x86_32): -Wl,-rpath,/usr/lib -Wl,-rpath-link,/build/work/makekit/build/stage/usr/lib
+./mk/command/configure.sh: line 220: configure: command not found
+             [build] ERROR: Could not read MakeKitBuild in 
+emperor-build: makekit: build failed

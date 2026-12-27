@@ -62,7 +62,7 @@ checking for SYSTEMD... yes
 checking for udev_device_new_from_device_id in -ludev... yes
 checking for libudev.h... yes
 checking for LIBUDEV... yes
-checking systemd system unit directory... /usr/lib/systemd/system
+checking systemd system unit directory... no
 configure: Hardwiring Ubuntu systemd setup
 checking that generated files are newer than configure... done
 configure: creating ./config.status
@@ -101,7 +101,7 @@ BUILD_ALSA_SB_RC:          no          BUILD_DSP:                 yes
 BUILD_FTDI:                no          BUILD_HIDDEV:              yes         
 BUILD_I2CUSER:             yes         BUILD_LIBALSA:             no          
 BUILD_LIBPORTAUDIO:        no          BUILD_USB:                 no          
-BUILD_XTOOLS:              yes         HAVE_DOXYGEN:              no          
+BUILD_XTOOLS:              yes         HAVE_DOXYGEN:              yes         
 HAVE_MAN2HTML:             no          HAVE_PYMOD_YAML:           yes         
 ENABLE_UINPUT:             yes         INSTALL_ETC:               yes         
 IS_CROSS_COMPILE:          no          DEVEL:                     no          

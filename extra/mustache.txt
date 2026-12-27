@@ -1,0 +1,21 @@
+status: failed
+version: 4.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+g++ -O3 -Wall -Wextra -Werror -std=c++11 -o mustache tests.cpp
+In file included from /usr/include/signal.h:328,
+                 from catch.hpp:6520,
+                 from tests.cpp:32:
+catch.hpp:6543:33: error: size of array 'altStackMem' is not an integral constant-expression
+ 6543 |         static char altStackMem[SIGSTKSZ];
+      |                                 ^~~~~~~~
+catch.hpp:6594:45: error: size of array 'altStackMem' is not an integral constant-expression
+ 6594 |     char FatalConditionHandler::altStackMem[SIGSTKSZ] = {};
+      |                                             ^~~~~~~~
+make: *** [Makefile:2: default] Error 1
+emperor-build: mustache: build failed

@@ -2,15 +2,31 @@ status: failed
 version: 2.2.0-1
 failed at: build
 
-== check of the recipe
-== packages for building
-  qtkeychain 0.18.0-1
-  syntax-highlighting 6.33.0-2
-2 packages, 2.0 MB to fetch at most
-Fetching qtkeychain 0.18.0-1
-Fetching syntax-highlighting 6.33.0-2
+Installing knotifications 6.33.0-1
+Installing kjobwidgets 6.33.0-1
+Installing kservice 6.33.0-1
+Installing libxfixes 6.0.2-1
+Installing kwindowsystem 6.33.0-2
+Installing libgpg-error 1.62-1
+Installing libgcrypt 1.12.5-1
+Installing libsecret 0.21.8.2-1
+Installing qt6-shadertools 6.12.1-1
+Installing qt6-5compat 6.12.1-2
+Installing qca 2.3.12-1
+Installing kwallet 6.33.0-1
+Installing libgudev 238-1
+Installing duktape 2.7.0-1
+Installing polkit 128-1
+Installing upower 1.91.6-1
+Installing solid 6.33.0-1
+Installing kio 6.33.0-2
+Installing kglobalaccel 6.33.0-1
+Installing kxmlgui 6.33.0-1
 Installing qtkeychain 0.18.0-1
 Installing syntax-highlighting 6.33.0-2
+Installing extra-cmake-modules 6.33.0-1
+Creating group 'polkitd' with GID 970.
+Creating user 'polkitd' (User for polkitd) with UID 970 and GID 970.
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0
@@ -92,34 +108,6 @@ Call Stack (most recent call first):
 -- Could NOT find KF6TextWidgets: found neither KF6TextWidgetsConfig.cmake nor kf6textwidgets-config.cmake 
 -- Found KF6ItemViews: /usr/lib64/cmake/KF6ItemViews/KF6ItemViewsConfig.cmake (found version "6.33.0")
 -- Found KF6IconThemes: /usr/lib64/cmake/KF6IconThemes/KF6IconThemesConfig.cmake (found version "6.33.0")
-CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
-  Could NOT find KF6 (missing: Sonnet TextWidgets) (found suitable version
-  "6.33.0", minimum required is "6.26.0")
-
-      Reason given by package: Missing the following required components: Sonnet TextWidgets
-
-Call Stack (most recent call first):
-  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
-  /usr/share/ECM/find-modules/FindKF6.cmake:100 (find_package_handle_standard_args)
-  CMakeLists.txt:147 (find_package)
-
-
--- Configuring incomplete, errors occurred!
-emperor-build: ktextaddons: build failed
-KF6 (missing: Sonnet TextWidgets) (found suitable version
-  "6.33.0", minimum required is "6.26.0")
-
-      Reason given by package: Missing the following required components: Sonnet TextWidgets
-
-Call Stack (most recent call first):
-  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
-  /usr/share/ECM/find-modules/FindKF6.cmake:100 (find_package_handle_standard_args)
-  CMakeLists.txt:147 (find_package)
-
-
--- Configuring incomplete, errors occurred!
-emperor-build: ktextaddons: build failed
-hemesConfig.cmake (found version "6.33.0")
 CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
   Could NOT find KF6 (missing: Sonnet TextWidgets) (found suitable version
   "6.33.0", minimum required is "6.26.0")

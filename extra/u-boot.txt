@@ -1,0 +1,43 @@
+status: failed
+version: 2026.10-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  brotli 1.2.1-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  dtc 1.7.2-3
+  python-elftools 0.33-1
+  swig 4.5.1-2
+8 packages, 4.5 MB to fetch at most
+Fetching brotli 1.2.1-1
+Fetching gmp 6.3.0-1
+Fetching libtasn1 4.21.0-1
+Fetching nettle 4.0-1
+Fetching gnutls 3.8.14-1
+Fetching dtc 1.7.2-3
+Fetching python-elftools 0.33-1
+Fetching swig 4.5.1-2
+Installing brotli 1.2.1-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing dtc 1.7.2-3
+Installing python-elftools 0.33-1
+Installing swig 4.5.1-2
+== sources
+== build
+patching file tools/Makefile
+Hunk #1 succeeded at 221 with fuzz 1 (offset 21 lines).
+***
+*** Configuration file ".config" not found!
+***
+*** Please run some configurator (e.g. "make oldconfig" or
+*** "make menuconfig" or "make xconfig").
+***
+make: *** No rule to make target '.config', needed by 'include/config/auto.conf'.  Stop.
+emperor-build: u-boot: build failed

@@ -79,23 +79,23 @@ ninja: Entering directory `build'
 [25/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_TrailingWhitespaceCheck.c.o
 [26/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_UnnecessaryStringTemplateCheck.c.o
 [27/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_UsingDirectiveCheck.c.o
-[28/60] Compiling Vala source ../lib/vlint-linter.vala lib/vala-linter-1.vapi
-[29/60] Linking target lib/libvala-linter-1.0.so.1
+[28/60] Linking target lib/libvala-linter-1.0.so.1
+[29/60] Compiling Vala source ../lib/vlint-linter.vala lib/vala-linter-1.vapi
 [30/60] Generating symbol file lib/libvala-linter-1.0.so.1.p/libvala-linter-1.0.so.1.symbols
 [31/60] Compiling Vala source ../src/IgnoreMatcher.vala lib/vala-linter-1.vapi
 [32/60] Compiling Vala source ../test/checks.vala ../test/FileTest.vala lib/vala-linter-1.vapi
-[33/60] Compiling Vala source ../test/checks.vala ../test/ContentTest.vala lib/vala-linter-1.vapi
+[33/60] Compiling C object src/libignore-matcher.a.p/meson-generated_IgnoreMatcher.c.o
 [34/60] Compiling C object lib/libvlint-1.so.1.p/meson-generated_vlint-linter.c.o
-[35/60] Compiling C object src/libignore-matcher.a.p/meson-generated_IgnoreMatcher.c.o
+[35/60] Compiling Vala source ../test/checks.vala ../test/ContentTest.vala lib/vala-linter-1.vapi
 [36/60] Compiling Vala source ../src/Application.vala ../src/FileData.vala lib/vala-linter-1.vapi src/ignore-matcher.vapi
 ../src/Application.vala:235.9-235.54: warning: unreachable code detected
   235 |         foreach (FileData file_data in file_data_list) {
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  
 Compilation succeeded - 1 warning(s)
-[37/60] Compiling Vala source ../test/IgnoreMatcherTest.vala lib/vala-linter-1.vapi src/ignore-matcher.vapi
+[37/60] Compiling Vala source ../test/AutoFixTest.vala lib/vala-linter-1.vapi
 [38/60] Compiling Vala source ../test/UtilsTest.vala lib/vala-linter-1.vapi
-[39/60] Linking static target src/libignore-matcher.a
-[40/60] Compiling Vala source ../test/AutoFixTest.vala lib/vala-linter-1.vapi
+[39/60] Compiling Vala source ../test/IgnoreMatcherTest.vala lib/vala-linter-1.vapi src/ignore-matcher.vapi
+[40/60] Linking static target src/libignore-matcher.a
 [41/60] Linking target lib/libvlint-1.so.1
 [42/60] Compiling Vala source ../test/StdinTest.vala lib/vala-linter-1.vapi
 [43/60] Compiling C object src/io.elementary.vala-lint.p/meson-generated_FileData.c.o

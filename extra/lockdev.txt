@@ -1,0 +1,26 @@
+status: failed
+version: 0git20130107-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file src/lockdev.c
+sed: can't read VERSION: No such file or directory
+sed: can't read VERSION: No such file or directory
+sed: can't read VERSION: No such file or directory
+sed: can't read VERSION: No such file or directory
+sed: can't read VERSION: No such file or directory
+sed: can't read VERSION: No such file or directory
+sed: can't read VERSION: No such file or directory
+sed: can't read VERSION: No such file or directory
+sed: can't read VERSION: No such file or directory
+configure.ac:24: error: AC_INIT should be called with package and version arguments
+/usr/share/aclocal-1.18/init.m4:29: AM_INIT_AUTOMAKE is expanded from...
+configure.ac:24: the top level
+autom4te: error: /usr/bin/m4 failed with exit status: 1
+aclocal: error: /usr/bin/autom4te failed with exit status: 1
+autoreconf: error: aclocal failed with exit status: 1
+emperor-build: lockdev: build failed

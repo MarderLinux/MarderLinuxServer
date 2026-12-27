@@ -1,0 +1,4 @@
+status: ok
+version: 1.2.2-1
+package: wlogout-1.2.2-1-x86_64.emperor.tar.zst, 98047 bytes, 22 files
+program: /usr/bin/wlogout --version gives 1: 

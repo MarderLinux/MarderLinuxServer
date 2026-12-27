@@ -1,0 +1,4 @@
+status: ok
+version: 3.1.0-1
+package: oidentd-3.1.0-1-x86_64.emperor.tar.zst, 56405 bytes, 8 files
+program: /usr/bin/oidentd --version gives 0: oidentd 3.1.0 by Janik Rabe <info@janikrabe.com>

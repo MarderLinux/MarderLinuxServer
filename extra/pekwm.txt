@@ -2,9 +2,6 @@ status: failed
 version: 0.3.2-1
 failed at: test in a clean system
 
--- Installing: /build/work/pekwm/stage/usr/share/pekwm/themes/winter/bd-tr-un.png
--- Installing: /build/work/pekwm/stage/usr/share/pekwm/themes/winter/bd-tr.png
--- Installing: /build/work/pekwm/stage/usr/share/pekwm/themes/winter/panel-sep.png
 -- Installing: /build/work/pekwm/stage/usr/share/pekwm/themes/winter/panel.png
 -- Installing: /build/work/pekwm/stage/usr/share/pekwm/themes/winter/sep-un.png
 -- Installing: /build/work/pekwm/stage/usr/share/pekwm/themes/winter/sep.png
@@ -60,14 +57,17 @@ failed at: test in a clean system
   lzo 2.10-1
   pixman 0.46.4-1
   cairo 1.18.6-4
+  bash 5.3-3
   libjpeg-turbo 3.2.2-1
+  libice 1.1.2-1
+  libsm 1.2.6-1
   libxpm 3.5.20-1
   libxrandr 1.5.5-1
   fribidi 1.0.18-1
   harfbuzz 15.2.0-1
   pango 1.59.0-1
   pekwm 0.3.2-1
-36 packages, 23.4 MB to fetch at most
+39 packages, 25.6 MB to fetch at most
 Installing expat 2.11.0-1
 Installing bzip2 1.0.8-1
 Installing zlib 1.4-1
@@ -97,7 +97,10 @@ Installing libxrender 0.9.13-1
 Installing lzo 2.10-1
 Installing pixman 0.46.4-1
 Installing cairo 1.18.6-4
+Installing bash 5.3-3
 Installing libjpeg-turbo 3.2.2-1
+Installing libice 1.1.2-1
+Installing libsm 1.2.6-1
 Installing libxpm 3.5.20-1
 Installing libxrandr 1.5.5-1
 Installing fribidi 1.0.18-1
@@ -107,18 +110,15 @@ Installing pekwm 0.3.2-1
 No schema files found: doing nothing.
 Installed without conflicts.
 missing library: /usr/bin/pekwm_bg
-/usr/bin/pekwm_bg: error while loading shared libraries: libSM.so.6: cannot open shared object file: No such file or directory
+/usr/bin/pekwm_bg: error while loading shared libraries: libXinerama.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pekwm_ctrl
-/usr/bin/pekwm_ctrl: error while loading shared libraries: libSM.so.6: cannot open shared object file: No such file or directory
+/usr/bin/pekwm_ctrl: error while loading shared libraries: libXinerama.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pekwm_dialog
-/usr/bin/pekwm_dialog: error while loading shared libraries: libSM.so.6: cannot open shared object file: No such file or directory
+/usr/bin/pekwm_dialog: error while loading shared libraries: libXinerama.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pekwm_panel
-/usr/bin/pekwm_panel: error while loading shared libraries: libSM.so.6: cannot open shared object file: No such file or directory
+/usr/bin/pekwm_panel: error while loading shared libraries: libXinerama.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pekwm_screenshot
-/usr/bin/pekwm_screenshot: error while loading shared libraries: libSM.so.6: cannot open shared object file: No such file or directory
-missing program: /usr/bin/pekwm_theme needs /usr/bin/sh
+/usr/bin/pekwm_screenshot: error while loading shared libraries: libXinerama.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/pekwm_wm
-/usr/bin/pekwm_wm: error while loading shared libraries: libSM.so.6: cannot open shared object file: No such file or directory
-missing program: /usr/share/pekwm/scripts/pekwm_themeset.sh needs /usr/bin/sh
-missing program: /usr/share/pekwm/scripts/pekwm_ws_menu.sh needs /usr/bin/sh
+/usr/bin/pekwm_wm: error while loading shared libraries: libXinerama.so.1: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

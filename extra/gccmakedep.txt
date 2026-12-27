@@ -111,8 +111,8 @@ configure: WARNING: unrecognized options: --disable-static
 make[1]: Entering directory '/build/work/gccmakedep/build'
  /usr/bin/mkdir -p '/build/work/gccmakedep/stage/usr/bin'
  /usr/bin/mkdir -p '/build/work/gccmakedep/stage/usr/share/man/man1'
- /usr/bin/install -c gccmakedep '/build/work/gccmakedep/stage/usr/bin'
  /usr/bin/install -c -m 644 gccmakedep.1 '/build/work/gccmakedep/stage/usr/share/man/man1'
+ /usr/bin/install -c gccmakedep '/build/work/gccmakedep/stage/usr/bin'
 make[1]: Leaving directory '/build/work/gccmakedep/build'
 /build/output/gccmakedep-1.0.5-1-x86_64.emperor.tar.zst
 == test in a clean system

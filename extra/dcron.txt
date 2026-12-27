@@ -1,0 +1,36 @@
+status: failed
+version: 4.6-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+fgrep -h Prototype main.c subs.c database.c job.c concat.c chuser.c crontab.c chuser.c > protos.h
+fgrep: warning: fgrep is obsolescent; using grep -F
+cc -O2 -pipe -Wall -Wextra -Wstrict-prototypes -Wno-missing-field-initializers -Wfloat-equal -fstack-protector-all -Wformat-security -Wformat=2 -fPIE  -Wl,-z,nodump -Wl,-z,noexecstack -Wl,-z,noexecheap -Wl,-z,relro -Wl,-z,now -Wl,-z,nodlopen -Wl,-z,-pie -Wno-format-nonliteral -Wno-sign-compare  -c -DVERSION='"4.5"' -DSCRONTABS='"/etc/cron.d"' -DCRONTABS='"/var/spool/cron/crontabs"' -DCRONSTAMPS='"
+cc -O2 -pipe -Wall -Wextra -Wstrict-prototypes -Wno-missing-field-initializers -Wfloat-equal -fstack-protector-all -Wformat-security -Wformat=2 -fPIE  -Wl,-z,nodump -Wl,-z,noexecstack -Wl,-z,noexecheap -Wl,-z,relro -Wl,-z,now -Wl,-z,nodlopen -Wl,-z,-pie -Wno-format-nonliteral -Wno-sign-compare  -c -DVERSION='"4.5"' -DSCRONTABS='"/etc/cron.d"' -DCRONTABS='"/var/spool/cron/crontabs"' -DCRONSTAMPS='"
+cc -O2 -pipe -Wall -Wextra -Wstrict-prototypes -Wno-missing-field-initializers -Wfloat-equal -fstack-protector-all -Wformat-security -Wformat=2 -fPIE  -Wl,-z,nodump -Wl,-z,noexecstack -Wl,-z,noexecheap -Wl,-z,relro -Wl,-z,now -Wl,-z,nodlopen -Wl,-z,-pie -Wno-format-nonliteral -Wno-sign-compare  -c -DVERSION='"4.5"' -DSCRONTABS='"/etc/cron.d"' -DCRONTABS='"/var/spool/cron/crontabs"' -DCRONSTAMPS='"
+cc -O2 -pipe -Wall -Wextra -Wstrict-prototypes -Wno-missing-field-initializers -Wfloat-equal -fstack-protector-all -Wformat-security -Wformat=2 -fPIE  -Wl,-z,nodump -Wl,-z,noexecstack -Wl,-z,noexecheap -Wl,-z,relro -Wl,-z,now -Wl,-z,nodlopen -Wl,-z,-pie -Wno-format-nonliteral -Wno-sign-compare  -c -DVERSION='"4.5"' -DSCRONTABS='"/etc/cron.d"' -DCRONTABS='"/var/spool/cron/crontabs"' -DCRONSTAMPS='"
+cc -O2 -pipe -Wall -Wextra -Wstrict-prototypes -Wno-missing-field-initializers -Wfloat-equal -fstack-protector-all -Wformat-security -Wformat=2 -fPIE  -Wl,-z,nodump -Wl,-z,noexecstack -Wl,-z,noexecheap -Wl,-z,relro -Wl,-z,now -Wl,-z,nodlopen -Wl,-z,-pie -Wno-format-nonliteral -Wno-sign-compare  -c -DVERSION='"4.5"' -DSCRONTABS='"/etc/cron.d"' -DCRONTABS='"/var/spool/cron/crontabs"' -DCRONSTAMPS='"
+cc -O2 -pipe -Wall -Wextra -Wstrict-prototypes -Wno-missing-field-initializers -Wfloat-equal -fstack-protector-all -Wformat-security -Wformat=2 -fPIE  -Wl,-z,nodump -Wl,-z,noexecstack -Wl,-z,noexecheap -Wl,-z,relro -Wl,-z,now -Wl,-z,nodlopen -Wl,-z,-pie -Wno-format-nonliteral -Wno-sign-compare  -c -DVERSION='"4.5"' -DSCRONTABS='"/etc/cron.d"' -DCRONTABS='"/var/spool/cron/crontabs"' -DCRONSTAMPS='"
+cc -O2 -pipe -Wall -Wextra -Wstrict-prototypes -Wno-missing-field-initializers -Wfloat-equal -fstack-protector-all -Wformat-security -Wformat=2 -fPIE  -Wl,-z,nodump -Wl,-z,noexecstack -Wl,-z,noexecheap -Wl,-z,relro -Wl,-z,now -Wl,-z,nodlopen -Wl,-z,-pie -Wno-format-nonliteral -Wno-sign-compare  -c -DVERSION='"4.5"' -DSCRONTABS='"/etc/cron.d"' -DCRONTABS='"/var/spool/cron/crontabs"' -DCRONSTAMPS='"
+cc   crontab.o chuser.o -o crontab
+cc -O2 -pipe -Wall -Wextra -Wstrict-prototypes -Wno-missing-field-initializers -Wfloat-equal -fstack-protector-all -Wformat-security -Wformat=2 -fPIE  -Wl,-z,nodump -Wl,-z,noexecstack -Wl,-z,noexecheap -Wl,-z,relro -Wl,-z,now -Wl,-z,nodlopen -Wl,-z,-pie -Wno-format-nonliteral -Wno-sign-compare  main.o subs.o database.o job.o concat.o chuser.o  -o crond
+/usr/bin/ld: warning: -z noexecheap ignored
+/usr/bin/ld: warning: -z -pie ignored
+rm -f config
+echo "PREFIX = /usr" >> config
+echo "SBINDIR = /usr/sbin" >> config
+echo "BINDIR = /usr/bin" >> config
+echo "MANDIR = /usr/share/man" >> config
+echo "CRONTAB_GROUP = wheel" >> config
+echo "SCRONTABS = /etc/cron.d" >> config
+echo "CRONTABS = /var/spool/cron/crontabs" >> config
+echo "CRONSTAMPS = /var/spool/cron/cronstamps" >> config
+install -o root -D -m0700 -g root crond /build/work/dcron/stage/usr/sbin/crond
+install -o root -D -m4750 -g wheel crontab /build/work/dcron/stage/usr/bin/crontab
+install: invalid group 'wheel'
+make: *** [Makefile:69: install] Error 1
+emperor-build: dcron: build failed

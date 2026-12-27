@@ -1,0 +1,124 @@
+status: failed
+version: 3.0.10-1
+failed at: build
+
+make[1]: Leaving directory '/build/work/yadifa/build/tests/network-interfaces-forall-test'
+Making install in tests/notify-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/notify-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/notify-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/notify-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/notify-test'
+Making install in tests/nsec3-answer
+make[1]: Entering directory '/build/work/yadifa/build/tests/nsec3-answer'
+make[2]: Entering directory '/build/work/yadifa/build/tests/nsec3-answer'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/nsec3-answer'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/nsec3-answer'
+Making install in tests/nsec3-hash
+make[1]: Entering directory '/build/work/yadifa/build/tests/nsec3-hash'
+make[2]: Entering directory '/build/work/yadifa/build/tests/nsec3-hash'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/nsec3-hash'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/nsec3-hash'
+Making install in tests/pid-file-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/pid-file-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/pid-file-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/pid-file-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/pid-file-test'
+Making install in tests/protocol-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/protocol-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/protocol-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/protocol-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/protocol-test'
+Making install in tests/query-hammer-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/query-hammer-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/query-hammer-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/query-hammer-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/query-hammer-test'
+Making install in tests/rndc-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/rndc-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/rndc-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/rndc-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/rndc-test'
+Making install in tests/rrsig-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/rrsig-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/rrsig-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/rrsig-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/rrsig-test'
+Making install in tests/shared-circular-buffer-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/shared-circular-buffer-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/shared-circular-buffer-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/shared-circular-buffer-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/shared-circular-buffer-test'
+Making install in tests/shared-heap-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/shared-heap-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/shared-heap-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/shared-heap-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/shared-heap-test'
+Making install in tests/simple-http-server-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/simple-http-server-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/simple-http-server-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/simple-http-server-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/simple-http-server-test'
+Making install in tests/stream-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/stream-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/stream-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/stream-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/stream-test'
+Making install in tests/threaded-queue
+make[1]: Entering directory '/build/work/yadifa/build/tests/threaded-queue'
+make[2]: Entering directory '/build/work/yadifa/build/tests/threaded-queue'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/threaded-queue'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/threaded-queue'
+Making install in tests/udp-echo-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/udp-echo-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/udp-echo-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/udp-echo-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/udp-echo-test'
+Making install in tests/update-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/update-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/update-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/update-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/update-test'
+Making install in tests/zone-save-test
+make[1]: Entering directory '/build/work/yadifa/build/tests/zone-save-test'
+make[2]: Entering directory '/build/work/yadifa/build/tests/zone-save-test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build/tests/zone-save-test'
+make[1]: Leaving directory '/build/work/yadifa/build/tests/zone-save-test'
+make[1]: Entering directory '/build/work/yadifa/build'
+make[2]: Entering directory '/build/work/yadifa/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yadifa/build'
+make[1]: Leaving directory '/build/work/yadifa/build'
+emperor-build: yadifa: files in /var/run are not allowed

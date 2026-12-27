@@ -2,7 +2,6 @@ status: failed
 version: 26.08.3-1
 failed at: test in a clean system
 
-Installing kmod 34.4-1
 Installing libseccomp 2.6.2-1
 Installing libxcrypt 4.5.2-1
 Installing pam 1.7.4-2
@@ -66,6 +65,7 @@ Installing kconfig 6.33.0-1
 Installing kwidgetsaddons 6.33.0-1
 Installing kcompletion 6.33.0-1
 Installing kcoreaddons 6.33.0-2
+Installing kcrash 6.33.0-1
 Installing kdbusaddons 6.33.0-1
 Installing ki18n 6.33.0-2
 Installing kitemviews 6.33.0-1
@@ -120,5 +120,5 @@ Creating user 'uuidd' (UUID generator helper daemon) with UID 971 and GID 971.
 No schema files found: doing nothing.
 Installed without conflicts.
 missing library: /usr/bin/kdebugsettings
-/usr/bin/kdebugsettings: error while loading shared libraries: libKF6Crash.so.6: cannot open shared object file: No such file or directory
+/usr/bin/kdebugsettings: error while loading shared libraries: libKF6WindowSystem.so.6: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

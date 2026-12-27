@@ -105,8 +105,8 @@ checking pkg-config is at least version 0.9.0... yes
 checking for libqb >= 0.16.0... yes
 checking for libsodium >= 0.4.5... yes
 checking for libcrypto >= 1.0.0... yes
-checking for libgcrypt-config... no
-checking for LIBGCRYPT - version >= 1.5.0... no
+checking for libgcrypt-config... /usr/bin/libgcrypt-config
+checking for LIBGCRYPT - version >= 1.5.0... yes (1.12.5)
 checking for gcc options needed to detect all undeclared functions... none needed
 checking for audit >= 2.7.7... yes
 checking whether audit_encode_nv_string is declared... yes
@@ -122,4 +122,3 @@ configure: error: in '/build/work/usbguard/build':
 configure: error: Catch2 not found or not usable. Re-run with --with-bundled-catch to use the bundled library.
 See 'config.log' for more details
 emperor-build: usbguard: build failed
-or-build: usbguard: build failed

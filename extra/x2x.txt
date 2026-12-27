@@ -1,0 +1,4 @@
+status: ok
+version: 0.0.0git20210925-1
+package: x2x-0.0.0git20210925-1-x86_64.emperor.tar.zst, 30899 bytes, 14 files
+program: /usr/bin/x2x --version gives 4: Usage: x2x [-to <DISPLAY> | -from <DISPLAY>] options...

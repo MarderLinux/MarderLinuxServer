@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.0-1
+package: par2cmdline-2.0.0-1-x86_64.emperor.tar.zst, 660294 bytes, 16 files
+program: /usr/bin/par2 --version gives 0: par2cmdline version 2.0.0

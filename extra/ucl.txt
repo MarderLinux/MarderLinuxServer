@@ -1,0 +1,124 @@
+status: failed
+version: 1.03-1
+failed at: build
+
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for strings.h... (cached) yes
+checking time.h usability... yes
+checking time.h presence... yes
+checking for time.h... yes
+checking for unistd.h... (cached) yes
+checking utime.h usability... yes
+checking utime.h presence... yes
+checking for utime.h... yes
+checking for sys/stat.h... (cached) yes
+checking sys/time.h usability... yes
+checking sys/time.h presence... yes
+checking for sys/time.h... yes
+checking for sys/types.h... (cached) yes
+checking whether limits.h is sane... yes
+checking for off_t... yes
+checking for ptrdiff_t... no
+checking for size_t... yes
+checking return type of signal handlers... int
+checking for short... yes
+checking size of short... 2
+checking for int... yes
+checking size of int... 4
+checking for long... yes
+checking size of long... 8
+checking for ptrdiff_t... (cached) no
+checking size of ptrdiff_t... 0
+checking for size_t... (cached) yes
+checking size of size_t... 8
+checking for void *... yes
+checking size of void *... 8
+checking for char *... yes
+checking size of char *... 8
+checking for long long... yes
+checking size of long long... 8
+checking for unsigned long long... yes
+checking size of unsigned long long... 8
+checking for __int64... no
+checking size of __int64... 0
+checking for unsigned __int64... no
+checking size of unsigned __int64... 0
+checking for __int32... no
+checking size of __int32... 0
+checking for unsigned __int32... no
+checking size of unsigned __int32... 0
+checking for intmax_t... yes
+checking size of intmax_t... 8
+checking for uintmax_t... yes
+checking size of uintmax_t... 8
+checking for intptr_t... yes
+checking size of intptr_t... 8
+checking for uintptr_t... yes
+checking size of uintptr_t... 8
+checking for float... yes
+checking size of float... 4
+checking for double... yes
+checking size of double... 8
+checking for long double... yes
+checking size of long double... 16
+checking for dev_t... yes
+checking size of dev_t... 8
+checking for fpos_t... yes
+checking size of fpos_t... 16
+checking for mode_t... yes
+checking size of mode_t... 4
+checking for off_t... (cached) yes
+checking size of off_t... 8
+checking for ssize_t... yes
+checking size of ssize_t... 8
+checking for time_t... yes
+checking size of time_t... 8
+checking for access... yes
+checking for alloca... no
+checking for atexit... yes
+checking for atoi... yes
+checking for atol... yes
+checking for chmod... yes
+checking for chown... yes
+checking for ctime... yes
+checking for difftime... yes
+checking for fstat... yes
+checking for gettimeofday... yes
+checking for gmtime... yes
+checking for localtime... yes
+checking for longjmp... yes
+checking for lstat... yes
+checking for memcmp... yes
+checking for memcpy... yes
+checking for memmove... yes
+checking for memset... yes
+checking for mktime... yes
+checking for qsort... yes
+checking for raise... yes
+checking for setjmp... yes
+checking for signal... yes
+checking for snprintf... yes
+checking for strcasecmp... yes
+checking for strchr... yes
+checking for strdup... yes
+checking for strerror... yes
+checking for strftime... yes
+checking for stricmp... no
+checking for strncasecmp... yes
+checking for strnicmp... no
+checking for strrchr... yes
+checking for strstr... yes
+checking for time... yes
+checking for umask... yes
+checking for utime... yes
+checking for vsnprintf... yes
+checking whether your compiler passes the ACC conformance test... FAILED
+configure: 
+configure: Your compiler failed the ACC conformance test - for details see 
+configure: `config.log'. Please check that log file and consider sending
+configure: a patch or bug-report to <markus@oberhumer.com>.
+configure: Thanks for your support.
+configure: 
+configure: error: ACC conformance test failed. Stop.
+emperor-build: ucl: build failed

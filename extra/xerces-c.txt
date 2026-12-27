@@ -1,0 +1,15 @@
+status: ok
+version: 3.2.5-1
+package: xerces-c-3.2.5-1-x86_64.emperor.tar.zst, 1797422 bytes, 497 files
+program: /usr/bin/CreateDOMDocument --version gives 1: 
+program: /usr/bin/DOMCount --version gives 1: Unknown option '--version', ignoring it
+program: /usr/bin/DOMPrint --version gives 1: Unknown option '--version', ignoring it.
+program: /usr/bin/EnumVal --version gives 1: 
+program: /usr/bin/MemParse --version gives 0: Unknown option '--version', ignoring it
+program: /usr/bin/PParse --version gives 1: Unknown option '--version', ignoring it
+program: /usr/bin/PSVIWriter --version gives 1: Unknown option '--version', ignoring it
+program: /usr/bin/Redirect --version gives 1: 
+program: /usr/bin/SAX2Count --version gives 1: Unknown option '--version', ignoring it
+program: /usr/bin/SAX2Print --version gives 1: Unknown option '--version', ignoring it
+program: /usr/bin/SAXCount --version gives 1: Unknown option '--version', ignoring it
+program: /usr/bin/SAXPrint --version gives 1: Unknown option '--version', ignoring it

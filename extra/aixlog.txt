@@ -1,0 +1,3 @@
+status: ok
+version: 1.5.0-1
+package: aixlog-1.5.0-1-x86_64.emperor.tar.zst, 9166 bytes, 2 files

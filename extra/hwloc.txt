@@ -10,7 +10,7 @@ program: /usr/bin/hwloc-diff --version gives 0: hwloc-diff 2.16.0
 program: /usr/bin/hwloc-distrib --version gives 0: hwloc-distrib 2.16.0
 program: /usr/bin/hwloc-dump-hwdata --version gives 0: hwloc-dump-hwdata 2.16.0
 program: /usr/bin/hwloc-gather-cpuid --version gives 0: hwloc-gather-cpuid 2.16.0
-program: /usr/bin/hwloc-gather-topology --version gives 141: /usr/bin/hwloc-gather-topology: line 67: cut: command not found
+program: /usr/bin/hwloc-gather-topology --version gives 13: /usr/bin/hwloc-gather-topology: line 67: cut: command not found
 program: /usr/bin/hwloc-info --version gives 0: hwloc-info 2.16.0
 program: /usr/bin/hwloc-patch --version gives 0: hwloc-patch 2.16.0
 program: /usr/bin/hwloc-ps --version gives 0: hwloc-ps 2.16.0

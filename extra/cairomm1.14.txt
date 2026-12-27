@@ -1,0 +1,124 @@
+status: failed
+version: 1.14.6-1
+failed at: test in a clean system
+
+[39/52] Linking target examples/surfaces_ps_surface
+[40/52] Linking target examples/surfaces_svg_surface
+[41/52] Compiling C++ object tests/test_surface.p/test-surface.cc.o
+[42/52] Linking target examples/text_text_rotate
+[43/52] Linking target examples/text_toy_text
+[44/52] Compiling C++ object tests/test_user_font.p/test-user-font.cc.o
+[45/52] Linking target examples/text_user_font
+[46/52] Linking target tests/test_font_face
+[47/52] Linking target tests/test_font_options
+[48/52] Linking target tests/test_matrix
+[49/52] Linking target tests/test_scaled_font
+[50/52] Linking target tests/test_context
+[51/52] Linking target tests/test_surface
+[52/52] Linking target tests/test_user_font
+ninja: Entering directory `build'
+[0/1] Installing files
+Installing cairomm/libcairomm-1.0.so.1.4.0 to /build/work/cairomm1.14/stage/usr/lib
+Installing /build/work/cairomm1.14/build/cairomm/cairomm.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/context.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/device.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/enums.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/exception.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/fontface.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/fontoptions.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/matrix.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/path.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/pattern.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/quartz_font.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/quartz_surface.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/refptr.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/region.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/scaledfont.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/script.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/script_surface.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/surface.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/types.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/win32_font.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/win32_surface.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/cairomm/xlib_surface.h to /build/work/cairomm1.14/stage/usr/include/cairomm-1.0/cairomm
+Installing /build/work/cairomm1.14/build/build/cairommconfig.h to /build/work/cairomm1.14/stage/usr/lib/cairomm-1.0/include
+Installing /build/work/cairomm1.14/build/build/data/cairomm-1.0.pc to /build/work/cairomm1.14/stage/usr/lib/pkgconfig
+Installing /build/work/cairomm1.14/build/build/data/cairomm-ft-1.0.pc to /build/work/cairomm1.14/stage/usr/lib/pkgconfig
+Installing /build/work/cairomm1.14/build/build/data/cairomm-pdf-1.0.pc to /build/work/cairomm1.14/stage/usr/lib/pkgconfig
+Installing /build/work/cairomm1.14/build/build/data/cairomm-png-1.0.pc to /build/work/cairomm1.14/stage/usr/lib/pkgconfig
+Installing /build/work/cairomm1.14/build/build/data/cairomm-ps-1.0.pc to /build/work/cairomm1.14/stage/usr/lib/pkgconfig
+Installing /build/work/cairomm1.14/build/build/data/cairomm-svg-1.0.pc to /build/work/cairomm1.14/stage/usr/lib/pkgconfig
+Installing /build/work/cairomm1.14/build/build/data/cairomm-xlib-1.0.pc to /build/work/cairomm1.14/stage/usr/lib/pkgconfig
+Installing /build/work/cairomm1.14/build/build/data/cairomm-xlib-xrender-1.0.pc to /build/work/cairomm1.14/stage/usr/lib/pkgconfig
+Installing symlink pointing to libcairomm-1.0.so.1.4.0 to /build/work/cairomm1.14/stage/usr/lib/libcairomm-1.0.so.1
+Installing symlink pointing to libcairomm-1.0.so.1 to /build/work/cairomm1.14/stage/usr/lib/libcairomm-1.0.so
+/build/output/cairomm1.14-1.14.6-1-x86_64.emperor.tar.zst
+== test in a clean system
+  expat 2.11.0-1
+  bzip2 1.0.8-1
+  zlib 1.4-1
+  libpng 1.6.59-2
+  freetype 2.15.0-1
+  fontconfig 2.18.4-1
+  gcc-libs 16.2.0-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libxrender 0.9.13-1
+  lzo 2.10-1
+  pixman 0.46.4-1
+  cairo 1.18.6-4
+  libsigc++ 3.8.1-1
+  cairomm1.14 1.14.6-1
+31 packages, 20.3 MB to fetch at most
+Installing expat 2.11.0-1
+Installing bzip2 1.0.8-1
+Installing zlib 1.4-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing fontconfig 2.18.4-1
+Installing gcc-libs 16.2.0-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxrender 0.9.13-1
+Installing lzo 2.10-1
+Installing pixman 0.46.4-1
+Installing cairo 1.18.6-4
+Installing libsigc++ 3.8.1-1
+Installing cairomm1.14 1.14.6-1
+No schema files found: doing nothing.
+Installed without conflicts.
+missing library: /usr/lib/libcairomm-1.0.so.1.4.0
+/usr/lib/libcairomm-1.0.so.1.4.0: error while loading shared libraries: libsigc-2.0.so.0: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

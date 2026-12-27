@@ -1,0 +1,3 @@
+status: ok
+version: 2.3.4-1
+package: muparser-2.3.4-1-x86_64.emperor.tar.zst, 200822 bytes, 20 files

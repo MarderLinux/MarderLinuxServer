@@ -1,0 +1,21 @@
+status: failed
+version: 1.98.7-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+perl Makefile.pl -install -prefix "/usr"
+Attempt to call missing import method with arguments ("catfile" ...) via package "File::Spec" (Perhaps you forgot to load the package?) at Makefile.pl line 27.
+INSTALL PREFIX: /usr
+-- Installing /usr/bin/api-sanity-checker
+-- Installing /usr/share/api-sanity-checker
+perl Makefile.pl -install -prefix "/usr"
+Attempt to call missing import method with arguments ("catfile" ...) via package "File::Spec" (Perhaps you forgot to load the package?) at Makefile.pl line 27.
+ERROR: you should create installation directory first (destdir + prefix):
+  mkdir -p /build/work/api-sanity-checker/stage/usr
+Using DESTDIR environment variable
+make: *** [Makefile:4: install] Error 1
+emperor-build: api-sanity-checker: build failed

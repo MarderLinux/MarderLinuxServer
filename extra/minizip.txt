@@ -1,9 +1,34 @@
 status: failed
 version: 1.4-1
-failed at: sources
+failed at: build
 
 == check of the recipe
 == packages for building
 Already installed.
 == sources
-wrong checksum: https://zlib.net/zlib-1.4.tar.xz has 6a6efbd58b28ea1059ca4935a0539518baa13d84299b600c259bbb440d574b70
+== build
+can't find file to patch at input line 16
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|From 790c73ad93732d31ec6ae5ba4d7116d7f8fb46a2 Mon Sep 17 00:00:00 2001
+|From: Kalev Lember <kalevlember@gmail.com>
+|Date: Sat, 10 Aug 2013 14:54:04 +0200
+|Subject: [PATCH] minizip: Add missing include
+|
+|Include zconf.h for z_crc_t, fixes a regression from commit
+|63ba7582b80eb81b126c2931e485481c35596aab.
+|---
+| contrib/minizip/crypt.h | 2 ++
+| 1 file changed, 2 insertions(+)
+|
+|diff --git a/contrib/minizip/crypt.h b/contrib/minizip/crypt.h
+|index 1e9e820..835a2ba 100644
+|--- a/crypt.h
+|+++ b/crypt.h
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+emperor-build: minizip: build failed

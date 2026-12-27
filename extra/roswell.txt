@@ -1,0 +1,124 @@
+status: failed
+version: 24.10.115-1
+failed at: test in a clean system
+
+mv -f .deps/cmd-run-npt.Tpo .deps/cmd-run-npt.Po
+gcc -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT util.o -MD -MP -MF .deps/util.Tpo -c -o util.o util.c
+mv -f .deps/install-sbcl-bin_windows.Tpo .deps/install-sbcl-bin_windows.Po
+mv -f .deps/cmd-install.Tpo .deps/cmd-install.Po
+mv -f .deps/util.Tpo .deps/util.Po
+mv -f .deps/install-sbcl-bin.Tpo .deps/install-sbcl-bin.Po
+gcc  -O2 -pipe   -o ros main.o opt.o download.o download_windows.o archive.o archive_windows.o register-commands.o tsv-sbcl-bin.o util.o util_windows.o util-list.o util-string.o util-dir.o util-dir_windows.o util-file.o util-file_windows.o util-system.o util-system_windows.o util-cmdline.o proc-opt.o manual.o manual_windows.o cmd-internal.o cmd-script.o cmd-run.o cmd-run-sbcl.o cmd-run-ccl.o cmd-r
+make[2]: Leaving directory '/build/work/roswell/build/src'
+make[2]: Entering directory '/build/work/roswell/build'
+make[2]: Leaving directory '/build/work/roswell/build'
+make[1]: Leaving directory '/build/work/roswell/build'
+Making install in src
+make[1]: Entering directory '/build/work/roswell/build/src'
+printf '#define ROS_COMPILE_ENVIRONMENT "%s"\n' "`gcc --version|head -n 1`" > gend.h.tmp
+printf '#define ROS_REVISION "NO-GIT-REVISION"\n' >> gend.h.tmp
+printf '#define UNAME_M "x86_64"\n' >> gend.h.tmp
+printf '#define UNAME_S "Linux"\n' >> gend.h.tmp
+printf '#define PATCH_PATH "/etc/roswell/patch"\n' >> gend.h.tmp
+printf '#define LISP_PATH "/etc/roswell"\n' >> gend.h.tmp
+cmp -s gend.h.tmp gend.h||cp gend.h.tmp gend.h
+cat gend.h
+#define ROS_COMPILE_ENVIRONMENT "gcc (GCC) 16.2.0"
+#define ROS_REVISION "NO-GIT-REVISION"
+#define UNAME_M "x86_64"
+#define UNAME_S "Linux"
+#define PATCH_PATH "/etc/roswell/patch"
+#define LISP_PATH "/etc/roswell"
+rm -f gend.h.tmp
+make[2]: Entering directory '/build/work/roswell/build/src'
+printf '#define ROS_COMPILE_ENVIRONMENT "%s"\n' "`gcc --version|head -n 1`" > gend.h.tmp
+make[2]: Nothing to be done for 'install-data-am'.
+printf '#define ROS_REVISION "NO-GIT-REVISION"\n' >> gend.h.tmp
+printf '#define UNAME_M "x86_64"\n' >> gend.h.tmp
+printf '#define UNAME_S "Linux"\n' >> gend.h.tmp
+printf '#define PATCH_PATH "/etc/roswell/patch"\n' >> gend.h.tmp
+printf '#define LISP_PATH "/etc/roswell"\n' >> gend.h.tmp
+cmp -s gend.h.tmp gend.h||cp gend.h.tmp gend.h
+cat gend.h
+#define ROS_COMPILE_ENVIRONMENT "gcc (GCC) 16.2.0"
+#define ROS_REVISION "NO-GIT-REVISION"
+#define UNAME_M "x86_64"
+#define UNAME_S "Linux"
+#define PATCH_PATH "/etc/roswell/patch"
+#define LISP_PATH "/etc/roswell"
+rm -f gend.h.tmp
+ /usr/bin/mkdir -p '/build/work/roswell/stage/usr/bin'
+  /usr/bin/install -c ros '/build/work/roswell/stage/usr/bin'
+make[2]: Leaving directory '/build/work/roswell/build/src'
+make[1]: Leaving directory '/build/work/roswell/build/src'
+make[1]: Entering directory '/build/work/roswell/build'
+make[2]: Entering directory '/build/work/roswell/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/roswell/stage/etc/roswell'
+ /usr/bin/mkdir -p '/build/work/roswell/stage/etc/roswell'
+ /usr/bin/mkdir -p '/build/work/roswell/stage/etc/roswell/patch'
+ /usr/bin/mkdir -p '/build/work/roswell/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 patch/sbcl-1.3.11.patch patch/sbcl-posix-tests.patch '/build/work/roswell/stage/etc/roswell/patch'
+ /usr/bin/install -c lisp/balus.ros lisp/build.ros lisp/checkout.ros lisp/client.ros lisp/config.ros lisp/compile-file.ros lisp/ecl-config.ros lisp/emacs.ros lisp/exec.ros lisp/dist.ros lisp/fmt.ros lisp/get.ros lisp/git.ros lisp/hg.ros lisp/run.ros lisp/setup.ros lisp/shell.ros lisp/version.ros lisp/wait.ros lisp/delete.ros lisp/dump.ros lisp/help.ros lisp/init.ros lisp/install.ros lisp/serve.ros
+ /usr/bin/install -c -m 644 lisp/helper.el lisp/init.lisp lisp/util.lisp lisp/util-main.lisp lisp/util-swank.lisp lisp/locations.lisp lisp/patch-quicklisp.lisp lisp/extend-quicklisp.lisp lisp/extend-quicklisp-system.lisp lisp/system.lisp lisp/build-ros.lisp lisp/build-asd.lisp lisp/client-swank.lisp lisp/util-config.lisp lisp/dist-list.lisp lisp/dist-clean.lisp lisp/dist-enable.lisp lisp/dist-disa
+ /usr/bin/install -c -m 644 documents/man/ros.1 documents/man/ros-checkout.1 documents/man/ros-dump.1 documents/man/ros-init.1 documents/man/ros-install.1 documents/man/ros-list.1 documents/man/ros-setup.1 documents/man/ros-template.1 documents/man/ros-config.1 documents/man/ros-delete.1 documents/man/ros-emacs.1 documents/man/ros-run.1 documents/man/ros-use.1 documents/man/ros-wait.1 documents/ma
+ /usr/bin/install -c -m 644 lisp/init-dist.lisp lisp/util-install.lisp lisp/util-install-quicklisp.lisp lisp/install+7zip.lisp lisp/install-abcl-bin.lisp lisp/install-allegro.lisp lisp/install-ccl-bin.lisp lisp/install-clasp-bin.lisp lisp/install-clasp.lisp lisp/install-clisp.lisp lisp/install-clisp-head.lisp lisp/install-cmu-bin.lisp lisp/install-ecl.lisp lisp/install-quicklisp.lisp lisp/install-
+ /usr/bin/install -c -m 644 lisp/list-env.lisp lisp/util-template.lisp lisp/util-use.lisp lisp/use-asdf.lisp lisp/use-env.lisp '/build/work/roswell/stage/etc/roswell'
+make[2]: Leaving directory '/build/work/roswell/build'
+make[1]: Leaving directory '/build/work/roswell/build'
+/build/output/roswell-24.10.115-1-x86_64.emperor.tar.zst
+== test in a clean system
+  openssl 3.5.10-1
+  ca-certificates 20261203-1
+  libunistring 1.5-1
+  libidn2 2.3.8-1
+  nghttp2 1.72.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  curl 8.24.0-2
+  roswell 24.10.115-1
+10 packages, 6.7 MB to fetch at most
+Installing openssl 3.5.10-1
+Installing ca-certificates 20261203-1
+Installing libunistring 1.5-1
+Installing libidn2 2.3.8-1
+Installing nghttp2 1.72.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing curl 8.24.0-2
+Installing roswell 24.10.115-1
+Installed without conflicts.
+missing program: /etc/roswell/balus.ros needs /bin/sh
+missing program: /etc/roswell/build.ros needs /bin/sh
+missing program: /etc/roswell/checkout.ros needs /bin/sh
+missing program: /etc/roswell/client.ros needs /bin/sh
+missing program: /etc/roswell/compile-file.ros needs /bin/sh
+missing program: /etc/roswell/config.ros needs /bin/sh
+missing program: /etc/roswell/delete.ros needs /bin/sh
+missing program: /etc/roswell/dist.ros needs /bin/sh
+missing program: /etc/roswell/dump.ros needs /bin/sh
+missing program: /etc/roswell/ecl-config.ros needs /bin/sh
+missing program: /etc/roswell/emacs.ros needs /bin/sh
+missing program: /etc/roswell/exec.ros needs /bin/sh
+missing program: /etc/roswell/fmt.ros needs /bin/sh
+missing program: /etc/roswell/get.ros needs /bin/sh
+missing program: /etc/roswell/git.ros needs /bin/sh
+missing program: /etc/roswell/help.ros needs /bin/sh
+missing program: /etc/roswell/hg.ros needs /bin/sh
+missing program: /etc/roswell/init.ros needs /bin/sh
+missing program: /etc/roswell/install.ros needs /bin/sh
+missing program: /etc/roswell/list.ros needs /bin/sh
+missing program: /etc/roswell/make-depends.ros needs /bin/sh
+missing program: /etc/roswell/run.ros needs /bin/sh
+missing program: /etc/roswell/serve.ros needs /bin/sh
+missing program: /etc/roswell/setup.ros needs /bin/sh
+missing program: /etc/roswell/shell.ros needs /bin/sh
+missing program: /etc/roswell/template.ros needs /bin/sh
+missing program: /etc/roswell/update.ros needs /bin/sh
+missing program: /etc/roswell/use.ros needs /bin/sh
+missing program: /etc/roswell/version.ros needs /bin/sh
+missing program: /etc/roswell/wait.ros needs /bin/sh
+missing program: /etc/roswell/which.ros needs /bin/sh
+Add the packages with these files to depends.

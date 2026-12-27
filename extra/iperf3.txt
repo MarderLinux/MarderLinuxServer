@@ -1,0 +1,4 @@
+status: ok
+version: 3.22.2-1
+package: iperf3-3.22.2-1-x86_64.emperor.tar.zst, 118631 bytes, 6 files
+program: /usr/bin/iperf3 --version gives 0: iperf 3.22.2 (cJSON 1.7.15)

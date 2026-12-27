@@ -1,0 +1,3 @@
+status: ok
+version: 5.4.4-1
+package: md4qt-5.4.4-1-x86_64.emperor.tar.zst, 498472 bytes, 49 files

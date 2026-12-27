@@ -4,43 +4,16 @@ failed at: build
 
 == check of the recipe
 == packages for building
-  libxfixes 6.0.2-1
-  libxi 1.8.4-1
-  libxrender 0.9.13-1
-  libxrandr 1.5.5-1
   libxcursor 1.2.3-1
-  libxml2 2.15.4-1
-  wayland 1.26.0-1
-  xkeyboard-config 2.49-1
-  libxkbcommon 1.13.3-2
-  libglvnd 1.7.1-1
   sdl3 3.4.22-3
   sdl2-compat 2.32.76-3
   libzip 1.12.1-1
-13 packages, 5.7 MB to fetch at most
-Fetching libxfixes 6.0.2-1
-Fetching libxi 1.8.4-1
-Fetching libxrender 0.9.13-1
-Fetching libxrandr 1.5.5-1
+4 packages, 2.8 MB to fetch at most
 Fetching libxcursor 1.2.3-1
-Fetching libxml2 2.15.4-1
-Fetching wayland 1.26.0-1
-Fetching xkeyboard-config 2.49-1
-Fetching libxkbcommon 1.13.3-2
-Fetching libglvnd 1.7.1-1
 Fetching sdl3 3.4.22-3
 Fetching sdl2-compat 2.32.76-3
 Fetching libzip 1.12.1-1
-Installing libxfixes 6.0.2-1
-Installing libxi 1.8.4-1
-Installing libxrender 0.9.13-1
-Installing libxrandr 1.5.5-1
 Installing libxcursor 1.2.3-1
-Installing libxml2 2.15.4-1
-Installing wayland 1.26.0-1
-Installing xkeyboard-config 2.49-1
-Installing libxkbcommon 1.13.3-2
-Installing libglvnd 1.7.1-1
 Installing sdl3 3.4.22-3
 Installing sdl2-compat 2.32.76-3
 Installing libzip 1.12.1-1

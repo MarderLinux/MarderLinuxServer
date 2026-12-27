@@ -1,0 +1,3 @@
+status: ok
+version: 2.5.2-1
+package: mimalloc2-2.5.2-1-x86_64.emperor.tar.zst, 331625 bytes, 13 files

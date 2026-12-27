@@ -1,0 +1,25 @@
+status: failed
+version: 3.0.10-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file conf_file.c
+patching file ez-ipupdate.c
+patching file md5.c
+creating cache ./config.cache
+checking for a BSD compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking whether make sets ${MAKE}... yes
+checking for working aclocal... found
+checking for working autoconf... found
+checking for working automake... found
+checking for working autoheader... found
+checking for working makeinfo... found
+checking for gcc... gcc
+checking whether the C compiler (gcc -O2 -pipe ) works... no
+configure: error: installation or configuration problem: C compiler cannot create executables.
+emperor-build: ez-ipupdate: build failed

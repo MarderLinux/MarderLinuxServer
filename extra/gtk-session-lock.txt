@@ -59,9 +59,9 @@ Using "code" is deprecated - use private-code or public-code.
 See the help page for details.
 [2/13] Generating 'src/libgtk-session-lock.so.0.2.0.p/ext-session-lock-v1-client.h'
 [3/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/meson-generated_ext-session-lock-v1.c.o
-[4/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/api.c.o
-[5/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/custom-shell-surface.c.o
-[6/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/gtk-wayland.c.o
+[4/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/gtk-wayland.c.o
+[5/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/api.c.o
+[6/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/custom-shell-surface.c.o
 [7/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/lock-surface.c.o
 ../src/lock-surface.c: In function 'lock_surface_finalize':
 ../src/lock-surface.c:107:18: warning: unused variable 'self' [-Wunused-variable]

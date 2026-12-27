@@ -1,0 +1,5 @@
+status: ok
+version: 0.99-1
+package: barcode-0.99-1-x86_64.emperor.tar.zst, 65975 bytes, 4 files
+program: /usr/bin/barcode --version gives 0: GNU barcode 0.99 is a tool to convert text strings to printed bars.
+program: /usr/bin/sample --version gives 13: %!PS-Adobe-2.0

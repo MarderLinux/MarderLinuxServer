@@ -2,19 +2,19 @@ status: failed
 version: 8.45-1
 failed at: test in a clean system
 
+ /usr/bin/install -c -m 644 doc/html/NON-AUTOTOOLS-BUILD.txt doc/html/README.txt doc/html/index.html doc/html/pcre-config.html doc/html/pcre.html doc/html/pcre16.html doc/html/pcre32.html doc/html/pcre_assign_jit_stack.html doc/html/pcre_compile.html doc/html/pcre_compile2.html doc/html/pcre_config.html doc/html/pcre_copy_named_substring.html doc/html/pcre_copy_substring.html doc/html/pcre_dfa_exe
  /usr/bin/mkdir -p '/build/work/pcre/stage/usr/include'
  /usr/bin/install -c -m 644 doc/html/pcrecpp.html '/build/work/pcre/stage/usr/share/doc/pcre/html'
- /usr/bin/install -c -m 644 doc/html/NON-AUTOTOOLS-BUILD.txt doc/html/README.txt doc/html/index.html doc/html/pcre-config.html doc/html/pcre.html doc/html/pcre16.html doc/html/pcre32.html doc/html/pcre_assign_jit_stack.html doc/html/pcre_compile.html doc/html/pcre_compile2.html doc/html/pcre_config.html doc/html/pcre_copy_named_substring.html doc/html/pcre_copy_substring.html doc/html/pcre_dfa_exe
- /usr/bin/install -c -m 644 pcreposix.h pcrecpp.h pcre_scanner.h '/build/work/pcre/stage/usr/include'
- /usr/bin/mkdir -p '/build/work/pcre/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 doc/html/pcrejit.html doc/html/pcrelimits.html doc/html/pcrematching.html doc/html/pcrepartial.html doc/html/pcrepattern.html doc/html/pcreperform.html doc/html/pcreposix.html doc/html/pcreprecompile.html doc/html/pcresample.html doc/html/pcrestack.html doc/html/pcresyntax.html doc/html/pcretest.html doc/html/pcreunicode.html '/build/work/pcre/stage/usr/share/doc/pcre/h
+ /usr/bin/mkdir -p '/build/work/pcre/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 pcreposix.h pcrecpp.h pcre_scanner.h '/build/work/pcre/stage/usr/include'
  /usr/bin/mkdir -p '/build/work/pcre/stage/usr/share/man/man3'
  /usr/bin/mkdir -p '/build/work/pcre/stage/usr/include'
  /usr/bin/mkdir -p '/build/work/pcre/stage/usr/lib/pkgconfig'
- /usr/bin/install -c -m 644 pcre.h pcrecpparg.h pcre_stringpiece.h '/build/work/pcre/stage/usr/include'
  /usr/bin/install -c -m 644 doc/pcre-config.1 doc/pcregrep.1 doc/pcretest.1 '/build/work/pcre/stage/usr/share/man/man1'
- /usr/bin/mkdir -p '/build/work/pcre/stage/usr/lib'
+ /usr/bin/install -c -m 644 pcre.h pcrecpparg.h pcre_stringpiece.h '/build/work/pcre/stage/usr/include'
  /usr/bin/install -c -m 644 libpcre.pc libpcreposix.pc libpcre16.pc libpcre32.pc libpcrecpp.pc '/build/work/pcre/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/pcre/stage/usr/lib'
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libpcre.la libpcre16.la libpcre32.la libpcreposix.la libpcrecpp.la '/build/work/pcre/stage/usr/lib'
  /usr/bin/install -c -m 644 doc/pcre.3 doc/pcre16.3 doc/pcre32.3 doc/pcre_assign_jit_stack.3 doc/pcre_compile.3 doc/pcre_compile2.3 doc/pcre_config.3 doc/pcre_copy_named_substring.3 doc/pcre_copy_substring.3 doc/pcre_dfa_exec.3 doc/pcre_exec.3 doc/pcre_free_study.3 doc/pcre_free_substring.3 doc/pcre_free_substring_list.3 doc/pcre_fullinfo.3 doc/pcre_get_named_substring.3 doc/pcre_get_stringnumber.
  /usr/bin/install -c -m 644 doc/pcreperform.3 doc/pcreposix.3 doc/pcreprecompile.3 doc/pcresample.3 doc/pcrestack.3 doc/pcresyntax.3 doc/pcreunicode.3 doc/pcrecpp.3 '/build/work/pcre/stage/usr/share/man/man3'
@@ -28,60 +28,60 @@ ln -sf pcre_copy_named_substring.3	 /build/work/pcre/stage/usr/share/man/man3/pc
 ln -sf pcre_copy_substring.3		 /build/work/pcre/stage/usr/share/man/man3/pcre16_copy_substring.3
 ln -sf pcre_dfa_exec.3			 /build/work/pcre/stage/usr/share/man/man3/pcre16_dfa_exec.3
 ln -sf pcre_exec.3			 /build/work/pcre/stage/usr/share/man/man3/pcre16_exec.3
-libtool: install: /usr/bin/install -c .libs/libpcre.so.1.2.13 /build/work/pcre/stage/usr/lib/libpcre.so.1.2.13
 ln -sf pcre_free_study.3		 /build/work/pcre/stage/usr/share/man/man3/pcre16_free_study.3
 ln -sf pcre_free_substring.3		 /build/work/pcre/stage/usr/share/man/man3/pcre16_free_substring.3
+libtool: install: /usr/bin/install -c .libs/libpcre.so.1.2.13 /build/work/pcre/stage/usr/lib/libpcre.so.1.2.13
 ln -sf pcre_free_substring_list.3	 /build/work/pcre/stage/usr/share/man/man3/pcre16_free_substring_list.3
 ln -sf pcre_fullinfo.3			 /build/work/pcre/stage/usr/share/man/man3/pcre16_fullinfo.3
 ln -sf pcre_get_named_substring.3	 /build/work/pcre/stage/usr/share/man/man3/pcre16_get_named_substring.3
-libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre.so.1.2.13 libpcre.so.1 || { rm -f libpcre.so.1 && ln -s libpcre.so.1.2.13 libpcre.so.1; }; })
 ln -sf pcre_get_stringnumber.3		 /build/work/pcre/stage/usr/share/man/man3/pcre16_get_stringnumber.3
 ln -sf pcre_get_stringtable_entries.3	 /build/work/pcre/stage/usr/share/man/man3/pcre16_get_stringtable_entries.3
+libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre.so.1.2.13 libpcre.so.1 || { rm -f libpcre.so.1 && ln -s libpcre.so.1.2.13 libpcre.so.1; }; })
 ln -sf pcre_get_substring.3		 /build/work/pcre/stage/usr/share/man/man3/pcre16_get_substring.3
 ln -sf pcre_get_substring_list.3	 /build/work/pcre/stage/usr/share/man/man3/pcre16_get_substring_list.3
 ln -sf pcre_jit_exec.3			 /build/work/pcre/stage/usr/share/man/man3/pcre16_jit_exec.3
 ln -sf pcre_jit_stack_alloc.3		 /build/work/pcre/stage/usr/share/man/man3/pcre16_jit_stack_alloc.3
 ln -sf pcre_jit_stack_free.3		 /build/work/pcre/stage/usr/share/man/man3/pcre16_jit_stack_free.3
-libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre.so.1.2.13 libpcre.so || { rm -f libpcre.so && ln -s libpcre.so.1.2.13 libpcre.so; }; })
 ln -sf pcre_maketables.3		 /build/work/pcre/stage/usr/share/man/man3/pcre16_maketables.3
+libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre.so.1.2.13 libpcre.so || { rm -f libpcre.so && ln -s libpcre.so.1.2.13 libpcre.so; }; })
 ln -sf pcre_pattern_to_host_byte_order.3 /build/work/pcre/stage/usr/share/man/man3/pcre16_pattern_to_host_byte_order.3
 ln -sf pcre_refcount.3			 /build/work/pcre/stage/usr/share/man/man3/pcre16_refcount.3
 ln -sf pcre_study.3			 /build/work/pcre/stage/usr/share/man/man3/pcre16_study.3
 ln -sf pcre_utf16_to_host_byte_order.3	 /build/work/pcre/stage/usr/share/man/man3/pcre16_utf16_to_host_byte_order.3
-libtool: install: /usr/bin/install -c .libs/libpcre.lai /build/work/pcre/stage/usr/lib/libpcre.la
 ln -sf pcre_version.3			 /build/work/pcre/stage/usr/share/man/man3/pcre16_version.3
 ln -sf pcre_assign_jit_stack.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_assign_jit_stack.3
+libtool: install: /usr/bin/install -c .libs/libpcre.lai /build/work/pcre/stage/usr/lib/libpcre.la
 ln -sf pcre_compile.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_compile.3
 ln -sf pcre_compile2.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_compile2.3
 ln -sf pcre_config.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_config.3
-libtool: install: /usr/bin/install -c .libs/libpcre16.so.0.2.13 /build/work/pcre/stage/usr/lib/libpcre16.so.0.2.13
 ln -sf pcre_copy_named_substring.3	 /build/work/pcre/stage/usr/share/man/man3/pcre32_copy_named_substring.3
 ln -sf pcre_copy_substring.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_copy_substring.3
+libtool: install: /usr/bin/install -c .libs/libpcre16.so.0.2.13 /build/work/pcre/stage/usr/lib/libpcre16.so.0.2.13
 ln -sf pcre_dfa_exec.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_dfa_exec.3
 ln -sf pcre_exec.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_exec.3
 ln -sf pcre_free_study.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_free_study.3
-libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre16.so.0.2.13 libpcre16.so.0 || { rm -f libpcre16.so.0 && ln -s libpcre16.so.0.2.13 libpcre16.so.0; }; })
 ln -sf pcre_free_substring.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_free_substring.3
+libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre16.so.0.2.13 libpcre16.so.0 || { rm -f libpcre16.so.0 && ln -s libpcre16.so.0.2.13 libpcre16.so.0; }; })
 ln -sf pcre_free_substring_list.3	 /build/work/pcre/stage/usr/share/man/man3/pcre32_free_substring_list.3
 ln -sf pcre_fullinfo.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_fullinfo.3
 ln -sf pcre_get_named_substring.3	 /build/work/pcre/stage/usr/share/man/man3/pcre32_get_named_substring.3
 ln -sf pcre_get_stringnumber.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_get_stringnumber.3
-libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre16.so.0.2.13 libpcre16.so || { rm -f libpcre16.so && ln -s libpcre16.so.0.2.13 libpcre16.so; }; })
 ln -sf pcre_get_stringtable_entries.3	 /build/work/pcre/stage/usr/share/man/man3/pcre32_get_stringtable_entries.3
 ln -sf pcre_get_substring.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_get_substring.3
+libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre16.so.0.2.13 libpcre16.so || { rm -f libpcre16.so && ln -s libpcre16.so.0.2.13 libpcre16.so; }; })
 ln -sf pcre_get_substring_list.3	 /build/work/pcre/stage/usr/share/man/man3/pcre32_get_substring_list.3
 ln -sf pcre_jit_exec.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_jit_exec.3
 ln -sf pcre_jit_stack_alloc.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_jit_stack_alloc.3
-libtool: install: /usr/bin/install -c .libs/libpcre16.lai /build/work/pcre/stage/usr/lib/libpcre16.la
 ln -sf pcre_jit_stack_free.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_jit_stack_free.3
 ln -sf pcre_maketables.3		 /build/work/pcre/stage/usr/share/man/man3/pcre32_maketables.3
+libtool: install: /usr/bin/install -c .libs/libpcre16.lai /build/work/pcre/stage/usr/lib/libpcre16.la
 ln -sf pcre_pattern_to_host_byte_order.3 /build/work/pcre/stage/usr/share/man/man3/pcre32_pattern_to_host_byte_order.3
 ln -sf pcre_refcount.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_refcount.3
 ln -sf pcre_study.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_study.3
-libtool: install: /usr/bin/install -c .libs/libpcre32.so.0.0.13 /build/work/pcre/stage/usr/lib/libpcre32.so.0.0.13
 ln -sf pcre_utf32_to_host_byte_order.3	 /build/work/pcre/stage/usr/share/man/man3/pcre32_utf32_to_host_byte_order.3
 ln -sf pcre_version.3			 /build/work/pcre/stage/usr/share/man/man3/pcre32_version.3
 make[3]: Leaving directory '/build/work/pcre/build'
+libtool: install: /usr/bin/install -c .libs/libpcre32.so.0.0.13 /build/work/pcre/stage/usr/lib/libpcre32.so.0.0.13
 libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre32.so.0.0.13 libpcre32.so.0 || { rm -f libpcre32.so.0 && ln -s libpcre32.so.0.0.13 libpcre32.so.0; }; })
 libtool: install: (cd /build/work/pcre/stage/usr/lib && { ln -s -f libpcre32.so.0.0.13 libpcre32.so || { rm -f libpcre32.so && ln -s libpcre32.so.0.0.13 libpcre32.so; }; })
 libtool: install: /usr/bin/install -c .libs/libpcre32.lai /build/work/pcre/stage/usr/lib/libpcre32.la

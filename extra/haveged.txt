@@ -1,0 +1,4 @@
+status: ok
+version: 1.9.27-1
+package: haveged-1.9.27-1-x86_64.emperor.tar.zst, 61865 bytes, 6 files
+program: /usr/bin/haveged --version gives 0: haveged 1.9.27

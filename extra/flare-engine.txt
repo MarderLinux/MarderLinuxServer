@@ -1,0 +1,4 @@
+status: ok
+version: 1.14-1
+package: flare-engine-1.14-1-x86_64.emperor.tar.zst, 3907915 bytes, 128 files
+program: /usr/bin/flare --version gives 0: Flare 1.14 (Linux)

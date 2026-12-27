@@ -1,0 +1,124 @@
+status: failed
+version: 20261101-1
+failed at: build
+
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmppid.c >hasutmppid.h 2>hasutmppid.log
+cat hasutmploginlogout.h
+#define HASUTMPLOGINLOGOUT 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmptime.c >hasutmptime.h 2>hasutmptime.log
+cat hasutmplogwtmp.h
+#define HASUTMPLOGWTMP 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmptv.c >hasutmptv.h 2>hasutmptv.log
+cat hasutmpname.h
+#define HASUTMPNAME 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmptype.c >hasutmptype.h 2>hasutmptype.log
+cat hasutmppid.h
+#define HASUTMPPID 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmpuser.c >hasutmpuser.h 2>hasutmpuser.log
+cat hasutmptime.h
+#define HASUTMPTIME 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmpx.c >hasutmpx.h 2>hasutmpx.log
+cat hasutmptv.h
+#define HASUTMPTV 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmpxaddrv6.c >hasutmpxaddrv6.h 2>hasutmpxaddrv6.log
+cat hasutmptype.h
+#define HASUTMPTYPE 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmpxsyslen.c >hasutmpxsyslen.h 2>hasutmpxsyslen.log
+cat hasutmpxsyslen.h
+cat hasutmpuser.h
+#undef HASUTMPXSYSLEN
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasutmpxupdwtmpx.c >hasutmpxupdwtmpx.h 2>hasutmpxupdwtmpx.log
+#define HASUTMPUSER 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasvalgrind.c >hasvalgrind.h 2>hasvalgrind.log
+cat hasutmpx.h
+#define HASUTMPX 1
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c _tinysshd-speed.c
+cat hasutmpxaddrv6.h
+#define HASUTMPXADDRV6 1
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c buf.c
+cat hasvalgrind.h
+#undef HASVALGRIND
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel.c
+cat hasutmpxupdwtmpx.h
+#undef HASUTMPXUPDWTMPX
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel_drop.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel_fork.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel_forkpty.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel_subsystem.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_dh_x25519.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_hash_sha512_lib25519.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_hash_sha512_tinyssh.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_kem_sntrup761_libntruprime.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_kem_sntrup761_tinyssh.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_kem_sntrup761x25519.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_onetimeauth_poly1305_lib1305.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_onetimeauth_poly1305_tinyssh.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_sign_ed25519_lib25519.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c crypto_sign_ed25519_tinyssh.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c global.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c logsys.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c main_tinysshd.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c main_tinysshd_makekey.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c main_tinysshd_printkey.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c p_closefrom.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c p_login_tty.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c p_openpty.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_auth.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_channel_open.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_channel_recv.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_channel_request.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_channel_send.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_get.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_global_request.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_hello.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_kex.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_kexdh.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_put.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_recv.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_send.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c packet_unimplemented.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c randommod.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c sshcrypto.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c sshcrypto_cipher.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c sshcrypto_cipher_chachapoly.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c sshcrypto_kex.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c sshcrypto_kex_curve25519.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c sshcrypto_kex_sntrup761x25519.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c sshcrypto_key.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c sshcrypto_key_ed25519.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c subprocess_auth.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c subprocess_sign.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c trymlock.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c randombytes.c
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -o _tinysshd-speed _tinysshd-speed.o \
+blocking.o buf.o byte.o channel.o channel_drop.o channel_fork.o channel_forkpty.o channel_subsystem.o cleanup.o coe.o connectioninfo.o crypto_dh_x25519.o crypto_hash_sha256.o crypto_hash_sha512_lib25519.o crypto_hash_sha512_tinyssh.o crypto_kem_sntrup761_libntruprime.o crypto_kem_sntrup761_tinyssh.o crypto_kem_sntrup761x25519.o crypto_onetimeauth_poly1305_lib1305.o crypto_onetimeauth_poly1305_tiny
+cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -o tinysshd tinysshd.o \
+blocking.o buf.o byte.o channel.o channel_drop.o channel_fork.o channel_forkpty.o channel_subsystem.o cleanup.o coe.o connectioninfo.o crypto_dh_x25519.o crypto_hash_sha256.o crypto_hash_sha512_lib25519.o crypto_hash_sha512_tinyssh.o crypto_kem_sntrup761_libntruprime.o crypto_kem_sntrup761_tinyssh.o crypto_kem_sntrup761x25519.o crypto_onetimeauth_poly1305_lib1305.o crypto_onetimeauth_poly1305_tiny
+rm -f tinysshd-makekey
+rm -f tinysshd-printkey
+rm -f tinysshnoneauthd
+ln -s tinysshd tinysshd-makekey
+ln -s tinysshd tinysshd-printkey
+ln -s tinysshd tinysshnoneauthd
+mkdir -p /build/work/tinyssh/stage/usr/sbin
+mkdir -p /build/work/tinyssh/stage/usr/share/man/man8
+install -m 0755 tinysshd /build/work/tinyssh/stage/usr/sbin/tinysshd
+install -m 0755 tinysshd-makekey /build/work/tinyssh/stage/usr/sbin/tinysshd-makekey
+install -m 0755 tinysshd-printkey /build/work/tinyssh/stage/usr/sbin/tinysshd-printkey
+install -m 0755 tinysshnoneauthd /build/work/tinyssh/stage/usr/sbin/tinysshnoneauthd
+install -m 0644 man/tinysshd.8 /build/work/tinyssh/stage/usr/share/man/man8/tinysshd.8
+install -m 0644 man/tinysshd-makekey.8 /build/work/tinyssh/stage/usr/share/man/man8/tinysshd-makekey.8
+install -m 0644 man/tinysshd-printkey.8 /build/work/tinyssh/stage/usr/share/man/man8/tinysshd-printkey.8
+install -m 0644 man/tinysshnoneauthd.8 /build/work/tinyssh/stage/usr/share/man/man8/tinysshnoneauthd.8
+emperor-build: tinyssh: files in /usr/sbin are not allowed

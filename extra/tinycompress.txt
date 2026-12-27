@@ -1,0 +1,7 @@
+status: ok
+version: 1.2.16-1
+package: tinycompress-1.2.16-1-x86_64.emperor.tar.zst, 35458 bytes, 9 files
+program: /usr/bin/cplay --version gives 1: /usr/bin/cplay: invalid option -- '-'
+program: /usr/bin/crecord --version gives 1: /usr/bin/crecord: invalid option -- '-'
+program: /usr/bin/fcplay --version gives 1: /usr/bin/fcplay: invalid option -- '-'
+program: /usr/bin/sofprobeclient --version gives 1: /usr/bin/sofprobeclient: invalid option -- '-'

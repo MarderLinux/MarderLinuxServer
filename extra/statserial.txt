@@ -1,0 +1,18 @@
+status: failed
+version: 1.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file statserial.1
+patching file statserial.c
+patching file Makefile
+gcc -Wall -O3 -fomit-frame-pointer -c statserial.c
+gcc -s -o statserial statserial.o -lcurses
+install -m 555 statserial /usr/local/bin/statserial
+install: cannot create regular file '/usr/local/bin/statserial': No such file or directory
+make: *** [Makefile:19: install] Error 1
+emperor-build: statserial: build failed

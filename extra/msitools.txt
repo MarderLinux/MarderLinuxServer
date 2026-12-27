@@ -67,26 +67,31 @@ tools/wixl/libcommon.a.p/util.c: In function 'wixl_unix_input_stream_get_type':
 tools/wixl/libcommon.a.p/util.c:1122:13: note: in expansion of macro 'g_once_init_enter'
  1122 |         if (g_once_init_enter (&wixl_unix_input_stream_type_id__once)) {
       |             ^~~~~~~~~~~~~~~~~
-[44/93] Linking static target tools/wixl/libcommon.a
-[45/93] Compiling C object tests/testrecord.p/testrecord.c.o
+[39/93] Linking static target tools/wixl/libcommon.a
+[40/93] Compiling C object tests/testrecord.p/testrecord.c.o
+[41/93] Building translation po/fr/LC_MESSAGES/msitools-fr.mo
+[42/93] Building translation po/fur/LC_MESSAGES/msitools-fur.mo
+[43/93] Building translation po/gl/LC_MESSAGES/msitools-gl.mo
+[44/93] Building translation po/hi/LC_MESSAGES/msitools-hi.mo
+[45/93] Building translation po/hr/LC_MESSAGES/msitools-hr.mo
 [46/93] Building translation po/hu/LC_MESSAGES/msitools-hu.mo
 [47/93] Building translation po/id/LC_MESSAGES/msitools-id.mo
-[48/93] Building translation po/it/LC_MESSAGES/msitools-it.mo
-[49/93] Building translation po/ka/LC_MESSAGES/msitools-ka.mo
-[50/93] Building translation po/ko/LC_MESSAGES/msitools-ko.mo
-[51/93] Building translation po/lt/LC_MESSAGES/msitools-lt.mo
-[52/93] Building translation po/lv/LC_MESSAGES/msitools-lv.mo
-[53/93] Building translation po/nb/LC_MESSAGES/msitools-nb.mo
-[54/93] Building translation po/nl/LC_MESSAGES/msitools-nl.mo
-[55/93] Building translation po/oc/LC_MESSAGES/msitools-oc.mo
-[56/93] Compiling C object tools/msiinfo.p/msiinfo.c.o
+[48/93] Compiling C object tools/msiinfo.p/msiinfo.c.o
+[49/93] Building translation po/it/LC_MESSAGES/msitools-it.mo
+[50/93] Building translation po/ka/LC_MESSAGES/msitools-ka.mo
+[51/93] Building translation po/ko/LC_MESSAGES/msitools-ko.mo
+[52/93] Building translation po/lt/LC_MESSAGES/msitools-lt.mo
+[53/93] Building translation po/lv/LC_MESSAGES/msitools-lv.mo
+[54/93] Building translation po/nb/LC_MESSAGES/msitools-nb.mo
+[55/93] Building translation po/nl/LC_MESSAGES/msitools-nl.mo
+[56/93] Building translation po/oc/LC_MESSAGES/msitools-oc.mo
 [57/93] Building translation po/pl/LC_MESSAGES/msitools-pl.mo
 [58/93] Building translation po/pt/LC_MESSAGES/msitools-pt.mo
 [59/93] Building translation po/pt_BR/LC_MESSAGES/msitools-pt_BR.mo
-[60/93] Building translation po/ro/LC_MESSAGES/msitools-ro.mo
-[61/93] Building translation po/ru/LC_MESSAGES/msitools-ru.mo
-[62/93] Building translation po/sl/LC_MESSAGES/msitools-sl.mo
-[63/93] Building translation po/sr/LC_MESSAGES/msitools-sr.mo
+[60/93] Building translation po/ru/LC_MESSAGES/msitools-ru.mo
+[61/93] Building translation po/ro/LC_MESSAGES/msitools-ro.mo
+[62/93] Building translation po/sr/LC_MESSAGES/msitools-sr.mo
+[63/93] Building translation po/sl/LC_MESSAGES/msitools-sl.mo
 [64/93] Building translation po/sr@latin/LC_MESSAGES/msitools-sr@latin.mo
 [65/93] Building translation po/sv/LC_MESSAGES/msitools-sv.mo
 [66/93] Building translation po/tg/LC_MESSAGES/msitools-tg.mo
@@ -100,25 +105,20 @@ tools/wixl/libcommon.a.p/util.c:1122:13: note: in expansion of macro 'g_once_ini
 [74/93] Linking target tools/msibuild
 [75/93] Linking target tools/msiinfo
 [76/93] Generating libmsi/Libmsi-1.0.gir with a custom command (wrapped by meson to set env)
-[77/93] Generating libmsi/Libmsi-1.0.typelib with a custom command
-[78/93] Generating libmsi/libmsi-1.0.vapi with a custom command
-[79/93] Compiling Vala source libmsi/libmsi-1.0.vapi ../tools/msiextract.vala
+[77/93] Generating libmsi/libmsi-1.0.vapi with a custom command
+[78/93] Compiling Vala source libmsi/libmsi-1.0.vapi ../tools/msiextract.vala
 FAILED: [code=1] tools/msiextract.p/msiextract.c 
 valac --depfile tools/msiextract.depfile -C --pkg libgcab-1.0 --pkg libgsf-1 --pkg gobject-2.0 --pkg gio-2.0 --pkg glib-2.0 --target-glib 2.12 --color=always --directory tools/msiextract.p --basedir ../tools --enable-experimental --pkg gio-unix-2.0 --pkg libgcab-1.0 --pkg posix --pkg config --vapidir=/build/work/msitools/build --vapidir=/build/work/msitools/build/build/libmsi libmsi/libmsi-1.0.vap
 error: Package `libgcab-1.0' not found in specified Vala API directories or GObject-Introspection GIR directories
 error: Package `libgcab-1.0' not found in specified Vala API directories or GObject-Introspection GIR directories
 Compilation failed: 2 error(s), 0 warning(s)
-[80/93] Compiling Vala source libmsi/libmsi-1.0.vapi ../tools/wixl/wixl-heat.vala tools/wixl/common.vapi
-FAILED: [code=1] tools/wixl/wixl-heat.p/wixl-heat.c 
-valac --depfile tools/wixl/wixl-heat.depfile -C --pkg libxml-2.0 --pkg libgcab-1.0 --pkg libgsf-1 --pkg gobject-2.0 --pkg gio-2.0 --pkg glib-2.0 --target-glib 2.12 --color=always --directory tools/wixl/wixl-heat.p --basedir ../tools/wixl --enable-experimental --pkg config --pkg posix --vapidir=/build/work/msitools/build --vapidir=/build/work/msitools/build/build/libmsi libmsi/libmsi-1.0.vapi ../to
-error: Package `libgcab-1.0' not found in specified Vala API directories or GObject-Introspection GIR directories
-Compilation failed: 1 error(s), 0 warning(s)
-[81/93] Compiling Vala source libmsi/libmsi-1.0.vapi ../tools/wixl/builder.vala ../tools/wixl/msi-default.vala ../tools/wixl/msi.vala ../tools/wixl/preprocessor.vala ../tools/wixl/wix.vala ../tools/wixl/wixl.vala tools/wixl/common.vapi
+[79/93] Compiling Vala source libmsi/libmsi-1.0.vapi ../tools/wixl/builder.vala ../tools/wixl/msi-default.vala ../tools/wixl/msi.vala ../tools/wixl/preprocessor.vala ../tools/wixl/wix.vala ../tools/wixl/wixl.vala tools/wixl/common.vapi
 FAILED: [code=1] tools/wixl/wixl.p/builder.c tools/wixl/wixl.p/msi-default.c tools/wixl/wixl.p/msi.c tools/wixl/wixl.p/preprocessor.c tools/wixl/wixl.p/wix.c tools/wixl/wixl.p/wixl.c 
 valac --depfile tools/wixl/wixl.depfile -C --pkg libxml-2.0 --pkg libgcab-1.0 --pkg libgsf-1 --pkg gobject-2.0 --pkg gio-2.0 --pkg glib-2.0 --target-glib 2.12 --color=always --directory tools/wixl/wixl.p --basedir ../tools/wixl -H wixl.h --use-header --enable-experimental --pkg config --pkg posix --vapidir=/build/work/msitools/build --vapidir=/build/work/msitools/build/build/libmsi libmsi/libmsi-1
 Command-line option `--use-header` is deprecated and will be ignored
 error: Package `libgcab-1.0' not found in specified Vala API directories or GObject-Introspection GIR directories
 Compilation failed: 1 error(s), 0 warning(s)
-[82/93] Linking target tests/testdatabase
+[80/93] Generating libmsi/Libmsi-1.0.typelib with a custom command
+[81/93] Linking target tests/testdatabase
 ninja: build stopped: subcommand failed.
 emperor-build: msitools: build failed

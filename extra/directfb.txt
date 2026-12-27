@@ -2,6 +2,7 @@ status: failed
 version: 1.7.7-1
 failed at: build
 
+  CXX      CoreLayerContext_real.lo
   CXX      CoreLayerRegion.lo
   CXX      CoreLayerRegion_real.lo
 ./CoreLayerRegion.cpp: In member function 'virtual DFBResult DirectFB::ILayerRegion_Requestor::FlipUpdate(const DFBRegion*, DFBSurfaceFlipFlags)':
@@ -32,6 +33,7 @@ failed at: build
   CXX      CoreSurface.lo
   CXX      CoreSurface_real.lo
   CXX      CoreSurfaceClient.lo
+  CXX      CoreSurfaceClient_real.lo
 ./CoreSurface.cpp: In member function 'virtual DFBResult DirectFB::ISurface_Requestor::Flip2(DFBBoolean, const DFBRegion*, const DFBRegion*, DFBSurfaceFlipFlags, s64)':
 ./CoreSurface.cpp:1290:3: warning: this 'else' clause does not guard... [-Wmisleading-indentation]
  1290 |   else
@@ -39,11 +41,9 @@ failed at: build
 ./CoreSurface.cpp:1292:5: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
  1292 |     args->flags = flags;
       |     ^~~~
-  CXX      CoreSurfaceClient_real.lo
   CXX      CoreWindow.lo
   CXX      CoreWindow_real.lo
   CXX      CoreWindowStack.lo
-  CXX      CoreWindowStack_real.lo
 ./CoreWindow.cpp: In member function 'virtual DFBResult DirectFB::IWindow_Requestor::BeginUpdates(const DFBRegion*)':
 ./CoreWindow.cpp:1225:3: warning: this 'else' clause does not guard... [-Wmisleading-indentation]
  1225 |   else
@@ -58,7 +58,7 @@ failed at: build
 ./CoreWindow.cpp:1280:5: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
  1280 |     args->relation = relation;
       |     ^~~~
-egrep: warning: egrep is obsolescent; using grep -E
+  CXX      CoreWindowStack_real.lo
 ./CoreWindow.cpp: In member function 'virtual DFBResult DirectFB::IWindow_Requestor::SetCursorShape(CoreSurface*, const DFBPoint*)':
 ./CoreWindow.cpp:2473:3: warning: this 'else' clause does not guard... [-Wmisleading-indentation]
  2473 |   else
@@ -66,6 +66,7 @@ egrep: warning: egrep is obsolescent; using grep -E
 ./CoreWindow.cpp:2475:5: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
  2475 |     args->hotspot = *hotspot;
       |     ^~~~
+egrep: warning: egrep is obsolescent; using grep -E
   CXX      DisplayTask.lo
   CXX      Interface.lo
   CXX      Renderer.lo
@@ -77,7 +78,6 @@ SurfaceTask.cpp:184:28: warning: variable 'r' set but not used [-Wunused-but-set
   184 |                     size_t r = 0;
       |                            ^
   CXX      TaskThreadsQ.lo
-  CXX      Util.lo
 In file included from /usr/include/c++/16.2.0/map:64,
                  from ../../lib/direct/Types++.h:41,
                  from ../../include/directfb++.h:35,

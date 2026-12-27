@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.0-1
+package: tre-0.9.0-1-x86_64.emperor.tar.zst, 56246 bytes, 11 files
+program: /usr/bin/agrep --version gives 0: agrep (TRE agrep) 0.9.0

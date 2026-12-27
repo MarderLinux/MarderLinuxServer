@@ -1,0 +1,124 @@
+status: failed
+version: 1.1-1
+failed at: build
+
+      |                         ~~~~~^~~~~~
+      |                              |
+      |                              u8 * {aka unsigned char *}
+In file included from mkcramfs.c:36:
+/usr/include/string.h:159:40: note: expected 'char * restrict' but argument is of type 'u8 *' {aka 'unsigned char *'}
+  159 | extern char *strncpy (char *__restrict __dest,
+      |                       ~~~~~~~~~~~~~~~~~^~~~~~
+mkcramfs.c:402:30: warning: pointer targets in passing argument 1 of 'strncpy' differ in signedness [-Wpointer-sign]
+  402 |                 strncpy(super->name, "Compressed", sizeof(super->name));
+      |                         ~~~~~^~~~~~
+      |                              |
+      |                              u8 * {aka unsigned char *}
+/usr/include/string.h:159:40: note: expected 'char * restrict' but argument is of type 'u8 *' {aka 'unsigned char *'}
+  159 | extern char *strncpy (char *__restrict __dest,
+      |                       ~~~~~~~~~~~~~~~~~^~~~~~
+mkcramfs.c: In function 'write_directory_structure':
+mkcramfs.c:481:50: warning: pointer targets in passing argument 1 of 'strlen' differ in signedness [-Wpointer-sign]
+  481 |                         size_t len = strlen(entry->name);
+      |                                             ~~~~~^~~~~~
+      |                                                  |
+      |                                                  unsigned char *
+/usr/include/string.h:439:35: note: expected 'const char *' but argument is of type 'unsigned char *'
+  439 | extern size_t strlen (const char *__s)
+      |                       ~~~~~~~~~~~~^~~
+mkcramfs.c: In function 'do_compress':
+mkcramfs.c:599:46: warning: pointer targets in passing argument 1 of 'compress2' differ in signedness [-Wpointer-sign]
+  599 |                         err = compress2(base + curr, &len, uncompressed, input, Z_BEST_COMPRESSION);
+      |                                         ~~~~~^~~~~~
+      |                                              |
+      |                                              char *
+In file included from mkcramfs.c:39:
+/usr/include/zlib.h:1292:38: note: expected 'Bytef *' {aka 'unsigned char *'} but argument is of type 'char *'
+ 1292 | ZEXTERN int ZEXPORT compress2(Bytef *dest, uLongf *destLen,
+      |                               ~~~~~~~^~~~
+mkcramfs.c:599:60: warning: pointer targets in passing argument 3 of 'compress2' differ in signedness [-Wpointer-sign]
+  599 |                         err = compress2(base + curr, &len, uncompressed, input, Z_BEST_COMPRESSION);
+      |                                                            ^~~~~~~~~~~~
+      |                                                            |
+      |                                                            char *
+/usr/include/zlib.h:1293:44: note: expected 'const Bytef *' {aka 'const unsigned char *'} but argument is of type 'char *'
+ 1293 |                               const Bytef *source, uLong sourceLen,
+      |                               ~~~~~~~~~~~~~^~~~~~
+mkcramfs.c: In function 'write_data':
+mkcramfs.c:648:73: warning: pointer targets in passing argument 3 of 'do_compress' differ in signedness [-Wpointer-sign]
+  648 |                                 offset = do_compress(base, offset, entry->name, entry->uncompressed, entry->size);
+      |                                                                    ~~~~~^~~~~~
+      |                                                                         |
+      |                                                                         unsigned char *
+mkcramfs.c:579:78: note: expected 'const char *' but argument is of type 'unsigned char *'
+  579 | static unsigned int do_compress(char *base, unsigned int offset, char const *name, char *uncompressed, unsigned int size)
+      |                                                                  ~~~~~~~~~~~~^~~~
+mkcramfs.c: In function 'main':
+mkcramfs.c:772:80: warning: format '%Ld' expects argument of type 'long long int', but argument 3 has type 'loff_t' {aka 'long int'} [-Wformat=]
+  772 |                         "warning: estimate of required size (upper bound) is %LdMB, but maximum image size is %uMB, we might die prematurely\n",
+      |                                                                              ~~^
+      |                                                                                |
+      |                                                                                long long int
+      |                                                                              %ld
+  773 |                         fslen_ub >> 20,
+      |                         ~~~~~~~~~~~~~~                                          
+      |                                  |
+      |                                  loff_t {aka long int}
+mkcramfs.c:811:34: warning: format '%d' expects argument of type 'int', but argument 2 has type 'ssize_t' {aka 'long int'} [-Wformat=]
+  811 |         printf("Directory data: %d bytes\n", offset);
+      |                                 ~^           ~~~~~~
+      |                                  |           |
+      |                                  int         ssize_t {aka long int}
+      |                                 %ld
+mkcramfs.c:818:30: warning: format '%d' expects argument of type 'int', but argument 2 has type 'ssize_t' {aka 'long int'} [-Wformat=]
+  818 |         printf("Everything: %d kilobytes\n", offset >> 10);
+      |                             ~^               ~~~~~~~~~~~~
+      |                              |                      |
+      |                              int                    ssize_t {aka long int}
+      |                             %ld
+mkcramfs.c:822:31: warning: format '%d' expects argument of type 'int', but argument 2 has type 'long unsigned int' [-Wformat=]
+  822 |         printf("Super block: %d bytes\n", sizeof(struct cramfs_super));
+      |                              ~^           ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                               |           |
+      |                               int         long unsigned int
+      |                              %ld
+mkcramfs.c:826:36: warning: pointer targets in passing argument 2 of 'crc32' differ in signedness [-Wpointer-sign]
+  826 |         crc = crc32(crc, (rom_image+opt_pad), (offset-opt_pad));
+      |                          ~~~~~~~~~~^~~~~~~~~
+      |                                    |
+      |                                    char *
+/usr/include/zlib.h:1858:53: note: expected 'const Bytef *' {aka 'const unsigned char *'} but argument is of type 'char *'
+ 1858 | ZEXTERN uLong ZEXPORT crc32(uLong crc, const Bytef *buf, uInt len);
+      |                                        ~~~~~~~~~~~~~^~~
+mkcramfs.c:706:25: warning: this statement may fall through [-Wimplicit-fallthrough=]
+  706 |                         usage(MKFS_OK);
+      |                         ^~~~~~~~~~~~~~
+mkcramfs.c:707:17: note: here
+  707 |                 case 'E':
+      |                 ^~~~
+cramfsck.c: In function 'main':
+cramfsck.c:671:25: warning: this statement may fall through [-Wimplicit-fallthrough=]
+  671 |                         usage(FSCK_OK);
+      |                         ^~~~~~~~~~~~~~
+cramfsck.c:672:17: note: here
+  672 |                 case 'x':
+      |                 ^~~~
+mkcramfs.c:446:41: warning: '%4d' directive output may be truncated writing between 4 and 7 bytes into a region of size 5 [-Wformat-truncation=]
+  446 |                 snprintf(info, 10, "%4d,%4d", major(e->size), minor(e->size));
+      |                                         ^~~
+In function 'print_node',
+    inlined from 'write_directory_structure' at mkcramfs.c:505:5,
+    inlined from 'main' at mkcramfs.c:810:11:
+mkcramfs.c:446:36: note: directive argument in the range [0, 1048575]
+  446 |                 snprintf(info, 10, "%4d,%4d", major(e->size), minor(e->size));
+      |                                    ^~~~~~~~~
+mkcramfs.c:446:17: note: 'snprintf' output between 10 and 13 bytes into a destination of size 10
+  446 |                 snprintf(info, 10, "%4d,%4d", major(e->size), minor(e->size));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'write_superblock',
+    inlined from 'main' at mkcramfs.c:821:2:
+mkcramfs.c:400:17: warning: 'strncpy' specified bound 16 equals destination size [-Wstringop-truncation]
+  400 |                 strncpy(super->name, opt_name, sizeof(super->name));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: cramfs: build failed

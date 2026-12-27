@@ -99,9 +99,9 @@ In file included from /usr/include/vanessa_adt.h:33,
 /usr/include/string.h:412:14: note: previous declaration of 'strcasestr' with type 'char *(const char *, const char *)'
   412 | extern char *strcasestr (const char *__haystack, const char *__needle)
       |              ^~~~~~~~~~
-make[3]: *** [Makefile:650: config_file.o] Error 1
-make[3]: *** Waiting for unfinished jobs....
 make[3]: *** [Makefile:650: acap_token.o] Error 1
+make[3]: *** Waiting for unfinished jobs....
+make[3]: *** [Makefile:650: config_file.o] Error 1
 In file included from token.h:40,
                  from managesieve_write.h:7,
                  from options.h:38,

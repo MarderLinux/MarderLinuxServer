@@ -27,6 +27,8 @@ tree.h:420:26: error: no matching function for call to 'std::allocator<tree_node
         194 |       allocate(size_t __n)
             |       ^~~~~~~~
       • candidate expects 1 argument, 2 provided
+mv -f .deps/libhtmlcxx_la-Extensions.Tpo .deps/libhtmlcxx_la-Extensions.Plo
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -DDEFAULT_CSS="\"/usr/share/htmlcxx/css/default.css\"" -MT libhtmlcxx_la-CharsetConverter.lo -MD -MP -MF .deps/libhtmlcxx_la-CharsetConverter.Tpo -c -o libhtmlcxx_la-CharsetConverter.lo `test -f 'CharsetConverter.cc' || echo './'`CharsetConverter.cc
 tree.h: In instantiation of 'iter tree<T, tree_node_allocator>::replace(iter, const iterator_base&) [with iter = tree<htmlcxx::HTML::Node>::pre_order_iterator; T = htmlcxx::HTML::Node; tree_node_allocator = std::allocator<tree_node_<htmlcxx::HTML::Node> >]':
 tree.h:461:17:   required from 'void tree<T, tree_node_allocator>::copy_(const tree<T, tree_node_allocator>&) [with T = htmlcxx::HTML::Node; tree_node_allocator = std::allocator<tree_node_<htmlcxx::HTML::Node> >]'
   461 |       to=replace(to, it);
@@ -46,10 +48,6 @@ tree.h:867:36: error: no matching function for call to 'std::allocator<tree_node
         194 |       allocate(size_t __n)
             |       ^~~~~~~~
       • candidate expects 1 argument, 2 provided
-mv -f .deps/libhtmlcxx_la-Extensions.Tpo .deps/libhtmlcxx_la-Extensions.Plo
-/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -DDEFAULT_CSS="\"/usr/share/htmlcxx/css/default.css\"" -MT libhtmlcxx_la-CharsetConverter.lo -MD -MP -MF .deps/libhtmlcxx_la-CharsetConverter.Tpo -c -o libhtmlcxx_la-CharsetConverter.lo `test -f 'CharsetConverter.cc' || echo './'`CharsetConverter.cc
-make[2]: *** [Makefile:686: tests.o] Error 1
-make[2]: *** Waiting for unfinished jobs....
 In file included from ParserDom.h:5,
                  from ParserDom.cc:1:
 tree.h: In instantiation of 'iter tree<T, tree_node_allocator>::insert(iter, const T&) [with iter = tree<htmlcxx::HTML::Node>::pre_order_iterator; T = htmlcxx::HTML::Node; tree_node_allocator = std::allocator<tree_node_<htmlcxx::HTML::Node> >]':
@@ -106,6 +104,8 @@ tree.h:420:26: error: no matching function for call to 'std::allocator<tree_node
         194 |       allocate(size_t __n)
             |       ^~~~~~~~
       • candidate expects 1 argument, 2 provided
+make[2]: *** [Makefile:686: tests.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
 libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -DDEFAULT_CSS=\"/usr/share/htmlcxx/css/default.css\" -MT libhtmlcxx_la-CharsetConverter.lo -MD -MP -MF .deps/libhtmlcxx_la-CharsetConverter.Tpo -c CharsetConverter.cc  -fPIC -DPIC -o .libs/libhtmlcxx_la-CharsetConverter.o
 make[2]: *** [Makefile:714: libhtmlcxx_la-ParserDom.lo] Error 1
 mv -f .deps/libhtmlcxx_la-ParserSax.Tpo .deps/libhtmlcxx_la-ParserSax.Plo

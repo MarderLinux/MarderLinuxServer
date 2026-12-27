@@ -1,4 +1,4 @@
 status: ok
 version: 2.9.0-1
 package: xca-2.9.0-1-x86_64.emperor.tar.zst, 1441690 bytes, 50 files
-program: /usr/bin/xca --version gives 141: [33m   000 [91mWarning:[0m Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+program: /usr/bin/xca --version gives 13: [33m   000 [91mWarning:[0m Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.

@@ -1,0 +1,3 @@
+status: ok
+version: 3.2.10-1
+package: mariadb-connector-odbc-3.2.10-1-x86_64.emperor.tar.zst, 345986 bytes, 7 files

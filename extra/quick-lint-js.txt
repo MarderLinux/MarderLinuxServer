@@ -1,0 +1,4 @@
+status: ok
+version: 3.2.0-1
+package: quick-lint-js-3.2.0-1-x86_64.emperor.tar.zst, 466885 bytes, 26 files
+program: /usr/bin/quick-lint-js --version gives 0: quick-lint-js version 3.2.0

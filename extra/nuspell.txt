@@ -1,0 +1,4 @@
+status: ok
+version: 5.1.8-1
+package: nuspell-5.1.8-1-x86_64.emperor.tar.zst, 266816 bytes, 19 files
+program: /usr/bin/nuspell --version gives 0: nuspell 5.1.8

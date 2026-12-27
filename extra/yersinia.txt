@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.2-1
+package: yersinia-0.8.2-1-x86_64.emperor.tar.zst, 162669 bytes, 3 files
+program: /usr/bin/yersinia --version gives 0: /usr/bin/yersinia: Unknown option --version!!

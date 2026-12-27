@@ -1,0 +1,124 @@
+status: failed
+version: 0git20241021-1
+failed at: build
+
+      |                ^~~~
+mednafen/snes/src/cpu/core/disassembler/disassembler.cpp:333:66: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
+  333 |                else  sprintf(t, "cpy #$%.4x            ", op16); break;
+      |                                                                  ^~~~~
+mednafen/snes/src/cpu/core/disassembler/disassembler.cpp:343:16: warning: this 'else' clause does not guard... [-Wmisleading-indentation]
+  343 |                else  sprintf(t, "cmp #$%.4x            ", op16); break;
+      |                ^~~~
+mednafen/snes/src/cpu/core/disassembler/disassembler.cpp:343:66: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
+  343 |                else  sprintf(t, "cmp #$%.4x            ", op16); break;
+      |                                                                  ^~~~~
+mednafen/snes/src/cpu/core/disassembler/disassembler.cpp:367:16: warning: this 'else' clause does not guard... [-Wmisleading-indentation]
+  367 |                else  sprintf(t, "cpx #$%.4x            ", op16); break;
+      |                ^~~~
+mednafen/snes/src/cpu/core/disassembler/disassembler.cpp:367:66: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
+  367 |                else  sprintf(t, "cpx #$%.4x            ", op16); break;
+      |                                                                  ^~~~~
+mednafen/snes/src/cpu/core/disassembler/disassembler.cpp:377:16: warning: this 'else' clause does not guard... [-Wmisleading-indentation]
+  377 |                else  sprintf(t, "sbc #$%.4x            ", op16); break;
+      |                ^~~~
+mednafen/snes/src/cpu/core/disassembler/disassembler.cpp:377:66: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
+  377 |                else  sprintf(t, "sbc #$%.4x            ", op16); break;
+      |                                                                  ^~~~~
+In file included from ./mednafen/snes/src/lib/nall/function.hpp:30,
+                 from ./mednafen/snes/src/lib/../base.hpp:25,
+                 from mednafen/snes/src/cpu/scpu/scpu.cpp:1:
+./mednafen/snes/src/lib/nall/function.hpp: In instantiation of 'nall::function<R(P1)>::function(R (C::*)(P1), C*) [with C = SNES::sCPU; R = void; P1 = unsigned int]':
+./mednafen/snes/src/lib/nall/function.hpp:176:12:   required from 'nall::function<R(P1)> nall::bind(R (C::*)(P1), C*) [with C = SNES::sCPU; R = void; P1 = unsigned int]'
+  176 |     return function<R (PL)>(fn, obj);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+mednafen/snes/src/cpu/scpu/scpu.cpp:106:31:   required from here
+  106 | sCPU::sCPU() : event(512, bind(&sCPU::queue_event, this)) {
+      |                           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+./mednafen/snes/src/lib/nall/function.hpp:151:27: warning: dereferencing type-punned pointer will break strict-aliasing rules [-Wstrict-aliasing]
+  151 |       (R (C::*&)(PL))data.fn_member = fn;
+      |                      ~~~~~^~~~~~~~~
+In file included from ./mednafen/snes/src/lib/nall/function.hpp:21:
+./mednafen/snes/src/lib/nall/function.hpp: In instantiation of 'nall::function<R()>::function(R (C::*)(), C*) [with C = SNES::sCPU; R = void]':
+./mednafen/snes/src/lib/nall/function.hpp:176:12:   required from 'nall::function<R()> nall::bind(R (C::*)(), C*) [with C = SNES::sCPU; R = void]'
+  176 |     return function<R (PL)>(fn, obj);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+mednafen/snes/src/cpu/scpu/scpu.cpp:107:30:   required from here
+  107 |   PPUcounter::scanline = bind(&sCPU::scanline, this);
+      |                          ~~~~^~~~~~~~~~~~~~~~~~~~~~~
+./mednafen/snes/src/lib/nall/function.hpp:151:27: warning: dereferencing type-punned pointer will break strict-aliasing rules [-Wstrict-aliasing]
+  151 |       (R (C::*&)(PL))data.fn_member = fn;
+      |                      ~~~~~^~~~~~~~~
+./mednafen/snes/src/lib/nall/function.hpp: In instantiation of 'static R nall::function<R(P1)>::fn_call_member(const data_t&, P1) [with C = SNES::sCPU; R = void; P1 = unsigned int]':
+./mednafen/snes/src/lib/nall/function.hpp:150:22:   required from 'nall::function<R(P1)>::function(R (C::*)(P1), C*) [with C = SNES::sCPU; R = void; P1 = unsigned int]'
+  150 |       data.fn_call = &fn_call_member<C>;
+      |                      ^~~~~~~~~~~~~~~~~~
+./mednafen/snes/src/lib/nall/function.hpp:176:12:   required from 'nall::function<R(P1)> nall::bind(R (C::*)(P1), C*) [with C = SNES::sCPU; R = void; P1 = unsigned int]'
+  176 |     return function<R (PL)>(fn, obj);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+mednafen/snes/src/cpu/scpu/scpu.cpp:106:31:   required from here
+  106 | sCPU::sCPU() : event(512, bind(&sCPU::queue_event, this)) {
+      |                           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+./mednafen/snes/src/lib/nall/function.hpp:129:50: warning: dereferencing type-punned pointer will break strict-aliasing rules [-Wstrict-aliasing]
+  129 |       return (((C*)d.object)->*((R (C::*&)(PL))d.fn_member))(CL);
+      |                                                ~~^~~~~~~~~
+./mednafen/snes/src/lib/nall/function.hpp: In instantiation of 'static R nall::function<R()>::fn_call_member(const data_t&) [with C = SNES::sCPU; R = void]':
+./mednafen/snes/src/lib/nall/function.hpp:150:22:   required from 'nall::function<R()>::function(R (C::*)(), C*) [with C = SNES::sCPU; R = void]'
+  150 |       data.fn_call = &fn_call_member<C>;
+      |                      ^~~~~~~~~~~~~~~~~~
+./mednafen/snes/src/lib/nall/function.hpp:176:12:   required from 'nall::function<R()> nall::bind(R (C::*)(), C*) [with C = SNES::sCPU; R = void]'
+  176 |     return function<R (PL)>(fn, obj);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+mednafen/snes/src/cpu/scpu/scpu.cpp:107:30:   required from here
+  107 |   PPUcounter::scanline = bind(&sCPU::scanline, this);
+      |                          ~~~~^~~~~~~~~~~~~~~~~~~~~~~
+./mednafen/snes/src/lib/nall/function.hpp:129:50: warning: dereferencing type-punned pointer will break strict-aliasing rules [-Wstrict-aliasing]
+  129 |       return (((C*)d.object)->*((R (C::*&)(PL))d.fn_member))(CL);
+      |                                                ~~^~~~~~~~~
+g++ -c -o mednafen/snes/src/memory/memory.o mednafen/snes/src/memory/memory.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unuse
+g++ -c -o mednafen/snes/src/memory/smemory/smemory.o mednafen/snes/src/memory/smemory/smemory.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-
+g++ -c -o mednafen/snes/src/ppu/ppu.o mednafen/snes/src/ppu/ppu.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -
+g++ -c -o mednafen/snes/src/ppu/bppu/bppu.o mednafen/snes/src/ppu/bppu/bppu.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unuse
+g++ -c -o mednafen/snes/src/smp/smp.o mednafen/snes/src/smp/smp.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -
+g++ -c -o mednafen/snes/src/smp/core/core.o mednafen/snes/src/smp/core/core.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unuse
+g++ -c -o mednafen/snes/src/smp/ssmp/ssmp.o mednafen/snes/src/smp/ssmp/ssmp.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unuse
+g++ -c -o mednafen/snes/src/system/system.o mednafen/snes/src/system/system.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unuse
+g++ -c -o mednafen/sound/Fir_Resampler.o mednafen/sound/Fir_Resampler.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-vari
+g++ -c -o mednafen/sound/Blip_Buffer.o mednafen/sound/Blip_Buffer.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable
+g++ -c -o mednafen/mednafen.o mednafen/mednafen.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-funct
+g++ -c -o mednafen/settings.o mednafen/settings.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-funct
+mednafen/mednafen.cpp: In function 'void MDFN_printf(const char*, ...)':
+mednafen/mednafen.cpp:246:8: warning: 'void free(void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  246 |    free(temp);
+      |    ~~~~^~~~~~
+mednafen/mednafen.cpp:241:24: note: returned from 'void* operator new [](std::size_t)'
+  241 |    temp = new char[4096];
+      |                        ^
+mednafen/mednafen.cpp: In function 'void MDFN_PrintError(const char*, ...)':
+mednafen/mednafen.cpp:262:6: warning: 'void free(void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  262 |  free(temp);
+      |  ~~~~^~~~~~
+mednafen/mednafen.cpp:259:22: note: returned from 'void* operator new [](std::size_t)'
+  259 |  temp = new char[4096];
+      |                      ^
+mednafen/mednafen.cpp: In function 'void MDFN_DebugPrintReal(const char*, int, const char*, ...)':
+mednafen/mednafen.cpp:278:6: warning: 'void free(void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  278 |  free(temp);
+      |  ~~~~^~~~~~
+mednafen/mednafen.cpp:275:22: note: returned from 'void* operator new [](std::size_t)'
+  275 |  temp = new char[4096];
+      |                      ^
+g++ -c -o mednafen/general.o mednafen/general.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-functio
+g++ -c -o mednafen/state.o mednafen/state.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -W
+g++ -c -o mednafen/mempatcher.o mednafen/mempatcher.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-f
+g++ -c -o mednafen/file.o mednafen/file.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno
+g++ -c -o mednafen/error.o mednafen/error.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -W
+g++ -c -o mednafen/sound/Stereo_Buffer.o mednafen/sound/Stereo_Buffer.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-vari
+g++ -c -o mednafen/video/Deinterlacer.o mednafen/video/Deinterlacer.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variab
+g++ -c -o mednafen/video/surface.o mednafen/video/surface.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-un
+g++ -c -o mednafen/endian.o mednafen/endian.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function 
+g++ -c -o libretro.o libretro.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitial
+cc -c -o mednafen/snes/src/lib/libco/libco.o mednafen/snes/src/lib/libco/libco.c -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unus
+g++ -o mednafen_snes_libretro.so mednafen/snes/interface.o mednafen/snes/src/cartridge/cartridge.o mednafen/snes/src/cheat/cheat.o mednafen/snes/src/chip/srtc/srtc.o mednafen/snes/src/chip/21fx/21fx.o mednafen/snes/src/chip/bsx/bsx.o mednafen/snes/src/chip/cx4/cx4.o mednafen/snes/src/chip/dsp1/dsp1.o mednafen/snes/src/chip/dsp2/dsp2.o mednafen/snes/src/chip/dsp3/dsp3.o mednafen/snes/src/chip/dsp4/
+/bin/sh: line 1: git: command not found
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: libretro-beetle-bsnes: build failed

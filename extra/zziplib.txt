@@ -1,0 +1,124 @@
+status: failed
+version: 0.13.80-1
+failed at: build
+
+DEBUG:dbk2man:written man3/man3/zzip_seekdir32.3 [.so man3/zzip_rewinddir.3]
+DEBUG:dbk2man:written man3/man3/zzip_opendir.3 [.TH "zzip_opendir" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_opendir_ext_io.3 [.so man3/zzip_opendir.3]
+DEBUG:dbk2man:written man3/man3/zzip_strerror.3 [.TH "zzip_strerror" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_strerror_of.3 [.so man3/zzip_strerror.3]
+DEBUG:dbk2man:written man3/man3/zzip_fclose.3 [.TH "zzip_fclose" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_close.3 [.so man3/zzip_fclose.3]
+DEBUG:dbk2man:written man3/man3/zzip_read.3 [.TH "zzip_read" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_fread.3 [.so man3/zzip_read.3]
+DEBUG:dbk2man:written man3/man3/zzip_fopen.3 [.TH "zzip_fopen" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_freopen.3 [.so man3/zzip_fopen.3]
+DEBUG:dbk2man:written man3/man3/zzip_open.3 [.TH "zzip_open" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_open_ext_io.3 [.so man3/zzip_open.3]
+DEBUG:dbk2man:written man3/man3/zzip_open_shared_io.3 [.so man3/zzip_open.3]
+DEBUG:dbk2man:written man3/man3/zzip_tell.3 [.TH "zzip_tell" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_tell32.3 [.so man3/zzip_tell.3]
+DEBUG:dbk2man:written man3/man3/zzip_seek.3 [.TH "zzip_seek" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_seek32.3 [.so man3/zzip_seek.3]
+DEBUG:dbk2man:written man3/man3/zzip_error.3 [.TH "zzip_error" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_seterror.3 [.so man3/zzip_error.3]
+DEBUG:dbk2man:written man3/man3/zzip_dirhandle.3 [.TH "zzip_dirhandle" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_dirfd.3 [.so man3/zzip_dirhandle.3]
+DEBUG:dbk2man:written man3/man3/zzip_file_real.3 [.TH "zzip_file_real" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_dir_real.3 [.so man3/zzip_file_real.3]
+DEBUG:dbk2man:written man3/man3/zzip_realdir.3 [.so man3/zzip_file_real.3]
+DEBUG:dbk2man:written man3/man3/zzip_realfd.3 [.so man3/zzip_file_real.3]
+DEBUG:dbk2man:written man3/man3/zzip_init_io.3 [.TH "zzip_init_io" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_get_default_io.3 [.so man3/zzip_init_io.3]
+DEBUG:dbk2man:written man3/man3/zzip_filesize.3 [.TH "zzip_filesize" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_filesize32.3 [.so man3/zzip_filesize.3]
+DEBUG:dbk2man:written man3/man3/zzip_dir_stat.3 [.TH "zzip_dir_stat" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_file_stat.3 [.so man3/zzip_dir_stat.3]
+DEBUG:dbk2man:written man3/man3/zzip_fstat.3 [.so man3/zzip_dir_stat.3]
+DEBUG:dbk2man:written man3/man3/zzip_dir_alloc_ext_io.3 [.TH "zzip_dir_alloc_ext_io" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_dir_alloc.3 [.so man3/zzip_dir_alloc_ext_io.3]
+DEBUG:dbk2man:written man3/man3/zzip_dir_free.3 [.TH "zzip_dir_free" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_dir_close.3 [.so man3/zzip_dir_free.3]
+DEBUG:dbk2man:written man3/man3/zzip_dir_fdopen.3 [.TH "zzip_dir_fdopen" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_dir_fdopen_ext_io.3 [.so man3/zzip_dir_fdopen.3]
+DEBUG:dbk2man:written man3/man3/zzip_dir_open.3 [.TH "zzip_dir_open" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_dir_open_ext_io.3 [.so man3/zzip_dir_open.3]
+DEBUG:dbk2man:written man3/man3/zzip_dir_read.3 [.so man3/zzip_dir_open.3]
+DEBUG:dbk2man:written man3/man3/zzip_readdir.3 [.TH "zzip_readdir" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_closedir.3 [.TH "zzip_closedir" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_errno.3 [.TH "zzip_errno" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_file_close.3 [.TH "zzip_file_close" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_file_open.3 [.TH "zzip_file_open" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_inflate_init.3 [.TH "zzip_inflate_init" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_file_read.3 [.TH "zzip_file_read" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_rewind.3 [.TH "zzip_rewind" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_compr_str.3 [.TH "zzip_compr_str" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_io_size_off_t.3 [.TH "zzip_io_size_off_t" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/__zzip_fetch_disk_trailer.3 [.TH "__zzip_fetch_disk_trailer" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/__zzip_parse_root_directory.3 [.TH "__zzip_parse_root_directory" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/__zzip_try_open.3 [.TH "__zzip_try_open" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_entry_data_offset.3 [.TH "zzip_entry_data_offset" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_entry_fread_file_header.3 [.so man3/zzip_entry_data_offset.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_strdup_name.3 [.so man3/zzip_entry_data_offset.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_findfile.3 [.TH "zzip_entry_findfile" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_entry_findfirst.3 [.so man3/zzip_entry_findfile.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_findnext.3 [.so man3/zzip_entry_findfile.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_free.3 [.so man3/zzip_entry_findfile.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_findmatch.3 [.so man3/zzip_entry_findfile.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_fopen.3 [.TH "zzip_entry_fopen" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
+DEBUG:dbk2man:written man3/man3/zzip_entry_ffile.3 [.so man3/zzip_entry_fopen.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_fread.3 [.so man3/zzip_entry_fopen.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_fclose.3 [.so man3/zzip_entry_fopen.3]
+DEBUG:dbk2man:written man3/man3/zzip_entry_feof.3 [.so man3/zzip_entry_fopen.3]
+-rw-r--r-- 1 root root 122880 Dec 27 04:09 /build/work/zziplib/build/build/docs/manpages.tar
+[37/73] Building C object bins/CMakeFiles/unzzip-mix.dir/unzzipcat-mix.c.o
+[38/73] Building C object bins/CMakeFiles/unzzip-big.dir/unzzip.c.o
+/build/work/zziplib/build/bins/unzzip.c: In function 'makedirs':
+/build/work/zziplib/build/bins/unzzip.c:118:15: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  118 |     char* p = strrchr(name, '/');
+      |               ^~~~~~~
+[39/73] Building C object bins/CMakeFiles/unzzip-big.dir/unzzipdir-big.c.o
+[40/73] Building C object bins/CMakeFiles/unzzip-big.dir/unzzipcat-big.c.o
+[41/73] Building C object bins/CMakeFiles/unzzip-mem.dir/unzzip.c.o
+/build/work/zziplib/build/bins/unzzip.c: In function 'makedirs':
+/build/work/zziplib/build/bins/unzzip.c:118:15: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  118 |     char* p = strrchr(name, '/');
+      |               ^~~~~~~
+[42/73] Building C object bins/CMakeFiles/unzzip-mem.dir/unzzipcat-mem.c.o
+[43/73] Building C object bins/CMakeFiles/unzzip-mem.dir/unzzipdir-mem.c.o
+[44/73] Building C object bins/CMakeFiles/zzip.dir/zzip.c.o
+[45/73] Building C object bins/CMakeFiles/zzip.dir/zzipmake-zip.c.o
+[46/73] Generating compat/zzip.h
+[47/73] Building C object test/CMakeFiles/zzipself.dir/zzipself.c.o
+[48/73] Building C object test/CMakeFiles/zzipsetstub.dir/zzipsetstub.c.o
+[49/73] cd /build/work/zziplib/build/build/zzip && /usr/bin/cmake -E create_symlink libzzip-0.so.13.0.80 libzzip-0.so.10 && /usr/bin/cmake -E create_symlink libzzip-0.so.13.0.80 libzzip-0.so.11 && /usr/bin/cmake -E create_symlink libzzip-0.so.13.0.80 libzzip-0.so.12
+[50/73] Generating zziplib.pc
+[51/73] Generating libzzip.so
+[52/73] cd /build/work/zziplib/build/build/zzip && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.10 && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.11 && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.12
+[53/73] cd /build/work/zziplib/build/build/zzip && /usr/bin/cmake -E create_symlink libzzipmmapped-0.so.13.0.80 libzzipmmapped-0.so.10 && /usr/bin/cmake -E create_symlink libzzipmmapped-0.so.13.0.80 libzzipmmapped-0.so.11 && /usr/bin/cmake -E create_symlink libzzipmmapped-0.so.13.0.80 libzzipmmapped-0.so.12
+[54/73] Generating libzzipfseeko.so
+[55/73] Generating libzzipmmapped.so
+[56/73] cd /build/work/zziplib/build/build/docs && /usr/bin/bash -c ls\ -l\ manpages.tar
+-rw-r--r-- 1 root root 122880 Dec 27 04:09 manpages.tar
+[57/73] Linking C executable bins/zzcat
+[58/73] Building C object bins/CMakeFiles/unzip-mem.dir/unzip-mem.c.o
+[59/73] Linking C executable bins/zzdir
+[60/73] Linking C executable bins/zzxorcat
+[61/73] Linking C executable bins/zzxorcopy
+[62/73] Linking C executable bins/zzxordir
+[63/73] Linking C executable bins/zzobfuscated
+[64/73] Linking C executable bins/zziptest
+[65/73] Linking C executable bins/unzzip-mem
+[66/73] Linking C executable bins/unzzip
+[67/73] Linking C executable bins/unzzip-big
+[68/73] Linking C executable bins/unzzip-mix
+[69/73] Linking C executable bins/unzip-mem
+[70/73] Linking C executable bins/zzip
+[71/73] Linking C executable test/zzipself
+[72/73] Generating test0.zip
+FAILED: [code=127] test/test0.zip test/test.zip /build/work/zziplib/build/build/test/test0.zip /build/work/zziplib/build/build/test/test.zip 
+cd /build/work/zziplib/build/build/test && /usr/bin/bash -c "test -d tmp || mkdir tmp" && /usr/bin/cp /build/work/zziplib/build/test/README tmp/README && /usr/bin/bash -c "cd tmp && MKZIP-NOTFOUND ../test0.zip README" && /usr/bin/cp test0.zip test.zip
+/usr/bin/bash: line 1: MKZIP-NOTFOUND: command not found
+[73/73] Linking C executable test/zzipsetstub
+ninja: build stopped: subcommand failed.
+emperor-build: zziplib: build failed

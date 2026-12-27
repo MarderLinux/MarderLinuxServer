@@ -1,0 +1,4 @@
+status: ok
+version: 2.08-1
+package: epub2txt-2.08-1-x86_64.emperor.tar.zst, 65524 bytes, 3 files
+program: /usr/bin/epub2txt --version gives 0: epub2txt version 2.08

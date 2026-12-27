@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: knavalbattle-26.08.3-1-x86_64.emperor.tar.zst, 1737176 bytes, 134 files
-program: /usr/bin/knavalbattle --version gives 134: 
+program: /usr/bin/knavalbattle --version gives 6: 

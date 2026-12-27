@@ -1,18 +1,4 @@
-status: failed
+status: ok
 version: 2.3-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-echo "Nothing to build."
-Nothing to build.
-perl Makefile.pl -install -prefix "/usr"
-Attempt to call missing import method with arguments ("catfile" ...) via package "File::Spec" (Perhaps you forgot to load the package?) at Makefile.pl line 31.
-ERROR: you should create installation directory first (destdir + prefix):
-  mkdir -p /build/work/abi-compliance-checker/stage/usr
-Using DESTDIR environment variable
-make: *** [Makefile:9: install] Error 1
-emperor-build: abi-compliance-checker: build failed
+package: abi-compliance-checker-2.3-1-x86_64.emperor.tar.zst, 182024 bytes, 29 files
+program: /usr/bin/abi-compliance-checker --version gives 0: ABI Compliance Checker (ABICC) 2.3

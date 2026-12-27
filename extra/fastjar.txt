@@ -1,0 +1,5 @@
+status: ok
+version: 0.98-1
+package: fastjar-0.98-1-x86_64.emperor.tar.zst, 82510 bytes, 6 files
+program: /usr/bin/fastjar --version gives 0: jar (fastjar) 0.98
+program: /usr/bin/grepjar --version gives 0: grepjar (fastjar) 0.98

@@ -1,0 +1,3 @@
+status: ok
+version: 2.1.0-1
+package: libspatialindex-2.1.0-1-x86_64.emperor.tar.zst, 426878 bytes, 39 files

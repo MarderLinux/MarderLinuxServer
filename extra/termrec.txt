@@ -1,0 +1,124 @@
+status: failed
+version: 0.19-1
+failed at: test in a clean system
+
+config.status: creating _stdint.h : _TERMREC__STDINT_H
+config.status: executing tests/atconfig commands
+make  all-recursive
+make[1]: Entering directory '/build/work/termrec/build'
+Making all in .
+make[2]: Entering directory '/build/work/termrec/build'
+  CC       sys/unix/ttysize.lo
+  POD      doc/libtty.3
+  POD      doc/libttyrec.3
+  POD      doc/termrec.1
+/bin/sh: line 1: git: command not found
+/bin/sh: line 1: git: command not found
+/bin/sh: line 1: git: command not found
+  POD      doc/termplay.1
+/bin/sh: line 1: git: command not found
+  POD      doc/termtime.1
+/bin/sh: line 1: git: command not found
+  POD      doc/termcat.1
+/bin/sh: line 1: git: command not found
+  CC       rec/termrec.o
+  CC       rec/pty.o
+  CC       sys/debuglog.lo
+  CC       sys/unix/utils.lo
+  CC       sys/asprintf.lo
+  CC       common/open_out.lo
+  CC       common/args.lo
+  CC       common/rec_args.lo
+  CC       libstream/compress.lo
+  CC       libstream/stream.lo
+  CC       libstream/url_curl.lo
+  CC       libstream/url_file.lo
+  CC       libstream/url_tcp.lo
+  CC       libstream/url_telnet.lo
+  CC       libstream/url_termcast.lo
+  CC       libstream/prefix.lo
+  CC       libtty/tty.lo
+  CC       libtty/charsets.lo
+  CC       libtty/wcwidth.lo
+  CC       libtty/colors.lo
+  CC       libtty/formats.lo
+  CC       libtty/timeline.lo
+  CC       libtty/files.lo
+  CC       libtty/vtredir.lo
+  CC       libtty/asciicast.lo
+  CC       libtty/dosrecorder.lo
+  CCLD     libttyutils.la
+  CC       play/termplay.o
+  CC       play/player.o
+  CC       time/termtime.o
+  CC       cat/termcat.o
+  CCLD     libcompat.la
+  CCLD     libcommon.la
+  CCLD     libutils.la
+  CCLD     libtty.la
+  CCLD     termrec
+  CCLD     termplay
+  CCLD     termtime
+  CCLD     termcat
+make[2]: Leaving directory '/build/work/termrec/build'
+Making all in tests
+make[2]: Entering directory '/build/work/termrec/build/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/termrec/build/tests'
+make[1]: Leaving directory '/build/work/termrec/build'
+Making install in .
+make[1]: Entering directory '/build/work/termrec/build'
+make[2]: Entering directory '/build/work/termrec/build'
+ /usr/bin/mkdir -p '/build/work/termrec/stage/usr/include'
+ /usr/bin/mkdir -p '/build/work/termrec/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/termrec/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/termrec/stage/usr/share/man/man3'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libtty.la '/build/work/termrec/stage/usr/lib'
+ /usr/bin/install -c -m 644 libtty/tty.h libtty/ttyrec.h '/build/work/termrec/stage/usr/include'
+ /usr/bin/install -c -m 644 doc/termrec.1 doc/termplay.1 doc/termtime.1 doc/termcat.1 '/build/work/termrec/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 doc/libtty.3 doc/libttyrec.3 '/build/work/termrec/stage/usr/share/man/man3'
+libtool: install: /usr/bin/install -c .libs/libtty.so.1.0.0 /build/work/termrec/stage/usr/lib/libtty.so.1.0.0
+libtool: install: (cd /build/work/termrec/stage/usr/lib && { ln -s -f libtty.so.1.0.0 libtty.so.1 || { rm -f libtty.so.1 && ln -s libtty.so.1.0.0 libtty.so.1; }; })
+libtool: install: (cd /build/work/termrec/stage/usr/lib && { ln -s -f libtty.so.1.0.0 libtty.so || { rm -f libtty.so && ln -s libtty.so.1.0.0 libtty.so; }; })
+libtool: install: /usr/bin/install -c .libs/libtty.lai /build/work/termrec/stage/usr/lib/libtty.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+ /usr/bin/mkdir -p '/build/work/termrec/stage/usr/bin'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c termrec termplay termtime termcat '/build/work/termrec/stage/usr/bin'
+libtool: warning: 'libtty.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/termrec /build/work/termrec/stage/usr/bin/termrec
+libtool: warning: 'libtty.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/termplay /build/work/termrec/stage/usr/bin/termplay
+libtool: warning: 'libtty.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/termtime /build/work/termrec/stage/usr/bin/termtime
+libtool: warning: 'libtty.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/termcat /build/work/termrec/stage/usr/bin/termcat
+make[2]: Leaving directory '/build/work/termrec/build'
+make[1]: Leaving directory '/build/work/termrec/build'
+Making install in tests
+make[1]: Entering directory '/build/work/termrec/build/tests'
+make[2]: Entering directory '/build/work/termrec/build/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/termrec/build/tests'
+make[1]: Leaving directory '/build/work/termrec/build/tests'
+/build/output/termrec-0.19-1-x86_64.emperor.tar.zst
+== test in a clean system
+  bzip2 1.0.8-1
+  zlib 1.4-1
+  termrec 0.19-1
+3 packages, 0.2 MB to fetch at most
+Installing bzip2 1.0.8-1
+Installing zlib 1.4-1
+Installing termrec 0.19-1
+Installed without conflicts.
+missing library: /usr/bin/termcat
+/usr/bin/termcat: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+missing library: /usr/bin/termplay
+/usr/bin/termplay: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+missing library: /usr/bin/termrec
+/usr/bin/termrec: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+missing library: /usr/bin/termtime
+/usr/bin/termtime: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libtty.so.1.0.0
+/usr/lib/libtty.so.1.0.0: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

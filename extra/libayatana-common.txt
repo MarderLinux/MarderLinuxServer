@@ -61,7 +61,7 @@ CMake Warning at tests/CMakeLists.txt:1 (find_package):
 -- Build GObjectIntrospection: YES
 -- Build Vala bindings: YES
 -- Build with Lomiri features: OFF
--- Configuring done (0.6s)
+-- Configuring done (0.4s)
 -- Generating done (0.0s)
 -- Build files have been written to: /build/work/libayatana-common/build/build
 [1/146] cd /build/work/libayatana-common/build/build/data && true
@@ -75,16 +75,15 @@ CMake Warning at tests/CMakeLists.txt:1 (find_package):
 [9/146] Generating ast.gmo
 [10/146] Generating az.gmo
 [11/146] Generating be.gmo
-[12/146] Generating bem.gmo
-[13/146] Building CXX object tests/CMakeFiles/tst_utils.dir/tst_utils.cpp.o
+[12/146] Building CXX object tests/CMakeFiles/tst_utils.dir/tst_utils.cpp.o
 FAILED: [code=1] tests/CMakeFiles/tst_utils.dir/tst_utils.cpp.o 
 /usr/bin/c++ -DGETTEXT_PACKAGE=\"ayatana-common\" -DLOCALEDIR=\"/usr/share/locale\" -DSCHEMA_DIR=\"/build/work/libayatana-common/build/build/tests\" -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -I/build/work/libayatana-common/build/src -O2 -pipe -O3 -DNDEBUG   -Wall -MD -MT tests/CMakeFiles/tst_utils.dir/tst_utils.cpp.o -MF tests/CMakeFiles/tst_u
 /build/work/libayatana-common/build/tests/tst_utils.cpp:18:10: fatal error: gtest/gtest.h: No such file or directory
    18 | #include <gtest/gtest.h>
       |          ^~~~~~~~~~~~~~~
 compilation terminated.
+[13/146] Generating bem.gmo
 [14/146] Generating bg.gmo
-[15/146] Generating bn.gmo
-[16/146] Building C object src/CMakeFiles/ayatana-common.dir/utils.c.o
+[15/146] Building C object src/CMakeFiles/ayatana-common.dir/utils.c.o
 ninja: build stopped: subcommand failed.
 emperor-build: libayatana-common: build failed

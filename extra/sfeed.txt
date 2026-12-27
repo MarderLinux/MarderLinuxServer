@@ -1,0 +1,13 @@
+status: failed
+version: 2.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+c99 -o sfeed.o -c sfeed.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+make: c99: No such file or directory
+make: *** [Makefile:114: sfeed.o] Error 127
+emperor-build: sfeed: build failed

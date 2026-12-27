@@ -1,0 +1,124 @@
+status: failed
+version: 6-1
+failed at: build
+
+                 from ./u.h:38,
+                 from atoll.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC atnotify.c
+CC await.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from atnotify.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from await.c:2:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC cistrcmp.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from cistrcmp.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC cistrncmp.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from cistrncmp.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC cistrstr.c
+CC cleanname.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from cistrstr.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from cleanname.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC create.c
+CC ctime.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from create.c:2:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from ctime.c:33:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC dial.c
+CC dirfstat.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from dial.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from dirfstat.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC dirfwstat.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from dirfwstat.c:2:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC dirmodefmt.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from dirmodefmt.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC dirread.c
+CC dirstat.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from dirread.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from dirstat.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC dirwstat.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
+                 from dirwstat.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+dirread.c: In function 'mygetdents':
+dirread.c:13:16: error: implicit declaration of function 'getdents'; did you mean 'mygetdents'? [-Wimplicit-function-declaration]
+   13 |         return getdents(fd, buf, n);
+      |                ^~~~~~~~
+      |                mygetdents
+make[1]: *** [Makefile:225: dirread.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+make[1]: Leaving directory '/build/work/9base/build/lib9'
+make: *** [Makefile:63: all] Error 2
+emperor-build: 9base: build failed

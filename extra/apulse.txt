@@ -15,7 +15,7 @@ failed at: build
 --   Found alsa, version 1.2.16.1
 -- Checking for module 'libpulse>=5.0'
 --   Found libpulse, version 17.0
--- Configuring done (0.3s)
+-- Configuring done (0.4s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -28,7 +28,7 @@ CMake Warning (unused-cli):
 -- Build files have been written to: /build/work/apulse/build/build
 [1/25] Building C object CMakeFiles/pulse.dir/src/apulse-context.c.o
 FAILED: [code=1] CMakeFiles/pulse.dir/src/apulse-context.c.o 
-/usr/bin/cc -Dpulse_EXPORTS -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -std=gnu99 -Wall -fPIC -fvisibility=hidden -Werror=implicit-function-declaration -pthread -DCONFIG_TRACE_LEVEL=0 -DCONFIG_LOG_TO_STDERR=0 -O3 -DNDEBUG -fPIC -MD -MT CMakeFiles/pulse.dir/src/apulse-context.c.o -MF CMakeFiles/pulse.dir/src/apulse-context.c.o.d -o CMakeFiles/pulse.dir/src/apulse-context.c.o -c /
+/usr/bin/cc -Dpulse_EXPORTS -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -std=gnu99 -Wall -fPIC -fvisibility=hidden -Werror=implicit-function-declaration -pthread -DCONFIG_TRACE_LEVEL=0 -DCONFIG_LOG_TO_STDERR=0 -O3 -DNDEBUG -fPIC -MD -MT CMake
 /build/work/apulse/build/src/apulse-context.c:83:1: error: conflicting types for 'pa_context_errno'; have 'int(pa_context *)'
    83 | pa_context_errno(pa_context *c)
       | ^~~~~~~~~~~~~~~~

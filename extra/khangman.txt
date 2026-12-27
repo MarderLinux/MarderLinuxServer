@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
-package: khangman-26.08.3-1-x86_64.emperor.tar.zst, 7008537 bytes, 230 files
-program: /usr/bin/khangman --version gives 134: 
+package: khangman-26.08.3-1-x86_64.emperor.tar.zst, 7011508 bytes, 230 files
+program: /usr/bin/khangman --version gives 6: 

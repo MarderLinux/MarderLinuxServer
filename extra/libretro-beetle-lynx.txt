@@ -1,0 +1,3 @@
+status: ok
+version: 0git20241021-1
+package: libretro-beetle-lynx-0git20241021-1-x86_64.emperor.tar.zst, 107765 bytes, 2 files

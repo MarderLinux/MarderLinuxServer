@@ -1,16 +1,4 @@
-status: failed
+status: ok
 version: 0.2.17-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-flex xmlindent.yy
-gcc -Wall -g error.c indent.c buffer.c main.c -o xmlindent -lfl
-mkdir -p /usr/bin
-mkdir -p /usr/share/man/man1
-install -m555 xmlindent /usr/bin/xmlindent
-install -m444 xmlindent.1 /usr/share/man/man1/xmlindent.1
-emperor-build: xmlindent: the package is empty
+package: xmlindent-0.2.17-1-x86_64.emperor.tar.zst, 21194 bytes, 3 files
+program: /usr/bin/xmlindent --version gives 1: /usr/bin/xmlindent: invalid option -- '-'

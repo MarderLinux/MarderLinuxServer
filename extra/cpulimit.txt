@@ -1,0 +1,37 @@
+status: failed
+version: 0.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file src/cpulimit.c
+patching file src/process_group.c
+patching file src/Makefile
+patching file tests/busy.c
+cd src && make all
+make[1]: Entering directory '/build/work/cpulimit/build/src'
+cc -c list.c -O2 -pipe -D_GNU_SOURCE
+cc -c process_iterator.c -O2 -pipe -D_GNU_SOURCE
+cc -c process_group.c -O2 -pipe -D_GNU_SOURCE
+cc -o cpulimit cpulimit.c list.o process_iterator.o process_group.o -O2 -pipe -D_GNU_SOURCE
+cpulimit.c:45:18: warning: extra tokens at end of '#ifdef' directive
+   45 | #ifdef __APPLE__ || __FREEBSD__
+      |                  ^~
+make[1]: Leaving directory '/build/work/cpulimit/build/src'
+cd tests && make all
+make[1]: Entering directory '/build/work/cpulimit/build/tests'
+cc -o busy busy.c -lpthread -O2 -pipe
+cc -I../src -o process_iterator_test process_iterator_test.c ../src/list.o ../src/process_iterator.o ../src/process_group.o -lpthread -O2 -pipe
+process_iterator_test.c:31:18: warning: extra tokens at end of '#ifdef' directive
+   31 | #ifdef __APPLE__ || __FREEBSD__
+      |                  ^~
+make[1]: Leaving directory '/build/work/cpulimit/build/tests'
+cd src && make install
+make[1]: Entering directory '/build/work/cpulimit/build/src'
+make[1]: *** No rule to make target 'install'.  Stop.
+make[1]: Leaving directory '/build/work/cpulimit/build/src'
+make: *** [Makefile:4: install] Error 2
+emperor-build: cpulimit: build failed

@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: kbreakout-26.08.3-1-x86_64.emperor.tar.zst, 3155691 bytes, 161 files
-program: /usr/bin/kbreakout --version gives 134: 
+program: /usr/bin/kbreakout --version gives 6: 

@@ -1,0 +1,124 @@
+status: failed
+version: 1.1.4-1
+failed at: test in a clean system
+
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O2 -D LIBPOSTAL_EXPORTS  -version-info 1:1:0 -no-undefined -L/usr/local/lib -o libpostal.la -rpath /usr/lib libpostal_la-strndup.lo libpostal_la-libpostal.lo libpost
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o address_parser_train address_parser_train-strndup.o address_parser_train-address_parser_train.o address_parser_train-address_parser.o addres
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o address_parser_test address_parser_test-strndup.o address_parser_test-address_parser_test.o address_parser_test-address_parser.o address_par
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o language_classifier_train language_classifier_train-strndup.o language_classifier_train-language_classifier_train.o language_classifier_trai
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o language_classifier_train language_classifier_train-strndup.o language_classifier_train-language_classifier_train.o language_classifier_train-language_classifier.o language_classifier_tra
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o address_parser_test address_parser_test-strndup.o address_parser_test-address_parser_test.o address_parser_test-address_parser.o address_parser_test-address_parser_io.o address_parser_tes
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o address_parser_train address_parser_train-strndup.o address_parser_train-address_parser_train.o address_parser_train-address_parser.o address_parser_train-address_parser_io.o address_pars
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/libpostal_la-strndup.o .libs/libpostal_la-libpostal.o .libs/libpostal_la-expand.o .libs/libpostal_la-address_dictionary.o .libs/libpostal_la-transliterate.o .libs/libpostal_la-tokens.o .libs/libpostal_la-trie.o .libs/libpostal_la-trie_search.o .libs/libpostal_la-trie_utils.o .libs/libpostal_la-string_utils.o .libs/libpostal_la-file_utils.o utf8proc/.l
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o language_classifier language_classifier-strndup.o language_classifier-language_classifier_cli.o language_classifier-language_classifier.o la
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o language_classifier_test language_classifier_test-strndup.o language_classifier_test-language_classifier_test.o language_classifier_test-lan
+libtool: link: (cd ".libs" && rm -f "libpostal.so.1" && ln -s "libpostal.so.1.0.1" "libpostal.so.1")
+libtool: link: (cd ".libs" && rm -f "libpostal.so" && ln -s "libpostal.so.1.0.1" "libpostal.so")
+libtool: link: ( cd ".libs" && rm -f "libpostal.la" && ln -s "../libpostal.la" "libpostal.la" )
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o libpostal libpostal-strndup.o libpostal-main.o libpostal-json_encode.o libpostal-file_utils.o libpostal-string_utils.o utf8proc/libpostal-ut
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o bench bench-bench.o libpostal.la libscanner.la  -lm 
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o language_classifier_test language_classifier_test-strndup.o language_classifier_test-language_classifier_test.o language_classifier_test-language_classifier.o language_classifier_test-lan
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o language_classifier language_classifier-strndup.o language_classifier-language_classifier_cli.o language_classifier-language_classifier.o language_classifier-language_features.o language_
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o .libs/libpostal libpostal-strndup.o libpostal-main.o libpostal-json_encode.o libpostal-file_utils.o libpostal-string_utils.o utf8proc/libpostal-utf8proc.o  -L/usr/local/lib ./.libs/libpos
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o .libs/bench bench-bench.o  -L/usr/local/lib ./.libs/libpostal.so ./.libs/libscanner.a -lm
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o address_parser address_parser-strndup.o address_parser-address_parser_cli.o address_parser-json_encode.o linenoise/address_parser-linenoise.
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3   -L/usr/local/lib -o near_dupe_test near_dupe_test-strndup.o near_dupe_test-near_dupe_test.o near_dupe_test-string_utils.o utf8proc/near_dupe_test-utf8proc.o lib
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o .libs/address_parser address_parser-strndup.o address_parser-address_parser_cli.o address_parser-json_encode.o linenoise/address_parser-linenoise.o address_parser-string_utils.o utf8proc/
+libtool: link: gcc -Wall -Wextra -Wno-unused-function -Wformat -Werror=format-security -Winit-self -Wno-sign-compare -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -mfpmath=sse -msse2 -DUSE_SSE -O2 -pipe -O3 -o .libs/near_dupe_test near_dupe_test-strndup.o near_dupe_test-near_dupe_test.o near_dupe_test-string_utils.o utf8proc/near_dupe_test-utf8proc.o  -L/usr/local/lib ./.libs/libpostal.so -lm
+make[2]: Leaving directory '/build/work/libpostal/build/src'
+Making all in test
+make[2]: Entering directory '/build/work/libpostal/build/test'
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT test_libpostal-test.o -MD -MP -MF .deps/test_libpostal-test.Tpo -c -o test_libpostal-test.o `test -f 'test.c' || echo './'`test.c
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT test_libpostal-test_expand.o -MD -MP -MF .deps/test_libpostal-test_expand.Tpo -c -o test_libpostal-test_expand.o `test -f 'test_expand.c' || echo './'`test_expand.
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT test_libpostal-test_parser.o -MD -MP -MF .deps/test_libpostal-test_parser.Tpo -c -o test_libpostal-test_parser.o `test -f 'test_parser.c' || echo './'`test_parser.
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT test_libpostal-test_transliterate.o -MD -MP -MF .deps/test_libpostal-test_transliterate.Tpo -c -o test_libpostal-test_transliterate.o `test -f 'test_transliterate.
+In file included from ../src/sparse_matrix.h:46,
+                 from ../src/averaged_perceptron.h:27,
+                 from ../src/address_parser.h:52,
+                 from test_parser.c:8:
+../src/matrix.h:21:2: warning: #warning "No CBLAS" [-Wcpp]
+   21 | #warning "No CBLAS"
+      |  ^~~~~~~
+mv -f .deps/test_libpostal-test.Tpo .deps/test_libpostal-test.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT test_libpostal-test_numex.o -MD -MP -MF .deps/test_libpostal-test_numex.Tpo -c -o test_libpostal-test_numex.o `test -f 'test_numex.c' || echo './'`test_numex.c
+mv -f .deps/test_libpostal-test_transliterate.Tpo .deps/test_libpostal-test_transliterate.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT test_libpostal-test_trie.o -MD -MP -MF .deps/test_libpostal-test_trie.Tpo -c -o test_libpostal-test_trie.o `test -f 'test_trie.c' || echo './'`test_trie.c
+mv -f .deps/test_libpostal-test_numex.Tpo .deps/test_libpostal-test_numex.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT test_libpostal-test_string_utils.o -MD -MP -MF .deps/test_libpostal-test_string_utils.Tpo -c -o test_libpostal-test_string_utils.o `test -f 'test_string_utils.c' |
+mv -f .deps/test_libpostal-test_trie.Tpo .deps/test_libpostal-test_trie.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT test_libpostal-test_crf_context.o -MD -MP -MF .deps/test_libpostal-test_crf_context.Tpo -c -o test_libpostal-test_crf_context.o `test -f 'test_crf_context.c' || ec
+mv -f .deps/test_libpostal-test_expand.Tpo .deps/test_libpostal-test_expand.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/utf8proc/test_libpostal-utf8proc.o -MD -MP -MF ../src/utf8proc/.deps/test_libpostal-utf8proc.Tpo -c -o ../src/utf8proc/test_libpostal-utf8proc.o `test -f '.
+In file included from ../src/crf_context.h:20,
+                 from ../src/crf_context.c:1,
+                 from test_crf_context.c:8:
+../src/matrix.h:21:2: warning: #warning "No CBLAS" [-Wcpp]
+   21 | #warning "No CBLAS"
+      |  ^~~~~~~
+../src/crf_context.c:296:12: warning: 'double_matrix_get_row' is static but used in inline function 'exp_state_trans_score_all' which is not static
+  296 |     return double_matrix_get_row(self->exp_state_trans, t);
+      |            ^~~~~~~~~~~~~~~~~~~~~
+mv -f .deps/test_libpostal-test_string_utils.Tpo .deps/test_libpostal-test_string_utils.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/test_libpostal-trie.o -MD -MP -MF ../src/.deps/test_libpostal-trie.Tpo -c -o ../src/test_libpostal-trie.o `test -f '../src/trie.c' || echo './'`../src/trie.
+mv -f .deps/test_libpostal-test_parser.Tpo .deps/test_libpostal-test_parser.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/test_libpostal-trie_search.o -MD -MP -MF ../src/.deps/test_libpostal-trie_search.Tpo -c -o ../src/test_libpostal-trie_search.o `test -f '../src/trie_search.
+mv -f .deps/test_libpostal-test_crf_context.Tpo .deps/test_libpostal-test_crf_context.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/test_libpostal-transliterate.o -MD -MP -MF ../src/.deps/test_libpostal-transliterate.Tpo -c -o ../src/test_libpostal-transliterate.o `test -f '../src/transl
+mv -f ../src/utf8proc/.deps/test_libpostal-utf8proc.Tpo ../src/utf8proc/.deps/test_libpostal-utf8proc.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/test_libpostal-numex.o -MD -MP -MF ../src/.deps/test_libpostal-numex.Tpo -c -o ../src/test_libpostal-numex.o `test -f '../src/numex.c' || echo './'`../src/n
+mv -f ../src/.deps/test_libpostal-trie_search.Tpo ../src/.deps/test_libpostal-trie_search.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/test_libpostal-features.o -MD -MP -MF ../src/.deps/test_libpostal-features.Tpo -c -o ../src/test_libpostal-features.o `test -f '../src/features.c' || echo '
+mv -f ../src/.deps/test_libpostal-trie.Tpo ../src/.deps/test_libpostal-trie.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/test_libpostal-strndup.o -MD -MP -MF ../src/.deps/test_libpostal-strndup.Tpo -c -o ../src/test_libpostal-strndup.o `test -f '../src/strndup.c' || echo './'`
+mv -f ../src/.deps/test_libpostal-strndup.Tpo ../src/.deps/test_libpostal-strndup.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/test_libpostal-file_utils.o -MD -MP -MF ../src/.deps/test_libpostal-file_utils.Tpo -c -o ../src/test_libpostal-file_utils.o `test -f '../src/file_utils.c' |
+mv -f ../src/.deps/test_libpostal-features.Tpo ../src/.deps/test_libpostal-features.Po
+gcc -DHAVE_CONFIG_H -I.. -I/usr/local/include    -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -MT ../src/test_libpostal-string_utils.o -MD -MP -MF ../src/.deps/test_libpostal-string_utils.Tpo -c -o ../src/test_libpostal-string_utils.o `test -f '../src/string_ut
+mv -f ../src/.deps/test_libpostal-file_utils.Tpo ../src/.deps/test_libpostal-file_utils.Po
+mv -f ../src/.deps/test_libpostal-numex.Tpo ../src/.deps/test_libpostal-numex.Po
+mv -f ../src/.deps/test_libpostal-transliterate.Tpo ../src/.deps/test_libpostal-transliterate.Po
+mv -f ../src/.deps/test_libpostal-string_utils.Tpo ../src/.deps/test_libpostal-string_utils.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR='"/usr/share/libpostal"' -g  -L/usr/local/lib -o test_libpostal test_libpostal-test.o test_libpostal-test_expand.o test_libpostal-test_parser.o test_libpostal-test_transliterate.o test_libpostal-te
+libtool: link: gcc -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -O3 -Wfloat-equal -Wpointer-arith -std=gnu99 -DLIBPOSTAL_DATA_DIR=\"/usr/share/libpostal\" -g -o .libs/test_libpostal test_libpostal-test.o test_libpostal-test_expand.o test_libpostal-test_parser.o test_libpostal-test_transliterate.o test_libpostal-test_numex.o test_libpostal-test_trie.o te
+make[2]: Leaving directory '/build/work/libpostal/build/test'
+make[2]: Entering directory '/build/work/libpostal/build'
+make[2]: Leaving directory '/build/work/libpostal/build'
+make[1]: Leaving directory '/build/work/libpostal/build'
+Making install in src
+make[1]: Entering directory '/build/work/libpostal/build/src'
+make[2]: Entering directory '/build/work/libpostal/build/src'
+ /usr/bin/mkdir -p '/build/work/libpostal/stage/usr/bin'
+ /usr/bin/install -c libpostal_data '/build/work/libpostal/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/libpostal/stage/usr/include/libpostal'
+ /usr/bin/mkdir -p '/build/work/libpostal/stage/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libpostal.la '/build/work/libpostal/stage/usr/lib'
+ /usr/bin/install -c -m 644 libpostal.h '/build/work/libpostal/stage/usr/include/libpostal'
+libtool: install: /usr/bin/install -c .libs/libpostal.so.1.0.1 /build/work/libpostal/stage/usr/lib/libpostal.so.1.0.1
+libtool: install: (cd /build/work/libpostal/stage/usr/lib && { ln -s -f libpostal.so.1.0.1 libpostal.so.1 || { rm -f libpostal.so.1 && ln -s libpostal.so.1.0.1 libpostal.so.1; }; })
+libtool: install: (cd /build/work/libpostal/stage/usr/lib && { ln -s -f libpostal.so.1.0.1 libpostal.so || { rm -f libpostal.so && ln -s libpostal.so.1.0.1 libpostal.so; }; })
+libtool: install: /usr/bin/install -c .libs/libpostal.lai /build/work/libpostal/stage/usr/lib/libpostal.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[2]: Leaving directory '/build/work/libpostal/build/src'
+make[1]: Leaving directory '/build/work/libpostal/build/src'
+Making install in test
+make[1]: Entering directory '/build/work/libpostal/build/test'
+make[2]: Entering directory '/build/work/libpostal/build/test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libpostal/build/test'
+make[1]: Leaving directory '/build/work/libpostal/build/test'
+make[1]: Entering directory '/build/work/libpostal/build'
+make[2]: Entering directory '/build/work/libpostal/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libpostal/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libpostal.pc '/build/work/libpostal/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/libpostal/build'
+make[1]: Leaving directory '/build/work/libpostal/build'
+/build/output/libpostal-1.1.4-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libpostal 1.1.4-1
+1 packages, 0.0 MB to fetch at most
+Installing libpostal 1.1.4-1
+Installed without conflicts.
+missing program: /usr/bin/libpostal_data needs /bin/sh
+Add the packages with these files to depends.

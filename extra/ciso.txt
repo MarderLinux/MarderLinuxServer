@@ -1,0 +1,14 @@
+status: failed
+version: 1.0.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file ciso.h
+Hunk #1 FAILED at 28 (different line endings).
+1 out of 1 hunk FAILED -- saving rejects to file ciso.h.rej
+patching file ciso.c
+emperor-build: ciso: build failed

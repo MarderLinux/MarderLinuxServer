@@ -1,0 +1,4 @@
+status: ok
+version: 1.10-1
+package: clamsmtp-1.10-1-x86_64.emperor.tar.zst, 30573 bytes, 4 files
+program: /usr/bin/clamsmtpd --version gives 2: /usr/bin/clamsmtpd: invalid option -- '-'

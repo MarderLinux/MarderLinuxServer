@@ -1,0 +1,32 @@
+status: failed
+version: 0git20180315-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libcap-ng 1.0-1
+  libnl 3.12.0-1
+  lz4 1.11.1-1
+  lzo 2.10-1
+  pam 1.7.4-2
+  openvpn 2.7.10-1
+6 packages, 1.8 MB to fetch at most
+Fetching libcap-ng 1.0-1
+Fetching libnl 3.12.0-1
+Fetching lz4 1.11.1-1
+Fetching lzo 2.10-1
+Fetching pam 1.7.4-2
+Fetching openvpn 2.7.10-1
+Installing libcap-ng 1.0-1
+Installing libnl 3.12.0-1
+Installing lz4 1.11.1-1
+Installing lzo 2.10-1
+Installing pam 1.7.4-2
+Installing openvpn 2.7.10-1
+== sources
+== build
+Building for Linux
+cc -O2 -pipe -std=c99 -D_POSIX_C_SOURCE=200809L -fstack-protector-strong -fPIC -shared -o openvpn-plugin-auth-script.so openvpn-plugin-auth-script.c
+Building for Linux
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: openvpn-auth-script: build failed

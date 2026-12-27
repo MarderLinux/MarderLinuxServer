@@ -1,0 +1,5 @@
+status: ok
+version: 1.0.1-1
+package: plfit-1.0.1-1-x86_64.emperor.tar.zst, 60553 bytes, 12 files
+program: /usr/bin/plfit --version gives 1: Invalid option `--'
+program: /usr/bin/plgen --version gives 1: Invalid option `--'

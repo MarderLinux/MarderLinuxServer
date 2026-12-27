@@ -1,0 +1,20 @@
+status: failed
+version: 1.04-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc cutter.c -o cutter
+cutter.c: In function 'send_rst':
+cutter.c:398:18: error: implicit declaration of function 'time' [-Wimplicit-function-declaration]
+  398 |         tstart = time(0);
+      |                  ^~~~
+cutter.c:57:1: note: 'time' is defined in header '<time.h>'; this is probably fixable by adding '#include <time.h>'
+   56 | #include <errno.h>
+  +++ |+#include <time.h>
+   57 | 
+make: *** [Makefile:2: cutter] Error 1
+emperor-build: cutter: build failed

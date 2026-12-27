@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.11-1
+package: libnumbertext-1.0.11-1-x86_64.emperor.tar.zst, 203016 bytes, 58 files
+program: /usr/bin/spellout --version gives 0: 

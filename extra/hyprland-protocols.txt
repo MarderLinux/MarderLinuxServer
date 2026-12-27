@@ -1,0 +1,3 @@
+status: ok
+version: 0.7.0-1
+package: hyprland-protocols-0.7.0-1-x86_64.emperor.tar.zst, 9485 bytes, 10 files

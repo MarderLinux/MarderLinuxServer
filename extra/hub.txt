@@ -1,0 +1,81 @@
+status: failed
+version: 2.14.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  go 1.27.5-1
+1 packages, 60.3 MB to fetch at most
+Fetching go 1.27.5-1
+Installing go 1.27.5-1
+== sources
+== build
+patching file Makefile
+patching file go.mod
+patching file go.sum
+go: inconsistent vendoring in /build/work/hub/build:
+	github.com/BurntSushi/toml@v0.3.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/atotto/clipboard@v0.0.0-20171229224153-bc5958e1c833: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/bmizerany/assert@v0.0.0-20160611221934-b7ed37b82869: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kballard/go-shellquote@v0.0.0-20170619183022-cd60e84ee657: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mattn/go-colorable@v0.0.9: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mattn/go-isatty@v0.0.3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mitchellh/go-homedir@v0.0.0-20161203194507-b8bc1bf76747: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/russross/blackfriday@v0.0.0-20180526075726-670777b536d3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/crypto@v0.0.0-20190308221718-c2843e01d9a2: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/net@v0.0.0-20191002035440-2ec189313ef0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	gopkg.in/yaml.v2@v2.0.0-20190319135612-7b8349ac747c: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kr/pretty@v0.0.0-20160823170715-cfb55aafdaf3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kr/text@v0.0.0-20160504234017-7cafcd837844: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/shurcooL/sanitized_anchor_name@v0.0.0-20170918181015-86672fcb3f95: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/sys@v0.22.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/text@v0.3.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+
+	To ignore the vendor directory, use -mod=readonly or -mod=mod.
+	To sync the vendor directory, run:
+		go mod vendor
+go: inconsistent vendoring in /build/work/hub/build:
+	github.com/BurntSushi/toml@v0.3.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/atotto/clipboard@v0.0.0-20171229224153-bc5958e1c833: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/bmizerany/assert@v0.0.0-20160611221934-b7ed37b82869: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kballard/go-shellquote@v0.0.0-20170619183022-cd60e84ee657: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mattn/go-colorable@v0.0.9: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mattn/go-isatty@v0.0.3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mitchellh/go-homedir@v0.0.0-20161203194507-b8bc1bf76747: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/russross/blackfriday@v0.0.0-20180526075726-670777b536d3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/crypto@v0.0.0-20190308221718-c2843e01d9a2: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/net@v0.0.0-20191002035440-2ec189313ef0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	gopkg.in/yaml.v2@v2.0.0-20190319135612-7b8349ac747c: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kr/pretty@v0.0.0-20160823170715-cfb55aafdaf3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kr/text@v0.0.0-20160504234017-7cafcd837844: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/shurcooL/sanitized_anchor_name@v0.0.0-20170918181015-86672fcb3f95: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/sys@v0.22.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/text@v0.3.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+
+	To ignore the vendor directory, use -mod=readonly or -mod=mod.
+	To sync the vendor directory, run:
+		go mod vendor
+script/build -o bin/hub
+go: inconsistent vendoring in /build/work/hub/build:
+	github.com/BurntSushi/toml@v0.3.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/atotto/clipboard@v0.0.0-20171229224153-bc5958e1c833: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/bmizerany/assert@v0.0.0-20160611221934-b7ed37b82869: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kballard/go-shellquote@v0.0.0-20170619183022-cd60e84ee657: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mattn/go-colorable@v0.0.9: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mattn/go-isatty@v0.0.3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/mitchellh/go-homedir@v0.0.0-20161203194507-b8bc1bf76747: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/russross/blackfriday@v0.0.0-20180526075726-670777b536d3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/crypto@v0.0.0-20190308221718-c2843e01d9a2: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/net@v0.0.0-20191002035440-2ec189313ef0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	gopkg.in/yaml.v2@v2.0.0-20190319135612-7b8349ac747c: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kr/pretty@v0.0.0-20160823170715-cfb55aafdaf3: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/kr/text@v0.0.0-20160504234017-7cafcd837844: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	github.com/shurcooL/sanitized_anchor_name@v0.0.0-20170918181015-86672fcb3f95: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/sys@v0.22.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+	golang.org/x/text@v0.3.0: is explicitly required in go.mod, but not marked as explicit in vendor/modules.txt
+
+	To ignore the vendor directory, use -mod=readonly or -mod=mod.
+	To sync the vendor directory, run:
+		go mod vendor
+make: *** [Makefile:52: bin/hub] Error 1
+emperor-build: hub: build failed

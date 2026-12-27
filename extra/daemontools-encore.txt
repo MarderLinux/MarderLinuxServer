@@ -1,0 +1,124 @@
+status: failed
+version: 1.11-1
+failed at: build
+
+./compile error_str.c
+./compile fd_copy.c
+./compile fd_move.c
+./choose cl trymkffo hasmkffo.h1 hasmkffo.h2 > hasmkffo.h
+./choose cl tryflock hasflock.h1 hasflock.h2 > hasflock.h
+./compile ndelay_off.c
+./compile ndelay_on.c
+./compile open_append.c
+./compile open_read.c
+./compile open_trunc.c
+./compile open_write.c
+./compile openreadclose.c
+./compile pathexec_env.c
+./compile pathexec_run.c
+./compile chkshsgr.c
+./compile readclose.c
+./compile seek_set.c
+./compile sgetopt.c
+./compile sig.c
+./choose cl trysgprm hassgprm.h1 hassgprm.h2 > hassgprm.h
+./choose cl trysgact hassgact.h1 hassgact.h2 > hassgact.h
+./compile stralloc_append.c
+./compile stralloc_catb.c
+./compile stralloc_cat.c
+./compile stralloc_cats.c
+./compile stralloc_copyb.c
+./compile stralloc_copy.c
+./compile stralloc_copys.c
+./compile stralloc_ready.c
+./compile strerr_die.c
+./compile strerr_sys.c
+./compile subgetopt.c
+./choose cl trywaitp haswaitp.h1 haswaitp.h2 > haswaitp.h
+./compile byte_chr.c
+./choose cl trymemrchr hasmemrchr.h1 hasmemrchr.h2 > hasmemrchr.h
+./compile fmt_uint.c
+./compile fmt_uint0.c
+./compile fmt_ulong.c
+./compile scan_ulong.c
+./compile scan_8long.c
+./compile str_chr.c
+./compile str_start.c
+./compile envini.c
+./compile envuidgid.c
+./compile fghack.c
+./compile installer.c
+./compile getln.c
+./compile getln2.c
+./compile matchtest.c
+./compile match.c
+./compile multilog.c
+./choose clr tryulong64 uint64.h1 uint64.h2 > uint64.h
+./choose c trysysel select.h1 select.h2 > select.h
+multilog.c: In function 'flushread':
+multilog.c:487:17: warning: passing argument 2 of 'read' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  487 |   len = read(fd,buf,len);
+      |                 ^~~
+In file included from multilog.c:1:
+/usr/include/unistd.h:371:38: note: expected 'void *' but argument is of type 'const char *'
+  371 | extern ssize_t read (int __fd, void *__buf, size_t __nbytes) __wur
+      |                                ~~~~~~^~~~~
+./compile pgrphack.c
+./compile readproctitle.c
+./compile setlock.c
+./compile setuidgid.c
+./compile setuser.c
+./compile sleeper.c
+./compile softlimit.c
+./compile svpath.c
+./compile svc.c
+./compile svok.c
+./compile svscan.c
+./compile svstat.c
+./compile svup.c
+./compile tai64n.c
+./compile tai64nlocal.c
+./compile envdir.c
+./compile fifo.c
+./compile lock_ex.c
+./compile lock_exnb.c
+./load chkshsgr 
+./compile sig_block.c
+./compile sig_catch.c
+./compile sig_pause.c
+sig_block.c: In function 'sig_block':
+sig_block.c:20:3: warning: 'sigblock' is deprecated [-Wdeprecated-declarations]
+   20 |   sigblock(1 << (sig - 1));
+      |   ^~~~~~~~
+In file included from sig_block.c:3:
+/usr/include/signal.h:173:12: note: declared here
+  173 | extern int sigblock (int __mask) __THROW __attribute_deprecated__;
+      |            ^~~~~~~~
+sig_block.c: In function 'sig_unblock':
+sig_block.c:32:3: warning: 'sigsetmask' is deprecated [-Wdeprecated-declarations]
+   32 |   sigsetmask(sigsetmask(~0) & ~(1 << (sig - 1)));
+      |   ^~~~~~~~~~
+/usr/include/signal.h:176:12: note: declared here
+  176 | extern int sigsetmask (int __mask) __THROW __attribute_deprecated__;
+      |            ^~~~~~~~~~
+sig_block.c:32:3: warning: 'sigsetmask' is deprecated [-Wdeprecated-declarations]
+   32 |   sigsetmask(sigsetmask(~0) & ~(1 << (sig - 1)));
+      |   ^~~~~~~~~~
+/usr/include/signal.h:176:12: note: declared here
+  176 | extern int sigsetmask (int __mask) __THROW __attribute_deprecated__;
+      |            ^~~~~~~~~~
+sig_block.c: In function 'sig_blocknone':
+sig_block.c:43:3: warning: 'sigsetmask' is deprecated [-Wdeprecated-declarations]
+   43 |   sigsetmask(0);
+      |   ^~~~~~~~~~
+/usr/include/signal.h:176:12: note: declared here
+  176 | extern int sigsetmask (int __mask) __THROW __attribute_deprecated__;
+      |            ^~~~~~~~~~
+sig_pause.c: In function 'sig_pause':
+sig_pause.c:14:3: error: implicit declaration of function 'sigpause'; did you mean 'sig_pause'? [-Wimplicit-function-declaration]
+   14 |   sigpause(0);
+      |   ^~~~~~~~
+      |   sig_pause
+make: *** [Makefile:429: sig_pause.o] Error 1
+make: *** Waiting for unfinished jobs....
+emperor-build: daemontools-encore: build failed

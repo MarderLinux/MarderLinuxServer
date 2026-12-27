@@ -1,0 +1,54 @@
+status: failed
+version: 1.9.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+g++ -o tests/binding.o -O2 -pipe -Wall -Wcast-qual -Wold-style-cast -Wconversion -I. -maes -mpclmul -mssse3 -msse4.2 -std=gnu++14    -c -MMD -MF tests/binding.o.d tests/binding.cpp
+g++ -o tests/common.o -O2 -pipe -Wall -Wcast-qual -Wold-style-cast -Wconversion -I. -maes -mpclmul -mssse3 -msse4.2 -std=gnu++14    -c -MMD -MF tests/common.o.d tests/common.cpp
+g++ -o tests/impl.o -O2 -pipe -Wall -Wcast-qual -Wold-style-cast -Wconversion -I. -maes -mpclmul -mssse3 -msse4.2 -std=gnu++14    -c -MMD -MF tests/impl.o.d tests/impl.cpp
+g++ -o tests/main.o -O2 -pipe -Wall -Wcast-qual -Wold-style-cast -Wconversion -I. -maes -mpclmul -mssse3 -msse4.2 -std=gnu++14    -c -MMD -MF tests/main.o.d tests/main.cpp
+tests/impl.cpp: In function 'SSE2NEON::result_t SSE2NEON::test_mm_hadds_pi16(const SSE2NEONTestImpl&, uint32_t)':
+tests/impl.cpp:8552:18: warning: 'd32' is used uninitialized [-Wuninitialized]
+ 8552 |         if (d32[i] > static_cast<int32_t>(INT16_MAX))
+      |             ~~~~~^
+tests/impl.cpp:8546:13: note: 'd32' declared here
+ 8546 |     int32_t d32[8];
+      |             ^~~
+In file included from tests/impl.h:4,
+                 from tests/impl.cpp:19:
+tests/impl.cpp: In function 'SSE2NEON::result_t SSE2NEON::test_mm_round_sd(const SSE2NEONTestImpl&, uint32_t)':
+tests/common.h:368:50: warning: 'ret' may be used uninitialized [-Wmaybe-uninitialized]
+  368 | #define VALIDATE_DOUBLE_M128(A, B) validateDouble(A, B[0], B[1])
+      |                                    ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+tests/impl.cpp:10293:12: note: in expansion of macro 'VALIDATE_DOUBLE_M128'
+10293 |     return VALIDATE_DOUBLE_M128(ret, d);
+      |            ^~~~~~~~~~~~~~~~~~~~
+tests/impl.cpp:10241:13: note: 'ret' was declared here
+10241 |     __m128d ret;
+      |             ^~~
+tests/impl.cpp: In function 'SSE2NEON::result_t SSE2NEON::test_mm_round_ss(const SSE2NEONTestImpl&, uint32_t)':
+tests/common.h:367:48: warning: 'ret' may be used uninitialized [-Wmaybe-uninitialized]
+  367 | #define VALIDATE_FLOAT_M128(A, B) validateFloat(A, B[0], B[1], B[2], B[3])
+      |                                   ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+tests/impl.cpp:10356:12: note: in expansion of macro 'VALIDATE_FLOAT_M128'
+10356 |     return VALIDATE_FLOAT_M128(ret, f);
+      |            ^~~~~~~~~~~~~~~~~~~
+tests/impl.cpp:10301:12: note: 'ret' was declared here
+10301 |     __m128 ret;
+      |            ^~~
+tests/common.h:367:48: warning: 'f[0]' may be used uninitialized [-Wmaybe-uninitialized]
+  367 | #define VALIDATE_FLOAT_M128(A, B) validateFloat(A, B[0], B[1], B[2], B[3])
+      |                                   ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+tests/impl.cpp:10356:12: note: in expansion of macro 'VALIDATE_FLOAT_M128'
+10356 |     return VALIDATE_FLOAT_M128(ret, f);
+      |            ^~~~~~~~~~~~~~~~~~~
+tests/impl.cpp:10300:11: note: 'f[0]' was declared here
+10300 |     float f[4];
+      |           ^
+g++ -lm  -o tests/main tests/binding.o tests/common.o tests/impl.o tests/main.o
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: sse2neon: build failed

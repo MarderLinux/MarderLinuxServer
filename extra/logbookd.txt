@@ -1,0 +1,5 @@
+status: ok
+version: 0.2.4-1
+package: logbookd-0.2.4-1-x86_64.emperor.tar.zst, 22477 bytes, 5 files
+program: /usr/bin/logbookd --version gives 1: Unknown option '--'
+program: /usr/bin/logread --version gives 1: /usr/bin/logread: invalid option -- '-'

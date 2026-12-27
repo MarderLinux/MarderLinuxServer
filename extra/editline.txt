@@ -1,0 +1,3 @@
+status: ok
+version: 1.17.1-1
+package: editline-1.17.1-1-x86_64.emperor.tar.zst, 30436 bytes, 7 files

@@ -1,0 +1,13 @@
+status: failed
+version: 0.37-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file misc.c
+Hunk #1 FAILED at 56 (different line endings).
+1 out of 1 hunk FAILED -- saving rejects to file misc.c.rej
+emperor-build: vorbisgain: build failed

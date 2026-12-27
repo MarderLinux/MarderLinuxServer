@@ -1,0 +1,16 @@
+status: failed
+version: 0.1.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -Wmissing-variable-declarations -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -O2 -pipe -I/usr/include -I. -I./ -I/usr/i
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -Wmissing-variable-declarations -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -O2 -pipe pgimportdoc.o   -L/usr/lib   -Wl
+/usr/bin/ld: cannot find -lpgcommon: No such file or directory
+/usr/bin/ld: cannot find -lpgport: No such file or directory
+collect2: error: ld returned 1 exit status
+make: *** [/usr/lib/postgresql/pgxs/src/makefiles/pgxs.mk:475: pgimportdoc] Error 1
+emperor-build: pgimportdoc: build failed

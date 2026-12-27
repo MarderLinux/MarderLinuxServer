@@ -1,0 +1,4 @@
+status: ok
+version: 1.2-1
+package: fprobe-ulog-1.2-1-x86_64.emperor.tar.zst, 24772 bytes, 3 files
+program: /usr/bin/fprobe-ulog --version gives 0: Wrong parameters

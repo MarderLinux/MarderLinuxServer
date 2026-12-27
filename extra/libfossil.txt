@@ -54,11 +54,11 @@ cc -c -o bld/f-apps_f-ci.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./
 cc -c -o bld/f-apps_f-ciwoco.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-ciwoco.d ./f-apps/f-ciwoco.c
 cc -c -o bld/f-apps_f-clone.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-clone.d ./f-apps/f-clone.c
 cc -c -o bld/f-apps_f-co.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-co.d ./f-apps/f-co.c
-cc -c -o bld/f-apps_f-config.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-config.d ./f-apps/f-config.c
 extsrc/sqlite3.c: In function 'sqlite3Pragma':
 extsrc/sqlite3.c:145465:13: error: variable 'nIdx' set but not used [-Werror=unused-but-set-variable=]
 145465 |         int nIdx;                         /* Number of indexes on pTab */
        |             ^~~~
+cc -c -o bld/f-apps_f-config.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-config.d ./f-apps/f-config.c
 cc -c -o bld/f-apps_f-delta.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-delta.d ./f-apps/f-delta.c
 cc -c -o bld/f-apps_f-extract.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-extract.d ./f-apps/f-extract.c
 cc -c -o bld/f-apps_f-hash.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-hash.d ./f-apps/f-hash.c

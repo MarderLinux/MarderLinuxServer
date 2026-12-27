@@ -1,0 +1,124 @@
+status: failed
+version: 1.8.0-1
+failed at: test in a clean system
+
+-- Set non-toolchain portion of runtime path of "/build/work/stlink/stage/usr/bin/st-trace" to ""
+-- Installing: /build/work/stlink/stage/etc/modprobe.d/stlink_v1.conf
+-- Installing: /build/work/stlink/stage/usr/lib/udev/rules.d/49-stlinkv1.rules
+-- Installing: /build/work/stlink/stage/usr/lib/udev/rules.d/49-stlinkv2-1.rules
+-- Installing: /build/work/stlink/stage/usr/lib/udev/rules.d/49-stlinkv2.rules
+-- Installing: /build/work/stlink/stage/usr/lib/udev/rules.d/49-stlinkv3.rules
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/C011xx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/C031xx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F03x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F04x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F05x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F07x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F09x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F1xx_CL.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F1xx_HD.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F1xx_LD.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F1xx_MD.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F1xx_VL_HD.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F1xx_VL_MD_LD.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F1xx_XLD.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F2xx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F301_F302_F318.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F302_F303_F358.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F302_F303_F398_HD.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F303_F328_F334.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F37x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F401xB_xC.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F401xD_xE.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F410.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F411xC_xE.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F412.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F413_F423.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F42x_F43x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F446.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F46x_F47x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F4x5_F4x7.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F72x_F73x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F74x_F75x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/F76x_F77x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/G03x_G04x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/G05x_G06x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/G07x_G08x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/G0Bx_G0Cx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/G43x_G44x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/G47x_G48x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/G49x_G4Ax.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/H5xx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/H72x_H73x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/H74x_H75x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/H7Ax_H7Bx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L0xxx_Cat_1.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L0xxx_Cat_2.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L0xxx_Cat_3.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L0xxx_Cat_5.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L1xx_Cat_1.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L1xx_Cat_2.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L1xx_Cat_3.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L1xx_Cat_4.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L1xx_Cat_5.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L41x_L42x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L43x_L44x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L45x_L46x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L47x_L48x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L496x_L4A6x.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L4Px_L4Qx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L4Rx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/L5x5xx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/U535_U545.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/U55Fx_U5Gx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/U575_U585.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/U59x_U5Ax.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/WBx0_WBx5.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/WLEx.chip
+-- Installing: /build/work/stlink/stage/usr/share/stlink/chips/unknown_device.chip
+-- Installing: /build/work/stlink/stage/usr/include/stlink/version.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/backend.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/stlink.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/stm32.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/stm32flash.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/calculate.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/chipid.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/commands.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/common_flash.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/flash_loader.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/helper.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/lib_md5.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/libusb_settings.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/logging.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/map_file.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/md5.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/option_bytes.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/read_write.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/register.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/sg.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/spdlog_wrapper.h
+-- Installing: /build/work/stlink/stage/usr/include/stlink/usb.h
+-- Installing: /build/work/stlink/stage/usr/share/man/man1/st-util.1
+-- Installing: /build/work/stlink/stage/usr/share/man/man1/st-flash.1
+-- Installing: /build/work/stlink/stage/usr/share/man/man1/st-info.1
+/build/output/stlink-1.8.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  systemd-libs 263-6
+  libusb 1.0.30-1
+  stlink 1.8.0-1
+3 packages, 0.9 MB to fetch at most
+Installing systemd-libs 263-6
+Installing libusb 1.0.30-1
+Installing stlink 1.8.0-1
+Installed without conflicts.
+missing library: /usr/bin/st-flash
+/usr/bin/st-flash: error while loading shared libraries: libssp.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/st-info
+/usr/bin/st-info: error while loading shared libraries: libssp.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/st-trace
+/usr/bin/st-trace: error while loading shared libraries: libssp.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/st-util
+/usr/bin/st-util: error while loading shared libraries: libssp.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libstlink.so.1.8.0
+/usr/lib/libstlink.so.1.8.0: error while loading shared libraries: libssp.so.0: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

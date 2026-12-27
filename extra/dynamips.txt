@@ -1,0 +1,5 @@
+status: ok
+version: 0.2.26-1
+package: dynamips-0.2.26-1-x86_64.emperor.tar.zst, 416990 bytes, 13 files
+program: /usr/bin/dynamips --version gives 1: Cisco Router Simulation Platform (version 0.2.26-amd64/Linux stable)
+program: /usr/bin/nvram_export --version gives 1: Usage: /usr/bin/nvram_export nvram_file config_file [private_file]

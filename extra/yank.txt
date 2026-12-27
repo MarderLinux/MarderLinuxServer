@@ -1,0 +1,4 @@
+status: ok
+version: 1.4.0-1
+package: yank-1.4.0-1-x86_64.emperor.tar.zst, 9442 bytes, 3 files
+program: /usr/bin/yank --version gives 2: /usr/bin/yank: invalid option -- '-'

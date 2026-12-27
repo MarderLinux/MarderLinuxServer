@@ -1,0 +1,124 @@
+status: failed
+version: 2.5.8-1
+failed at: build
+
+rijndael-128.c:459:15: warning: incompatible implicit declaration of built-in function 'malloc' [-Wbuiltin-declaration-mismatch]
+rijndael-128.c:459:15: note: include '<stdlib.h>' or provide a declaration of 'malloc'
+rijndael-128.c:461:17: error: implicit declaration of function 'free' [-Wimplicit-function-declaration]
+  461 |                 free(keyword);
+      |                 ^~~~
+rijndael-128.c:461:17: note: include '<stdlib.h>' or provide a declaration of 'free'
+rijndael-128.c:461:17: warning: incompatible implicit declaration of built-in function 'free' [-Wbuiltin-declaration-mismatch]
+rijndael-128.c:461:17: note: include '<stdlib.h>' or provide a declaration of 'free'
+rijndael-128.c:465:9: error: implicit declaration of function 'memcpy' [-Wimplicit-function-declaration]
+  465 |         memcpy(ciphertext, plaintext, blocksize);
+      |         ^~~~~~
+rijndael-128.c:28:1: note: include '<string.h>' or provide a declaration of 'memcpy'
+   27 | #include "rijndael.h"
+  +++ |+#include <string.h>
+   28 | 
+rijndael-128.c:465:9: warning: incompatible implicit declaration of built-in function 'memcpy' [-Wbuiltin-declaration-mismatch]
+  465 |         memcpy(ciphertext, plaintext, blocksize);
+      |         ^~~~~~
+rijndael-128.c:465:9: note: include '<string.h>' or provide a declaration of 'memcpy'
+rijndael-128.c:468:9: warning: incompatible implicit declaration of built-in function 'free' [-Wbuiltin-declaration-mismatch]
+  468 |         free(keyword);
+      |         ^~~~
+rijndael-128.c:468:9: note: include '<stdlib.h>' or provide a declaration of 'free'
+rijndael-128.c:473:17: error: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  473 |                 sprintf(&((char *) cipher_tmp)[2 * j], "%.2x",
+      |                 ^~~~~~~
+rijndael-128.c:28:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   27 | #include "rijndael.h"
+  +++ |+#include <stdio.h>
+   28 | 
+rijndael-128.c:473:17: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  473 |                 sprintf(&((char *) cipher_tmp)[2 * j], "%.2x",
+      |                 ^~~~~~~
+rijndael-128.c:473:17: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+rijndael-128.c:477:13: error: implicit declaration of function 'strcmp' [-Wimplicit-function-declaration]
+  477 |         if (strcmp((char *) cipher_tmp, CIPHER) != 0) {
+      |             ^~~~~~
+rijndael-128.c:477:13: note: include '<string.h>' or provide a declaration of 'strcmp'
+rijndael-128.c:478:17: error: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
+  478 |                 printf("failed compatibility\n");
+      |                 ^~~~~~
+rijndael-128.c:478:17: note: include '<stdio.h>' or provide a declaration of 'printf'
+rijndael-128.c:478:17: warning: incompatible implicit declaration of built-in function 'printf' [-Wbuiltin-declaration-mismatch]
+rijndael-128.c:478:17: note: include '<stdio.h>' or provide a declaration of 'printf'
+rijndael-128.c:488:17: warning: incompatible implicit declaration of built-in function 'printf' [-Wbuiltin-declaration-mismatch]
+  488 |                 printf("failed internally\n");
+      |                 ^~~~~~
+rijndael-128.c:488:17: note: include '<stdio.h>' or provide a declaration of 'printf'
+cast-128.c: In function 'cast_128_LTX__mcrypt_self_test':
+cast-128.c:344:19: error: implicit declaration of function 'calloc' [-Wimplicit-function-declaration]
+  344 |         keyword = calloc(1, _mcrypt_get_key_size());
+      |                   ^~~~~~
+cast-128.c:39:1: note: include '<stdlib.h>' or provide a declaration of 'calloc'
+   38 | #include "cast-128_sboxes.h"
+  +++ |+#include <stdlib.h>
+   39 | 
+cast-128.c:344:19: warning: incompatible implicit declaration of built-in function 'calloc' [-Wbuiltin-declaration-mismatch]
+  344 |         keyword = calloc(1, _mcrypt_get_key_size());
+      |                   ^~~~~~
+cast-128.c:344:19: note: include '<stdlib.h>' or provide a declaration of 'calloc'
+cast-128.c:355:15: error: implicit declaration of function 'malloc' [-Wimplicit-function-declaration]
+  355 |         key = malloc(_mcrypt_get_size());
+      |               ^~~~~~
+cast-128.c:355:15: note: include '<stdlib.h>' or provide a declaration of 'malloc'
+cast-128.c:355:15: warning: incompatible implicit declaration of built-in function 'malloc' [-Wbuiltin-declaration-mismatch]
+cast-128.c:355:15: note: include '<stdlib.h>' or provide a declaration of 'malloc'
+cast-128.c:359:9: error: implicit declaration of function 'memcpy' [-Wimplicit-function-declaration]
+  359 |         memcpy(ciphertext, plaintext, blocksize);
+      |         ^~~~~~
+make[3]: *** [Makefile:517: gost.lo] Error 1
+make[3]: *** Waiting for unfinished jobs....
+cast-128.c:39:1: note: include '<string.h>' or provide a declaration of 'memcpy'
+   38 | #include "cast-128_sboxes.h"
+  +++ |+#include <string.h>
+   39 | 
+cast-128.c:359:9: warning: incompatible implicit declaration of built-in function 'memcpy' [-Wbuiltin-declaration-mismatch]
+  359 |         memcpy(ciphertext, plaintext, blocksize);
+      |         ^~~~~~
+cast-128.c:359:9: note: include '<string.h>' or provide a declaration of 'memcpy'
+cast-128.c:362:9: error: implicit declaration of function 'free' [-Wimplicit-function-declaration]
+  362 |         free(keyword);
+      |         ^~~~
+cast-128.c:362:9: note: include '<stdlib.h>' or provide a declaration of 'free'
+cast-128.c:362:9: warning: incompatible implicit declaration of built-in function 'free' [-Wbuiltin-declaration-mismatch]
+cast-128.c:362:9: note: include '<stdlib.h>' or provide a declaration of 'free'
+make[3]: *** [Makefile:517: 3-way.lo] Error 1
+cast-128.c:366:17: error: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  366 |                 sprintf(&((char *) cipher_tmp)[2 * j], "%.2x",
+      |                 ^~~~~~~
+cast-128.c:39:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   38 | #include "cast-128_sboxes.h"
+  +++ |+#include <stdio.h>
+   39 | 
+cast-128.c:366:17: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  366 |                 sprintf(&((char *) cipher_tmp)[2 * j], "%.2x",
+      |                 ^~~~~~~
+cast-128.c:366:17: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+cast-128.c:370:13: error: implicit declaration of function 'strcmp' [-Wimplicit-function-declaration]
+  370 |         if (strcmp((char *) cipher_tmp, CIPHER) != 0) {
+      |             ^~~~~~
+cast-128.c:370:13: note: include '<string.h>' or provide a declaration of 'strcmp'
+cast-128.c:371:17: error: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
+  371 |                 printf("failed compatibility\n");
+      |                 ^~~~~~
+cast-128.c:371:17: note: include '<stdio.h>' or provide a declaration of 'printf'
+cast-128.c:371:17: warning: incompatible implicit declaration of built-in function 'printf' [-Wbuiltin-declaration-mismatch]
+cast-128.c:371:17: note: include '<stdio.h>' or provide a declaration of 'printf'
+cast-128.c:381:17: warning: incompatible implicit declaration of built-in function 'printf' [-Wbuiltin-declaration-mismatch]
+  381 |                 printf("failed internally\n");
+      |                 ^~~~~~
+cast-128.c:381:17: note: include '<stdio.h>' or provide a declaration of 'printf'
+make[3]: *** [Makefile:517: rijndael-128.lo] Error 1
+make[3]: *** [Makefile:517: cast-128.lo] Error 1
+make[3]: Leaving directory '/build/work/libmcrypt/build/modules/algorithms'
+make[2]: *** [Makefile:245: all-recursive] Error 1
+make[2]: Leaving directory '/build/work/libmcrypt/build/modules'
+make[1]: *** [Makefile:290: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/libmcrypt/build'
+make: *** [Makefile:215: all] Error 2
+emperor-build: libmcrypt: build failed

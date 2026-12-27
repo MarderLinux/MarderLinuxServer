@@ -1,124 +1,15 @@
-status: failed
+status: ok
 version: 8.8-1
-failed at: test in a clean system
-
-gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -c -o hxunxmlns.o hxunxmlns.c
-gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -c -o hxwls.o hxwls.c
-gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -c -o hxxmlns.o hxxmlns.c
-gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -c -o hxref.o hxref.c
-gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -c -o xml2asc.o xml2asc.c
-gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -c -o asc2xml.o asc2xml.c
-gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -c -o cexport.o cexport.c
-gcc  -O2 -pipe   -o hxaddid hxaddid.o html.o scan.o dtd.o openurl.o url.o connectsock.o heap.o tree.o types.o genid.o class.o hash.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxcite heap.o hxcite.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxcount hxcount.o html.o scan.o types.o heap.o openurl.o url.o connectsock.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxextract hxextract.o html.o scan.o openurl.o url.o connectsock.o heap.o class.o headers.o dict.o types.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxclean hxclean.o html.o tree.o types.o heap.o dtd.o scan.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxcopy html.o scan.o types.o url.o openurl.o dict.o headers.o heap.o connectsock.o hxcopy.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxprune hxprune.o tree.o scan.o html.o dtd.o heap.o types.o openurl.o url.o connectsock.o class.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxnsxml hxnsxml.o html.o scan.o types.o heap.o openurl.o url.o connectsock.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxprintlinks hxprintlinks.o openurl.o headers.o types.o heap.o dict.o html.o scan.o url.o connectsock.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxincl hxincl.o scan.o html.o openurl.o url.o heap.o connectsock.o types.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxindex hxindex.o scan.o html.o openurl.o url.o heap.o class.o connectsock.o types.o tree.o genid.o dtd.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxmkbib heap.o hxmkbib.o hash.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxmultitoc hxmultitoc.o html.o scan.o openurl.o url.o connectsock.o heap.o class.o headers.o dict.o types.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxname2id html.o scan.o dtd.o openurl.o url.o connectsock.o heap.o tree.o types.o hxname2id.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxnormalize hxnormalize.o html.o scan.o openurl.o url.o tree.o connectsock.o heap.o dtd.o types.o langinfo.o textwrap.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxnum hxnum.o html.o scan.o openurl.o url.o heap.o connectsock.o headers.o dict.o types.o class.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxpipe hxpipe.o html.o scan.o types.o heap.o openurl.o url.o connectsock.o headers.o dict.o dtd.o tree.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxremove hxremove.o types.o heap.o html.o scan.o tree.o selector.o dtd.o selmatch.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxselect hxselect.o types.o heap.o html.o scan.o tree.o selector.o dtd.o selmatch.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxtabletrans hxtabletrans.o scan.o tree.o heap.o openurl.o html.o dtd.o types.o dict.o connectsock.o headers.o url.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxtoc html.o scan.o dtd.o openurl.o url.o class.o connectsock.o heap.o tree.o types.o genid.o hxtoc.o hash.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxuncdata hxuncdata.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxunent unent.o hxunentmain.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxunpipe hxunpipe.o heap.o openurl.o url.o connectsock.o headers.o dict.o types.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxunxmlns hxunxmlns.o html.o scan.o openurl.o url.o connectsock.o heap.o types.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxwls hxwls.o html.o scan.o openurl.o url.o connectsock.o heap.o types.o headers.o dict.o fopencookie.o unent.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxxmlns hxxmlns.o html.o scan.o openurl.o url.o connectsock.o heap.o types.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o hxref html.o scan.o dtd.o openurl.o url.o connectsock.o heap.o tree.o types.o genid.o hxref.o hash.o headers.o dict.o fopencookie.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o xml2asc xml2asc.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o asc2xml asc2xml.o -lcurl  -lidn2
-gcc  -O2 -pipe   -o cexport cexport.o -lcurl  -lidn2
-make[1]: Leaving directory '/build/work/html-xml-utils/build'
-make  install-am
-make[1]: Entering directory '/build/work/html-xml-utils/build'
-make[2]: Entering directory '/build/work/html-xml-utils/build'
- /usr/bin/mkdir -p '/build/work/html-xml-utils/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/html-xml-utils/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/html-xml-utils/stage/usr/share/doc/html-xml-utils'
- /usr/bin/mkdir -p '/build/work/html-xml-utils/stage/usr/share/man/man1'
- /usr/bin/install -c hxcite-mkbib '/build/work/html-xml-utils/stage/usr/bin'
- /usr/bin/install -c -m 644 COPYING '/build/work/html-xml-utils/stage/usr/share/doc/html-xml-utils'
-  /usr/bin/install -c hxaddid hxcite hxcount hxextract hxclean hxcopy hxprune hxnsxml hxprintlinks hxincl hxindex hxmkbib hxmultitoc hxname2id hxnormalize hxnum hxpipe hxremove hxselect hxtabletrans hxtoc hxuncdata hxunent hxunpipe hxunxmlns hxwls hxxmlns hxref xml2asc asc2xml '/build/work/html-xml-utils/stage/usr/bin'
- /usr/bin/install -c -m 644 hxaddid.1 asc2xml.1 hxcite.1 hxcite-mkbib.1 hxcopy.1 hxcount.1 hxextract.1 hxclean.1 hxprune.1 hxincl.1 hxindex.1 hxmkbib.1 hxmultitoc.1 hxname2id.1 hxnormalize.1 hxnum.1 hxpipe.1 hxprintlinks.1 hxremove.1 hxtabletrans.1 hxtoc.1 hxuncdata.1 hxunent.1 hxunpipe.1 hxunxmlns.1 hxwls.1 xml2asc.1 hxxmlns.1 hxref.1 hxselect.1 hxnsxml.1 '/build/work/html-xml-utils/stage/usr/sha
-make[2]: Leaving directory '/build/work/html-xml-utils/build'
-make[1]: Leaving directory '/build/work/html-xml-utils/build'
-/build/output/html-xml-utils-8.8-1-x86_64.emperor.tar.zst
-== test in a clean system
-  html-xml-utils 8.8-1
-1 packages, 0.0 MB to fetch at most
-Installing html-xml-utils 8.8-1
-Installed without conflicts.
-missing library: /usr/bin/asc2xml
-/usr/bin/asc2xml: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxaddid
-/usr/bin/hxaddid: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxcite
-/usr/bin/hxcite: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing program: /usr/bin/hxcite-mkbib needs /bin/bash
-missing library: /usr/bin/hxclean
-/usr/bin/hxclean: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxcopy
-/usr/bin/hxcopy: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxcount
-/usr/bin/hxcount: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxextract
-/usr/bin/hxextract: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxincl
-/usr/bin/hxincl: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxindex
-/usr/bin/hxindex: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxmkbib
-/usr/bin/hxmkbib: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxmultitoc
-/usr/bin/hxmultitoc: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxname2id
-/usr/bin/hxname2id: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxnormalize
-/usr/bin/hxnormalize: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxnsxml
-/usr/bin/hxnsxml: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxnum
-/usr/bin/hxnum: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxpipe
-/usr/bin/hxpipe: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxprintlinks
-/usr/bin/hxprintlinks: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxprune
-/usr/bin/hxprune: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxref
-/usr/bin/hxref: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxremove
-/usr/bin/hxremove: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxselect
-/usr/bin/hxselect: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxtabletrans
-/usr/bin/hxtabletrans: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxtoc
-/usr/bin/hxtoc: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxuncdata
-/usr/bin/hxuncdata: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxunent
-/usr/bin/hxunent: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxunpipe
-/usr/bin/hxunpipe: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxunxmlns
-/usr/bin/hxunxmlns: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxwls
-/usr/bin/hxwls: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/hxxmlns
-/usr/bin/hxxmlns: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/xml2asc
-/usr/bin/xml2asc: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
-Add the packages with these files to depends.
+package: html-xml-utils-8.8-1-x86_64.emperor.tar.zst, 396532 bytes, 64 files
+program: /usr/bin/asc2xml --version gives 1: Version 8.8
+program: /usr/bin/hxaddid --version gives 64: Usage: /usr/bin/hxaddid [-x] [-v] [--] elem|.class|elem.class [html-file]
+program: /usr/bin/hxcite --version gives 64: /usr/bin/hxcite: invalid option -- '-'
+program: /usr/bin/hxcite-mkbib --version gives 2: Usage: cite-mkbib [-b base] [-p pattern] [-s sep] bibfile [file]
+program: /usr/bin/hxclean --version gives 74: hxclean: --version: No such file or directory
+program: /usr/bin/hxcopy --version gives 1: /usr/bin/hxcopy: invalid option -- '-'
+program: /usr/bin/hxcount --version gives 74: hxcount: --version: No such file or directory
+program: /usr/bin/hxextract --version gives 0: 
+program: /usr/bin/hxincl --version gives 2: Usage: /usr/bin/hxincl [-v] [-x] [-b base] [-s name=subst ...] [-M target [-G]] [file-or-url]
+program: /usr/bin/hxindex --version gives 1: /usr/bin/hxindex: invalid option -- '-'
+program: /usr/bin/hxmkbib --version gives 64: /usr/bin/hxmkbib: invalid option -- '-'
+program: /usr/bin/hxmultitoc --version gives 74: hxmultitoc: --version: No such file or directory

@@ -3,4 +3,4 @@ version: 4.5-1
 package: android-file-transfer-4.5-1-x86_64.emperor.tar.zst, 556072 bytes, 8 files
 program: /usr/bin/aft-mtp-cli --version gives 0: 4.5-snapshot
 program: /usr/bin/aft-mtp-mount --version gives 1: connect failed: no MTP device found
-program: /usr/bin/android-file-transfer --version gives 134: 
+program: /usr/bin/android-file-transfer --version gives 6: 

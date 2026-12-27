@@ -1,0 +1,4 @@
+status: ok
+version: 0.3.1-1
+package: iec16022-0.3.1-1-x86_64.emperor.tar.zst, 34150 bytes, 8 files
+program: /usr/bin/iec16022 --version gives 1: --version: unknown option

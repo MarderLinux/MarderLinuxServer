@@ -1,0 +1,6 @@
+status: ok
+version: 0.5.3-1
+package: lxdm-0.5.3-1-x86_64.emperor.tar.zst, 122052 bytes, 74 files
+program: /usr/bin/lxdm --version gives 1: 
+program: /usr/bin/lxdm-binary --version gives 1: 
+program: /usr/bin/lxdm-config --version gives 1: option parsing failed: Unknown option --version

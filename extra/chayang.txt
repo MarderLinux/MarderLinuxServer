@@ -1,0 +1,4 @@
+status: ok
+version: 0.1.0-1
+package: chayang-0.1.0-1-x86_64.emperor.tar.zst, 9064 bytes, 2 files
+program: /usr/bin/chayang --version gives 1: /usr/bin/chayang: invalid option -- '-'

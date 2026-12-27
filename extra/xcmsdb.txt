@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.7-1
+package: xcmsdb-1.0.7-1-x86_64.emperor.tar.zst, 17253 bytes, 3 files
+program: /usr/bin/xcmsdb --version gives 1: /usr/bin/xcmsdb: unrecognized option '--version'

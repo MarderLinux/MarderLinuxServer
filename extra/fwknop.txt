@@ -1,0 +1,5 @@
+status: ok
+version: 2.6.11-1
+package: fwknop-2.6.11-1-x86_64.emperor.tar.zst, 195782 bytes, 10 files
+program: /usr/bin/fwknop --version gives 0: [*] Creating initial rc file: /root/.fwknoprc.
+program: /usr/bin/fwknopd --version gives 0: fwknopd server 2.6.11, compiled for firewall bin: /usr/bin/iptables

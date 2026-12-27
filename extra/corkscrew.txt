@@ -1,0 +1,4 @@
+status: ok
+version: 2.0git20190118-1
+package: corkscrew-2.0git20190118-1-x86_64.emperor.tar.zst, 12076 bytes, 2 files
+program: /usr/bin/corkscrew --version gives 255: corkscrew 2.0 (agroman@agroman.net)

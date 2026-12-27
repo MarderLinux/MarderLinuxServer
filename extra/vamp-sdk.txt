@@ -1,0 +1,5 @@
+status: ok
+version: 2.10.0-1
+package: vamp-sdk-2.10.0-1-x86_64.emperor.tar.zst, 324904 bytes, 34 files
+program: /usr/bin/vamp-rdf-template-generator --version gives 2: 
+program: /usr/bin/vamp-simple-host --version gives 2: 

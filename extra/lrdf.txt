@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 0.6.1-1
-package: lrdf-0.6.1-1-x86_64.emperor.tar.zst, 27616 bytes, 6 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+raptor2 is not installed

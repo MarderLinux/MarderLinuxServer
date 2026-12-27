@@ -1,0 +1,4 @@
+status: ok
+version: 1.5-1
+package: fbgrab-1.5-1-x86_64.emperor.tar.zst, 16916 bytes, 3 files
+program: /usr/bin/fbgrab --version gives 1: /usr/bin/fbgrab: invalid option -- '-'

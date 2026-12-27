@@ -1,7 +1,6 @@
-status: failed
+status: ok
 version: 17.1.3-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-cairo is not installed
+package: tint2-17.1.3-1-x86_64.emperor.tar.zst, 474349 bytes, 40 files
+program: /usr/bin/tint2 --version gives 0: tint2: Using glib slice allocator (default). Run tint2 with environment variable G_SLICE=always-malloc in case of strange behavior or crashes
+program: /usr/bin/tint2-send --version gives 1: Failed to open X11 connection
+program: /usr/bin/tint2conf --version gives 1: 

@@ -1,0 +1,4 @@
+status: ok
+version: 0.2.4-1
+package: extundelete-0.2.4-1-x86_64.emperor.tar.zst, 70480 bytes, 2 files
+program: /usr/bin/extundelete --version gives 0: extundelete version 0.2.4

@@ -1,0 +1,4 @@
+status: ok
+version: 0.16-1
+package: xdg-user-dirs-gtk-0.16-1-x86_64.emperor.tar.zst, 61704 bytes, 85 files
+program: /usr/bin/xdg-user-dirs-gtk-update --version gives 0: 

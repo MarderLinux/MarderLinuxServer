@@ -1,0 +1,124 @@
+status: failed
+version: 1.15.1-1
+failed at: build
+
+cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/brogue/Wizard.c -o src/brogue/Wizard.o
+src/brogue/Time.c: In function 'handleHealthAlerts':
+src/brogue/Time.c:901:17: warning: 'flashCreatureAlert' accessing 200 bytes in a region of size 79 [-Wstringop-overflow=]
+  901 |                 flashCreatureAlert(&player, buf, &badMessageColor, &darkRed);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/brogue/Time.c:901:17: note: referencing argument 2 of type 'char[200]'
+src/brogue/Time.c:867:13: note: in a call to function 'flashCreatureAlert'
+  867 | static void flashCreatureAlert(creature *monst, char msg[200], const color *foreColor, const color *backColor) {
+      |             ^~~~~~~~~~~~~~~~~~
+src/brogue/Time.c:918:21: warning: 'flashCreatureAlert' accessing 200 bytes in a region of size 79 [-Wstringop-overflow=]
+  918 |                     flashCreatureAlert(&player, buf, &yellow, &darkGreen);
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/brogue/Time.c:918:21: note: referencing argument 2 of type 'char[200]'
+src/brogue/Time.c:867:13: note: in a call to function 'flashCreatureAlert'
+  867 | static void flashCreatureAlert(creature *monst, char msg[200], const color *foreColor, const color *backColor) {
+      |             ^~~~~~~~~~~~~~~~~~
+In function 'dialogCreateMonster',
+    inlined from 'dialogCreateItemOrMonster' at src/brogue/Wizard.c:520:9:
+src/brogue/Wizard.c:351:9: warning: 'strncpy' specified bound 100 equals destination size [-Wstringop-truncation]
+  351 |         strncpy(buttonText, monsterKinds[i].monsterName, COLS);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'dialogCreateMonsterChooseMutation',
+    inlined from 'dialogCreateMonster' at src/brogue/Wizard.c:368:9,
+    inlined from 'dialogCreateItemOrMonster' at src/brogue/Wizard.c:520:9:
+src/brogue/Wizard.c:288:13: warning: 'strncpy' output may be truncated copying 100 bytes from a string of length 9407 [-Wstringop-truncation]
+  288 |             strncpy(buttonText, mutationCatalog[i].title, COLS);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'dialogCreateItem',
+    inlined from 'dialogCreateItemOrMonster' at src/brogue/Wizard.c:518:9:
+src/brogue/Wizard.c:453:9: warning: 'strncpy' output may be truncated copying 100 bytes from a string of length 142 [-Wstringop-truncation]
+  453 |         strncpy(buttonText, itemCategoryNames[i], COLS);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'dialogCreateItemChooseKind',
+    inlined from 'dialogCreateItem' at src/brogue/Wizard.c:460:24,
+    inlined from 'dialogCreateItemOrMonster' at src/brogue/Wizard.c:518:9:
+src/brogue/Wizard.c:188:9: warning: 'strncpy' specified bound 100 equals destination size [-Wstringop-truncation]
+  188 |         strncpy(buttonText, kindTable[i].name, COLS);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc -DDATADIR=. -DBROGUE_SDL -DBROGUE_EXTRA_VERSION='"-dev"' -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/variants/GlobalsBrogue.c -o src/variants/GlobalsBrogue.o
+cc -DDATADIR=. -DBROGUE_SDL -DBROGUE_EXTRA_VERSION='"-dev"' -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/variants/GlobalsBulletBrogue.c -o src/variants/GlobalsBulletBrogue.o
+src/variants/GlobalsBulletBrogue.c:1080:6: warning: no previous prototype for 'initializeGameVariantBulletBrogue' [-Wmissing-prototypes]
+ 1080 | void initializeGameVariantBulletBrogue() {
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc -DDATADIR=. -DBROGUE_SDL -DBROGUE_EXTRA_VERSION='"-dev"' -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/variants/GlobalsRapidBrogue.c -o src/variants/GlobalsRapidBrogue.o
+cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/platform/main.c -o src/platform/main.o
+cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/platform/platformdependent.c -o src/platform/platformdependent.o
+cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/platform/null-platform.c -o src/platform/null-platform.o
+src/platform/platformdependent.c: In function 'saveRunHistory':
+src/platform/platformdependent.c:495:33: warning: format '%llu' expects argument of type 'long long unsigned int', but argument 3 has type 'uint64_t' {aka 'long unsigned int'} [-Wformat=]
+  495 |     fprintf(runHistoryFile, "%llu\t%li\t%s\t%s\t%i\t%i\t%i\t%i\t%i\n", rogue.seed, (long) time(NULL), result, killedBy,
+      |                              ~~~^                                      ~~~~~~~~~~
+      |                                 |                                           |
+      |                                 long long unsigned int                      uint64_t {aka long unsigned int}
+      |                              %lu
+src/platform/platformdependent.c: In function 'loadRunHistory':
+src/platform/platformdependent.c:534:37: warning: format '%llu' expects argument of type 'long long unsigned int *', but argument 3 has type 'uint64_t *' {aka 'long unsigned int *'} [-Wformat=]
+  534 |         int vals = sscanf(line, "%llu\t%li\t%s\t%[^\t]\t%i\t%i\t%i\t%i\t%i\n", &run->seed, &run->dateNumber,
+      |                                  ~~~^                                          ~~~~~~~~~~
+      |                                     |                                          |
+      |                                     long long unsigned int *                   uint64_t * {aka long unsigned int *}
+      |                                  %lu
+cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/platform/sdl2-platform.c -o src/platform/sdl2-platform.o
+In function 'setHighScoresFilename',
+    inlined from 'saveScoreBuffer' at src/platform/platformdependent.c:409:5:
+src/platform/platformdependent.c:323:5: warning: 'strncat' specified bound 4096 equals destination size [-Wstringop-overflow=]
+  323 |     strncat(buffer, "HighScores.txt", bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/platform/platformdependent.c:322:5: warning: 'strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
+  322 |     strncpy(buffer, gameConst->variantName, bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'setHighScoresFilename',
+    inlined from 'loadScoreBuffer' at src/platform/platformdependent.c:336:5:
+src/platform/platformdependent.c:323:5: warning: 'strncat' specified bound 4096 equals destination size [-Wstringop-overflow=]
+  323 |     strncat(buffer, "HighScores.txt", bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'setHighScoresFilename',
+    inlined from 'initScores' at src/platform/platformdependent.c:274:5,
+    inlined from 'loadScoreBuffer' at src/platform/platformdependent.c:341:9:
+src/platform/platformdependent.c:323:5: warning: 'strncat' specified bound 4096 equals destination size [-Wstringop-overflow=]
+  323 |     strncat(buffer, "HighScores.txt", bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'setHighScoresFilename',
+    inlined from 'loadScoreBuffer' at src/platform/platformdependent.c:336:5:
+src/platform/platformdependent.c:322:5: warning: 'strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
+  322 |     strncpy(buffer, gameConst->variantName, bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'setHighScoresFilename',
+    inlined from 'initScores' at src/platform/platformdependent.c:274:5,
+    inlined from 'loadScoreBuffer' at src/platform/platformdependent.c:341:9:
+src/platform/platformdependent.c:322:5: warning: 'strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
+  322 |     strncpy(buffer, gameConst->variantName, bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/platform/tiles.c -o src/platform/tiles.o
+In function 'setRunHistoryFilename',
+    inlined from 'saveRunHistory' at src/platform/platformdependent.c:492:5:
+src/platform/platformdependent.c:479:5: warning: 'strncat' specified bound 4096 equals destination size [-Wstringop-overflow=]
+  479 |     strncat(buffer, "RunHistory.txt", bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/platform/platformdependent.c:478:5: warning: 'strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
+  478 |     strncpy(buffer, gameConst->variantName, bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'setRunHistoryFilename',
+    inlined from 'saveResetRun' at src/platform/platformdependent.c:504:5:
+src/platform/platformdependent.c:479:5: warning: 'strncat' specified bound 4096 equals destination size [-Wstringop-overflow=]
+  479 |     strncat(buffer, "RunHistory.txt", bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/platform/platformdependent.c:478:5: warning: 'strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
+  478 |     strncpy(buffer, gameConst->variantName, bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'setRunHistoryFilename',
+    inlined from 'loadRunHistory' at src/platform/platformdependent.c:517:5:
+src/platform/platformdependent.c:479:5: warning: 'strncat' specified bound 4096 equals destination size [-Wstringop-overflow=]
+  479 |     strncat(buffer, "RunHistory.txt", bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/platform/platformdependent.c:478:5: warning: 'strncpy' specified bound 4096 equals destination size [-Wstringop-truncation]
+  478 |     strncpy(buffer, gameConst->variantName, bufferMaxLength);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe  -o bin/brogue src/brogue/Architect.o src/brogue/Buttons.o src/brogue/Combat.o src/brogue/Dijkstra.o src/brogue/Globals.o src/brogue/Globa
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: brogue: build failed

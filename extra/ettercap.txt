@@ -1,0 +1,122 @@
+status: failed
+version: 0.8.4.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libmaxminddb 1.13.3-1
+  libpcap 1.11.1-1
+  pcre2 10.50-1
+  cmake 4.5.2-1
+4 packages, 23.9 MB to fetch at most
+Fetching libmaxminddb 1.13.3-1
+Fetching libpcap 1.11.1-1
+Fetching pcre2 10.50-1
+Fetching cmake 4.5.2-1
+Installing libmaxminddb 1.13.3-1
+Installing libpcap 1.11.1-1
+Installing pcre2 10.50-1
+Installing cmake 4.5.2-1
+== sources
+== build
+patching file CMakeLists.txt
+Hunk #1 succeeded at 24 (offset 2 lines).
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Looking for sys/poll.h
+-- Looking for sys/poll.h - found
+-- Looking for sys/select.h
+-- Looking for sys/select.h - found
+-- Looking for sys/utsname.h
+-- Looking for sys/utsname.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for getopt.h
+-- Looking for getopt.h - found
+-- Looking for ctype.h
+-- Looking for ctype.h - found
+-- Looking for inttypes.h
+-- Looking for inttypes.h - found
+-- Looking for arpa/nameser.h
+-- Looking for arpa/nameser.h - found
+-- Looking for ltdl.h
+-- Looking for ltdl.h - found
+-- Looking for dlfcn.h
+-- Looking for dlfcn.h - found
+-- Looking for libgen.h
+-- Looking for libgen.h - found
+-- Looking for wsyncup in /usr/lib/libcurses.so
+-- Looking for wsyncup in /usr/lib/libcurses.so - found
+-- Looking for cbreak in /usr/lib/libncurses.so
+-- Looking for cbreak in /usr/lib/libncurses.so - found
+-- Looking for nodelay in /usr/lib/libncurses.so
+-- Looking for nodelay in /usr/lib/libncurses.so - found
+-- Found Curses: /usr/lib/libncurses.so
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Looking for iconv
+-- Looking for iconv - found
+-- CURL support requested. Will look for curl >= 7.26.0
+-- Found CURL: /usr/lib/libcurl.so (Required is at least version "7.26.0")
+-- Looking for poll
+-- Looking for poll - found
+-- Looking for strtok_r
+-- Looking for strtok_r - found
+-- Looking for select
+-- Looking for select - found
+-- Looking for scandir
+-- Looking for scandir - found
+-- Looking for strlcat
+-- Looking for strlcat - found
+-- Looking for strlcpy
+-- Looking for strlcpy - found
+-- Looking for strsep
+-- Looking for strsep - found
+-- Looking for strcasestr
+-- Looking for strcasestr - found
+-- Looking for memmem
+-- Looking for memmem - found
+-- Looking for memrchr
+-- Looking for memrchr - found
+-- Looking for basename
+-- Looking for basename - found
+-- Looking for strndup
+-- Looking for strndup - found
+-- GeoIP support requested. Will look for the MaxMind GeoIP C library
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for one of the modules 'libmaxminddb'
+-- Found GEOIP: /usr/lib/libmaxminddb.so
+-- Found LIBNET: /usr/lib/libnet.so
+-- Found PCRE2: /usr/lib/libpcre2-8.so
+CMake Warning (author) at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args() (PkgConfig)
+  does not match the name of the calling package (LIBCHECK).  This can lead
+  to problems in calling code that expects find_package() result variables
+  (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPkgConfig.cmake:562 (find_package_handle_standard_args)
+  cmake/Modules/FindLIBCHECK.cmake:9 (include)
+  cmake/Modules/EttercapLibCheck.cmake:285 (find_package)
+  CMakeLists.txt:106 (include)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- Checking for module 'libcheck'
+--   Package 'libcheck' not found
+-- Checking for module 'check'
+--   Package 'check' not found
+-- Could NOT find LIBCHECK (missing: LIBCHECK_LIBRARY LIBCHECK_INCLUDE_DIR) 
+CMake Error at cmake/Modules/EttercapLibCheck.cmake:296 (message):
+  Could not find LIBCHECK!
+Call Stack (most recent call first):
+  CMakeLists.txt:106 (include)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: ettercap: build failed

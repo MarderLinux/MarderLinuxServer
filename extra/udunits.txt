@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.28-1
+package: udunits-2.2.28-1-x86_64.emperor.tar.zst, 114136 bytes, 18 files
+program: /usr/bin/udunits2 --version gives 1: /usr/bin/udunits2: invalid option -- '-'

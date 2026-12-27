@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.0-1
+package: zps-2.0.0-1-x86_64.emperor.tar.zst, 21158 bytes, 2 files
+program: /usr/bin/zps --version gives 0: 

@@ -1,0 +1,124 @@
+status: failed
+version: 0.28.1-1
+failed at: build
+
+   220	    93   2041 examples/spec/16.text_directive_spec.sh
+   221	    13    275 examples/spec/14.include_helper_spec.sh
+   222	    37    750 examples/spec/03.example_spec.sh
+   223	   118   2839 examples/spec/11.matcher_spec.sh
+   224	    42   1099 examples/spec/08.calling_order_of_hook_spec.sh
+   225	    35    692 examples/spec/22.sourcced_spec.sh
+   226	    22    756 examples/count_cpus.sh
+
+ source: 105 files, 10520 lines, 302 KiB
+ helper:  16 files,   456 lines,  10 KiB
+   spec:  77 files, 12822 lines, 351 KiB
+example:  28 files,  1228 lines,  28 KiB
+  total: 226 files, 25026 lines, 692 KiB
+
+Checking package.json...
+ok
+
+You need docker to run shellcheck
+make: *** [Makefile:44: check] Error 1
+make: *** Waiting for unfinished jobs....
+         888               888 888
+         888               888 888
+         888               888 888
+.d8888b  88888b.   .d88b.  888 888 .d8888b  88888b.   .d88b.   .d8888b
+88K      888 "88b d8P  Y8b 888 888 88K      888 "88b d8P  Y8b d88P"
+"Y8888b. 888  888 88888888 888 888 "Y8888b. 888  888 88888888 888
+     X88 888  888 Y8b.     888 888      X88 888 d88P Y8b.     Y88b.
+ 88888P' 888  888  "Y8888  888 888  88888P' 88888P"   "Y8888   "Y8888P
+                                            888
+                                            888
+                                            888
+
+Guide: If you want to file stat tests, you need to create files
+under the 'spec/fixture/stat directory'.
+You can create those files by executing the fixture:stat:prepare task.
+Some files require root privileges to create.
+This step is optional. If these files do not exist, tests are skipped.
+
+Example:
+
+# without root privileges
+$ shellspec --task fixture:stat:prepare
+
+# with root privileges
+$ sudo $(which shellspec) --task fixture:stat:prepare
+
+Note: This message can be hidden with --no-banner option.
+----------------------------------------------------------------------------
+Running: /bin/sh [bash 5.3.20(1)-release]
+................................................................................................................................................................................................................................................................................................................................................................................................................
+
+Examples:
+  1) core/matchers/be/stat.sh be symlink matcher example
+     1.1) SKIPPED: not exist symlink file
+
+          # spec/core/matchers/be/stat_spec.sh:87
+
+  2) core/matchers/be/stat.sh be pipe matcher example
+     2.1) SKIPPED: not exist pipe file
+
+          # spec/core/matchers/be/stat_spec.sh:115
+
+  3) core/matchers/be/stat.sh be socket matcher example
+     3.1) SKIPPED: not exist socket file
+
+          # spec/core/matchers/be/stat_spec.sh:142
+
+  4) core/matchers/be/stat.sh be readable matcher example
+     4.1) SKIPPED: not exist readable file
+
+          # spec/core/matchers/be/stat_spec.sh:169
+
+  5) core/matchers/be/stat.sh be writable matcher example
+     5.1) SKIPPED: not exist writable file
+
+          # spec/core/matchers/be/stat_spec.sh:198
+
+  6) core/matchers/be/stat.sh be executable matcher example
+     6.1) SKIPPED: not exist executable file
+
+          # spec/core/matchers/be/stat_spec.sh:226
+
+  7) core/matchers/be/stat.sh be block device matcher example
+     7.1) SKIPPED: not exist block-device file
+
+          # spec/core/matchers/be/stat_spec.sh:254
+
+  8) core/matchers/be/stat.sh be character device matcher example
+     8.1) SKIPPED: not exist character-device file
+
+          # spec/core/matchers/be/stat_spec.sh:282
+
+  9) core/matchers/has/stat.sh has setgid matcher example
+     9.1) SKIPPED: not exist setgid file
+
+          # spec/core/matchers/has/stat_spec.sh:12
+
+  10) core/matchers/has/stat.sh has setuid matcher example
+      10.1) SKIPPED: not exist setuid file
+
+            # spec/core/matchers/has/stat_spec.sh:41
+
+Finished in 15.74 seconds (user 14.17 seconds, sys 5.61 seconds)
+1619 examples, 0 failures, 40 skips (muted 30 skips)
+
+
+Notable examples: (Listed here do not affect your suite's status)
+
+shellspec spec/core/matchers/be/stat_spec.sh:89 # 1) core/matchers/be/stat.sh be symlink matcher example SKIPPED
+shellspec spec/core/matchers/be/stat_spec.sh:117 # 2) core/matchers/be/stat.sh be pipe matcher example SKIPPED
+shellspec spec/core/matchers/be/stat_spec.sh:144 # 3) core/matchers/be/stat.sh be socket matcher example SKIPPED
+shellspec spec/core/matchers/be/stat_spec.sh:171 # 4) core/matchers/be/stat.sh be readable matcher example SKIPPED
+shellspec spec/core/matchers/be/stat_spec.sh:200 # 5) core/matchers/be/stat.sh be writable matcher example SKIPPED
+shellspec spec/core/matchers/be/stat_spec.sh:228 # 6) core/matchers/be/stat.sh be executable matcher example SKIPPED
+shellspec spec/core/matchers/be/stat_spec.sh:256 # 7) core/matchers/be/stat.sh be block device matcher example SKIPPED
+shellspec spec/core/matchers/be/stat_spec.sh:284 # 8) core/matchers/be/stat.sh be character device matcher example SKIPPED
+shellspec spec/core/matchers/has/stat_spec.sh:14 # 9) core/matchers/has/stat.sh has setgid matcher example SKIPPED
+shellspec spec/core/matchers/has/stat_spec.sh:43 # 10) core/matchers/has/stat.sh has setuid matcher example SKIPPED
+
+emperor-build: shellspec: build failed

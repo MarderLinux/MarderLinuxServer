@@ -1,0 +1,3 @@
+status: ok
+version: 0.7.0-1
+package: ding-libs-0.7.0-1-x86_64.emperor.tar.zst, 119080 bytes, 15 files

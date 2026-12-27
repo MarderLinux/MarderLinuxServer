@@ -1,0 +1,7 @@
+status: ok
+version: 1.0.4-1
+package: rgbds-1.0.4-1-x86_64.emperor.tar.zst, 479370 bytes, 15 files
+program: /usr/bin/rgbasm --version gives 0: rgbasm v1.0.4
+program: /usr/bin/rgbfix --version gives 0: rgbfix v1.0.4
+program: /usr/bin/rgbgfx --version gives 0: rgbgfx v1.0.4
+program: /usr/bin/rgblink --version gives 0: rgblink v1.0.4

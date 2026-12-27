@@ -1,0 +1,4 @@
+status: ok
+version: 23-1
+package: fastd-23-1-x86_64.emperor.tar.zst, 89665 bytes, 2 files
+program: /usr/bin/fastd --version gives 0: fastd v23

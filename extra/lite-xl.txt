@@ -2,47 +2,23 @@ status: failed
 version: 2.1.8-1
 failed at: build
 
+== check of the recipe
+== packages for building
+  lua 5.5.1-1
+  alsa-topology-conf 1.2.5.1-1
+  alsa-ucm-conf 1.2.16.1-1
+  alsa-lib 1.2.16.1-1
+  sdl3 3.4.22-3
+5 packages, 3.2 MB to fetch at most
+Fetching lua 5.5.1-1
+Fetching alsa-topology-conf 1.2.5.1-1
+Fetching alsa-ucm-conf 1.2.16.1-1
 Fetching alsa-lib 1.2.16.1-1
-Fetching libxau 1.0.12-1
-Fetching libxdmcp 1.1.5-1
-Fetching libxcb 1.17.0-1
-Fetching xorgproto 2026.1-1
-Fetching libx11 1.8.14-1
-Fetching libxext 1.3.7-1
-Fetching libxrender 0.9.13-1
-Fetching libxrandr 1.5.5-1
-Fetching libxfixes 6.0.2-1
-Fetching libxcursor 1.2.3-1
-Fetching libxi 1.8.4-1
-Fetching libxml2 2.15.4-1
-Fetching wayland 1.26.0-1
-Fetching xkeyboard-config 2.49-1
-Fetching libxkbcommon 1.13.3-2
-Fetching libglvnd 1.7.1-1
 Fetching sdl3 3.4.22-3
-Installing libpng 1.6.59-2
-Installing freetype 2.15.0-1
 Installing lua 5.5.1-1
-Installing pcre2 10.50-1
 Installing alsa-topology-conf 1.2.5.1-1
 Installing alsa-ucm-conf 1.2.16.1-1
 Installing alsa-lib 1.2.16.1-1
-Installing libxau 1.0.12-1
-Installing libxdmcp 1.1.5-1
-Installing libxcb 1.17.0-1
-Installing xorgproto 2026.1-1
-Installing libx11 1.8.14-1
-Installing libxext 1.3.7-1
-Installing libxrender 0.9.13-1
-Installing libxrandr 1.5.5-1
-Installing libxfixes 6.0.2-1
-Installing libxcursor 1.2.3-1
-Installing libxi 1.8.4-1
-Installing libxml2 2.15.4-1
-Installing wayland 1.26.0-1
-Installing xkeyboard-config 2.49-1
-Installing libxkbcommon 1.13.3-2
-Installing libglvnd 1.7.1-1
 Installing sdl3 3.4.22-3
 == sources
 == build

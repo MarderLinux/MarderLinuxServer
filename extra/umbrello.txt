@@ -2,5 +2,5 @@ status: ok
 version: 26.08.3-1
 package: umbrello-26.08.3-1-x86_64.emperor.tar.zst, 6353463 bytes, 396 files
 program: /usr/bin/po2xmi6 --version gives 1: 
-program: /usr/bin/umbrello6 --version gives 134: 
+program: /usr/bin/umbrello6 --version gives 6: 
 program: /usr/bin/xmi2pot6 --version gives 2: failed to extract attributes from: '--version'

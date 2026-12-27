@@ -1,0 +1,3 @@
+status: ok
+version: 4.6.0.20260123-1
+package: newlib-4.6.0.20260123-1-x86_64.emperor.tar.zst, 24310 bytes, 4 files

@@ -1,0 +1,4 @@
+status: ok
+version: 0.1-1
+package: bmk-0.1-1-x86_64.emperor.tar.zst, 37971 bytes, 3 files
+program: /usr/bin/mk --version gives 1: /usr/bin/mk: invalid option -- '-'

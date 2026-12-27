@@ -5,7 +5,7 @@ program: /usr/bin/ada_count --version gives 0: 0 --version
 program: /usr/bin/asm_count --version gives 0: readline() on closed filehandle CURRENTFILE at /usr/bin/asm_count line 83.
 program: /usr/bin/awk_count --version gives 0: 0 --version
 program: /usr/bin/break_filelist --version gives 1: Error: No directory names given.
-program: /usr/bin/c_count --version gives 139: 
+program: /usr/bin/c_count --version gives 11: 
 program: /usr/bin/cobol_count --version gives 0: 0 --version
 program: /usr/bin/compute_all --version gives 0: 
 program: /usr/bin/compute_sloc_lang --version gives 0: 

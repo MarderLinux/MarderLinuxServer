@@ -1,52 +1,7 @@
-status: failed
+status: ok
 version: 2.8-1
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-cc -Wall -Wextra -O3 -fwhole-program -c combined.c
-cc -Wall -Wextra -O3 -fwhole-program    decomment.c   -o decomment
-In file included from combined.c:1:
-cparse.c: In function 'possiblefn':
-cparse.c:466:16: warning: this statement may fall through [-Wimplicit-fallthrough=]
-  466 |             if (is_c_plus_plus(stats, name))
-      |                ^
-cparse.c:477:9: note: here
-  477 |         case T_IDENT:
-      |         ^~~~
-In file included from combined.c:7:
-In function 'Ungets',
-    inlined from 'ncss_Ungets' at dmain.c:646:5,
-    inlined from 'ungettoken' at gettoken.c:168:2,
-    inlined from 'maybeclass' at cparse.c:247:2:
-io.c:27:15: warning: 'dummy' may be used uninitialized [-Wmaybe-uninitialized]
-   27 |     ptr = s + strlen(s);
-      |               ^~~~~~~~~
-In file included from pmccabe.h:7,
-                 from cparse.c:6:
-/usr/include/string.h: In function 'maybeclass':
-/usr/include/string.h:439:15: note: by argument 1 of type 'const char *' to 'strlen' declared here
-  439 | extern size_t strlen (const char *__s)
-      |               ^~~~~~
-cparse.c:207:27: note: 'dummy' declared here
-  207 |     char classname[2048], dummy[2048];
-      |                           ^~~~~
-cc -Wall -Wextra -O3 -fwhole-program -o pmccabe combined.o
-install -o root -g root -d /build/work/pmccabe/stage/usr/share/doc/pmccabe \
-		/build/work/pmccabe/stage/usr/share/man/man1 \
-		/build/work/pmccabe/stage/usr/bin
-install -o root -g root -m 644 codechanges.1 pmccabe.1 vifn.1 decomment.1 /build/work/pmccabe/stage/usr/share/man/man1
-#install -o root -g root -m 644 TODO NEWS COPYING  /build/work/pmccabe/stage/usr/share/doc/pmccabe
-install -o root -g root -m 755 codechanges pmccabe decomment vifn /build/work/pmccabe/stage/usr/bin
-/build/output/pmccabe-2.8-1-x86_64.emperor.tar.zst
-== test in a clean system
-  pmccabe 2.8-1
-1 packages, 0.0 MB to fetch at most
-Installing pmccabe 2.8-1
-Installed without conflicts.
-missing program: /usr/bin/codechanges needs /bin/sh
-missing program: /usr/bin/vifn needs /bin/sh
-Add the packages with these files to depends.
+package: pmccabe-2.8-1-x86_64.emperor.tar.zst, 35401 bytes, 9 files
+program: /usr/bin/codechanges --version gives 5: /usr/bin/codechanges: line 163: dirname: command not found
+program: /usr/bin/decomment --version gives 2: /usr/bin/decomment: invalid option -- '-'
+program: /usr/bin/pmccabe --version gives 3: /usr/bin/pmccabe: invalid option -- '-'
+program: /usr/bin/vifn --version gives 0: /usr/bin/vifn: line 13: dirname: command not found

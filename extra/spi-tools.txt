@@ -1,0 +1,5 @@
+status: ok
+version: 1.2.0-1
+package: spi-tools-1.2.0-1-x86_64.emperor.tar.zst, 18406 bytes, 5 files
+program: /usr/bin/spi-config --version gives 0: spi-config - 1.2.0
+program: /usr/bin/spi-pipe --version gives 0: spi-pipe - 1.2.0

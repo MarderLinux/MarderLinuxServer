@@ -1,0 +1,5 @@
+status: ok
+version: 0.7.4-1
+package: log_proxy-0.7.4-1-x86_64.emperor.tar.zst, 14798 bytes, 3 files
+program: /usr/bin/log_proxy --version gives 1: Usage:
+program: /usr/bin/log_proxy_wrapper --version gives 1: Usage:

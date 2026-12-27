@@ -1,0 +1,3 @@
+status: ok
+version: 14.3.0-1
+package: xsimd-14.3.0-1-x86_64.emperor.tar.zst, 203192 bytes, 120 files

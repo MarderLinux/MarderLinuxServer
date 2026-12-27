@@ -1,0 +1,8 @@
+status: ok
+version: 0.0.8-1
+package: libstaroffice-0.0.8-1-x86_64.emperor.tar.zst, 1041219 bytes, 11 files
+program: /usr/bin/sd2raw --version gives 0: /usr/bin/sd2raw: invalid option -- '-'
+program: /usr/bin/sd2svg --version gives 0: /usr/bin/sd2svg: invalid option -- '-'
+program: /usr/bin/sd2text --version gives 0: /usr/bin/sd2text: invalid option -- '-'
+program: /usr/bin/sdc2csv --version gives 0: /usr/bin/sdc2csv: invalid option -- '-'
+program: /usr/bin/sdw2html --version gives 0: /usr/bin/sdw2html: invalid option -- '-'

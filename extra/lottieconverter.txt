@@ -4,7 +4,13 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  libpng 1.6.59-2
+  cmake 4.5.2-1
+2 packages, 22.5 MB to fetch at most
+Fetching libpng 1.6.59-2
+Fetching cmake 4.5.2-1
+Installing libpng 1.6.59-2
+Installing cmake 4.5.2-1
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0

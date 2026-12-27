@@ -1,0 +1,3 @@
+status: ok
+version: 0.28.0-1
+package: lilv-0.28.0-1-x86_64.emperor.tar.zst, 68244 bytes, 6 files

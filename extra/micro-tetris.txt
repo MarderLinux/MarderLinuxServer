@@ -1,0 +1,12 @@
+status: failed
+version: 1.5.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe -DENABLE_SCORE -DENABLE_PREVIEW -DENABLE_HIGH_SCORE  -c -o tetris.o tetris.c
+cc   tetris.o   -o tetris
+emperor-build: micro-tetris: files in /bin are not allowed

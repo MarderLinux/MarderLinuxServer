@@ -1,0 +1,38 @@
+status: failed
+version: 1.0.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c main.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c server.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c server_start.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c client.c
+client.c: In function 'build_command_string':
+client.c:47:5: warning: 'strcpy' writing 1 or more bytes into a region of size 0 overflows the destination [-Wstringop-overflow=]
+   47 |     strcpy(commandstring, array[0]);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+client.c:42:30: note: destination object of size 0 allocated by 'malloc'
+   42 |     commandstring = (char *) malloc(size);
+      |                              ^~~~~~~~~~~~
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c msgdump.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c jobs.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c execute.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c msg.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c mail.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c error.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c signals.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c list.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c print.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c info.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c env.c
+cc -O2 -pipe -D_XOPEN_SOURCE=500 -D__STRICT_ANSI__ -c tail.c
+cc  -o ts main.o server.o server_start.o client.o msgdump.o jobs.o execute.o msg.o mail.o error.o signals.o list.o print.o info.o env.o tail.o
+install -c -d /usr/bin
+install -c ts /usr/bin
+install -c -d /usr/share/man/man1
+install -c -m 644 ts.1 /usr/share/man/man1
+emperor-build: ts: the package is empty

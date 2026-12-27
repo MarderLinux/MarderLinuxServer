@@ -1,0 +1,6 @@
+status: ok
+version: 0.8.2-1
+package: knock-0.8.2-1-x86_64.emperor.tar.zst, 38103 bytes, 12 files
+program: /usr/bin/knock --version gives 0: knock 0.8
+program: /usr/bin/knock_helper_ipt.sh --version gives 1: /usr/bin/knock_helper_ipt.sh: line 6: basename: command not found
+program: /usr/bin/knockd --version gives 0: knockd 0.8

@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-yubico-c-client is not installed
+ykpers is not installed

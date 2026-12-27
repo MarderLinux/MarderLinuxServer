@@ -1,0 +1,14 @@
+status: failed
+version: 1.0.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -Os -o yx yx.c -lyaml
+chmod +x yx
+install -sDm0755 -t "/usr"/bin yx
+install -Dm0644 -t "/usr"/share/man/man1 yx.1
+emperor-build: yx: the package is empty

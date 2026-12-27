@@ -1,0 +1,4 @@
+status: ok
+version: 0.2-1
+package: devmem2-0.2-1-x86_64.emperor.tar.zst, 10663 bytes, 2 files
+program: /usr/bin/devmem2 --version gives 0: /dev/mem opened.

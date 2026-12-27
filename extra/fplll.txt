@@ -1,0 +1,5 @@
+status: ok
+version: 5.5.0-1
+package: fplll-5.5.0-1-x86_64.emperor.tar.zst, 5073497 bytes, 49 files
+program: /usr/bin/fplll --version gives 0: fplll 5.5.0
+program: /usr/bin/latticegen --version gives 0: latticegen (fplll) 5.5.0

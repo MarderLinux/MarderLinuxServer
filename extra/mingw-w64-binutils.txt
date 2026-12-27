@@ -1,0 +1,124 @@
+status: failed
+version: 2.45.1-1
+failed at: test in a clean system
+
+make[4]: Entering directory '/build/work/mingw-w64-binutils/build/binutils'
+make[3]: Entering directory '/build/work/mingw-w64-binutils/build/ld'
+Making install in po
+make[4]: Entering directory '/build/work/mingw-w64-binutils/build/ld/po'
+make[4]: Nothing to be done for 'install'.
+make[4]: Leaving directory '/build/work/mingw-w64-binutils/build/ld/po'
+make[4]: Entering directory '/build/work/mingw-w64-binutils/build/ld'
+make[5]: Entering directory '/build/work/mingw-w64-binutils/build/binutils'
+ /usr/bin/mkdir -p '/build/work/mingw-w64-binutils/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/mingw-w64-binutils/stage/usr/share/info'
+ /usr/bin/mkdir -p '/build/work/mingw-w64-binutils/stage/usr/bin'
+ /usr/bin/install -c -m 644 ./doc/binutils.info '/build/work/mingw-w64-binutils/stage/usr/share/info'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c size objdump ar strings ranlib objcopy addr2line readelf elfedit '/build/work/mingw-w64-binutils/stage/usr/bin'
+ /usr/bin/install -c -m 644 doc/addr2line.1 doc/ar.1 doc/dlltool.1 doc/nm.1 doc/objcopy.1 doc/objdump.1 doc/ranlib.1 doc/readelf.1 doc/size.1 doc/strings.1 doc/strip.1 doc/elfedit.1 doc/windres.1 doc/windmc.1 doc/c++filt.1 '/build/work/mingw-w64-binutils/stage/usr/share/man/man1'
+ install-info --info-dir='/build/work/mingw-w64-binutils/stage/usr/share/info' '/build/work/mingw-w64-binutils/stage/usr/share/info/binutils.info'
+make[5]: Entering directory '/build/work/mingw-w64-binutils/build/ld'
+libtool: install: /usr/bin/install -c size /build/work/mingw-w64-binutils/stage/usr/bin/size
+libtool: install: /usr/bin/install -c objdump /build/work/mingw-w64-binutils/stage/usr/bin/objdump
+libtool: install: /usr/bin/install -c ar /build/work/mingw-w64-binutils/stage/usr/bin/ar
+libtool: install: /usr/bin/install -c strings /build/work/mingw-w64-binutils/stage/usr/bin/strings
+ /usr/bin/mkdir -p '/build/work/mingw-w64-binutils/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/mingw-w64-binutils/stage/usr/share/man/man1'
+libtool: install: /usr/bin/install -c ranlib /build/work/mingw-w64-binutils/stage/usr/bin/ranlib
+ /usr/bin/mkdir -p '/build/work/mingw-w64-binutils/stage/usr/share/info'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c ld-new '/build/work/mingw-w64-binutils/stage/usr/bin/./ld.bfd'
+libtool: install: /usr/bin/install -c objcopy /build/work/mingw-w64-binutils/stage/usr/bin/objcopy
+ /usr/bin/install -c -m 644 ld.1 '/build/work/mingw-w64-binutils/stage/usr/share/man/man1'
+libtool: install: /usr/bin/install -c addr2line /build/work/mingw-w64-binutils/stage/usr/bin/addr2line
+ /usr/bin/install -c -m 644 ./ld.info ./ldint.info '/build/work/mingw-w64-binutils/stage/usr/share/info'
+ /usr/bin/mkdir -p '/build/work/mingw-w64-binutils/stage/usr/lib/bfd-plugins'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libdep.la '/build/work/mingw-w64-binutils/stage/usr/lib/bfd-plugins'
+libtool: install: /usr/bin/install -c readelf /build/work/mingw-w64-binutils/stage/usr/bin/readelf
+libtool: install: /usr/bin/install -c ld-new /build/work/mingw-w64-binutils/stage/usr/bin/./ld.bfd
+ install-info --info-dir='/build/work/mingw-w64-binutils/stage/usr/share/info' '/build/work/mingw-w64-binutils/stage/usr/share/info/ld.info'
+libtool: install: /usr/bin/install -c elfedit /build/work/mingw-w64-binutils/stage/usr/bin/elfedit
+libtool: install: /usr/bin/install -c .libs/libdep.lai /build/work/mingw-w64-binutils/stage/usr/lib/bfd-plugins/libdep.la
+/bin/sh ./../mkinstalldirs /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin
+n=`echo ld.bfd | sed 's/^ld-new$/ld.bfd/;s,y,y,'`; \
+if test "/usr/bin" != "/usr/x86_64-pc-linux-gnu/bin"; then \
+  rm -f /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/ld.bfd; \
+  ln /build/work/mingw-w64-binutils/stage/usr/bin/$n /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/ld.bfd >/dev/null 2>/dev/null \
+  ||  /bin/sh ./libtool --mode=install /usr/bin/install -c ld-new /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/ld.bfd; \
+fi; \
+if test "xyes" = "xyes"; then \
+  ld=`echo ld | sed 's/^ld-new$/ld.bfd/;s,y,y,'`; \
+  rm -f /build/work/mingw-w64-binutils/stage/usr/bin/$ld; \
+  ln /build/work/mingw-w64-binutils/stage/usr/bin/$n /build/work/mingw-w64-binutils/stage/usr/bin/$ld >/dev/null 2>/dev/null \
+  ||  /bin/sh ./libtool --mode=install /usr/bin/install -c ld-new /build/work/mingw-w64-binutils/stage/usr/bin/$ld; \
+  if test "/usr/bin" != "/usr/x86_64-pc-linux-gnu/bin"; then \
+    rm -f /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/ld; \
+    ln /build/work/mingw-w64-binutils/stage/usr/bin/$n /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/ld >/dev/null 2>/dev/null \
+    ||  /bin/sh ./libtool --mode=install /usr/bin/install -c ld-new /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/ld; \
+  fi; \
+fi
+libtool: install: /usr/bin/install -c .libs/libdep.a /build/work/mingw-w64-binutils/stage/usr/lib/bfd-plugins/libdep.a
+ install-info --info-dir='/build/work/mingw-w64-binutils/stage/usr/share/info' '/build/work/mingw-w64-binutils/stage/usr/share/info/ldint.info'
+libtool: install: chmod 644 /build/work/mingw-w64-binutils/stage/usr/lib/bfd-plugins/libdep.a
+libtool: install: ranlib --plugin /usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/liblto_plugin.so --plugin /usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/liblto_plugin.so /build/work/mingw-w64-binutils/stage/usr/lib/bfd-plugins/libdep.a
+  /bin/sh ./libtool  --mode=install /usr/bin/install -c nm-new /usr/bin/nm
+libtool: install: warning: remember to run `libtool --finish /nowhere'
+/bin/sh ./../mkinstalldirs /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/lib/ldscripts
+mkdir -p -- /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/lib/ldscripts
+for f in ldscripts/* ; do \
+  case $f in \
+    stamp) ;; \
+    *) /usr/bin/install -c -m 644 $f /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/lib/$f ; \
+  esac \
+done
+libtool: install: /usr/bin/install -c nm-new /build/work/mingw-w64-binutils/stage/usr/bin/nm
+  /bin/sh ./libtool  --mode=install /usr/bin/install -c strip-new /usr/bin/strip
+libtool: install: /usr/bin/install -c strip-new /build/work/mingw-w64-binutils/stage/usr/bin/strip
+  /bin/sh ./libtool  --mode=install /usr/bin/install -c cxxfilt /usr/bin/c++filt
+libtool: install: /usr/bin/install -c cxxfilt /build/work/mingw-w64-binutils/stage/usr/bin/c++filt
+/bin/sh ./../mkinstalldirs /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin
+for i in nm-new strip-new ar ranlib dlltool objdump objcopy readelf; do \
+  if [ -f $i ]; then \
+    j=`echo $i | sed -e 's/-new//'`; \
+    k=`echo $j | sed 's,y,y,'`; \
+    if [ "/usr/bin/$k" != "/usr/x86_64-pc-linux-gnu/bin/$j" ]; then \
+      rm -f /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/$j; \
+      ln /build/work/mingw-w64-binutils/stage/usr/bin/$k /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/$j >/dev/null 2>/dev/null \
+	||  /bin/sh ./libtool --mode=install /usr/bin/install -c $i /build/work/mingw-w64-binutils/stage/usr/x86_64-pc-linux-gnu/bin/$j; \
+    fi; \
+  else true; \
+  fi; \
+done
+make[5]: Leaving directory '/build/work/mingw-w64-binutils/build/binutils'
+make[4]: Leaving directory '/build/work/mingw-w64-binutils/build/binutils'
+make[3]: Leaving directory '/build/work/mingw-w64-binutils/build/binutils'
+make[2]: Leaving directory '/build/work/mingw-w64-binutils/build/binutils'
+rm -f /build/work/mingw-w64-binutils/stage/usr/lib/bfd-plugins/libdep.la
+rm -f /build/work/mingw-w64-binutils/stage/usr/lib/bfd-plugins/libdep.dll.a
+make[5]: Leaving directory '/build/work/mingw-w64-binutils/build/ld'
+make[4]: Leaving directory '/build/work/mingw-w64-binutils/build/ld'
+make[3]: Leaving directory '/build/work/mingw-w64-binutils/build/ld'
+make[2]: Leaving directory '/build/work/mingw-w64-binutils/build/ld'
+make[1]: Leaving directory '/build/work/mingw-w64-binutils/build'
+/build/output/mingw-w64-binutils-2.45.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  mingw-w64-binutils 2.45.1-1
+5 packages, 2.3 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing mingw-w64-binutils 2.45.1-1
+Installed without conflicts.
+missing library: /usr/bin/ar
+/usr/bin/ar: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ranlib
+/usr/bin/ranlib: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/x86_64-pc-linux-gnu/bin/ar
+/usr/x86_64-pc-linux-gnu/bin/ar: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/x86_64-pc-linux-gnu/bin/ranlib
+/usr/x86_64-pc-linux-gnu/bin/ranlib: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

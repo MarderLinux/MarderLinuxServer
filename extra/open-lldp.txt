@@ -1,0 +1,7 @@
+status: ok
+version: 1.1-1
+package: open-lldp-1.1-1-x86_64.emperor.tar.zst, 321930 bytes, 43 files
+program: /usr/bin/dcbtool --version gives 255: /usr/bin/dcbtool: invalid option -- '-'
+program: /usr/bin/lldpad --version gives 1: /usr/bin/lldpad: invalid option -- '-'
+program: /usr/bin/lldptool --version gives 255: connect: Connection refused
+program: /usr/bin/vdptool --version gives 255: connect: Connection refused

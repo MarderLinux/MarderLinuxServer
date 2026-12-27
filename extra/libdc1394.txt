@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.7-1
+package: libdc1394-2.2.7-1-x86_64.emperor.tar.zst, 138746 bytes, 28 files
+program: /usr/bin/dc1394_reset_bus --version gives 1: libdc1394 error: No cameras found

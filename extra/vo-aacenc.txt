@@ -1,0 +1,3 @@
+status: ok
+version: 0.1.3-1
+package: vo-aacenc-0.1.3-1-x86_64.emperor.tar.zst, 87646 bytes, 11 files

@@ -1,0 +1,4 @@
+status: ok
+version: 0.3.0-1
+package: openhmd-0.3.0-1-x86_64.emperor.tar.zst, 90175 bytes, 5 files
+program: /usr/bin/openhmd_simple_example --version gives 13: OpenHMD version: 0.3.0

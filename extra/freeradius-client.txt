@@ -1,0 +1,124 @@
+status: failed
+version: 1.1.7-1
+failed at: build
+
+checking netinet/in.h usability... yes
+checking netinet/in.h presence... yes
+checking for netinet/in.h... yes
+checking arpa/inet.h usability... yes
+checking arpa/inet.h presence... yes
+checking for arpa/inet.h... yes
+checking for an ANSI C-conforming const... yes
+checking for off_t... yes
+checking for size_t... yes
+checking whether time.h and sys/time.h may both be included... yes
+checking whether struct tm is in sys/time.h or time.h... time.h
+checking whether gcc needs -traditional... no
+checking for working memcmp... yes
+checking return type of signal handlers... void
+checking for strftime... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking for strdup... yes
+checking for strerror... yes
+checking for strcasecmp... yes
+checking for flock... yes
+checking for fcntl... yes
+checking for uname... yes
+checking for gethostname... yes
+checking for sysinfo... yes
+checking for getdomainname... yes
+checking for stricmp... no
+checking for random... yes
+checking for rand... yes
+checking for snprintf... yes
+checking for vsnprintf... yes
+checking for field domainname in struct utsname... no
+checking for getentropy... yes
+checking for /dev/urandom... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for NETTLE... yes
+using the following PATH setting for exec'ed programs... 
+/bin:/usr/bin:/usr/local/bin
+checking which syslog facility to use... LOG_DAEMON
+checking whether to include Livingston's RADIUS server 1.16 kludge... no
+checking whether to add service type hints derived from username prefix... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating include/Makefile
+config.status: creating lib/Makefile
+config.status: creating src/Makefile
+config.status: creating man/Makefile
+config.status: creating etc/Makefile
+config.status: creating doc/Makefile
+config.status: creating patches/Makefile
+config.status: creating login.radius/Makefile
+config.status: creating login.radius/migs/Makefile
+config.status: creating rpm/Makefile
+config.status: creating debian/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing default commands
+make  all-recursive
+make[1]: Entering directory '/build/work/freeradius-client/build'
+Making all in include
+make[2]: Entering directory '/build/work/freeradius-client/build/include'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/freeradius-client/build/include'
+Making all in lib
+make[2]: Entering directory '/build/work/freeradius-client/build/lib'
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT buildreq.lo -MD -MP -MF .deps/buildreq.Tpo -c -o buildreq.lo buildreq.c
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT clientid.lo -MD -MP -MF .deps/clientid.Tpo -c -o clientid.lo clientid.c
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT env.lo -MD -MP -MF .deps/env.Tpo -c -o env.lo env.c
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT sendserver.lo -MD -MP -MF .deps/sendserver.Tpo -c -o sendserver.lo sendserver.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT clientid.lo -MD -MP -MF .deps/clientid.Tpo -c clientid.c  -fPIC -DPIC -o .libs/clientid.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT env.lo -MD -MP -MF .deps/env.Tpo -c env.c  -fPIC -DPIC -o .libs/env.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT buildreq.lo -MD -MP -MF .deps/buildreq.Tpo -c buildreq.c  -fPIC -DPIC -o .libs/buildreq.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT sendserver.lo -MD -MP -MF .deps/sendserver.Tpo -c sendserver.c  -fPIC -DPIC -o .libs/sendserver.o
+env.c: In function 'rc_import_env':
+env.c:124:20: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  124 |                 es = strchr(*import, '=');
+      |                    ^
+mv -f .deps/clientid.Tpo .deps/clientid.Plo
+mv -f .deps/env.Tpo .deps/env.Plo
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT avpair.lo -MD -MP -MF .deps/avpair.Tpo -c -o avpair.lo avpair.c
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT config.lo -MD -MP -MF .deps/config.Tpo -c -o config.lo config.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT config.lo -MD -MP -MF .deps/config.Tpo -c config.c  -fPIC -DPIC -o .libs/config.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT avpair.lo -MD -MP -MF .deps/avpair.Tpo -c avpair.c  -fPIC -DPIC -o .libs/avpair.o
+mv -f .deps/buildreq.Tpo .deps/buildreq.Plo
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT dict.lo -MD -MP -MF .deps/dict.Tpo -c -o dict.lo dict.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT dict.lo -MD -MP -MF .deps/dict.Tpo -c dict.c  -fPIC -DPIC -o .libs/dict.o
+dict.c: In function 'rc_read_dictionary':
+dict.c:258:36: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  258 |                                 cp = strrchr(filename, '/');
+      |                                    ^
+mv -f .deps/sendserver.Tpo .deps/sendserver.Plo
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT ip_util.lo -MD -MP -MF .deps/ip_util.Tpo -c -o ip_util.lo ip_util.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT ip_util.lo -MD -MP -MF .deps/ip_util.Tpo -c ip_util.c  -fPIC -DPIC -o .libs/ip_util.o
+mv -f .deps/dict.Tpo .deps/dict.Plo
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT log.lo -MD -MP -MF .deps/log.Tpo -c -o log.lo log.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT log.lo -MD -MP -MF .deps/log.Tpo -c log.c  -fPIC -DPIC -o .libs/log.o
+mv -f .deps/ip_util.Tpo .deps/ip_util.Plo
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT util.lo -MD -MP -MF .deps/util.Tpo -c -o util.lo util.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT util.lo -MD -MP -MF .deps/util.Tpo -c util.c  -fPIC -DPIC -o .libs/util.o
+mv -f .deps/log.Tpo .deps/log.Plo
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT rc-md5.lo -MD -MP -MF .deps/rc-md5.Tpo -c -o rc-md5.lo rc-md5.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT rc-md5.lo -MD -MP -MF .deps/rc-md5.Tpo -c rc-md5.c  -fPIC -DPIC -o .libs/rc-md5.o
+mv -f .deps/config.Tpo .deps/config.Plo
+In file included from rc-md5.c:13:
+rc-md5.h:16:10: fatal error: nettle/md5-compat.h: No such file or directory
+   16 | #include <nettle/md5-compat.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [Makefile:460: rc-md5.lo] Error 1
+make[2]: *** Waiting for unfinished jobs....
+mv -f .deps/avpair.Tpo .deps/avpair.Plo
+mv -f .deps/util.Tpo .deps/util.Plo
+make[2]: Leaving directory '/build/work/freeradius-client/build/lib'
+make[1]: *** [Makefile:412: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/freeradius-client/build'
+make: *** [Makefile:343: all] Error 2
+emperor-build: freeradius-client: build failed

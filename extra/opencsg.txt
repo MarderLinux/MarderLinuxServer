@@ -21,12 +21,12 @@ Installing glew 2.3.1-2
 == build
 cd src/ && make -f Makefile 
 cd example/ && make -f Makefile 
-make[1]: Entering directory '/build/work/opencsg/build/src'
-g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o area.o area.cpp
 make[1]: Entering directory '/build/work/opencsg/build/example'
 g++ -c -pipe -O2 -Wall -W  -I. -I../include -I/usr/X11R6/include -o displaylistPrimitive.o displaylistPrimitive.cpp
-g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o batch.o batch.cpp
+make[1]: Entering directory '/build/work/opencsg/build/src'
+g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o area.o area.cpp
 g++ -c -pipe -O2 -Wall -W  -I. -I../include -I/usr/X11R6/include -o main.o main.cpp
+g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o batch.o batch.cpp
 g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o context.o context.cpp
 g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o channelManager.o channelManager.cpp
 g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o frameBufferObject.o frameBufferObject.cpp
@@ -36,13 +36,13 @@ g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o o
 g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o openglHelper.o openglHelper.cpp
 g++ -Wl,-O1 -o opencsgexample displaylistPrimitive.o main.o    -L/usr/X11R6/lib64 -L../lib -lopencsg -lGLEW -lGLU -lglut -lGL 
 /usr/bin/ld: cannot find -lopencsg: No such file or directory
+g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o pBufferTexture.o pBufferTexture.cpp
+g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o primitive.o primitive.cpp
 collect2: error: ld returned 1 exit status
 make[1]: *** [Makefile:80: opencsgexample] Error 1
 make[1]: Leaving directory '/build/work/opencsg/build/example'
 make: *** [Makefile:62: sub-example-make_default] Error 2
-g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o pBufferTexture.o pBufferTexture.cpp
 make: *** Waiting for unfinished jobs....
-g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o primitive.o primitive.cpp
 g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o primitiveHelper.o primitiveHelper.cpp
 g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o renderGoldfeather.o renderGoldfeather.cpp
 g++ -c -pipe -O2 -Wall -W -fPIC  -I. -I../include -I.. -I/usr/X11R6/include -o renderSCS.o renderSCS.cpp

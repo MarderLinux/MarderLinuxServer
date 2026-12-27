@@ -1,7 +1,7 @@
 status: ok
 version: 0.32-1
 package: perl-clipboard-0.32-1-x86_64.emperor.tar.zst, 19643 bytes, 23 files
-program: /usr/bin/clipaccumulate --version gives 141: 
+program: /usr/bin/clipaccumulate --version gives 13: 
 program: /usr/bin/clipbrowse --version gives 2: 
 program: /usr/bin/clipedit --version gives 2: 
 program: /usr/bin/clipfilter --version gives 2: 

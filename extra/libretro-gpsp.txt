@@ -1,0 +1,124 @@
+status: failed
+version: 0git20250120-1
+failed at: build
+
+gba_memory.h:219:43: warning: 'regparm' attribute ignored [-Wattributes]
+  219 | u32 function_cc read_memory16s(u32 address);
+      |                                           ^
+gba_memory.h:220:42: warning: 'regparm' attribute ignored [-Wattributes]
+  220 | u32 function_cc read_memory32(u32 address);
+      |                                          ^
+gba_memory.h:221:63: warning: 'regparm' attribute ignored [-Wattributes]
+  221 | cpu_alert_type function_cc write_memory8(u32 address, u8 value);
+      |                                                               ^
+gba_memory.h:222:65: warning: 'regparm' attribute ignored [-Wattributes]
+  222 | cpu_alert_type function_cc write_memory16(u32 address, u16 value);
+      |                                                                 ^
+gba_memory.h:223:65: warning: 'regparm' attribute ignored [-Wattributes]
+  223 | cpu_alert_type function_cc write_memory32(u32 address, u32 value);
+      |                                                                 ^
+gba_memory.h:224:33: warning: 'regparm' attribute ignored [-Wattributes]
+  224 | u32 function_cc read_eeprom(void);
+      |                                 ^
+gba_memory.h:225:53: warning: 'regparm' attribute ignored [-Wattributes]
+  225 | void function_cc write_eeprom(u32 address, u32 value);
+      |                                                     ^
+gba_memory.h:227:53: warning: 'regparm' attribute ignored [-Wattributes]
+  227 | void function_cc write_backup(u32 address, u32 value);
+      |                                                     ^
+gba_memory.h:228:51: warning: 'regparm' attribute ignored [-Wattributes]
+  228 | void function_cc write_gpio(u32 address, u32 value);
+      |                                                   ^
+In file included from common.h:171:
+main.h:85:48: warning: 'regparm' attribute ignored [-Wattributes]
+   85 | u32 function_cc update_gba(int remaining_cycles);
+      |                                                ^
+g++ -I./libretro -I./libretro/libretro-common/include  -I./ -O2 -pipe  -DMMAP_JIT_CACHE -DHAVE_STRINGS_H -DHAVE_STDINT_H -DHAVE_INTTYPES_H -D__LIBRETRO__ -DINLINE=inline -Wall -DHAVE_DYNAREC -DX86_ARCH   -DNDEBUG=1 -fPIC -DFRONTEND_SUPPORTS_RGB565 -fno-rtti -fno-exceptions -std=c++11 -O3 -DNDEBUG -c  -o cpu.o cpu.cc
+In file included from common.h:165,
+                 from cpu.cc:21:
+cpu.h:118:44: warning: 'regparm' attribute ignored [-Wattributes]
+  118 | u32 function_cc execute_load_u8(u32 address);
+      |                                            ^
+cpu.h:119:45: warning: 'regparm' attribute ignored [-Wattributes]
+  119 | u32 function_cc execute_load_u16(u32 address);
+      |                                             ^
+cpu.h:120:45: warning: 'regparm' attribute ignored [-Wattributes]
+  120 | u32 function_cc execute_load_u32(u32 address);
+      |                                             ^
+cpu.h:121:44: warning: 'regparm' attribute ignored [-Wattributes]
+  121 | u32 function_cc execute_load_s8(u32 address);
+      |                                            ^
+cpu.h:122:45: warning: 'regparm' attribute ignored [-Wattributes]
+  122 | u32 function_cc execute_load_s16(u32 address);
+      |                                             ^
+cpu.h:123:58: warning: 'regparm' attribute ignored [-Wattributes]
+  123 | void function_cc execute_store_u8(u32 address, u32 source);
+      |                                                          ^
+cpu.h:124:59: warning: 'regparm' attribute ignored [-Wattributes]
+  124 | void function_cc execute_store_u16(u32 address, u32 source);
+      |                                                           ^
+cpu.h:125:59: warning: 'regparm' attribute ignored [-Wattributes]
+  125 | void function_cc execute_store_u32(u32 address, u32 source);
+      |                                                           ^
+cpu.h:126:67: warning: 'regparm' attribute ignored [-Wattributes]
+  126 | void function_cc execute_store_aligned_u32(u32 address, u32 source);
+      |                                                                   ^
+cpu.h:134:48: warning: 'regparm' attribute ignored [-Wattributes]
+  134 | u8 function_cc *block_lookup_address_arm(u32 pc);
+      |                                                ^
+cpu.h:135:50: warning: 'regparm' attribute ignored [-Wattributes]
+  135 | u8 function_cc *block_lookup_address_thumb(u32 pc);
+      |                                                  ^
+cpu.h:136:49: warning: 'regparm' attribute ignored [-Wattributes]
+  136 | u8 function_cc *block_lookup_address_dual(u32 pc);
+      |                                                 ^
+In file included from common.h:166:
+gba_memory.h:215:41: warning: 'regparm' attribute ignored [-Wattributes]
+  215 | u32 function_cc read_memory8(u32 address);
+      |                                         ^
+gba_memory.h:216:42: warning: 'regparm' attribute ignored [-Wattributes]
+  216 | u32 function_cc read_memory8s(u32 address);
+      |                                          ^
+gba_memory.h:217:42: warning: 'regparm' attribute ignored [-Wattributes]
+  217 | u32 function_cc read_memory16(u32 address);
+      |                                          ^
+gba_memory.h:218:49: warning: 'regparm' attribute ignored [-Wattributes]
+  218 | u16 function_cc read_memory16_signed(u32 address);
+      |                                                 ^
+gba_memory.h:219:43: warning: 'regparm' attribute ignored [-Wattributes]
+  219 | u32 function_cc read_memory16s(u32 address);
+      |                                           ^
+gba_memory.h:220:42: warning: 'regparm' attribute ignored [-Wattributes]
+  220 | u32 function_cc read_memory32(u32 address);
+      |                                          ^
+gba_memory.h:221:63: warning: 'regparm' attribute ignored [-Wattributes]
+  221 | cpu_alert_type function_cc write_memory8(u32 address, u8 value);
+      |                                                               ^
+gba_memory.h:222:65: warning: 'regparm' attribute ignored [-Wattributes]
+  222 | cpu_alert_type function_cc write_memory16(u32 address, u16 value);
+      |                                                                 ^
+gba_memory.h:223:65: warning: 'regparm' attribute ignored [-Wattributes]
+  223 | cpu_alert_type function_cc write_memory32(u32 address, u32 value);
+      |                                                                 ^
+gba_memory.h:224:33: warning: 'regparm' attribute ignored [-Wattributes]
+  224 | u32 function_cc read_eeprom(void);
+      |                                 ^
+gba_memory.h:225:53: warning: 'regparm' attribute ignored [-Wattributes]
+  225 | void function_cc write_eeprom(u32 address, u32 value);
+      |                                                     ^
+gba_memory.h:227:53: warning: 'regparm' attribute ignored [-Wattributes]
+  227 | void function_cc write_backup(u32 address, u32 value);
+      |                                                     ^
+gba_memory.h:228:51: warning: 'regparm' attribute ignored [-Wattributes]
+  228 | void function_cc write_gpio(u32 address, u32 value);
+      |                                                   ^
+In file included from common.h:171:
+main.h:85:48: warning: 'regparm' attribute ignored [-Wattributes]
+   85 | u32 function_cc update_gba(int remaining_cycles);
+      |                                                ^
+cc -fPIC -shared  -Wl,--version-script=link.T -I./libretro -I./libretro/libretro-common/include  -I./ -O3 -DNDEBUG -o gpsp_libretro.so ./main.o ./gba_memory.o ./savestate.o ./input.o ./sound.o ./cheats.o ./memmap.o ./serial.o ./gbp.o ./rfu.o ./libretro/libretro.o ./gba_cc_lut.o ./libretro/libretro-common/compat/compat_posix_string.o ./libretro/libretro-common/compat/compat_strl.o ./libretro/libret
+/usr/bin/ld: warning: ./x86/x86_stub.o: missing .note.GNU-stack section implies executable stack
+/usr/bin/ld: NOTE: This behaviour is deprecated and will be removed in a future version of the linker
+fatal: not a git repository (or any of the parent directories): .git
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: libretro-gpsp: build failed

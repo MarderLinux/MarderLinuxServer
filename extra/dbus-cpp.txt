@@ -98,7 +98,7 @@ CMake Warning at tests/CMakeLists.txt:18 (find_package):
 
 
 -- Cannot enable coverage targets because neither lcov nor gcovr are found.
--- Configuring done (0.4s)
+-- Configuring done (0.5s)
 CMake Error: The following variables are used in this project, but they are set to NOTFOUND.
 Please set them or make sure they are set and tested correctly in the CMake files:
 GMOCK_LIBRARY (ADVANCED)

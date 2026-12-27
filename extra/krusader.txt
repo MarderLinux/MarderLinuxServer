@@ -1,0 +1,4 @@
+status: ok
+version: 2.9.0-1
+package: krusader-2.9.0-1-x86_64.emperor.tar.zst, 4626031 bytes, 376 files
+program: /usr/bin/krusader --version gives 6: 

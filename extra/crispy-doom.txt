@@ -1,0 +1,12 @@
+status: ok
+version: 7.2-1
+package: crispy-doom-7.2-1-x86_64.emperor.tar.zst, 1353394 bytes, 56 files
+program: /usr/bin/crispy-doom --version gives 0: Crispy Doom 7.2.0
+program: /usr/bin/crispy-doom-setup --version gives 0: Crispy Doom 7.2.0
+program: /usr/bin/crispy-heretic --version gives 0: Crispy Doom 7.2.0
+program: /usr/bin/crispy-heretic-setup --version gives 0: Crispy Doom 7.2.0
+program: /usr/bin/crispy-hexen --version gives 0: Crispy Doom 7.2.0
+program: /usr/bin/crispy-hexen-setup --version gives 0: Crispy Doom 7.2.0
+program: /usr/bin/crispy-server --version gives 0: Crispy Doom 7.2.0
+program: /usr/bin/crispy-strife --version gives 0: Crispy Doom 7.2.0
+program: /usr/bin/crispy-strife-setup --version gives 0: Crispy Doom 7.2.0

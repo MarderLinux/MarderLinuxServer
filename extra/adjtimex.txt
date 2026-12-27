@@ -1,0 +1,98 @@
+status: failed
+version: 1.29-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file Makefile.in
+configure: WARNING: unrecognized options: --disable-static
+checking for gcc... gcc
+checking for C compiler default output file name... a.out
+checking whether the C compiler works... yes
+checking whether we are cross compiling... no
+checking for suffix of executables... 
+checking for suffix of object files... o
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ISO C89... none needed
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether ln -s works... yes
+checking how to run the C preprocessor... gcc -E
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking sys/time.h usability... yes
+checking sys/time.h presence... yes
+checking for sys/time.h... yes
+checking for unistd.h... (cached) yes
+checking linux/rtc.h usability... yes
+checking linux/rtc.h presence... yes
+checking for linux/rtc.h... yes
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking whether time.h and sys/time.h may both be included... yes
+checking whether struct tm is in sys/time.h or time.h... time.h
+checking for gettimeofday... yes
+checking for mktime... yes
+checking for putenv... yes
+checking for select... yes
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+configure: WARNING: unrecognized options: --disable-static
+cc -O2 -pipe -Wall -c mat.c
+sed -e 's/@VERSION@/1.29/'	\
+  -e "s/@DATE@/`date +%Y-%m-%d`/"	\
+  adjtimex.lsm.in >adjtimex.lsm
+cc -O2 -pipe -Wall -I. -DVERSION=\"1.29\" -o adjtimex  \
+	 adjtimex.c mat.o -lm
+adjtimex.c: In function 'cmos_read_time':
+adjtimex.c:729:7: warning: variable 'saveerr' set but not used [-Wunused-but-set-variable=]
+  729 |   int saveerr;
+      |       ^~~~~~~
+adjtimex.c: In function 'log_times':
+adjtimex.c:1415:7: error: too many arguments to function 'failntpdate'; expected 0, have 1
+ 1415 |       failntpdate("cannot find ntpdate");
+      |       ^~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~
+adjtimex.c:188:13: note: declared here
+  188 | static void failntpdate();
+      |             ^~~~~~~~~~~
+adjtimex.c:1422:9: error: too many arguments to function 'failntpdate'; expected 0, have 1
+ 1422 |         failntpdate("call to ntpdate failed");
+      |         ^~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+adjtimex.c:188:13: note: declared here
+  188 | static void failntpdate();
+      |             ^~~~~~~~~~~
+adjtimex.c:1455:7: error: too many arguments to function 'failntpdate'; expected 0, have 1
+ 1455 |       failntpdate("cannot understand ntpdate output");
+      |       ^~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+adjtimex.c:188:13: note: declared here
+  188 | static void failntpdate();
+      |             ^~~~~~~~~~~
+adjtimex.c:1339:10: warning: variable 'ret' set but not used [-Wunused-but-set-variable=]
+ 1339 |   int n, ret;
+      |          ^~~
+adjtimex.c:1338:8: warning: variable 'ch' set but not used [-Wunused-but-set-variable=]
+ 1338 |   char ch, buf[64], *s;
+      |        ^~
+adjtimex.c: At top level:
+adjtimex.c:1542:6: error: conflicting types for 'failntpdate'; have 'void(char *)'
+ 1542 | void failntpdate(char *s)
+      |      ^~~~~~~~~~~
+adjtimex.c:188:13: note: previous declaration of 'failntpdate' with type 'void(void)'
+  188 | static void failntpdate();
+      |             ^~~~~~~~~~~
+make: *** [Makefile:38: adjtimex] Error 1
+emperor-build: adjtimex: build failed

@@ -80,11 +80,10 @@ Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
 Run-time dependency pixman-1 found: YES 0.46.4
 Run-time dependency openssl found: YES 3.5.10
 Run-time dependency gudev-1.0 found: YES 238
-Did not find CMake 'cmake'
-Found CMake: NO
-Run-time dependency udev found: NO  (tried pkg-config)
+Found CMake: /usr/bin/cmake (4.5.2)
+Run-time dependency udev found: NO  (tried pkg-config and cmake)
 
-meson.build:297:19: ERROR: Dependency "udev" not found (tried pkg-config)
+meson.build:297:19: ERROR: Dependency "udev" not found (tried pkg-config and cmake)
 
 A full log can be found at /build/work/libfprint/build/build/meson-logs/meson-log.txt
 emperor-build: libfprint: build failed

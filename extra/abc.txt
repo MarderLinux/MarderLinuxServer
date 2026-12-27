@@ -18,8 +18,8 @@ failed at: build
 `` Compiling: /src/bdd/cudd/cuddGenCof.c
 `` Compiling: /src/bdd/cudd/cuddGenetic.c
 `` Compiling: /src/bdd/cudd/cuddGroup.c
-`` Compiling: /src/bdd/cudd/cuddHarwell.c
 `` Compiling: /src/bdd/cudd/cuddInit.c
+`` Compiling: /src/bdd/cudd/cuddHarwell.c
 `` Compiling: /src/bdd/cudd/cuddInteract.c
 `` Compiling: /src/bdd/cudd/cuddLCache.c
 `` Compiling: /src/bdd/cudd/cuddLevelQ.c

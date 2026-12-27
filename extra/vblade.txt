@@ -29,7 +29,7 @@ aoe.c:456:9: note: 'snprintf' output between 5 and 57 bytes into a destination o
   456 |         snprintf(serial, Nserial, "%d.%d:%.*s", sh, sl, (int) sizeof h, h);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 gcc -o vblade aoe.o bpf.o linux.o ata.o dat.o
-install vblade /usr/sbin/
-install vbladed /usr/sbin/
-install vblade.8 /usr/share/man/man8/
-emperor-build: vblade: the package is empty
+install vblade /build/work/vblade/stage/usr/sbin/
+install: cannot create regular file '/build/work/vblade/stage/usr/sbin/': Not a directory
+make: *** [makefile:44: install] Error 1
+emperor-build: vblade: build failed

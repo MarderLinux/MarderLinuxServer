@@ -1,0 +1,4 @@
+status: ok
+version: 0.4-1
+package: gwsocket-0.4-1-x86_64.emperor.tar.zst, 30067 bytes, 3 files
+program: /usr/bin/gwsocket --version gives 1: GWSocket 0.4

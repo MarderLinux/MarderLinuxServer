@@ -111,7 +111,7 @@ cp uuid.3        /build/work/ossp-uuid/stage/usr/share/man/man3/
 [ -z "" ] || cp ./uuid++.hh  /build/work/ossp-uuid/stage/usr/include/
 [ -z "" ] || cp uuid++.3        /build/work/ossp-uuid/stage/usr/share/man/man3/
 [ -z "" ] || ./libtool --mode=install install -c -m 644 libossp-uuid++.la /build/work/ossp-uuid/stage/usr/lib/
-[ -z "" ] || make -C ./perl -j4 --jobserver-auth=fifo:/tmp/GMfifo17689 install DESTDIR=/build/work/ossp-uuid/stage
+[ -z "" ] || make -C ./perl -j4 --jobserver-auth=fifo:/tmp/GMfifo123111 install DESTDIR=/build/work/ossp-uuid/stage
 /build/output/ossp-uuid-1.6.6-1-x86_64.emperor.tar.zst
 == test in a clean system
   libmd 1.3.0-1

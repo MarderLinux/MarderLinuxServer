@@ -1,0 +1,9 @@
+status: ok
+version: 0.4.14-1
+package: libwps-0.4.14-1-x86_64.emperor.tar.zst, 1192237 bytes, 12 files
+program: /usr/bin/wks2csv --version gives 0: /usr/bin/wks2csv: invalid option -- '-'
+program: /usr/bin/wks2raw --version gives 0: wks2raw 0.4.14
+program: /usr/bin/wks2text --version gives 0: /usr/bin/wks2text: invalid option -- '-'
+program: /usr/bin/wps2html --version gives 0: /usr/bin/wps2html: invalid option -- '-'
+program: /usr/bin/wps2raw --version gives 0: wps2raw 0.4.14
+program: /usr/bin/wps2text --version gives 0: /usr/bin/wps2text: invalid option -- '-'

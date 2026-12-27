@@ -1,0 +1,3 @@
+status: ok
+version: 3.5.0-1
+package: inja-3.5.0-1-x86_64.emperor.tar.zst, 21220 bytes, 20 files

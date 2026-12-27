@@ -1,0 +1,124 @@
+status: failed
+version: 3.0.3-1
+failed at: test in a clean system
+
+ircaux.c: In function 'expand_twiddle':
+ircaux.c:1731:19: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1731 |         if ((rest = strchr(str, '/')))
+      |                   ^
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c lastlog.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c levels.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c list.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c log.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c logfiles.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c mail.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c names.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c network.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c newio.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c notify.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c numbers.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c output.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c parse.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c ./python.c -I/usr/include/python3.14 -I/usr/include/python3.14  -fno-strict-overflow -Wsign-compare -O2 -pipe -DNDEBUG -g -O3 -Wall
+parse.c: In function 'p_join':
+parse.c:662:16: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  662 |         if ((c = strchr(channel, '\007')))
+      |                ^
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c queue.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c recode.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c reg.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c screen.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c sdbm.c
+reg.c: In function 'pattern2regex':
+reg.c:710:43: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  710 |                         placeholder = ptr = strstr(pattern, "\\[");
+      |                                           ^
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c server.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c sha2.c
+server.c: In function 'set_server_uh_addr':
+server.c:3261:20: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3261 |         if (!(host = strchr(uh, '@')))
+      |                    ^
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c ssl.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c status.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c term.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c timer.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c ./vars.c   \
+-DWSERV_PATH=\"/usr/lib/epic5-wserv4\"
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c wcwidth.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c who.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c window.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c words.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function stringify.c -o stringify
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -I./../include -I../include -c wserv.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -o wserv4 wserv.o ircsig.o compat.o -lncurses  -lssl -lcrypto -lresolv -lcrypt -lm -lrt
+sh info.c.sh
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function -I./../include -I../include -c info.c
+gcc -O2 -pipe -fno-strict-aliasing -fwrapv -fno-delete-null-pointer-checks -Wwrite-strings -W -Wall -Wextra -Wno-unused-parameter -Wno-unused-function  -o epic5 alias.o alist.o ara.o array.o cJSON.o clock.o commands.o compat.o crypt.o crypto.o ctcp.o dcc.o debug.o elf.o exec.o files.o functions.o glob.o hook.o if.o ignore.o input.o irc.o ircaux.o ircsig.o keys.o lastlog.o levels.o list.o log.o log
+rm -f info.c info.o
+make[1]: Leaving directory '/build/work/epic5/build/source'
+umask 022; \
+for i in /build/work/epic5/stage/usr/share/epic5 \
+	 /build/work/epic5/stage/usr/share/epic5/script \
+	 /build/work/epic5/stage/usr/bin \
+	 /build/work/epic5/stage/usr/lib \
+	 /build/work/epic5/stage/usr/share/man/man1 ; do \
+    if ! test -d $i ; then mkdir -p $i ; fi \
+done
+make[1]: Entering directory '/build/work/epic5/build/source'
+make[1]: 'wserv4' is up to date.
+make[1]: Leaving directory '/build/work/epic5/build/source'
+make[1]: Entering directory '/build/work/epic5/build/source'
+make[1]: 'epic5' is up to date.
+make[1]: 'wserv4' is up to date.
+make[1]: Leaving directory '/build/work/epic5/build/source'
+make[1]: Entering directory '/build/work/epic5/build/source'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/build/work/epic5/build/source'
+install -p -m 755 source/epic5 /build/work/epic5/stage/usr/bin/epic5-2157;	\
+rm -f /build/work/epic5/stage/usr/bin/epic5; \
+ln -s epic5-2157 /build/work/epic5/stage/usr/bin/epic5; 
+install -p -m 755 source/wserv4 /build/work/epic5/stage/usr/lib/epic5-wserv4
+for i in ./script/*; \
+do \
+	target=/build/work/epic5/stage/usr/share/epic5/script/`basename $i`; \
+	install -p -m 644 $i $target; \
+done
+install -p -m 644 ./doc/epic5.1 /build/work/epic5/stage/usr/share/man/man1/epic5.1
+/build/output/epic5-3.0.3-1-x86_64.emperor.tar.zst
+== test in a clean system
+  attr 2.6.0-1
+  acl 2.4.0-1
+  bzip2 1.0.8-1
+  ncurses 6.6-1
+  readline 8.3-2
+  zlib 1.4-1
+  libxml2 2.15.4-1
+  lz4 1.11.1-1
+  openssl 3.5.10-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  libarchive 3.8.12-1
+  perl 5.44.0-1
+  epic5 3.0.3-1
+14 packages, 23.5 MB to fetch at most
+Installing attr 2.6.0-1
+Installing acl 2.4.0-1
+Installing bzip2 1.0.8-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing zlib 1.4-1
+Installing libxml2 2.15.4-1
+Installing lz4 1.11.1-1
+Installing openssl 3.5.10-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing libarchive 3.8.12-1
+Installing perl 5.44.0-1
+Installing epic5 3.0.3-1
+Installed without conflicts.
+missing library: /usr/bin/epic5-2157
+/usr/bin/epic5-2157: error while loading shared libraries: libpython3.14.so.1.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/epic5-wserv4
+/usr/lib/epic5-wserv4: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

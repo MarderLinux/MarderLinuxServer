@@ -1,0 +1,5 @@
+status: ok
+version: 26.08.3-1
+package: kde-dev-utils-26.08.3-1-x86_64.emperor.tar.zst, 128674 bytes, 139 files
+program: /usr/bin/kpartloader --version gives 6: 
+program: /usr/bin/kuiviewer --version gives 6: 

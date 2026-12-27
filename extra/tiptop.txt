@@ -1,0 +1,5 @@
+status: ok
+version: 2.3.1-1
+package: tiptop-2.3.1-1-x86_64.emperor.tar.zst, 54944 bytes, 5 files
+program: /usr/bin/ptiptop --version gives 1: syscall: Operation not permitted
+program: /usr/bin/tiptop --version gives 1: syscall: Operation not permitted

@@ -1,0 +1,4 @@
+status: ok
+version: 1.07-1
+package: wmctrl-1.07-1-x86_64.emperor.tar.zst, 25844 bytes, 3 files
+program: /usr/bin/wmctrl --version gives 0: 1.07

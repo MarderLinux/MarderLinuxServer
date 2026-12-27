@@ -1,6 +1,6 @@
 status: failed
 version: 0.14.2-1
-failed at: build
+failed at: test in a clean system
 
 == check of the recipe
 == packages for building
@@ -11,7 +11,14 @@ Installing scdoc 1.11.5-1
 == sources
 == build
 scdoc < xdg-terminal-exec.1.scd > xdg-terminal-exec.1
-install -Dpm644 xdg-terminal-exec.1 -t /build/work/xdg-terminal-exec/stage/usr/local/share/man/man1
-install -Dpm755 xdg-terminal-exec -t /build/work/xdg-terminal-exec/stage/usr/local/bin
-install -Dpm644 xdg-terminals.list -t /build/work/xdg-terminal-exec/stage/usr/local/share/xdg-terminal-exec
-emperor-build: xdg-terminal-exec: files in /usr/local are not allowed
+install -Dpm644 xdg-terminal-exec.1 -t /build/work/xdg-terminal-exec/stage/usr/share/man/man1
+install -Dpm755 xdg-terminal-exec -t /build/work/xdg-terminal-exec/stage/usr/bin
+install -Dpm644 xdg-terminals.list -t /build/work/xdg-terminal-exec/stage/usr/share/xdg-terminal-exec
+/build/output/xdg-terminal-exec-0.14.2-1-x86_64.emperor.tar.zst
+== test in a clean system
+  xdg-terminal-exec 0.14.2-1
+1 packages, 0.0 MB to fetch at most
+Installing xdg-terminal-exec 0.14.2-1
+Installed without conflicts.
+missing program: /usr/bin/xdg-terminal-exec needs /bin/sh
+Add the packages with these files to depends.

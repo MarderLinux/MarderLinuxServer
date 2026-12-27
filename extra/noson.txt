@@ -8,8 +8,8 @@ failed at: test in a clean system
 [46/62] Building CXX object noson/CMakeFiles/noson.dir/src/smapi.cpp.o
 [47/62] Building CXX object noson/CMakeFiles/noson.dir/src/sonostypes.cpp.o
 [48/62] Building CXX object noson/CMakeFiles/noson.dir/src/sonoszone.cpp.o
-[49/62] Building CXX object noson/CMakeFiles/noson.dir/src/sonosplayer.cpp.o
-[50/62] Building CXX object noson/CMakeFiles/noson.dir/src/subscription.cpp.o
+[49/62] Building CXX object noson/CMakeFiles/noson.dir/src/subscription.cpp.o
+[50/62] Building CXX object noson/CMakeFiles/noson.dir/src/sonosplayer.cpp.o
 [51/62] Building CXX object noson/CMakeFiles/noson.dir/src/subscriptionpool.cpp.o
 [52/62] Building CXX object noson/CMakeFiles/noson.dir/src/private/os/threads/latch.cpp.o
 [53/62] Building CXX object noson/CMakeFiles/noson.dir/src/private/os/threads/threadpool.cpp.o

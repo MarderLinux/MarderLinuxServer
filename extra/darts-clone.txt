@@ -1,0 +1,6 @@
+status: ok
+version: 0.32h-1
+package: darts-clone-0.32h-1-x86_64.emperor.tar.zst, 50716 bytes, 5 files
+program: /usr/bin/darts --version gives 1: error: invalid option: --version
+program: /usr/bin/darts-benchmark --version gives 1: error: invalid option: --version
+program: /usr/bin/mkdarts --version gives 1: error: invalid option: --version

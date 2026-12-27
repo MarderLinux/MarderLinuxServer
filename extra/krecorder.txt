@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: krecorder-26.08.3-1-x86_64.emperor.tar.zst, 148478 bytes, 51 files
+program: /usr/bin/krecorder --version gives 6: 

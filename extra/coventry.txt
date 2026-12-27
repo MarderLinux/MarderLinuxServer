@@ -23,7 +23,7 @@ Already installed.
 -- Checking for module 'libosip2>=5.3.0'
 --   Found libosip2, version 5.3.1
 -- Checking for one of the modules 'jemalloc'
--- Configuring done (0.4s)
+-- Configuring done (0.3s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -34,8 +34,8 @@ CMake Warning (unused-cli):
 -- Build files have been written to: /build/work/coventry/build/build
 [1/27] Building CXX object src/CMakeFiles/coventry.dir/features.cpp.o
 [2/27] Building CXX object src/CMakeFiles/coventry.dir/messages.cpp.o
-[3/27] Building CXX object src/CMakeFiles/coventry.dir/events.cpp.o
-[4/27] Building CXX object src/CMakeFiles/coventry.dir/nonce.cpp.o
+[3/27] Building CXX object src/CMakeFiles/coventry.dir/nonce.cpp.o
+[4/27] Building CXX object src/CMakeFiles/coventry.dir/events.cpp.o
 [5/27] Building CXX object src/CMakeFiles/coventry.dir/calls.cpp.o
 [6/27] Building CXX object src/CMakeFiles/coventry.dir/utils.cpp.o
 [7/27] Building CXX object utils/CMakeFiles/pbx-message.dir/pbx-message.cpp.o
@@ -44,16 +44,16 @@ CMake Warning (unused-cli):
 [10/27] Building CXX object utils/CMakeFiles/pbx-realm.dir/pbx-realm.cpp.o
 [11/27] Building CXX object utils/CMakeFiles/pbx-registry.dir/pbx-registry.cpp.o
 [12/27] Building CXX object utils/CMakeFiles/pbx-status.dir/pbx-status.cpp.o
-[13/27] Building CXX object src/CMakeFiles/coventry.dir/registry.cpp.o
-[14/27] Building CXX object utils/CMakeFiles/pbx-runstate.dir/pbx-runstate.cpp.o
+[13/27] Building CXX object utils/CMakeFiles/pbx-runstate.dir/pbx-runstate.cpp.o
+[14/27] Building CXX object src/CMakeFiles/coventry.dir/registry.cpp.o
 [15/27] Linking CXX executable src/coventry
-[16/27] Linking CXX executable utils/pbx-message
-[17/27] Linking CXX executable utils/pbx-presence
-[18/27] Linking CXX executable utils/pbx-registry
-[19/27] Linking CXX executable utils/pbx-realm
+[16/27] Building CXX object utils/CMakeFiles/pbx-passwd.dir/pbx-passwd.cpp.o
+[17/27] Linking CXX executable utils/pbx-message
+[18/27] Linking CXX executable utils/pbx-presence
+[19/27] Linking CXX executable utils/pbx-registry
 [20/27] Building CXX object utils/CMakeFiles/pbx-ping.dir/pbx-ping.cpp.o
-[21/27] Linking CXX executable utils/pbx-status
-[22/27] Building CXX object utils/CMakeFiles/pbx-passwd.dir/pbx-passwd.cpp.o
+[21/27] Linking CXX executable utils/pbx-realm
+[22/27] Linking CXX executable utils/pbx-status
 [23/27] Linking CXX executable utils/pbx-runstate
 [24/27] Linking CXX executable utils/pbx-passwd
 [25/27] Linking CXX executable utils/pbx-ping

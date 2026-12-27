@@ -1,0 +1,21 @@
+status: failed
+version: 4.3.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  hdf5 2.2.0-4
+  netcdf 4.10.1-4
+2 packages, 6.3 MB to fetch at most
+Fetching hdf5 2.2.0-4
+Fetching netcdf 4.10.1-4
+Installing hdf5 2.2.0-4
+Installing netcdf 4.10.1-4
+== sources
+== build
+patching file cxx4/test_filter.cpp
+patching file examples/pres_temp_4D_plugin_wr.cpp
+Hunk #1 FAILED at 71 (different line endings).
+Hunk #2 FAILED at 103 (different line endings).
+2 out of 2 hunks FAILED -- saving rejects to file examples/pres_temp_4D_plugin_wr.cpp.rej
+emperor-build: netcdf-cxx4: build failed

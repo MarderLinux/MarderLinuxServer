@@ -1,0 +1,22 @@
+status: failed
+version: 2.64-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file ssmtp.c
+patching file generate_config
+patching file configure.in
+patching file ssmtp.c
+patching file ssmtp.c
+patching file ssmtp.c
+Hunk #1 succeeded at 1397 (offset -97 lines).
+Hunk #2 succeeded at 1458 (offset -98 lines).
+creating cache ./config.cache
+checking for gcc... gcc
+checking whether the C compiler (gcc -O2 -pipe ) works... no
+configure: error: installation or configuration problem: C compiler cannot create executables.
+emperor-build: ssmtp: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 5.4.1-1
+package: z3-5.4.1-1-x86_64.emperor.tar.zst, 30339049 bytes, 34 files
+program: /usr/bin/z3 --version gives 0: Z3 version 5.4.1 - 64 bit

@@ -1,0 +1,4 @@
+status: ok
+version: 0.1.1-1
+package: vali-0.1.1-1-x86_64.emperor.tar.zst, 38150 bytes, 5 files
+program: /usr/bin/vali --version gives 1: usage: vali generate [options...] <definition> <header> <code>

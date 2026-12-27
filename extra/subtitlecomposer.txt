@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.2-1
+package: subtitlecomposer-0.8.2-1-x86_64.emperor.tar.zst, 1246496 bytes, 64 files
+program: /usr/bin/subtitlecomposer --version gives 6: 

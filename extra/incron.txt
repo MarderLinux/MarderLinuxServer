@@ -1,0 +1,110 @@
+status: failed
+version: 0.5.12-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file icd-main.cpp
+patching file inotify-cxx.cpp
+Hunk #1 succeeded at 226 (offset 2 lines).
+Hunk #2 succeeded at 243 with fuzz 2 (offset 2 lines).
+Hunk #3 succeeded at 298 (offset 4 lines).
+Hunk #4 succeeded at 329 (offset 4 lines).
+Hunk #5 succeeded at 383 (offset 4 lines).
+Hunk #6 succeeded at 432 (offset 4 lines).
+Hunk #7 succeeded at 465 (offset 4 lines).
+Hunk #8 succeeded at 483 (offset 4 lines).
+Hunk #9 succeeded at 524 (offset 4 lines).
+Hunk #10 succeeded at 554 (offset 4 lines).
+Hunk #11 succeeded at 584 (offset 4 lines).
+Hunk #12 succeeded at 601 (offset 4 lines).
+Hunk #13 succeeded at 615 (offset 4 lines).
+patching file inotify-cxx.h
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o icd-main.o icd-main.cpp
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o incrontab.o incrontab.cpp
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o inotify-cxx.o inotify-cxx.cpp
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o usertable.o usertable.cpp
+g++: warning: switch '-ffor-scope' is no longer supported
+g++: warning: switch '-ffor-scope' is no longer supported
+g++: warning: switch '-ffor-scope' is no longer supported
+g++: warning: switch '-ffor-scope' is no longer supported
+In file included from inotify-cxx.cpp:32:
+inotify-cxx.h: In constructor 'InotifyEvent::InotifyEvent(const inotify_event*, InotifyWatch*)':
+inotify-cxx.h:250:22: warning: the address of 'inotify_event::name' will never be NULL [-Waddress]
+  250 |       if (pEvt->name != NULL) {
+      |                      ^
+In file included from inotify-cxx.h:36:
+/usr/include/sys/inotify.h:34:8: note: 'inotify_event::name' declared here
+   34 |   char name __flexarr;  /* Name.  */
+      |        ^~~~
+In file included from icd-main.cpp:34:
+inotify-cxx.h: In constructor 'InotifyEvent::InotifyEvent(const inotify_event*, InotifyWatch*)':
+inotify-cxx.h:250:22: warning: the address of 'inotify_event::name' will never be NULL [-Waddress]
+  250 |       if (pEvt->name != NULL) {
+      |                      ^
+In file included from inotify-cxx.h:36:
+/usr/include/sys/inotify.h:34:8: note: 'inotify_event::name' declared here
+   34 |   char name __flexarr;  /* Name.  */
+      |        ^~~~
+In file included from incrontab.cpp:26:
+inotify-cxx.h: In constructor 'InotifyEvent::InotifyEvent(const inotify_event*, InotifyWatch*)':
+inotify-cxx.h:250:22: warning: the address of 'inotify_event::name' will never be NULL [-Waddress]
+  250 |       if (pEvt->name != NULL) {
+      |                      ^
+In file included from inotify-cxx.h:36:
+/usr/include/sys/inotify.h:34:8: note: 'inotify_event::name' declared here
+   34 |   char name __flexarr;  /* Name.  */
+      |        ^~~~
+In file included from usertable.h:24,
+                 from usertable.cpp:35:
+inotify-cxx.h: In constructor 'InotifyEvent::InotifyEvent(const inotify_event*, InotifyWatch*)':
+inotify-cxx.h:250:22: warning: the address of 'inotify_event::name' will never be NULL [-Waddress]
+  250 |       if (pEvt->name != NULL) {
+      |                      ^
+In file included from inotify-cxx.h:36:
+/usr/include/sys/inotify.h:34:8: note: 'inotify_event::name' declared here
+   34 |   char name __flexarr;  /* Name.  */
+      |        ^~~~
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o strtok.o strtok.cpp
+g++: warning: switch '-ffor-scope' is no longer supported
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o appinst.o appinst.cpp
+g++: warning: switch '-ffor-scope' is no longer supported
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o incroncfg.o incroncfg.cpp
+g++: warning: switch '-ffor-scope' is no longer supported
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o appargs.o appargs.cpp
+g++: warning: switch '-ffor-scope' is no longer supported
+g++ -c  -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope -o ict-main.o ict-main.cpp
+g++: warning: switch '-ffor-scope' is no longer supported
+In file included from ict-main.cpp:35:
+inotify-cxx.h: In constructor 'InotifyEvent::InotifyEvent(const inotify_event*, InotifyWatch*)':
+inotify-cxx.h:250:22: warning: the address of 'inotify_event::name' will never be NULL [-Waddress]
+  250 |       if (pEvt->name != NULL) {
+      |                      ^
+In file included from ict-main.cpp:28:
+/usr/include/sys/inotify.h:34:8: note: 'inotify_event::name' declared here
+   34 |   char name __flexarr;  /* Name.  */
+      |        ^~~~
+g++ -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope  -o incrond icd-main.o incrontab.o inotify-cxx.o usertable.o strtok.o appinst.o incroncfg.o appargs.o
+g++ -O2 -pipe -Wall -W -Wshadow -Wpointer-arith -Wwrite-strings -ffor-scope  -o incrontab ict-main.o incrontab.o inotify-cxx.o strtok.o incroncfg.o appargs.o
+g++: warning: switch '-ffor-scope' is no longer supported
+g++: warning: switch '-ffor-scope' is no longer supported
+install -m 0755 -d /build/work/incron/stage/usr/share/man/man1
+install -m 0755 -d /build/work/incron/stage/usr/share/man/man5
+install -m 0755 -d /build/work/incron/stage/usr/share/man/man8
+install -m 0644 incrontab.1 /build/work/incron/stage/usr/share/man/man1
+install -m 0644 incrontab.5 /build/work/incron/stage/usr/share/man/man5
+install -m 0644 incrond.8 /build/work/incron/stage/usr/share/man/man8
+install -m 0644 incron.conf.5 /build/work/incron/stage/usr/share/man/man5
+install -m 0755 -d /build/work/incron/stage/usr/bin/
+install -m 0755 -d /build/work/incron/stage/usr/sbin/
+install -m 0755 -d /build/work/incron/stage/usr/share/doc/incron-`cat VERSION`//
+install -m 04755 -o root incrontab /build/work/incron/stage/usr/bin/
+install -m 0755 incrond /build/work/incron/stage/usr/sbin/
+install -m 0755 -o root -d /build/work/incron/stage/var/spool/incron
+install -m 0755 -o root -d /build/work/incron/stage/etc/incron.d
+install -m 0644 incron.conf /build/work/incron/stage/etc/init
+install -m 0644 incron.conf.example /build/work/incron/stage/usr/share/doc/incron-`cat VERSION`//
+emperor-build: incron: files in /usr/sbin are not allowed

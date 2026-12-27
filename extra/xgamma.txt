@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.8-1
+package: xgamma-1.0.8-1-x86_64.emperor.tar.zst, 6998 bytes, 3 files
+program: /usr/bin/xgamma --version gives 0: xgamma 1.0.8

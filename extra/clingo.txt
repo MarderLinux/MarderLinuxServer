@@ -1,0 +1,8 @@
+status: ok
+version: 5.8.2-1
+package: clingo-5.8.2-1-x86_64.emperor.tar.zst, 2849258 bytes, 35 files
+program: /usr/bin/clasp --version gives 0: clasp version 3.4.1
+program: /usr/bin/clingo --version gives 0: clingo version 5.8.2
+program: /usr/bin/gringo --version gives 0: gringo version 5.8.2
+program: /usr/bin/lpconvert --version gives 0: lpconvert version 1.0.0
+program: /usr/bin/reify --version gives 0: reify version 5.8.2

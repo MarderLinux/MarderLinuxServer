@@ -32,9 +32,9 @@ gcc -E `if test false = true; then echo '-DASM_UNDERSCORE'; fi` -I./../common - 
 /bin/sh ../libtool --mode=compile gcc -I./../common  -O2 -pipe -c ./avcall-structcpy.c
 /bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./..  -O2 -pipe -c ./avcall-compat.c
 /bin/sh ../libtool --mode=compile gcc -x none -c avcall-x86_64.s
-libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -fno-strict-aliasing -c ./avcall-libapi.c  -fPIC -DPIC -o .libs/avcall-libapi.o
-libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -c ./avcall-compat.c  -fPIC -DPIC -o .libs/avcall-compat.o
 libtool: compile:  gcc -I./../common -O2 -pipe -c ./avcall-structcpy.c  -fPIC -DPIC -o .libs/avcall-structcpy.o
+libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -c ./avcall-compat.c  -fPIC -DPIC -o .libs/avcall-compat.o
+libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -fno-strict-aliasing -c ./avcall-libapi.c  -fPIC -DPIC -o .libs/avcall-libapi.o
 libtool: compile:  gcc -x none -c avcall-x86_64.s  -fPIC -DPIC -o .libs/avcall-x86_64.o
 rm -f avcall.lo avcall.o
 ln avcall-x86_64.lo avcall.lo

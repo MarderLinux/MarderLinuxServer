@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: francis-26.08.3-1-x86_64.emperor.tar.zst, 142358 bytes, 50 files
+program: /usr/bin/francis --version gives 6: 

@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.15-1
+package: hx-1.0.15-1-x86_64.emperor.tar.zst, 20950 bytes, 3 files
+program: /usr/bin/hx --version gives 1: /usr/bin/hx: invalid option -- '-'

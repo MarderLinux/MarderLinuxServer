@@ -1,0 +1,4 @@
+status: ok
+version: 3.0.2-1
+package: ddcutil-3.0.2-1-x86_64.emperor.tar.zst, 922333 bytes, 16 files
+program: /usr/bin/ddcutil --version gives 0: ddcutil 3.0.2

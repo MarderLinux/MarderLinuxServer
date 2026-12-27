@@ -1,0 +1,124 @@
+status: failed
+version: 1.7.1-1
+failed at: test in a clean system
+
+[142/189] Building C object tests/CMakeFiles/libxml_output_tests.dir/libxml_output_tests.c.o
+[143/189] Building C object tests/CMakeFiles/ignore_messages_tests.dir/ignore_messages_tests.c.o
+[144/189] Building C object tests/api/CMakeFiles/cgreen_api.dir/core_api.c.o
+[145/189] Building C object tests/api/CMakeFiles/cgreen_api.dir/suites_without_context_api.c.o
+[146/189] Building C object tests/api/CMakeFiles/cgreen_api.dir/suites_with_context_api.c.o
+[147/189] Building C object tools/CMakeFiles/cgreen-runner.dir/cgreen-runner.c.o
+[148/189] Building C object tools/CMakeFiles/cgreen-runner.dir/gopt-errors.c.o
+[149/189] Building C object tools/CMakeFiles/cgreen-runner.dir/gopt.c.o
+[150/189] Building C object tools/CMakeFiles/cgreen-runner.dir/runner.c.o
+[151/189] Building C object tools/CMakeFiles/cgreen-runner.dir/io.c.o
+[152/189] Building C object tools/CMakeFiles/cgreen-runner.dir/test_item.c.o
+[153/189] Building C object tools/CMakeFiles/cgreen-runner.dir/discoverer.c.o
+[154/189] Building C object tools/CMakeFiles/cgreen_runner_tests.dir/test_item.c.o
+[155/189] Linking C shared library tests/libcgreen_c_tests.so
+[156/189] Linking C executable tests/test_cgreen_c
+[157/189] Linking CXX shared library tests/libcgreen_cpp_tests.so
+[158/189] Building C object tools/CMakeFiles/cgreen_runner_tests.dir/runner_unit_tests.c.o
+[159/189] Linking CXX executable tests/test_cgreen_cpp
+[160/189] Linking C shared library tests/libassertion_tests.so
+[161/189] Linking C shared library tests/libbreadcrumb_tests.so
+[162/189] Linking C shared library tests/libcdash_reporter_tests.so
+[163/189] Linking C shared library tests/libconstraint_tests.so
+[164/189] Linking C shared library tests/libcgreen_value_tests.so
+[165/189] Linking C shared library tests/libcute_reporter_tests.so
+[166/189] Linking C shared library tests/libdouble_tests.so
+[167/189] Linking C shared library tests/libmessage_formatting_tests.so
+[168/189] Linking C shared library tests/libmessaging_tests.so
+[169/189] Linking C shared library tests/libmocks_tests.so
+[170/189] Linking C shared library tests/libmocks_struct_tests.so
+[171/189] Linking C shared library tests/libparameters_tests.so
+[172/189] Linking C shared library tests/libreflective_tests.so
+[173/189] Linking C shared library tests/libreflective_runner_no_teardown_tests.so
+[174/189] Linking C shared library tests/libtext_reporter_tests.so
+[175/189] Linking C shared library tests/libunit_tests.so
+[176/189] Linking C shared library tests/libvector_tests.so
+[177/189] Linking C shared library tests/libxml_reporter_tests.so
+[178/189] Linking C shared library tests/liblibxml_reporter_tests.so
+[179/189] Linking C shared library tests/libconstraint_messages_tests.so
+[180/189] Linking C shared library tests/libcustom_constraint_messages_tests.so
+[181/189] Linking C shared library tests/libmock_messages_tests.so
+[182/189] Linking C shared library tests/libfailure_messages_tests.so
+[183/189] Linking C shared library tests/libignore_messages_tests.so
+[184/189] Linking C shared library tests/libassertion_messages_tests.so
+[185/189] Linking C shared library tests/liblibxml_output_tests.so
+[186/189] Linking C shared library tests/libxml_output_tests.so
+[187/189] Linking C shared library tests/api/libcgreen_api.so
+[188/189] Linking C executable tools/cgreen-runner
+[189/189] Linking C shared library tools/libcgreen_runner_tests.so
+-- Install configuration: "Release"
+-- Installing: /build/work/cgreen/stage/usr/share/bash-completion/completions/cgreen-runner
+-- Installing: /build/work/cgreen/stage/usr/share/bash-completion/completions/cgreen-debug
+-- Installing: /build/work/cgreen/stage/usr/lib/cmake/cgreen/cgreen-config.cmake
+-- Installing: /build/work/cgreen/stage/usr/lib/cmake/cgreen/cgreen-config-version.cmake
+-- Installing: /build/work/cgreen/stage/usr/lib/pkgconfig/cgreen.pc
+-- Installing: /build/work/cgreen/stage/usr/lib/libcgreen.so.1.7.1
+-- Installing: /build/work/cgreen/stage/usr/lib/libcgreen.so.1
+-- Installing: /build/work/cgreen/stage/usr/lib/libcgreen.so
+-- Installing: /build/work/cgreen/stage/usr/share/man
+-- Installing: /build/work/cgreen/stage/usr/share/man/man5
+-- Installing: /build/work/cgreen/stage/usr/share/man/man5/cgreen.5
+-- Installing: /build/work/cgreen/stage/usr/share/man/man1
+-- Installing: /build/work/cgreen/stage/usr/share/man/man1/cgreen-debug.1
+-- Installing: /build/work/cgreen/stage/usr/share/man/man1/cgreen-runner.1
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/assertions.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/boxed_double.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/breadcrumb.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/cdash_reporter.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/cgreen.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/cgreen_value.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/constraint.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/constraint_syntax_helpers.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/cpp_assertions.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/cpp_constraint.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/cute_reporter.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/filename.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/legacy.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/mocks.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/string_comparison.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/reporter.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/runner.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/suite.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/text_reporter.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/unit.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/vector.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/xml_reporter.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/unit_implementation.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/mock_table.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/mocks_internal.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/suite_internal.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/assertions_internal.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/c_assertions.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/cpp_assertions.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/cgreen_pipe.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/cgreen_time.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/runner_platform.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/function_macro.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/stringify_token.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/constraint_syntax_helpers_internal.h
+-- Installing: /build/work/cgreen/stage/usr/include/cgreen/internal/cgreen_value_internal.h
+-- Installing: /build/work/cgreen/stage/usr/bin/cgreen-runner
+-- Set non-toolchain portion of runtime path of "/build/work/cgreen/stage/usr/bin/cgreen-runner" to "$ORIGIN/../lib"
+-- Installing: /build/work/cgreen/stage/usr/bin/cgreen-debug
+/build/output/cgreen-1.7.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  ncurses 6.6-1
+  readline 8.3-2
+  zlib 1.4-1
+  libxml2 2.15.4-1
+  cgreen 1.7.1-1
+6 packages, 3.5 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing zlib 1.4-1
+Installing libxml2 2.15.4-1
+Installing cgreen 1.7.1-1
+Installed without conflicts.
+missing program: /usr/bin/cgreen-debug needs /bin/bash
+Add the packages with these files to depends.

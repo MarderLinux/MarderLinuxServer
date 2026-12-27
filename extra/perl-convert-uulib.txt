@@ -2,9 +2,6 @@ status: failed
 version: 1.8-1
 failed at: build
 
-UUlib.c:815:18: error: too many arguments to function 'UUEncodeToStream'; expected 0, have 6
-  815 |         RETVAL = UUEncodeToStream(outfile, infile, infname, encoding, outfname, filemode);
-      |                  ^~~~~~~~~~~~~~~~ ~~~~~~~
 uulib/uudeview.h:243:18: note: declared here
   243 | int     UUEXPORT UUEncodeToStream       _ANSI_ARGS_((FILE *, FILE *,
       |                  ^~~~~~~~~~~~~~~~
@@ -22,7 +19,7 @@ UUlib.c:883:18: error: too many arguments to function 'UUE_PrepSingle'; expected
 uulib/uudeview.h:248:18: note: declared here
   248 | int     UUEXPORT UUE_PrepSingle         _ANSI_ARGS_((FILE *, FILE *,
       |                  ^~~~~~~~~~~~~~
-UUlib.c: In function 'XS_Convert__UUlib_E_PrepPartial':
+checking for suffix of object files... UUlib.c: In function 'XS_Convert__UUlib_E_PrepPartial':
 UUlib.c:927:18: error: too many arguments to function 'UUE_PrepPartial'; expected 0, have 13
   927 |         RETVAL = UUE_PrepPartial(outfile, infile, infname, encoding, outfname, filemode, partno, linperfile, filesize, destination, from, subject, isemail);
       |                  ^~~~~~~~~~~~~~~ ~~~~~~~
@@ -71,10 +68,13 @@ UUlib.xs:468:9: error: too many arguments to function 'UUInfoFile'; expected 0, 
 uulib/uudeview.h:226:18: note: declared here
   226 | int     UUEXPORT UUInfoFile             _ANSI_ARGS_((uulist *, void *,
       |                  ^~~~~~~~~~
-none needed
-checking how to run the C preprocessor... make: *** [Makefile:341: UUlib.o] Error 1
+make: *** [Makefile:341: UUlib.o] Error 1
 make: *** Waiting for unfinished jobs....
-cc -E
+o
+checking whether we are using the GNU C compiler... yes
+checking whether cc accepts -g... yes
+checking for cc option to accept ISO C89... none needed
+checking how to run the C preprocessor... cc -E
 checking whether make sets $(MAKE)... yes
 checking for ranlib... ranlib
 checking for grep that handles long lines and -e... /usr/bin/grep

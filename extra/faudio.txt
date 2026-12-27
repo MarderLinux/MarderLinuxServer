@@ -1,0 +1,3 @@
+status: ok
+version: 26.07-1
+package: faudio-26.07-1-x86_64.emperor.tar.zst, 157146 bytes, 14 files

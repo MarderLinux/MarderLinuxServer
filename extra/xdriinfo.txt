@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.8-1
+package: xdriinfo-1.0.8-1-x86_64.emperor.tar.zst, 5326 bytes, 3 files
+program: /usr/bin/xdriinfo --version gives 0: xdriinfo 1.0.8

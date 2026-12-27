@@ -1,0 +1,52 @@
+status: failed
+version: 3.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+configure: unused argument: --prefix=/usr
+configure: unused argument: --sbindir=/usr/bin
+configure: unused argument: --libdir=/usr/lib
+configure: unused argument: --libexecdir=/usr/lib
+configure: unused argument: --sysconfdir=/etc
+configure: unused argument: --localstatedir=/var
+configure: unused argument: --disable-static
++ cp Makefile.linux Makefile
++ cp tests/Makefile.linux tests/Makefile
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -c execute.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -c input.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -c rutils.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -c worker.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -c xlibc.c
+cat /dev/null missing/setproctitle.c missing/strtonum.c > compat.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -DRELEASE=\"3.5\" -c rset.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -c sock.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -c http.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -DRELEASE=\"3.5\" -c miniquark.c
+sed -e 's/${release}/3.5/' rinstall.sh > rinstall
+sed -e 's/${release}/3.5/' rsub.sh > rsub
+sed -e 's/${release}/3.5/' labelgrep.awk > labelgrep
+sed -e 's/${release}/3.5/' renv.awk > renv
+sed -e 's/${release}/3.5/' rexec-summary.awk > rexec-summary
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -c compat.c
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -o miniquark sock.o http.o compat.o miniquark.o 
+cc -O2 -pipe -D_GNU_SOURCE -D_LINUX_PORT -Imissing -o rset execute.o input.o rutils.o worker.o xlibc.o compat.o rset.o 
+install -m 644 labelgrep.1 /build/work/rset/stage/usr/local/share/man/man1
+install -m 644 miniquark.1 /build/work/rset/stage/usr/local/share/man/man1
+install -m 644 pln.5 /build/work/rset/stage/usr/local/share/man/man5
+install -m 644 renv.1 /build/work/rset/stage/usr/local/share/man/man1
+install -m 644 rinstall.1 /build/work/rset/stage/usr/local/share/man/man1
+install -m 644 rset.1 /build/work/rset/stage/usr/local/share/man/man1
+install -m 644 rsub.1 /build/work/rset/stage/usr/local/share/man/man1
+install labelgrep /build/work/rset/stage/usr/local/bin
+install miniquark /build/work/rset/stage/usr/local/bin
+install renv /build/work/rset/stage/usr/local/bin
+install rexec-summary /build/work/rset/stage/usr/local/bin
+install rinstall /build/work/rset/stage/usr/local/bin
+install rset /build/work/rset/stage/usr/local/bin
+install rsub /build/work/rset/stage/usr/local/bin
+(cd examples; cp -r * /build/work/rset/stage/usr/local/share/doc/rset/examples)
+emperor-build: rset: files in /usr/local are not allowed

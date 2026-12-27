@@ -1,0 +1,68 @@
+status: failed
+version: 1.1.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file CMakeLists.txt
+CMake Warning (deprecated) at CMakeLists.txt:5 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CRC32C_HAVE_NO_DEPRECATED
+-- Performing Test CRC32C_HAVE_NO_DEPRECATED - Success
+-- Performing Test CRC32C_HAVE_NO_SIGN_COMPARE
+-- Performing Test CRC32C_HAVE_NO_SIGN_COMPARE - Success
+-- Performing Test CRC32C_HAVE_NO_UNUSED_PARAMETER
+-- Performing Test CRC32C_HAVE_NO_UNUSED_PARAMETER - Success
+-- Performing Test CRC32C_HAVE_NO_MISSING_FIELD_INITIALIZERS
+-- Performing Test CRC32C_HAVE_NO_MISSING_FIELD_INITIALIZERS - Success
+-- Performing Test HAVE_BUILTIN_PREFETCH
+-- Performing Test HAVE_BUILTIN_PREFETCH - Success
+-- Performing Test HAVE_MM_PREFETCH
+-- Performing Test HAVE_MM_PREFETCH - Success
+-- Performing Test HAVE_SSE42
+-- Performing Test HAVE_SSE42 - Success
+-- Performing Test HAVE_ARM64_CRC32C
+-- Performing Test HAVE_ARM64_CRC32C - Failed
+-- Performing Test HAVE_STRONG_GETAUXVAL
+-- Performing Test HAVE_STRONG_GETAUXVAL - Failed
+-- Performing Test HAVE_WEAK_GETAUXVAL
+-- Performing Test HAVE_WEAK_GETAUXVAL - Success
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/crc32c/build/build
+[1/19] Building CXX object CMakeFiles/crc32c_arm64.dir/src/crc32c_arm64.cc.o
+[2/19] Building CXX object CMakeFiles/crc32c_tests.dir/src/crc32c_arm64_unittest.cc.o
+FAILED: [code=1] CMakeFiles/crc32c_tests.dir/src/crc32c_arm64_unittest.cc.o 
+/usr/bin/c++  -I/build/work/crc32c/build/build/include -I/build/work/crc32c/build/include -O2 -pipe -Wall -Wextra -Werror -fno-exceptions -fno-rtti -O3 -DNDEBUG -std=c++17 -MD -MT CMakeFiles/crc32c_tests.dir/src/crc32c_arm64_unittest.cc.o -MF CMakeFiles/crc32c_tests.dir/src/crc32c_arm64_unittest.cc.o.d -o CMakeFiles/crc32c_tests.dir/src/crc32c_arm64_unittest.cc.o -c /build/work/crc32c/build/src/cr
+/build/work/crc32c/build/src/crc32c_arm64_unittest.cc:5:10: fatal error: gtest/gtest.h: No such file or directory
+    5 | #include "gtest/gtest.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+[3/19] Building CXX object CMakeFiles/crc32c.dir/src/crc32c_portable.cc.o
+[4/19] Building CXX object CMakeFiles/crc32c_sse42.dir/src/crc32c_sse42.cc.o
+[5/19] Building CXX object CMakeFiles/crc32c.dir/src/crc32c.cc.o
+ninja: build stopped: subcommand failed.
+emperor-build: crc32c: build failed

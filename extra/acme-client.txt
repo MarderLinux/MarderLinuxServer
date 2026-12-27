@@ -1,0 +1,124 @@
+status: failed
+version: 1.3.8-1
+failed at: test in a clean system
+
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for bison... bison -y
+checking for gawk... (cached) gawk
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for pkg-config... pkg-config
+checking whether compiling and linking against OpenSSL works... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for vfork.h... no
+checking for pid_t... yes
+checking for fork... yes
+checking for vfork... yes
+checking for working fork... yes
+checking for working vfork... (cached) yes
+checking for bsd/sys/queue.h... no
+checking for err.h... yes
+checking for pledge... no
+checking for unveil... no
+checking for asprintf... yes
+checking for freezero... no
+checking for reallocarray... yes
+checking for recallocarray... no
+checking for strlcat... yes
+checking for strtonum... no
+checking for vasprintf... yes
+checking whether C compiler accepts -D_GNU_SOURCE=1... yes
+checking whether C compiler accepts -std=c99... yes
+checking whether C compiler accepts -flto... yes
+checking whether the linker accepts -flto... yes
+checking for curl... curl
+checking for nginx... no
+checking for openssl... openssl
+checking for pebble... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating tests/test.common
+config.status: creating tests/test-alternative-names
+config.status: creating tests/test-basic-ecdsa
+config.status: creating tests/test-basic-rsa
+config.status: creating config.h
+config.status: executing depfiles commands
+configure: WARNING: unrecognized options: --disable-static
+make  all-am
+make[1]: Entering directory '/build/work/acme-client/build'
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT compat/acme_client-compat.o -MD -MP -MF compat/.deps/acme_client-compat.Tpo -c -o compat/acme_client-compat.o `test -f 'compat/compat.c' || echo './'`compat/compat.c
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT compat/acme_client-compat_vis.o -MD -MP -MF compat/.deps/acme_client-compat_vis.Tpo -c -o compat/acme_client-compat_vis.o `test -f 'compat/compat_vis.c' || echo './'`compat/compat_vis.c
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-acctproc.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-acctproc.Tpo -c -o usr.sbin/acme-client/acme_client-acctproc.o `test -f 'usr.sbin/acme-client/acctproc.c' || echo './'`usr.sbin/acme-client/acctproc.c
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-base64.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-base64.Tpo -c -o usr.sbin/acme-client/acme_client-base64.o `test -f 'usr.sbin/acme-client/base64.c' || echo './'`usr.sbin/acme-client/base64.c
+mv -f compat/.deps/acme_client-compat.Tpo compat/.deps/acme_client-compat.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-certproc.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-certproc.Tpo -c -o usr.sbin/acme-client/acme_client-certproc.o `test -f 'usr.sbin/acme-client/certproc.c' || echo './'`usr.sbin/acme-client/certproc.c
+mv -f compat/.deps/acme_client-compat_vis.Tpo compat/.deps/acme_client-compat_vis.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-chngproc.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-chngproc.Tpo -c -o usr.sbin/acme-client/acme_client-chngproc.o `test -f 'usr.sbin/acme-client/chngproc.c' || echo './'`usr.sbin/acme-client/chngproc.c
+mv -f usr.sbin/acme-client/.deps/acme_client-base64.Tpo usr.sbin/acme-client/.deps/acme_client-base64.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-dbg.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-dbg.Tpo -c -o usr.sbin/acme-client/acme_client-dbg.o `test -f 'usr.sbin/acme-client/dbg.c' || echo './'`usr.sbin/acme-client/dbg.c
+mv -f usr.sbin/acme-client/.deps/acme_client-chngproc.Tpo usr.sbin/acme-client/.deps/acme_client-chngproc.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-dnsproc.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-dnsproc.Tpo -c -o usr.sbin/acme-client/acme_client-dnsproc.o `test -f 'usr.sbin/acme-client/dnsproc.c' || echo './'`usr.sbin/acme-client/dnsproc.c
+mv -f usr.sbin/acme-client/.deps/acme_client-dbg.Tpo usr.sbin/acme-client/.deps/acme_client-dbg.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-fileproc.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-fileproc.Tpo -c -o usr.sbin/acme-client/acme_client-fileproc.o `test -f 'usr.sbin/acme-client/fileproc.c' || echo './'`usr.sbin/acme-client/fileproc.c
+mv -f usr.sbin/acme-client/.deps/acme_client-acctproc.Tpo usr.sbin/acme-client/.deps/acme_client-acctproc.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-http.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-http.Tpo -c -o usr.sbin/acme-client/acme_client-http.o `test -f 'usr.sbin/acme-client/http.c' || echo './'`usr.sbin/acme-client/http.c
+mv -f usr.sbin/acme-client/.deps/acme_client-dnsproc.Tpo usr.sbin/acme-client/.deps/acme_client-dnsproc.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-jsmn.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-jsmn.Tpo -c -o usr.sbin/acme-client/acme_client-jsmn.o `test -f 'usr.sbin/acme-client/jsmn.c' || echo './'`usr.sbin/acme-client/jsmn.c
+mv -f usr.sbin/acme-client/.deps/acme_client-fileproc.Tpo usr.sbin/acme-client/.deps/acme_client-fileproc.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-json.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-json.Tpo -c -o usr.sbin/acme-client/acme_client-json.o `test -f 'usr.sbin/acme-client/json.c' || echo './'`usr.sbin/acme-client/json.c
+mv -f usr.sbin/acme-client/.deps/acme_client-certproc.Tpo usr.sbin/acme-client/.deps/acme_client-certproc.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-key.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-key.Tpo -c -o usr.sbin/acme-client/acme_client-key.o `test -f 'usr.sbin/acme-client/key.c' || echo './'`usr.sbin/acme-client/key.c
+mv -f usr.sbin/acme-client/.deps/acme_client-jsmn.Tpo usr.sbin/acme-client/.deps/acme_client-jsmn.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-keyproc.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-keyproc.Tpo -c -o usr.sbin/acme-client/acme_client-keyproc.o `test -f 'usr.sbin/acme-client/keyproc.c' || echo './'`usr.sbin/acme-client/keyproc.c
+mv -f usr.sbin/acme-client/.deps/acme_client-json.Tpo usr.sbin/acme-client/.deps/acme_client-json.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-main.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-main.Tpo -c -o usr.sbin/acme-client/acme_client-main.o `test -f 'usr.sbin/acme-client/main.c' || echo './'`usr.sbin/acme-client/main.c
+mv -f usr.sbin/acme-client/.deps/acme_client-key.Tpo usr.sbin/acme-client/.deps/acme_client-key.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-netproc.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-netproc.Tpo -c -o usr.sbin/acme-client/acme_client-netproc.o `test -f 'usr.sbin/acme-client/netproc.c' || echo './'`usr.sbin/acme-client/netproc.c
+mv -f usr.sbin/acme-client/.deps/acme_client-http.Tpo usr.sbin/acme-client/.deps/acme_client-http.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-parse.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-parse.Tpo -c -o usr.sbin/acme-client/acme_client-parse.o `test -f 'usr.sbin/acme-client/parse.c' || echo './'`usr.sbin/acme-client/parse.c
+mv -f usr.sbin/acme-client/.deps/acme_client-main.Tpo usr.sbin/acme-client/.deps/acme_client-main.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-revokeproc.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-revokeproc.Tpo -c -o usr.sbin/acme-client/acme_client-revokeproc.o `test -f 'usr.sbin/acme-client/revokeproc.c' || echo './'`usr.sbin/acme-client/revokeproc.c
+mv -f usr.sbin/acme-client/.deps/acme_client-keyproc.Tpo usr.sbin/acme-client/.deps/acme_client-keyproc.Po
+gcc -DHAVE_CONFIG_H -I.  -I./compat -I./usr.sbin/acme-client   -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto -MT usr.sbin/acme-client/acme_client-util.o -MD -MP -MF usr.sbin/acme-client/.deps/acme_client-util.Tpo -c -o usr.sbin/acme-client/acme_client-util.o `test -f 'usr.sbin/acme-client/util.c' || echo './'`usr.sbin/acme-client/util.c
+mv -f usr.sbin/acme-client/.deps/acme_client-netproc.Tpo usr.sbin/acme-client/.deps/acme_client-netproc.Po
+mv -f usr.sbin/acme-client/.deps/acme_client-util.Tpo usr.sbin/acme-client/.deps/acme_client-util.Po
+mv -f usr.sbin/acme-client/.deps/acme_client-parse.Tpo usr.sbin/acme-client/.deps/acme_client-parse.Po
+mv -f usr.sbin/acme-client/.deps/acme_client-revokeproc.Tpo usr.sbin/acme-client/.deps/acme_client-revokeproc.Po
+gcc  -O2 -pipe -D_GNU_SOURCE=1 -std=c99 -flto  -flto -o acme-client compat/acme_client-compat.o compat/acme_client-compat_vis.o usr.sbin/acme-client/acme_client-acctproc.o usr.sbin/acme-client/acme_client-base64.o usr.sbin/acme-client/acme_client-certproc.o usr.sbin/acme-client/acme_client-chngproc.o usr.sbin/acme-client/acme_client-dbg.o usr.sbin/acme-client/acme_client-dnsproc.o usr.sbin/acme-cl
+make[1]: Leaving directory '/build/work/acme-client/build'
+make[1]: Entering directory '/build/work/acme-client/build'
+ /usr/bin/mkdir -p '/build/work/acme-client/stage/etc/examples'
+ /usr/bin/mkdir -p '/build/work/acme-client/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/acme-client/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/acme-client/stage/usr/share/man/man5'
+ /usr/bin/install -c -m 644 etc/examples/acme-client.conf '/build/work/acme-client/stage/etc/examples'
+  /usr/bin/install -c acme-client '/build/work/acme-client/stage/usr/bin'
+ /usr/bin/install -c -m 644 usr.sbin/acme-client/acme-client.1 '/build/work/acme-client/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 usr.sbin/acme-client/acme-client.conf.5 '/build/work/acme-client/stage/usr/share/man/man5'
+make[1]: Leaving directory '/build/work/acme-client/build'
+/build/output/acme-client-1.3.8-1-x86_64.emperor.tar.zst
+== test in a clean system
+  acme-client 1.3.8-1
+1 packages, 0.0 MB to fetch at most
+Installing acme-client 1.3.8-1
+Installed without conflicts.
+missing library: /usr/bin/acme-client
+/usr/bin/acme-client: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

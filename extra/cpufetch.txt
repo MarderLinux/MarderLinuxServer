@@ -1,0 +1,27 @@
+status: failed
+version: 1.07-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file src/x86/freq/freq.c
+make: git: No such file or directory
+cc -O2 -pipe -Wall -Wextra -pedantic -pthread -DARCH_X86 -std=c99 -fstack-protector-all -O2 -Wfloat-equal -Wshadow -Wpointer-arith -Wstrict-prototypes -c -pthread src/x86/freq/freq_nov.c -o freq_nov.o
+cc -O2 -pipe -Wall -Wextra -pedantic -pthread -DARCH_X86 -std=c99 -fstack-protector-all -O2 -Wfloat-equal -Wshadow -Wpointer-arith -Wstrict-prototypes -c -mavx -pthread src/x86/freq/freq_avx.c -o freq_avx.o
+cc -O2 -pipe -Wall -Wextra -pedantic -pthread -DARCH_X86 -std=c99 -fstack-protector-all -O2 -Wfloat-equal -Wshadow -Wpointer-arith -Wstrict-prototypes -c -mavx512f -pthread src/x86/freq/freq_avx512.c -o freq_avx512.o
+cc -O2 -pipe -Wall -Wextra -pedantic -pthread -DARCH_X86 -std=c99 -fstack-protector-all -O2 -Wfloat-equal -Wshadow -Wpointer-arith -Wstrict-prototypes src/common/main.c src/common/cpu.c src/common/udev.c src/common/printer.c src/common/args.c src/common/global.c src/common/freq.c src/x86/cpuid.c src/x86/apic.c src/x86/cpuid_asm.c src/x86/uarch.c src/x86/freq/freq.c freq_nov.o freq_avx.o freq_avx51
+src/x86/freq/freq.c: In function 'measure_frequency':
+src/x86/freq/freq.c:161:39: error: passing argument 1 of 'pthread_setaffinity_np' makes integer from pointer without a cast [-Wint-conversion]
+  161 |     if ((ret = pthread_setaffinity_np(&attr, sizeof(cpu_set_t), &cpus)) != 0) {
+      |                                       ^~~~~
+      |                                       |
+      |                                       pthread_attr_t *
+In file included from src/x86/freq/freq.c:18:
+/usr/include/pthread.h:489:46: note: expected 'pthread_t' {aka 'long unsigned int'} but argument is of type 'pthread_attr_t *'
+  489 | extern int pthread_setaffinity_np (pthread_t __th, size_t __cpusetsize,
+      |                                    ~~~~~~~~~~^~~~
+make: *** [Makefile:124: cpufetch] Error 1
+emperor-build: cpufetch: build failed

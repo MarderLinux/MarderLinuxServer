@@ -1,0 +1,4 @@
+status: ok
+version: 1.5.0-1
+package: smenu-1.5.0-1-x86_64.emperor.tar.zst, 143426 bytes, 4 files
+program: /usr/bin/smenu --version gives 1: A terminal is required to use this program.

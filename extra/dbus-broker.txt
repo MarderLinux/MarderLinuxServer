@@ -1,0 +1,124 @@
+status: failed
+version: 37-1
+failed at: build
+
+libcstdaux-1| Compiler for C supports arguments -Wlogical-op: YES
+libcstdaux-1| Compiler for C supports arguments -Wmissing-include-dirs: YES
+libcstdaux-1| Compiler for C supports arguments -Wmissing-noreturn: YES
+libcstdaux-1| Compiler for C supports arguments -Wnested-externs: YES
+libcstdaux-1| Compiler for C supports arguments -Wredundant-decls: YES
+libcstdaux-1| Compiler for C supports arguments -Wshadow: YES
+libcstdaux-1| Compiler for C supports arguments -Wstrict-aliasing=3: YES
+libcstdaux-1| Compiler for C supports arguments -Wsuggest-attribute=noreturn: YES
+libcstdaux-1| Compiler for C supports arguments -Wundef: YES
+libcstdaux-1| Compiler for C supports arguments -Wwrite-strings: YES
+libcstdaux-1| Compiler for C supports link arguments -Wl,--version-script=/build/work/dbus-broker/build/subprojects/libcstdaux-1/src/libcstdaux.sym: YES
+libcstdaux-1| Build targets in project: 2
+libcstdaux-1| Subproject libcstdaux-1 finished.
+
+libcdvar-1| Dependency libcstdaux-1 for host machine found: YES 1.6.0 (overridden)
+libcdvar-1| Run-time dependency libcutf8-1 found: NO  (tried pkg-config and cmake)
+libcdvar-1| Looking for a fallback subproject for the dependency libcutf8-1
+
+Executing subproject libcdvar-1:libcutf8-1 for machine: host
+
+libcutf8-1| Project name: c-utf8
+libcutf8-1| Project version: 1.1.0
+libcutf8-1| C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+libcutf8-1| C linker for the host machine: cc ld.bfd 2.47.20260726
+libcutf8-1| Dependency libcstdaux-1 for host machine found: YES 1.6.0 (overridden)
+libcutf8-1| Build targets in project: 6
+libcutf8-1| Subproject libcutf8-1 finished.
+
+libcdvar-1| Dependency libcutf8-1 for host machine found: YES 1.1.0 (overridden)
+libcdvar-1| Run-time dependency libdbus-typenum found: NO  (tried pkg-config and cmake)
+libcdvar-1| Build targets in project: 6
+libcdvar-1| Subproject libcdvar-1 finished.
+
+Dependency libcdvar-1 for host machine found: YES 1.2.0 (overridden)
+Run-time dependency libcini-1 found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency libcini-1
+
+Executing subproject libcini-1 for machine: host 
+
+libcini-1| Project name: c-ini
+libcini-1| Project version: 1.1.0
+libcini-1| C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+libcini-1| C linker for the host machine: cc ld.bfd 2.47.20260726
+libcini-1| Run-time dependency libclist-3 found: NO  (tried pkg-config and cmake)
+libcini-1| Looking for a fallback subproject for the dependency libclist-3
+
+Executing subproject libcini-1:libclist-3 for machine: host
+
+libclist-3| Project name: c-list
+libclist-3| Project version: 3.1.0
+libclist-3| C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+libclist-3| C linker for the host machine: cc ld.bfd 2.47.20260726
+libclist-3| Compiler for C supports arguments -D_GNU_SOURCE: YES (cached)
+libclist-3| Compiler for C supports arguments -Wno-gnu-alignof-expression: NO (cached)
+libclist-3| Compiler for C supports arguments -Wno-maybe-uninitialized: YES (cached)
+libclist-3| Compiler for C supports arguments -Wno-unknown-warning-option: NO (cached)
+libclist-3| Compiler for C supports arguments -Wno-unused-parameter: YES (cached)
+libclist-3| Compiler for C supports arguments -Wno-error=type-limits: YES (cached)
+libclist-3| Compiler for C supports arguments -Wno-error=missing-field-initializers: YES (cached)
+libclist-3| Compiler for C supports arguments -Wdate-time: YES (cached)
+libclist-3| Compiler for C supports arguments -Wdeclaration-after-statement: YES (cached)
+libclist-3| Compiler for C supports arguments -Wlogical-op: YES (cached)
+libclist-3| Compiler for C supports arguments -Wmissing-include-dirs: YES (cached)
+libclist-3| Compiler for C supports arguments -Wmissing-noreturn: YES (cached)
+libclist-3| Compiler for C supports arguments -Wnested-externs: YES (cached)
+libclist-3| Compiler for C supports arguments -Wredundant-decls: YES (cached)
+libclist-3| Compiler for C supports arguments -Wshadow: YES (cached)
+libclist-3| Compiler for C supports arguments -Wstrict-aliasing=3: YES (cached)
+libclist-3| Compiler for C supports arguments -Wsuggest-attribute=noreturn: YES (cached)
+libclist-3| Compiler for C supports arguments -Wundef: YES (cached)
+libclist-3| Compiler for C supports arguments -Wwrite-strings: YES (cached)
+libclist-3| Build targets in project: 3
+libclist-3| Subproject libclist-3 finished.
+
+libcini-1| Dependency libclist-3 for host machine found: YES 3.1.0 (overridden)
+libcini-1| Run-time dependency libcrbtree-3 found: NO  (tried pkg-config and cmake)
+libcini-1| Looking for a fallback subproject for the dependency libcrbtree-3
+
+Executing subproject libcini-1:libcrbtree-3 for machine: host
+
+libcrbtree-3| Project name: c-rbtree
+libcrbtree-3| Project version: 3.2.0
+libcrbtree-3| C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+libcrbtree-3| C linker for the host machine: cc ld.bfd 2.47.20260726
+libcrbtree-3| Dependency libcstdaux-1 for host machine found: YES 1.6.0 (overridden)
+libcrbtree-3| Build targets in project: 6
+libcrbtree-3| Subproject libcrbtree-3 finished.
+
+libcini-1| Dependency libcrbtree-3 for host machine found: YES 3.2.0 (overridden)
+libcini-1| Dependency libcstdaux-1 for host machine found: YES 1.6.0 (overridden)
+libcini-1| Dependency libcutf8-1 for host machine found: YES 1.1.0 (overridden)
+libcini-1| Build targets in project: 5
+libcini-1| Subproject libcini-1 finished.
+
+Dependency libcini-1 for host machine found: YES 1.1.0 (overridden)
+Dependency libclist-3 for host machine found: YES 3.1.0 (overridden)
+Dependency libcrbtree-3 for host machine found: YES 3.2.0 (overridden)
+Run-time dependency libcshquote-1 found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency libcshquote-1
+
+Executing subproject libcshquote-1 for machine: host 
+
+libcshquote-1| Project name: c-shquote
+libcshquote-1| Project version: 1.1.0
+libcshquote-1| C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+libcshquote-1| C linker for the host machine: cc ld.bfd 2.47.20260726
+libcshquote-1| Dependency libcstdaux-1 for host machine found: YES 1.6.0 (overridden)
+libcshquote-1| Build targets in project: 5
+libcshquote-1| Subproject libcshquote-1 finished.
+
+Dependency libcshquote-1 for host machine found: YES 1.1.0 (overridden)
+Dependency libcstdaux-1 for host machine found: YES 1.6.0 (overridden)
+Library m found: YES
+Run-time dependency threads found: YES
+Program rst2man rst2man.py found: NO
+
+meson.build:67:23: ERROR: Program 'rst2man rst2man.py' not found or not executable
+
+A full log can be found at /build/work/dbus-broker/build/build/meson-logs/meson-log.txt
+emperor-build: dbus-broker: build failed

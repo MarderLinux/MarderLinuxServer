@@ -1,6 +1,6 @@
 status: ok
 version: 26.08.3-1
 package: kmix-26.08.3-1-x86_64.emperor.tar.zst, 1473018 bytes, 203 files
-program: /usr/bin/kmix --version gives 134: 
+program: /usr/bin/kmix --version gives 6: 
 program: /usr/bin/kmixctrl --version gives 0: kmixctrl 26.08.3
 program: /usr/bin/kmixremote --version gives 1: Error: /usr/bin/kmixremote requires qdbus, but it cannot be found. Please install or check $PATH

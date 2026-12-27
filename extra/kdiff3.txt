@@ -1,4 +1,4 @@
 status: ok
 version: 1.12.6-1
 package: kdiff3-1.12.6-1-x86_64.emperor.tar.zst, 2016491 bytes, 209 files
-program: /usr/bin/kdiff3 --version gives 134: 
+program: /usr/bin/kdiff3 --version gives 6: 

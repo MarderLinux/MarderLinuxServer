@@ -1,0 +1,4 @@
+status: ok
+version: 0git20260326-1
+package: wayneko-0git20260326-1-x86_64.emperor.tar.zst, 33644 bytes, 5 files
+program: /usr/bin/wayneko --version gives 1: ERROR: Unknown option: --version

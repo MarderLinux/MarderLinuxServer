@@ -63,3 +63,19 @@ Call Stack (most recent call first):
 
 -- Configuring incomplete, errors occurred!
 emperor-build: minizip-ng: build failed
+BOSE -P /build/work/minizip-ng/build/build/_deps/ppmd-subbuild/ppmd-populate-prefix/tmp/ppmd-populate-gitclone.cmake && /usr/bin/cmake -E touch /build/work/minizip-ng/build/build/_deps/ppmd-subbuild/ppmd-populate-prefix/src/ppmd-populate-stamp/ppmd-populate-download
+ninja: build stopped: subcommand failed.
+
+CMake Error at /usr/share/cmake/Modules/FetchContent.cmake:1933 (message):
+  Build step for ppmd failed: 1
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)
+  /usr/share/cmake/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)
+  /usr/share/cmake/Modules/FetchContent.cmake:2160 (cmake_language)
+  /usr/share/cmake/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)
+  cmake/clone-repo.cmake:52 (FetchContent_MakeAvailable)
+  CMakeLists.txt:366 (clone_repo)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: minizip-ng: build failed

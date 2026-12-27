@@ -1,0 +1,124 @@
+status: failed
+version: 0.5.4-1
+failed at: build
+
+ 2342 | extern int XDrawImageString16(
+      |            ^~~~~~~~~~~~~~~~~~
+screen.c:3247:29: error: assignment to 'int (*)(void)' from incompatible pointer type 'int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const char *, int)' {aka 'int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const char *, int)'} [-Wincompatible-pointer-types]
+ 3247 |                 draw_string = XDrawString; break;
+      |                             ^
+/usr/include/X11/Xlib.h:2414:12: note: 'XDrawString' declared here
+ 2414 | extern int XDrawString(
+      |            ^~~~~~~~~~~
+screen.c:3251:29: error: assignment to 'int (*)(void)' from incompatible pointer type 'int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const XChar2b *, int)' {aka 'int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const XChar2b *, int)'} [-Wincompatible-pointer-types]
+ 3251 |                 draw_string = XDrawString16; break;
+      |                             ^
+/usr/include/X11/Xlib.h:2424:12: note: 'XDrawString16' declared here
+ 2424 | extern int XDrawString16(
+      |            ^~~~~~~~~~~~~
+screen.c:3254:29: error: assignment to 'int (*)(void)' from incompatible pointer type 'int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const char *, int)' {aka 'int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const char *, int)'} [-Wincompatible-pointer-types]
+ 3254 |                 draw_string = XDrawImageString; break;
+      |                             ^
+/usr/include/X11/Xlib.h:2332:12: note: 'XDrawImageString' declared here
+ 2332 | extern int XDrawImageString(
+      |            ^~~~~~~~~~~~~~~~
+screen.c:3258:29: error: assignment to 'int (*)(void)' from incompatible pointer type 'int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const XChar2b *, int)' {aka 'int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const XChar2b *, int)'} [-Wincompatible-pointer-types]
+ 3258 |                 draw_string = XDrawImageString16; break;
+      |                             ^
+/usr/include/X11/Xlib.h:2342:12: note: 'XDrawImageString16' declared here
+ 2342 | extern int XDrawImageString16(
+      |            ^~~~~~~~~~~~~~~~~~
+screen.c: In function 'rxvt_selection_request_by_sel':
+screen.c:4948:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 4948 |     if (x < 0 || x >= VT_WIDTH(r) || y < 0 || y >= VT_HEIGHT(r))
+      |     ^~
+screen.c:4951:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 4951 |         r->h->selection_request_time = tm;
+      |         ^
+tabbar.c: In function 'draw_string':
+tabbar.c:378:41: error: passing argument 13 of 'rxvt_draw_string_xft' from incompatible pointer type [-Wincompatible-pointer-types]
+  378 |                         x, y, buf, len, XftDrawStringUtf8);
+      |                                         ^~~~~~~~~~~~~~~~~
+      |                                         |
+      |                                         void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const FcChar8 *, int) {aka void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const unsigned char *, int)}
+In file included from rxvt.h:1727,
+                 from tabbar.c:29:
+protos.h:229:16: note: expected 'void (*)(void)' but argument is of type 'void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const FcChar8 *, int)' {aka 'void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const unsigned char *, int)'}
+  229 |         void (*xftdraw_string)());
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~
+In file included from rxvt.h:353:
+/usr/include/X11/Xft/Xft.h:217:1: note: 'XftDrawStringUtf8' declared here
+  217 | XftDrawStringUtf8 (XftDraw          *draw,
+      | ^~~~~~~~~~~~~~~~~
+tabbar.c:396:41: error: passing argument 13 of 'rxvt_draw_string_xft' from incompatible pointer type [-Wincompatible-pointer-types]
+  396 |                         x, y, str, len, XftDrawString8);
+      |                                         ^~~~~~~~~~~~~~
+      |                                         |
+      |                                         void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const FcChar8 *, int) {aka void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const unsigned char *, int)}
+protos.h:229:16: note: expected 'void (*)(void)' but argument is of type 'void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const FcChar8 *, int)' {aka 'void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const unsigned char *, int)'}
+  229 |         void (*xftdraw_string)());
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~
+/usr/include/X11/Xft/Xft.h:190:1: note: 'XftDrawString8' declared here
+  190 | XftDrawString8 (XftDraw             *draw,
+      | ^~~~~~~~~~~~~~
+tabbar.c:415:55: error: passing argument 9 of 'rxvt_draw_string_x11' from incompatible pointer type [-Wincompatible-pointer-types]
+  415 |                         clipRegion, x, y, str, len/2, XDrawString16);
+      |                                                       ^~~~~~~~~~~~~
+      |                                                       |
+      |                                                       int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const XChar2b *, int) {aka int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const XChar2b *, int)}
+protos.h:223:49: note: expected 'int (*)(void)' but argument is of type 'int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const XChar2b *, int)' {aka 'int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const XChar2b *, int)'}
+  223 |         int x, int y, char* str, int len, int (*draw_string)());
+      |                                           ~~~~~~^~~~~~~~~~~~~~
+In file included from rxvt.h:222:
+/usr/include/X11/Xlib.h:2424:12: note: 'XDrawString16' declared here
+ 2424 | extern int XDrawString16(
+      |            ^~~~~~~~~~~~~
+tabbar.c:421:53: error: passing argument 9 of 'rxvt_draw_string_x11' from incompatible pointer type [-Wincompatible-pointer-types]
+  421 |                         clipRegion, x, y, str, len, XDrawString);
+      |                                                     ^~~~~~~~~~~
+      |                                                     |
+      |                                                     int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const char *, int) {aka int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const char *, int)}
+protos.h:223:49: note: expected 'int (*)(void)' but argument is of type 'int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const char *, int)' {aka 'int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const char *, int)'}
+  223 |         int x, int y, char* str, int len, int (*draw_string)());
+      |                                           ~~~~~~^~~~~~~~~~~~~~
+/usr/include/X11/Xlib.h:2414:12: note: 'XDrawString' declared here
+ 2414 | extern int XDrawString(
+      |            ^~~~~~~~~~~
+tabbar.c:441:37: error: passing argument 13 of 'rxvt_draw_string_xft' from incompatible pointer type [-Wincompatible-pointer-types]
+  441 |                     x, y, str, len, XftDrawString8);
+      |                                     ^~~~~~~~~~~~~~
+      |                                     |
+      |                                     void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const FcChar8 *, int) {aka void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const unsigned char *, int)}
+protos.h:229:16: note: expected 'void (*)(void)' but argument is of type 'void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const FcChar8 *, int)' {aka 'void (*)(XftDraw *, const XftColor *, XftFont *, int,  int,  const unsigned char *, int)'}
+  229 |         void (*xftdraw_string)());
+      |         ~~~~~~~^~~~~~~~~~~~~~~~~
+/usr/include/X11/Xft/Xft.h:190:1: note: 'XftDrawString8' declared here
+  190 | XftDrawString8 (XftDraw             *draw,
+      | ^~~~~~~~~~~~~~
+tabbar.c:456:49: error: passing argument 9 of 'rxvt_draw_string_x11' from incompatible pointer type [-Wincompatible-pointer-types]
+  456 |                     clipRegion, x, y, str, len, XDrawString);
+      |                                                 ^~~~~~~~~~~
+      |                                                 |
+      |                                                 int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const char *, int) {aka int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const char *, int)}
+protos.h:223:49: note: expected 'int (*)(void)' but argument is of type 'int (*)(Display *, Drawable,  struct _XGC *, int,  int,  const char *, int)' {aka 'int (*)(Display *, long unsigned int,  struct _XGC *, int,  int,  const char *, int)'}
+  223 |         int x, int y, char* str, int len, int (*draw_string)());
+      |                                           ~~~~~~^~~~~~~~~~~~~~
+/usr/include/X11/Xlib.h:2414:12: note: 'XDrawString' declared here
+ 2414 | extern int XDrawString(
+      |            ^~~~~~~~~~~
+tabbar.c: In function 'rxvt_tabbar_draw_buttons':
+tabbar.c:1024:21: warning: variable 'frame' set but not used [-Wunused-but-set-variable=]
+ 1024 |     unsigned long   frame;
+      |                     ^~~~~
+tabbar.c: In function 'rxvt_tabbar_dispatcher':
+tabbar.c:1719:24: warning: variable 'y' set but not used [-Wunused-but-set-variable=]
+ 1719 |     register int    x, y, z, but;
+      |                        ^
+make[2]: *** [Makefile:339: tabbar.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [Makefile:339: screen.o] Error 1
+make[2]: Leaving directory '/build/work/mrxvt/build/src'
+make[1]: *** [Makefile:250: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/mrxvt/build'
+make: *** [Makefile:189: all] Error 2
+emperor-build: mrxvt: build failed

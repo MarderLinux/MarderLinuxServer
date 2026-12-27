@@ -1,0 +1,124 @@
+status: failed
+version: 6.2.1-1
+failed at: test in a clean system
+
+ 1543 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_comment':
+peg/toml.c:1773:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 1773 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_basicString':
+peg/toml.c:2222:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2222 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_mlBasicBody':
+peg/toml.c:2529:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2529 |         int i;
+      |             ^
+peg/toml.c:2543:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2543 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_mlbEscapedNl':
+peg/toml.c:2776:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2776 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_literalString':
+peg/toml.c:2823:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2823 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_mlLiteralBody':
+peg/toml.c:2984:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2984 |         int i;
+      |             ^
+peg/toml.c:2998:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2998 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_hexInt':
+peg/toml.c:3554:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 3554 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_octInt':
+peg/toml.c:3603:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 3603 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_binInt':
+peg/toml.c:3652:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 3652 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_zeroPrefixableInt':
+peg/toml.c:3816:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 3816 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_arrayValues':
+peg/toml.c:4728:17: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 4728 |             int i;
+      |                 ^
+peg/toml.c: In function 'pcc_evaluate_rule_wsCommentNewline':
+peg/toml.c:4784:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 4784 |         int i;
+      |             ^
+  CCLD     readtags
+  CCLD     utiltest
+  AR       libctags.a
+  CCLD     optscript
+  CCLD     ctags
+  CCLD     mini-geany
+make[2]: Leaving directory '/build/work/ctags/build'
+Making all in man
+make[2]: Entering directory '/build/work/ctags/build/man'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/ctags/build/man'
+make[1]: Leaving directory '/build/work/ctags/build'
+make  install-recursive
+make[1]: Entering directory '/build/work/ctags/build'
+Making install in gnulib
+make[2]: Entering directory '/build/work/ctags/build/gnulib'
+make  install-recursive
+make[3]: Entering directory '/build/work/ctags/build/gnulib'
+make[4]: Entering directory '/build/work/ctags/build/gnulib'
+make[5]: Entering directory '/build/work/ctags/build/gnulib'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/build/work/ctags/build/gnulib'
+make[4]: Leaving directory '/build/work/ctags/build/gnulib'
+make[3]: Leaving directory '/build/work/ctags/build/gnulib'
+make[2]: Leaving directory '/build/work/ctags/build/gnulib'
+Making install in .
+make[2]: Entering directory '/build/work/ctags/build'
+  CCLD     ctags
+make[3]: Entering directory '/build/work/ctags/build'
+make[3]: Nothing to be done for 'install-data-am'.
+  CCLD     ctags
+ /usr/bin/mkdir -p '/build/work/ctags/stage/usr/bin'
+  /usr/bin/install -c ctags readtags optscript '/build/work/ctags/stage/usr/bin'
+make  install-exec-hook
+make[4]: Entering directory '/build/work/ctags/build'
+make[4]: Nothing to be done for 'install-exec-hook'.
+make[4]: Leaving directory '/build/work/ctags/build'
+make[3]: Leaving directory '/build/work/ctags/build'
+make[2]: Leaving directory '/build/work/ctags/build'
+Making install in man
+make[2]: Entering directory '/build/work/ctags/build/man'
+make[3]: Entering directory '/build/work/ctags/build/man'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/build/work/ctags/build/man'
+make[2]: Leaving directory '/build/work/ctags/build/man'
+make[1]: Leaving directory '/build/work/ctags/build'
+/build/output/ctags-6.2.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  jansson 2.15.1-1
+  libyaml 0.2.7-1
+  ctags 6.2.1-1
+4 packages, 1.5 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing jansson 2.15.1-1
+Installing libyaml 0.2.7-1
+Installing ctags 6.2.1-1
+Installed without conflicts.
+missing library: /usr/bin/ctags
+/usr/bin/ctags: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+missing library: /usr/bin/optscript
+/usr/bin/optscript: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

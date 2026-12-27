@@ -1,0 +1,124 @@
+status: failed
+version: 0git20220405-1
+failed at: build
+
+  140 |                 register int m =   i        & 0x007fffff;
+      |                              ^
+helpers/collision_detection.cpp: In function 'void coll_test_crash_detection()':
+helpers/collision_detection.cpp:295:11: warning: unused variable 'a' [-Wunused-variable]
+  295 |    float  a = point_crash_time(pos, vec3(1, 0, 0), vec3(3, 0, 0));
+      |           ^
+helpers/collision_detection.cpp:296:11: warning: unused variable 'b' [-Wunused-variable]
+  296 |    float  b = point_crash_time(pos, vec3(1, 0, 0), vec3(2, 2, 0));
+      |           ^
+helpers/collision_detection.cpp:297:11: warning: unused variable 'c' [-Wunused-variable]
+  297 |    float  c = point_crash_time(pos, vec3(1, 0, 0), vec3(1.0, 0.5, 0.0));
+      |           ^
+helpers/collision_detection.cpp:298:11: warning: unused variable 'd' [-Wunused-variable]
+  298 |    float  d = point_crash_time(pos, vec3(0, 1, 0), vec3(0.5, 1.0, 0.0));
+      |           ^
+helpers/collision_detection.cpp:299:11: warning: unused variable 'e' [-Wunused-variable]
+  299 |    float  e = line_crash_time(pos,  vec3(1, 0, 0), vec3(4, -1, 0), vec3(4, 1, 0), out_pos);
+      |           ^
+In file included from ./glm/./core/type_half.hpp:116,
+                 from ./glm/./core/type.hpp:32,
+                 from ./glm/glm.hpp:98,
+                 from ./program.h:22,
+                 from program/instancingviewer.cpp:21:
+./glm/./core/type_half.inl: In function 'glm::detail::hdata glm::detail::toFloat16(const float&)':
+./glm/./core/type_half.inl:138:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  138 |                 register int s =  (i >> 16) & 0x00008000;
+      |                              ^
+./glm/./core/type_half.inl:139:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  139 |                 register int e = ((i >> 23) & 0x000000ff) - (127 - 15);
+      |                              ^
+./glm/./core/type_half.inl:140:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  140 |                 register int m =   i        & 0x007fffff;
+      |                              ^
+g++ -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -oprogram/modelviewer.o program/modelviewer.cpp
+g++ -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro.o libretro.cpp
+g++ -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -outils/rtga.o utils/rtga.cpp
+In file included from ./glm/./core/type_half.hpp:116,
+                 from ./glm/./core/type.hpp:32,
+                 from ./glm/glm.hpp:98,
+                 from ./program.h:22,
+                 from program/modelviewer.cpp:19:
+./glm/./core/type_half.inl: In function 'glm::detail::hdata glm::detail::toFloat16(const float&)':
+./glm/./core/type_half.inl:138:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  138 |                 register int s =  (i >> 16) & 0x00008000;
+      |                              ^
+./glm/./core/type_half.inl:139:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  139 |                 register int e = ((i >> 23) & 0x000000ff) - (127 - 15);
+      |                              ^
+./glm/./core/type_half.inl:140:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  140 |                 register int m =   i        & 0x007fffff;
+      |                              ^
+In file included from glm/./core/type_half.hpp:116,
+                 from glm/./core/type.hpp:32,
+                 from glm/glm.hpp:98,
+                 from program.h:22,
+                 from libretro.cpp:29:
+glm/./core/type_half.inl: In function 'glm::detail::hdata glm::detail::toFloat16(const float&)':
+glm/./core/type_half.inl:138:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  138 |                 register int s =  (i >> 16) & 0x00008000;
+      |                              ^
+glm/./core/type_half.inl:139:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  139 |                 register int e = ((i >> 23) & 0x000000ff) - (127 - 15);
+      |                              ^
+glm/./core/type_half.inl:140:30: warning: ISO C++17 does not allow 'register' storage class specifier [-Wregister]
+  140 |                 register int m =   i        & 0x007fffff;
+      |                              ^
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -outils/rpng.o utils/rpng.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -outils/picojpeg.o utils/picojpeg.c
+utils/picojpeg.c: In function 'nextMarker':
+utils/picojpeg.c:733:10: warning: variable 'bytes' set but not used [-Wunused-but-set-variable=]
+  733 |    uint8 bytes = 0;
+      |          ^~~~~
+utils/picojpeg.c: In function 'convertCb':
+utils/picojpeg.c:1704:13: warning: operation on 'pDstG' may be undefined [-Wsequence-point]
+ 1704 |       *pDstG++ = subAndClamp(pDstG[0], cbG);
+      |        ~~~~~^~
+utils/picojpeg.c:1707:13: warning: operation on 'pDstB' may be undefined [-Wsequence-point]
+ 1707 |       *pDstB++ = addAndClamp(pDstB[0], cbB);
+      |        ~~~~~^~
+utils/picojpeg.c: In function 'convertCr':
+utils/picojpeg.c:1725:13: warning: operation on 'pDstR' may be undefined [-Wsequence-point]
+ 1725 |       *pDstR++ = addAndClamp(pDstR[0], crR);
+      |        ~~~~~^~
+utils/picojpeg.c:1728:13: warning: operation on 'pDstG' may be undefined [-Wsequence-point]
+ 1728 |       *pDstG++ = subAndClamp(pDstG[0], crG);
+      |        ~~~~~^~
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -ohelpers/location_math.o helpers/location_math.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -outils/picojpeg-util.o utils/picojpeg-util.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/string/stdstring.o libretro-common/string/stdstring.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/encodings/encoding_crc32.o libretro-common/encodings/encoding_crc32.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/encodings/encoding_utf.o libretro-common/encodings/encoding_utf.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/compat/compat_strcasestr.o libretro-common/compat/compat_strcasestr.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/vfs/vfs_implementation.o libretro-common/vfs/vfs_implementation.c
+libretro-common/vfs/vfs_implementation.c: In function 'retro_vfs_file_open_impl':
+libretro-common/vfs/vfs_implementation.c:274:36: warning: unused variable 'path_len' [-Wunused-variable]
+  274 |    int                             path_len = (int)strlen(path);
+      |                                    ^~~~~~~~
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/streams/trans_stream_zlib.o libretro-common/streams/trans_stream_zlib.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/compat/compat_strl.o libretro-common/compat/compat_strl.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/compat/compat_posix_string.o libretro-common/compat/compat_posix_string.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/features/features_cpu.o libretro-common/features/features_cpu.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/formats/bmp/rbmp.o libretro-common/formats/bmp/rbmp.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/formats/jpeg/rjpeg.o libretro-common/formats/jpeg/rjpeg.c
+libretro-common/features/features_cpu.c: In function 'cpu_features_get':
+libretro-common/features/features_cpu.c:654:13: warning: unused variable 'cpu_flags' [-Wunused-variable]
+  654 |    uint64_t cpu_flags  = 0;
+      |             ^~~~~~~~~
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/formats/tga/rtga.o libretro-common/formats/tga/rtga.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/file/nbio/nbio_stdio.o libretro-common/file/nbio/nbio_stdio.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/file/archive_file.o libretro-common/file/archive_file.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/file/archive_file_zlib.o libretro-common/file/archive_file_zlib.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/file/file_path.o libretro-common/file/file_path.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/streams/file_stream.o libretro-common/streams/file_stream.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/lists/string_list.o libretro-common/lists/string_list.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/glsym/rglgen.o libretro-common/glsym/rglgen.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/glsym/glsym_gl.o libretro-common/glsym/glsym_gl.c
+g++ -fPIC -shared -Wl,--version-script=link.T -Wl,--no-undefined -o 3dengine_libretro.so ./engine/mesh.o ./engine/texture.o ./engine/object.o ./engine/shader.o ./helpers/collision_detection.o ./program/instancingviewer.o ./program/modelviewer.o ./libretro.o ./utils/rtga.o ./utils/rpng.o ./utils/picojpeg.o ./helpers/location_math.o ./utils/picojpeg-util.o ./libretro-common/string/stdstring.o ./libr
+/bin/sh: line 1: git: command not found
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: libretro-3dengine: build failed

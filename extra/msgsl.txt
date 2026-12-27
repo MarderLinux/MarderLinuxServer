@@ -1,0 +1,124 @@
+status: failed
+version: 4.2.2-1
+failed at: build
+
+            |   ^~~~~~~~~~~~
+      • no known conversion for argument 4 from 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'const char*'
+        /usr/include/gtest/gtest.h:1626:28:
+         1626 |                const char* message);
+              |                ~~~~~~~~~~~~^~~~~~~
+/build/work/msgsl/build/tests/algorithm_tests.cpp:159:45: error: cannot convert 'bool' to 'const testing::AssertionResult&'
+  159 |             EXPECT_TRUE(dst[i + src.size()] == src[i]);
+/usr/include/gtest/gtest-assertion-result.h:144:42: note: initializing argument 1 of 'testing::AssertionResult::AssertionResult(const testing::AssertionResult&)'
+  144 |   AssertionResult(const AssertionResult& other);
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/build/work/msgsl/build/tests/algorithm_tests.cpp:159:13: error: no matching function for call to 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, const char [50], int, std::string)'
+  159 |             EXPECT_TRUE(dst[i + src.size()] == src[i]);
+      |             ^~~~~~~~~~~
+  • there are 2 candidates
+    • candidate 1: 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, int, int, int)'
+      /usr/include/gtest/gtest.h:1627:3:
+       1627 |   AssertHelper(TestPartResult::Type type, std::string_view file, int line,
+            |   ^~~~~~~~~~~~
+      • no known conversion for argument 4 from 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'int'
+        /usr/include/gtest/gtest.h:1628:33:
+         1628 |                std::string_view message);
+              |                ~~~~~~~~~~~~~~~~~^~~~~~~
+    • candidate 2: 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, const char*, int, const char*)'
+      /usr/include/gtest/gtest.h:1625:3:
+       1625 |   AssertHelper(TestPartResult::Type type, const char* file, int line,
+            |   ^~~~~~~~~~~~
+      • no known conversion for argument 4 from 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'const char*'
+        /usr/include/gtest/gtest.h:1626:28:
+         1626 |                const char* message);
+              |                ~~~~~~~~~~~~^~~~~~~
+/build/work/msgsl/build/tests/algorithm_tests.cpp:176:32: error: cannot convert 'bool' to 'const testing::AssertionResult&'
+  176 |             EXPECT_TRUE(dst[i] == src[i]);
+/usr/include/gtest/gtest-assertion-result.h:144:42: note: initializing argument 1 of 'testing::AssertionResult::AssertionResult(const testing::AssertionResult&)'
+  144 |   AssertionResult(const AssertionResult& other);
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/build/work/msgsl/build/tests/algorithm_tests.cpp:176:13: error: no matching function for call to 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, const char [50], int, std::string)'
+  176 |             EXPECT_TRUE(dst[i] == src[i]);
+      |             ^~~~~~~~~~~
+  • there are 2 candidates
+    • candidate 1: 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, int, int, int)'
+      /usr/include/gtest/gtest.h:1627:3:
+       1627 |   AssertHelper(TestPartResult::Type type, std::string_view file, int line,
+            |   ^~~~~~~~~~~~
+      • no known conversion for argument 4 from 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'int'
+        /usr/include/gtest/gtest.h:1628:33:
+         1628 |                std::string_view message);
+              |                ~~~~~~~~~~~~~~~~~^~~~~~~
+    • candidate 2: 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, const char*, int, const char*)'
+      /usr/include/gtest/gtest.h:1625:3:
+       1625 |   AssertHelper(TestPartResult::Type type, const char* file, int line,
+            |   ^~~~~~~~~~~~
+      • no known conversion for argument 4 from 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'const char*'
+        /usr/include/gtest/gtest.h:1626:28:
+         1626 |                const char* message);
+              |                ~~~~~~~~~~~~^~~~~~~
+/build/work/msgsl/build/tests/algorithm_tests.cpp:177:45: error: cannot convert 'bool' to 'const testing::AssertionResult&'
+  177 |             EXPECT_TRUE(dst[i + src.size()] == src[i]);
+/usr/include/gtest/gtest-assertion-result.h:144:42: note: initializing argument 1 of 'testing::AssertionResult::AssertionResult(const testing::AssertionResult&)'
+  144 |   AssertionResult(const AssertionResult& other);
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/build/work/msgsl/build/tests/algorithm_tests.cpp:177:13: error: no matching function for call to 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, const char [50], int, std::string)'
+  177 |             EXPECT_TRUE(dst[i + src.size()] == src[i]);
+      |             ^~~~~~~~~~~
+  • there are 2 candidates
+    • candidate 1: 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, int, int, int)'
+      /usr/include/gtest/gtest.h:1627:3:
+       1627 |   AssertHelper(TestPartResult::Type type, std::string_view file, int line,
+            |   ^~~~~~~~~~~~
+      • no known conversion for argument 4 from 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'int'
+        /usr/include/gtest/gtest.h:1628:33:
+         1628 |                std::string_view message);
+              |                ~~~~~~~~~~~~~~~~~^~~~~~~
+    • candidate 2: 'testing::internal::AssertHelper::AssertHelper(testing::TestPartResult::Type, const char*, int, const char*)'
+      /usr/include/gtest/gtest.h:1625:3:
+       1625 |   AssertHelper(TestPartResult::Type type, const char* file, int line,
+            |   ^~~~~~~~~~~~
+      • no known conversion for argument 4 from 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'const char*'
+        /usr/include/gtest/gtest.h:1626:28:
+         1626 |                const char* message);
+              |                ~~~~~~~~~~~~^~~~~~~
+/usr/include/gtest/gtest-matchers.h: In instantiation of 'void testing::internal::MatcherBase<T>::Init(M&&) [with M = const testing::MatcherInterface<const std::__cxx11::basic_string<char>&>*&; T = const std::__cxx11::basic_string<char>&]':
+/usr/include/gtest/gtest-matchers.h:278:9:   required from 'testing::internal::MatcherBase<T>::MatcherBase(const testing::MatcherInterface<U>*) [with U = const std::__cxx11::basic_string<char>&; T = const std::__cxx11::basic_string<char>&]'
+  278 |     Init(impl);
+      |     ~~~~^~~~~~
+/usr/include/gtest/gtest-matchers.h:508:55:   required from here
+  508 |       : internal::MatcherBase<const std::string&>(impl) {}
+      |                                                       ^
+/usr/include/gtest/gtest-matchers.h:403:57:   in 'constexpr' expansion of 'testing::internal::MatcherBase<const std::__cxx11::basic_string<char>&>::IsInlined<const testing::MatcherInterface<const std::__cxx11::basic_string<char>&>*>()'
+  403 |   template <typename M, bool = MatcherBase::IsInlined<M>()>
+      |                                ~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/usr/include/gtest/gtest-matchers.h:403:57: error: 'constexpr' call flows off the end of the function
+/usr/include/gtest/gtest-matchers.h:403:57: note: in template argument for type 'bool'
+/usr/include/gtest/gtest-matchers.h: In instantiation of 'void testing::internal::MatcherBase<T>::Init(M&&) [with M = const testing::MatcherInterface<const std::__cxx11::basic_string<char>&>*&; T = std::__cxx11::basic_string<char>]':
+/usr/include/gtest/gtest-matchers.h:278:9:   required from 'testing::internal::MatcherBase<T>::MatcherBase(const testing::MatcherInterface<U>*) [with U = const std::__cxx11::basic_string<char>&; T = std::__cxx11::basic_string<char>]'
+  278 |     Init(impl);
+      |     ~~~~^~~~~~
+/usr/include/gtest/gtest-matchers.h:530:48:   required from here
+  530 |       : internal::MatcherBase<std::string>(impl) {}
+      |                                                ^
+/usr/include/gtest/gtest-matchers.h:403:57:   in 'constexpr' expansion of 'testing::internal::MatcherBase<std::__cxx11::basic_string<char> >::IsInlined<const testing::MatcherInterface<const std::__cxx11::basic_string<char>&>*>()'
+  403 |   template <typename M, bool = MatcherBase::IsInlined<M>()>
+      |                                ~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/usr/include/gtest/gtest-matchers.h:403:57: error: 'constexpr' call flows off the end of the function
+/usr/include/gtest/gtest-matchers.h:403:57: note: in template argument for type 'bool'
+/usr/include/gtest/gtest-matchers.h: In instantiation of 'void testing::internal::MatcherBase<T>::Init(M&&) [with M = const testing::MatcherInterface<std::__cxx11::basic_string<char> >*&; T = std::__cxx11::basic_string<char>]':
+/usr/include/gtest/gtest-matchers.h:278:9:   required from 'testing::internal::MatcherBase<T>::MatcherBase(const testing::MatcherInterface<U>*) [with U = std::__cxx11::basic_string<char>; T = std::__cxx11::basic_string<char>]'
+  278 |     Init(impl);
+      |     ~~~~^~~~~~
+/usr/include/gtest/gtest-matchers.h:532:48:   required from here
+  532 |       : internal::MatcherBase<std::string>(impl) {}
+      |                                                ^
+/usr/include/gtest/gtest-matchers.h:403:57:   in 'constexpr' expansion of 'testing::internal::MatcherBase<std::__cxx11::basic_string<char> >::IsInlined<const testing::MatcherInterface<std::__cxx11::basic_string<char> >*>()'
+  403 |   template <typename M, bool = MatcherBase::IsInlined<M>()>
+      |                                ~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/usr/include/gtest/gtest-matchers.h:403:57: error: 'constexpr' call flows off the end of the function
+/usr/include/gtest/gtest-matchers.h:403:57: note: in template argument for type 'bool'
+At global scope:
+cc1plus: note: unrecognized command-line option '-Wno-unsafe-buffer-usage' may have been intended to silence earlier diagnostics
+ninja: build stopped: subcommand failed.
+emperor-build: msgsl: build failed

@@ -2,8 +2,8 @@ status: failed
 version: 1.0.19-1
 failed at: test in a clean system
 
- /usr/bin/install -c -m 644 sctp_bindx.3 sctp_getladdrs.3 sctp_getpaddrs.3 sctp_opt_info.3 sctp_peeloff.3 sctp_recvmsg.3 sctp_sendmsg.3 sctp_connectx.3 sctp_send.3 sctp_sendv.3 sctp_recvv.3 '/build/work/lksctp-tools/stage/usr/share/man/man3'
  /usr/bin/install -c -m 644 sctp.7 '/build/work/lksctp-tools/stage/usr/share/man/man7'
+ /usr/bin/install -c -m 644 sctp_bindx.3 sctp_getladdrs.3 sctp_getpaddrs.3 sctp_opt_info.3 sctp_peeloff.3 sctp_recvmsg.3 sctp_sendmsg.3 sctp_connectx.3 sctp_send.3 sctp_sendv.3 sctp_recvv.3 '/build/work/lksctp-tools/stage/usr/share/man/man3'
 make[2]: Leaving directory '/build/work/lksctp-tools/build/man'
 make[1]: Leaving directory '/build/work/lksctp-tools/build/man'
 Making install in bin
@@ -20,8 +20,8 @@ make[2]: Entering directory '/build/work/lksctp-tools/build/src/apps'
 make[3]: Entering directory '/build/work/lksctp-tools/build/src/apps'
  /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/bin'
  /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/share/lksctp-tools'
-  /bin/sh ../../libtool   --mode=install /usr/bin/install -c sctp_darn sctp_test sctp_status '/build/work/lksctp-tools/stage/usr/bin'
  /usr/bin/install -c -m 644 sctp_darn.c sctp_darn.h sctp_test.c sctp_status.c '/build/work/lksctp-tools/stage/usr/share/lksctp-tools'
+  /bin/sh ../../libtool   --mode=install /usr/bin/install -c sctp_darn sctp_test sctp_status '/build/work/lksctp-tools/stage/usr/bin'
 libtool: warning: '../../src/lib/libsctp.la' has not been installed in '/usr/lib'
 libtool: install: /usr/bin/install -c .libs/sctp_darn /build/work/lksctp-tools/stage/usr/bin/sctp_darn
 libtool: warning: '../../src/lib/libsctp.la' has not been installed in '/usr/lib'
@@ -75,9 +75,9 @@ make[3]: Entering directory '/build/work/lksctp-tools/build/src/withsctp'
  /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/lib/lksctp-tools'
  /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/share/lksctp-tools'
  /bin/sh ../../libtool   --mode=install /usr/bin/install -c   libwithsctp.la '/build/work/lksctp-tools/stage/usr/lib/lksctp-tools'
- /usr/bin/install -c withsctp '/build/work/lksctp-tools/stage/usr/bin'
-  /bin/sh ../../libtool   --mode=install /usr/bin/install -c checksctp '/build/work/lksctp-tools/stage/usr/bin'
  /usr/bin/install -c -m 644 sctp_load_libs.c sctp_socket.c sctp_bind.c sctp_sockopt.c sctp_socket.h checksctp.c '/build/work/lksctp-tools/stage/usr/share/lksctp-tools'
+  /bin/sh ../../libtool   --mode=install /usr/bin/install -c checksctp '/build/work/lksctp-tools/stage/usr/bin'
+ /usr/bin/install -c withsctp '/build/work/lksctp-tools/stage/usr/bin'
 libtool: install: /usr/bin/install -c .libs/libwithsctp.so.1.0.19 /build/work/lksctp-tools/stage/usr/lib/lksctp-tools/libwithsctp.so.1.0.19
 libtool: install: /usr/bin/install -c checksctp /build/work/lksctp-tools/stage/usr/bin/checksctp
 libtool: install: (cd /build/work/lksctp-tools/stage/usr/lib/lksctp-tools && { ln -s -f libwithsctp.so.1.0.19 libwithsctp.so.1 || { rm -f libwithsctp.so.1 && ln -s libwithsctp.so.1.0.19 libwithsctp.so.1; }; })

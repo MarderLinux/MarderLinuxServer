@@ -1,0 +1,5 @@
+status: ok
+version: 0.1.99-1
+package: callaudiod-0.1.99-1-x86_64.emperor.tar.zst, 52363 bytes, 9 files
+program: /usr/bin/callaudiocli --version gives 1: 
+program: /usr/bin/callaudiod --version gives 6: 

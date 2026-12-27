@@ -1,0 +1,4 @@
+status: ok
+version: 0.2.4-1
+package: kodaskanna-0.2.4-1-x86_64.emperor.tar.zst, 93278 bytes, 48 files
+program: /usr/bin/kodaskanna --version gives 6: 

@@ -1,10 +1,124 @@
-status: ok
+status: failed
 version: 4.6.4-1
-package: tcpreplay-4.6.4-1-x86_64.emperor.tar.zst, 448011 bytes, 44 files
-program: /usr/bin/tcpbridge --version gives 0: tcpbridge version: 4.6.4 (build git:v4.6.4)
-program: /usr/bin/tcpcapinfo --version gives 0: tcpcapinfo version: 4.6.4 (build git:v4.6.4)
-program: /usr/bin/tcpliveplay --version gives 0: tcpliveplay version: 4.6.4 (build git:v4.6.4)
-program: /usr/bin/tcpprep --version gives 0: tcpprep version: 4.6.4 (build git:v4.6.4)
-program: /usr/bin/tcpreplay --version gives 0: tcpreplay version: 4.6.4 (build git:v4.6.4)
-program: /usr/bin/tcpreplay-edit --version gives 0: tcpreplay version: 4.6.4 (build git:v4.6.4)
-program: /usr/bin/tcprewrite --version gives 0: tcprewrite version: 4.6.4 (build git:v4.6.4)
+failed at: test in a clean system
+
+make[2]: Leaving directory '/build/work/tcpreplay/build/scripts'
+make[1]: Leaving directory '/build/work/tcpreplay/build/scripts'
+Making install in lib
+make[1]: Entering directory '/build/work/tcpreplay/build/lib'
+make[2]: Entering directory '/build/work/tcpreplay/build/lib'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/tcpreplay/build/lib'
+make[1]: Leaving directory '/build/work/tcpreplay/build/lib'
+Making install in libopts
+make[1]: Entering directory '/build/work/tcpreplay/build/libopts'
+make  install-am
+make[2]: Entering directory '/build/work/tcpreplay/build/libopts'
+make[3]: Entering directory '/build/work/tcpreplay/build/libopts'
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/tcpreplay/build/libopts'
+make[2]: Leaving directory '/build/work/tcpreplay/build/libopts'
+make[1]: Leaving directory '/build/work/tcpreplay/build/libopts'
+Making install in src
+make[1]: Entering directory '/build/work/tcpreplay/build/src'
+make  install-recursive
+make[2]: Entering directory '/build/work/tcpreplay/build/src'
+Making install in common
+make[3]: Entering directory '/build/work/tcpreplay/build/src/common'
+make  install-am
+make[4]: Entering directory '/build/work/tcpreplay/build/src/common'
+make[5]: Entering directory '/build/work/tcpreplay/build/src/common'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/build/work/tcpreplay/build/src/common'
+make[4]: Leaving directory '/build/work/tcpreplay/build/src/common'
+make[3]: Leaving directory '/build/work/tcpreplay/build/src/common'
+Making install in tcpedit
+make[3]: Entering directory '/build/work/tcpreplay/build/src/tcpedit'
+make  install-am
+make[4]: Entering directory '/build/work/tcpreplay/build/src/tcpedit'
+make[5]: Entering directory '/build/work/tcpreplay/build/src/tcpedit'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/build/work/tcpreplay/build/src/tcpedit'
+make[4]: Leaving directory '/build/work/tcpreplay/build/src/tcpedit'
+make[3]: Leaving directory '/build/work/tcpreplay/build/src/tcpedit'
+make[3]: Entering directory '/build/work/tcpreplay/build/src'
+make[4]: Entering directory '/build/work/tcpreplay/build/src'
+ /usr/bin/mkdir -p '/build/work/tcpreplay/stage/usr/include/tcpreplay'
+ /usr/bin/mkdir -p '/build/work/tcpreplay/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/tcpreplay/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/tcpreplay/stage/usr/bin'
+ /usr/bin/install -c -m 644 libtcpreplay.pc '/build/work/tcpreplay/stage/usr/lib/pkgconfig'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c tcpreplay tcpprep tcprewrite tcpreplay-edit tcpcapinfo tcpbridge tcpliveplay '/build/work/tcpreplay/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/tcpreplay/stage/usr/include/tcpreplay/common'
+ /usr/bin/install -c -m 644  common/cache.h common/cidr.h common/dlt_names.h common/err.h common/fakepcap.h common/fakepcapnav.h common/fakepoll.h common/flows.h common/get.h common/interface.h common/list.h common/mac.h common/netmap.h common/pcap_dlt.h common/sendpacket.h common/services.h common/tcpdump.h common/timer.h common/txring.h common/utils.h common/xX.h '/build/work/tcpreplay/stage/usr
+ /usr/bin/install -c -m 644 tcpreplay.1 tcpprep.1 tcprewrite.1 tcpreplay-edit.1 tcpcapinfo.1 tcpbridge.1 tcpliveplay.1 '/build/work/tcpreplay/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/tcpreplay/stage/usr/lib'
+ /usr/bin/install -c -m 644  tcpreplay_api.h tcpreplay.h tcpr.h common.h '/build/work/tcpreplay/stage/usr/include/tcpreplay/.'
+ /usr/bin/install -c -m 644  libtcpreplay.a '/build/work/tcpreplay/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/tcpreplay/stage/usr/include/tcpreplay'
+ /usr/bin/install -c -m 644 defines.h config.h '/build/work/tcpreplay/stage/usr/include/tcpreplay'
+ ( cd '/build/work/tcpreplay/stage/usr/lib' && ranlib libtcpreplay.a )
+libtool: install: /usr/bin/install -c tcpreplay /build/work/tcpreplay/stage/usr/bin/tcpreplay
+libtool: install: /usr/bin/install -c tcpprep /build/work/tcpreplay/stage/usr/bin/tcpprep
+libtool: install: /usr/bin/install -c tcprewrite /build/work/tcpreplay/stage/usr/bin/tcprewrite
+libtool: install: /usr/bin/install -c tcpreplay-edit /build/work/tcpreplay/stage/usr/bin/tcpreplay-edit
+libtool: install: /usr/bin/install -c tcpcapinfo /build/work/tcpreplay/stage/usr/bin/tcpcapinfo
+libtool: install: /usr/bin/install -c tcpbridge /build/work/tcpreplay/stage/usr/bin/tcpbridge
+libtool: install: /usr/bin/install -c tcpliveplay /build/work/tcpreplay/stage/usr/bin/tcpliveplay
+make[4]: Leaving directory '/build/work/tcpreplay/build/src'
+make[3]: Leaving directory '/build/work/tcpreplay/build/src'
+make[2]: Leaving directory '/build/work/tcpreplay/build/src'
+make[1]: Leaving directory '/build/work/tcpreplay/build/src'
+Making install in examples
+make[1]: Entering directory '/build/work/tcpreplay/build/examples'
+make[2]: Entering directory '/build/work/tcpreplay/build/examples'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/tcpreplay/build/examples'
+make[1]: Leaving directory '/build/work/tcpreplay/build/examples'
+Making install in test/unit
+make[1]: Entering directory '/build/work/tcpreplay/build/test/unit'
+make[2]: Entering directory '/build/work/tcpreplay/build/test/unit'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/tcpreplay/build/test/unit'
+make[1]: Leaving directory '/build/work/tcpreplay/build/test/unit'
+Making install in test/fuzz
+make[1]: Entering directory '/build/work/tcpreplay/build/test/fuzz'
+make[2]: Entering directory '/build/work/tcpreplay/build/test/fuzz'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/tcpreplay/build/test/fuzz'
+make[1]: Leaving directory '/build/work/tcpreplay/build/test/fuzz'
+make[1]: Entering directory '/build/work/tcpreplay/build'
+make[2]: Entering directory '/build/work/tcpreplay/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/tcpreplay/build'
+make[1]: Leaving directory '/build/work/tcpreplay/build'
+/build/output/tcpreplay-4.6.4-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libpcap 1.11.1-1
+  tcpreplay 4.6.4-1
+2 packages, 0.2 MB to fetch at most
+Installing libpcap 1.11.1-1
+Installing tcpreplay 4.6.4-1
+Installed without conflicts.
+missing library: /usr/bin/tcpbridge
+/usr/bin/tcpbridge: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/tcpcapinfo
+/usr/bin/tcpcapinfo: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/tcpliveplay
+/usr/bin/tcpliveplay: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/tcpprep
+/usr/bin/tcpprep: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/tcpreplay
+/usr/bin/tcpreplay: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/tcpreplay-edit
+/usr/bin/tcpreplay-edit: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/tcprewrite
+/usr/bin/tcprewrite: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

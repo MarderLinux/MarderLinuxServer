@@ -1,0 +1,3 @@
+status: ok
+version: 1.3.0-1
+package: postgresql-pg_roaringbitmap-1.3.0-1-x86_64.emperor.tar.zst, 222847 bytes, 13 files

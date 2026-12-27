@@ -1,0 +1,7 @@
+status: ok
+version: 1.0.2-1
+package: addrwatch-1.0.2-1-x86_64.emperor.tar.zst, 39156 bytes, 6 files
+program: /usr/bin/addrwatch --version gives 0: addrwatch 1.0.2
+program: /usr/bin/addrwatch_mysql --version gives 0: addrwatch 1.0.2
+program: /usr/bin/addrwatch_stdout --version gives 1: shm_open: No such file or directory
+program: /usr/bin/addrwatch_syslog --version gives 1: shm_open: No such file or directory

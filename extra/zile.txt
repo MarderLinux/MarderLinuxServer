@@ -24,6 +24,18 @@ mv -f $depbase.Tpo $depbase.Po
 In file included from /usr/include/glib-2.0/glib/gthread.h:34,
                  from /usr/include/glib-2.0/glib/gasyncqueue.h:34,
                  from /usr/include/glib-2.0/glib.h:34,
+                 from src/bind.c:23:
+bind.c: In function 'binding_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+bind.c:940:6: note: in expansion of macro 'g_once_init_enter'
+In file included from /usr/include/glib-2.0/glib/gthread.h:34,
+                 from /usr/include/glib-2.0/glib/gasyncqueue.h:34,
+                 from /usr/include/glib-2.0/glib.h:34,
                  from /usr/include/glib-2.0/gobject/gbinding.h:30,
                  from /usr/include/glib-2.0/glib-object.h:24,
                  from src/completion.c:23:
@@ -37,18 +49,6 @@ src/completion.c: In function 'completion_code_get_type':
 src/completion.c:268:13: note: in expansion of macro 'g_once_init_enter'
   268 |         if (g_once_init_enter (&completion_code_type_id__volatile)) {
       |             ^~~~~~~~~~~~~~~~~
-In file included from /usr/include/glib-2.0/glib/gthread.h:34,
-                 from /usr/include/glib-2.0/glib/gasyncqueue.h:34,
-                 from /usr/include/glib-2.0/glib.h:34,
-                 from src/bind.c:23:
-bind.c: In function 'binding_get_type':
-/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
-  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
-      |     ^~~~~~~~~~~~~
-/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
-  274 |     (!g_atomic_pointer_get (location) &&                             \
-      |       ^~~~~~~~~~~~~~~~~~~~
-bind.c:940:6: note: in expansion of macro 'g_once_init_enter'
 src/completion.c: In function 'completion_flags_get_type':
 /usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
   131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \

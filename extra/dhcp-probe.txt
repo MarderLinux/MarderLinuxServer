@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.1-1
+package: dhcp-probe-1.3.1-1-x86_64.emperor.tar.zst, 48996 bytes, 6 files
+program: /usr/bin/dhcp_probe --version gives 0: /usr/bin/dhcp_probe: invalid option -- '-'

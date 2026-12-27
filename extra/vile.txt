@@ -38,7 +38,7 @@ Completed install of program.
 	ln -s `echo xvile|sed 's,x,x,'`.1 `echo xvile|sed 's,x,x,'`-pager.1; \
 	ls -l `echo xvile|sed 's,x,x,'`-pager.1; \
 	"
-lrwxrwxrwx 1 root root 7 Dec 27 02:45 xvile-pager.1 -> xvile.1
+lrwxrwxrwx 1 root root 7 Dec 27 04:07 xvile-pager.1 -> xvile.1
 ** installing xvile-to-html.1
 /bin/sh -c "\
 	cd /build/work/vile/stage/usr/share/man/man1; \
@@ -46,7 +46,7 @@ lrwxrwxrwx 1 root root 7 Dec 27 02:45 xvile-pager.1 -> xvile.1
 	ln -s `echo xvile|sed 's,x,x,'`.1 `echo xvile|sed 's,x,x,'`-to-html.1; \
 	ls -l `echo xvile|sed 's,x,x,'`-to-html.1; \
 	"
-lrwxrwxrwx 1 root root 7 Dec 27 02:45 xvile-to-html.1 -> xvile.1
+lrwxrwxrwx 1 root root 7 Dec 27 04:07 xvile-to-html.1 -> xvile.1
 ** installing xvile-libdir-path.1
 /bin/sh -c "\
 	cd /build/work/vile/stage/usr/share/man/man1; \
@@ -54,7 +54,7 @@ lrwxrwxrwx 1 root root 7 Dec 27 02:45 xvile-to-html.1 -> xvile.1
 	ln -s `echo xvile|sed 's,x,x,'`.1 `echo xvile|sed 's,x,x,'`-libdir-path.1; \
 	ls -l `echo xvile|sed 's,x,x,'`-libdir-path.1; \
 	"
-lrwxrwxrwx 1 root root 7 Dec 27 02:45 xvile-libdir-path.1 -> xvile.1
+lrwxrwxrwx 1 root root 7 Dec 27 04:07 xvile-libdir-path.1 -> xvile.1
 installing /build/work/vile/stage/usr/lib/X11/app-defaults/XVile
 installing /build/work/vile/stage/usr/lib/X11/app-defaults/UXVile
 ... installed icons

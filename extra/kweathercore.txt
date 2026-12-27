@@ -5,21 +5,10 @@ failed at: build
 == check of the recipe
 == packages for building
   kholidays 6.33.0-2
-  qt6-positioning 6.12.1-2
-  qt6-location 6.12.1-1
-  qt6-tools 6.12.1-2
-4 packages, 9.5 MB to fetch at most
+1 packages, 0.4 MB to fetch at most
 Fetching kholidays 6.33.0-2
-Fetching qt6-positioning 6.12.1-2
-Fetching qt6-location 6.12.1-1
-Fetching qt6-tools 6.12.1-2
 Installing kholidays 6.33.0-2
-Installing qt6-positioning 6.12.1-2
-Installing qt6-location 6.12.1-1
-Installing qt6-tools 6.12.1-2
 == sources
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
 == build
 patching file src/feedparser.h
 patching file src/geotimezone.cpp

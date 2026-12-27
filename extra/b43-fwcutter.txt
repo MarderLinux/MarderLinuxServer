@@ -1,0 +1,19 @@
+status: failed
+version: 021-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+     DEPEND   dep/fwcutter.d
+     DEPEND   dep/md5.d
+     CC       obj/fwcutter.o
+     CC       obj/md5.o
+     CC       b43-fwcutter
+install -d -o 0 -g 0 -m 755 /usr/bin/
+install -o 0 -g 0 -m 755 b43-fwcutter /usr/bin/
+install -d -o 0 -g 0 -m 755 /usr/man/man1/
+install -o 0 -g 0 -m 644 b43-fwcutter.1 /usr/man/man1/
+emperor-build: b43-fwcutter: the package is empty

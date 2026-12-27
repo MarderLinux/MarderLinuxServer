@@ -1,0 +1,124 @@
+status: failed
+version: 0.3.2-1
+failed at: build
+
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for gcc... (cached) gcc
+checking whether we are using the GNU C compiler... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to accept ISO C89... (cached) none needed
+checking whether gcc understands -c and -o together... (cached) yes
+checking dependency style of gcc... (cached) gcc3
+checking whether make supports nested variables... (cached) yes
+checking for pkg-config... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for GTK... yes
+checking for gobject-introspection... yes
+checking for XkbQueryExtension... yes
+checking for gtk-doc... no
+configure: WARNING:
+  You will not be able to create source packages with 'make dist'
+  because gtk-doc >= 1.14 is not found.
+checking for gtkdoc-check... no
+checking for gtkdoc-check... no
+checking for gtkdoc-rebase... no
+checking for gtkdoc-mkpdf... no
+checking whether to build gtk-doc documentation... no
+checking for GTKDOC_DEPS... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating libkeybinder/Makefile
+config.status: creating libkeybinder/keybinder-3.0.pc
+config.status: creating docs/Makefile
+config.status: creating docs/version.info
+config.status: executing depfiles commands
+config.status: executing libtool commands
+
+keybinder-3.0 v0.3.2
+
+Prefix............... : /usr
+GTK version ......... : gtk+-3.0
+libkeybinder ........ : yes
+gobject-introspection : yes
+gtk-doc ............. : no
+
+Now type make to compile
+Then su to root and type: make install
+
+Making all in libkeybinder
+make[1]: Entering directory '/build/work/keybinder3/build/libkeybinder'
+  CC       bind.lo
+bind.c: In function 'grab_ungrab_with_ignorable_modifiers':
+bind.c:150:9: warning: 'gdk_error_trap_push' is deprecated: Use 'gdk_x11_display_error_trap_push' instead [-Wdeprecated-declarations]
+  150 |         gdk_error_trap_push ();
+      |         ^~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/gtk-3.0/gdk/gdk.h:50,
+                 from /usr/include/gtk-3.0/gtk/gtk.h:30,
+                 from bind.c:28:
+/usr/include/gtk-3.0/gdk/gdkmain.h:70:32: note: declared here
+   70 | void                           gdk_error_trap_push        (void);
+      |                                ^~~~~~~~~~~~~~~~~~~
+bind.c:168:9: warning: 'gdk_flush' is deprecated: Use 'gdk_display_flush' instead [-Wdeprecated-declarations]
+  168 |         gdk_flush();
+      |         ^~~~~~~~~
+/usr/include/gtk-3.0/gdk/gdkmain.h:124:6: note: declared here
+  124 | void gdk_flush (void);
+      |      ^~~~~~~~~
+bind.c:169:9: warning: 'gdk_error_trap_pop' is deprecated: Use 'gdk_x11_display_error_trap_pop' instead [-Wdeprecated-declarations]
+  169 |         if (gdk_error_trap_pop()) {
+      |         ^~
+/usr/include/gtk-3.0/gdk/gdkmain.h:73:32: note: declared here
+   73 | G_GNUC_WARN_UNUSED_RESULT gint gdk_error_trap_pop         (void);
+      |                                ^~~~~~~~~~~~~~~~~~
+bind.c: In function 'grab_ungrab':
+bind.c:212:9: warning: 'gdk_keymap_get_default' is deprecated: Use 'gdk_keymap_get_for_display' instead [-Wdeprecated-declarations]
+  212 |         map = gdk_keymap_get_default();
+      |         ^~~
+In file included from /usr/include/gtk-3.0/gdk/gdk.h:48:
+/usr/include/gtk-3.0/gdk/gdkkeys.h:84:12: note: declared here
+   84 | GdkKeymap* gdk_keymap_get_default     (void);
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+bind.c: In function 'do_grab_key':
+bind.c:302:9: warning: 'gdk_keymap_get_default' is deprecated: Use 'gdk_keymap_get_for_display' instead [-Wdeprecated-declarations]
+  302 |         GdkKeymap *keymap = gdk_keymap_get_default ();
+      |         ^~~~~~~~~
+/usr/include/gtk-3.0/gdk/gdkkeys.h:84:12: note: declared here
+   84 | GdkKeymap* gdk_keymap_get_default     (void);
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+bind.c: In function 'do_ungrab_key':
+bind.c:342:9: warning: 'gdk_keymap_get_default' is deprecated: Use 'gdk_keymap_get_for_display' instead [-Wdeprecated-declarations]
+  342 |         GdkKeymap *keymap = gdk_keymap_get_default ();
+      |         ^~~~~~~~~
+/usr/include/gtk-3.0/gdk/gdkkeys.h:84:12: note: declared here
+   84 | GdkKeymap* gdk_keymap_get_default     (void);
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+bind.c: In function 'filter_func':
+bind.c:364:9: warning: 'gdk_keymap_get_default' is deprecated: Use 'gdk_keymap_get_for_display' instead [-Wdeprecated-declarations]
+  364 |         GdkKeymap *keymap = gdk_keymap_get_default();
+      |         ^~~~~~~~~
+/usr/include/gtk-3.0/gdk/gdkkeys.h:84:12: note: declared here
+   84 | GdkKeymap* gdk_keymap_get_default     (void);
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+bind.c: In function 'keybinder_init':
+bind.c:471:9: warning: 'gdk_keymap_get_default' is deprecated: Use 'gdk_keymap_get_for_display' instead [-Wdeprecated-declarations]
+  471 |         GdkKeymap *keymap = gdk_keymap_get_default ();
+      |         ^~~~~~~~~
+/usr/include/gtk-3.0/gdk/gdkkeys.h:84:12: note: declared here
+   84 | GdkKeymap* gdk_keymap_get_default     (void);
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+  CCLD     libkeybinder-3.0.la
+  GISCAN   Keybinder-3.0.gir
+Couldn't find include 'GObject-2.0.gir' (search path: '['.', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+make[1]: *** [/usr/share/gobject-introspection-1.0/Makefile.introspection:159: Keybinder-3.0.gir] Error 1
+make[1]: Leaving directory '/build/work/keybinder3/build/libkeybinder'
+make: *** [Makefile:427: all-recursive] Error 1
+emperor-build: keybinder3: build failed

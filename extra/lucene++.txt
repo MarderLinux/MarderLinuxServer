@@ -1,0 +1,124 @@
+status: failed
+version: 3.0.9-1
+failed at: build
+
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Found Threads: TRUE
+-- C CXX target lucene++ cotired.
+-- C CXX target lucene++-contrib cotired.
+CMake Warning (deprecated) at src/test/gtest/CMakeLists.txt:4 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at src/test/gtest/googlemock/CMakeLists.txt:45 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at src/test/gtest/googletest/CMakeLists.txt:56 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (policy) at src/test/gtest/googletest/cmake/internal_utils.cmake:243 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/test/gtest/googletest/CMakeLists.txt:91 (include)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found PythonInterp: /usr/bin/python (found version "3.14.11")
+-- CXX target lucene++-tester cotired.
+
+
+** Build Summary **
+  Version:          3.0.9
+  Prefix:           /usr
+  Build Type:       Release
+  Architecture:     x86_64
+  System:           Linux
+  Boost Include:    /usr/include
+  Boost Libraries:  /usr/lib
+  Zlib Include:     /usr/include
+  Zlib Library:     /usr/lib/libz.so
+-- Configuring done (0.8s)
+-- Generating done (0.1s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /build/work/lucene++/build/build
+[1/725] Generating CXX prefix source src/core/cotire/lucene++_CXX_prefix.cxx
+FAILED: [code=1] src/core/cotire/lucene++_CXX_prefix.cxx /build/work/lucene++/build/build/src/core/cotire/lucene++_CXX_prefix.cxx 
+cd /build/work/lucene++/build/build && /usr/bin/cmake -DCOTIRE_BUILD_TYPE:STRING=Release -P /build/work/lucene++/build/cmake/cotire.cmake combine /build/work/lucene++/build/build/src/core/lucene++_CXX_Release_cotire.cmake /build/work/lucene++/build/build/src/core/cotire/lucene++_CXX_prefix.cxx /build/work/lucene++/build/src/core/include/LuceneInc.h
+CMake Error at /build/work/lucene++/build/cmake/cotire.cmake:40 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 has been removed from CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+
+
+[2/725] Generating CXX prefix source src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx
+FAILED: [code=1] src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx 
+cd /build/work/lucene++/build/build && /usr/bin/cmake -DCOTIRE_BUILD_TYPE:STRING=Release -P /build/work/lucene++/build/cmake/cotire.cmake combine /build/work/lucene++/build/build/src/contrib/lucene++-contrib_CXX_Release_cotire.cmake /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx /build/work/lucene++/build/src/contrib/include/ContribInc.h
+CMake Error at /build/work/lucene++/build/cmake/cotire.cmake:40 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 has been removed from CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+
+
+[3/725] Generating C unity source src/contrib/cotire/lucene++-contrib_C_unity.c
+FAILED: [code=1] src/contrib/cotire/lucene++-contrib_C_unity.c /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_C_unity.c 
+cd /build/work/lucene++/build/src/contrib && /usr/bin/cmake -DCOTIRE_BUILD_TYPE:STRING=Release -P /build/work/lucene++/build/cmake/cotire.cmake unity /build/work/lucene++/build/build/src/contrib/lucene++-contrib_C_Release_cotire.cmake /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_C_unity.c
+CMake Error at /build/work/lucene++/build/cmake/cotire.cmake:40 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 has been removed from CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+
+
+[4/725] Generating CXX unity source src/test/cotire/lucene++-tester_CXX_unity.cxx
+FAILED: [code=1] src/test/cotire/lucene++-tester_CXX_unity.cxx /build/work/lucene++/build/build/src/test/cotire/lucene++-tester_CXX_unity.cxx 
+cd /build/work/lucene++/build/src/test && /usr/bin/cmake -DCOTIRE_BUILD_TYPE:STRING=Release -P /build/work/lucene++/build/cmake/cotire.cmake unity /build/work/lucene++/build/build/src/test/lucene++-tester_CXX_Release_cotire.cmake /build/work/lucene++/build/build/src/test/cotire/lucene++-tester_CXX_unity.cxx
+CMake Error at /build/work/lucene++/build/cmake/cotire.cmake:40 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 has been removed from CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+
+
+ninja: build stopped: subcommand failed.
+emperor-build: lucene++: build failed

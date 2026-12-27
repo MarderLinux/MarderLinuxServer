@@ -1,0 +1,124 @@
+status: failed
+version: 3.6.1-1
+failed at: installation for the next recipes
+
+[8/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATS=2 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Wstrict-prototypes -ftls-model=initial-exec -f
+[9/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATS=2 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Wstrict-prototypes -ftls-model=initial-exec -f
+/build/work/mimalloc3/build/test/test-profile.c: In function 'on_free':
+/build/work/mimalloc3/build/test/test-profile.c:56:82: warning: unused parameter 'data' [-Wunused-parameter]
+   56 | static void mi_cdecl on_free(mi_profiler_t* profiler, mi_profiler_sample_data_t* data, void* ptr, mi_heap_t* heap) {
+      |                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+/build/work/mimalloc3/build/test/test-profile.c:56:94: warning: unused parameter 'ptr' [-Wunused-parameter]
+   56 | static void mi_cdecl on_free(mi_profiler_t* profiler, mi_profiler_sample_data_t* data, void* ptr, mi_heap_t* heap) {
+      |                                                                                        ~~~~~~^~~
+[10/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATS=2 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Wstrict-prototypes -ftls-model=initial-exec -
+[11/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATS=2 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Wstrict-prototypes -ftls-model=initial-exec -
+[12/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATS=2 -DUSE_STD_MALLOC=1 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Wstrict-prototypes -ftls-m
+[13/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATS=2 -DUSE_STD_MALLOC=1 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Wstrict-prototypes -ftls-m
+[14/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_MALLOC_OVERRIDE -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATIC_LIB -DMI_STATS=2 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -fPIC -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Ws
+In file included from /build/work/mimalloc3/build/src/static.c:38:
+/build/work/mimalloc3/build/src/util/libc.c:26:2: warning: #warning "mimalloc assertions enabled in a release build" [-Wcpp]
+   26 | #warning "mimalloc assertions enabled in a release build"
+      |  ^~~~~~~
+In file included from /build/work/mimalloc3/build/src/alloc/alloc.c:23,
+                 from /build/work/mimalloc3/build/src/static.c:50:
+/build/work/mimalloc3/build/src/alloc/free.c: In function 'mi_check_padding_on_free':
+/build/work/mimalloc3/build/src/alloc/free.c:857:10: warning: 'is_double_free' may be used uninitialized [-Wmaybe-uninitialized]
+  857 |       if (is_double_free) {
+      |          ^
+/build/work/mimalloc3/build/src/alloc/free.c:855:10: note: 'is_double_free' was declared here
+  855 |     bool is_double_free;
+      |          ^~~~~~~~~~~~~~
+[15/35] : && /usr/bin/cmake -E rm -f libmimalloc-secure.a && /usr/bin/ar qc libmimalloc-secure.a  CMakeFiles/mimalloc-static.dir/src/static.c.o && /usr/bin/ranlib libmimalloc-secure.a && :
+[16/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-api.dir/link.d CMakeFiles/mimalloc-test-api.dir/test/test-api.c.o -o mimalloc-test-api  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[17/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-api-fill.dir/link.d CMakeFiles/mimalloc-test-api-fill.dir/test/test-api-fill.c.o -o mimalloc-test-api-fill  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[18/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-arena.dir/link.d CMakeFiles/mimalloc-test-arena.dir/test/test-arena.c.o -o mimalloc-test-arena  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[19/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-bitmap.dir/link.d CMakeFiles/mimalloc-test-bitmap.dir/test/test-bitmap.c.o -o mimalloc-test-bitmap  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[20/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-stress-heaps.dir/link.d CMakeFiles/mimalloc-test-stress-heaps.dir/test/test-stress-heaps.c.o -o mimalloc-test-stress-heaps  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[21/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-stress-subprocs.dir/link.d CMakeFiles/mimalloc-test-stress-subprocs.dir/test/test-stress-subprocs.c.o -o mimalloc-test-stress-subprocs  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[22/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-stress.dir/link.d CMakeFiles/mimalloc-test-stress.dir/test/test-stress.c.o -o mimalloc-test-stress  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[23/35] cd /build/work/mimalloc3/build/build && /usr/bin/cmake -E make_directory /build/work/mimalloc3/build/build/profile && cd /build/work/mimalloc3/build/build && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-stress-pprof.dir/link.d CMakeFiles/mimalloc-test-stress-pprof.dir/test/test-stress-pprof.c.o -o mimalloc-test-stress-pprof  libmimalloc-secure.a  -lpthr
+[24/35] cd /build/work/mimalloc3/build/build && /usr/bin/cmake -E make_directory /build/work/mimalloc3/build/build/profile && cd /build/work/mimalloc3/build/build && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-profile.dir/link.d CMakeFiles/mimalloc-test-profile.dir/test/test-profile.c.o -o mimalloc-test-profile  libmimalloc-secure.a  -lpthread  -lrt  -latomic 
+[25/35] cd /build/work/mimalloc3/build/build && /usr/bin/cmake -E make_directory /build/work/mimalloc3/build/build/profile && cd /build/work/mimalloc3/build/build && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-pprof.dir/link.d CMakeFiles/mimalloc-test-pprof.dir/test/test-pprof.c.o -o mimalloc-test-pprof  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[26/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-fork.dir/link.d CMakeFiles/mimalloc-test-fork.dir/test/test-fork.c.o -o mimalloc-test-fork  libmimalloc-secure.a  -lpthread  -lrt  -latomic && :
+[27/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-stress-dynamic.dir/link.d CMakeFiles/mimalloc-test-stress-dynamic.dir/test/test-stress.c.o -o mimalloc-test-stress-dynamic  -lpthread  -lrt  -latomic && :
+[28/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_MALLOC_OVERRIDE -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_SHARED_LIB -DMI_SHARED_LIB_EXPORT -DMI_STATS=2 -Dmimalloc_EXPORTS -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -fPIC -Wall -Wextra -W
+In file included from /build/work/mimalloc3/build/src/static.c:38:
+/build/work/mimalloc3/build/src/util/libc.c:26:2: warning: #warning "mimalloc assertions enabled in a release build" [-Wcpp]
+   26 | #warning "mimalloc assertions enabled in a release build"
+      |  ^~~~~~~
+In file included from /build/work/mimalloc3/build/src/alloc/alloc.c:23,
+                 from /build/work/mimalloc3/build/src/static.c:50:
+/build/work/mimalloc3/build/src/alloc/free.c: In function 'mi_check_padding_on_free':
+/build/work/mimalloc3/build/src/alloc/free.c:857:10: warning: 'is_double_free' may be used uninitialized [-Wmaybe-uninitialized]
+  857 |       if (is_double_free) {
+      |          ^
+/build/work/mimalloc3/build/src/alloc/free.c:855:10: note: 'is_double_free' was declared here
+  855 |     bool is_double_free;
+      |          ^~~~~~~~~~~~~~
+[29/35] : && /usr/bin/cc -fPIC -O2 -pipe -O3 -DNDEBUG  -shared -Wl,--dependency-file=CMakeFiles/mimalloc.dir/link.d -Wl,-soname,libmimalloc-secure.so.3 -o libmimalloc-secure.so.3.6 CMakeFiles/mimalloc.dir/src/static.c.o  -lpthread  -lrt  -latomic && :
+[30/35] /usr/bin/cmake -E cmake_symlink_library libmimalloc-secure.so.3.6  libmimalloc-secure.so.3 libmimalloc-secure.so && :
+[31/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_MALLOC_OVERRIDE -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATS=2 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -fPIC -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Wstrict-prototypes
+In file included from /build/work/mimalloc3/build/src/static.c:38:
+/build/work/mimalloc3/build/src/util/libc.c:26:2: warning: #warning "mimalloc assertions enabled in a release build" [-Wcpp]
+   26 | #warning "mimalloc assertions enabled in a release build"
+      |  ^~~~~~~
+In file included from /build/work/mimalloc3/build/src/alloc/alloc.c:23,
+                 from /build/work/mimalloc3/build/src/static.c:50:
+/build/work/mimalloc3/build/src/alloc/free.c: In function 'mi_check_padding_on_free':
+/build/work/mimalloc3/build/src/alloc/free.c:857:10: warning: 'is_double_free' may be used uninitialized [-Wmaybe-uninitialized]
+  857 |       if (is_double_free) {
+      |          ^
+/build/work/mimalloc3/build/src/alloc/free.c:855:10: note: 'is_double_free' was declared here
+  855 |     bool is_double_free;
+      |          ^~~~~~~~~~~~~~
+[32/35] cd /build/work/mimalloc3/build/build && /usr/bin/cmake -E copy /build/work/mimalloc3/build/build/CMakeFiles/mimalloc-obj.dir/./src/static.c.o /build/work/mimalloc3/build/build/mimalloc-secure.o
+[33/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-stress-static.dir/link.d CMakeFiles/mimalloc-obj.dir/src/static.c.o CMakeFiles/mimalloc-test-stress-static.dir/test/test-stress.c.o -o mimalloc-test-stress-static  -lpthread  -lrt  -latomic && :
+[34/35] /usr/bin/cc -DMI_BUILD_RELEASE -DMI_CMAKE_BUILD_TYPE=release -DMI_DEBUG=3 -DMI_DEFAULT_ALLOW_THP=2 -DMI_FREE_IS_CHECKED=1 -DMI_GUARDED=2 -DMI_HAS_EXECINFOH=1 -DMI_HAS_UNISTDH=1 -DMI_PROFILE=2 -DMI_SECURE=4 -DMI_STATS=2 -I/build/work/mimalloc3/build/include -O2 -pipe -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wno-unknown-pragmas -fvisibility=hidden -Wstrict-prototypes -ftls-model=initial-exec -
+In file included from /build/work/mimalloc3/build/test/../src/static.c:38,
+                 from /build/work/mimalloc3/build/test/test-qsbr.c:30:
+/build/work/mimalloc3/build/test/../src/util/libc.c:26:2: warning: #warning "mimalloc assertions enabled in a release build" [-Wcpp]
+   26 | #warning "mimalloc assertions enabled in a release build"
+      |  ^~~~~~~
+In file included from /build/work/mimalloc3/build/test/../src/alloc/alloc.c:23,
+                 from /build/work/mimalloc3/build/test/../src/static.c:50:
+/build/work/mimalloc3/build/test/../src/alloc/free.c: In function 'mi_check_padding_on_free':
+/build/work/mimalloc3/build/test/../src/alloc/free.c:857:10: warning: 'is_double_free' may be used uninitialized [-Wmaybe-uninitialized]
+  857 |       if (is_double_free) {
+      |          ^
+/build/work/mimalloc3/build/test/../src/alloc/free.c:855:10: note: 'is_double_free' was declared here
+  855 |     bool is_double_free;
+      |          ^~~~~~~~~~~~~~
+[35/35] : && /usr/bin/cc -O2 -pipe -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/mimalloc-test-qsbr.dir/link.d CMakeFiles/mimalloc-test-qsbr.dir/test/test-qsbr.c.o -o mimalloc-test-qsbr  -lpthread  -lrt  -latomic && :
+
+-- Install configuration: "Release"
+-- Installing: /build/work/mimalloc3/stage/usr/lib/libmimalloc-secure.so.3.6
+-- Installing: /build/work/mimalloc3/stage/usr/lib/libmimalloc-secure.so.3
+-- Installing: /build/work/mimalloc3/stage/usr/lib/libmimalloc-secure.so
+-- Installing: /build/work/mimalloc3/stage/usr/lib/cmake/mimalloc-3.6/mimalloc.cmake
+-- Installing: /build/work/mimalloc3/stage/usr/lib/cmake/mimalloc-3.6/mimalloc-release.cmake
+-- Installing: /build/work/mimalloc3/stage/usr/lib/mimalloc-3.6/libmimalloc-secure.a
+-- Up-to-date: /build/work/mimalloc3/stage/usr/lib/cmake/mimalloc-3.6/mimalloc.cmake
+-- Up-to-date: /build/work/mimalloc3/stage/usr/lib/cmake/mimalloc-3.6/mimalloc-release.cmake
+-- Installing: /build/work/mimalloc3/stage/usr/include/mimalloc-3.6/mimalloc.h
+-- Installing: /build/work/mimalloc3/stage/usr/include/mimalloc-3.6/mimalloc-override.h
+-- Installing: /build/work/mimalloc3/stage/usr/include/mimalloc-3.6/mimalloc-new-delete.h
+-- Installing: /build/work/mimalloc3/stage/usr/include/mimalloc-3.6/mimalloc-stats.h
+-- Installing: /build/work/mimalloc3/stage/usr/lib/cmake/mimalloc-3.6/mimalloc-config.cmake
+-- Installing: /build/work/mimalloc3/stage/usr/lib/cmake/mimalloc-3.6/mimalloc-config-version.cmake
+-- Installing: /build/work/mimalloc3/stage/usr/lib/mimalloc-3.6/mimalloc-secure.o
+-- Installing: /build/work/mimalloc3/stage/usr/lib/pkgconfig/mimalloc.pc
+/build/output/mimalloc3-3.6.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  mimalloc3 3.6.1-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing mimalloc3 3.6.1-1
+Installed without conflicts.
+== installation for the next recipes
+  mimalloc3 3.6.1-1
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/lib/libmimalloc-secure.so belongs to mimalloc2 and mimalloc3
+emperor: /usr/lib/pkgconfig/mimalloc.pc belongs to mimalloc2 and mimalloc3
+emperor: nothing was changed

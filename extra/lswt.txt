@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.0-1
+package: lswt-2.0.0-1-x86_64.emperor.tar.zst, 25407 bytes, 4 files
+program: /usr/bin/lswt --version gives 0: lswt version 2.0.0

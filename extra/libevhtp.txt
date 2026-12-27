@@ -1,0 +1,124 @@
+status: failed
+version: 1.2.18-1
+failed at: build
+
+-- Looking for include file sys/queue.h
+-- Looking for include file sys/queue.h - found
+-- Looking for include file sys/un.h
+-- Looking for include file sys/un.h - found
+-- Looking for include file sys/types.h
+-- Looking for include file sys/types.h - found
+-- Check size of int
+-- Check size of int - done
+-- Check size of long
+-- Check size of long - done
+-- Check size of short
+-- Check size of short - done
+-- Check if the system is big endian
+-- Searching 16 bit integer
+-- Check size of unsigned short
+-- Check size of unsigned short - done
+-- Using unsigned short
+-- Check if the system is big endian - little endian
+-- Performing Test has_c99
+-- Performing Test has_c99 - Success
+-- Performing Test has_stack_protector
+-- Performing Test has_stack_protector - Success
+CMake Warning (author) at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args() (LIBEVENT)
+  does not match the name of the calling package (LibEvent).  This can lead
+  to problems in calling code that expects find_package() result variables
+  (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/FindLibEvent.cmake:33 (find_package_handle_standard_args)
+  CMakeLists.txt:57 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- Found LIBEVENT: /usr/lib/libevent.so;/usr/lib/libevent_openssl.so;/usr/lib/libevent_core.so;/usr/lib/libevent_extra.so;/usr/lib/libevent_pthreads.so;/usr/lib/libevent_extra.so
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+CMake Warning (author) at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args() (ONIGURUMA)
+  does not match the name of the calling package (Oniguruma).  This can lead
+  to problems in calling code that expects find_package() result variables
+  (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/FindOniguruma.cmake:26 (FIND_PACKAGE_HANDLE_STANDARD_ARGS)
+  CMakeLists.txt:88 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+
+-- [1;34mEVHTP_VERSION[m            : [1;32m 1.2.18[m
+-- [1;34mEVHTP_DISABLE_SSL[m        : [1;32m OFF[m
+-- [1;34mEVHTP_DISABLE_EVTHR[m      : [1;32m OFF[m
+-- [1;34mEVHTP_DISABLE_REGEX[m      : [1;32m OFF[m
+-- [1;34mEVHTP_BUILD_SHARED[m       : [1;32m [m
+-- [1;34mEVHTP_USE_JEMALLOC[m       : [1;32m [m
+-- [1;34mEVHTP_USE_TCMALLOC[m       : [1;32m [m
+
+-- [34mCMAKE_BUILD_TYPE[m         : [1;31mRelease[m
+-- [34mCMAKE_INSTALL_PREFIX[m     : [1;35m/usr[m
+-- [34mCMAKE_BINARY_DIR[m         : /build/work/libevhtp/build/build
+-- [34mCMAKE_CURRENT_BINARY_DIR[m : /build/work/libevhtp/build/build
+-- [34mCMAKE_CURRENT_SOURCE_DIR[m : /build/work/libevhtp/build
+-- [34mPROJECT_BINARY_DIR[m       : /build/work/libevhtp/build/build
+-- [34mPROJECT_SOURCE_DIR[m       : /build/work/libevhtp/build
+-- [34mCMAKE_MODULE_PATH[m        : /build/work/libevhtp/build/cmake
+-- [34mCMAKE_SYSTEM_NAME[m        : Linux
+-- [34mCMAKE_SYSTEM_VERSION[m     : 7.0.0-1024-azure
+-- [34mCMAKE_C_COMPILER[m         : /usr/bin/cc
+-- [34mCMAKE_AR[m                 : /usr/bin/ar
+-- [34mCMAKE_RANLIB[m             : /usr/bin/ranlib
+-- [34mCFLAGS[m                   :   -O2 -pipe
+                              -O3 -DNDEBUG
+
+-- Configuring done (1.9s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    CMAKE_INSTALL_LIBDIR
+    CMAKE_INSTALL_SBINDIR
+
+
+-- Build files have been written to: /build/work/libevhtp/build/build
+[1/8] Building C object CMakeFiles/evhtp.dir/parser.c.o
+FAILED: [code=1] CMakeFiles/evhtp.dir/parser.c.o 
+/usr/bin/cc -DEVHTP_HAS_C99 -DEVHTP_HAS_SYS_TYPES -DEVHTP_SYS_ARCH=64 -DPROJECT_VERSION=1.2.18 -Devhtp_EXPORTS -I/build/work/libevhtp/build/build/compat -I/build/work/libevhtp/build/build/include -I/build/work/libevhtp/build/include -O2 -pipe -O3 -DNDEBUG -fPIC -fvisibility=hidden -fstack-protector-strong -MD -MT CMakeFiles/evhtp.dir/parser.c.o -MF CMakeFiles/evhtp.dir/parser.c.o.d -o CMakeFiles/e
+In file included from /build/work/libevhtp/build/include/evhtp/parser.h:8,
+                 from /build/work/libevhtp/build/parser.c:11:
+/build/work/libevhtp/build/build/include/evhtp/config.h:48:10: fatal error: onigposix.h: No such file or directory
+   48 | #include <onigposix.h>
+      |          ^~~~~~~~~~~~~
+compilation terminated.
+[2/8] Building C object CMakeFiles/evhtp.dir/numtoa.c.o
+FAILED: [code=1] CMakeFiles/evhtp.dir/numtoa.c.o 
+/usr/bin/cc -DEVHTP_HAS_C99 -DEVHTP_HAS_SYS_TYPES -DEVHTP_SYS_ARCH=64 -DPROJECT_VERSION=1.2.18 -Devhtp_EXPORTS -I/build/work/libevhtp/build/build/compat -I/build/work/libevhtp/build/build/include -I/build/work/libevhtp/build/include -O2 -pipe -O3 -DNDEBUG -fPIC -fvisibility=hidden -fstack-protector-strong -MD -MT CMakeFiles/evhtp.dir/numtoa.c.o -MF CMakeFiles/evhtp.dir/numtoa.c.o.d -o CMakeFiles/e
+In file included from /build/work/libevhtp/build/include/numtoa.h:9,
+                 from /build/work/libevhtp/build/numtoa.c:17:
+/build/work/libevhtp/build/build/include/evhtp/config.h:48:10: fatal error: onigposix.h: No such file or directory
+   48 | #include <onigposix.h>
+      |          ^~~~~~~~~~~~~
+compilation terminated.
+[3/8] Building C object CMakeFiles/evhtp.dir/log.c.o
+FAILED: [code=1] CMakeFiles/evhtp.dir/log.c.o 
+/usr/bin/cc -DEVHTP_HAS_C99 -DEVHTP_HAS_SYS_TYPES -DEVHTP_SYS_ARCH=64 -DPROJECT_VERSION=1.2.18 -Devhtp_EXPORTS -I/build/work/libevhtp/build/build/compat -I/build/work/libevhtp/build/build/include -I/build/work/libevhtp/build/include -O2 -pipe -O3 -DNDEBUG -fPIC -fvisibility=hidden -fstack-protector-strong -MD -MT CMakeFiles/evhtp.dir/log.c.o -MF CMakeFiles/evhtp.dir/log.c.o.d -o CMakeFiles/evhtp.d
+In file included from /build/work/libevhtp/build/include/evhtp/evhtp.h:5,
+                 from /build/work/libevhtp/build/log.c:11:
+/build/work/libevhtp/build/build/include/evhtp/config.h:48:10: fatal error: onigposix.h: No such file or directory
+   48 | #include <onigposix.h>
+      |          ^~~~~~~~~~~~~
+compilation terminated.
+[4/8] Building C object CMakeFiles/evhtp.dir/evhtp.c.o
+FAILED: [code=1] CMakeFiles/evhtp.dir/evhtp.c.o 
+/usr/bin/cc -DEVHTP_HAS_C99 -DEVHTP_HAS_SYS_TYPES -DEVHTP_SYS_ARCH=64 -DPROJECT_VERSION=1.2.18 -Devhtp_EXPORTS -I/build/work/libevhtp/build/build/compat -I/build/work/libevhtp/build/build/include -I/build/work/libevhtp/build/include -O2 -pipe -O3 -DNDEBUG -fPIC -fvisibility=hidden -fstack-protector-strong -MD -MT CMakeFiles/evhtp.dir/evhtp.c.o -MF CMakeFiles/evhtp.dir/evhtp.c.o.d -o CMakeFiles/evh
+In file included from /build/work/libevhtp/build/evhtp.c:32:
+/build/work/libevhtp/build/build/include/evhtp/config.h:48:10: fatal error: onigposix.h: No such file or directory
+   48 | #include <onigposix.h>
+      |          ^~~~~~~~~~~~~
+compilation terminated.
+ninja: build stopped: subcommand failed.
+emperor-build: libevhtp: build failed

@@ -1,4 +1,4 @@
 status: ok
 version: 1.6.3-1
 package: featherpad-1.6.3-1-x86_64.emperor.tar.zst, 1032999 bytes, 45 files
-program: /usr/bin/featherpad --version gives 134: 
+program: /usr/bin/featherpad --version gives 6: 

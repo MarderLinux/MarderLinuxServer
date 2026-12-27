@@ -1,0 +1,11 @@
+status: ok
+version: 1.1.15-1
+package: jfsutils-1.1.15-1-x86_64.emperor.tar.zst, 235125 bytes, 17 files
+program: /usr/bin/fsck.jfs --version gives 16: /usr/bin/fsck.jfs: unrecognized option '--version'
+program: /usr/bin/jfs_debugfs --version gives 1: Error: Cannot open device --version.
+program: /usr/bin/jfs_fsck --version gives 16: /usr/bin/jfs_fsck: unrecognized option '--version'
+program: /usr/bin/jfs_fscklog --version gives 255: /usr/bin/jfs_fscklog: invalid option -- '-'
+program: /usr/bin/jfs_logdump --version gives 0: jfs_logdump version 1.1.15, 04-Mar-2011
+program: /usr/bin/jfs_mkfs --version gives 22: /usr/bin/jfs_mkfs: invalid option -- '-'
+program: /usr/bin/jfs_tune --version gives 255: /usr/bin/jfs_tune: invalid option -- '-'
+program: /usr/bin/mkfs.jfs --version gives 22: /usr/bin/mkfs.jfs: invalid option -- '-'

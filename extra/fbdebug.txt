@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.1-1
+package: fbdebug-1.0.1-1-x86_64.emperor.tar.zst, 17296 bytes, 2 files
+program: /usr/bin/fbdebug --version gives 1: /usr/bin/fbdebug: invalid option -- '-'

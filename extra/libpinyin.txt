@@ -1,6 +1,6 @@
 status: ok
 version: 2.11.92-1
-package: libpinyin-2.11.92-1-x86_64.emperor.tar.zst, 12847419 bytes, 37 files
+package: libpinyin-2.11.92-1-x86_64.emperor.tar.zst, 12847375 bytes, 37 files
 program: /usr/bin/gen_binary_files --version gives 22: option parsing failed:Unknown option --version
 program: /usr/bin/gen_unigram --version gives 22: option parsing failed:Unknown option --version
 program: /usr/bin/import_interpolation --version gives 22: option parsing failed:Unknown option --version

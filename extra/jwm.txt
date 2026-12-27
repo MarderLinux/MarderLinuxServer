@@ -1,0 +1,4 @@
+status: ok
+version: 2.4.6-1
+package: jwm-2.4.6-1-x86_64.emperor.tar.zst, 175599 bytes, 25 files
+program: /usr/bin/jwm --version gives 1: unrecognized option: --version

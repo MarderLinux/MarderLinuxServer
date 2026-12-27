@@ -1,0 +1,124 @@
+status: failed
+version: 0.4.5-1
+failed at: test in a clean system
+
+mv -f .deps/clsync-rules.Tpo .deps/clsync-rules.Po
+gcc -DHAVE_CONFIG_H -I.  -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -D_FORTIFY_SOURCE=2 -DPARANOID -DREVISION=\"-release\" -DTHREADING_SUPPORT  -DINOTIFY_SUPPORT    -DGIO_SUPPORT -pthread -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid  -DBACKTRACE_SUPPORT -DCAPABILITIES_SUPPORT -DSECCOMP_SUPPORT -DGETMNTENT_SUPPORT -DUNSHARE_SUPPORT -DPIVO
+mv -f .deps/clsync-pthreadex.Tpo .deps/clsync-pthreadex.Po
+gcc -DHAVE_CONFIG_H -I.  -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -D_FORTIFY_SOURCE=2 -DPARANOID -DREVISION=\"-release\" -DTHREADING_SUPPORT  -DINOTIFY_SUPPORT    -DGIO_SUPPORT -pthread -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid  -DBACKTRACE_SUPPORT -DCAPABILITIES_SUPPORT -DSECCOMP_SUPPORT -DGETMNTENT_SUPPORT -DUNSHARE_SUPPORT -DPIVO
+mv -f .deps/clsync-main.Tpo .deps/clsync-main.Po
+gcc -DHAVE_CONFIG_H -I.  -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -D_FORTIFY_SOURCE=2 -DPARANOID -DREVISION=\"-release\" -DTHREADING_SUPPORT  -DINOTIFY_SUPPORT    -DGIO_SUPPORT -pthread -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid  -DBACKTRACE_SUPPORT -DCAPABILITIES_SUPPORT -DSECCOMP_SUPPORT -DGETMNTENT_SUPPORT -DUNSHARE_SUPPORT -DPIVO
+privileged.c: In function 'hl_wait':
+privileged.c:860:9: warning: this 'while' clause does not guard... [-Wmisleading-indentation]
+  860 |         while ( !hl_setstate_ifstate ( lockid, HLLS_FALLBACK, HLLS_READY | HLLS_SIGNAL ) );
+      |         ^~~~~
+In file included from privileged.c:22:
+error.h:50:57: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'while'
+   50 | #       define debug(debug_level, ...)                  {}
+      |                                                         ^
+privileged.c:862:9: note: in expansion of macro 'debug'
+  862 |         debug ( 14, "fallback: hl_lock_p->count_wait[%u] == %u; hl_lock_p->count_signal[%u] = %u", lockid, hl_lock_p->count_wait[lockid], lockid, hl_lock_p->count_signal[lockid] );
+      |         ^~~~~
+mv -f .deps/clsync-mon_inotify.Tpo .deps/clsync-mon_inotify.Po
+gcc -DREVISION=\"-release\" -DTHREADING_SUPPORT  -DINOTIFY_SUPPORT    -DGIO_SUPPORT -pthread -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid  -DBACKTRACE_SUPPORT -DCAPABILITIES_SUPPORT -DSECCOMP_SUPPORT -DGETMNTENT_SUPPORT -DUNSHARE_SUPPORT -DPIVOTROOT_OPT_SUPPORT   -DHL_LOCKS -flto=jobserver gencompilerflags.c -o gencompilerflags
+mv -f .deps/clsync-privileged.Tpo .deps/clsync-privileged.Po
+./gencompilerflags > compilerflags.h
+mon_gio.c: In function 'gio_wait_now':
+mon_gio.c:252:13: warning: variable 'result' set but not used [-Wunused-but-set-variable=]
+  252 |         int result;
+      |             ^~~~~~
+mv -f .deps/clsync-sync.Tpo .deps/clsync-sync.Po
+mv -f .deps/clsync-mon_gio.Tpo .deps/clsync-mon_gio.Po
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -DREVISION=\"-release\" -DTHREADING_SUPPORT  -DINOTIFY_SUPPORT    -DGIO_SUPPORT -pthread -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid  -DBACKTRACE_SUPPORT -DCAPABILITIES_SUPPORT -DSECCOMP_SUPPORT -DGETMNTENT_SUPPORT -DUNSHARE_SUPPORT -DPIVOTROOT_OPT_SUPPORT   -DHL_LOCKS -flto=jobserver -O2 -pipe  -fst
+libtool: link: gcc -DREVISION=\"-release\" -DTHREADING_SUPPORT -DINOTIFY_SUPPORT -DGIO_SUPPORT -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -DBACKTRACE_SUPPORT -DCAPABILITIES_SUPPORT -DSECCOMP_SUPPORT -DGETMNTENT_SUPPORT -DUNSHARE_SUPPORT -DPIVOTROOT_OPT_SUPPORT -DHL_LOCKS -flto=jobserver -O2 -pipe -fstack-protector-all -Wall --param ssp-buffer-s
+make[2]: Leaving directory '/build/work/clsync/build'
+make[1]: Leaving directory '/build/work/clsync/build'
+Making install in examples
+make[1]: Entering directory '/build/work/clsync/build/examples'
+make[2]: Entering directory '/build/work/clsync/build/examples'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples'
+ /usr/bin/install -c -m 644 clsync-synchandler-rsyncso.c clsync-synchandler-so.c clsync@.service '/build/work/clsync/stage/usr/share/doc/clsync/examples'
+ /usr/bin/install -c clsync-start-cluster.sh clsync-start-rsyncdirect.sh clsync-start-rsyncshell.sh clsync-start-rsyncso.sh clsync-start-so.sh clsync-synchandler-rsyncshell.sh clsync-systemd.sh test.sh '/build/work/clsync/stage/usr/share/doc/clsync/examples'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/synchandler/hpc'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/hooks/lxc/'
+ /usr/bin/install -c -m 644  production/etc/clsync/synchandler/hpc/handler-backup.c production/etc/clsync/synchandler/hpc/handler-pdcp.c production/etc/clsync/synchandler/hpc/Makefile '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/synchandler/hpc'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/synchandler/lxc/'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/synchandler/lxc'
+ /usr/bin/install -c production/etc/clsync/hooks/lxc/exit-backup.sh production/etc/clsync/hooks/lxc/exit-brother.sh '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/hooks/lxc/'
+ /usr/bin/install -c -m 644  production/etc/clsync/synchandler/lxc/rsync.exclude '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/synchandler/lxc'
+ /usr/bin/install -c production/etc/clsync/synchandler/lxc/backup.sh production/etc/clsync/synchandler/lxc/brother.sh '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/synchandler/lxc/'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync'
+ /usr/bin/install -c -m 644  production/etc/clsync/clsync.conf '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/rules'
+ /usr/bin/install -c -m 644  production/etc/clsync/rules/hpc production/etc/clsync/rules/hpc-backup production/etc/clsync/rules/lxc '/build/work/clsync/stage/usr/share/doc/clsync/examples/production/etc/clsync/rules'
+make[2]: Leaving directory '/build/work/clsync/build/examples'
+make[1]: Leaving directory '/build/work/clsync/build/examples'
+make[1]: Entering directory '/build/work/clsync/build'
+make[2]: Entering directory '/build/work/clsync/build'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/include/clsync'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 clsync.h port-hacks.h configuration.h ctx.h error.h indexes.h malloc.h compilerflags.h '/build/work/clsync/stage/usr/include/clsync'
+ /usr/bin/install -c -m 644 CONTRIB DEVELOPING LICENSE PROTOCOL README.md TODO '/build/work/clsync/stage/usr/share/doc/clsync'
+ /usr/bin/mkdir -p '/build/work/clsync/stage/usr/bin'
+ /usr/bin/install -c -m 644 man/man1/clsync.1 '/build/work/clsync/stage/usr/share/man/man1'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c clsync '/build/work/clsync/stage/usr/bin'
+libtool: install: /usr/bin/install -c clsync /build/work/clsync/stage/usr/bin/clsync
+make[2]: Leaving directory '/build/work/clsync/build'
+make[1]: Leaving directory '/build/work/clsync/build'
+/build/output/clsync-0.4.5-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  libcap 2.78-1
+  clsync 0.4.5-1
+17 packages, 16.2 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libcap 2.78-1
+Installing clsync 0.4.5-1
+No schema files found: doing nothing.
+Installed without conflicts.
+missing program: /usr/share/doc/clsync/examples/clsync-start-cluster.sh needs /bin/sh
+missing program: /usr/share/doc/clsync/examples/clsync-start-rsyncdirect.sh needs /bin/sh
+missing program: /usr/share/doc/clsync/examples/clsync-start-rsyncshell.sh needs /bin/sh
+missing program: /usr/share/doc/clsync/examples/clsync-start-rsyncso.sh needs /bin/sh
+missing program: /usr/share/doc/clsync/examples/clsync-start-so.sh needs /bin/sh
+missing program: /usr/share/doc/clsync/examples/clsync-synchandler-rsyncshell.sh needs /bin/sh
+missing program: /usr/share/doc/clsync/examples/clsync-systemd.sh needs /bin/sh
+missing program: /usr/share/doc/clsync/examples/production/etc/clsync/hooks/lxc/exit-backup.sh needs /bin/bash
+missing program: /usr/share/doc/clsync/examples/production/etc/clsync/hooks/lxc/exit-brother.sh needs /bin/bash
+missing program: /usr/share/doc/clsync/examples/production/etc/clsync/synchandler/lxc/backup.sh needs /bin/bash
+missing program: /usr/share/doc/clsync/examples/production/etc/clsync/synchandler/lxc/brother.sh needs /bin/bash
+missing program: /usr/share/doc/clsync/examples/test.sh needs /bin/sh
+Add the packages with these files to depends.

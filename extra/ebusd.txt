@@ -1,0 +1,6 @@
+status: ok
+version: 25.1-1
+package: ebusd-25.1-1-x86_64.emperor.tar.zst, 525872 bytes, 7 files
+program: /usr/bin/ebusctl --version gives 22: invalid argument --version
+program: /usr/bin/ebusd --version gives 0: ebusd 25.1.p20261227
+program: /usr/bin/ebuspicloader --version gives 22: invalid argument --version

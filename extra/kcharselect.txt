@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: kcharselect-26.08.3-1-x86_64.emperor.tar.zst, 482772 bytes, 134 files
-program: /usr/bin/kcharselect --version gives 134: 
+program: /usr/bin/kcharselect --version gives 6: 

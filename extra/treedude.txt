@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.8-1
+package: treedude-1.0.8-1-x86_64.emperor.tar.zst, 32284 bytes, 3 files
+program: /usr/bin/treedude --version gives 1: Invalid option '-'

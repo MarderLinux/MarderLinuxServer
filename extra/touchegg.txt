@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.18-1
+package: touchegg-2.0.18-1-x86_64.emperor.tar.zst, 175924 bytes, 5 files
+program: /usr/bin/touchegg --version gives 0: Touchégg v2.0.18.

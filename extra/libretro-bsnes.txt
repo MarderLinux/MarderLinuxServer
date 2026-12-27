@@ -70,11 +70,11 @@ bsnes/gb/Core/save_state.c:1133:29: warning: multi-character character constant 
 bsnes/gb/Core/save_state.c:1145:29: warning: multi-character character constant [-Wmultichar]
  1145 |             case BE32('END '):
       |                             ^
+cc -c -o bsnes/gb/Core/sgb.o bsnes/gb/Core/sgb.c -O3  -fPIC  -I. -I./bsnes -I./bsnes/gb -I./bsnes/sfc  -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized  -Wno-strict-aliasing  -DSTDC_HEADERS -D__STDC_LIMIT_MACROS -D__LIBRETRO__ -DSFC_LAGFIX -DGB_INTERNAL -DGB_DISABLE_DEBUGGER -DGB_DISABLE_CHEATS   -DGB_VERSION=\"0.14.7\"
 bsnes/gb/Core/save_state.c: In function 'GB_is_save_state':
 bsnes/gb/Core/save_state.c:1352:29: warning: multi-character character constant [-Wmultichar]
  1352 |     if (magic == BE32('BESS')) {
       |                             ^
-cc -c -o bsnes/gb/Core/sgb.o bsnes/gb/Core/sgb.c -O3  -fPIC  -I. -I./bsnes -I./bsnes/gb -I./bsnes/sfc  -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized  -Wno-strict-aliasing  -DSTDC_HEADERS -D__STDC_LIMIT_MACROS -D__LIBRETRO__ -DSFC_LAGFIX -DGB_INTERNAL -DGB_DISABLE_DEBUGGER -DGB_DISABLE_CHEATS   -DGB_VERSION=\"0.14.7\"
 In file included from bsnes/gb/Core/gb.h:9,
                  from bsnes/gb/Core/sgb.c:1:
 bsnes/gb/Core/save_state.h: In function 'state_magic':

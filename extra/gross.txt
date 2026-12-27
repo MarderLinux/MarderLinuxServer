@@ -1,0 +1,124 @@
+status: failed
+version: 1.0.4-1
+failed at: build
+
+checking for bool... yes
+checking for clock_gettime... yes
+checking whether CLOCK_MONOTONIC is declared... yes
+checking whether to disable dnsbl checking... no
+checking ares.h usability... yes
+checking ares.h presence... yes
+checking for ares.h... yes
+checking for ares_init in -lcares... yes
+checking whether to enable milter... no
+checking for useconds_t... yes
+checking for an ANSI C-conforming const... yes
+checking return type of signal handlers... void
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating man/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+make  all-recursive
+make[1]: Entering directory '/build/work/gross/build'
+Making all in src
+make[2]: Entering directory '/build/work/gross/build/src'
+cd .. && make  am--refresh
+cd .. && make  am--refresh
+/bin/sh ../libtool --tag=CC   --mode=compile cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT grosscheck.lo -MD -MP -MF .deps/grosscheck.Tpo -c -o grosscheck.lo grosscheck.c
+/bin/sh ../libtool --tag=CC   --mode=compile cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT proto_sjsms.lo -MD -MP -MF .deps/proto_sjsms.Tpo -c -o proto_sjsms.lo proto_sjsms.c
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT gclient.o -MD -MP -MF .deps/gclient.Tpo -c -o gclient.o gclient.c
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT utils.o -MD -MP -MF .deps/utils.Tpo -c -o utils.o utils.c
+mv -f .deps/gclient.Tpo .deps/gclient.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT client_postfix.o -MD -MP -MF .deps/client_postfix.Tpo -c -o client_postfix.o client_postfix.c
+mkdir .libs
+ cc -DHAVE_CONFIG_H -I. -I.. -D_REENTRANT -I../include -I/usr/local/include -O2 -pipe -MT grosscheck.lo -MD -MP -MF .deps/grosscheck.Tpo -c grosscheck.c  -fPIC -DPIC -o .libs/grosscheck.o
+ cc -DHAVE_CONFIG_H -I. -I.. -D_REENTRANT -I../include -I/usr/local/include -O2 -pipe -MT proto_sjsms.lo -MD -MP -MF .deps/proto_sjsms.Tpo -c proto_sjsms.c  -fPIC -DPIC -o .libs/proto_sjsms.o
+mv -f .deps/utils.Tpo .deps/utils.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT client_sjsms.o -MD -MP -MF .deps/client_sjsms.Tpo -c -o client_sjsms.o client_sjsms.c
+mv -f .deps/client_postfix.Tpo .deps/client_postfix.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT sha256.o -MD -MP -MF .deps/sha256.Tpo -c -o sha256.o sha256.c
+mv -f .deps/proto_sjsms.Tpo .deps/proto_sjsms.Plo
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT bloom.o -MD -MP -MF .deps/bloom.Tpo -c -o bloom.o bloom.c
+mv -f .deps/client_sjsms.Tpo .deps/client_sjsms.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT srvutils.o -MD -MP -MF .deps/srvutils.Tpo -c -o srvutils.o srvutils.c
+mv -f .deps/grosscheck.Tpo .deps/grosscheck.Plo
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT addrutils.o -MD -MP -MF .deps/addrutils.Tpo -c -o addrutils.o addrutils.c
+mv -f .deps/sha256.Tpo .deps/sha256.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT worker.o -MD -MP -MF .deps/worker.Tpo -c -o worker.o worker.c
+worker.c: In function 'domain_part':
+worker.c:146:19: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  146 |         char *p = strchr(email, '@');
+      |                   ^~~~~~
+mv -f .deps/addrutils.Tpo .deps/addrutils.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT bloommgr.o -MD -MP -MF .deps/bloommgr.Tpo -c -o bloommgr.o bloommgr.c
+mv -f .deps/srvutils.Tpo .deps/srvutils.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT gross.o -MD -MP -MF .deps/gross.Tpo -c -o gross.o gross.c
+mv -f .deps/bloom.Tpo .deps/bloom.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT syncmgr.o -MD -MP -MF .deps/syncmgr.Tpo -c -o syncmgr.o syncmgr.c
+mv -f .deps/bloommgr.Tpo .deps/bloommgr.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT conf.o -MD -MP -MF .deps/conf.Tpo -c -o conf.o conf.c
+mv -f .deps/worker.Tpo .deps/worker.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT msgqueue.o -MD -MP -MF .deps/msgqueue.Tpo -c -o msgqueue.o msgqueue.c
+mv -f .deps/conf.Tpo .deps/conf.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT srvstatus.o -MD -MP -MF .deps/srvstatus.Tpo -c -o srvstatus.o srvstatus.c
+mv -f .deps/gross.Tpo .deps/gross.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT thread_pool.o -MD -MP -MF .deps/thread_pool.Tpo -c -o thread_pool.o thread_pool.c
+mv -f .deps/msgqueue.Tpo .deps/msgqueue.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT stats.o -MD -MP -MF .deps/stats.Tpo -c -o stats.o stats.c
+mv -f .deps/srvstatus.Tpo .deps/srvstatus.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT worker_postfix.o -MD -MP -MF .deps/worker_postfix.Tpo -c -o worker_postfix.o worker_postfix.c
+mv -f .deps/syncmgr.Tpo .deps/syncmgr.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT worker_sjsms.o -MD -MP -MF .deps/worker_sjsms.Tpo -c -o worker_sjsms.o worker_sjsms.c
+mv -f .deps/thread_pool.Tpo .deps/thread_pool.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT check_blocker.o -MD -MP -MF .deps/check_blocker.Tpo -c -o check_blocker.o check_blocker.c
+mv -f .deps/stats.Tpo .deps/stats.Po
+mv -f .deps/worker_postfix.Tpo .deps/worker_postfix.Po
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT check_random.o -MD -MP -MF .deps/check_random.Tpo -c -o check_random.o check_random.c
+cc -DHAVE_CONFIG_H -I. -I..  -D_REENTRANT -I../include -I/usr/local/include  -O2 -pipe -MT check_dnsbl.o -MD -MP -MF .deps/check_dnsbl.Tpo -c -o check_dnsbl.o check_dnsbl.c
+check_dnsbl.c: In function 'dnsblc':
+check_dnsbl.c:260:25: warning: 'ares_gethostbyname' is deprecated: Use ares_getaddrinfo instead [-Wdeprecated-declarations]
+  260 |                         ares_gethostbyname(*channel, query, PF_INET, &addrinfo_callback, callback_arg);
+      |                         ^~~~~~~~~~~~~~~~~~
+In file included from ../include/common.h:51,
+                 from check_dnsbl.c:26:
+/usr/include/ares.h:887:58: note: declared here
+  887 | CARES_EXTERN CARES_DEPRECATED_FOR(ares_getaddrinfo) void ares_gethostbyname(
+      |                                                          ^~~~~~~~~~~~~~~~~~
+check_dnsbl.c:281:25: warning: 'ares_fds' is deprecated: Use ARES_OPT_EVENT_THREAD or ARES_OPT_SOCK_STATE_CB instead [-Wdeprecated-declarations]
+  281 |                         nfds = ares_fds(*channel, &readers, &writers);
+      |                         ^~~~
+/usr/include/ares.h:906:31: note: declared here
+  906 |   ARES_OPT_SOCK_STATE_CB) int ares_fds(const ares_channel_t *channel,
+      |                               ^~~~~~~~
+check_dnsbl.c:293:25: warning: 'ares_process' is deprecated: Use ares_process_fds instead [-Wdeprecated-declarations]
+  293 |                         ares_process(*channel, &readers, &writers);
+      |                         ^~~~~~~~~~~~
+/usr/include/ares.h:918:58: note: declared here
+  918 | CARES_EXTERN CARES_DEPRECATED_FOR(ares_process_fds) void ares_process(
+      |                                                          ^~~~~~~~~~~~
+mv -f .deps/check_blocker.Tpo .deps/check_blocker.Po
+/bin/sh ../libtool --tag=CC   --mode=link cc  -O2 -pipe -module -avoid-version -XCClinker -static-libgcc -L/usr/local/lib -o grosscheck.la -rpath /usr/lib grosscheck.lo proto_sjsms.lo  -lcares -lm  -lpthread
+mv -f .deps/check_random.Tpo .deps/check_random.Po
+/bin/sh ../libtool --tag=CC   --mode=link cc  -O2 -pipe -L/usr/local/lib proto_sjsms.o -L/usr/local/lib -o gclient gclient.o utils.o client_postfix.o client_sjsms.o  -lcares -lm  -lpthread
+mv -f .deps/worker_sjsms.Tpo .deps/worker_sjsms.Po
+cc -shared  .libs/grosscheck.o .libs/proto_sjsms.o  -L/usr/local/lib -lcares -lm -lpthread  -static-libgcc -Wl,-soname -Wl,grosscheck.so -o .libs/grosscheck.so
+mv -f .deps/check_dnsbl.Tpo .deps/check_dnsbl.Po
+/bin/sh ../libtool --tag=CC   --mode=link cc  -O2 -pipe -L/usr/local/lib proto_sjsms.o -L/usr/local/lib -o grossd sha256.o bloom.o utils.o srvutils.o addrutils.o worker.o bloommgr.o gross.o syncmgr.o conf.o msgqueue.o srvstatus.o thread_pool.o stats.o worker_postfix.o worker_sjsms.o check_blocker.o check_random.o check_dnsbl.o  -lcares -lm  -lpthread
+cc -O2 -pipe proto_sjsms.o -o gclient gclient.o utils.o client_postfix.o client_sjsms.o  -L/usr/local/lib -lcares -lm -lpthread
+/usr/bin/ld: cannot find proto_sjsms.o: No such file or directory
+collect2: error: ld returned 1 exit status
+make[2]: *** [Makefile:495: gclient] Error 1
+make[2]: *** Waiting for unfinished jobs....
+creating grosscheck.la
+(cd .libs && rm -f grosscheck.la && ln -s ../grosscheck.la grosscheck.la)
+cc -O2 -pipe proto_sjsms.o -o grossd sha256.o bloom.o utils.o srvutils.o addrutils.o worker.o bloommgr.o gross.o syncmgr.o conf.o msgqueue.o srvstatus.o thread_pool.o stats.o worker_postfix.o worker_sjsms.o check_blocker.o check_random.o check_dnsbl.o  -L/usr/local/lib -lcares -lm -lpthread
+/usr/bin/ld: cannot find proto_sjsms.o: No such file or directory
+collect2: error: ld returned 1 exit status
+make[2]: *** [Makefile:498: grossd] Error 1
+make[2]: Leaving directory '/build/work/gross/build/src'
+make[1]: *** [Makefile:288: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/gross/build'
+make: *** [Makefile:201: all] Error 2
+emperor-build: gross: build failed

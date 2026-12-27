@@ -1,30 +1,5 @@
-status: failed
+status: ok
 version: 0.6-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  perl-class-inspector 1.36-1
-  perl-file-sharedir 1.118-1
-  perl-xml-parser 2.59-2
-3 packages, 0.2 MB to fetch at most
-Fetching perl-class-inspector 1.36-1
-Fetching perl-file-sharedir 1.118-1
-Fetching perl-xml-parser 2.59-2
-Installing perl-class-inspector 1.36-1
-Installing perl-file-sharedir 1.118-1
-Installing perl-xml-parser 2.59-2
-== sources
-== build
-chmod 0755 xmltoman
-chmod 0755 xmlmantohtml
-./xmltoman xml/xmltoman.1.xml > xmltoman.1
-./xmltoman xml/xmlmantohtml.1.xml > xmlmantohtml.1
-install -D -m 0755 xmltoman /build/work/xmltoman/stage/usr/local/bin/xmltoman
-install -D -m 0755 xmlmantohtml /build/work/xmltoman/stage/usr/local/bin/xmlmantohtml
-install -D -m 0644 xmltoman.dtd /build/work/xmltoman/stage/usr/local/share/xmltoman/xmltoman.dtd
-install -D -m 0644 xmltoman.css /build/work/xmltoman/stage/usr/local/share/xmltoman/xmltoman.css
-install -D -m 0644 xmltoman.xsl /build/work/xmltoman/stage/usr/local/share/xmltoman/xmltoman.xsl
-install -D -m 0644 xmltoman.1 /build/work/xmltoman/stage/usr/local/share/man/man1/xmltoman.1
-install -D -m 0644 xmlmantohtml.1 /build/work/xmltoman/stage/usr/local/share/man/man1/xmlmantohtml.1
-emperor-build: xmltoman: files in /usr/local are not allowed
+package: xmltoman-0.6-1-x86_64.emperor.tar.zst, 11645 bytes, 9 files
+program: /usr/bin/xmlmantohtml --version gives 2: Couldn't open --version:
+program: /usr/bin/xmltoman --version gives 2: Couldn't open --version:

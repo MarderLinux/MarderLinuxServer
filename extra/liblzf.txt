@@ -1,0 +1,76 @@
+status: failed
+version: 3.6-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file bootstrap.sh
+patching file config.h.in
+patching file configure.ac
+patching file liblzf.pc.in
+patching file Makefile.am
+patching file Makefile.in
+checking for gcc... gcc
+checking for C compiler default output file name... a.out
+checking whether the C compiler works... yes
+checking whether we are cross compiling... no
+checking for suffix of executables... 
+checking for suffix of object files... o
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ISO C89... none needed
+checking for special C compiler options needed for large files... no
+checking for _FILE_OFFSET_BITS value needed for large files... no
+checking for _LARGE_FILES value needed for large files... no
+checking for gcc... (cached) gcc
+checking whether we are using the GNU C compiler... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to accept ISO C89... (cached) none needed
+checking for ranlib... ranlib
+checking for a BSD-compatible install... /usr/bin/install -c
+checking how to run the C preprocessor... gcc -E
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking for short... yes
+checking size of short... 2
+checking for int... yes
+checking size of int... 4
+checking for long... yes
+checking size of long... 8
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking getopt.h usability... yes
+checking getopt.h presence... yes
+checking for getopt.h... yes
+checking for getopt_long... yes
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+gcc -O2 -pipe -O3 -funroll-all-loops -I.   -c -o lzf.o lzf.c
+gcc -O2 -pipe -O3 -funroll-all-loops -I.   -c -o lzf_c.o lzf_c.c
+gcc -O2 -pipe -O3 -funroll-all-loops -I.   -c -o lzf_d.o lzf_d.c
+rm -f liblzf.a
+ar rc liblzf.a lzf_c.o lzf_d.o
+ranlib liblzf.a
+gcc   lzf.o liblzf.a   -o lzf
+/usr/bin/install -c -d /usr/bin
+/usr/bin/install -c -m 755 lzf /usr/bin
+/usr/bin/install -c -d /usr/include
+/usr/bin/install -c -m 644 lzf.h /usr/include
+/usr/bin/install -c -m 644 lzfP.h /usr/include
+/usr/bin/install -c -d /usr/lib
+/usr/bin/install -c -m 644 liblzf.a /usr/lib
+emperor-build: liblzf: the package is empty

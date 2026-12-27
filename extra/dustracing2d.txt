@@ -1,5 +1,5 @@
 status: ok
 version: 2.2.0-1
 package: dustracing2d-2.2.0-1-x86_64.emperor.tar.zst, 5147769 bytes, 151 files
-program: /usr/bin/dustrac-editor --version gives 134: 
-program: /usr/bin/dustrac-game --version gives 134: Sun Dec 27 02:19:36 2026: <I> Dust Racing 2D version 2.2.0
+program: /usr/bin/dustrac-editor --version gives 6: 
+program: /usr/bin/dustrac-game --version gives 6: Sun Dec 27 03:20:17 2026: <I> Dust Racing 2D version 2.2.0

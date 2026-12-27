@@ -1,0 +1,4 @@
+status: ok
+version: 5.1.0-1
+package: libvfn-5.1.0-1-x86_64.emperor.tar.zst, 71720 bytes, 36 files
+program: /usr/bin/vfntool --version gives 1: /usr/bin/vfntool: --version: unrecognized option

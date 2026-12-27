@@ -1,0 +1,4 @@
+status: ok
+version: 0.4.2-1
+package: dvdbackup-0.4.2-1-x86_64.emperor.tar.zst, 58077 bytes, 20 files
+program: /usr/bin/dvdbackup --version gives 0: dvdbackup 0.4.2

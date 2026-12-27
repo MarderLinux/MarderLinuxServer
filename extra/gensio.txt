@@ -53,7 +53,7 @@ Options:
   pthreads:		Yes
   c++11			Yes
   pkgconfig:		/usr/bin/pkg-config
-  glib:			no
+  glib:			Yes
   tcl:			no
   shared libraries:	Yes
   sctp sendv:		no
@@ -63,7 +63,7 @@ Options:
   pam:			no
   internal trace:	no
   link ssl with main:	no
-  alsa:			no
+  alsa:			Yes
   win32 sound:		no
   portaudio:		no
 
@@ -122,3 +122,4 @@ make[1]: *** [Makefile:551: all-recursive] Error 1
 make[1]: Leaving directory '/build/work/gensio/build'
 make: *** [Makefile:483: all] Error 2
 emperor-build: gensio: build failed
+

@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.9-1
+package: ulogd-2.0.9-1-x86_64.emperor.tar.zst, 96626 bytes, 30 files
+program: /usr/bin/ulogd --version gives 0: ulogd Version 2.0.9

@@ -1,0 +1,4 @@
+status: ok
+version: 1.7.0-1
+package: waycheck-1.7.0-1-x86_64.emperor.tar.zst, 59565 bytes, 6 files
+program: /usr/bin/waycheck --version gives 6: 

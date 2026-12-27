@@ -1,0 +1,5 @@
+status: ok
+version: 1.8.0-1
+package: fnott-1.8.0-1-x86_64.emperor.tar.zst, 106259 bytes, 16 files
+program: /usr/bin/fnott --version gives 0: fnott version 1.8.0
+program: /usr/bin/fnottctl --version gives 0: fnottctl version 1.8.0

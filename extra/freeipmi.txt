@@ -1,124 +1,15 @@
-status: failed
+status: ok
 version: 1.6.19-1
-failed at: test in a clean system
-
-make[4]: Entering directory '/build/work/freeipmi/build/common/portability'
-make[4]: 'libportability.la' is up to date.
-make[4]: Leaving directory '/build/work/freeipmi/build/common/portability'
-make[4]: Entering directory '/build/work/freeipmi/build/common/miscutil'
-make[4]: 'libmiscutil.la' is up to date.
-make[4]: Leaving directory '/build/work/freeipmi/build/common/miscutil'
-make[4]: Entering directory '/build/work/freeipmi/build/common/debugutil'
-make[4]: 'libdebugutil.la' is up to date.
-make[4]: Leaving directory '/build/work/freeipmi/build/common/debugutil'
-make[3]: Leaving directory '/build/work/freeipmi/build/libfreeipmi'
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/bin'
-  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmiseld '/build/work/freeipmi/stage/usr/bin'
-libtool: warning: '../libfreeipmi/libfreeipmi.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/ipmiseld /build/work/freeipmi/stage/usr/bin/ipmiseld
-make[2]: Leaving directory '/build/work/freeipmi/build/ipmiseld'
-make[1]: Leaving directory '/build/work/freeipmi/build/ipmiseld'
-Making install in rmcpping
-make[1]: Entering directory '/build/work/freeipmi/build/rmcpping'
-make[2]: Entering directory '/build/work/freeipmi/build/common/portability'
-make[2]: 'libportability.la' is up to date.
-make[2]: Leaving directory '/build/work/freeipmi/build/common/portability'
-make[2]: Entering directory '/build/work/freeipmi/build/common/pingtool'
-make[2]: 'libpingtool.la' is up to date.
-make[2]: Leaving directory '/build/work/freeipmi/build/common/pingtool'
-make[2]: Entering directory '/build/work/freeipmi/build/common/debugutil'
-make[2]: 'libdebugutil.la' is up to date.
-make[2]: Leaving directory '/build/work/freeipmi/build/common/debugutil'
-make[2]: Entering directory '/build/work/freeipmi/build/libfreeipmi'
-make[3]: Entering directory '/build/work/freeipmi/build/common/portability'
-make[3]: 'libportability.la' is up to date.
-make[3]: Leaving directory '/build/work/freeipmi/build/common/portability'
-make[3]: Entering directory '/build/work/freeipmi/build/common/miscutil'
-make[3]: 'libmiscutil.la' is up to date.
-make[3]: Leaving directory '/build/work/freeipmi/build/common/miscutil'
-make[3]: Entering directory '/build/work/freeipmi/build/common/debugutil'
-make[3]: 'libdebugutil.la' is up to date.
-make[3]: Leaving directory '/build/work/freeipmi/build/common/debugutil'
-make[2]: Leaving directory '/build/work/freeipmi/build/libfreeipmi'
-make[2]: Entering directory '/build/work/freeipmi/build/rmcpping'
-make[2]: Nothing to be done for 'install-data-am'.
-make[3]: Entering directory '/build/work/freeipmi/build/common/portability'
-make[3]: 'libportability.la' is up to date.
-make[3]: Leaving directory '/build/work/freeipmi/build/common/portability'
-make[3]: Entering directory '/build/work/freeipmi/build/common/pingtool'
-make[3]: 'libpingtool.la' is up to date.
-make[3]: Leaving directory '/build/work/freeipmi/build/common/pingtool'
-make[3]: Entering directory '/build/work/freeipmi/build/common/debugutil'
-make[3]: 'libdebugutil.la' is up to date.
-make[3]: Leaving directory '/build/work/freeipmi/build/common/debugutil'
-make[3]: Entering directory '/build/work/freeipmi/build/libfreeipmi'
-make[4]: Entering directory '/build/work/freeipmi/build/common/portability'
-make[4]: 'libportability.la' is up to date.
-make[4]: Leaving directory '/build/work/freeipmi/build/common/portability'
-make[4]: Entering directory '/build/work/freeipmi/build/common/miscutil'
-make[4]: 'libmiscutil.la' is up to date.
-make[4]: Leaving directory '/build/work/freeipmi/build/common/miscutil'
-make[4]: Entering directory '/build/work/freeipmi/build/common/debugutil'
-make[4]: 'libdebugutil.la' is up to date.
-make[4]: Leaving directory '/build/work/freeipmi/build/common/debugutil'
-make[3]: Leaving directory '/build/work/freeipmi/build/libfreeipmi'
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/bin'
-  /bin/sh ../libtool   --mode=install /usr/bin/install -c rmcpping '/build/work/freeipmi/stage/usr/bin'
-libtool: warning: '../libfreeipmi/libfreeipmi.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/rmcpping /build/work/freeipmi/stage/usr/bin/rmcpping
-make  install-exec-hook
-make[3]: Entering directory '/build/work/freeipmi/build/rmcpping'
-/bin/sh /build/work/freeipmi/build/config/install-sh -d -m 755 /build/work/freeipmi/stage/usr/bin
-ln -s -f /usr/bin/rmcpping /build/work/freeipmi/stage/usr/bin/rmcp-ping
-make[3]: Leaving directory '/build/work/freeipmi/build/rmcpping'
-make[2]: Leaving directory '/build/work/freeipmi/build/rmcpping'
-make[1]: Leaving directory '/build/work/freeipmi/build/rmcpping'
-Making install in contrib
-make[1]: Entering directory '/build/work/freeipmi/build/contrib'
-make[2]: Entering directory '/build/work/freeipmi/build/contrib'
-make[2]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/share/doc/freeipmi/contrib/ganglia'
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/share/doc/freeipmi/contrib/libipmimonitoring'
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/share/doc/freeipmi/contrib/nagios'
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/share/doc/freeipmi/contrib/pet'
- /usr/bin/install -c -m 644 libipmimonitoring/ipmimonitoring-sel.c libipmimonitoring/ipmimonitoring-sensors.c '/build/work/freeipmi/stage/usr/share/doc/freeipmi/contrib/libipmimonitoring'
- /usr/bin/install -c -m 644 ganglia/README ganglia/ganglia_ipmi_sensors.pl '/build/work/freeipmi/stage/usr/share/doc/freeipmi/contrib/ganglia'
- /usr/bin/install -c -m 644 pet/README pet/check_rmcpping pet/ipminodes.cfg pet/petalert.pl '/build/work/freeipmi/stage/usr/share/doc/freeipmi/contrib/pet'
- /usr/bin/install -c -m 644 nagios/README nagios/nagios_ipmi_sensors.pl '/build/work/freeipmi/stage/usr/share/doc/freeipmi/contrib/nagios'
-make[2]: Leaving directory '/build/work/freeipmi/build/contrib'
-make[1]: Leaving directory '/build/work/freeipmi/build/contrib'
-Making install in doc
-make[1]: Entering directory '/build/work/freeipmi/build/doc'
-make[2]: Entering directory '/build/work/freeipmi/build/doc'
-make[2]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/share/doc/freeipmi'
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/share/info'
- /usr/bin/install -c -m 644 freeipmi-coding.txt freeipmi-design.txt freeipmi-hostrange.txt freeipmi-libraries.txt freeipmi-testing.txt freeipmi-bugs-issues-and-workarounds.txt freeipmi-oem-documentation-requirements.txt '/build/work/freeipmi/stage/usr/share/doc/freeipmi'
- /usr/bin/install -c -m 644 ./freeipmi-faq.info '/build/work/freeipmi/stage/usr/share/info'
- install-info --info-dir='/build/work/freeipmi/stage/usr/share/info' '/build/work/freeipmi/stage/usr/share/info/freeipmi-faq.info'
-make[2]: Leaving directory '/build/work/freeipmi/build/doc'
-make[1]: Leaving directory '/build/work/freeipmi/build/doc'
-make[1]: Entering directory '/build/work/freeipmi/build'
-make[2]: Entering directory '/build/work/freeipmi/build'
-make[2]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/build/work/freeipmi/stage/usr/share/doc/freeipmi'
- /usr/bin/install -c -m 644 ChangeLog ChangeLog.0 AUTHORS COPYING INSTALL NEWS README README.argp README.build README.openipmi TODO COPYING.bmc-watchdog COPYING.ipmipower COPYING.ipmiping COPYING.ipmiconsole COPYING.ipmimonitoring COPYING.pstdout COPYING.ipmidetect COPYING.ipmi-fru COPYING.ipmi-dcmi COPYING.ipmiseld COPYING.sunbmc COPYING.ZRESEARCH DISCLAIMER.bmc-watchdog DISCLAIMER.ipmipower DISC
- /usr/bin/install -c -m 644 DISCLAIMER.ipmi-fru.UC '/build/work/freeipmi/stage/usr/share/doc/freeipmi'
-make[2]: Leaving directory '/build/work/freeipmi/build'
-make[1]: Leaving directory '/build/work/freeipmi/build'
-/build/output/freeipmi-1.6.19-1-x86_64.emperor.tar.zst
-== test in a clean system
-  libgpg-error 1.62-1
-  libgcrypt 1.12.5-1
-  freeipmi 1.6.19-1
-3 packages, 1.0 MB to fetch at most
-Installing libgpg-error 1.62-1
-Installing libgcrypt 1.12.5-1
-Installing freeipmi 1.6.19-1
-Installed without conflicts.
-missing program: /usr/bin/bmc-config needs /bin/sh
-missing program: /usr/bin/ipmi-chassis-config needs /bin/sh
-missing program: /usr/bin/ipmi-pef-config needs /bin/sh
-missing program: /usr/bin/ipmi-sensors-config needs /bin/sh
-missing program: /usr/bin/ipmimonitoring needs /bin/sh
-Add the packages with these files to depends.
+package: freeipmi-1.6.19-1-x86_64.emperor.tar.zst, 2376030 bytes, 415 files
+program: /usr/bin/bmc-config --version gives 0: ipmi-config - 1.6.19
+program: /usr/bin/bmc-device --version gives 0: bmc-device - 1.6.19
+program: /usr/bin/bmc-info --version gives 0: bmc-info - 1.6.19
+program: /usr/bin/bmc-watchdog --version gives 1: bmc-watchdog - 1.6.19
+program: /usr/bin/ipmi-chassis --version gives 0: ipmi-chassis - 1.6.19
+program: /usr/bin/ipmi-chassis-config --version gives 0: ipmi-config - 1.6.19
+program: /usr/bin/ipmi-config --version gives 0: ipmi-config - 1.6.19
+program: /usr/bin/ipmi-dcmi --version gives 0: ipmi-dcmi - 1.6.19
+program: /usr/bin/ipmi-fru --version gives 0: ipmi-fru - 1.6.19
+program: /usr/bin/ipmi-locate --version gives 0: ipmi-locate - 1.6.19
+program: /usr/bin/ipmi-oem --version gives 0: ipmi-oem - 1.6.19
+program: /usr/bin/ipmi-pef-config --version gives 0: ipmi-config - 1.6.19

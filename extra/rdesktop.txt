@@ -1,0 +1,124 @@
+status: failed
+version: 1.9.0-1
+failed at: build
+
+stream.h:84:40: note: in expansion of macro 's_check_rem'
+   84 | #define s_assert_r(s,n)         { if (!s_check_rem(s, n)) rdp_protocol_error( "unexpected stream overrun", s); }
+      |                                        ^~~~~~~~~~~
+stream.h:71:53: note: in expansion of macro 's_assert_r'
+   71 | #define s_seek(s,o)             (s)->p = (s)->data; s_assert_r(s,o); (s)->p += o;
+      |                                                     ^~~~~~~~~~
+rdp5.c:150:33: note: in expansion of macro 's_seek'
+  150 |                                 s_seek(assembled[code], 0);
+      |                                 ^~~~~~
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+In file included from types.h:27,
+                 from utils.h:26,
+                 from rdesktop.h:188,
+                 from channels.c:22:
+channels.c: In function 'channel_process':
+stream.h:75:69: warning: comparison of unsigned expression in '>= 0' is always true [-Wtype-limits]
+   75 | #define s_check_rem(s,n)        (((s)->p <= (s)->end) && ((size_t)n <= s_remaining(s)))
+      |                                                                     ^~
+stream.h:84:40: note: in expansion of macro 's_check_rem'
+   84 | #define s_assert_r(s,n)         { if (!s_check_rem(s, n)) rdp_protocol_error( "unexpected stream overrun", s); }
+      |                                        ^~~~~~~~~~~
+stream.h:71:53: note: in expansion of macro 's_assert_r'
+   71 | #define s_seek(s,o)             (s)->p = (s)->data; s_assert_r(s,o); (s)->p += o;
+      |                                                     ^~~~~~~~~~
+channels.c:227:25: note: in expansion of macro 's_seek'
+  227 |                         s_seek(in, 0);
+      |                         ^~~~~~
+In file included from types.h:27,
+                 from utils.h:26,
+                 from rdesktop.h:188,
+                 from rdpdr.c:45:
+rdpdr.c: In function 'rdpdr_process_irp':
+stream.h:75:69: warning: comparison of unsigned expression in '>= 0' is always true [-Wtype-limits]
+   75 | #define s_check_rem(s,n)        (((s)->p <= (s)->end) && ((size_t)n <= s_remaining(s)))
+      |                                                                     ^~
+stream.h:84:40: note: in expansion of macro 's_check_rem'
+   84 | #define s_assert_r(s,n)         { if (!s_check_rem(s, n)) rdp_protocol_error( "unexpected stream overrun", s); }
+      |                                        ^~~~~~~~~~~
+stream.h:71:53: note: in expansion of macro 's_assert_r'
+   71 | #define s_seek(s,o)             (s)->p = (s)->data; s_assert_r(s,o); (s)->p += o;
+      |                                                     ^~~~~~~~~~
+rdpdr.c:826:25: note: in expansion of macro 's_seek'
+  826 |                         s_seek(out, 0);
+      |                         ^~~~~~
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+disk.c: In function 'disk_create':
+disk.c:522:9: warning: 'strncpy' output may be truncated copying 4095 bytes from a string of length 4095 [-Wstringop-truncation]
+  522 |         strncpy(g_fileinfo[handle].path, path, PATH_MAX - 1);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+ssl.c: In function 'rdssl_sha1_final':
+ssl.c:44:27: error: passing argument 2 of 'nettle_sha1_digest' makes pointer from integer without a cast [-Wint-conversion]
+   44 |         sha1_digest(sha1, SHA1_DIGEST_SIZE, out_data);
+      |                           ^~~~~~~~~~~~~~~~
+      |                           |
+      |                           int
+In file included from ssl.h:27,
+                 from ssl.c:24:
+/usr/include/nettle/sha1.h:75:22: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'int'
+   75 |             uint8_t *digest);
+      |             ~~~~~~~~~^~~~~~
+ssl.c:44:9: error: too many arguments to function 'nettle_sha1_digest'; expected 2, have 3
+   44 |         sha1_digest(sha1, SHA1_DIGEST_SIZE, out_data);
+      |         ^~~~~~~~~~~
+/usr/include/nettle/sha1.h:74:1: note: declared here
+   74 | sha1_digest(struct sha1_ctx *ctx,
+      | ^~~~~~~~~~~
+ssl.c: In function 'rdssl_md5_final':
+ssl.c:62:25: error: passing argument 2 of 'nettle_md5_digest' makes pointer from integer without a cast [-Wint-conversion]
+   62 |         md5_digest(md5, MD5_DIGEST_SIZE, out_data);
+      |                         ^~~~~~~~~~~~~~~
+      |                         |
+      |                         int
+In file included from ssl.h:26:
+/usr/include/nettle/md5.h:73:21: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'int'
+   73 |            uint8_t *digest);
+      |            ~~~~~~~~~^~~~~~
+ssl.c:62:9: error: too many arguments to function 'nettle_md5_digest'; expected 2, have 3
+   62 |         md5_digest(md5, MD5_DIGEST_SIZE, out_data);
+      |         ^~~~~~~~~~
+/usr/include/nettle/md5.h:72:1: note: declared here
+   72 | md5_digest(struct md5_ctx *ctx,
+      | ^~~~~~~~~~
+ssl.c: In function 'rdssl_rsa_encrypt':
+ssl.c:107:20: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+  107 |         if (outlen < (int) modulus_size)
+      |                    ^
+ssl.c: In function 'rdssl_cert_to_rkey':
+ssl.c:201:25: warning: comparison of integer expressions of different signedness: 'unsigned int' and 'int' [-Wsign-compare]
+  201 |         } else if (algo == GNUTLS_E_UNIMPLEMENTED_FEATURE) {
+      |                         ^~
+ssl.c: In function 'rdssl_hmac_md5':
+ssl.c:363:31: error: passing argument 2 of 'nettle_hmac_md5_digest' makes pointer from integer without a cast [-Wint-conversion]
+  363 |         hmac_md5_digest(&ctx, MD5_DIGEST_SIZE, md);
+      |                               ^~~~~~~~~~~~~~~
+      |                               |
+      |                               int
+In file included from ssl.h:29:
+/usr/include/nettle/hmac.h:107:26: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'int'
+  107 |                 uint8_t *digest);
+      |                 ~~~~~~~~~^~~~~~
+ssl.c:363:9: error: too many arguments to function 'nettle_hmac_md5_digest'; expected 2, have 3
+  363 |         hmac_md5_digest(&ctx, MD5_DIGEST_SIZE, md);
+      |         ^~~~~~~~~~~~~~~
+/usr/include/nettle/hmac.h:106:1: note: declared here
+  106 | hmac_md5_digest(struct hmac_md5_ctx *ctx,
+      | ^~~~~~~~~~~~~~~
+gcc -O2 -pipe -Wall -Wextra          -DPACKAGE_NAME=\"rdesktop\" -DPACKAGE_TARNAME=\"rdesktop\" -DPACKAGE_VERSION=\"1.9.0\" -DPACKAGE_STRING=\"rdesktop\ 1.9.0\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DL_ENDI
+make: *** [Makefile:129: ssl.o] Error 1
+make: *** Waiting for unfinished jobs....
+emperor-build: rdesktop: build failed

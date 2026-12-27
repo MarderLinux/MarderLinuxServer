@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-gobject-introspection is not installed
+libgedit-amtk is not installed

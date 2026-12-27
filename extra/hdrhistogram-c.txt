@@ -1,0 +1,5 @@
+status: ok
+version: 0.12.1-1
+package: hdrhistogram-c-0.12.1-1-x86_64.emperor.tar.zst, 75099 bytes, 19 files
+program: /usr/bin/hdr_decoder --version gives 255: Failed to open file(--version):No such file or directory
+program: /usr/bin/hiccup --version gives 0: /usr/bin/hiccup: invalid option -- '-'

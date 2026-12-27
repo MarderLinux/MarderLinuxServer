@@ -1,0 +1,3 @@
+status: ok
+version: 4.2.6-1
+package: iniparser-4.2.6-1-x86_64.emperor.tar.zst, 22041 bytes, 12 files

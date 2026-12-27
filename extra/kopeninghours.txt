@@ -5,12 +5,9 @@ failed at: build
 == check of the recipe
 == packages for building
   kholidays 6.33.0-2
-  qt6-tools 6.12.1-2
-2 packages, 8.1 MB to fetch at most
+1 packages, 0.4 MB to fetch at most
 Fetching kholidays 6.33.0-2
-Fetching qt6-tools 6.12.1-2
 Installing kholidays 6.33.0-2
-Installing qt6-tools 6.12.1-2
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0

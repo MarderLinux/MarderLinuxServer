@@ -1,0 +1,33 @@
+status: failed
+version: 0.4.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libxft 2.3.9-1
+  libxinerama 1.1.6-1
+  libxi 1.8.4-1
+  libxtst 1.2.6-1
+4 packages, 0.2 MB to fetch at most
+Fetching libxft 2.3.9-1
+Fetching libxinerama 1.1.6-1
+Fetching libxi 1.8.4-1
+Fetching libxtst 1.2.6-1
+Installing libxft 2.3.9-1
+Installing libxinerama 1.1.6-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+== sources
+== build
+cp config.def.h config.h
+c99 -O2 -pipe -I. -I./layouts -I/usr/X11R6/include  `pkg-config --cflags fontconfig`  `pkg-config --cflags freetype2`  -D_DEFAULT_SOURCE -DVERSION=\"0.4.2\" -DXINERAMA -DLAYOUT=\"layout.mobile-intl.h\" -c drw.c
+c99 -O2 -pipe -I. -I./layouts -I/usr/X11R6/include  `pkg-config --cflags fontconfig`  `pkg-config --cflags freetype2`  -D_DEFAULT_SOURCE -DVERSION=\"0.4.2\" -DXINERAMA -DLAYOUT=\"layout.mobile-intl.h\" -c svkbd.c -o svkbd-mobile-intl.o
+c99 -O2 -pipe -I. -I./layouts -I/usr/X11R6/include  `pkg-config --cflags fontconfig`  `pkg-config --cflags freetype2`  -D_DEFAULT_SOURCE -DVERSION=\"0.4.2\" -DXINERAMA -DLAYOUT=\"layout.mobile-intl.h\" -c util.c
+/bin/sh: line 1: c99: command not found
+/bin/sh: line 1: c99: command not found
+make: *** [Makefile:31: drw.o] Error 127
+make: *** Waiting for unfinished jobs....
+/bin/sh: line 1: c99: command not found
+make: *** [Makefile:28: svkbd-mobile-intl.o] Error 127
+make: *** [Makefile:31: util.o] Error 127
+emperor-build: svkbd: build failed

@@ -1,0 +1,13 @@
+status: ok
+version: 4.4-1
+package: i2c-tools-4.4-1-x86_64.emperor.tar.zst, 89665 bytes, 23 files
+program: /usr/bin/ddcmon --version gives 1: This script requires the eeprom module to be loaded.
+program: /usr/bin/decode-dimms --version gives 0: Unrecognized option --version
+program: /usr/bin/decode-edid --version gives 0: decode-edid: decode-edid version 1.1
+program: /usr/bin/decode-vaio --version gives 0: # Sony Vaio EEPROM Decoder version 1.7 by Jean Delvare
+program: /usr/bin/i2c-stub-from-dump --version gives 1: Usage: i2c-stub-from-dump <addr>[,<addr>,...] <dump file> [<dump file> ...]
+program: /usr/bin/i2cdetect --version gives 1: /usr/bin/i2cdetect: invalid option -- '-'
+program: /usr/bin/i2cdump --version gives 1: /usr/bin/i2cdump: invalid option -- '-'
+program: /usr/bin/i2cget --version gives 1: /usr/bin/i2cget: invalid option -- '-'
+program: /usr/bin/i2cset --version gives 1: /usr/bin/i2cset: invalid option -- '-'
+program: /usr/bin/i2ctransfer --version gives 1: /usr/bin/i2ctransfer: invalid option -- '-'

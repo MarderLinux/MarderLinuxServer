@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.2-1
+package: riemann-c-client-2.2.2-1-x86_64.emperor.tar.zst, 39432 bytes, 15 files
+program: /usr/bin/riemann-client --version gives 0: riemann-c-client 2.2.2

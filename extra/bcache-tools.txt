@@ -35,6 +35,7 @@ bcache.c:180:17: note: call to 'free' here
   180 |                 free(dev);
       |                 ^~~~~~~~~
 install -m0755 make-bcache bcache-super-show	bcache /build/work/bcache-tools/stage/usr/sbin/
-install: target '/build/work/bcache-tools/stage/usr/sbin/': No such file or directory
-make: *** [Makefile:11: install] Error 1
+install -m0755 probe-bcache bcache-register		/build/work/bcache-tools/stage/lib/udev/
+install: target '/build/work/bcache-tools/stage/lib/udev/': No such file or directory
+make: *** [Makefile:12: install] Error 1
 emperor-build: bcache-tools: build failed

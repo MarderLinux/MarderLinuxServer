@@ -1,0 +1,4 @@
+status: ok
+version: 0.3-1
+package: xdesktop-0.3-1-x86_64.emperor.tar.zst, 5228 bytes, 2 files
+program: /usr/bin/xdesktop --version gives 0: /usr/bin/xdesktop: invalid option -- '-'

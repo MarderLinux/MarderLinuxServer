@@ -1,0 +1,4 @@
+status: ok
+version: 1.7-1
+package: pdd-1.7-1-x86_64.emperor.tar.zst, 22409 bytes, 7 files
+program: /usr/bin/pdd --version gives 127: chroot: failed to run command '/usr/bin/pdd': No such file or directory (os error 2)

@@ -1,0 +1,4 @@
+status: ok
+version: 0.16.2-1
+package: lv2lint-0.16.2-1-x86_64.emperor.tar.zst, 49979 bytes, 7 files
+program: /usr/bin/lv2lint --version gives 255: /usr/bin/lv2lint: invalid option -- '-'

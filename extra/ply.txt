@@ -1,0 +1,4 @@
+status: ok
+version: 2.4.0-1
+package: ply-2.4.0-1-x86_64.emperor.tar.zst, 93952 bytes, 20 files
+program: /usr/bin/ply --version gives 0: ply  (linux-version:397894~6.18.70)

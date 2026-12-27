@@ -1,0 +1,28 @@
+status: failed
+version: 0.3.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  alsa-topology-conf 1.2.5.1-1
+  alsa-ucm-conf 1.2.16.1-1
+  alsa-lib 1.2.16.1-1
+  sdl3 3.4.22-3
+  sdl2-compat 2.32.76-3
+5 packages, 3.5 MB to fetch at most
+Fetching alsa-topology-conf 1.2.5.1-1
+Fetching alsa-ucm-conf 1.2.16.1-1
+Fetching alsa-lib 1.2.16.1-1
+Fetching sdl3 3.4.22-3
+Fetching sdl2-compat 2.32.76-3
+Installing alsa-topology-conf 1.2.5.1-1
+Installing alsa-ucm-conf 1.2.16.1-1
+Installing alsa-lib 1.2.16.1-1
+Installing sdl3 3.4.22-3
+Installing sdl2-compat 2.32.76-3
+== sources
+== build
+c99 -D_POSIX_C_SOURCE=200809L -O2 -pipe -o clickclack clickclack.c -l SDL2
+make: c99: No such file or directory
+make: *** [Makefile:13: clickclack] Error 127
+emperor-build: clickclack: build failed

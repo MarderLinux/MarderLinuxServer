@@ -1,0 +1,3 @@
+status: ok
+version: 1.5.2-1
+package: radcli-1.5.2-1-x86_64.emperor.tar.zst, 68236 bytes, 76 files

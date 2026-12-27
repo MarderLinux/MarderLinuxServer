@@ -1,0 +1,78 @@
+status: failed
+version: 0.7.4-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+  libusb 1.0.30-1
+  git 2.98.0-1
+2 packages, 5.9 MB to fetch at most
+Fetching libusb 1.0.30-1
+Fetching git 2.98.0-1
+Installing libusb 1.0.30-1
+Installing git 2.98.0-1
+== sources
+== build
+Creating src/version.c
+Creating src/version.h
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/xml.o src/xml.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/jedec.o src/jedec.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/ihex.o src/ihex.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/srec.o src/srec.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/database.o src/database.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/bitbang.o src/bitbang.c
+src/database.c: In function 'get_csv':
+src/database.c:297:22: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  297 |         char *list = strchr(tag, '>') + 1;
+      |                      ^~~~~~
+src/database.c:298:24: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  298 |         char *endtag = strchr(tag, '<');
+      |                        ^~~~~~
+src/database.c: In function 'device_callback':
+src/database.c:1188:53: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1188 |                                         char *end = memchr(mb_name.b, ',',
+      |                                                     ^~~~~~
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/prom.o src/prom.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/minipro.o src/minipro.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/tl866a.o src/tl866a.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/tl866iiplus.o src/tl866iiplus.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/t48.o src/t48.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/t56.o src/t56.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/version.o src/version.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/cdecode.o src/cdecode.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/cencode.o src/cencode.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/usb_nix.o src/usb_nix.c
+gcc -O2 -pipe -I/usr/include/libusb-1.0  -DSHARE_INSTDIR="\"/usr/share/minipro\""  -c -o src/main.o src/main.c
+gcc  src/xml.o src/jedec.o src/ihex.o src/srec.o src/database.o src/bitbang.o src/prom.o src/minipro.o src/tl866a.o src/tl866iiplus.o src/t48.o src/t56.o src/version.o src/cdecode.o src/cencode.o src/usb_nix.o src/main.o -lusb-1.0 -lz  -o minipro
+mkdir -p /build/work/minipro/stage/usr/bin
+mkdir -p /build/work/minipro/stage/usr/share/man/man1
+mkdir -p /build/work/minipro/stage/usr/share/minipro
+cp minipro /build/work/minipro/stage/usr/bin/
+cp dump-alg-minipro.bash /build/work/minipro/stage/usr/bin/
+cp infoic.xml /build/work/minipro/stage/usr/share/minipro/
+cp logicic.xml /build/work/minipro/stage/usr/share/minipro/
+cp man/minipro.1 /build/work/minipro/stage/usr/share/man/man1/
+if [ -n "" ]; then \
+	mkdir -p /build/work/minipro/stage/rules.d; \
+	cp udev/60-minipro.rules /build/work/minipro/stage/rules.d/; \
+	cp udev/61-minipro-plugdev.rules /build/work/minipro/stage/rules.d/; \
+	cp udev/61-minipro-uaccess.rules /build/work/minipro/stage/rules.d/; \
+fi
+if [ -n "" ]; then \
+	mkdir -p /build/work/minipro/stage; \
+	cp bash_completion.d/minipro /build/work/minipro/stage/; \
+fi
+/build/output/minipro-0.7.4-1-x86_64.emperor.tar.zst
+== test in a clean system
+  systemd-libs 263-6
+  libusb 1.0.30-1
+  zlib 1.4-1
+  minipro 0.7.4-1
+4 packages, 1.0 MB to fetch at most
+Installing systemd-libs 263-6
+Installing libusb 1.0.30-1
+Installing zlib 1.4-1
+Installing minipro 0.7.4-1
+Installed without conflicts.
+missing program: /usr/bin/dump-alg-minipro.bash needs /usr/bin/bash
+Add the packages with these files to depends.

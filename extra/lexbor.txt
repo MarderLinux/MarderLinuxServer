@@ -1,0 +1,3 @@
+status: ok
+version: 2.6.0-1
+package: lexbor-2.6.0-1-x86_64.emperor.tar.zst, 2935204 bytes, 267 files

@@ -1,0 +1,124 @@
+status: failed
+version: 0git20241021-1
+failed at: build
+
+  300 |         MOV(32, R(RSCRATCH3), MComplex(RCPU, RSCRATCH2, SCALE_4, offsetof(ARM, R_UND)));
+      |                                                                           ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:330:61: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  330 |         MOV(32, MComplex(RCPU, RSCRATCH2, SCALE_4, offsetof(ARM, R_FIQ)), R(RSCRATCH3));
+      |                                                             ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:334:61: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  334 |         MOV(32, MComplex(RCPU, RSCRATCH2, SCALE_4, offsetof(ARM, R_IRQ)), R(RSCRATCH3));
+      |                                                             ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:338:61: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  338 |         MOV(32, MComplex(RCPU, RSCRATCH2, SCALE_4, offsetof(ARM, R_SVC)), R(RSCRATCH3));
+      |                                                             ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:342:61: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  342 |         MOV(32, MComplex(RCPU, RSCRATCH2, SCALE_4, offsetof(ARM, R_ABT)), R(RSCRATCH3));
+      |                                                             ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:346:61: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  346 |         MOV(32, MComplex(RCPU, RSCRATCH2, SCALE_4, offsetof(ARM, R_UND)), R(RSCRATCH3));
+      |                                                             ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::LoadCPSR()':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:480:44: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  480 |     MOV(32, R(RCPSR), MDisp(RCPU, offsetof(ARM, CPSR)));
+      |                                            ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::SaveCPSR(bool)':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:487:38: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  487 |         MOV(32, MDisp(RCPU, offsetof(ARM, CPSR)), R(RCPSR));
+      |                                      ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::LoadReg(int, Gen::X64Reg)':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:496:52: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  496 |         MOV(32, R(nativeReg), MDisp(RCPU, offsetof(ARM, R) + reg*4));
+      |                                                    ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::SaveReg(int, Gen::X64Reg)':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:503:34: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  503 |     MOV(32, MDisp(RCPU, offsetof(ARM, R) + reg*4), R(nativeReg));
+      |                                  ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'Gen::FixupBranch ARMJIT::Compiler::CheckCondition(u32)':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:526:88: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  526 |         TEST(32, R(RCPSR), Imm32(1 << (28 + ((~(cond >> 1) & 1) << 1 | (cond >> 2 & 1) ^ (cond >> 1 & 1)))));
+      |                                                                        ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::Comp_SpecialBranchBehaviour(bool)':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:676:36: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  676 |         OR(8, MDisp(RCPU, offsetof(ARM, IdleLoop)), Imm8(0x1));
+      |                                    ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:684:42: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  684 |             ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), Imm32(ConstantCycles));
+      |                                          ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void (* ARMJIT::Compiler::CompileBlock(ARM*, bool, ARMJIT::FetchedInstr*, int, bool))()':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:751:42: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  751 |             MOV(32, MDisp(RCPU, offsetof(ARM, R[15])), Imm32(R15));
+      |                                          ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:754:46: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  754 |                 MOV(32, MDisp(RCPU, offsetof(ARM, CodeCycles)), Imm32(CurInstr.CodeCycles));
+      |                                              ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:755:46: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  755 |                 MOV(32, MDisp(RCPU, offsetof(ARM, CurInstr)), Imm32(CurInstr.Instr));
+      |                                              ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:846:38: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  846 |         ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), Imm32(ConstantCycles));
+      |                                      ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::Comp_AddCycles_C(bool)':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:869:38: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  869 |         ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), Imm8(cycles));
+      |                                      ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::Comp_AddCycles_CI(u32)':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:881:38: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  881 |         ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), Imm8(cycles));
+      |                                      ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::Comp_AddCycles_CI(Gen::X64Reg, int)':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:895:38: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  895 |         ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), R(RSCRATCH));
+      |                                      ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:900:38: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  900 |         ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), R(i));
+      |                                      ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::Comp_AddCycles_CDI()':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:938:42: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  938 |             ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), Imm8(cycles));
+      |                                          ^
+src/ARMJIT_x64/ARMJIT_Compiler.cpp: In member function 'void ARMJIT::Compiler::Comp_AddCycles_CD()':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:955:34: warning: comparison of integer expressions of different signedness: 'u32' {aka 'unsigned int'} and 's32' {aka 'int'} [-Wsign-compare]
+  955 |         IrregularCycles = cycles != numC;
+      |                           ~~~~~~~^~~~~~~
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:982:38: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
+  982 |         ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), Imm8(cycles));
+      |                                      ^
+In file included from src/ARMJIT_x64/../ARMJIT_RegisterCache.h:27,
+                 from src/ARMJIT_x64/ARMJIT_Compiler.h:26,
+                 from src/ARMJIT_x64/ARMJIT_Compiler.cpp:19:
+src/ARMJIT_x64/../ARMJIT_RegisterCache.h: In instantiation of 'void ARMJIT::RegisterCache<T, Reg>::UnloadRegister(int) [with T = ARMJIT::Compiler; Reg = Gen::X64Reg]':
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:78:40:   required from here
+   78 |                 RegCache.UnloadRegister(reg);
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+src/ARMJIT_x64/../ARMJIT_RegisterCache.h:52:29: warning: comparison of integer expressions of different signedness: 'Gen::X64Reg' and 'int' [-Wsign-compare]
+   52 |         assert(Mapping[reg] != -1);
+      |                             ^
+src/ARMJIT_x64/../ARMJIT_RegisterCache.h: In instantiation of 'void ARMJIT::RegisterCache<T, Reg>::LoadRegister(int, bool) [with T = ARMJIT::Compiler; Reg = Gen::X64Reg]':
+src/ARMJIT_x64/../ARMJIT_RegisterCache.h:176:17:   required from 'void ARMJIT::RegisterCache<T, Reg>::Prepare(bool, int) [with T = ARMJIT::Compiler; Reg = Gen::X64Reg]'
+  176 |                 LoadRegister(reg, needValueLoaded[reg]);
+      |                 ^~~~~~~~~~~~
+src/ARMJIT_x64/ARMJIT_Compiler.cpp:762:29:   required from here
+  762 |             RegCache.Prepare(Thumb, i);
+      |             ~~~~~~~~~~~~~~~~^~~~~~~~~~
+src/ARMJIT_x64/../ARMJIT_RegisterCache.h:65:29: warning: comparison of integer expressions of different signedness: 'Gen::X64Reg' and 'int' [-Wsign-compare]
+   65 |         assert(Mapping[reg] == -1);
+      |                             ^
+src/ARMJIT_x64/ARMJIT_LoadStore.cpp: In member function 'void ARMJIT::Compiler::A_Comp_MemHalf()':
+src/ARMJIT_x64/ARMJIT_LoadStore.cpp:702:30: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  702 |         ? Op2(CurInstr.Instr & 0xF | ((CurInstr.Instr >> 4) & 0xF0))
+      |               ~~~~~~~~~~~~~~~^~~~~
+src/ARMJIT_x64/ARMJIT_LoadStore.cpp: In member function 'void ARMJIT::Compiler::A_Comp_LDM_STM()':
+src/ARMJIT_x64/ARMJIT_LoadStore.cpp:763:13: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+  762 |         writeback = Num == 0
+      |                     ~~~~~~~~
+  763 |             && (!(regs & ~BitSet16(1 << CurInstr.A_Reg(16)))) || (regs & ~BitSet16((2 << CurInstr.A_Reg(16)) - 1));
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc -O2 -pipe -D_GNU_SOURCE -Wall -D__LIBRETRO__ -I./src/libretro/libretro-common/include -I./src/libretro -I./src -I./src/teakra/include -I./src/teakra/src -I./src/ARMJIT_x64/ -DMELONDS_VERSION=\""0.9.3"\" -DHAVE_OPENGL -DOGLRENDERER_ENABLED -DCORE -DHAVE_THREADS -DHAVE_WIFI -DJIT_ENABLED -DARCHITECTURE_X64  -fPIC -x assembler-with-cpp  -c -osrc/ARMJIT_x64/ARMJIT_Linkage.o src/ARMJIT_x64/ARMJIT_Li
+g++ -fPIC -shared -Wl,--version-script=./src/libretro/link.T -Wl,--no-undefined  -omelonds_libretro.so ./src/xxhash/xxhash.o ./src/tiny-AES-c/aes.o ./src/fatfs/diskio.o ./src/fatfs/ff.o ./src/fatfs/ffsystem.o ./src/fatfs/ffunicode.o ./src/sha1/sha1.o ./src/libretro/libretro-common/compat/compat_strl.o ./src/libretro/libretro-common/compat/fopen_utf8.o ./src/libretro/libretro-common/compat/compat_p
+/usr/bin/ld: warning: ./src/ARMJIT_x64/ARMJIT_Linkage.o: missing .note.GNU-stack section implies executable stack
+/usr/bin/ld: NOTE: This behaviour is deprecated and will be removed in a future version of the linker
+fatal: not a git repository (or any of the parent directories): .git
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: libretro-melonds: build failed

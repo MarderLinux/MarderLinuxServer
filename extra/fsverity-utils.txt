@@ -1,0 +1,4 @@
+status: ok
+version: 1.7-1
+package: fsverity-utils-1.7-1-x86_64.emperor.tar.zst, 33262 bytes, 7 files
+program: /usr/bin/fsverity --version gives 0: fsverity v1.7

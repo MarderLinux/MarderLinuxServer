@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: kgeography-26.08.3-1-x86_64.emperor.tar.zst, 12433648 bytes, 1253 files
-program: /usr/bin/kgeography --version gives 134: 
+program: /usr/bin/kgeography --version gives 6: 

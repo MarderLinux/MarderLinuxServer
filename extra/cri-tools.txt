@@ -1,0 +1,27 @@
+status: failed
+version: 1.36.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  go 1.27.5-1
+1 packages, 60.3 MB to fetch at most
+Fetching go 1.27.5-1
+Installing go 1.27.5-1
+== sources
+== build
+/bin/sh: line 1: git: command not found
+/bin/sh: line 1: git: command not found
+/bin/sh: line 1: git: command not found
+CGO_ENABLED=0 GO111MODULE=on GOARCH=amd64 GOOS=linux go test -mod=vendor -c -o /build/work/cri-tools/build/build/bin/linux/amd64/critest \
+	-ldflags ' -X sigs.k8s.io/cri-tools/pkg/version.Version=' \
+	-trimpath \
+     sigs.k8s.io/cri-tools/cmd/critest
+CGO_ENABLED=0 GO111MODULE=on GOARCH=amd64 GOOS=linux go build -mod=vendor -o /build/work/cri-tools/build/build/bin/linux/amd64/crictl \
+	-ldflags ' -X sigs.k8s.io/cri-tools/pkg/version.Version=' \
+	-trimpath \
+	sigs.k8s.io/cri-tools/cmd/crictl
+/bin/sh: line 1: git: command not found
+install -d /build/work/cri-tools/stage/usr/local/bin
+install -m 755 /build/work/cri-tools/build/build/bin/linux/amd64/critest /build/work/cri-tools/build/build/bin/linux/amd64/crictl /build/work/cri-tools/stage/usr/local/bin/
+emperor-build: cri-tools: files in /usr/local are not allowed

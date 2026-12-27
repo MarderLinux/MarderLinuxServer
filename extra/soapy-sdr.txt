@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.1-1
+package: soapy-sdr-0.8.1-1-x86_64.emperor.tar.zst, 781547 bytes, 35 files
+program: /usr/bin/SoapySDRUtil --version gives 0: /usr/bin/SoapySDRUtil: unrecognized option '--version'

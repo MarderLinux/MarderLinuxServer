@@ -1,0 +1,4 @@
+status: ok
+version: 1.1.0-1
+package: xrefresh-1.1.0-1-x86_64.emperor.tar.zst, 7330 bytes, 3 files
+program: /usr/bin/xrefresh --version gives 1: /usr/bin/xrefresh: unrecognized argument --version

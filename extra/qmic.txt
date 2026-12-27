@@ -1,0 +1,16 @@
+status: failed
+version: 1.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe   -c -o accessor.o accessor.c
+cc -O2 -pipe   -c -o kernel.o kernel.c
+cc -O2 -pipe   -c -o parser.o parser.c
+cc -O2 -pipe   -c -o qmic.o qmic.c
+cc  -o qmic accessor.o kernel.o parser.o qmic.o
+install -D -m 755 qmic /build/work/qmic/stage/usr/local/bin/qmic
+emperor-build: qmic: files in /usr/local are not allowed

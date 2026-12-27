@@ -1,0 +1,124 @@
+status: failed
+version: 0.4.2-1
+failed at: build
+
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_funent_dats.o pats_ccomp_funent_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_util_dats.o pats_ccomp_util_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_ccompenv_dats.o pats_ccomp_ccompenv_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_instrseq_dats.o pats_ccomp_instrseq_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_hipat_dats.o pats_ccomp_hipat_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_dynexp_dats.o pats_ccomp_dynexp_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_caseof_dats.o pats_ccomp_caseof_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_claulst_dats.o pats_ccomp_claulst_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_lazyeval_dats.o pats_ccomp_lazyeval_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_trywith_dats.o pats_ccomp_trywith_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_looping_dats.o pats_ccomp_looping_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_decl_dats.o pats_ccomp_decl_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_subst_dats.o pats_ccomp_subst_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_environ_dats.o pats_ccomp_environ_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_template_dats.o pats_ccomp_template_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_emit_dats.o pats_ccomp_emit_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_emit2_dats.o pats_ccomp_emit2_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_emit3_dats.o pats_ccomp_emit3_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_ccomp_main_dats.o pats_ccomp_main_dats.c
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_comarg_dats.o pats_comarg_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_basics_sta_sats.o prelude/basics_sta_sats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_basics_dyn_sats.o prelude/basics_dyn_sats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_ats_main_prelude_dats.o prelude/ats_main_prelude_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_basics_dats.o prelude/DATS_basics_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_bool_dats.o prelude/DATS_bool_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_char_dats.o prelude/DATS_char_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_float_dats.o prelude/DATS_float_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_integer_dats.o prelude/DATS_integer_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_sizetype_dats.o prelude/DATS_sizetype_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_pointer_dats.o prelude/DATS_pointer_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_reference_dats.o prelude/DATS_reference_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_string_dats.o prelude/DATS_string_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_lazy_dats.o prelude/DATS_lazy_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_lazy_vt_dats.o prelude/DATS_lazy_vt_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_printf_dats.o prelude/DATS_printf_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_filebas_dats.o prelude/DATS_filebas_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_list_dats.o prelude/DATS_list_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_list_vt_dats.o prelude/DATS_list_vt_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_list0_dats.o prelude/DATS_list0_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_option_dats.o prelude/DATS_option_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_option_vt_dats.o prelude/DATS_option_vt_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_option0_dats.o prelude/DATS_option0_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_array_dats.o prelude/DATS_array_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_array0_dats.o prelude/DATS_array0_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_matrix_dats.o prelude/DATS_matrix_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_matrix0_dats.o prelude/DATS_matrix0_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_ptrarr_dats.o prelude/DATS_ptrarr_dats.c
+gcc -I. -I./ccomp/runtime -c -o prelude_DATS_unsafe_dats.o prelude/DATS_unsafe_dats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_errno_sats.o libc/SATS_errno_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_fcntl_sats.o libc/SATS_fcntl_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_DATS_fcntl_dats.o libc/DATS_fcntl_dats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_stdarg_sats.o libc/SATS_stdarg_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_stdio_sats.o libc/SATS_stdio_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_stdlib_sats.o libc/SATS_stdlib_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_string_sats.o libc/SATS_string_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_time_sats.o libc/SATS_time_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_unistd_sats.o libc/SATS_unistd_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_DATS_unistd_dats.o libc/DATS_unistd_dats.c
+gcc -I. -I./ccomp/runtime -c -o libc_sys_SATS_stat_sats.o libc/sys_SATS_stat_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_sys_SATS_wait_sats.o libc/sys_SATS_wait_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_sys_SATS_types_sats.o libc/sys_SATS_types_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_SATS_gmp_sats.o libc/SATS_gmp_sats.c
+gcc -I. -I./ccomp/runtime -c -o libc_DATS_gmp_dats.o libc/DATS_gmp_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_SATS_funmap_avltree_sats.o libats/SATS_funmap_avltree_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_DATS_funmap_avltree_dats.o libats/DATS_funmap_avltree_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_SATS_funset_avltree_sats.o libats/SATS_funset_avltree_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_DATS_funset_avltree_dats.o libats/DATS_funset_avltree_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_SATS_funset_listord_sats.o libats/SATS_funset_listord_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_DATS_funset_listord_dats.o libats/DATS_funset_listord_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_SATS_funmset_listord_sats.o libats/SATS_funmset_listord_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_DATS_funmset_listord_dats.o libats/DATS_funmset_listord_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_SATS_hashtable_chain_sats.o libats/SATS_hashtable_chain_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_DATS_hashtable_chain_dats.o libats/DATS_hashtable_chain_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_SATS_hashtable_linprb_sats.o libats/SATS_hashtable_linprb_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_DATS_hashtable_linprb_dats.o libats/DATS_hashtable_linprb_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_SATS_linqueue_arr_sats.o libats/SATS_linqueue_arr_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_DATS_linqueue_arr_dats.o libats/DATS_linqueue_arr_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_SATS_linqueue_lst_sats.o libats/SATS_linqueue_lst_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_DATS_linqueue_lst_dats.o libats/DATS_linqueue_lst_dats.c
+gcc -I. -I./ccomp/runtime -c -o libats_ngc_SATS_deque_arr_sats.o libats/ngc_SATS_deque_arr_sats.c
+gcc -I. -I./ccomp/runtime -c -o libats_ngc_DATS_deque_arr_dats.o libats/ngc_DATS_deque_arr_dats.c
+ld -r -o prelude_libats.o prelude_basics_sta_sats.o prelude_basics_dyn_sats.o prelude_ats_main_prelude_dats.o prelude_DATS_basics_dats.o prelude_DATS_bool_dats.o prelude_DATS_char_dats.o prelude_DATS_float_dats.o prelude_DATS_integer_dats.o prelude_DATS_sizetype_dats.o prelude_DATS_pointer_dats.o prelude_DATS_reference_dats.o prelude_DATS_string_dats.o prelude_DATS_lazy_dats.o prelude_DATS_lazy_vt
+ld -r -o libc_libats.o libc_SATS_errno_sats.o libc_SATS_fcntl_sats.o libc_DATS_fcntl_dats.o libc_SATS_stdarg_sats.o libc_SATS_stdio_sats.o libc_SATS_stdlib_sats.o libc_SATS_string_sats.o libc_SATS_time_sats.o libc_SATS_unistd_sats.o libc_DATS_unistd_dats.o libc_sys_SATS_stat_sats.o libc_sys_SATS_wait_sats.o libc_sys_SATS_types_sats.o libc_SATS_gmp_sats.o libc_DATS_gmp_dats.o
+ld -r -o libats_libats.o libats_SATS_funmap_avltree_sats.o libats_DATS_funmap_avltree_dats.o libats_SATS_funset_avltree_sats.o libats_DATS_funset_avltree_dats.o libats_SATS_funset_listord_sats.o libats_DATS_funset_listord_dats.o libats_SATS_funmset_listord_sats.o libats_DATS_funmset_listord_dats.o libats_SATS_hashtable_chain_sats.o libats_DATS_hashtable_chain_dats.o libats_SATS_hashtable_linprb_sa
+\
+gcc -O2 -I.  -o patsopt \
+  ccomp/runtime/ats_prelude.c pats_main_dats.o pats_error_sats.o pats_intinf_sats.o pats_counter_sats.o pats_utils_sats.o pats_global_sats.o pats_basics_sats.o pats_stamp_sats.o pats_symbol_sats.o pats_filename_sats.o pats_location_sats.o pats_jsonize_sats.o pats_errmsg_sats.o pats_reader_sats.o pats_lexbuf_sats.o pats_lexing_sats.o pats_label_sats.o pats_effect_sats.o pats_fixity_sats.o pats_synt
+make[1]: Leaving directory '/build/work/ats2/build/src/CBOOT'
+cp -f src/CBOOT/patsopt bin/patsopt
+\
+make -C src/CBOOT CCOMP=gcc libatsopt
+make[1]: Entering directory '/build/work/ats2/build/src/CBOOT'
+gcc -O2 -I. -I./ccomp/runtime -c -o pats_main_none_dats.o pats_main_none_dats.c
+\
+ar -r libatsopt.a pats_main_none_dats.o pats_error_sats.o pats_intinf_sats.o pats_counter_sats.o pats_utils_sats.o pats_global_sats.o pats_basics_sats.o pats_stamp_sats.o pats_symbol_sats.o pats_filename_sats.o pats_location_sats.o pats_jsonize_sats.o pats_errmsg_sats.o pats_reader_sats.o pats_lexbuf_sats.o pats_lexing_sats.o pats_label_sats.o pats_effect_sats.o pats_fixity_sats.o pats_syntax_sats
+ar: creating libatsopt.a
+make[1]: Leaving directory '/build/work/ats2/build/src/CBOOT'
+\
+cp -f src/CBOOT/libatsopt.a ccomp/atslib/lib/.
+\
+make -C utils/atscc copy build clean
+make[1]: Entering directory '/build/work/ats2/build/utils/atscc'
+\
+cp -f DATS/*.?ats BUILD/.
+\
+make \
+-C BUILD -f ../Makefile_build
+rm -f ./BUILD/*.o
+make[2]: Entering directory '/build/work/ats2/build/utils/atscc/BUILD'
+rm -f *~
+rm -f ./BUILD/*.c
+rm -f *_?ats.o
+rm -f ./BUILD/*.?ats
+rm -f *_?ats.c
+make[2]: *** No rule to make target 'patscc_dats.c', needed by 'patscc'.  Stop.
+make[2]: Leaving directory '/build/work/ats2/build/utils/atscc/BUILD'
+make[1]: *** [Makefile:18: build] Error 2
+make[1]: Leaving directory '/build/work/ats2/build/utils/atscc'
+make: *** [Makefile:87: utl_atscc] Error 2
+emperor-build: ats2: build failed

@@ -1,0 +1,3 @@
+status: ok
+version: 0.6.0-1
+package: libfds-0.6.0-1-x86_64.emperor.tar.zst, 282152 bytes, 29 files

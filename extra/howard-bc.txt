@@ -1,0 +1,29 @@
+status: failed
+version: 7.1.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Invalid option /usr/bin
+
+usage:
+    configure -h
+    configure --help
+    configure [-a|-bD|-dB|-c] [-CeEfgGHilmMNPrtTvz] [-O OPT_LEVEL] [-k KARATSUBA_LEN]\
+       [-s SETTING] [-S SETTING] [-p TYPE]
+    configure \
+       [--library|--bc-only --disable-dc|--dc-only --disable-bc]             \
+       [--force --debug --disable-extra-math --disable-generated-tests]      \
+       [--disable-history --disable-man-pages --disable-nls --disable-strip] \
+       [--enable-editline] [--enable-readline] [--enable-internal-history]   \
+       [--disable-problematic-tests] [--install-all-locales]                 \
+       [--opt=OPT_LEVEL] [--karatsuba-len=KARATSUBA_LEN]                     \
+       [--set-default-on=SETTING] [--set-default-off=SETTING]                \
+       [--predefined-build-type=TYPE]                                        \
+       [--prefix=PREFIX] [--bindir=BINDIR] [--datarootdir=DATAROOTDIR]       \
+       [--datadir=DATADIR] [--mandir=MANDIR] [--man1dir=MAN1DIR]             \
+       [--man3dir=MAN3DIR]
+emperor-build: howard-bc: build failed

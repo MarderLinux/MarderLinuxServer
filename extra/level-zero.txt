@@ -1,0 +1,44 @@
+status: failed
+version: 1.32.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file third_party/xla/graphcycles.h
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Could NOT find Git (missing: GIT_EXECUTABLE) 
+CMake Error at /usr/share/cmake/Modules/ExternalProject/shared_internal_commands.cmake:940 (message):
+  error: could not find git for clone of googletest-populate
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/ExternalProject.cmake:3313 (_ep_add_download_command)
+  CMakeLists.txt:29 (ExternalProject_Add)
+
+
+-- Configuring incomplete, errors occurred!
+
+CMake Error at /usr/share/cmake/Modules/FetchContent.cmake:1921 (message):
+  CMake step for googletest failed: 1
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)
+  /usr/share/cmake/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)
+  /usr/share/cmake/Modules/FetchContent.cmake:2160 (cmake_language)
+  /usr/share/cmake/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)
+  CMakeLists.txt:53 (FetchContent_MakeAvailable)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: level-zero: build failed

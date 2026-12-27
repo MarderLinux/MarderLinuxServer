@@ -1,0 +1,3 @@
+status: ok
+version: 0.3.7-1
+package: axc-0.3.7-1-x86_64.emperor.tar.zst, 58235 bytes, 7 files

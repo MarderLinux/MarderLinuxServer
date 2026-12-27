@@ -1,0 +1,124 @@
+status: failed
+version: 0.7.3.2-1
+failed at: build
+
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for gcc... (cached) gcc
+checking whether we are using the GNU C compiler... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to accept ISO C89... (cached) none needed
+checking whether gcc understands -c and -o together... (cached) yes
+checking dependency style of gcc... (cached) gcc3
+checking if gcc supports -Wl,--no-undefined flag... yes
+checking for gcc way to treat warnings as errors... -Werror
+checking if gcc supports __attribute__(( visibility("default") ))... yes
+checking if gcc supports -fvisibility=hidden... yes
+checking for library containing crypt... -lcrypt
+checking for security/pam_modules.h... yes
+checking for security/openpam.h... no
+checking for security/pam_misc.h... yes
+checking for pam_get_user in -lpam... yes
+checking where to install the PAM module... $(libdir)/security
+checking for openpam_ttyconv... no
+checking for misc_conv in -lpam_misc... yes
+checking for pg_config... /usr/bin/pg_config
+checking for PostgreSQL libraries... yes
+checking for libgcrypt-config... /usr/bin/libgcrypt-config
+checking for LIBGCRYPT - version >= 1.2.0... yes (1.12.5)
+checking LIBGCRYPT API version... okay
+configure: WARNING:
+***
+*** The config script /usr/bin/libgcrypt-config was
+*** built for x86_64-pc-linux-gnu and thus may not match the
+*** used host x86_64-unknown-linux-gnu.
+*** You may want to use the configure option --with-libgcrypt-prefix
+*** to specify a matching config script.
+***
+checking where to look for the pam_pgsql.conf file... /etc
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-am
+make[1]: Entering directory '/build/work/pam-pgsql/build'
+  CC       src/pam_pgsql_la-pam_pgsql.lo
+  CC       src/pam_pgsql_la-pam_pgsql_options.lo
+  CC       src/pam_pgsql_la-backend_pgsql.lo
+  CC       src/pam_pgsql_la-pam_get_service.lo
+src/pam_pgsql_options.c: In function 'mod_options':
+src/pam_pgsql_options.c:184:13: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  184 |         ptr = strchr(argv[i], '=');
+      |             ^
+src/pam_pgsql_options.c: At top level:
+src/pam_pgsql_options.c:298:13: warning: 'free_mod_options' defined but not used [-Wunused-function]
+  298 | static void free_mod_options(modopt_t *options) {
+      |             ^~~~~~~~~~~~~~~~
+  CC       src/pam_pgsql_la-pam_get_pass.lo
+src/backend_pgsql.c: In function 'password_encrypt':
+src/backend_pgsql.c:282:44: error: implicit declaration of function 'crypt' [-Wimplicit-function-declaration]
+  282 |                                 s = strdup(crypt(pass, crypt_makesalt(options->pw_type)));
+      |                                            ^~~~~
+src/backend_pgsql.c:282:44: error: passing argument 1 of 'strdup' makes pointer from integer without a cast [-Wint-conversion]
+  282 |                                 s = strdup(crypt(pass, crypt_makesalt(options->pw_type)));
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                            |
+      |                                            int
+In file included from src/backend_pgsql.c:15:
+/usr/include/string.h:202:34: note: expected 'const char *' but argument is of type 'int'
+  202 | extern char *strdup (const char *__s)
+      |                      ~~~~~~~~~~~~^~~
+src/backend_pgsql.c:284:44: error: passing argument 1 of 'strdup' makes pointer from integer without a cast [-Wint-conversion]
+  284 |                                 s = strdup(crypt(pass, salt));
+      |                                            ^~~~~~~~~~~~~~~~~
+      |                                            |
+      |                                            int
+/usr/include/string.h:202:34: note: expected 'const char *' but argument is of type 'int'
+  202 | extern char *strdup (const char *__s)
+      |                      ~~~~~~~~~~~~^~~
+src/backend_pgsql.c: In function 'build_conninfo':
+src/backend_pgsql.c:49:10: warning: 'strncat' specified bound 7 equals source length [-Wstringop-overflow=]
+   49 |          strncat(str, "dbname=", strlen("dbname="));
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/backend_pgsql.c:54:17: warning: 'strncat' specified bound 6 equals source length [-Wstringop-overflow=]
+   54 |                 strncat(str, " host=", strlen(" host="));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/backend_pgsql.c:58:17: warning: 'strncat' specified bound 6 equals source length [-Wstringop-overflow=]
+   58 |                 strncat(str, " port=", strlen(" port="));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/backend_pgsql.c:62:17: warning: 'strncat' specified bound 17 equals source length [-Wstringop-overflow=]
+   62 |                 strncat(str, " connect_timeout=", strlen(" connect_timeout="));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/backend_pgsql.c:66:17: warning: 'strncat' specified bound 6 equals source length [-Wstringop-overflow=]
+   66 |                 strncat(str, " user=", strlen(" user="));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/backend_pgsql.c:70:17: warning: 'strncat' specified bound 10 equals source length [-Wstringop-overflow=]
+   70 |                 strncat(str, " password=", strlen(" password="));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/backend_pgsql.c:74:17: warning: 'strncat' specified bound 9 equals source length [-Wstringop-overflow=]
+   74 |                 strncat(str, " sslmode=", strlen(" sslmode="));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/backend_pgsql.c: In function 'password_encrypt':
+src/backend_pgsql.c:306:25: warning: 'strncpy' output truncated before terminating nul copying 3 bytes from a string of the same length [-Wstringop-truncation]
+  306 |                         strncpy(s, "md5", 3);
+      |                         ^~~~~~~~~~~~~~~~~~~~
+make[1]: *** [Makefile:572: src/pam_pgsql_la-backend_pgsql.lo] Error 1
+make[1]: *** Waiting for unfinished jobs....
+src/pam_pgsql_options.c: In function 'mod_options':
+src/pam_pgsql_options.c:276:50: warning: '%s' directive argument is null [-Wformat-overflow=]
+  276 |             sprintf(modopt->query_acct, "select (%s = 'y' OR %s = '1'), false, (%s IS NULL OR %s = '') from %s where %s = %%u", modopt->column_newpwd, modopt->column_newpwd, modopt->column_pwd, modopt->column_pwd, modopt->table, modopt->column_user);
+      |                                                  ^~
+make[1]: Leaving directory '/build/work/pam-pgsql/build'
+make: *** [Makefile:390: all] Error 2
+emperor-build: pam-pgsql: build failed

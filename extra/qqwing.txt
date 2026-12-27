@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.4-1
+package: qqwing-1.3.4-1-x86_64.emperor.tar.zst, 38343 bytes, 6 files
+program: /usr/bin/qqwing --version gives 0: qqwing 1.3.4

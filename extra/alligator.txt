@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: alligator-26.08.3-1-x86_64.emperor.tar.zst, 334554 bytes, 55 files
-program: /usr/bin/alligator --version gives 134: 
+program: /usr/bin/alligator --version gives 6: 

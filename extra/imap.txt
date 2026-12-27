@@ -1,0 +1,124 @@
+status: failed
+version: 2007f-1
+failed at: build
+
+make[59]: *** [Makefile:709: bundled] Error 2
+make[59]: Leaving directory '/build/work/imap/build'
+make[58]: *** [Makefile:709: bundled] Error 2
+make[58]: Leaving directory '/build/work/imap/build'
+make[57]: *** [Makefile:709: bundled] Error 2
+make[57]: Leaving directory '/build/work/imap/build'
+make[56]: *** [Makefile:709: bundled] Error 2
+make[56]: Leaving directory '/build/work/imap/build'
+make[55]: *** [Makefile:709: bundled] Error 2
+make[55]: Leaving directory '/build/work/imap/build'
+make[54]: *** [Makefile:709: bundled] Error 2
+make[54]: Leaving directory '/build/work/imap/build'
+make[53]: *** [Makefile:709: bundled] Error 2
+make[53]: Leaving directory '/build/work/imap/build'
+make[52]: *** [Makefile:709: bundled] Error 2
+make[52]: Leaving directory '/build/work/imap/build'
+make[51]: *** [Makefile:709: bundled] Error 2
+make[51]: Leaving directory '/build/work/imap/build'
+make[50]: *** [Makefile:709: bundled] Error 2
+make[50]: Leaving directory '/build/work/imap/build'
+make[49]: *** [Makefile:709: bundled] Error 2
+make[49]: Leaving directory '/build/work/imap/build'
+make[48]: *** [Makefile:709: bundled] Error 2
+make[48]: Leaving directory '/build/work/imap/build'
+make[47]: *** [Makefile:709: bundled] Error 2
+make[47]: Leaving directory '/build/work/imap/build'
+make[46]: *** [Makefile:709: bundled] Error 2
+make[46]: Leaving directory '/build/work/imap/build'
+make[45]: *** [Makefile:709: bundled] Error 2
+make[45]: Leaving directory '/build/work/imap/build'
+make[44]: *** [Makefile:709: bundled] Error 2
+make[44]: Leaving directory '/build/work/imap/build'
+make[43]: *** [Makefile:709: bundled] Error 2
+make[43]: Leaving directory '/build/work/imap/build'
+make[42]: *** [Makefile:709: bundled] Error 2
+make[42]: Leaving directory '/build/work/imap/build'
+make[41]: *** [Makefile:709: bundled] Error 2
+make[41]: Leaving directory '/build/work/imap/build'
+make[40]: *** [Makefile:709: bundled] Error 2
+make[40]: Leaving directory '/build/work/imap/build'
+make[39]: *** [Makefile:709: bundled] Error 2
+make[39]: Leaving directory '/build/work/imap/build'
+make[38]: *** [Makefile:709: bundled] Error 2
+make[38]: Leaving directory '/build/work/imap/build'
+make[37]: *** [Makefile:709: bundled] Error 2
+make[37]: Leaving directory '/build/work/imap/build'
+make[36]: *** [Makefile:709: bundled] Error 2
+make[36]: Leaving directory '/build/work/imap/build'
+make[35]: *** [Makefile:709: bundled] Error 2
+make[35]: Leaving directory '/build/work/imap/build'
+make[34]: *** [Makefile:709: bundled] Error 2
+make[34]: Leaving directory '/build/work/imap/build'
+make[33]: *** [Makefile:709: bundled] Error 2
+make[33]: Leaving directory '/build/work/imap/build'
+make[32]: *** [Makefile:709: bundled] Error 2
+make[32]: Leaving directory '/build/work/imap/build'
+make[31]: *** [Makefile:709: bundled] Error 2
+make[31]: Leaving directory '/build/work/imap/build'
+make[30]: *** [Makefile:709: bundled] Error 2
+make[30]: Leaving directory '/build/work/imap/build'
+make[29]: *** [Makefile:709: bundled] Error 2
+make[29]: Leaving directory '/build/work/imap/build'
+make[28]: *** [Makefile:709: bundled] Error 2
+make[28]: Leaving directory '/build/work/imap/build'
+make[27]: *** [Makefile:709: bundled] Error 2
+make[27]: Leaving directory '/build/work/imap/build'
+make[26]: *** [Makefile:709: bundled] Error 2
+make[26]: Leaving directory '/build/work/imap/build'
+make[25]: *** [Makefile:709: bundled] Error 2
+make[25]: Leaving directory '/build/work/imap/build'
+make[24]: *** [Makefile:709: bundled] Error 2
+make[24]: Leaving directory '/build/work/imap/build'
+make[23]: *** [Makefile:709: bundled] Error 2
+make[23]: Leaving directory '/build/work/imap/build'
+make[22]: *** [Makefile:709: bundled] Error 2
+make[22]: Leaving directory '/build/work/imap/build'
+make[21]: *** [Makefile:709: bundled] Error 2
+make[21]: Leaving directory '/build/work/imap/build'
+make[20]: *** [Makefile:709: bundled] Error 2
+make[20]: Leaving directory '/build/work/imap/build'
+make[19]: *** [Makefile:709: bundled] Error 2
+make[19]: Leaving directory '/build/work/imap/build'
+make[18]: *** [Makefile:709: bundled] Error 2
+make[18]: Leaving directory '/build/work/imap/build'
+make[17]: *** [Makefile:709: bundled] Error 2
+make[17]: Leaving directory '/build/work/imap/build'
+make[16]: *** [Makefile:709: bundled] Error 2
+make[16]: Leaving directory '/build/work/imap/build'
+make[15]: *** [Makefile:709: bundled] Error 2
+make[15]: Leaving directory '/build/work/imap/build'
+make[14]: *** [Makefile:709: bundled] Error 2
+make[14]: Leaving directory '/build/work/imap/build'
+make[13]: *** [Makefile:709: bundled] Error 2
+make[13]: Leaving directory '/build/work/imap/build'
+make[12]: *** [Makefile:709: bundled] Error 2
+make[12]: Leaving directory '/build/work/imap/build'
+make[11]: *** [Makefile:709: bundled] Error 2
+make[11]: Leaving directory '/build/work/imap/build'
+make[10]: *** [Makefile:709: bundled] Error 2
+make[10]: Leaving directory '/build/work/imap/build'
+make[9]: *** [Makefile:709: bundled] Error 2
+make[9]: Leaving directory '/build/work/imap/build'
+make[8]: *** [Makefile:709: bundled] Error 2
+make[8]: Leaving directory '/build/work/imap/build'
+make[7]: *** [Makefile:709: bundled] Error 2
+make[7]: Leaving directory '/build/work/imap/build'
+make[6]: *** [Makefile:709: bundled] Error 2
+make[6]: Leaving directory '/build/work/imap/build'
+make[5]: *** [Makefile:709: bundled] Error 2
+make[5]: Leaving directory '/build/work/imap/build'
+make[4]: *** [Makefile:709: bundled] Error 2
+make[4]: Leaving directory '/build/work/imap/build'
+make[3]: *** [Makefile:709: bundled] Error 2
+make[3]: Leaving directory '/build/work/imap/build'
+make[2]: *** [Makefile:709: bundled] Error 2
+make[2]: Leaving directory '/build/work/imap/build'
+make[1]: *** [Makefile:709: bundled] Error 2
+make[1]: Leaving directory '/build/work/imap/build'
+make: *** [Makefile:709: bundled] Error 2
+emperor-build: imap: build failed

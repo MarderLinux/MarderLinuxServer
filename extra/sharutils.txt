@@ -1,0 +1,124 @@
+status: failed
+version: 4.15.2-1
+failed at: build
+
+checking dlfcn.h presence... yes
+checking for dlfcn.h... yes
+checking errno.h usability... yes
+checking errno.h presence... yes
+checking for errno.h... yes
+checking fcntl.h usability... yes
+checking fcntl.h presence... yes
+checking for fcntl.h... yes
+checking libgen.h usability... yes
+checking libgen.h presence... yes
+checking for libgen.h... yes
+checking libintl.h usability... yes
+checking libintl.h presence... yes
+checking for libintl.h... yes
+checking for memory.h... (cached) yes
+checking netinet/in.h usability... yes
+checking netinet/in.h presence... yes
+checking for netinet/in.h... yes
+checking setjmp.h usability... yes
+checking setjmp.h presence... yes
+checking for setjmp.h... yes
+checking for stdbool.h... (cached) no
+checking sysexits.h usability... yes
+checking sysexits.h presence... yes
+checking for sysexits.h... yes
+checking for unistd.h... (cached) yes
+checking utime.h usability... yes
+checking utime.h presence... yes
+checking for utime.h... yes
+checking stdarg.h usability... yes
+checking stdarg.h presence... yes
+checking for stdarg.h... yes
+checking for string.h... (cached) yes
+checking for limits.h... (cached) yes
+checking for inttypes.h... (cached) yes
+checking for working stdnoreturn.h... (cached) yes
+checking for runetype.h... no
+checking for wchar.h... (cached) yes
+checking for wchar_t... yes
+checking for wint_t... yes
+checking for int8_t... yes
+checking for uint8_t... yes
+checking for int16_t... yes
+checking for uint16_t... yes
+checking for int32_t... yes
+checking for uint32_t... yes
+checking for intptr_t... yes
+checking for uintptr_t... yes
+checking for uint_t... no
+checking for pid_t... (cached) yes
+checking for size_t... (cached) yes
+checking for ptrdiff_t... (cached) yes
+checking size of char *... 8
+checking size of int... 4
+checking size of long... 8
+checking size of short... 2
+checking for pathfind in -lgen... no
+checking for gettext in -lintl... no
+checking for vprintf... yes
+checking for _doprnt... no
+checking vfork.h usability... no
+checking vfork.h presence... no
+checking for vfork.h... no
+checking for fork... yes
+checking for vfork... yes
+checking for working fork... yes
+checking for working vfork... (cached) yes
+checking for mmap... (cached) yes
+checking for canonicalize_file_name... yes
+checking for snprintf... (cached) yes
+checking for strdup... (cached) yes
+checking for strchr... (cached) yes
+checking for strrchr... yes
+checking for strsignal... yes
+checking for fchmod... (cached) yes
+checking for fstat... yes
+checking for chmod... yes
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking whether a reg expr header is specified... no
+checking whether with-libregex was specified... no
+checking whether with-libregex-cflags was specified... no
+checking whether with-libregex-libs was specified... no
+checking whether libregex functions properly... yes
+checking whether pathfind(3) works... no
+checking whether /dev/zero is readable device... crw-rw-rw- 1 root root 1, 5 Dec 27 03:52 /dev/zero
+checking whether we have a functional realpath(3C)... yes
+checking whether strftime() works... yes
+checking whether fopen accepts "b" mode... yes
+checking whether fopen accepts "t" mode... yes
+checking whether not wanting optional option args... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating src/compress-dummy
+config.status: creating doc/Makefile
+config.status: creating intl/Makefile
+config.status: creating lib/Makefile
+config.status: creating po/Makefile.in
+config.status: creating src/Makefile
+config.status: creating tests/Makefile
+config.status: creating libopts/Makefile
+config.status: creating Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing po-directories commands
+config.status: creating po/POTFILES
+config.status: creating po/Makefile
+configure: WARNING: unrecognized options: --disable-static
+CDPATH="${ZSH_VERSION+.}:" && cd . && /bin/sh /build/work/sharutils/build/missing aclocal-1.14 -I m4
+/build/work/sharutils/build/missing: line 81: aclocal-1.14: command not found
+WARNING: 'aclocal-1.14' is missing on your system.
+         You should only need it if you modified 'acinclude.m4' or
+         'configure.ac' or m4 files included by 'configure.ac'.
+         The 'aclocal' program is part of the GNU Automake package:
+         <http://www.gnu.org/software/automake>
+         It also requires GNU Autoconf, GNU m4 and Perl in order to run:
+         <http://www.gnu.org/software/autoconf>
+         <http://www.gnu.org/software/m4/>
+         <http://www.perl.org/>
+make: *** [Makefile:1269: aclocal.m4] Error 127
+emperor-build: sharutils: build failed

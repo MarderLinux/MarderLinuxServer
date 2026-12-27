@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.16-1
+package: paho-mqtt-c-1.3.16-1-x86_64.emperor.tar.zst, 231728 bytes, 34 files
+program: /usr/bin/MQTTVersion --version gives 0: MQTTVersion: print the version strings of an MQTT client library

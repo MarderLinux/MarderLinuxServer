@@ -26,8 +26,8 @@ failed at: test in a clean system
 [27/40] Building C object CMakeFiles/scncopy.dir/elfcreator.c.o
 [28/40] Linking C executable codiff
 [29/40] Linking C executable ctracer
-[30/40] Building C object CMakeFiles/syscse.dir/syscse.c.o
-[31/40] Linking C executable dtagnames
+[30/40] Linking C executable dtagnames
+[31/40] Building C object CMakeFiles/syscse.dir/syscse.c.o
 [32/40] Linking C executable pdwtags
 [33/40] Linking C executable pglobal
 [34/40] Linking C executable prefcnt

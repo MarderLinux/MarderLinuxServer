@@ -2,5 +2,5 @@ status: ok
 version: 1.4.1-1
 package: pm-utils-1.4.1-1-x86_64.emperor.tar.zst, 41920 bytes, 43 files
 program: /usr/bin/on_ac_power --version gives 0: 
-program: /usr/bin/pm-is-supported --version gives 141: /usr/lib/pm-utils/module.d/uswsusp: line 84: grep: command not found
-program: /usr/bin/pm-powersave --version gives 141: /usr/lib/pm-utils/module.d/uswsusp: line 84: grep: command not found
+program: /usr/bin/pm-is-supported --version gives 13: /usr/lib/pm-utils/module.d/uswsusp: line 84: grep: command not found
+program: /usr/bin/pm-powersave --version gives 13: /usr/lib/pm-utils/module.d/uswsusp: line 84: grep: command not found

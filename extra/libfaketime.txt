@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.14-1
+package: libfaketime-0.9.14-1-x86_64.emperor.tar.zst, 93501 bytes, 7 files
+program: /usr/bin/faketime --version gives 0: 

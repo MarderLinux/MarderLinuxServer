@@ -2,6 +2,8 @@ status: failed
 version: 2.5.33-1
 failed at: test in a clean system
 
+libtool: warning: '../../libgphoto2_port/libgphoto2_port/libgphoto2_port.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/print-camera-list /build/work/libgphoto2/stage/usr/lib/libgphoto2/print-camera-list
 make[3]: Leaving directory '/build/work/libgphoto2/build/packaging/generic'
 make[2]: Leaving directory '/build/work/libgphoto2/build/packaging/generic'
 make[2]: Entering directory '/build/work/libgphoto2/build/packaging'
@@ -46,15 +48,15 @@ make[2]: Leaving directory '/build/work/libgphoto2/build'
 make[1]: Leaving directory '/build/work/libgphoto2/build'
 /build/output/libgphoto2-2.5.33-1-x86_64.emperor.tar.zst
 == test in a clean system
-  libexif 0.6.26-1
   gcc-libs 16.2.0-1
+  libexif 0.6.26-1
   libjpeg-turbo 3.2.2-1
   systemd-libs 263-6
   libusb 1.0.30-1
   libgphoto2 2.5.33-1
-6 packages, 3.0 MB to fetch at most
-Installing libexif 0.6.26-1
+6 packages, 3.6 MB to fetch at most
 Installing gcc-libs 16.2.0-1
+Installing libexif 0.6.26-1
 Installing libjpeg-turbo 3.2.2-1
 Installing systemd-libs 263-6
 Installing libusb 1.0.30-1
@@ -80,8 +82,6 @@ missing library: /usr/lib/libgphoto2/2.5.33/jl2005c.so
 /usr/lib/libgphoto2/2.5.33/jl2005c.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libgphoto2/2.5.33/kodak_dc240.so
 /usr/lib/libgphoto2/2.5.33/kodak_dc240.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
-missing library: /usr/lib/libgphoto2/2.5.33/lumix.so
-/usr/lib/libgphoto2/2.5.33/lumix.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libgphoto2/2.5.33/mars.so
 /usr/lib/libgphoto2/2.5.33/mars.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libgphoto2/2.5.33/pentax.so

@@ -58,18 +58,18 @@ ninja: Entering directory `build'
 [27/88] Compiling C object lib/libjose.so.0.0.0.p/openssl_jwk.c.o
 [28/88] Compiling C object lib/libjose.so.0.0.0.p/openssl_rsa.c.o
 [29/88] Compiling C object lib/libjose.so.0.0.0.p/openssl_pbes2.c.o
-[30/88] Compiling C object lib/libjose.so.0.0.0.p/openssl_rsaes.c.o
-[31/88] Compiling C object cmd/jose.p/b64_dec.c.o
+[30/88] Compiling C object cmd/jose.p/b64_dec.c.o
+[31/88] Compiling C object lib/libjose.so.0.0.0.p/openssl_rsaes.c.o
 [32/88] Compiling C object lib/libjose.so.0.0.0.p/openssl_rsassa.c.o
-[33/88] Compiling C object cmd/jose.p/b64_enc.c.o
-[34/88] Compiling C object cmd/jose.p/jwk_eql.c.o
+[33/88] Compiling C object cmd/jose.p/jwk_eql.c.o
+[34/88] Compiling C object cmd/jose.p/b64_enc.c.o
 [35/88] Linking target lib/libjose.so.0.0.0
 [36/88] Compiling C object cmd/jose.p/jwk_exc.c.o
 [37/88] Compiling C object cmd/jose.p/jwk_gen.c.o
 [38/88] Compiling C object cmd/jose.p/jwk_pub.c.o
-[39/88] Compiling C object cmd/jose.p/jwk_thp.c.o
-[40/88] Compiling C object cmd/jose.p/jose.c.o
-[41/88] Generating symbol file lib/libjose.so.0.0.0.p/libjose.so.0.0.0.symbols
+[39/88] Generating symbol file lib/libjose.so.0.0.0.p/libjose.so.0.0.0.symbols
+[40/88] Compiling C object cmd/jose.p/jwk_thp.c.o
+[41/88] Compiling C object cmd/jose.p/jose.c.o
 [42/88] Compiling C object cmd/jose.p/jwk_use.c.o
 [43/88] Compiling C object cmd/jose.p/jws_fmt.c.o
 [44/88] Compiling C object cmd/jose.p/jws_ver.c.o
@@ -77,11 +77,11 @@ ninja: Entering directory `build'
 [46/88] Compiling C object cmd/jose.p/jwe_fmt.c.o
 [47/88] Compiling C object cmd/jose.p/jwe_dec.c.o
 [48/88] Compiling C object cmd/jose.p/alg.c.o
-[49/88] Compiling C object cmd/jose.p/jwe_enc.c.o
-[50/88] Compiling C object tests/alg_hash.p/alg_hash.c.o
+[49/88] Compiling C object tests/alg_hash.p/alg_hash.c.o
+[50/88] Compiling C object cmd/jose.p/jwe_enc.c.o
 [51/88] Compiling C object tests/alg_sign.p/alg_sign.c.o
-[52/88] Compiling C object cmd/jose.p/fmt.c.o
-[53/88] Compiling C object tests/alg_encr.p/alg_encr.c.o
+[52/88] Compiling C object tests/alg_encr.p/alg_encr.c.o
+[53/88] Compiling C object cmd/jose.p/fmt.c.o
 [54/88] Compiling C object tests/alg_wrap.p/alg_wrap.c.o
 [55/88] Compiling C object tests/alg_comp.p/alg_comp.c.o
 [56/88] Compiling C object tests/api_b64.p/api_b64.c.o
@@ -89,31 +89,31 @@ ninja: Entering directory `build'
 [58/88] Linking target cmd/jose
 [59/88] Compiling C object tests/api_jwe.p/api_jwe.c.o
 [60/88] Linking target tests/alg_hash
-[61/88] Compiling C object tests/api_mem.p/api_mem.c.o
-[62/88] Compiling C object tests/issue-75/issue75.p/issue-75.c.o
-[63/88] Linking target tests/alg_sign
+[61/88] Linking target tests/alg_sign
+[62/88] Compiling C object tests/api_mem.p/api_mem.c.o
+[63/88] Compiling C object tests/issue-75/issue75.p/issue-75.c.o
 [64/88] Linking target tests/alg_encr
 [65/88] Linking target tests/alg_wrap
-[66/88] Linking target tests/alg_comp
-[67/88] Linking target tests/api_b64
+[66/88] Linking target tests/api_b64
+[67/88] Linking target tests/alg_comp
 [68/88] Linking target tests/api_jws
 [69/88] Linking target tests/api_jwe
 [70/88] Linking target tests/api_mem
 [71/88] Linking target tests/issue-75/issue75
-[72/88] Generating jose-b64-enc.1 with a custom command
-FAILED: [code=1] jose-b64-enc.1 
-/usr/bin/a2x -f manpage -D /build/work/jose/build/build /build/work/jose/build/doc/man/jose-b64-enc.1.adoc
-a2x: ERROR: "xsltproc"  --stringparam callout.graphics 0 --stringparam navig.graphics 0 --stringparam admon.textlabel 1 --stringparam admon.graphics 0  "/usr/lib/python3.14/site-packages/asciidoc/resources/docbook-xsl/manpage.xsl" "/build/work/jose/build/build/jose-b64-enc.1.xml" returned non-zero exit status 5
+[72/88] Generating jose-b64-dec.1 with a custom command
+FAILED: [code=1] jose-b64-dec.1 
+/usr/bin/a2x -f manpage -D /build/work/jose/build/build /build/work/jose/build/doc/man/jose-b64-dec.1.adoc
+a2x: ERROR: "xsltproc"  --stringparam callout.graphics 0 --stringparam navig.graphics 0 --stringparam admon.textlabel 1 --stringparam admon.graphics 0  "/usr/lib/python3.14/site-packages/asciidoc/resources/docbook-xsl/manpage.xsl" "/build/work/jose/build/build/jose-b64-dec.1.xml" returned non-zero exit status 5
 
 [73/88] Generating jose-alg.1 with a custom command
 FAILED: [code=1] jose-alg.1 
 /usr/bin/a2x -f manpage -D /build/work/jose/build/build /build/work/jose/build/doc/man/jose-alg.1.adoc
 a2x: ERROR: "xsltproc"  --stringparam callout.graphics 0 --stringparam navig.graphics 0 --stringparam admon.textlabel 1 --stringparam admon.graphics 0  "/usr/lib/python3.14/site-packages/asciidoc/resources/docbook-xsl/manpage.xsl" "/build/work/jose/build/build/jose-alg.1.xml" returned non-zero exit status 5
 
-[74/88] Generating jose-b64-dec.1 with a custom command
-FAILED: [code=1] jose-b64-dec.1 
-/usr/bin/a2x -f manpage -D /build/work/jose/build/build /build/work/jose/build/doc/man/jose-b64-dec.1.adoc
-a2x: ERROR: "xsltproc"  --stringparam callout.graphics 0 --stringparam navig.graphics 0 --stringparam admon.textlabel 1 --stringparam admon.graphics 0  "/usr/lib/python3.14/site-packages/asciidoc/resources/docbook-xsl/manpage.xsl" "/build/work/jose/build/build/jose-b64-dec.1.xml" returned non-zero exit status 5
+[74/88] Generating jose-b64-enc.1 with a custom command
+FAILED: [code=1] jose-b64-enc.1 
+/usr/bin/a2x -f manpage -D /build/work/jose/build/build /build/work/jose/build/doc/man/jose-b64-enc.1.adoc
+a2x: ERROR: "xsltproc"  --stringparam callout.graphics 0 --stringparam navig.graphics 0 --stringparam admon.textlabel 1 --stringparam admon.graphics 0  "/usr/lib/python3.14/site-packages/asciidoc/resources/docbook-xsl/manpage.xsl" "/build/work/jose/build/build/jose-b64-enc.1.xml" returned non-zero exit status 5
 
 [75/88] Generating jose.1 with a custom command
 FAILED: [code=1] jose.1 

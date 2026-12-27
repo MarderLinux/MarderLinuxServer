@@ -1,31 +1,5 @@
-status: failed
+status: ok
 version: 0.18.0-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  libnl 3.12.0-1
-  hwdata 0.414-1
-  kmod 34.4-1
-  pciutils 3.15.0-1
-  powertop 2.15-2
-5 packages, 3.0 MB to fetch at most
-Fetching libnl 3.12.0-1
-Fetching hwdata 0.414-1
-Fetching kmod 34.4-1
-Fetching pciutils 3.15.0-1
-Fetching powertop 2.15-2
-Installing libnl 3.12.0-1
-Installing hwdata 0.414-1
-Installing kmod 34.4-1
-Installing pciutils 3.15.0-1
-Installing powertop 2.15-2
-== sources
-== build
-cc -O2 -pipe   -c -o fatrace.o fatrace.c
-cc  -o fatrace fatrace.o
-install -m 755 -D fatrace /build/work/fatrace/stage/usr/sbin/fatrace
-install -m 755 power-usage-report /build/work/fatrace/stage/usr/sbin/
-install -d /build/work/fatrace/stage/usr/share/man/man8/
-install -m 644 *.8 /build/work/fatrace/stage/usr/share/man/man8/
-emperor-build: fatrace: files in /usr/sbin are not allowed
+package: fatrace-0.18.0-1-x86_64.emperor.tar.zst, 23876 bytes, 4 files
+program: /usr/bin/fatrace --version gives 1: /usr/bin/fatrace: unrecognized option '--version'
+program: /usr/bin/power-usage-report --version gives 120: /usr/bin/power-usage-report:84: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A r

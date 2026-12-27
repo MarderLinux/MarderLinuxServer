@@ -1,0 +1,3 @@
+status: ok
+version: 1.6-1
+package: odbc-cpp-wrapper-1.6-1-x86_64.emperor.tar.zst, 95551 bytes, 26 files

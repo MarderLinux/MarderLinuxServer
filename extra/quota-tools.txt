@@ -1,0 +1,124 @@
+status: failed
+version: 4.11-1
+failed at: test in a clean system
+
+  CC       quotaio_rpc.o
+  CC       quotaio_xfs.o
+  CC       quotaio_meta.o
+  CC       quotaio_generic.o
+  CC       bylabel.o
+  CC       common.o
+  CC       quotasys.o
+  CC       pot.o
+quotasys.c: In function 'copy_mntoptarg':
+quotasys.c:579:21: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  579 |         char *sep = strchr(optarg, ',');
+      |                     ^~~~~~
+  CC       quota.o
+  CC       quotaops.o
+  CC       quotasync.o
+  CC       quotacheck-quotacheck.o
+  CC       quotacheck-quotacheck_v1.o
+  CC       quotacheck-quotacheck_v2.o
+  CC       quotacheck-quotaops.o
+  CC       quotaon.o
+  CC       quotaon_xfs.o
+  CC       repquota.o
+  CC       warnquota.o
+  CC       quotastats.o
+  CC       xqmstats.o
+  CC       edquota.o
+  CC       setquota.o
+  CC       convertquota.o
+  CC       setproject.o
+  CC       quota_nld-quota_nld.o
+  AR       libquota.a
+  CCLD     xqmstats
+  CCLD     quota
+  CCLD     quotasync
+  CCLD     quotacheck
+  CCLD     quotaon
+  CCLD     repquota
+  CCLD     warnquota
+  CCLD     quotastats
+  CCLD     edquota
+  CCLD     setquota
+  CCLD     convertquota
+  CCLD     setproject
+  CCLD     quota_nld
+make[2]: Leaving directory '/build/work/quota-tools/build'
+make[1]: Leaving directory '/build/work/quota-tools/build'
+make  install-recursive
+make[1]: Entering directory '/build/work/quota-tools/build'
+Making install in po
+make[2]: Entering directory '/build/work/quota-tools/build/po'
+if test "quota" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/quota-tools/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/quota-tools/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/quota-tools/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[2]: Leaving directory '/build/work/quota-tools/build/po'
+make[2]: Entering directory '/build/work/quota-tools/build'
+make[3]: Entering directory '/build/work/quota-tools/build'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/etc'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/doc/quota'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man3'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 README.mailserver README.ldap-support set_limits_example.c doc/quotadoc.sgml '/build/work/quota-tools/stage/usr/share/doc/quota'
+ /usr/bin/install -c -m 644 warnquota.conf quotatab quotagrpadmins '/build/work/quota-tools/stage/etc'
+ /usr/bin/install -c -m 644 quotasync.1 quota.1 '/build/work/quota-tools/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man8'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/bin'
+  /usr/bin/install -c quota quotasync '/build/work/quota-tools/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/bin'
+ /usr/bin/install -c -m 644 quotagrpadmins.5 quotatab.5 warnquota.conf.5 '/build/work/quota-tools/stage/usr/share/man/man5'
+ /usr/bin/install -c -m 644 convertquota.8 edquota.8 quotacheck.8 quotaon.8 quotastats.8 repquota.8 setquota.8 warnquota.8 xqmstats.8 quota_nld.8 '/build/work/quota-tools/stage/usr/share/man/man8'
+  /usr/bin/install -c quotacheck quotaon repquota warnquota quotastats xqmstats edquota setquota convertquota setproject quota_nld '/build/work/quota-tools/stage/usr/bin'
+make  install-data-hook
+make  install-exec-hook
+make[4]: Entering directory '/build/work/quota-tools/build'
+rm -f /build/work/quota-tools/stage/usr/share/man/man8/quotaoff.8
+make[4]: Leaving directory '/build/work/quota-tools/build'
+make[4]: Entering directory '/build/work/quota-tools/build'
+rm -f /build/work/quota-tools/stage/usr/bin/quotaoff
+make[4]: Leaving directory '/build/work/quota-tools/build'
+make[3]: Leaving directory '/build/work/quota-tools/build'
+make[2]: Leaving directory '/build/work/quota-tools/build'
+make[1]: Leaving directory '/build/work/quota-tools/build'
+/build/output/quota-tools-4.11-1-x86_64.emperor.tar.zst
+== test in a clean system
+  zlib 1.4-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  ncurses 6.6-1
+  readline 8.3-2
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  e2fsprogs 1.47.4-1
+  libnl 3.12.0-1
+  libtirpc 1.3.8-1
+  quota-tools 4.11-1
+11 packages, 8.7 MB to fetch at most
+Installing zlib 1.4-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing e2fsprogs 1.47.4-1
+Installing libnl 3.12.0-1
+Installing libtirpc 1.3.8-1
+Installing quota-tools 4.11-1
+Installed without conflicts.
+missing library: /usr/bin/quota_nld
+/usr/bin/quota_nld: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

@@ -1,0 +1,18 @@
+status: failed
+version: 0.1.12-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+  libgudev 238-1
+  modemmanager 1.24.2-1
+2 packages, 1.4 MB to fetch at most
+Fetching libgudev 238-1
+Fetching modemmanager 1.24.2-1
+Installing libgudev 238-1
+Installing modemmanager 1.24.2-1
+== sources
+curl: (22) The requested URL returned error: 403
+curl: (22) The requested URL returned error: 403
+curl: (22) The requested URL returned error: 403
+cannot fetch https://source.puri.sm/Librem5/wys/-/archive/v0.1.12/wys-v0.1.12.tar.gz

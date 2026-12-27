@@ -1,0 +1,4 @@
+status: ok
+version: 5.3.1-1
+package: upx-5.3.1-1-x86_64.emperor.tar.zst, 1065157 bytes, 11 files
+program: /usr/bin/upx --version gives 0: upx 5.3.1

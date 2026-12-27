@@ -1,8 +1,124 @@
-status: ok
+status: failed
 version: 2.5.5-1
-package: ppp-2.5.5-1-x86_64.emperor.tar.zst, 354668 bytes, 54 files
-program: /usr/bin/chat --version gives 1: Usage: /usr/bin/chat [-e] [-E] [-v] [-V] [-t timeout] [-r report-file]
-program: /usr/bin/pppd --version gives 0: pppd version 2.5.5
-program: /usr/bin/pppdump --version gives 1: /usr/bin/pppdump: invalid option -- '-'
-program: /usr/bin/pppoe-discovery --version gives 1: /usr/bin/pppoe-discovery: invalid option -- '-'
-program: /usr/bin/pppstats --version gives 1: /usr/bin/pppstats: invalid option -- '-'
+failed at: test in a clean system
+
+make[2]: Entering directory '/build/work/ppp/build/pppdump'
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/share/man/man8'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c pppdump '/build/work/ppp/stage/usr/bin'
+ /usr/bin/install -c -m 644 pppdump.8 '/build/work/ppp/stage/usr/share/man/man8'
+libtool: install: /usr/bin/install -c pppdump /build/work/ppp/stage/usr/bin/pppdump
+make[2]: Leaving directory '/build/work/ppp/build/pppdump'
+make[1]: Leaving directory '/build/work/ppp/build/pppdump'
+Making install in pppd/plugins
+make[1]: Entering directory '/build/work/ppp/build/pppd/plugins'
+Making install in pppoe
+make[2]: Entering directory '/build/work/ppp/build/pppd/plugins/pppoe'
+make[3]: Entering directory '/build/work/ppp/build/pppd/plugins/pppoe'
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/share/man/man8'
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+ /bin/sh ../../../libtool   --mode=install /usr/bin/install -c   pppoe.la '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+  /bin/sh ../../../libtool   --mode=install /usr/bin/install -c pppoe-discovery '/build/work/ppp/stage/usr/bin'
+ /usr/bin/install -c -m 644 pppoe-discovery.8 '/build/work/ppp/stage/usr/share/man/man8'
+libtool: install: /usr/bin/install -c .libs/pppoe.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/pppoe.so
+libtool: install: /usr/bin/install -c pppoe-discovery /build/work/ppp/stage/usr/bin/pppoe-discovery
+libtool: install: /usr/bin/install -c .libs/pppoe.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/pppoe.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/pppd/2.5.5'
+make[3]: Leaving directory '/build/work/ppp/build/pppd/plugins/pppoe'
+make[2]: Leaving directory '/build/work/ppp/build/pppd/plugins/pppoe'
+Making install in pppoatm
+make[2]: Entering directory '/build/work/ppp/build/pppd/plugins/pppoatm'
+make[3]: Entering directory '/build/work/ppp/build/pppd/plugins/pppoatm'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+ /bin/sh ../../../libtool   --mode=install /usr/bin/install -c   pppoatm.la '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+libtool: install: /usr/bin/install -c .libs/pppoatm.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/pppoatm.so
+libtool: install: /usr/bin/install -c .libs/pppoatm.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/pppoatm.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/pppd/2.5.5'
+make[3]: Leaving directory '/build/work/ppp/build/pppd/plugins/pppoatm'
+make[2]: Leaving directory '/build/work/ppp/build/pppd/plugins/pppoatm'
+Making install in pppol2tp
+make[2]: Entering directory '/build/work/ppp/build/pppd/plugins/pppol2tp'
+make[3]: Entering directory '/build/work/ppp/build/pppd/plugins/pppol2tp'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+ /bin/sh ../../../libtool   --mode=install /usr/bin/install -c   pppol2tp.la openl2tp.la '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+libtool: install: /usr/bin/install -c .libs/pppol2tp.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/pppol2tp.so
+libtool: install: /usr/bin/install -c .libs/pppol2tp.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/pppol2tp.la
+libtool: install: /usr/bin/install -c .libs/openl2tp.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/openl2tp.so
+libtool: install: /usr/bin/install -c .libs/openl2tp.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/openl2tp.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/pppd/2.5.5'
+make[3]: Leaving directory '/build/work/ppp/build/pppd/plugins/pppol2tp'
+make[2]: Leaving directory '/build/work/ppp/build/pppd/plugins/pppol2tp'
+Making install in radius
+make[2]: Entering directory '/build/work/ppp/build/pppd/plugins/radius'
+make[3]: Entering directory '/build/work/ppp/build/pppd/plugins/radius'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/share/man/man8'
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+ /bin/sh ../../../libtool   --mode=install /usr/bin/install -c   radius.la radattr.la radrealms.la '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+ /usr/bin/install -c -m 644 pppd-radius.8 pppd-radattr.8 '/build/work/ppp/stage/usr/share/man/man8'
+libtool: install: /usr/bin/install -c .libs/radius.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/radius.so
+libtool: install: /usr/bin/install -c .libs/radius.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/radius.la
+libtool: install: /usr/bin/install -c .libs/radattr.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/radattr.so
+libtool: install: /usr/bin/install -c .libs/radattr.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/radattr.la
+libtool: install: /usr/bin/install -c .libs/radrealms.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/radrealms.so
+libtool: install: /usr/bin/install -c .libs/radrealms.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/radrealms.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/pppd/2.5.5'
+make[3]: Leaving directory '/build/work/ppp/build/pppd/plugins/radius'
+make[2]: Leaving directory '/build/work/ppp/build/pppd/plugins/radius'
+Making install in dhcpv6relay
+make[2]: Entering directory '/build/work/ppp/build/pppd/plugins/dhcpv6relay'
+make[3]: Entering directory '/build/work/ppp/build/pppd/plugins/dhcpv6relay'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+ /bin/sh ../../../libtool   --mode=install /usr/bin/install -c   dhcpv6relay.la '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+libtool: install: /usr/bin/install -c .libs/dhcpv6relay.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/dhcpv6relay.so
+libtool: install: /usr/bin/install -c .libs/dhcpv6relay.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/dhcpv6relay.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/pppd/2.5.5'
+make[3]: Leaving directory '/build/work/ppp/build/pppd/plugins/dhcpv6relay'
+make[2]: Leaving directory '/build/work/ppp/build/pppd/plugins/dhcpv6relay'
+make[2]: Entering directory '/build/work/ppp/build/pppd/plugins'
+make[3]: Entering directory '/build/work/ppp/build/pppd/plugins'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+ /bin/sh ../../libtool   --mode=install /usr/bin/install -c   minconn.la passwordfd.la winbind.la '/build/work/ppp/stage/usr/lib/pppd/2.5.5'
+libtool: install: /usr/bin/install -c .libs/minconn.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/minconn.so
+libtool: install: /usr/bin/install -c .libs/minconn.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/minconn.la
+libtool: install: /usr/bin/install -c .libs/passwordfd.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/passwordfd.so
+libtool: install: /usr/bin/install -c .libs/passwordfd.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/passwordfd.la
+libtool: install: /usr/bin/install -c .libs/winbind.so /build/work/ppp/stage/usr/lib/pppd/2.5.5/winbind.so
+libtool: install: /usr/bin/install -c .libs/winbind.lai /build/work/ppp/stage/usr/lib/pppd/2.5.5/winbind.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/pppd/2.5.5'
+make[3]: Leaving directory '/build/work/ppp/build/pppd/plugins'
+make[2]: Leaving directory '/build/work/ppp/build/pppd/plugins'
+make[1]: Leaving directory '/build/work/ppp/build/pppd/plugins'
+make[1]: Entering directory '/build/work/ppp/build'
+make[2]: Entering directory '/build/work/ppp/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/ppp/stage/etc/ppp'
+ /usr/bin/install -c -m 644 etc.ppp/options.example etc.ppp/chap-secrets.example etc.ppp/pap-secrets.example etc.ppp/eaptls-server.example etc.ppp/eaptls-client.example etc.ppp/openssl.cnf.example '/build/work/ppp/stage/etc/ppp'
+make  install-data-hook
+make[3]: Entering directory '/build/work/ppp/build'
+(cd /build/work/ppp/stage//etc/ppp ; \
+ chmod 600 chap-secrets.example pap-secrets.example \
+ eaptls-server.example eaptls-client.example)
+make[3]: Leaving directory '/build/work/ppp/build'
+make[2]: Leaving directory '/build/work/ppp/build'
+make[1]: Leaving directory '/build/work/ppp/build'
+/build/output/ppp-2.5.5-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libpcap 1.11.1-1
+  libxcrypt 4.5.2-1
+  openssl 3.5.10-1
+  ppp 2.5.5-1
+4 packages, 3.8 MB to fetch at most
+Installing libpcap 1.11.1-1
+Installing libxcrypt 4.5.2-1
+Installing openssl 3.5.10-1
+Installing ppp 2.5.5-1
+Installed without conflicts.
+missing library: /usr/bin/pppd
+/usr/bin/pppd: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

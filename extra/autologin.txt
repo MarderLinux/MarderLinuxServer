@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.0-1
+package: autologin-1.0.0-1-x86_64.emperor.tar.zst, 17000 bytes, 2 files
+program: /usr/bin/autologin --version gives 1: invalid arguments

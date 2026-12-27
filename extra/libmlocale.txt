@@ -1,0 +1,3 @@
+status: ok
+version: 0.8.3-1
+package: libmlocale-0.8.3-1-x86_64.emperor.tar.zst, 230769 bytes, 30 files

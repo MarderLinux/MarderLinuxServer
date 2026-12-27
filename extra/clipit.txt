@@ -1,0 +1,4 @@
+status: ok
+version: 1.4.5-1
+package: clipit-1.4.5-1-x86_64.emperor.tar.zst, 78245 bytes, 27 files
+program: /usr/bin/clipit --version gives 1: 

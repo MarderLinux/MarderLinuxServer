@@ -4,4 +4,4 @@ package: pipexec-2.6.2-1-x86_64.emperor.tar.zst, 28278 bytes, 5 files
 program: /usr/bin/peet --version gives 1: /usr/bin/peet: invalid option -- '-'
 program: /usr/bin/pipexec --version gives 1: /usr/bin/pipexec: invalid option -- 'v'
 program: /usr/bin/ptee --version gives 1: /usr/bin/ptee: invalid option -- '-'
-program: /usr/bin/ptest --version gives 141: ptest out
+program: /usr/bin/ptest --version gives 13: ptest out

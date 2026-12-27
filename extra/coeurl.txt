@@ -1,0 +1,3 @@
+status: ok
+version: 0.3.2-1
+package: coeurl-0.3.2-1-x86_64.emperor.tar.zst, 40452 bytes, 7 files

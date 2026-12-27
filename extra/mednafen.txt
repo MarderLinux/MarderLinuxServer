@@ -1,4 +1,4 @@
 status: ok
 version: 1.32.1-1
 package: mednafen-1.32.1-1-x86_64.emperor.tar.zst, 5427894 bytes, 5 files
-program: /usr/bin/mednafen --version gives 141: Starting Mednafen 1.32.1
+program: /usr/bin/mednafen --version gives 13: Starting Mednafen 1.32.1

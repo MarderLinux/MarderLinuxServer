@@ -1,0 +1,34 @@
+status: failed
+version: 2.8-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+  CXX     src/pch.hpp
+  CXX     src/command.cpp
+  CXX     src/custom_cmd.cpp
+  CXX     src/dispatch.cpp
+  CXX     src/expr.cpp
+  CXX     src/list.cpp
+  CXX     src/main.cpp
+  CXX     src/path.cpp
+  CXX     src/sig.cpp
+  CXX     src/syn.cpp
+  CXX     src/vars.cpp
+  CXX     src/zlineedit.cpp
+  CXX     src/command.o src/custom_cmd.o src/dispatch.o src/expr.o src/list.o src/main.o src/path.o src/sig.o src/syn.o src/vars.o src/zlineedit.o
+mkdir -p /build/work/zrc/stage/usr/bin
+cp -f bin/zrc /build/work/zrc/stage/usr/bin/zrc
+chmod 755 /build/work/zrc/stage/usr/bin/zrc
+mkdir -p /build/work/zrc/stage/etc
+echo /build/work/zrc/stage/usr/bin/zrc >> /build/work/zrc/stage/etc/shells
+/build/output/zrc-2.8-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zrc 2.8-1
+2 packages, 1.4 MB to fetch at most
+emperor: /etc/shells belongs to filesystem and zrc
+emperor: nothing was changed

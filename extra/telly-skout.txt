@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: telly-skout-26.08.3-1-x86_64.emperor.tar.zst, 304514 bytes, 46 files
+program: /usr/bin/telly-skout --version gives 6: 

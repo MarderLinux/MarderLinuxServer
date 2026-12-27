@@ -1,0 +1,66 @@
+status: failed
+version: 26.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file Makefile.common
+patching file src/Makefile
+patching file src/hd/Makefile
+patching file src/ids/Makefile
+patching file src/isdn/Makefile
+patching file src/smp/Makefile
+patching file src/hd/hd_int.h
+no git repo
+cat: VERSION: No such file or directory
+cat: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+no git repo
+cat: VERSION: No such file or directory
+cat: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd  -Lsrc hwinfo.c
+make: *** No rule to make target '/build/work/hwinfo/build/src/libhd.a', needed by 'hwinfo'.  Stop.
+make: *** Waiting for unfinished jobs....
+make[1]: Entering directory '/build/work/hwinfo/build/src'
+cat: ../VERSION: No such file or directory
+cut: ../VERSION: No such file or directory
+cut: ../VERSION: No such file or directory
+ar r ../src/libhd.a 
+ar: creating ../src/libhd.a
+cc -shared -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd  -Lsrc -Wl,--whole-archive ../src/libhd.a -Wl,--no-whole-archive \
+	-Wl,-soname=libhd.so. \
+	-o ../src/libhd.so. -luuid -lx86emu 
+make[2]: Entering directory '/build/work/hwinfo/build/src/hd'
+cat: ../../VERSION: No such file or directory
+cut: ../../VERSION: No such file or directory
+cut: ../../VERSION: No such file or directory
+/usr/bin/ld: cannot find -lx86emu: No such file or directory
+collect2: error: ld returned 1 exit status
+make[1]: *** [Makefile:20: ../src/libhd.so.] Error 1
+make[1]: *** Waiting for unfinished jobs....
+cat: ../../VERSION: No such file or directory
+cut: ../../VERSION: No such file or directory
+cut: ../../VERSION: No such file or directory
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc bios.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc block.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc braille.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc cpu.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc drm.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc dvd.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc edd.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc fb.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc floppy.c
+cc -c -O2 -pipe -Wall -Wno-pointer-sign   -I/build/work/hwinfo/build/src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../src/hd -Wall -Wno-pointer-sign -fPIC -fvisibility=hidden  -I../../src/hd  -Lsrc hal.c
+make[2]: *** No rule to make target '../../VERSION', needed by 'version.h'.  Stop.
+make[2]: *** Waiting for unfinished jobs....
+make[2]: Leaving directory '/build/work/hwinfo/build/src/hd'
+make[1]: *** [../Makefile.common:50: subdirs] Error 2
+make[1]: Leaving directory '/build/work/hwinfo/build/src'
+make: *** [Makefile.common:50: subdirs] Error 2
+emperor-build: hwinfo: build failed

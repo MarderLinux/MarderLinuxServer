@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.36-1
+package: haserl-0.9.36-1-x86_64.emperor.tar.zst, 32725 bytes, 3 files
+program: /usr/bin/haserl --version gives 0: This is haserl version 0.9.36 (http://haserl.sourceforge.net)

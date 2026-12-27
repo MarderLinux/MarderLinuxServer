@@ -1,0 +1,124 @@
+status: failed
+version: 1.12.4-1
+failed at: build
+
+Installing python-sphinxcontrib-serializinghtml 2.0.0-1
+Installing python-markupsafe 3.0.4-1
+Installing python-jinja 3.1.6-1
+Installing python-pygments 2.21.1-2
+Installing python-docutils 0.23.2-1
+Installing python-snowballstemmer 3.2.1-1
+Installing python-babel 2.19.0-1
+Installing python-alabaster 1.0.0-1
+Installing python-imagesize 2.0.1-1
+Installing python-urllib3 2.8.1-1
+Installing python-certifi 2026.11.20-1
+Installing python-idna 3.22-1
+Installing python-charset-normalizer 3.5.3-1
+Installing python-requests 2.34.2-1
+Installing python-roman-numerals 4.1.0-1
+Installing python-packaging 26.4-1
+Installing python-sphinx 9.2.0-2
+== sources
+== build
+patching file vigranumpy/docsrc/conf.py.in
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring VIGRA version 1.12.4
+-- Checking template recursion depth: ok
+-- Searching for ZLIB
+--    in default locations
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Searching for TIFF
+--    in default locations
+-- Found TIFF: /usr/lib64/cmake/tiff (found version "4.7.2")
+-- Searching for JPEG
+--    in default locations
+-- Found JPEG: /usr/lib/libjpeg.so (found version "80")
+-- Searching for PNG
+--    in default locations
+-- Found PNG: /usr/lib/libpng.so (found version "1.6.59")
+-- Searching for FFTW3
+--    in default locations
+-- Could NOT find FFTW3 (missing: FFTW3_LIBRARY FFTW3_INCLUDE_DIR) 
+-- Searching for FFTW3F
+--    in default locations
+-- Could NOT find FFTW3F (missing: FFTW3F_LIBRARY FFTW3F_INCLUDE_DIR) 
+-- Searching for HDF5
+--    in default locations
+-- Could NOT find HDF5 (missing: HDF5_INCLUDE_DIR) 
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Found Python: /usr/bin/python3.14 (found version "3.14.11") found components: Interpreter
+-- Checking for threading support:   std::thread
+--     (added compiler flags: -pthread
+-- Found Python: /usr/bin/python3.14 (found version "3.14.11") found components: Interpreter Development NumPy Development.Module Development.Embed
+-- Checking VIGRANUMPY_DEPENDENCIES
+-- Using Python 3.14.11 at /usr/bin/python3.14
+-- Python_LIBRARIES /usr/lib/libpython3.14.so
+-- Found Python includes:  /usr/include/python3.14
+-- Could NOT find boost_python library (looking for version 3.14)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+-- Could NOT find Python pytest ('import pytest' failed)
+-- Searching for sphinx documentation generator: ok
+-- Could NOT find VIGRANUMPY_DEPENDENCIES (missing: Boost_PYTHON_LIBRARY) 
+-- ** WARNING: test_classifier::RFHDF5Test() will not be executed
+-- ** WARNING: fftw not found. test_correlation will not be executed
+-- ** WARNING: test_features will not be executed
+-- ** WARNING: test_fourier will not be executed
+-- ** WARNING: test_hdf5impex will not be executed
+-- ** WARNING: fftw not found. Fourier-domain registration tests will not be executed
+-- ---------------------------------------------------------
+-- VIGRA configuration information:
+-- ---------------------------------------------------------
+--   Using CXX standard: 11
+--   Using ZLIB  libraries: /usr/lib/libz.so
+--   Using PNG  libraries: /usr/lib/libpng.so;/usr/lib/libz.so
+--   Using TIFF libraries: optimized;/usr/lib/libtiff.so.6.3.0;debug;/usr/lib/libtiff.so.6.3.0
+--   Using JPEG libraries: /usr/lib/libjpeg.so
+--   OpenEXR disabled by user (WITH_OPENEXR=0)
+--   FFTW libraries not found (FFTW support disabled)
+--   HDF5 libraries not found (HDF5 support disabled)
+--   Using Boost Graph Library: /boost/graph
+--   LEMON graph library disabled by user (WITH_LEMON=0)
+--   Vigranumpy dependencies not found (vigranumpy disabled)
+-- ---------------------------------------------------------
+--   building shared lib
+--   binaries will be generated in: /build/work/vigra/build/build
+-- ---------------------------------------------------------
+--   includes will be installed at: /usr/include
+--   libraries will be installed at: /usr/lib
+--   binaries will be installed at: /usr/bin
+--   vigra manuals cannot be generated (Doxygen or Python not found)
+--   vigranumpy will NOT be installed
+-- 
+-- Consider setting DEPENDENCY_SEARCH_PREFIX to find missing libraries
+-- ---------------------------------------------------------
+-- Configuring done (1.8s)
+CMake Error at CMakeLists.txt:349 (ADD_DEPENDENCIES):
+  The dependency target "doc_python" of target "PACKAGE_SRC_TAR" does not
+  exist.
+
+
+-- Generating done (0.1s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    CMAKE_INSTALL_LIBDIR
+    CMAKE_INSTALL_SBINDIR
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
+emperor-build: vigra: build failed

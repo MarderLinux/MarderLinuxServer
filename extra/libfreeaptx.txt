@@ -1,13 +1,5 @@
-status: failed
+status: ok
 version: 0.2.2-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-c99 -W -Wall -O3  -s -I. -shared -fPIC -Wl,-soname,libfreeaptx.so.0 -o libfreeaptx.so.0.2.2 freeaptx.c
-make: c99: No such file or directory
-make: *** [Makefile:77: libfreeaptx.so.0.2.2] Error 127
-emperor-build: libfreeaptx: build failed
+package: libfreeaptx-0.2.2-1-x86_64.emperor.tar.zst, 31295 bytes, 6 files
+program: /usr/bin/freeaptxdec --version gives 1: /usr/bin/freeaptxdec: Invalid option --version
+program: /usr/bin/freeaptxenc --version gives 1: /usr/bin/freeaptxenc: Invalid option --version

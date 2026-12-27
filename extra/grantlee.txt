@@ -2,14 +2,15 @@ status: failed
 version: 5.3.1-1
 failed at: build
 
+   54 |     static QString location(LibraryLocation location)
       |                    ^~~~~~~~
-[28/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/textprocessingmachine.cpp.o
-[29/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/template.cpp.o
+[28/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/template.cpp.o
+[29/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/textprocessingmachine.cpp.o
 [30/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/templateloader.cpp.o
 [31/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/typeaccessors.cpp.o
 [32/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/variable.cpp.o
-[33/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/util.cpp.o
-[34/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablecontext.cpp.o
+[33/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablecontext.cpp.o
+[34/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/util.cpp.o
 [35/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablefilterexpression.cpp.o
 [36/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablenode.cpp.o
 [37/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablesafestring.cpp.o
@@ -72,17 +73,17 @@ In file included from /usr/include/qt6/QtQml/QJSValue:1,
 [54/151] Building CXX object textdocument/tests/CMakeFiles/textdocument_test_builtins.dir/textdocument_test_builtins_autogen/mocs_compilation.cpp.o
 [55/151] Automatic MOC for target grantlee_defaultfilters
 [56/151] Automatic MOC for target testsafestring_exec
-[57/151] Automatic MOC for target testbuiltins_exec
-[58/151] Building CXX object textdocument/tests/CMakeFiles/textdocument_test_builtins.dir/coverageobject.cpp.o
-[59/151] Linking CXX static library textdocument/tests/libtextdocument_test_builtins.a
+[57/151] Building CXX object textdocument/tests/CMakeFiles/textdocument_test_builtins.dir/coverageobject.cpp.o
+[58/151] Linking CXX static library textdocument/tests/libtextdocument_test_builtins.a
+[59/151] Automatic MOC for target testbuiltins_exec
 [60/151] Automatic MOC for target grantlee_i18ntags
 [61/151] Automatic MOC for target testloadertags_exec
 [62/151] Automatic MOC for target testdefaulttags_exec
 [63/151] Automatic MOC for target testcachingloader_exec
 [64/151] Automatic MOC for target testfilters_exec
 [65/151] Automatic MOC for target testgenerictypes_exec
-[66/151] Automatic MOC for target grantlee_defaulttags
-[67/151] Automatic MOC for target testgenericcontainers_exec
+[66/151] Automatic MOC for target testgenericcontainers_exec
+[67/151] Automatic MOC for target grantlee_defaulttags
 [68/151] Automatic MOC for target testscriptabletags_exec
 [69/151] Automatic MOC for target htmlbuildertest_exec
 [70/151] Automatic MOC for target plainmarkupbuildertest_exec
@@ -91,8 +92,7 @@ In file included from /usr/include/qt6/QtQml/QJSValue:1,
 [73/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/blockcontext.cpp.o
 [74/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/block.cpp.o
 [75/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/include.cpp.o
-[76/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/extends.cpp.o
-[77/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/defaulttags.cpp.o
+[76/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/defaulttags.cpp.o
 FAILED: [code=1] templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/defaulttags.cpp.o 
 /usr/bin/c++ -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x050d00 -DQT_NO_CAST_FROM_ASCII -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_CAST_TO_ASCII -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_NO_URL_CAST_FROM_STRING -DQT_STRICT_ITERATORS -DQT_USE_QSTRINGBUILDER -Dgrantlee_defaulttags_EXPORTS -I/build/work/grantlee/build/build/templates/defaulttags -I/build/work/grantlee/build/templates/defaulttags -I/build/work/
 In file included from /build/work/grantlee/build/templates/defaulttags/defaulttags.h:26,
@@ -105,6 +105,7 @@ In file included from /build/work/grantlee/build/templates/defaulttags/defaultta
    45 |   RingIterator<T>(const QList<T> &list)
       |                  ^
 /build/work/grantlee/build/templates/defaulttags/cycle.h:45:18: note: remove the '< >'
+[77/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/extends.cpp.o
 [78/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/grantlee_defaulttags_autogen/mocs_compilation.cpp.o
 FAILED: [code=1] templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/grantlee_defaulttags_autogen/mocs_compilation.cpp.o 
 /usr/bin/c++ -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x050d00 -DQT_NO_CAST_FROM_ASCII -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_CAST_TO_ASCII -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_NO_URL_CAST_FROM_STRING -DQT_STRICT_ITERATORS -DQT_USE_QSTRINGBUILDER -Dgrantlee_defaulttags_EXPORTS -I/build/work/grantlee/build/build/templates/defaulttags -I/build/work/grantlee/build/templates/defaulttags -I/build/work/
@@ -118,7 +119,6 @@ In file included from /build/work/grantlee/build/build/templates/defaulttags/gra
    45 |   RingIterator<T>(const QList<T> &list)
       |                  ^
 /build/work/grantlee/build/build/templates/defaulttags/grantlee_defaulttags_autogen/EWIEGA46WW/../../../../../templates/defaulttags/cycle.h:45:18: note: remove the '< >'
-[79/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/comment.cpp.o
-[80/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/autoescape.cpp.o
+[79/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/autoescape.cpp.o
 ninja: build stopped: subcommand failed.
 emperor-build: grantlee: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 1.11-1
+package: google-authenticator-1.11-1-x86_64.emperor.tar.zst, 45701 bytes, 8 files
+program: /usr/bin/google-authenticator --version gives 0: google-authenticator 1.11

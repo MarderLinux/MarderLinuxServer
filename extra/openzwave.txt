@@ -1,0 +1,124 @@
+status: failed
+version: 1.6.974-1
+failed at: build
+
+Building src/command_classes/NodeNaming.cpp
+Building src/command_classes/Powerlevel.cpp
+Building src/command_classes/Proprietary.cpp
+Building src/command_classes/Protection.cpp
+Building src/command_classes/SceneActivation.cpp
+Building src/command_classes/Security.cpp
+Building src/command_classes/SensorAlarm.cpp
+Building src/command_classes/SensorBinary.cpp
+Building src/command_classes/SensorMultilevel.cpp
+Building src/command_classes/SimpleAV.cpp
+Building src/command_classes/SimpleAVCommandItem.cpp
+Building src/command_classes/SoundSwitch.cpp
+Building src/command_classes/SwitchAll.cpp
+Building src/command_classes/SwitchBinary.cpp
+Building src/command_classes/SwitchMultilevel.cpp
+Building src/command_classes/SwitchToggleBinary.cpp
+Building src/command_classes/SwitchToggleMultilevel.cpp
+Building src/command_classes/ThermostatFanMode.cpp
+Building src/command_classes/ThermostatFanState.cpp
+Building src/command_classes/ThermostatMode.cpp
+Building src/command_classes/ThermostatOperatingState.cpp
+Building src/command_classes/ThermostatSetpoint.cpp
+Building src/command_classes/TimeParameters.cpp
+Building src/command_classes/UserCode.cpp
+Building src/command_classes/Version.cpp
+Building src/command_classes/WakeUp.cpp
+Building src/command_classes/ZWavePlusInfo.cpp
+Building src/value_classes/Value.cpp
+Building src/value_classes/ValueBitSet.cpp
+Building src/value_classes/ValueBool.cpp
+Building src/value_classes/ValueButton.cpp
+Building src/value_classes/ValueByte.cpp
+Building src/value_classes/ValueDecimal.cpp
+Building src/value_classes/ValueID.cpp
+Building src/value_classes/ValueInt.cpp
+Building src/value_classes/ValueList.cpp
+Building src/value_classes/ValueRaw.cpp
+Building src/value_classes/ValueSchedule.cpp
+Building src/value_classes/ValueShort.cpp
+Building src/value_classes/ValueStore.cpp
+Building src/value_classes/ValueString.cpp
+Building src/platform/Controller.cpp
+Building src/platform/DNS.cpp
+Building src/platform/Event.cpp
+Building src/platform/FileOps.cpp
+Building src/platform/HidController.cpp
+Building src/platform/HttpClient.cpp
+Building src/platform/Log.cpp
+Building src/platform/Mutex.cpp
+Building src/platform/SerialController.cpp
+Building src/platform/Stream.cpp
+Building src/platform/Thread.cpp
+Building src/platform/TimeStamp.cpp
+Building src/platform/Wait.cpp
+Building src/platform/unix/DNSImpl.cpp
+Building src/platform/unix/EventImpl.cpp
+Building src/platform/unix/FileOpsImpl.cpp
+Building src/platform/unix/LogImpl.cpp
+Building src/platform/unix/MutexImpl.cpp
+Building src/platform/unix/SerialControllerImpl.cpp
+Building src/platform/unix/ThreadImpl.cpp
+Building src/platform/unix/TimeStampImpl.cpp
+Building src/platform/unix/WaitImpl.cpp
+Building src/Bitfield.cpp
+Building src/CompatOptionManager.cpp
+Building src/DNSThread.cpp
+Building src/Driver.cpp
+Building src/Group.cpp
+Building src/Http.cpp
+Building src/Localization.cpp
+Building src/Manager.cpp
+Building src/ManufacturerSpecificDB.cpp
+Building src/Msg.cpp
+Building src/Node.cpp
+Building src/Notification.cpp
+Building src/NotificationCCTypes.cpp
+Building src/Options.cpp
+Building src/Scene.cpp
+Building src/SensorMultiLevelCCTypes.cpp
+Building src/TimerThread.cpp
+Building src/Utils.cpp
+Building src/ZWSecurity.cpp
+Building src/vers.cpp
+Making ozw_config file
+Linking Static Library
+Linking Shared Library
+make[1]: Leaving directory '/build/work/openzwave/build/cpp/build'
+make[1]: Entering directory '/build/work/openzwave/build/cpp/examples/MinOZW'
+make[1]: warning: -j4 forced in submake: resetting jobserver mode.
+which: no doxygen in (/usr/bin)
+which: no dot in (/usr/bin)
+which: no git in (/usr/bin)
+Building Main.cpp
+Linking MinOZW
+Creating Temporary Shell Launch Script
+make[1]: Leaving directory '/build/work/openzwave/build/cpp/examples/MinOZW'
+which: no doxygen in (/usr/bin)
+which: no dot in (/usr/bin)
+which: no git in (/usr/bin)
+make[1]: Entering directory '/build/work/openzwave/build/cpp/build'
+make[1]: warning: -j4 forced in submake: resetting jobserver mode.
+which: no doxygen in (/usr/bin)
+which: no dot in (/usr/bin)
+which: no git in (/usr/bin)
+Makefile:249: Documentation not being built
+Making libopenzwave pkg-config file
+Installing Shared Library
+Installing Headers
+Installing Config Database
+Installing Documentation
+Installing Pkg-config Files
+make[1]: Leaving directory '/build/work/openzwave/build/cpp/build'
+make[1]: Entering directory '/build/work/openzwave/build/cpp/examples/MinOZW'
+make[1]: warning: -j4 forced in submake: resetting jobserver mode.
+which: no doxygen in (/usr/bin)
+which: no dot in (/usr/bin)
+which: no git in (/usr/bin)
+Installing into Prefix: /usr
+make[1]: Leaving directory '/build/work/openzwave/build/cpp/examples/MinOZW'
+emperor-build: openzwave: files in /usr/lib64 are not allowed

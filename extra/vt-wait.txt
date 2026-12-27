@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.1-1
+package: vt-wait-1.0.1-1-x86_64.emperor.tar.zst, 4541 bytes, 4 files
+program: /usr/bin/vt-wait --version gives 255: Usage: /usr/bin/vt-wait TTYNUM CMD [ARGS...]

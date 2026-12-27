@@ -1,0 +1,29 @@
+status: failed
+version: 0git20250131-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+/bin/sh: line 1: git: command not found
+g++ -c -omednafen/psx/irq.o mednafen/psx/irq.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./mednafen -
+g++ -c -omednafen/psx/timer.o mednafen/psx/timer.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./mednaf
+g++ -c -omednafen/psx/dma.o mednafen/psx/dma.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./mednafen -
+g++ -c -omednafen/psx/frontio.o mednafen/psx/frontio.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./me
+g++ -c -omednafen/psx/sio.o mednafen/psx/sio.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./mednafen -
+g++ -c -omednafen/psx/cpu.o mednafen/psx/cpu.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./mednafen -
+g++ -c -omednafen/psx/gte.o mednafen/psx/gte.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./mednafen -
+g++ -c -omednafen/psx/cdc.o mednafen/psx/cdc.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./mednafen -
+g++ -c -omednafen/psx/spu.o mednafen/psx/spu.cpp -O2 -pipe -DHAVE_CDROM -O3 -DNDEBUG -MMD -DHAVE_SHM -DHAVE_PBP -DWANT_THREADING -DHAVE_THREADS -DNEED_DEINTERLACER -DWANT_32BPP -DFRONTEND_SUPPORTS_RGB565 -DNEED_CD -DHAVE_CHD -D_7ZIP_ST -DNEED_TREMOR -DHAVE_LIGHTREC -DLOG_LEVEL=3 -DENABLE_DISASSEMBLER=0 -DHAS_DEFAULT_ELM=1 -DENABLE_THREADED_COMPILER=1 -fwrapv -fsigned-char -fPIC  -I. -I./mednafen -
+mednafen/psx/cpu.cpp:3692:9: error: either all initializer clauses should be designated or none of them should be
+ 3692 |         {
+      |         ^
+mednafen/psx/cdc.cpp: In member function 'void PS_CDC::HandlePlayRead()':
+mednafen/psx/cdc.cpp:1091:29: warning: bitwise operation between different enumeration types 'PS_CDC::<unnamed enum>' and 'PS_CDC::<unnamed enum>' is deprecated [-Wdeprecated-enum-enum-conversion]
+ 1091 |       if (Mode & (MODE_CDDA | MODE_STRSND)) {
+      |                   ~~~~~~~~~~^~~~~~~~~~~~~
+make: *** [Makefile:625: mednafen/psx/cpu.o] Error 1
+make: *** Waiting for unfinished jobs....
+emperor-build: libretro-beetle-psx: build failed

@@ -1,0 +1,37 @@
+status: failed
+version: 0.26.0252-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+x11-calc
+x11-calc-70
+x11-calc-45
+x11-calc-35
+x11-calc-55
+x11-calc-80
+x11-calc-21
+x11-calc-22
+x11-calc-25
+x11-calc-25c
+x11-calc-27
+x11-calc-29c
+x11-calc-67
+x11-calc-31e
+x11-calc-32e
+x11-calc-33e
+x11-calc-33c
+x11-calc-34c
+x11-calc-37e
+x11-calc-38e
+x11-calc-38c
+x11-calc-10c
+x11-calc-11c
+x11-calc-12c
+x11-calc-15c
+x11-calc-16c
+x11-calc-10
+emperor-build: x11-calc: files in /bin are not allowed

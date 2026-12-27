@@ -1,0 +1,124 @@
+status: failed
+version: 0.34-1
+failed at: build
+
+gcc -c socket/socket_fastopen_connect4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_fastopen_connect6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+rm -f haven2i.h
+gcc -c socket/socket_ip4loopback.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+if  gcc -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I. -o t tryn2i.c >/dev/null 2>&1; then echo "#define HAVE_N2I"; fi > haven2i.h
+gcc -c socket/socket_listen.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_local4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_local6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_mchopcount6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+rm -f t
+gcc -c socket/socket_mcjoin4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_mcjoin6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_mcleave4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_mcleave6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_mcloop4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_mcloop6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_mcttl4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_noipv6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_quickack.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_recv4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_recv6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_remote4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_remote6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_sctp4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_sctp4b.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_sctp6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_sctp6b.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_send4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_send6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_tcp4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_tcp4b.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_tcp6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_tcp6b.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_tryreservein.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_udp4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_udp6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_v4mappedprefix.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_v6any.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c socket/socket_v6loopback.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+ln -f buffer.h libowfat/
+gcc -c buffer/buffer_0.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c buffer/buffer_0small.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c buffer/buffer_1.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+gcc -c buffer/buffer_1small.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
+In file included from buffer/buffer_0.c:2:
+./buffer.h:40:65: error: initialization of 'ssize_t (*)(void)' {aka 'long int (*)(void)'} from incompatible pointer type 'ssize_t (*)(int,  char *, size_t)' {aka 'long int (*)(int,  char *, long unsigned int)'} [-Wincompatible-pointer-types]
+   40 | #define BUFFER_INIT(op,fd,buf,len) { (char*)(buf), 0, 0, (len), (op), NULL, NULL, (fd) }
+      |                                                                 ^
+./buffer.h:42:41: note: in expansion of macro 'BUFFER_INIT'
+   42 | #define BUFFER_INIT_READ(op,fd,buf,len) BUFFER_INIT(op,fd,buf,len) /*obsolete*/
+      |                                         ^~~~~~~~~~~
+buffer/buffer_0.c:10:20: note: in expansion of macro 'BUFFER_INIT_READ'
+   10 | static buffer it = BUFFER_INIT_READ(b0read,0,buffer_0_space,sizeof buffer_0_space);
+      |                    ^~~~~~~~~~~~~~~~
+./buffer.h:40:65: note: (near initialization for 'it.op')
+./buffer.h:42:41: note: in expansion of macro 'BUFFER_INIT'
+   42 | #define BUFFER_INIT_READ(op,fd,buf,len) BUFFER_INIT(op,fd,buf,len) /*obsolete*/
+      |                                         ^~~~~~~~~~~
+buffer/buffer_0.c:10:20: note: in expansion of macro 'BUFFER_INIT_READ'
+   10 | static buffer it = BUFFER_INIT_READ(b0read,0,buffer_0_space,sizeof buffer_0_space);
+      |                    ^~~~~~~~~~~~~~~~
+buffer/buffer_0.c:4:16: note: 'b0read' declared here
+    4 | static ssize_t b0read(int fd,char* buf, size_t len) {
+      |                ^~~~~~
+In file included from buffer/buffer_0small.c:2:
+./buffer.h:40:65: error: initialization of 'ssize_t (*)(void)' {aka 'long int (*)(void)'} from incompatible pointer type 'ssize_t (*)(int,  char *, size_t)' {aka 'long int (*)(int,  char *, long unsigned int)'} [-Wincompatible-pointer-types]
+   40 | #define BUFFER_INIT(op,fd,buf,len) { (char*)(buf), 0, 0, (len), (op), NULL, NULL, (fd) }
+      |                                                                 ^
+./buffer.h:42:41: note: in expansion of macro 'BUFFER_INIT'
+   42 | #define BUFFER_INIT_READ(op,fd,buf,len) BUFFER_INIT(op,fd,buf,len) /*obsolete*/
+      |                                         ^~~~~~~~~~~
+buffer/buffer_0small.c:10:20: note: in expansion of macro 'BUFFER_INIT_READ'
+   10 | static buffer it = BUFFER_INIT_READ(b0read,0,buffer_0_space,sizeof buffer_0_space);
+      |                    ^~~~~~~~~~~~~~~~
+./buffer.h:40:65: note: (near initialization for 'it.op')
+./buffer.h:42:41: note: in expansion of macro 'BUFFER_INIT'
+   42 | #define BUFFER_INIT_READ(op,fd,buf,len) BUFFER_INIT(op,fd,buf,len) /*obsolete*/
+      |                                         ^~~~~~~~~~~
+buffer/buffer_0small.c:10:20: note: in expansion of macro 'BUFFER_INIT_READ'
+   10 | static buffer it = BUFFER_INIT_READ(b0read,0,buffer_0_space,sizeof buffer_0_space);
+      |                    ^~~~~~~~~~~~~~~~
+buffer/buffer_0small.c:4:16: note: 'b0read' declared here
+    4 | static ssize_t b0read(int fd,char* buf, size_t len) {
+      |                ^~~~~~
+make: *** [GNUmakefile:1186: buffer_0.o] Error 1
+make: *** Waiting for unfinished jobs....
+make: *** [GNUmakefile:1186: buffer_0small.o] Error 1
+In file included from buffer/buffer_1.c:2:
+./buffer.h:40:65: error: initialization of 'ssize_t (*)(void)' {aka 'long int (*)(void)'} from incompatible pointer type 'ssize_t (*)(int,  const void *, size_t)' {aka 'long int (*)(int,  const void *, long unsigned int)'} [-Wincompatible-pointer-types]
+   40 | #define BUFFER_INIT(op,fd,buf,len) { (char*)(buf), 0, 0, (len), (op), NULL, NULL, (fd) }
+      |                                                                 ^
+buffer/buffer_1.c:8:20: note: in expansion of macro 'BUFFER_INIT'
+    8 | static buffer it = BUFFER_INIT(write,1,buffer_1_space,sizeof buffer_1_space);
+      |                    ^~~~~~~~~~~
+./buffer.h:40:65: note: (near initialization for 'it.op')
+buffer/buffer_1.c:8:20: note: in expansion of macro 'BUFFER_INIT'
+    8 | static buffer it = BUFFER_INIT(write,1,buffer_1_space,sizeof buffer_1_space);
+      |                    ^~~~~~~~~~~
+In file included from buffer/buffer_1.c:1:
+/usr/include/unistd.h:378:16: note: 'write' declared here
+  378 | extern ssize_t write (int __fd, const void *__buf, size_t __n) __wur
+      |                ^~~~~
+make: *** [GNUmakefile:1186: buffer_1.o] Error 1
+In file included from buffer/buffer_1small.c:2:
+./buffer.h:40:65: error: initialization of 'ssize_t (*)(void)' {aka 'long int (*)(void)'} from incompatible pointer type 'ssize_t (*)(int,  const void *, size_t)' {aka 'long int (*)(int,  const void *, long unsigned int)'} [-Wincompatible-pointer-types]
+   40 | #define BUFFER_INIT(op,fd,buf,len) { (char*)(buf), 0, 0, (len), (op), NULL, NULL, (fd) }
+      |                                                                 ^
+buffer/buffer_1small.c:5:20: note: in expansion of macro 'BUFFER_INIT'
+    5 | static buffer it = BUFFER_INIT(write,1,buffer_1_space,sizeof buffer_1_space);
+      |                    ^~~~~~~~~~~
+./buffer.h:40:65: note: (near initialization for 'it.op')
+buffer/buffer_1small.c:5:20: note: in expansion of macro 'BUFFER_INIT'
+    5 | static buffer it = BUFFER_INIT(write,1,buffer_1_space,sizeof buffer_1_space);
+      |                    ^~~~~~~~~~~
+In file included from buffer/buffer_1small.c:1:
+/usr/include/unistd.h:378:16: note: 'write' declared here
+  378 | extern ssize_t write (int __fd, const void *__buf, size_t __n) __wur
+      |                ^~~~~
+make: *** [GNUmakefile:1186: buffer_1small.o] Error 1
+emperor-build: libowfat: build failed

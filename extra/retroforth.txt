@@ -1,0 +1,124 @@
+status: failed
+version: 2025.08-1
+failed at: test in a clean system
+
+   + 370 tokens from interface/ll.retro
+   + 148 tokens from interface/dedup.retro
+   + 1514 tokens from interface/stack-comments.retro
+   + 921 tokens from interface/sources.retro
+   + 338 tokens from interface/devices.retro
+   + 1541 tokens from interface/floatingpoint.retro
+   + 708 tokens from interface/filesystem.retro
+   + 353 tokens from interface/unix.retro
+   + 29 tokens from interface/rng.retro
+   + 205 tokens from interface/clock.retro
+   + 274 tokens from interface/scripting.retro
+   + 297 tokens from interface/sockets.retro
+   + 93 tokens from interface/multicore.retro
+   + 74 tokens from interface/ffi.retro
+   + 147 tokens from interface/unsigned.retro
+   + 68 tokens from interface/future.retro
+   + 86 tokens from interface/block.retro
+   + 0 tokens from interface/deprecated.retro
+   + 108 tokens from interface/error.retro
+   + 20 tokens from interface/final.retro
+   + 121 tokens from interface/library.retro
+   + 2036 tokens from interface/descriptions.retro
+   + 182 tokens from interface/retro-unix.retro
+New Image Size: 69239
+MAX SP: 15, RP: 110
+./bin/retro-embedimage rre.image >vm/nga-c/image.c
+cd vm/nga-c && cc -DMAKEFILE_CONFIG -DENABLE_FLOATS -DENABLE_FILES -DENABLE_UNIX -DENABLE_RNG -DENABLE_CLOCK -DENABLE_SCRIPTING -DENABLE_SIGNALS -DENABLE_MULTICORE -DENABLE_ERROR -DENABLE_UNSIGNED -DENABLE_MALLOC -DENABLE_BLOCKS -DENABLE_IOCTL -DNEEDS_STRL -O2 -pipe  -o ../../bin/retro retro.c -lm -ldl
+cd package && ../bin/retro -u rre.image -f list.forth
+./bin/retro-embedimage rre.image >vm/nga-c/image.c
+rm rre.image
+cd vm/nga-c && cc -DMAKEFILE_CONFIG -DENABLE_FLOATS -DENABLE_FILES -DENABLE_UNIX -DENABLE_RNG -DENABLE_CLOCK -DENABLE_SCRIPTING -DENABLE_SIGNALS -DENABLE_MULTICORE -DENABLE_ERROR -DENABLE_UNSIGNED -DENABLE_MALLOC -DENABLE_BLOCKS -DENABLE_IOCTL -DNEEDS_STRL -O2 -pipe  -o ../../bin/retro retro.c -lm -ldl
+mkdir -p bin
+cp tools/retro-document.sh bin/retro-document
+install -m 755 -d -- /build/work/retroforth/stage/usr/share/RETRO12
+install -m 755 -d -- /build/work/retroforth/stage/usr/share/doc/RETRO12
+install -m 755 -d -- /build/work/retroforth/stage/usr/share/examples/RETRO12
+install -m 755 -d -- /build/work/retroforth/stage/usr/man/man1
+install -c -m 644 tools/glossary.retro /build/work/retroforth/stage/usr/share/RETRO12/glossary.retro
+install -c -m 644 README.md /build/work/retroforth/stage/usr/share/doc/RETRO12/README.md
+install -c -m 644 man/retro.1 /build/work/retroforth/stage/usr/man/man1/retro.1
+cp -fpR example /build/work/retroforth/stage/usr/share/examples/RETRO12
+install -c -m 644 ngaImage /build/work/retroforth/stage/usr/share/RETRO12/ngaImage
+install -c -m 644 RELEASE-NOTES /build/work/retroforth/stage/usr/share/doc/RETRO12/RELEASE-NOTES
+install -c -m 644 man/retro-embedimage.1 /build/work/retroforth/stage/usr/man/man1/retro-embedimage.1
+cp -fpR tests /build/work/retroforth/stage/usr/share/RETRO12/
+install -c -m 644 doc/RETRO-Book.md /build/work/retroforth/stage/usr/share/doc/RETRO12/RETRO-Book.md
+install -c -m 644 man/retro-extend.1 /build/work/retroforth/stage/usr/man/man1/retro-extend.1
+install -c -m 644 doc/words.tsv /build/work/retroforth/stage/usr/share/doc/RETRO12/words.tsv
+install -c -m 644 man/retro-describe.1 /build/work/retroforth/stage/usr/man/man1/retro-describe.1
+install -c -m 644 doc/words.tsv /build/work/retroforth/stage/usr/share/RETRO12/words.tsv
+install -c -m 644 man/retro-document.1 /build/work/retroforth/stage/usr/man/man1/retro-document.1
+install -c -m 644 man/retro-muri.1 /build/work/retroforth/stage/usr/man/man1/retro-muri.1
+install -c -m 644 man/retro-unu.1 /build/work/retroforth/stage/usr/man/man1/retro-unu.1
+install -c -m 644 man/retro-tags.1 /build/work/retroforth/stage/usr/man/man1/retro-tags.1
+install -c -m 644 man/retro-locate.1 /build/work/retroforth/stage/usr/man/man1/retro-locate.1
+Wrote 1601 cells to ngaImage
+Initial Image Size: 2048
+   + 5390 tokens from image/retro.forth
+   + 3 tokens from image/build.retro
+New Image Size: 13827
+MAX SP: 23, RP: 67
+cp ngaImage rre.image
+./bin/retro-extend rre.image interface/ll.retro interface/dedup.retro interface/stack-comments.retro interface/sources.retro interface/devices.retro interface/floatingpoint.retro interface/filesystem.retro interface/unix.retro interface/rng.retro interface/clock.retro interface/scripting.retro interface/sockets.retro interface/multicore.retro interface/ffi.retro interface/unsigned.retro interface/
+Initial Image Size: 13827
+   + 370 tokens from interface/ll.retro
+   + 148 tokens from interface/dedup.retro
+   + 1514 tokens from interface/stack-comments.retro
+   + 921 tokens from interface/sources.retro
+   + 338 tokens from interface/devices.retro
+   + 1541 tokens from interface/floatingpoint.retro
+   + 708 tokens from interface/filesystem.retro
+   + 353 tokens from interface/unix.retro
+   + 29 tokens from interface/rng.retro
+   + 205 tokens from interface/clock.retro
+   + 274 tokens from interface/scripting.retro
+   + 297 tokens from interface/sockets.retro
+   + 93 tokens from interface/multicore.retro
+   + 74 tokens from interface/ffi.retro
+   + 147 tokens from interface/unsigned.retro
+   + 68 tokens from interface/future.retro
+   + 86 tokens from interface/block.retro
+   + 0 tokens from interface/deprecated.retro
+   + 108 tokens from interface/error.retro
+   + 20 tokens from interface/final.retro
+   + 121 tokens from interface/library.retro
+   + 2036 tokens from interface/descriptions.retro
+   + 182 tokens from interface/retro-unix.retro
+New Image Size: 69239
+MAX SP: 15, RP: 110
+./bin/retro-embedimage rre.image >vm/nga-c/image.c
+cd vm/nga-c && cc -DMAKEFILE_CONFIG -DENABLE_FLOATS -DENABLE_FILES -DENABLE_UNIX -DENABLE_RNG -DENABLE_CLOCK -DENABLE_SCRIPTING -DENABLE_SIGNALS -DENABLE_MULTICORE -DENABLE_ERROR -DENABLE_UNSIGNED -DENABLE_MALLOC -DENABLE_BLOCKS -DENABLE_IOCTL -DNEEDS_STRL -O2 -pipe  -o ../../bin/retro retro.c -lm -ldl
+cd package && ../bin/retro -u rre.image -f list.forth
+./bin/retro-embedimage rre.image >vm/nga-c/image.c
+rm rre.image
+cd vm/nga-c && cc -DMAKEFILE_CONFIG -DENABLE_FLOATS -DENABLE_FILES -DENABLE_UNIX -DENABLE_RNG -DENABLE_CLOCK -DENABLE_SCRIPTING -DENABLE_SIGNALS -DENABLE_MULTICORE -DENABLE_ERROR -DENABLE_UNSIGNED -DENABLE_MALLOC -DENABLE_BLOCKS -DENABLE_IOCTL -DNEEDS_STRL -O2 -pipe  -o ../../bin/retro retro.c -lm -ldl
+install -m 755 -d -- /build/work/retroforth/stage/usr/bin
+install -c -m 755 bin/retro-embedimage /build/work/retroforth/stage/usr/bin/retro-embedimage
+install -c -m 755 bin/retro-extend /build/work/retroforth/stage/usr/bin/retro-extend
+install -c -m 755 bin/retro-muri /build/work/retroforth/stage/usr/bin/retro-muri
+install -c -m 755 bin/retro /build/work/retroforth/stage/usr/bin/retro
+install -c -m 755 bin/retro-unu /build/work/retroforth/stage/usr/bin/retro-unu
+install -c -m 755 bin/retro-describe /build/work/retroforth/stage/usr/bin/retro-describe
+install -c -m 755 bin/retro-document /build/work/retroforth/stage/usr/bin/retro-document
+install -c -m 755 example/retro-tags.retro /build/work/retroforth/stage/usr/bin/retro-tags
+install -c -m 755 example/retro-locate.retro /build/work/retroforth/stage/usr/bin/retro-locate
+/build/output/retroforth-2025.08-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  retroforth 2025.08-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing retroforth 2025.08-1
+Installed without conflicts.
+missing program: /usr/bin/retro-document needs /bin/sh
+missing program: /usr/bin/retro-tags needs /bin/sh
+missing program: /usr/share/RETRO12/tests/instructions.sh needs /bin/sh
+missing program: /usr/share/examples/RETRO12/example/edit.retro needs /bin/sh
+missing program: /usr/share/examples/RETRO12/example/retro-tags.retro needs /bin/sh
+missing program: /usr/share/examples/RETRO12/example/roo.retro needs /bin/sh
+Add the packages with these files to depends.

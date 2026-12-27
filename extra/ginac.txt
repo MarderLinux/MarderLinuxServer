@@ -4,36 +4,36 @@ failed at: test in a clean system
 
 [54/88] Building CXX object ginac/CMakeFiles/ginac.dir/polynomial/remainder.cpp.o
 [55/88] Building CXX object ginac/CMakeFiles/ginac.dir/polynomial/primpart_content.cpp.o
-[56/88] Building CXX object ginac/CMakeFiles/ginac.dir/polynomial/pgcd.cpp.o
-[57/88] Building CXX object ginac/CMakeFiles/ginac.dir/print.cpp.o
+[56/88] Building CXX object ginac/CMakeFiles/ginac.dir/print.cpp.o
+[57/88] Building CXX object ginac/CMakeFiles/ginac.dir/polynomial/pgcd.cpp.o
 [58/88] Building CXX object ginac/CMakeFiles/ginac.dir/registrar.cpp.o
 [59/88] Building CXX object ginac/CMakeFiles/ginac.dir/relational.cpp.o
 [60/88] Building CXX object ginac/CMakeFiles/ginac.dir/remember.cpp.o
 [61/88] Building CXX object ginac/CMakeFiles/ginac.dir/power.cpp.o
 [62/88] Building CXX object ginac/CMakeFiles/ginac.dir/symbol.cpp.o
 [63/88] Building CXX object ginac/CMakeFiles/ginac.dir/symmetry.cpp.o
-[64/88] Building CXX object ginac/CMakeFiles/ginac.dir/pseries.cpp.o
-[65/88] Building CXX object ginac/CMakeFiles/ginac.dir/utils.cpp.o
+[64/88] Building CXX object ginac/CMakeFiles/ginac.dir/utils.cpp.o
+[65/88] Building CXX object ginac/CMakeFiles/ginac.dir/pseries.cpp.o
 [66/88] Building CXX object ginac/CMakeFiles/ginac.dir/wildcard.cpp.o
-[67/88] Building CXX object tools/CMakeFiles/viewgar.dir/viewgar.cpp.o
-[68/88] Building CXX object ginac/CMakeFiles/ginac.dir/tensor.cpp.o
-[69/88] Linking CXX shared library ginac/libginac.so.13.1.2
-[70/88] Creating library symlink ginac/libginac.so.13 ginac/libginac.so
-[71/88] [BISON][ginsh_parser] Building parser with bison 3.8.2
-[72/88] [FLEX][ginsh_lexer] Building scanner with flex 2.6.4
-[73/88] Generating ginsh_fcn_help.h
-[74/88] Generating ginsh_op_help.h
+[67/88] Building CXX object ginac/CMakeFiles/ginac.dir/tensor.cpp.o
+[68/88] Linking CXX shared library ginac/libginac.so.13.1.2
+[69/88] Creating library symlink ginac/libginac.so.13 ginac/libginac.so
+[70/88] [BISON][ginsh_parser] Building parser with bison 3.8.2
+[71/88] [FLEX][ginsh_lexer] Building scanner with flex 2.6.4
+[72/88] Generating ginsh_fcn_help.h
+[73/88] Generating ginsh_op_help.h
+[74/88] Building CXX object tools/CMakeFiles/viewgar.dir/viewgar.cpp.o
 [75/88] Building CXX object doc/examples/CMakeFiles/compile1.dir/compile1.cpp.o
 [76/88] Building CXX object doc/examples/CMakeFiles/archive1.dir/archive1.cpp.o
 [77/88] Building CXX object doc/examples/CMakeFiles/compile3.dir/compile3.cpp.o
 [78/88] Building CXX object ginsh/CMakeFiles/ginsh.dir/ginsh_lexer.cpp.o
 [79/88] Linking CXX executable tools/viewgar
 [80/88] Linking CXX executable doc/examples/archive1
-[81/88] Building CXX object doc/examples/CMakeFiles/mystring.dir/mystring.cpp.o
-[82/88] Linking CXX executable doc/examples/compile1
-[83/88] Building CXX object doc/examples/CMakeFiles/derivative.dir/derivative.cpp.o
-[84/88] Linking CXX executable doc/examples/compile3
-[85/88] Linking CXX executable doc/examples/mystring
+[81/88] Linking CXX executable doc/examples/compile1
+[82/88] Linking CXX executable doc/examples/compile3
+[83/88] Building CXX object doc/examples/CMakeFiles/mystring.dir/mystring.cpp.o
+[84/88] Linking CXX executable doc/examples/mystring
+[85/88] Building CXX object doc/examples/CMakeFiles/derivative.dir/derivative.cpp.o
 [86/88] Linking CXX executable doc/examples/derivative
 [87/88] Building CXX object ginsh/CMakeFiles/ginsh.dir/ginsh_parser.cpp.o
 [88/88] Linking CXX executable ginsh/ginsh

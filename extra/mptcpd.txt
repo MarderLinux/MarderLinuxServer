@@ -1,0 +1,124 @@
+status: failed
+version: 0.14-1
+failed at: test in a clean system
+
+libtool: install: (cd /build/work/mptcpd/stage/usr/lib/mptcpize && { ln -s -f libmptcpwrap.so.0.0.1 libmptcpwrap.so || { rm -f libmptcpwrap.so && ln -s libmptcpwrap.so.0.0.1 libmptcpwrap.so; }; })
+libtool: install: /usr/bin/install -c .libs/mptcpd /build/work/mptcpd/stage/usr/bin/mptcpd
+libtool: install: /usr/bin/install -c .libs/libmptcpwrap.lai /build/work/mptcpd/stage/usr/lib/mptcpize/libmptcpwrap.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/mptcpize'
+libtool: install: /usr/bin/install -c mptcpize /build/work/mptcpd/stage/usr/bin/mptcpize
+make[2]: Leaving directory '/build/work/mptcpd/build/src'
+make[1]: Leaving directory '/build/work/mptcpd/build/src'
+Making install in plugins
+make[1]: Entering directory '/build/work/mptcpd/build/plugins'
+Making install in path_managers
+make[2]: Entering directory '/build/work/mptcpd/build/plugins/path_managers'
+make[3]: Entering directory '/build/work/mptcpd/build/plugins/path_managers'
+for dir in "/build/work/mptcpd/stage/usr/lib/mptcpd"; do \
+  test -z "$dir" || /usr/bin/mkdir -p "$dir"; \
+done
+make[3]: Nothing to be done for 'install-data-am'.
+chmod o-w /build/work/mptcpd/stage/usr/lib/mptcpd
+ /usr/bin/mkdir -p '/build/work/mptcpd/stage/usr/lib/mptcpd'
+ /bin/sh ../../libtool   --mode=install /usr/bin/install -c   addr_adv.la sspi.la '/build/work/mptcpd/stage/usr/lib/mptcpd'
+libtool: warning: relinking 'addr_adv.la'
+libtool: install: (cd /build/work/mptcpd/build/plugins/path_managers; /bin/sh "/build/work/mptcpd/build/libtool"  --silent --tag CC --mode=relink gcc -Wall -O2 -pipe -fvisibility=hidden -Wextra -Werror -pedantic -fstack-protector-strong -Wformat=2 -no-undefined -module -avoid-version -lell -Wl,-z,noexecstack -Wl,-z,now -Wl,-z,relro -o addr_adv.la -rpath /usr/lib/mptcpd addr_adv_la-addr_adv.lo ../.
+libtool: install: /usr/bin/install -c .libs/addr_adv.soT /build/work/mptcpd/stage/usr/lib/mptcpd/addr_adv.so
+libtool: install: /usr/bin/install -c .libs/addr_adv.lai /build/work/mptcpd/stage/usr/lib/mptcpd/addr_adv.la
+libtool: warning: relinking 'sspi.la'
+libtool: install: (cd /build/work/mptcpd/build/plugins/path_managers; /bin/sh "/build/work/mptcpd/build/libtool"  --silent --tag CC --mode=relink gcc -Wall -O2 -pipe -fvisibility=hidden -Wextra -Werror -pedantic -fstack-protector-strong -Wformat=2 -no-undefined -module -avoid-version -lell -Wl,-z,noexecstack -Wl,-z,now -Wl,-z,relro -o sspi.la -rpath /usr/lib/mptcpd sspi_la-sspi.lo ../../lib/libmpt
+libtool: install: /usr/bin/install -c .libs/sspi.soT /build/work/mptcpd/stage/usr/lib/mptcpd/sspi.so
+libtool: install: /usr/bin/install -c .libs/sspi.lai /build/work/mptcpd/stage/usr/lib/mptcpd/sspi.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/mptcpd'
+make  install-exec-hook
+make[4]: Entering directory '/build/work/mptcpd/build/plugins/path_managers'
+../../scripts/check-permissions /build/work/mptcpd/stage/usr/lib/mptcpd
+make[4]: Leaving directory '/build/work/mptcpd/build/plugins/path_managers'
+make[3]: Leaving directory '/build/work/mptcpd/build/plugins/path_managers'
+make[2]: Leaving directory '/build/work/mptcpd/build/plugins/path_managers'
+make[2]: Entering directory '/build/work/mptcpd/build/plugins'
+make[3]: Entering directory '/build/work/mptcpd/build/plugins'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/mptcpd/build/plugins'
+make[2]: Leaving directory '/build/work/mptcpd/build/plugins'
+make[1]: Leaving directory '/build/work/mptcpd/build/plugins'
+Making install in tests
+make[1]: Entering directory '/build/work/mptcpd/build/tests'
+Making install in lib
+make[2]: Entering directory '/build/work/mptcpd/build/tests/lib'
+make[3]: Entering directory '/build/work/mptcpd/build/tests/lib'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/mptcpd/build/tests/lib'
+make[2]: Leaving directory '/build/work/mptcpd/build/tests/lib'
+Making install in plugins
+make[2]: Entering directory '/build/work/mptcpd/build/tests/plugins'
+Making install in bad
+make[3]: Entering directory '/build/work/mptcpd/build/tests/plugins/bad'
+make[4]: Entering directory '/build/work/mptcpd/build/tests/plugins/bad'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/mptcpd/build/tests/plugins/bad'
+make[3]: Leaving directory '/build/work/mptcpd/build/tests/plugins/bad'
+Making install in noop
+make[3]: Entering directory '/build/work/mptcpd/build/tests/plugins/noop'
+make[4]: Entering directory '/build/work/mptcpd/build/tests/plugins/noop'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/mptcpd/build/tests/plugins/noop'
+make[3]: Leaving directory '/build/work/mptcpd/build/tests/plugins/noop'
+Making install in priority
+make[3]: Entering directory '/build/work/mptcpd/build/tests/plugins/priority'
+make[4]: Entering directory '/build/work/mptcpd/build/tests/plugins/priority'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/mptcpd/build/tests/plugins/priority'
+make[3]: Leaving directory '/build/work/mptcpd/build/tests/plugins/priority'
+Making install in security
+make[3]: Entering directory '/build/work/mptcpd/build/tests/plugins/security'
+make[4]: Entering directory '/build/work/mptcpd/build/tests/plugins/security'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/mptcpd/build/tests/plugins/security'
+make[3]: Leaving directory '/build/work/mptcpd/build/tests/plugins/security'
+make[3]: Entering directory '/build/work/mptcpd/build/tests/plugins'
+make[4]: Entering directory '/build/work/mptcpd/build/tests/plugins'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/mptcpd/build/tests/plugins'
+make[3]: Leaving directory '/build/work/mptcpd/build/tests/plugins'
+make[2]: Leaving directory '/build/work/mptcpd/build/tests/plugins'
+make[2]: Entering directory '/build/work/mptcpd/build/tests'
+make[3]: Entering directory '/build/work/mptcpd/build/tests'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/mptcpd/build/tests'
+make[2]: Leaving directory '/build/work/mptcpd/build/tests'
+make[1]: Leaving directory '/build/work/mptcpd/build/tests'
+Making install in scripts
+make[1]: Entering directory '/build/work/mptcpd/build/scripts'
+make[2]: Entering directory '/build/work/mptcpd/build/scripts'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/mptcpd/stage/usr/lib'
+ /usr/bin/install -c mptcp-get-debug '/build/work/mptcpd/stage/usr/lib'
+make[2]: Leaving directory '/build/work/mptcpd/build/scripts'
+make[1]: Leaving directory '/build/work/mptcpd/build/scripts'
+make[1]: Entering directory '/build/work/mptcpd/build'
+make[2]: Entering directory '/build/work/mptcpd/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/mptcpd/build'
+make[1]: Leaving directory '/build/work/mptcpd/build'
+/build/output/mptcpd-0.14-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ell 0.83-1
+  gcc-libs 16.2.0-1
+  mptcpd 0.14-1
+3 packages, 1.7 MB to fetch at most
+Installing ell 0.83-1
+Installing gcc-libs 16.2.0-1
+Installing mptcpd 0.14-1
+Installed without conflicts.
+missing program: /usr/lib/mptcp-get-debug needs /bin/sh
+Add the packages with these files to depends.

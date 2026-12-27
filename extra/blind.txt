@@ -1,0 +1,15 @@
+status: ok
+version: 1.1-1
+package: blind-1.1-1-x86_64.emperor.tar.zst, 105209 bytes, 77 files
+program: /usr/bin/blind-arithm --version gives 1: usage: /usr/bin/blind-arithm [-axyz] operation right-hand-stream
+program: /usr/bin/blind-colour-ciexyz --version gives 1: usage: /usr/bin/blind-colour-ciexyz (X Y Z | Y)
+program: /usr/bin/blind-colour-srgb --version gives 1: usage: /usr/bin/blind-colour-srgb [-d depth] [-l] red green blue
+program: /usr/bin/blind-compress --version gives 1: usage: /usr/bin/blind-compress 
+program: /usr/bin/blind-concat --version gives 1: usage: /usr/bin/blind-concat [-o output-file [-j jobs]] first-stream ... last-stream
+program: /usr/bin/blind-crop --version gives 1: usage: /usr/bin/blind-crop [-s | -S | -t] width height left top
+program: /usr/bin/blind-cut --version gives 1: usage: /usr/bin/blind-cut start-point (end-point | 'end') file
+program: /usr/bin/blind-decompress --version gives 1: usage: /usr/bin/blind-decompress 
+program: /usr/bin/blind-dissolve --version gives 1: usage: /usr/bin/blind-dissolve [-r]
+program: /usr/bin/blind-extend --version gives 1: usage: /usr/bin/blind-extend [-l left] [-r right] [-a above] [-b below] [-t]
+program: /usr/bin/blind-flip --version gives 1: usage: /usr/bin/blind-flip 
+program: /usr/bin/blind-flop --version gives 1: usage: /usr/bin/blind-flop 

@@ -1,0 +1,12 @@
+status: failed
+version: 2.2.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+gcc -O3 -finline-functions -fomit-frame-pointer -DNDEBUG -fno-strict-aliasing --param max-inline-insns-single=1800 -Wmissing-prototypes -Wall  -std=c99 -DDSFMT_MEXP=19937 -o test-std-M19937 dSFMT.c test.c
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: dsfmt: build failed

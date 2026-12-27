@@ -1,124 +1,15 @@
-status: failed
+status: ok
 version: 3.3.120-1
-failed at: build
-
-menu.c:8396:50: error: initialization of 'void (*)(void)' from incompatible pointer type 'void (*)(void *, guint,  GtkWidget *)' {aka 'void (*)(void *, unsigned int,  struct _GtkWidget *)'} [-Wincompatible-pointer-types]
- 8396 |     WAVE_GTKIFE("/Open Source Definition", NULL, menu_open_hierarchy_source, WV_MENU_OPENHS, "<Item>"),
-      |                                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:8396:50: note: (near initialization for 'popmenu_items[65].callback')
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:6081:6: note: 'menu_open_hierarchy_source' declared here
- 6081 | void menu_open_hierarchy_source(gpointer null_data, guint callback_action, GtkWidget *widget)
-      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~
-menu.c:8397:53: error: initialization of 'void (*)(void)' from incompatible pointer type 'void (*)(void *, guint,  GtkWidget *)' {aka 'void (*)(void *, unsigned int,  struct _GtkWidget *)'} [-Wincompatible-pointer-types]
- 8397 |     WAVE_GTKIFE("/Open Source Instantiation", NULL, menu_open_hierarchy_isource, WV_MENU_OPENIHS, "<Item>"),
-      |                                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:8397:53: note: (near initialization for 'popmenu_items[66].callback')
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:6086:6: note: 'menu_open_hierarchy_isource' declared here
- 6086 | void menu_open_hierarchy_isource(gpointer null_data, guint callback_action, GtkWidget *widget)
-      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~
-menu.c:8400:44: error: initialization of 'void (*)(void)' from incompatible pointer type 'void (*)(void *, guint,  GtkWidget *)' {aka 'void (*)(void *, unsigned int,  struct _GtkWidget *)'} [-Wincompatible-pointer-types]
- 8400 |     WAVE_GTKIFE("/Trace Properties", NULL, menu_showchangeall, WV_MENU_ESCFH, "<Item>"),
-      |                                            ^~~~~~~~~~~~~~~~~~
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:8400:44: note: (near initialization for 'popmenu_items[68].callback')
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:4182:1: note: 'menu_showchangeall' declared here
- 4182 | menu_showchangeall(gpointer null_data, guint callback_action, GtkWidget *widget)
-      | ^~~~~~~~~~~~~~~~~~
-menu.c:8468:49: error: initialization of 'void (*)(void)' from incompatible pointer type 'void (*)(void *, guint,  GtkWidget *)' {aka 'void (*)(void *, unsigned int,  struct _GtkWidget *)'} [-Wincompatible-pointer-types]
- 8468 |     WAVE_GTKIFE("/Recurse Import/Append", NULL, menu_recurse_import, WV_RECURSE_APPEND, "<Item>"),
-      |                                                 ^~~~~~~~~~~~~~~~~~~
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:8468:49: note: (near initialization for 'sst_popmenu_items[0].callback')
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:6104:6: note: 'menu_recurse_import' declared here
- 6104 | void menu_recurse_import(gpointer null_data, guint callback_action, GtkWidget *widget)
-      |      ^~~~~~~~~~~~~~~~~~~
-menu.c:8469:49: error: initialization of 'void (*)(void)' from incompatible pointer type 'void (*)(void *, guint,  GtkWidget *)' {aka 'void (*)(void *, unsigned int,  struct _GtkWidget *)'} [-Wincompatible-pointer-types]
- 8469 |     WAVE_GTKIFE("/Recurse Import/Insert", NULL, menu_recurse_import, WV_RECURSE_INSERT, "<Item>"),
-      |                                                 ^~~~~~~~~~~~~~~~~~~
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:8469:49: note: (near initialization for 'sst_popmenu_items[1].callback')
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:6104:6: note: 'menu_recurse_import' declared here
- 6104 | void menu_recurse_import(gpointer null_data, guint callback_action, GtkWidget *widget)
-      |      ^~~~~~~~~~~~~~~~~~~
-menu.c:8470:50: error: initialization of 'void (*)(void)' from incompatible pointer type 'void (*)(void *, guint,  GtkWidget *)' {aka 'void (*)(void *, unsigned int,  struct _GtkWidget *)'} [-Wincompatible-pointer-types]
- 8470 |     WAVE_GTKIFE("/Recurse Import/Replace", NULL, menu_recurse_import, WV_RECURSE_REPLACE, "<Item>"),
-      |                                                  ^~~~~~~~~~~~~~~~~~~
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:8470:50: note: (near initialization for 'sst_popmenu_items[2].callback')
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:6104:6: note: 'menu_recurse_import' declared here
- 6104 | void menu_recurse_import(gpointer null_data, guint callback_action, GtkWidget *widget)
-      |      ^~~~~~~~~~~~~~~~~~~
-menu.c:8473:50: error: initialization of 'void (*)(void)' from incompatible pointer type 'void (*)(void *, guint,  GtkWidget *)' {aka 'void (*)(void *, unsigned int,  struct _GtkWidget *)'} [-Wincompatible-pointer-types]
- 8473 |     WAVE_GTKIFE("/Open Source Definition", NULL, menu_open_sst_hierarchy_source, WV_MENU_OPENHS, "<Item>"),
-      |                                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:8473:50: note: (near initialization for 'sst_popmenu_items[3].callback')
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:6092:6: note: 'menu_open_sst_hierarchy_source' declared here
- 6092 | void menu_open_sst_hierarchy_source(gpointer null_data, guint callback_action, GtkWidget *widget)
-      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-menu.c:8474:53: error: initialization of 'void (*)(void)' from incompatible pointer type 'void (*)(void *, guint,  GtkWidget *)' {aka 'void (*)(void *, unsigned int,  struct _GtkWidget *)'} [-Wincompatible-pointer-types]
- 8474 |     WAVE_GTKIFE("/Open Source Instantiation", NULL, menu_open_sst_hierarchy_isource, WV_MENU_OPENIHS, "<Item>"),
-      |                                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:8474:53: note: (near initialization for 'sst_popmenu_items[4].callback')
-gtk23compat.h:55:37: note: in definition of macro 'WAVE_GTKIFE'
-   55 | #define WAVE_GTKIFE(a,b,c,d,e) {a,b,c,d,e,NULL}
-      |                                     ^
-menu.c:6097:6: note: 'menu_open_sst_hierarchy_isource' declared here
- 6097 | void menu_open_sst_hierarchy_isource(gpointer null_data, guint callback_action, GtkWidget *widget)
-      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-mv -f .deps/main.Tpo .deps/main.Po
-gcc -DHAVE_CONFIG_H -I. -I..    -I./.. -I./helpers  -I/usr/include/gtk-3.0 -I/usr/include/pango-1.0 -I/usr/include/cairo -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/at-spi2-atk/2.0 -I/usr/include/at-spi-2.0 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/usr/include/atk-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman
-make[4]: *** [Makefile:629: menu.o] Error 1
-make[4]: *** Waiting for unfinished jobs....
-mv -f .deps/mouseover.Tpo .deps/mouseover.Po
-mv -f .deps/pagebuttons.Tpo .deps/pagebuttons.Po
-mv -f .deps/mouseover_sigs.Tpo .deps/mouseover_sigs.Po
-make[4]: Leaving directory '/build/work/gtkwave/build/src'
-make[3]: *** [Makefile:705: all-recursive] Error 1
-make[3]: Leaving directory '/build/work/gtkwave/build/src'
-make[2]: *** [Makefile:454: all] Error 2
-make[2]: Leaving directory '/build/work/gtkwave/build/src'
-make[1]: *** [Makefile:413: all-recursive] Error 1
-make[1]: Leaving directory '/build/work/gtkwave/build'
-make: *** [Makefile:353: all] Error 2
-emperor-build: gtkwave: build failed
+package: gtkwave-3.3.120-1-x86_64.emperor.tar.zst, 2565452 bytes, 98 files
+program: /usr/bin/evcd2vcd --version gives 0: /usr/bin/evcd2vcd: unrecognized option '--version'
+program: /usr/bin/fst2vcd --version gives 0: /usr/bin/fst2vcd: unrecognized option '--version'
+program: /usr/bin/fstminer --version gives 0: /usr/bin/fstminer: unrecognized option '--version'
+program: /usr/bin/gtkwave --version gives 0: Could not initialize GTK!  Is DISPLAY env var/xhost set?
+program: /usr/bin/lxt2miner --version gives 0: /usr/bin/lxt2miner: unrecognized option '--version'
+program: /usr/bin/lxt2vcd --version gives 0: /usr/bin/lxt2vcd: unrecognized option '--version'
+program: /usr/bin/rtlbrowse --version gives 255: *** Could not open '--version'
+program: /usr/bin/shmidcat --version gives 255: Could not open '--version', exiting.
+program: /usr/bin/twinwave --version gives 255: Could not initialize GTK!  Is DISPLAY env var/xhost set?
+program: /usr/bin/vcd2fst --version gives 0: /usr/bin/vcd2fst: unrecognized option '--version'
+program: /usr/bin/vcd2lxt --version gives 0: Usage:
+program: /usr/bin/vcd2lxt2 --version gives 0: /usr/bin/vcd2lxt2: unrecognized option '--version'

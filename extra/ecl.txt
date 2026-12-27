@@ -1,5 +1,5 @@
 status: ok
 version: 24.5.10-1
-package: ecl-24.5.10-1-x86_64.emperor.tar.zst, 4236890 bytes, 296 files
+package: ecl-24.5.10-1-x86_64.emperor.tar.zst, 4236715 bytes, 296 files
 program: /usr/bin/ecl --version gives 0: ECL 24.5.10
 program: /usr/bin/ecl-config --version gives 0: /usr/bin/ecl-config: line 6: cat: command not found

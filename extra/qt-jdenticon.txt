@@ -1,0 +1,3 @@
+status: ok
+version: 0.3.1-1
+package: qt-jdenticon-0.3.1-1-x86_64.emperor.tar.zst, 41118 bytes, 2 files

@@ -1,0 +1,4 @@
+status: ok
+version: 0.4.6-1
+package: hyprwayland-scanner-0.4.6-1-x86_64.emperor.tar.zst, 113492 bytes, 5 files
+program: /usr/bin/hyprwayland-scanner --version gives 0: 0.4.6

@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.0-1
+package: wlopm-1.0.0-1-x86_64.emperor.tar.zst, 20639 bytes, 4 files
+program: /usr/bin/wlopm --version gives 0: wlopm version 1.0.0
