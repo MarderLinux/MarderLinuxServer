@@ -1,0 +1,8 @@
+glibc
+curl
+gnutls
+libgcrypt
+ncurses
+zlib
+zstd
+cjson
