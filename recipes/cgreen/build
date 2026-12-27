@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/remove-git-check.patch"
+patch -Np1 -i "$recipe/cmake-fortify-headers.patch"
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TESTING=OFF -DCGREEN_WITH_LIBXML2=ON -DCGREEN_WITH_UNIT_TESTS=ON -DCGREEN_WITH_XML=ON -DCGREEN_WITH_STATIC_LIBRARY=OFF
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build
