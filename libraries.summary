@@ -1,5 +1,5 @@
-commit 8c028a7203f8c544395f8b74d8bf7e1a5a2d4e4f
-ok 188, failed 0
+commit efffcbe345e2f11b671679dc5be9836e5b734167
+ok 193, failed 0
 
 ok abseil-cpp 20260817.0-1 
 ok argon2 20190702-1 
@@ -8,11 +8,14 @@ ok aws-c-auth 1.0.4-1
 ok aws-c-cal 1.0.0-1 
 ok aws-c-common 1.0.3-1 
 ok aws-c-compression 1.0.0-1 
+ok aws-c-event-stream 1.0.0-1 
 ok aws-c-http 1.2.0-1 
 ok aws-c-io 1.1.2-1 
 ok aws-c-mqtt 1.1.2-1 
+ok aws-c-s3 1.5.2-1 
 ok aws-c-sdkutils 1.0.1-1 
 ok aws-checksums 1.0.1-1 
+ok aws-crt-cpp 0.44.2-1 
 ok blosc 1.21.7-1 
 ok boehm-gc 8.2.12-1 
 ok box2d 2.4.2-1 
@@ -112,6 +115,7 @@ ok libplist 2.7.0-2
 ok libpsl 0.21.5-4 
 ok librevenge 0.0.6-3 
 ok libsamplerate 0.2.2-1 
+ok libsecp256k1 0.5.0-1 
 ok libserialport 0.1.2-1 
 ok libsigc++ 3.8.1-1 
 ok libsigsegv 2.16-1 
@@ -121,6 +125,7 @@ ok libssh2 1.11.1-1
 ok libtatsu 1.0.5-1 
 ok libthai 0.1.30-1 
 ok libtheora 1.2.0-1 
+ok libtommath 1.3.0-1 
 ok libunwind 1.8.3-2 
 ok libusbmuxd 2.1.1-1 
 ok libvdpau 1.5-1 

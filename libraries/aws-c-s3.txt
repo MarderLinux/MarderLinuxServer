@@ -1,0 +1,3 @@
+status: ok
+version: 1.5.2-1
+package: aws-c-s3-1.5.2-1-x86_64.emperor.tar.zst, 171898 bytes, 12 files
