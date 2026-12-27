@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/0001-fix-compile-with-GCC-10.patch"
+patch -Np1 -i "$recipe/format-security.patch"
+patch -Np1 -i "$recipe/gcc14.patch"
+patch -Np1 -i "$recipe/gcc15.patch"
+./configure $options --with-pcap-includes=/usr/include --disable-gtk
+make -j "$JOBS"
+make DESTDIR="$1" install
