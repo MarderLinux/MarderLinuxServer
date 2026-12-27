@@ -1,0 +1,8 @@
+glibc
+gcc-libs
+highway
+brotli
+lcms2
+libjpeg-turbo
+libpng
+zlib

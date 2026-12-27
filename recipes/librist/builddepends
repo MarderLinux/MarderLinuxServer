@@ -1,0 +1,5 @@
+meson
+ninja
+cjson
+mbedtls3
+linux-headers
