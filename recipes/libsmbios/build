@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/fixes.patch"
+patch -Np1 -i "$recipe/python-3.14.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --disable-python
+make -j "$JOBS"
+make DESTDIR="$1" install
