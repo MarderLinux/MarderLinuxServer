@@ -1,0 +1,6 @@
+perl
+perl-crypt-rijndael
+perl-crypt-urandom
+perl-data-float
+perl-http-lite
+perl-params-classify
