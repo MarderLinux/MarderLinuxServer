@@ -1,0 +1,13 @@
+gcc $CFLAGS -o newns newns.c
+lib=$1/usr/lib
+mkdir -p "$1/usr/bin" "$1/usr/share/os-prober" "$lib/os-prober" "$lib/os-probes/mounted" "$lib/os-probes/init" "$lib/linux-boot-probes/mounted" "$1/var/lib/os-prober"
+install -m 755 os-prober linux-boot-prober "$1/usr/bin/"
+install -m 755 newns "$lib/os-prober/"
+install -m 644 common.sh "$1/usr/share/os-prober/"
+install -m 755 os-probes/common/* "$lib/os-probes/"
+install -m 755 os-probes/init/common/* "$lib/os-probes/init/"
+install -m 755 linux-boot-probes/common/* "$lib/linux-boot-probes/"
+for kind in common x86; do
+	cp -r os-probes/mounted/$kind/. "$lib/os-probes/mounted/"
+	cp -r linux-boot-probes/mounted/$kind/. "$lib/linux-boot-probes/mounted/"
+done
