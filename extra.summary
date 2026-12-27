@@ -1,5 +1,5 @@
-commit 63d5f539e9b25cb689e6069498c6402492aa2159
-ok 1673, failed 286
+commit 68396462111f0a011e8f7d2c502fd458a2d6fdfe
+ok 1677, failed 287
 
 failed abook 0.6.2-1 failed at: build
 failed airwindows-lv2 40.0-1 failed at: packages for building
@@ -217,6 +217,7 @@ failed postgresql-uint 1.20260630-1 failed at: build
 failed ppp 2.5.5-1 failed at: test in a clean system
 failed pqmarble 42.0alphagit20230311-1 failed at: build
 failed pstree 2.40-1 failed at: build
+failed python-dbus 1.5.1-1 failed at: check of the recipe
 failed qbittorrent 5.3.1-1 failed at: packages for building
 failed rdma-core 64.0-1 failed at: build
 failed recutils 1.9-1 failed at: test in a clean system
@@ -1644,13 +1645,17 @@ ok putty 0.85-1
 ok pwsafe 0.2.0git20210320-1 
 ok pystring 1.2.0-1 
 ok python-dateutil 4.0.0-1 
+ok python-evdev 2.0.0-1 
 ok python-hatch-fancy-pypi-readme 25.1.0-1 
 ok python-hatch-vcs 0.5.0-1 
 ok python-hatchling 1.33.0-1 
+ok python-magic 0.4.27-1 
 ok python-pip 26.2.1-2 
+ok python-setproctitle 1.3.8-1 
 ok python-setuptools 84.0.0-3 
 ok python-six 1.17.0-1 
 ok python-tzdata 2026.6-1 
+ok python-wheel 0.48.0-1 
 ok python-xlib 0.33-1 
 ok qalculate-gtk 5.11.0-1 
 ok qbe 1.3-1 
