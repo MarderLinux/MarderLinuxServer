@@ -29,7 +29,7 @@ jobs:
     if: needs.list.outputs.groups != '[]'
     name: ${{ matrix.names }}
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
@@ -45,6 +45,21 @@ jobs:
           mkdir results
           # The names are checked by list.py
           sudo bash .github/packages/build.sh /var/tmp/packages "$PWD/results" $NAMES
+      - name: Collect the finished packages
+        if: always()
+        env:
+          INDEX: ${{ strategy.job-index }}
+        run: |
+          mkdir finished
+          sudo test ! -e /var/tmp/packages/finished/sums || sudo tar -cf "finished/packages-$INDEX.tar" -C /var/tmp/packages/finished .
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: always()
+        with:
+          name: finished-${{ strategy.job-index }}
+          path: finished
+          retention-days: 1
+          if-no-files-found: ignore
+          compression-level: 0
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         if: always()
         with:
@@ -57,7 +72,7 @@ jobs:
     needs: [list, build]
     if: always() && needs.list.outputs.groups != '' && needs.list.outputs.groups != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     permissions:
       contents: write
     steps:
@@ -77,3 +92,16 @@ jobs:
         run: |
           mkdir -p new
           bash .github/packages/results.sh new "$BRANCH" "$COMMIT"
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with:
+          pattern: finished-*
+          path: finished
+          merge-multiple: true
+      - name: Offer the unsigned packages for the last check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ github.sha }}
+        run: |
+          ls finished/*.tar || exit 0
+          gh release create "unsigned-$(echo "$COMMIT" | cut -c 1-12)" --repo "$GITHUB_REPOSITORY" --target "$COMMIT" --prerelease \
+            --title "Unsigned test packages" --notes "Not signed and not for use. They are removed after the last check." finished/*.tar

@@ -117,7 +117,7 @@ install_needs() {
 build_package() {
 	rm -rf "$root/build/work" "$root/build/output"
 	mkdir -p "$root/build/work" "$root/build/output"
-	unshare --net timeout 18000 chroot "$root" /usr/bin/env -i HOME=/root TERM=dumb PATH=/usr/bin LC_ALL=C \
+	unshare --net timeout 3000 chroot "$root" /usr/bin/env -i HOME=/root TERM=dumb PATH=/usr/bin LC_ALL=C \
 		JOBS="$(nproc)" SOURCES=/build/sources WORK=/build/work \
 		/usr/bin/bash /build/repo/emperor/emperor-build "/build/repo/recipes/$1" /build/output < /dev/null || return 1
 	mv "$root/build/output/"* "$root/build/packages/"
@@ -150,14 +150,15 @@ try_package() {
 	[ -z "$bad" ] || { echo "Add the packages with these files to depends."; return 1; }
 }
 
-# Not every program knows --version, so this is only for information
+# Not every program knows --version, so this is only for information.
+# What it leaves running in the background ends with it.
 show_programs() {
 	local name path out code
 	for name in $(parts "$1"); do
 		awk -F '\t' '$1 == "f" && $3 ~ "^/usr/bin/" { print $3 }' "$clean/var/lib/emperor/installed/$name/files"
 	done | head -n 12 | while read -r path; do
 		out=$(env -i HOME=/root TERM=dumb PATH=/usr/bin:/usr/sbin LC_ALL=C \
-			unshare --net timeout -k 5 10 chroot "$clean" "$path" --version < /dev/null 2>&1 | tr -d '\0' | head -n 1 | cut -c 1-150; exit "${PIPESTATUS[0]}")
+			unshare --net --pid --fork --kill-child timeout -k 5 10 chroot "$clean" "$path" --version < /dev/null 2>&1 | tr -d '\0' | head -n 1 | cut -c 1-150; exit "${PIPESTATUS[0]}")
 		code=$?
 		echo "program: $path --version gives $code: $out"
 	done
@@ -241,5 +242,10 @@ cp -R "$top/emperor" "$top/installer" "$top/recipes" "$top/desktop" "$top/LICENS
 
 for name; do build "$name"; done
 bad=0
-for name in "${!state[@]}"; do [ "${state[$name]}" = ok ] || bad=1; done
+mkdir -p "$work/finished"
+for name in "${!state[@]}"; do
+	[ "${state[$name]}" = ok ] || { bad=1; continue; }
+	sed -n 's/^package: \([^,]*\),.*/\1/p' "$results/$name.txt" | while read -r file; do ln -f "$root/build/packages/$file" "$work/finished/"; done
+done
+(cd "$work/finished" && sha256sum -- *.zst > sums) 2>/dev/null
 exit "$bad"
