@@ -1,0 +1,4 @@
+status: ok
+version: 2.3-1
+package: ddgr-2.3-1-x86_64.emperor.tar.zst, 41386 bytes, 4 files
+program: /usr/bin/ddgr --version gives 127: chroot: failed to run command '/usr/bin/ddgr': No such file or directory (os error 2)

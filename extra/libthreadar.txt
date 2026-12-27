@@ -1,0 +1,124 @@
+status: failed
+version: 1.6.0-1
+failed at: build
+
+checking whether the g++ -std=gnu++11 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+/usr/bin/grep: warning: stray \ before -
+checking for g++ -std=gnu++11 option to produce PIC... -fPIC -DPIC
+checking if g++ -std=gnu++11 PIC flag -fPIC -DPIC works... yes
+checking if g++ -std=gnu++11 static flag -static works... yes
+checking if g++ -std=gnu++11 supports -c -o file.o... yes
+checking if g++ -std=gnu++11 supports -c -o file.o... (cached) yes
+checking whether the g++ -std=gnu++11 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether make sets $(MAKE)... (cached) yes
+checking for ranlib... (cached) ranlib
+checking for C++ compiler usability... ok
+checking for c++11 support... yes
+checking for pthread_mutex_init in -lpthread... yes
+checking for egrep... (cached) /usr/bin/grep -E
+checking for sys/wait.h that is POSIX.1 compatible... yes
+checking for sys/types.h... (cached) yes
+checking for sys/stat.h... (cached) yes
+checking for fcntl.h... yes
+checking for string.h... (cached) yes
+checking for errno.h... yes
+checking for pthread.h... yes
+checking for signal.h... yes
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking whether gcc needs -traditional... no
+checking for sys/mkdev.h... no
+checking for sys/sysmacros.h... yes
+checking for strerror_r... yes
+checking for strerror_r flavor... GNU specific
+checking for pthread_barrier_t availability... yes
+checking for sed -r/-E option... GNU sed, using -r option for regex
+checking for doxygen... no
+checking for doxygen version... checking for man... no
+./configure: line 17789: groff: command not found
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating src/libthreadar.pc.tmpl
+config.status: creating doc/Makefile
+config.status: creating doc/examples/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing hack-libtool commands
+make  all-recursive
+make[1]: Entering directory '/build/work/libthreadar/build'
+Making all in src
+make[2]: Entering directory '/build/work/libthreadar/build/src'
+depbase=`echo exceptions.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT exceptions.lo -MD -MP -MF $depbase.Tpo -c -o exceptions.lo exceptions.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo libthreadar.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT libthreadar.lo -MD -MP -MF $depbase.Tpo -c -o libthreadar.lo libthreadar.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo mutex.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT mutex.lo -MD -MP -MF $depbase.Tpo -c -o mutex.lo mutex.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo semaphore.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT semaphore.lo -MD -MP -MF $depbase.Tpo -c -o semaphore.lo semaphore.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT semaphore.lo -MD -MP -MF .deps/semaphore.Tpo -c semaphore.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/semaphore.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT exceptions.lo -MD -MP -MF .deps/exceptions.Tpo -c exceptions.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/exceptions.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT libthreadar.lo -MD -MP -MF .deps/libthreadar.Tpo -c libthreadar.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/libthreadar.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT mutex.lo -MD -MP -MF .deps/mutex.Tpo -c mutex.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/mutex.o
+depbase=`echo thread.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT thread.lo -MD -MP -MF $depbase.Tpo -c -o thread.lo thread.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT thread.lo -MD -MP -MF .deps/thread.Tpo -c thread.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/thread.o
+depbase=`echo barrier.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT barrier.lo -MD -MP -MF $depbase.Tpo -c -o barrier.lo barrier.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT barrier.lo -MD -MP -MF .deps/barrier.Tpo -c barrier.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/barrier.o
+depbase=`echo freezer.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT freezer.lo -MD -MP -MF $depbase.Tpo -c -o freezer.lo freezer.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT freezer.lo -MD -MP -MF .deps/freezer.Tpo -c freezer.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/freezer.o
+depbase=`echo condition.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT condition.lo -MD -MP -MF $depbase.Tpo -c -o condition.lo condition.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT condition.lo -MD -MP -MF .deps/condition.Tpo -c condition.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/condition.o
+depbase=`echo thread_signal.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT thread_signal.lo -MD -MP -MF $depbase.Tpo -c -o thread_signal.lo thread_signal.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT thread_signal.lo -MD -MP -MF .deps/thread_signal.Tpo -c thread_signal.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/thread_signal.o
+sed -e "s%#LIBTHREADAR_VERSION#%1.6.0%g" libthreadar.pc.tmpl > libthreadar.pc
+/bin/sh ../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -O2 -pipe -version-info 1`echo 6 | sed -r -e 's% %%g' -e 's%([^0-9]|^)([0-9]{1})([^0-9]|$)%0\2%' -e 's%([^0-9]|^)([0-9]{2})([^0-9]|$)%0\2%'`:0:6  -o libthreadar.la -rpath /usr/lib exceptions.lo libthreadar.lo mutex.lo semaphore.lo thread.lo barrier.lo freezer.lo condition.lo thread_signal.lo  -lpthread 
+libtool: link: g++ -std=gnu++11  -D__DYNAMIC__  -fPIC -DPIC -shared -nostdlib /usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/../../../../lib/crti.o /usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/crtbeginS.o  .libs/exceptions.o .libs/libthreadar.o .libs/mutex.o .libs/semaphore.o .libs/thread.o .libs/barrier.o .libs/freezer.o .libs/condition.o .libs/thread_signal.o   -lpthread -L/usr/lib/gcc/x86_64-moth-linux
+libtool: link: (cd ".libs" && rm -f "libthreadar.so.1000" && ln -s "libthreadar.so.1000.6.0" "libthreadar.so.1000")
+libtool: link: (cd ".libs" && rm -f "libthreadar.so" && ln -s "libthreadar.so.1000.6.0" "libthreadar.so")
+libtool: link: ( cd ".libs" && rm -f "libthreadar.la" && ln -s "../libthreadar.la" "libthreadar.la" )
+make[2]: Leaving directory '/build/work/libthreadar/build/src'
+Making all in doc
+make[2]: Entering directory '/build/work/libthreadar/build/doc'
+Making all in examples
+make[3]: Entering directory '/build/work/libthreadar/build/doc/examples'
+depbase=`echo hello_world.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT hello_world.o -MD -MP -MF $depbase.Tpo -c -o hello_world.o hello_world.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo test_barrier.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT test_barrier.o -MD -MP -MF $depbase.Tpo -c -o test_barrier.o test_barrier.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo stack_sizer.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT stack_sizer.o -MD -MP -MF $depbase.Tpo -c -o stack_sizer.o stack_sizer.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+/bin/sh ../../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -O2 -pipe -all-static  -o stack_sizer stack_sizer.o -L../../src -lthreadar -lpthread 
+libtool: link: g++ -std=gnu++11 -O2 -pipe -static -o stack_sizer stack_sizer.o  -L../../src /build/work/libthreadar/build/src/.libs/libthreadar.so -lpthread -Wl,-rpath -Wl,/build/work/libthreadar/build/src/.libs
+/usr/bin/ld: attempted static link of dynamic object `/build/work/libthreadar/build/src/.libs/libthreadar.so'
+collect2: error: ld returned 1 exit status
+make[3]: *** [Makefile:384: stack_sizer] Error 1
+make[3]: *** Waiting for unfinished jobs....
+make[3]: Leaving directory '/build/work/libthreadar/build/doc/examples'
+make[2]: *** [Makefile:421: all-recursive] Error 1
+make[2]: Leaving directory '/build/work/libthreadar/build/doc'
+make[1]: *** [Makefile:417: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/libthreadar/build'
+make: *** [Makefile:349: all] Error 2
+emperor-build: libthreadar: build failed

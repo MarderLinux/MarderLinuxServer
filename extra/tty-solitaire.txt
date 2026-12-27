@@ -1,0 +1,4 @@
+status: ok
+version: 1.4.1-1
+package: tty-solitaire-1.4.1-1-x86_64.emperor.tar.zst, 13042 bytes, 2 files
+program: /usr/bin/ttysolitaire --version gives 0: 1.4.1

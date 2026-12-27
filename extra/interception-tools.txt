@@ -1,0 +1,7 @@
+status: ok
+version: 0.6.8-1
+package: interception-tools-0.6.8-1-x86_64.emperor.tar.zst, 180630 bytes, 5 files
+program: /usr/bin/intercept --version gives 1: /usr/bin/intercept: invalid option -- '-'
+program: /usr/bin/mux --version gives 1: /usr/bin/mux: invalid option -- '-'
+program: /usr/bin/udevmon --version gives 1: /usr/bin/udevmon: invalid option -- '-'
+program: /usr/bin/uinput --version gives 1: /usr/bin/uinput: invalid option -- '-'

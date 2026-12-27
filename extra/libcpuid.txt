@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.2-1
+package: libcpuid-0.8.2-1-x86_64.emperor.tar.zst, 99213 bytes, 11 files
+program: /usr/bin/cpuid_tool --version gives 0: 0.8.2

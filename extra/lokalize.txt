@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: lokalize-26.08.3-1-x86_64.emperor.tar.zst, 3541534 bytes, 267 files
+program: /usr/bin/lokalize --version gives 134: 

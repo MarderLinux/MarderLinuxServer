@@ -1,0 +1,5 @@
+status: ok
+version: 26.08.3-1
+package: kdialog-26.08.3-1-x86_64.emperor.tar.zst, 198975 bytes, 100 files
+program: /usr/bin/kdialog --version gives 134: 
+program: /usr/bin/kdialog_progress_helper --version gives 134: 

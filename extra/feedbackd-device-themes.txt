@@ -1,0 +1,3 @@
+status: ok
+version: 0.8.10-1
+package: feedbackd-device-themes-0.8.10-1-x86_64.emperor.tar.zst, 14261 bytes, 14 files

@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.9-1
+package: fsarchiver-0.8.9-1-x86_64.emperor.tar.zst, 124296 bytes, 3 files
+program: /usr/bin/fsarchiver --version gives 0: fsarchiver 0.8.9 (2026-02-01)

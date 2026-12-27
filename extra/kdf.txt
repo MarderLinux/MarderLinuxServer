@@ -1,0 +1,5 @@
+status: ok
+version: 26.08.3-1
+package: kdf-26.08.3-1-x86_64.emperor.tar.zst, 690276 bytes, 186 files
+program: /usr/bin/kdf --version gives 134: 
+program: /usr/bin/kwikdisk --version gives 134: 

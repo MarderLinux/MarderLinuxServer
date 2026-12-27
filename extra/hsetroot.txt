@@ -1,0 +1,5 @@
+status: ok
+version: 1.1.0-1
+package: hsetroot-1.1.0-1-x86_64.emperor.tar.zst, 27970 bytes, 4 files
+program: /usr/bin/hsetroot --version gives 0: hsetroot 1.1.0
+program: /usr/bin/hsr-outputs --version gives 1: hsr-outputs - list the monitors hsetroot draws on, names work with hsetroot --output

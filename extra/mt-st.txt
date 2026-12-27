@@ -1,0 +1,23 @@
+status: failed
+version: 1.7-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+echo '#define VERSION "1.7"' > version.h
+cc  -O2 -pipe  -DDEFTAPE='"/dev/tape"' -o mt mt.c
+cc  -O2 -pipe  -DDEFTAPE='"/dev/tape"' -o stinit stinit.c
+install -d /build/work/mt-st/stage//bin  /build/work/mt-st/stage///sbin /build/work/mt-st/stage//usr/share/man /build/work/mt-st/stage//usr/share/man/man1 /build/work/mt-st/stage//usr/share/man/man8 /build/work/mt-st/stage/etc/bash_completion.d
+install mt /build/work/mt-st/stage//bin
+install -m 444 mt.1 /build/work/mt-st/stage//usr/share/man/man1
+install -m 644 mt-st.bash_completion /build/work/mt-st/stage/etc/bash_completion.d/mt-st
+(if [ -f /build/work/mt-st/stage//usr/share/man/man1/mt.1.gz ] ; then \
+  rm -f /build/work/mt-st/stage//usr/share/man/man1/mt.1.gz; gzip /build/work/mt-st/stage//usr/share/man/man1/mt.1; fi)
+install stinit /build/work/mt-st/stage///sbin
+install -m 444 stinit.8 /build/work/mt-st/stage//usr/share/man/man8
+(if [ -f /build/work/mt-st/stage//usr/share/man/man8/stinit.8.gz ] ; then \
+  rm -f /build/work/mt-st/stage//usr/share/man/man8/stinit.8.gz; gzip /build/work/mt-st/stage//usr/share/man/man8/stinit.8; fi)
+emperor-build: mt-st: files in /bin are not allowed

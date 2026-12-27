@@ -1,0 +1,5 @@
+status: ok
+version: 1.1.0-1
+package: softflowd-1.1.0-1-x86_64.emperor.tar.zst, 40661 bytes, 5 files
+program: /usr/bin/softflowctl --version gives 1: /usr/bin/softflowctl: invalid option -- '-'
+program: /usr/bin/softflowd --version gives 1: /usr/bin/softflowd: invalid option -- '-'

@@ -1,0 +1,60 @@
+status: failed
+version: 1.20220610-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  brotli 1.2.1-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  libgpg-error 1.62-1
+  libassuan 3.0.0-2
+  libgcrypt 1.12.5-1
+  libksba 1.8.1-1
+  libusb 1.0.30-1
+  npth 1.8-1
+  pinentry 1.3.3-1
+  gnupg 2.5.25-1
+13 packages, 7.4 MB to fetch at most
+Fetching brotli 1.2.1-1
+Fetching gmp 6.3.0-1
+Fetching libtasn1 4.21.0-1
+Fetching nettle 4.0-1
+Fetching gnutls 3.8.14-1
+Fetching libgpg-error 1.62-1
+Fetching libassuan 3.0.0-2
+Fetching libgcrypt 1.12.5-1
+Fetching libksba 1.8.1-1
+Fetching libusb 1.0.30-1
+Fetching npth 1.8-1
+Fetching pinentry 1.3.3-1
+Fetching gnupg 2.5.25-1
+Installing brotli 1.2.1-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing libgpg-error 1.62-1
+Installing libassuan 3.0.0-2
+Installing libgcrypt 1.12.5-1
+Installing libksba 1.8.1-1
+Installing libusb 1.0.30-1
+Installing npth 1.8-1
+Installing pinentry 1.3.3-1
+Installing gnupg 2.5.25-1
+== sources
+== build
+Menu:
+  make update             Update any generated files
+  make packages-rpm       Make RPM packages
+  make packages-deb       Make DEB packages
+  make symlinks-install   Make symlinks in /usr/bin/
+  make copy-install       Copy "bin" files to /usr/bin/
+  make copy-uninstall     Remove blackbox files from /usr/bin/
+  make test               Run tests
+To install, copy the files from bin to somewhere in your PATH.
+The README.md document gives more details.
+Or run "make" (with no options) for more info.
+emperor-build: blackbox: the package is empty

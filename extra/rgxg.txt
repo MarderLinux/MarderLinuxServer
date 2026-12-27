@@ -1,0 +1,4 @@
+status: ok
+version: 0.1.2-1
+package: rgxg-0.1.2-1-x86_64.emperor.tar.zst, 27349 bytes, 17 files
+program: /usr/bin/rgxg --version gives 1: rgxg: '--version' is not a rgxg command.

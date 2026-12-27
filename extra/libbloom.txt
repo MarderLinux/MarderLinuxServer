@@ -1,0 +1,24 @@
+status: failed
+version: 2.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+mkdir -p /build/work/libbloom/build/build
+mkdir -p /build/work/libbloom/build/build
+cc -O2 -pipe -Wall -fPIC -DBLOOM_VERSION=2.0 -DBLOOM_VERSION_MAJOR=2 -DBLOOM_VERSION_MINOR=0 -O3 -I/build/work/libbloom/build -I/build/work/libbloom/build/murmur2 \
+    -c murmur2/MurmurHash2.c -o /build/work/libbloom/build/build/murmurhash2.o
+cc -O2 -pipe -Wall -fPIC -DBLOOM_VERSION=2.0 -DBLOOM_VERSION_MAJOR=2 -DBLOOM_VERSION_MINOR=0 -O3 -I/build/work/libbloom/build -I/build/work/libbloom/build/murmur2 -c bloom.c -o /build/work/libbloom/build/build/bloom.o
+(cd /build/work/libbloom/build/build && \
+    cc -O3  bloom.o murmurhash2.o -shared \
+    -lm  -Wl,-soname,libbloom.so.2 -o libbloom.so.2.0 && \
+rm -f libbloom.so.2 && \
+ln -s libbloom.so.2.0 libbloom.so.2 && \
+rm -f libbloom.so && \
+ln -s libbloom.so.2 libbloom.so )
+(cd /build/work/libbloom/build/build && ar rcs libbloom.a bloom.o murmurhash2.o)
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: libbloom: build failed

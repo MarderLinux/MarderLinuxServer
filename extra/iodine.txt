@@ -1,0 +1,108 @@
+status: failed
+version: 0.9.1-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+  libcap-ng 1.0-1
+1 packages, 0.1 MB to fetch at most
+Fetching libcap-ng 1.0-1
+Installing libcap-ng 1.0-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/iodine/build
+Build dir: /build/work/iodine/build/build
+Build type: native build
+Project name: iodine
+Project version: 0.9.1
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency zlib found: YES 1.4
+Found CMake: /usr/bin/cmake (4.5.2)
+Run-time dependency libselinux found: NO  (tried pkg-config and cmake)
+Run-time dependency libsystemd found: YES 263
+Run-time dependency libcap-ng found: YES 1.0
+Checking for function "CheckTokenMembership" : NO 
+Checking for function "arc4random_buf" : YES 
+Checking for function "chroot" : YES 
+Checking for function "daemon" : YES 
+Checking for function "geteuid" : YES 
+Checking for function "getpwnam" : YES 
+Checking for function "getrandom" : YES 
+Checking for function "inet_aton" : YES 
+Checking for function "setgroups" : YES 
+Checking for function "strlcpy" : YES 
+Checking for function "syslog" : YES 
+Checking for function "warnx" : YES 
+Header "fcntl.h" has symbol "FD_CLOEXEC" : YES 
+Compiler for C supports function attribute noreturn: YES 
+Configuring config.h using configuration
+Configuring iodine.8 using configuration
+Configuring iodined.8 using configuration
+Run-time dependency check found: NO  (tried pkg-config and cmake)
+Build targets in project: 4
+
+iodine 0.9.1
+
+  User defined options
+    b_lto        : true
+    buildtype    : release
+    libcapng     : enabled
+    libdir       : lib
+    libexecdir   : lib
+    localstatedir: /var
+    prefix       : /usr
+    sbindir      : bin
+    sysconfdir   : /etc
+    wrap_mode    : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `build'
+[1/23] Compiling C object libcommon.a.p/src_base64.c.o
+[2/23] Compiling C object libcommon.a.p/src_base32.c.o
+[3/23] Compiling C object libcommon.a.p/src_base128.c.o
+[4/23] Compiling C object libcommon.a.p/src_common.c.o
+[5/23] Compiling C object libcommon.a.p/src_compat.c.o
+[6/23] Compiling C object libcommon.a.p/src_encoding.c.o
+[7/23] Compiling C object libcommon.a.p/src_login.c.o
+[8/23] Compiling C object libcommon.a.p/src_md5.c.o
+[9/23] Compiling C object libcommon.a.p/src_dns.c.o
+[10/23] Compiling C object libcommon.a.p/src_process.c.o
+[11/23] Compiling C object libcommon.a.p/src_run_as.c.o
+[12/23] Compiling C object libcommon.a.p/src_read.c.o
+[13/23] Compiling C object libcommon.a.p/src_util.c.o
+[14/23] Compiling C object libserver.a.p/src_fw_query.c.o
+[15/23] Compiling C object libcommon.a.p/src_tun_unix.c.o
+[16/23] Linking static target libcommon.a
+[17/23] Compiling C object libserver.a.p/src_user.c.o
+[18/23] Linking static target libserver.a
+[19/23] Compiling C object iodine.p/src_iodine.c.o
+[20/23] Compiling C object iodine.p/src_client.c.o
+[21/23] Compiling C object iodined.p/src_iodined.c.o
+[22/23] Linking target iodine
+[23/23] Linking target iodined
+ninja: Entering directory `build'
+[0/1] Installing files
+Installing iodine to /build/work/iodine/stage/usr/bin
+Installing iodined to /build/work/iodine/stage/usr/bin
+Installing /build/work/iodine/build/build/iodine.8 to /build/work/iodine/stage/usr/share/man/man8
+Installing /build/work/iodine/build/build/iodined.8 to /build/work/iodine/stage/usr/share/man/man8
+Installing /build/work/iodine/build/README.md to /build/work/iodine/stage/usr/share/doc/iodine
+/build/output/iodine-0.9.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libcap-ng 1.0-1
+  zlib 1.4-1
+  iodine 0.9.1-1
+3 packages, 0.2 MB to fetch at most
+Installing libcap-ng 1.0-1
+Installing zlib 1.4-1
+Installing iodine 0.9.1-1
+Installed without conflicts.
+missing library: /usr/bin/iodined
+/usr/bin/iodined: error while loading shared libraries: libsystemd.so.0: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

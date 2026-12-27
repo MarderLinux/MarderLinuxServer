@@ -1,0 +1,17 @@
+status: failed
+version: 1.4.3-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+gcc -Wall -Wstrict-prototypes -O2 -O2 -pipe  -o symlinks symlinks.c
+c -o root -g root -m 755 symlinks /usr/local/bin
+make: c: No such file or directory
+make: [Makefile:16: install] Error 127 (ignored)
+c -o root -g root -m 644 symlinks.8 /usr/man/man8/symlinks.8
+make: c: No such file or directory
+make: [Makefile:17: install] Error 127 (ignored)
+emperor-build: symlinks: the package is empty

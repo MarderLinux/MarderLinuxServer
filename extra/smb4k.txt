@@ -1,0 +1,4 @@
+status: ok
+version: 4.0.5-1
+package: smb4k-4.0.5-1-x86_64.emperor.tar.zst, 5542530 bytes, 243 files
+program: /usr/bin/smb4k --version gives 134: 

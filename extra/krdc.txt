@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: krdc-26.08.3-1-x86_64.emperor.tar.zst, 1885761 bytes, 176 files
+program: /usr/bin/krdc --version gives 134: 

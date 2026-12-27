@@ -1,0 +1,25 @@
+status: failed
+version: 0.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -Wall -W -g -O0 -pipe   -c -o mdns-scan.o mdns-scan.c
+cc -Wall -W -g -O0 -pipe   -c -o dns.o dns.c
+cc -Wall -W -g -O0 -pipe   -c -o query.o query.c
+cc -Wall -W -g -O0 -pipe   -c -o util.o util.c
+mdns-scan.c: In function 'main':
+mdns-scan.c:218:14: warning: unused parameter 'argc' [-Wunused-parameter]
+  218 | int main(int argc, char*argv[]) {
+      |          ~~~~^~~~
+mdns-scan.c:218:25: warning: unused parameter 'argv' [-Wunused-parameter]
+  218 | int main(int argc, char*argv[]) {
+      |                    ~~~~~^~~~~~
+cc -o mdns-scan mdns-scan.o dns.o query.o util.o
+install mdns-scan /build/work/mdns-scan/stage/usr/bin/mdns-scan
+install: cannot create regular file '/build/work/mdns-scan/stage/usr/bin/mdns-scan': No such file or directory
+make: *** [Makefile:21: install] Error 1
+emperor-build: mdns-scan: build failed

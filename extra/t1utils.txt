@@ -1,0 +1,9 @@
+status: ok
+version: 1.42-1
+package: t1utils-1.42-1-x86_64.emperor.tar.zst, 59440 bytes, 13 files
+program: /usr/bin/t1ascii --version gives 0: t1ascii (LCDF t1utils) 1.42
+program: /usr/bin/t1asm --version gives 0: t1asm (LCDF t1utils) 1.42
+program: /usr/bin/t1binary --version gives 0: t1binary (LCDF t1utils) 1.42
+program: /usr/bin/t1disasm --version gives 0: t1disasm (LCDF t1utils) 1.42
+program: /usr/bin/t1mac --version gives 0: t1mac (LCDF t1utils) 1.42
+program: /usr/bin/t1unmac --version gives 0: t1unmac (LCDF t1utils) 1.42

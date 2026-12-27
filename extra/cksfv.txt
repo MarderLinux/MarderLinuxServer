@@ -1,0 +1,38 @@
+status: failed
+version: 1.3.15-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+unknown configure argument: --sbindir=/usr/bin (ignoring)
+unknown configure argument: --libdir=/usr/lib (ignoring)
+unknown configure argument: --libexecdir=/usr/lib (ignoring)
+unknown configure argument: --sysconfdir=/etc (ignoring)
+unknown configure argument: --localstatedir=/var (ignoring)
+unknown configure argument: --disable-static (ignoring)
+
+  prefix directory:          /usr
+  package prefix:            
+  binary directory:          /usr/bin
+  man directory:             /usr/share/man
+  compiler:                  gcc
+  has stdint.h:              yes
+  has inttypes.h:            no
+  nautilus support:          no
+
+configure succesful.
+cd src && make
+make[1]: Entering directory '/build/work/cksfv/build/src'
+gcc -W -Wall -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -I. -O2 -pipe -o cksfv cksfv.c print.c crc32.c readsfv.c newsfv.c  
+make[1]: Leaving directory '/build/work/cksfv/build/src'
+cd src && make
+make[1]: Entering directory '/build/work/cksfv/build/src'
+make[1]: 'cksfv' is up to date.
+make[1]: Leaving directory '/build/work/cksfv/build/src'
+mkdir -p "/usr/bin" "/usr/share/man/man1/"
+install src/cksfv "/usr/bin"
+install -m 644 cksfv.1 "/usr/share/man/man1/"
+emperor-build: cksfv: the package is empty

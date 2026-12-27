@@ -1,0 +1,124 @@
+status: failed
+version: 6.24.16-1
+failed at: test in a clean system
+
+russian
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.dir.c
+spanish
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.dol.c
+ukrainian
+make[1]: Leaving directory '/build/work/tcsh/build/nls'
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.err.c
+sh.dir.c: In function 'skipargs':
+sh.dir.c:205:24: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  205 |                 if ((p = strchr(dstr, *s++)) != NULL)
+      |                        ^
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.exec.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.char.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.exp.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.file.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.func.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.glob.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.hist.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.init.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.lex.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.misc.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.parse.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.print.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.proc.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.sem.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.set.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    sh.time.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    glob.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    dotlock.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    mi.termios.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ma.setp.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    vms.termcap.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tw.help.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tw.init.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tw.parse.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tw.spell.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tw.comp.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tw.color.c
+tw.color.c: In function 'color':
+tw.color.c:273:25: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  273 |     if (x == '\0' || (p = strchr(ccolors, x)) == NULL)
+      |                         ^
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ed.chared.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ed.refresh.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ed.screen.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ed.init.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ed.inputl.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ed.defns.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ed.xmap.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    ed.term.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.alloc.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.bind.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.const.c
+gcc -c -I. -I. -O2 -pipe ./gethost.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.disc.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.func.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.nls.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.os.c
+tc.func.c: In function 'find_stop_ed':
+tc.func.c:550:20: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  550 |             if ((p = strrchr(ep, '/')) != NULL)         /* if it has a path */
+      |                    ^
+tc.func.c:557:20: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  557 |             if ((p = strrchr(vp, '/')) != NULL)         /* and it has a path */
+      |                    ^
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.printf.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.prompt.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.sched.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.sig.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.str.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.vers.c
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.who.c
+rm -f gethost
+gcc -o gethost -I. -I. -O2 -pipe  gethost.o
+./gethost ./host.defs >> tc.defs.c.tmp
+tc.defs.c recreated.
+gcc -c -O2 -pipe -I. -I. -D_PATH_TCSHELL='"/usr/bin/tcsh"'    tc.defs.c
+rm -f tcsh core
+gcc -o tcsh  -O2 -pipe -I. -I. sh.o sh.dir.o sh.dol.o sh.err.o sh.exec.o sh.char.o sh.exp.o sh.file.o sh.func.o sh.glob.o sh.hist.o sh.init.o sh.lex.o sh.misc.o sh.parse.o sh.print.o sh.proc.o sh.sem.o sh.set.o sh.time.o glob.o dotlock.o mi.termios.o ma.setp.o vms.termcap.o tw.help.o tw.init.o tw.parse.o tw.spell.o tw.comp.o tw.color.o ed.chared.o ed.refresh.o ed.screen.o ed.init.o ed.inputl.o ed.
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/man/man1
+/usr/bin/install -c -m 644 tcsh.man /build/work/tcsh/stage/usr/share/man/man1/tcsh.1
+make[1]: Entering directory '/build/work/tcsh/build/nls'
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/C/LC_MESSAGES
+/usr/bin/install -c -m 644  C.cat /build/work/tcsh/stage/usr/share/locale/C/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/et/LC_MESSAGES
+/usr/bin/install -c -m 644  et.cat /build/work/tcsh/stage/usr/share/locale/et/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/fi/LC_MESSAGES
+/usr/bin/install -c -m 644  finnish.cat /build/work/tcsh/stage/usr/share/locale/fi/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/fr/LC_MESSAGES
+/usr/bin/install -c -m 644  french.cat /build/work/tcsh/stage/usr/share/locale/fr/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/de/LC_MESSAGES
+/usr/bin/install -c -m 644  german.cat /build/work/tcsh/stage/usr/share/locale/de/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/el/LC_MESSAGES
+/usr/bin/install -c -m 644  greek.cat /build/work/tcsh/stage/usr/share/locale/el/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/it/LC_MESSAGES
+/usr/bin/install -c -m 644  italian.cat /build/work/tcsh/stage/usr/share/locale/it/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/ja/LC_MESSAGES
+/usr/bin/install -c -m 644  ja.cat /build/work/tcsh/stage/usr/share/locale/ja/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/pl/LC_MESSAGES
+/usr/bin/install -c -m 644  pl.cat /build/work/tcsh/stage/usr/share/locale/pl/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/ru/LC_MESSAGES
+/usr/bin/install -c -m 644  russian.cat /build/work/tcsh/stage/usr/share/locale/ru/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/es/LC_MESSAGES
+/usr/bin/install -c -m 644  spanish.cat /build/work/tcsh/stage/usr/share/locale/es/LC_MESSAGES/tcsh.cat
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/share/locale/ru_UA/LC_MESSAGES
+/usr/bin/install -c -m 644  ukrainian.cat /build/work/tcsh/stage/usr/share/locale/ru_UA/LC_MESSAGES/tcsh.cat
+make[1]: Leaving directory '/build/work/tcsh/build/nls'
+/usr/bin/install -c -d /build/work/tcsh/stage/usr/bin
+/usr/bin/install -c tcsh /build/work/tcsh/stage/usr/bin/tcsh
+/build/output/tcsh-6.24.16-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  tcsh 6.24.16-1
+2 packages, 1.0 MB to fetch at most
+Installing ncurses 6.6-1
+Installing tcsh 6.24.16-1
+Installed without conflicts.
+missing library: /usr/bin/tcsh
+/usr/bin/tcsh: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

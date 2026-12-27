@@ -1,0 +1,4 @@
+status: ok
+version: 4.1.1-1
+package: libqrencode-4.1.1-1-x86_64.emperor.tar.zst, 57154 bytes, 6 files
+program: /usr/bin/qrencode --version gives 0: qrencode version 4.1.1

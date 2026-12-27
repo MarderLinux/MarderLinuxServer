@@ -1,0 +1,17 @@
+status: failed
+version: 2.1.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe -Wall -std=c11 -pedantic -O2  -o htpdate htpdate.c base64.c
+strip -s htpdate
+mkdir -p /build/work/htpdate/stage/usr/sbin
+install -c -m 755 htpdate /build/work/htpdate/stage/usr/sbin/htpdate
+mkdir -p /build/work/htpdate/stage/usr/share/man/man8
+install -c -m 644 htpdate.8 /build/work/htpdate/stage/usr/share/man/man8/htpdate.8
+gzip -f -9 /build/work/htpdate/stage/usr/share/man/man8/htpdate.8
+emperor-build: htpdate: files in /usr/sbin are not allowed

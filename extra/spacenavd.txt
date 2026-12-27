@@ -1,0 +1,96 @@
+status: failed
+version: 1.3.1-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+  libxi 1.8.4-1
+  libxtst 1.2.6-1
+2 packages, 0.1 MB to fetch at most
+Fetching libxi 1.8.4-1
+Fetching libxtst 1.2.6-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+== sources
+== build
+./configure: line 51: git: command not found
+configuring spacenavd - <unknown version>
+  prefix: /usr
+  config dir: /etc
+  optimize for speed: yes
+  include debugging symbols: yes
+  x11 communication method: yes
+  use hotplug: yes
+
+Looking for header: alloca.h ... found
+Looking for header: malloc.h ... found
+Looking for header: stdint.h ... found
+Looking for header: inttypes.h ... found
+Looking for header: X11/extensions/XInput2.h ... found
+Looking for header: X11/extensions/XTest.h ... found
+creating Makefile ...
+creating config.h
+
+Done. You can now type make (or gmake) to compile spacenavd.
+
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/cfgfile.c -o src/cfgfile.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/client.c -o src/client.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/dev.c -o src/dev.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/dev_serial.c -o src/dev_serial.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/dev_usb.c -o src/dev_usb.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/dev_usb_darwin.c -o src/dev_usb_darwin.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/dev_usb_freebsd.c -o src/dev_usb_freebsd.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/dev_usb_linux.c -o src/dev_usb_linux.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/dummy_usb.c -o src/dummy_usb.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/event.c -o src/event.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/hotplug_darwin.c -o src/hotplug_darwin.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/hotplug_freebsd.c -o src/hotplug_freebsd.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/hotplug_linux.c -o src/hotplug_linux.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/kbemu.c -o src/kbemu.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/logger.c -o src/logger.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/proto.c -o src/proto.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/proto_unix.c -o src/proto_unix.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/proto_x11.c -o src/proto_x11.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/spnavd.c -o src/spnavd.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/spnavd_win32.c -o src/spnavd_win32.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/xdetect.c -o src/xdetect.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/xdetect_freebsd.c -o src/xdetect_freebsd.o
+cc -pedantic -Wall -g -O2 -fno-strict-aliasing -fcommon -I./src  -MMD -O2 -pipe -c src/xdetect_linux.c -o src/xdetect_linux.o
+cc -o spacenavd src/cfgfile.o src/client.o src/dev.o src/dev_serial.o src/dev_usb.o src/dev_usb_darwin.o src/dev_usb_freebsd.o src/dev_usb_linux.o src/dummy_usb.o src/event.o src/hotplug_darwin.o src/hotplug_freebsd.o src/hotplug_linux.o src/kbemu.o src/logger.o src/proto.o src/proto_unix.o src/proto_x11.o src/spnavd.o src/spnavd_win32.o src/xdetect.o src/xdetect_freebsd.o src/xdetect_linux.o -lXi
+mkdir -p /build/work/spacenavd/stage/usr/bin
+cp spacenavd /build/work/spacenavd/stage/usr/bin/spacenavd
+cp ./spnavd_ctl /build/work/spacenavd/stage/usr/bin/spnavd_ctl
+cd . && ./setup_init --no-install
+
+--- Spacenavd installation complete ---
+To have spacenavd start automatically at bootup, you must add an appropriate
+init script. Refer to your system's manual for details on how to do that.
+An example init script is available in the spacenavd source directory.
+If you wish to attempt and install an init script automatically, run ./setup_init
+
+/build/output/spacenavd-1.3.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libxfixes 6.0.2-1
+  libxi 1.8.4-1
+  libxtst 1.2.6-1
+  spacenavd 1.3.1-1
+10 packages, 2.5 MB to fetch at most
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxfixes 6.0.2-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+Installing spacenavd 1.3.1-1
+Installed without conflicts.
+missing program: /usr/bin/spnavd_ctl needs /bin/sh
+Add the packages with these files to depends.

@@ -1,0 +1,10 @@
+status: failed
+version: ${pkgbase}git$pkgsnap-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+emperor-build: tty-clock: not a valid version

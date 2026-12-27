@@ -1,0 +1,4 @@
+status: ok
+version: 0.5.4-1
+package: apt-mirror-0.5.4-1-x86_64.emperor.tar.zst, 16474 bytes, 4 files
+program: /usr/bin/apt-mirror --version gives 2: Can't exec "/bin/sh": No such file or directory at /usr/bin/apt-mirror line 100.

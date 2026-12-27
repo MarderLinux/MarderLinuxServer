@@ -1,0 +1,124 @@
+status: failed
+version: 2.19-1
+failed at: test in a clean system
+
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing icu 78.3-1
+Installing libical 3.0.20-1
+Installing bluez 5.88-2
+Installing ell 0.83-1
+Installing ofono 2.19-1
+No schema files found: doing nothing.
+Installed without conflicts.
+missing program: /usr/lib/ofono/test/activate-context needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/answer-calls needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/backtrace needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/cancel-sms needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/cancel-ussd needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/change-pin needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/create-internet-context needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/create-mms-context needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/create-multiparty needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/deactivate-all needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/deactivate-context needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/dial-number needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/disable-call-forwarding needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/disable-gprs needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/disable-modem needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/disable-throttling needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/display-icon needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/enable-cbs needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/enable-gprs needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/enable-modem needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/enable-throttling needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/enter-pin needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/get-icon needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/get-operators needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/get-serving-cell-info needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/get-tech-preference needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/hangup-active needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/hangup-all needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/hangup-call needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/hangup-multiparty needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/hold-and-answer needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/ims-register needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/ims-unregister needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/initiate-ussd needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/list-allowed-access-points needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/list-applications needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/list-calls needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/list-contexts needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/list-messages needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/list-modems needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/list-operators needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/lock-pin needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/lockdown-modem needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/monitor-ofono needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/offline-modem needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/online-modem needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/private-chat needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/process-context-settings needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/receive-sms needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/register-auto needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/register-operator needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/reject-calls needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/release-and-answer needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/release-and-swap needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/remove-contexts needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/reset-pin needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/scan-for-operators needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/send-sms needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/send-ussd needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/send-vcal needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/send-vcard needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-call-forwarding needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-cbs-topics needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-context-property needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-ddr needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-fast-dormancy needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-gsm-band needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-lte-property needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-mic-volume needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-mms-details needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-msisdn needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-roaming-allowed needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-sms-alphabet needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-sms-bearer needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-sms-smsc needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-speaker-volume needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-tech-preference needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-tty needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-umts-band needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/set-use-sms-reports needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/swap-calls needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-advice-of-charge needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-call-barring needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-call-forwarding needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-call-settings needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-cbs needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-gnss needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-message-waiting needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-modem needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-network-registration needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-phonebook needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-push-notification needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-serving-cell-info needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-smart-messaging needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-sms needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-ss needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-ss-control-cb needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-ss-control-cf needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-ss-control-cs needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/test-stk-menu needs /usr/bin/python3
+missing program: /usr/lib/ofono/test/unlock-pin needs /usr/bin/python3
+Add the packages with these files to depends.

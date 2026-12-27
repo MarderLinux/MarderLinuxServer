@@ -1,0 +1,4 @@
+status: ok
+version: 0.90-1
+package: espeakup-0.90-1-x86_64.emperor.tar.zst, 25495 bytes, 2 files
+program: /usr/bin/espeakup --version gives 0: ESpeakup 0.90

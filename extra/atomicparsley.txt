@@ -1,0 +1,4 @@
+status: ok
+version: 20240608-1
+package: atomicparsley-20240608-1-x86_64.emperor.tar.zst, 167153 bytes, 2 files
+program: /usr/bin/AtomicParsley --version gives 0: AtomicParsley version:   (utf8)

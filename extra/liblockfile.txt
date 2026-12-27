@@ -1,0 +1,4 @@
+status: ok
+version: 1.17-1
+package: liblockfile-1.17-1-x86_64.emperor.tar.zst, 14749 bytes, 7 files
+program: /usr/bin/dotlockfile --version gives 1: /usr/bin/dotlockfile: invalid option -- '-'

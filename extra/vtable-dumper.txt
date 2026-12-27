@@ -1,0 +1,4 @@
+status: ok
+version: 1.2-1
+package: vtable-dumper-1.2-1-x86_64.emperor.tar.zst, 17524 bytes, 2 files
+program: /usr/bin/vtable-dumper --version gives 0: Vtable-Dumper 1.2

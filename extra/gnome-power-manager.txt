@@ -1,0 +1,4 @@
+status: ok
+version: 50.0-1
+package: gnome-power-manager-50.0-1-x86_64.emperor.tar.zst, 219091 bytes, 96 files
+program: /usr/bin/gnome-power-statistics --version gives 1: 

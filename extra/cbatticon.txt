@@ -1,0 +1,4 @@
+status: ok
+version: 1.6.13-1
+package: cbatticon-1.6.13-1-x86_64.emperor.tar.zst, 38530 bytes, 19 files
+program: /usr/bin/cbatticon --version gives 0: cbatticon: a lightweight and fast battery icon that sits in your system tray

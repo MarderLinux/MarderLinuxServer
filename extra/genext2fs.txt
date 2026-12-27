@@ -1,0 +1,4 @@
+status: ok
+version: 1.6.3-1
+package: genext2fs-1.6.3-1-x86_64.emperor.tar.zst, 44779 bytes, 3 files
+program: /usr/bin/genext2fs --version gives 0: genext2fs 1.6.3

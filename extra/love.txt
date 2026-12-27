@@ -1,0 +1,4 @@
+status: ok
+version: 11.5-1
+package: love-11.5-1-x86_64.emperor.tar.zst, 2034595 bytes, 8 files
+program: /usr/bin/love --version gives 0: LOVE 11.5 (Mysterious Mysteries)

@@ -1,0 +1,8 @@
+status: ok
+version: 7.8.5-1
+package: ugrep-7.8.5-1-x86_64.emperor.tar.zst, 626800 bytes, 204 files
+program: /usr/bin/ug --version gives 0: ugrep 7.8.5 x86_64-pc-linux-gnu +avx512; -P:pcre2jit; -z:zlib,bzip2,lzma,lz4,zstd,brotli,bzip3,7z,tar/pax/cpio/zip
+program: /usr/bin/ug+ --version gives 0: ugrep 7.8.5 x86_64-pc-linux-gnu +avx512; -P:pcre2jit; -z:zlib,bzip2,lzma,lz4,zstd,brotli,bzip3,7z,tar/pax/cpio/zip
+program: /usr/bin/ugrep --version gives 0: ugrep 7.8.5 x86_64-pc-linux-gnu +avx512; -P:pcre2jit; -z:zlib,bzip2,lzma,lz4,zstd,brotli,bzip3,7z,tar/pax/cpio/zip
+program: /usr/bin/ugrep+ --version gives 0: ugrep 7.8.5 x86_64-pc-linux-gnu +avx512; -P:pcre2jit; -z:zlib,bzip2,lzma,lz4,zstd,brotli,bzip3,7z,tar/pax/cpio/zip
+program: /usr/bin/ugrep-indexer --version gives 0: ugrep-indexer 7.8.5 x86_64-pc-linux-gnu

@@ -1,0 +1,4 @@
+status: ok
+version: 5.0.2git20260206-1
+package: krename-5.0.2git20260206-1-x86_64.emperor.tar.zst, 619863 bytes, 55 files
+program: /usr/bin/krename --version gives 134: 

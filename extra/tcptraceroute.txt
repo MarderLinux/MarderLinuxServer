@@ -1,0 +1,124 @@
+status: failed
+version: 1.5beta7-1
+failed at: build
+
+checking netdb.h presence... yes
+checking for netdb.h... yes
+checking netinet/in.h usability... yes
+checking netinet/in.h presence... yes
+checking for netinet/in.h... yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking sys/ioctl.h usability... yes
+checking sys/ioctl.h presence... yes
+checking for sys/ioctl.h... yes
+checking sys/socket.h usability... yes
+checking sys/socket.h presence... yes
+checking for sys/socket.h... yes
+checking for unistd.h... (cached) yes
+checking whether time.h and sys/time.h may both be included... yes
+checking for sockaddr.sa_len... no
+checking for struct sockaddr.sa_len... no
+checking for stdlib.h... (cached) yes
+checking for GNU libc compatible malloc... yes
+checking sys/select.h usability... yes
+checking sys/select.h presence... yes
+checking for sys/select.h... yes
+checking for sys/socket.h... (cached) yes
+checking types of arguments for select... int,fd_set *,struct timeval *
+checking for vprintf... yes
+checking for _doprnt... no
+checking for gettimeofday... yes
+checking for memset... yes
+checking for select... yes
+checking for socket... (cached) yes
+checking for strchr... yes
+checking for Solaris... no
+checking for BSDI... no
+checking for NetBSD... no
+checking for MacOS X... no
+Target OS is linux-gnu
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+config.status: executing default-1 commands
+gcc -DHAVE_CONFIG_H -I. -I. -I.     -O2 -pipe -Wall -static -c main.c
+gcc -DHAVE_CONFIG_H -I. -I. -I.     -O2 -pipe -Wall -static -c datalink.c
+gcc -DHAVE_CONFIG_H -I. -I. -I.     -O2 -pipe -Wall -static -c util.c
+gcc -DHAVE_CONFIG_H -I. -I. -I.     -O2 -pipe -Wall -static -c probe.c
+In file included from tcptraceroute.h:75,
+                 from main.c:23:
+main.c: In function 'defaults':
+util.h:37:43: warning: pointer targets in passing argument 2 of 'libnet_name2addr4' differ in signedness [-Wpointer-sign]
+   37 |         libnet_name2addr4(libnet_context, (u_char *)hostname, numeric)
+main.c:50:23: note: in expansion of macro 'hosttoip'
+   50 |         if ((dst_ip = hosttoip(dst, LIBNET_RESOLVE)) == 0xFFFFFFFF)
+      |                       ^~~~~~~~
+In file included from /usr/include/libnet.h:109,
+                 from tcptraceroute.h:37:
+/usr/include/libnet/libnet-functions.h:257:44: note: expected 'const char *' but argument is of type 'u_char *' {aka 'unsigned char *'}
+  257 | libnet_name2addr4(libnet_t *l, const char *host_name, uint8_t use_name);
+      |                                ~~~~~~~~~~~~^~~~~~~~~
+probe.c: In function 'allocateport':
+probe.c:97:53: warning: pointer targets in passing argument 3 of 'getsockname' differ in signedness [-Wpointer-sign]
+   97 |         if ((getsockname(s, (struct sockaddr *)&in, &insize)) < 0)
+      |                                                     ^~~~~~~
+      |                                                     |
+      |                                                     int *
+In file included from tcptraceroute.h:31,
+                 from probe.c:23:
+/usr/include/sys/socket.h:117:47: note: expected 'socklen_t * restrict' {aka 'unsigned int * restrict'} but argument is of type 'int *'
+  117 |                         socklen_t *__restrict __len) __THROW;
+      |                         ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+util.h:37:43: warning: pointer targets in passing argument 2 of 'libnet_name2addr4' differ in signedness [-Wpointer-sign]
+   37 |         libnet_name2addr4(libnet_context, (u_char *)hostname, numeric)
+main.c:57:31: note: in expansion of macro 'hosttoip'
+   57 |                 if ((src_ip = hosttoip(src, LIBNET_RESOLVE)) == 0xFFFFFFFF)
+      |                               ^~~~~~~~
+/usr/include/libnet/libnet-functions.h:257:44: note: expected 'const char *' but argument is of type 'u_char *' {aka 'unsigned char *'}
+  257 | libnet_name2addr4(libnet_t *l, const char *host_name, uint8_t use_name);
+      |                                ~~~~~~~~~~~~^~~~~~~~~
+main.c:73:17: warning: 'pcap_lookupdev' is deprecated: use 'pcap_findalldevs' and use the first device [-Wdeprecated-declarations]
+   73 |                 device = pcap_lookupdev(errbuf);
+      |                 ^~~~~~
+In file included from /usr/include/pcap.h:43,
+                 from tcptraceroute.h:38:
+/usr/include/pcap/pcap.h:421:18: note: declared here
+  421 | PCAP_API char   *pcap_lookupdev(char *);
+      |                  ^~~~~~~~~~~~~~
+datalink.c: In function 'findsrc':
+datalink.c:300:56: warning: pointer targets in passing argument 3 of 'getsockname' differ in signedness [-Wpointer-sign]
+  300 |         if (getsockname(s, (struct sockaddr *)&sinsrc, &size) < 0)
+      |                                                        ^~~~~
+      |                                                        |
+      |                                                        int *
+In file included from tcptraceroute.h:31,
+                 from datalink.c:23:
+/usr/include/sys/socket.h:117:47: note: expected 'socklen_t * restrict' {aka 'unsigned int * restrict'} but argument is of type 'int *'
+  117 |                         socklen_t *__restrict __len) __THROW;
+      |                         ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+In file included from tcptraceroute.h:75:
+datalink.c: In function 'finddev':
+util.h:37:43: warning: pointer targets in passing argument 2 of 'libnet_name2addr4' differ in signedness [-Wpointer-sign]
+   37 |         libnet_name2addr4(libnet_context, (u_char *)hostname, numeric)
+datalink.c:329:36: note: in expansion of macro 'hosttoip'
+  329 |                         with_src = hosttoip("127.0.0.1", LIBNET_DONT_RESOLVE);
+      |                                    ^~~~~~~~
+In file included from /usr/include/libnet.h:109,
+                 from tcptraceroute.h:37:
+/usr/include/libnet/libnet-functions.h:257:44: note: expected 'const char *' but argument is of type 'u_char *' {aka 'unsigned char *'}
+  257 | libnet_name2addr4(libnet_t *l, const char *host_name, uint8_t use_name);
+      |                                ~~~~~~~~~~~~^~~~~~~~~
+gcc -DHAVE_CONFIG_H -I. -I. -I.     -O2 -pipe -Wall -static -c capture.c
+gcc  -O2 -pipe -Wall -static  -o tcptraceroute  main.o datalink.o util.o probe.o capture.o  -lnet -lpcap 
+/usr/bin/ld: cannot find -lnet: No such file or directory
+/usr/bin/ld: have you installed the static version of the net library ?
+/usr/bin/ld: cannot find -lpcap: No such file or directory
+/usr/bin/ld: have you installed the static version of the pcap library ?
+/usr/bin/ld: main.o: in function `main':
+main.c:(.text.startup+0x8dc): warning: Using 'getservbyname' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/ld: main.o: in function `defaults':
+main.c:(.text+0x1f7): warning: Using 'getservbyport' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:211: tcptraceroute] Error 1
+emperor-build: tcptraceroute: build failed

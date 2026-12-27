@@ -1,0 +1,4 @@
+status: ok
+version: 1.9.23-1
+package: htmldoc-1.9.23-1-x86_64.emperor.tar.zst, 2308309 bytes, 86 files
+program: /usr/bin/htmldoc --version gives 0: 1.9.23

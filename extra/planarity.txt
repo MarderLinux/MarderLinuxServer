@@ -1,0 +1,4 @@
+status: ok
+version: 5.0.0.0-1
+package: planarity-5.0.0.0-1-x86_64.emperor.tar.zst, 152346 bytes, 72 files
+program: /usr/bin/planarity --version gives 255: [ERROR] Unsupported command line.  Here is the help for this program.

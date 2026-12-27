@@ -1,0 +1,15 @@
+status: ok
+version: 2.9.3-1
+package: nauty-2.9.3-1-x86_64.emperor.tar.zst, 2805013 bytes, 94 files
+program: /usr/bin/NRswitchg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/addedgeg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/addptg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/amtog --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/ancestorg --version gives 1: >E Usage: ancestorg [-q] [-g#:#|-g#] [infile [outfile]]
+program: /usr/bin/assembleg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/biplabg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/catg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/complg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/converseg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/copyg --version gives 0: Nauty&Traces version 2.9300 (64 bits)
+program: /usr/bin/countg --version gives 0: Nauty&Traces version 2.9300 (64 bits)

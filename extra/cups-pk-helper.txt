@@ -1,0 +1,3 @@
+status: ok
+version: 0.2.7-1
+package: cups-pk-helper-0.2.7-1-x86_64.emperor.tar.zst, 78490 bytes, 48 files

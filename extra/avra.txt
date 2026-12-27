@@ -1,0 +1,4 @@
+status: ok
+version: 1.4.2-1
+package: avra-1.4.2-1-x86_64.emperor.tar.zst, 117367 bytes, 64 files
+program: /usr/bin/avra --version gives 0: AVRA: advanced AVR macro assembler (version 1.4.2)

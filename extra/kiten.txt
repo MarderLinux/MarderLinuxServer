@@ -1,0 +1,6 @@
+status: ok
+version: 26.08.3-1
+package: kiten-26.08.3-1-x86_64.emperor.tar.zst, 12914332 bytes, 166 files
+program: /usr/bin/kiten --version gives 134: 
+program: /usr/bin/kitenkanjibrowser --version gives 134: 
+program: /usr/bin/kitenradselect --version gives 134: 

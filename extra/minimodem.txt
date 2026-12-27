@@ -1,0 +1,4 @@
+status: ok
+version: 0.24-1
+package: minimodem-0.24-1-x86_64.emperor.tar.zst, 1212397 bytes, 3 files
+program: /usr/bin/minimodem --version gives 0: minimodem 0.24

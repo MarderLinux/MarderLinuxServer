@@ -1,0 +1,21 @@
+status: failed
+version: 4.0.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe -Wall -Wextra -MD -MP    -c -o compat-pledge.o compat-pledge.c
+cc -O2 -pipe -Wall -Wextra -MD -MP    -c -o compat-reallocarray.o compat-reallocarray.c
+cc -O2 -pipe -Wall -Wextra -MD -MP    -c -o compat-strtonum.o compat-strtonum.c
+cc -O2 -pipe -Wall -Wextra -MD -MP    -c -o pick.o pick.c
+pick.c: In function 'eager_strpbrk':
+pick.c:261:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  261 |         for (tmp_ptr = strpbrk(string, separators);
+      |                      ^
+cc  -o pick compat-pledge.o compat-reallocarray.o compat-strtonum.o pick.o -lcurses
+install pick /build/work/pick/stage/usr/local/bin
+install -m 444 /build/work/pick/build/pick.1 /build/work/pick/stage/usr/local/man/man1
+emperor-build: pick: files in /usr/local are not allowed

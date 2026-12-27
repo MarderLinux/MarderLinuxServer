@@ -1,0 +1,4 @@
+status: ok
+version: 1.16-1
+package: bgpq4-1.16-1-x86_64.emperor.tar.zst, 48412 bytes, 3 files
+program: /usr/bin/bgpq4 --version gives 1: /usr/bin/bgpq4: invalid option -- '-'

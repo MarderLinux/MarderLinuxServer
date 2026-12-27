@@ -1,0 +1,4 @@
+status: ok
+version: 0.1.2-1
+package: e2tools-0.1.2-1-x86_64.emperor.tar.zst, 40235 bytes, 10 files
+program: /usr/bin/e2tools --version gives 1: e2tools command not implemented

@@ -1,0 +1,3 @@
+status: ok
+version: 0.1.4-1
+package: libsfdo-0.1.4-1-x86_64.emperor.tar.zst, 45476 bytes, 15 files

@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.5-1
+package: libiptcdata-1.0.5-1-x86_64.emperor.tar.zst, 87144 bytes, 41 files
+program: /usr/bin/iptc --version gives 0: iptc 1.0.5

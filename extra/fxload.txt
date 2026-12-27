@@ -1,0 +1,11 @@
+status: failed
+version: 2008.10.13-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+make: *** No targets specified and no makefile found.  Stop.
+emperor-build: fxload: build failed

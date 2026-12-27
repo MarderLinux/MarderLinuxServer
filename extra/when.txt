@@ -1,0 +1,4 @@
+status: ok
+version: 1.1.45-1
+package: when-1.1.45-1-x86_64.emperor.tar.zst, 52309 bytes, 3 files
+program: /usr/bin/when --version gives 0: When version 1.1.45, (c) 2003-2011 Benjamin Crowell.

@@ -1,0 +1,6 @@
+status: ok
+version: 0.11-1
+package: dfu-util-0.11-1-x86_64.emperor.tar.zst, 44426 bytes, 7 files
+program: /usr/bin/dfu-prefix --version gives 0: dfu-prefix (dfu-util) 0.11
+program: /usr/bin/dfu-suffix --version gives 0: dfu-suffix (dfu-util) 0.11
+program: /usr/bin/dfu-util --version gives 0: dfu-util 0.11

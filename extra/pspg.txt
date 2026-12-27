@@ -1,0 +1,4 @@
+status: ok
+version: 5.9.2-1
+package: pspg-5.9.2-1-x86_64.emperor.tar.zst, 165024 bytes, 2 files
+program: /usr/bin/pspg --version gives 0: pspg-5.9.2

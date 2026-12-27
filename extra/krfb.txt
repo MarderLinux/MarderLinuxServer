@@ -1,0 +1,124 @@
+status: failed
+version: 26.08.3-1
+failed at: build
+
+-- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- Found KF6WindowSystem: /usr/lib64/cmake/KF6WindowSystem/KF6WindowSystemConfig.cmake (found version "6.33.0")
+-- Found KF6XmlGui: /usr/lib64/cmake/KF6XmlGui/KF6XmlGuiConfig.cmake (found version "6.33.0")
+-- Found KF6StatusNotifierItem: /usr/lib64/cmake/KF6StatusNotifierItem/KF6StatusNotifierItemConfig.cmake (found version "6.33.0")
+-- Found KF6Crash: /usr/lib64/cmake/KF6Crash/KF6CrashConfig.cmake (found version "6.33.0")
+-- Found KF6: success (found suitable version "6.33.0", minimum required is "6.2.0") found components: I18n Config CoreAddons DBusAddons DNSSD DocTools Notifications Wallet WidgetsAddons WindowSystem XmlGui StatusNotifierItem Crash
+-- Found XCB_XCB: /usr/lib/libxcb.so (found version "1.17.0")
+-- Found XCB_RENDER: /usr/lib/libxcb-render.so (found version "1.17.0")
+-- Found XCB_SHAPE: /usr/lib/libxcb-shape.so (found version "1.17.0")
+-- Found XCB_XFIXES: /usr/lib/libxcb-xfixes.so (found version "1.17.0")
+-- Found XCB_SHM: /usr/lib/libxcb-shm.so (found version "1.17.0")
+-- Found XCB_DAMAGE: /usr/lib/libxcb-damage.so (found version "1.17.0")
+-- Found XCB_IMAGE: /usr/lib/libxcb-image.so (found version "0.4.1")
+-- Found XCB: /usr/lib/libxcb.so;/usr/lib/libxcb-render.so;/usr/lib/libxcb-shape.so;/usr/lib/libxcb-xfixes.so;/usr/lib/libxcb-shm.so;/usr/lib/libxcb-damage.so;/usr/lib/libxcb-image.so (found version "1.17.0") found components: XCB RENDER SHAPE XFIXES DAMAGE SHM IMAGE
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Checking for module 'libpipewire-0.3'
+--   Found libpipewire-0.3, version 1.6.12
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Found QtWaylandScanner: /usr/lib/qt6/qtwaylandscanner
+-- Found Wayland_Client: /usr/lib/libwayland-client.so (found version "1.26.0")
+-- Found Wayland_Server: /usr/lib/libwayland-server.so (found version "1.26.0")
+-- Found Wayland_Cursor: /usr/lib/libwayland-cursor.so (found version "1.26.0")
+-- Found Wayland_Egl: /usr/lib/libwayland-egl.so (found version "18.1.0")
+-- Found Wayland: /usr/lib/libwayland-client.so;/usr/lib/libwayland-server.so;/usr/lib/libwayland-cursor.so;/usr/lib/libwayland-egl.so (found version "1.26.0")
+-- Found WaylandScanner: /usr/bin/wayland-scanner
+-- Found Wayland: /usr/lib/libwayland-client.so;/usr/lib/libwayland-server.so;/usr/lib/libwayland-cursor.so;/usr/lib/libwayland-egl.so (found version "1.26.0") found components: Client
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+CMake Warning (deprecated) at /usr/share/ECM/modules/ECMInstallIcons.cmake:264 (message):
+  sc-apps-krfb.svgz is a .svgz file, which the FreeDesktop.org icon theme
+  specification does not allow: GTK does not load it, and icon-theme.cache
+  leaves it out.  Install it uncompressed as .svg instead.
+Call Stack (most recent call first):
+  icons/CMakeLists.txt:1 (ecm_install_icons)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The following features have been enabled:
+
+ * BUILD_HTML_DOCS, Generate HTML documentation for the project.
+ * BUILD_MAN_DOCS, Generate man page documentation for the project.
+ * PipeWire, Required for pipewire screencast plugin
+
+-- The following OPTIONAL packages have been found:
+
+ * Python3
+ * OpenGL
+ * Qt6QmlTools (required version >= 6.12.1)
+ * Qt6DBusTools (required version >= 6.12.1)
+ * Qt6DBus (required version >= 6.10.0)
+ * Qt6WidgetsTools (required version >= 6.12.1)
+ * Qt6Widgets (required version >= 6.10.0)
+ * PlasmaWaylandProtocols (required version >= 1.5.0)
+ * Qt6CoreTools (required version >= 6.12.1)
+ * Qt6GuiTools (required version >= 6.12.1)
+ * Qt6WaylandScannerTools (required version >= 6.12.1)
+ * Qt6WaylandClient
+ * PkgConfig
+
+-- The following REQUIRED packages have been found:
+
+ * ECM (required version >= 6.2.0)
+ * Qt6GuiPrivate
+ * Gettext
+ * KF6I18n (required version >= 6.2.0)
+ * KF6CoreAddons (required version >= 6.2.0)
+ * KF6DBusAddons (required version >= 6.2.0)
+ * KF6DNSSD (required version >= 6.2.0)
+ * KF6DocTools (required version >= 6.2.0)
+ * KF6Notifications (required version >= 6.2.0)
+ * KF6Wallet (required version >= 6.2.0)
+ * KF6WindowSystem (required version >= 6.2.0)
+ * KF6Config (required version >= 6.33.0)
+ * KF6WidgetsAddons (required version >= 6.33.0)
+ * KF6XmlGui (required version >= 6.2.0)
+ * KF6StatusNotifierItem (required version >= 6.2.0)
+ * KF6Crash (required version >= 6.2.0)
+ * KF6 (required version >= 6.2.0)
+ * X11
+ * XCB, X protocol C-language Binding, <https://xcb.freedesktop.org/>
+ * LibVNCServer (required version >= 0.9.14)
+ * Qt6Core
+ * KPipeWire
+ * KWayland
+ * Qt6
+ * QtWaylandScanner, Executable that converts XML protocol files to C++ code, <https://qt.io/>
+ * Wayland, C library implementation of the Wayland protocol: a protocol for a compositor to talk to its clients, <https://wayland.freedesktop.org/>
+
+-- The following OPTIONAL packages have not been found:
+
+ * Git
+ * Qt6QmlCompilerPlusPrivateTools (required version >= 6.12.1)
+ * Vulkan
+ * WrapVulkanHeaders
+
+-- Configuring done (1.5s)
+CMake Error: The following variables are used in this project, but they are set to NOTFOUND.
+Please set them or make sure they are set and tested correctly in the CMake files:
+X11_Xdamage_LIB (ADVANCED)
+    linked by target "krfb" in directory /build/work/krfb/build/krfb
+X11_Xtst_LIB (ADVANCED)
+    linked by target "krfb_events_x11" in directory /build/work/krfb/build/events/x11
+
+-- Generating done (0.0s)
+CMake Generate step failed.  Build files cannot be regenerated correctly.
+emperor-build: krfb: build failed

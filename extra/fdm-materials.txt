@@ -1,0 +1,3 @@
+status: ok
+version: 5.13.0-1
+package: fdm-materials-5.13.0-1-x86_64.emperor.tar.zst, 51072 bytes, 282 files

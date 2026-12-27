@@ -1,0 +1,4 @@
+status: ok
+version: 0.16-1
+package: wob-0.16-1-x86_64.emperor.tar.zst, 24344 bytes, 4 files
+program: /usr/bin/wob --version gives 0: wob version 0.16

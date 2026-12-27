@@ -1,0 +1,4 @@
+status: ok
+version: 1.10-1
+package: sshpass-1.10-1-x86_64.emperor.tar.zst, 17303 bytes, 3 files
+program: /usr/bin/sshpass --version gives 1: /usr/bin/sshpass: invalid option -- '-'

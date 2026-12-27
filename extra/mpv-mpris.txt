@@ -1,0 +1,124 @@
+status: failed
+version: 1.2-1
+failed at: build
+
+  pipewire 1.6.12-3
+  mpv 0.42.0-2
+52 packages, 107.0 MB to fetch at most
+Fetching dav1d 1.5.5-1
+Fetching libpng 1.6.59-2
+Fetching freetype 2.15.0-1
+Fetching fontconfig 2.18.4-1
+Fetching fribidi 1.0.18-1
+Fetching harfbuzz 15.2.0-1
+Fetching libunibreak 7.0-1
+Fetching libass 0.17.5-1
+Fetching libpciaccess 0.19.1-1
+Fetching libdrm 2.4.134-2
+Fetching libxau 1.0.12-1
+Fetching libxdmcp 1.1.5-1
+Fetching libxcb 1.17.0-1
+Fetching xorgproto 2026.1-1
+Fetching libx11 1.8.14-1
+Fetching libxext 1.3.7-1
+Fetching libxfixes 6.0.2-1
+Fetching wayland 1.26.0-1
+Fetching libva 2.24.1-1
+Fetching libvpx 1.17.0-2
+Fetching libjpeg-turbo 3.2.2-1
+Fetching libtiff 4.7.2-1
+Fetching libwebp 1.6.0-2
+Fetching openh264 2.6.0-1
+Fetching opus 1.6.1-1
+Fetching ffmpeg 9.1-3
+Fetching hicolor-icon-theme 0.18-1
+Fetching lcms2 2.20-1
+Fetching attr 2.6.0-1
+Fetching acl 2.4.0-1
+Fetching lz4 1.11.1-1
+Fetching libarchive 3.8.12-1
+Fetching libdisplay-info 0.4.0-1
+Fetching libglvnd 1.7.1-1
+Fetching spirv-tools 1.4.370.0-1
+Fetching glslang 1.4.370.0-1
+Fetching vulkan-loader 1.4.370.0-1
+Fetching libplacebo 7.387.0-1
+Fetching xkeyboard-config 2.49-1
+Fetching libxkbcommon 1.13.3-2
+Fetching lua52 5.2.4-1
+Fetching libxshmfence 1.3.3-1
+Fetching libxxf86vm 1.1.7-1
+Fetching llvm-libs 23.1.7-2
+Fetching xcb-util-keysyms 0.4.1-1
+Fetching mesa 26.3.3-2
+Fetching libical 3.0.20-1
+Fetching bluez 5.88-2
+Fetching libusb 1.0.30-1
+Fetching sbc 2.2-1
+Fetching pipewire 1.6.12-3
+Fetching mpv 0.42.0-2
+Installing dav1d 1.5.5-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing fontconfig 2.18.4-1
+Installing fribidi 1.0.18-1
+Installing harfbuzz 15.2.0-1
+Installing libunibreak 7.0-1
+Installing libass 0.17.5-1
+Installing libpciaccess 0.19.1-1
+Installing libdrm 2.4.134-2
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxfixes 6.0.2-1
+Installing wayland 1.26.0-1
+Installing libva 2.24.1-1
+Installing libvpx 1.17.0-2
+Installing libjpeg-turbo 3.2.2-1
+Installing libtiff 4.7.2-1
+Installing libwebp 1.6.0-2
+Installing openh264 2.6.0-1
+Installing opus 1.6.1-1
+Installing ffmpeg 9.1-3
+Installing hicolor-icon-theme 0.18-1
+Installing lcms2 2.20-1
+Installing attr 2.6.0-1
+Installing acl 2.4.0-1
+Installing lz4 1.11.1-1
+Installing libarchive 3.8.12-1
+Installing libdisplay-info 0.4.0-1
+Installing libglvnd 1.7.1-1
+Installing spirv-tools 1.4.370.0-1
+Installing glslang 1.4.370.0-1
+Installing vulkan-loader 1.4.370.0-1
+Installing libplacebo 7.387.0-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing lua52 5.2.4-1
+Installing libxshmfence 1.3.3-1
+Installing libxxf86vm 1.1.7-1
+Installing llvm-libs 23.1.7-2
+Installing xcb-util-keysyms 0.4.1-1
+Installing mesa 26.3.3-2
+Installing libical 3.0.20-1
+Installing bluez 5.88-2
+Installing libusb 1.0.30-1
+Installing sbc 2.2-1
+Installing pipewire 1.6.12-3
+Installing mpv 0.42.0-2
+== sources
+== build
+Package wayland-protocols was not found in the pkg-config search path.
+Perhaps you should add the directory containing `wayland-protocols.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'wayland-protocols', required by 'mpv', not found
+cc mpris.c -o mpris.so -std=c99 -Wall -Wextra -O2 -pedantic  -O2 -pipe  -lgio-2.0 -lgobject-2.0 -lglib-2.0 -lavformat  -shared -fPIC
+mpris.c:1:10: fatal error: gio/gio.h: No such file or directory
+    1 | #include <gio/gio.h>
+      |          ^~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:28: mpris.so] Error 1
+emperor-build: mpv-mpris: build failed

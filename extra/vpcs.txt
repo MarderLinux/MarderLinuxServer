@@ -1,0 +1,55 @@
+status: failed
+version: 0.8.6-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+make -C src -f Makefile.linux all
+make[1]: Entering directory '/build/work/vpcs/build/src'
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c vpcs.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c daemon.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c readline.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c packets.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c utils.c
+utils.c: In function 'search_pairs':
+utils.c:222:11: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  222 |         p = strchr(s, '{');
+      |           ^
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c queue.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c command.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c dev.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c dhcp.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c command6.c
+command6.c: In function 'run_tracert6':
+command6.c:452:21: warning: variable 'k' set but not used [-Wunused-but-set-variable=]
+  452 |                 int k;
+      |                     ^
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c packets6.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c ip.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c tcp.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c inet6.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c dns.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c remote.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c help.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c dump.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c relay.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c hv.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c frag.c
+gcc -O2  -O2 -pipe -DLinux -Dx86_64 -DHV -Wall -DTAP -c frag6.c
+frag.c: In function 'ipfrag':
+frag.c:69:13: warning: variable 'nfrags' set but not used [-Wunused-but-set-variable=]
+   69 |         int nfrags;
+      |             ^~~~~~
+gcc -O2 vpcs.o daemon.o readline.o packets.o utils.o queue.o command.o dev.o dhcp.o command6.o packets6.o ip.o tcp.o inet6.o dns.o remote.o help.o dump.o relay.o hv.o frag.o frag6.o -o vpcs  -lpthread -lutil
+make[1]: Leaving directory '/build/work/vpcs/build/src'
+make -C src -f Makefile.linux install
+make[1]: Entering directory '/build/work/vpcs/build/src'
+mkdir -p /build/work/vpcs/stage/usr/local/bin
+install -m 755 vpcs /build/work/vpcs/stage/usr/local/bin/vpcs
+mkdir -p /build/work/vpcs/stage/usr/local/share/man/man1
+install -m 644 ../man/vpcs.1 /build/work/vpcs/stage/usr/local/share/man/man1/vpcs.1
+make[1]: Leaving directory '/build/work/vpcs/build/src'
+emperor-build: vpcs: files in /usr/local are not allowed

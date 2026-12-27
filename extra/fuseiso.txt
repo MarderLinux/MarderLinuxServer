@@ -1,0 +1,4 @@
+status: ok
+version: 20260614-1
+package: fuseiso-20260614-1-x86_64.emperor.tar.zst, 28271 bytes, 6 files
+program: /usr/bin/fuseiso --version gives 1: /usr/bin/fuseiso: invalid option -- '-'

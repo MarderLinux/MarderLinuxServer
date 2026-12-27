@@ -1,0 +1,4 @@
+status: ok
+version: 1.9-1
+package: ssldump-1.9-1-x86_64.emperor.tar.zst, 71535 bytes, 3 files
+program: /usr/bin/ssldump --version gives 0: /usr/bin/ssldump: invalid option -- '-'

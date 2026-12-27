@@ -1,0 +1,4 @@
+status: ok
+version: 0.5.1-1
+package: aha-0.5.1-1-x86_64.emperor.tar.zst, 31534 bytes, 4 files
+program: /usr/bin/aha --version gives 0: [1;31mAnsi Html Adapter[0m Version 0.5.1

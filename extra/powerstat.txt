@@ -1,0 +1,4 @@
+status: ok
+version: 0.04.01-1
+package: powerstat-0.04.01-1-x86_64.emperor.tar.zst, 34423 bytes, 4 files
+program: /usr/bin/powerstat --version gives 1: /usr/bin/powerstat: invalid option -- '-'

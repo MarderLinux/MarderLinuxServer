@@ -1,0 +1,7 @@
+status: failed
+version: 3.24.11-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+cairomm1 is not installed

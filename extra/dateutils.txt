@@ -1,0 +1,13 @@
+status: ok
+version: 0.4.12-1
+package: dateutils-0.4.12-1-x86_64.emperor.tar.zst, 228842 bytes, 38 files
+program: /usr/bin/dateadd --version gives 0: dateadd 0.4.12
+program: /usr/bin/dateconv --version gives 0: dateconv 0.4.12
+program: /usr/bin/datediff --version gives 0: datediff 0.4.12
+program: /usr/bin/dategrep --version gives 0: dategrep 0.4.12
+program: /usr/bin/dateround --version gives 0: dateround 0.4.12
+program: /usr/bin/dateseq --version gives 0: dateseq 0.4.12
+program: /usr/bin/datesort --version gives 0: datesort 0.4.12
+program: /usr/bin/datetest --version gives 0: datetest 0.4.12
+program: /usr/bin/datezone --version gives 0: datezone 0.4.12
+program: /usr/bin/strptime --version gives 0: strptime 0.4.12

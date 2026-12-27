@@ -1,0 +1,4 @@
+status: ok
+version: 2.1.4-1
+package: scanssh-2.1.4-1-x86_64.emperor.tar.zst, 34858 bytes, 3 files
+program: /usr/bin/scanssh --version gives 1: /usr/bin/scanssh: invalid option -- '-'

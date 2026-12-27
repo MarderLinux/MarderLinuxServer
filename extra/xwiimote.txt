@@ -1,0 +1,4 @@
+status: ok
+version: 2git20131227-1
+package: xwiimote-2git20131227-1-x86_64.emperor.tar.zst, 50621 bytes, 9 files
+program: /usr/bin/xwiishow --version gives 19: Cannot find device with number #0

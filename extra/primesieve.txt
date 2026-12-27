@@ -1,0 +1,4 @@
+status: ok
+version: 12.15-1
+package: primesieve-12.15-1-x86_64.emperor.tar.zst, 250276 bytes, 18 files
+program: /usr/bin/primesieve --version gives 0: primesieve 12.15, <https://github.com/kimwalisch/primesieve>

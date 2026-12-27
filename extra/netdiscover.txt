@@ -1,0 +1,4 @@
+status: ok
+version: 0.21-1
+package: netdiscover-0.21-1-x86_64.emperor.tar.zst, 723617 bytes, 3 files
+program: /usr/bin/netdiscover --version gives 1: /usr/bin/netdiscover: invalid option -- '-'

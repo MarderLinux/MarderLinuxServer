@@ -1,0 +1,103 @@
+status: failed
+version: 1.5-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+  xxhash 0.8.3-1
+1 packages, 0.1 MB to fetch at most
+Fetching xxhash 0.8.3-1
+Installing xxhash 0.8.3-1
+== sources
+== build
+CMake Warning (deprecated) at CMakeLists.txt:1 (CMAKE_MINIMUM_REQUIRED):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    CMAKE_INSTALL_LIBDIR
+    CMAKE_INSTALL_SBINDIR
+
+
+-- Build files have been written to: /build/work/xva-img/build/build
+[1/9] Building CXX object CMakeFiles/xva-img.dir/src/progress.cpp.o
+[2/9] Building CXX object CMakeFiles/xva-img.dir/src/main.cpp.o
+[3/9] Building CXX object CMakeFiles/xva-img.dir/src/readfile.cpp.o
+[4/9] Building CXX object CMakeFiles/xva-img.dir/src/package.cpp.o
+/build/work/xva-img/build/src/package.cpp: In member function 'bool XVA::XVAPackage::Write(const std::string&)':
+/build/work/xva-img/build/src/package.cpp:156:37: warning: '%s' directive argument is null [-Wformat-truncation=]
+  156 |                 snprintf(ptr, 100, "%s", file);
+      |                                     ^~
+/build/work/xva-img/build/src/package.cpp:164:36: warning: '%011lo' directive output may be truncated writing between 11 and 21 bytes into a region of size 12 [-Wformat-truncation=]
+  164 |                 snprintf(ptr, 12, "%011lo", data.size());
+      |                                    ^~~~~~
+/build/work/xva-img/build/src/package.cpp:164:35: note: directive argument in the range [0, 9223372036854775806]
+  164 |                 snprintf(ptr, 12, "%011lo", data.size());
+      |                                   ^~~~~~~~
+/build/work/xva-img/build/src/package.cpp:164:25: note: 'snprintf' output between 12 and 22 bytes into a destination of size 12
+  164 |                 snprintf(ptr, 12, "%011lo", data.size());
+      |                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[5/9] Building CXX object CMakeFiles/xva-img.dir/src/sha1.cpp.o
+/build/work/xva-img/build/src/sha1.cpp: In function 'std::string XVA::SHA1(const std::string&)':
+/build/work/xva-img/build/src/sha1.cpp:40:18: warning: 'int SHA1_Init(SHA_CTX*)' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   40 |         SHA1_Init(&ctx);
+      |         ~~~~~~~~~^~~~~~
+In file included from /build/work/xva-img/build/src/sha1.cpp:33:
+/usr/include/openssl/sha.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int SHA1_Init(SHA_CTX *c);
+      |                           ^~~~~~~~~
+/build/work/xva-img/build/src/sha1.cpp:41:20: warning: 'int SHA1_Update(SHA_CTX*, const void*, size_t)' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   41 |         SHA1_Update(&ctx, input.c_str(), input.size());
+      |         ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/openssl/sha.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int SHA1_Update(SHA_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~~
+/build/work/xva-img/build/src/sha1.cpp:44:19: warning: 'int SHA1_Final(unsigned char*, SHA_CTX*)' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   44 |         SHA1_Final(hash, &ctx);
+      |         ~~~~~~~~~~^~~~~~~~~~~~
+/usr/include/openssl/sha.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int SHA1_Final(unsigned char *md, SHA_CTX *c);
+      |                           ^~~~~~~~~~
+[6/9] Building CXX object CMakeFiles/xva-img.dir/src/xxh64.cpp.o
+[7/9] Building CXX object CMakeFiles/xva-img.dir/src/writefile.cpp.o
+[8/9] Building CXX object CMakeFiles/xva-img.dir/src/disk.cpp.o
+[9/9] Linking CXX executable xva-img
+-- Install configuration: "Release"
+-- Installing: /build/work/xva-img/stage/usr/bin/xva-img
+/build/output/xva-img-1.5-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  xxhash 0.8.3-1
+  xva-img 1.5-1
+3 packages, 1.5 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing xxhash 0.8.3-1
+Installing xva-img 1.5-1
+Installed without conflicts.
+missing library: /usr/bin/xva-img
+/usr/bin/xva-img: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

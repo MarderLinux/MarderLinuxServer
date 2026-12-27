@@ -1,0 +1,70 @@
+status: failed
+version: 2.4.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+rm -f xa
+(cd src && LD=gcc CC="gcc -O2 -g" make)
+(cd misc && CC="gcc -O2 -g" make)
+make[1]: Entering directory '/build/work/xa/build/src'
+gcc -O2 -g -O2 -g   -c -o xa.o xa.c
+make[1]: Entering directory '/build/work/xa/build/misc'
+cp mkrom.sh ../mkrom.sh
+gcc -O2 -g -O2 -g   -c -o xaa.o xaa.c
+gcc -O2 -g -O2 -g uncpk.c -o ../uncpk
+gcc -O2 -g -O2 -g printcbm.c -o ../printcbm
+gcc -O2 -g -O2 -g file65.c -o ../file65
+gcc -O2 -g -O2 -g   -c -o xal.o xal.c
+gcc -O2 -g -O2 -g reloc65.c -o ../reloc65
+xal.c: In function 'printllist':
+xal.c:91:6: warning: old-style function definition [-Wold-style-definition]
+   91 | void printllist(fp)
+      |      ^~~~~~~~~~
+gcc -O2 -g -O2 -g   -c -o xap.o xap.c
+gcc -O2 -g -O2 -g ldo65.c -o ../ldo65
+gcc -O2 -g -O2 -g   -c -o xat.o xat.c
+gcc -O2 -g -O2 -g   -c -o xar.o xar.c
+xat.c: In function 'tg_dez':
+xat.c:2702:13: warning: old-style function definition [-Wold-style-definition]
+ 2702 | static void tg_dez(s,l,v)
+      |             ^~~~~~
+gcc -O2 -g -O2 -g   -c -o xar2.o xar2.c
+gcc -O2 -g -O2 -g   -c -o xao.o xao.c
+xat.c: In function 't_p2':
+xat.c:1422:36: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+ 1422 |                         binfnam[j] = '\0';
+      |                         ~~~~~~~~~~~^~~~~~
+xat.c:1371:22: note: at offset 256 into destination object 'binfnam' of size 255
+ 1371 |                 char binfnam[255];
+      |                      ^~~~~~~
+xat.c:1422:36: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+ 1422 |                         binfnam[j] = '\0';
+      |                         ~~~~~~~~~~~^~~~~~
+xat.c:1371:22: note: at offset 256 into destination object 'binfnam' of size 255
+ 1371 |                 char binfnam[255];
+      |                      ^~~~~~~
+gcc -O2 -g -O2 -g   -c -o xau.o xau.c
+gcc -O2 -g -O2 -g   -c -o xam.o xam.c
+xam.c: In function 'xfopen':
+xam.c:110:27: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  110 |                         cp=strrchr(fn,DIRCHAR);
+      |                           ^
+xam.c:113:35: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  113 |                                 cp=strrchr(fn,':');
+      |                                   ^
+gcc -O2 -g -O2 -g   -c -o xacharset.o xacharset.c
+gcc -O2 -g -O2 -g   -c -o xalisting.o xalisting.c
+make[1]: Leaving directory '/build/work/xa/build/misc'
+gcc -o ../xa xa.o xaa.o xal.o xap.o xat.o xar.o xar2.o xao.o xau.o xam.o xacharset.o xalisting.o 
+make[1]: Leaving directory '/build/work/xa/build/src'
+rm -f xa
+mkdir -p /build/work/xa/stage/bin
+mkdir -p /build/work/xa/stage/share/man/man1
+install xa reloc65 ldo65 file65 printcbm uncpk /build/work/xa/stage/bin
+install: cannot stat 'xa': No such file or directory
+make: *** [Makefile:64: install] Error 1
+emperor-build: xa: build failed

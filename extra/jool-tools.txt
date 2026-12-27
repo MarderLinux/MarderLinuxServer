@@ -1,0 +1,6 @@
+status: ok
+version: 4.1.15-1
+package: jool-tools-4.1.15-1-x86_64.emperor.tar.zst, 84907 bytes, 11 files
+program: /usr/bin/jool --version gives 0: 4.1.15.0
+program: /usr/bin/jool_siit --version gives 0: 4.1.15.0
+program: /usr/bin/joold --version gives 22: Warning: `joold` is deprecated. See `jool session proxy --help`.

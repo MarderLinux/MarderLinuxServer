@@ -1,0 +1,4 @@
+status: ok
+version: 0.4.4-1
+package: slurm-0.4.4-1-x86_64.emperor.tar.zst, 24776 bytes, 8 files
+program: /usr/bin/slurm --version gives 1: /usr/bin/slurm: invalid option -- '-'

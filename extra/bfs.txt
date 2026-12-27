@@ -1,0 +1,25 @@
+status: failed
+version: 4.1.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  attr 2.6.0-1
+  acl 2.4.0-1
+  liburing 2.15-1
+  oniguruma 6.9.10-1
+4 packages, 0.6 MB to fetch at most
+Fetching attr 2.6.0-1
+Fetching acl 2.4.0-1
+Fetching liburing 2.15-1
+Fetching oniguruma 6.9.10-1
+Installing attr 2.6.0-1
+Installing acl 2.4.0-1
+Installing liburing 2.15-1
+Installing oniguruma 6.9.10-1
+== sources
+== build
+./configure: error: Unrecognized option "--disable-static"
+
+Run ./configure --help for more information.
+emperor-build: bfs: build failed

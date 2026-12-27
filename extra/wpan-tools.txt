@@ -1,0 +1,6 @@
+status: ok
+version: 0.10-1
+package: wpan-tools-0.10-1-x86_64.emperor.tar.zst, 28818 bytes, 4 files
+program: /usr/bin/iwpan --version gives 0: iwpan version 0.10
+program: /usr/bin/wpan-hwsim --version gives 0: wpan-hwsim 0.10
+program: /usr/bin/wpan-ping --version gives 1: wpan-ping 0.10

@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.4-1
+package: libgss-1.0.4-1-x86_64.emperor.tar.zst, 84870 bytes, 50 files
+program: /usr/bin/gss --version gives 0: gss (GNU Generic Security Service) 1.0.4

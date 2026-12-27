@@ -1,0 +1,12 @@
+status: ok
+version: 4.20.0-4
+package: xfce4-dev-tools-4.20.0-4-x86_64.emperor.tar.zst, 33268 bytes, 15 files
+program: /usr/bin/xdt-autogen --version gives 0: /usr/bin/xdt-autogen: line 121: basename: command not found
+program: /usr/bin/xdt-check-abi --version gives 1: Usage: /usr/bin/xdt-check-abi SYMBOL_FILE LIBRARY_FILE
+program: /usr/bin/xdt-csource --version gives 0: xdt-csource 4.20.0
+program: /usr/bin/xdt-gen-visibility --version gives 127: chroot: failed to run command '/usr/bin/xdt-gen-visibility': No such file or directory (os error 2)
+program: /usr/bin/xfce-build --version gives 141: /usr/bin/xfce-build: line 18: docker: command not found
+program: /usr/bin/xfce-do-release --version gives 127: chroot: failed to run command '/usr/bin/xfce-do-release': No such file or directory (os error 2)
+program: /usr/bin/xfce-get-release-notes --version gives 127: chroot: failed to run command '/usr/bin/xfce-get-release-notes': No such file or directory (os error 2)
+program: /usr/bin/xfce-get-translations --version gives 127: chroot: failed to run command '/usr/bin/xfce-get-translations': No such file or directory (os error 2)
+program: /usr/bin/xfce-update-news --version gives 127: chroot: failed to run command '/usr/bin/xfce-update-news': No such file or directory (os error 2)

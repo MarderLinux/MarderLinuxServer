@@ -1,0 +1,5 @@
+status: ok
+version: 26.08.3-1
+package: keditbookmarks-26.08.3-1-x86_64.emperor.tar.zst, 471488 bytes, 153 files
+program: /usr/bin/kbookmarkmerger --version gives 134: 
+program: /usr/bin/keditbookmarks --version gives 134: 

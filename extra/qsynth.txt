@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.6-1
+package: qsynth-1.0.6-1-x86_64.emperor.tar.zst, 366203 bytes, 17 files
+program: /usr/bin/qsynth --version gives 134: 

@@ -1,0 +1,3 @@
+status: ok
+version: 2.3.3-1
+package: libsignal-protocol-c-2.3.3-1-x86_64.emperor.tar.zst, 194863 bytes, 22 files

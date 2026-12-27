@@ -1,0 +1,56 @@
+status: failed
+version: 0.1.3-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+checking for gcc... gcc
+checking for C compiler default output... a.out
+checking whether the C compiler works... yes
+checking whether we are cross compiling... no
+checking for executable suffix... 
+checking for object suffix... o
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for ranlib... ranlib
+checking for ar... /usr/bin/ar
+checking for sf_open in -lsndfile... no
+checking for src_simple in -lsamplerate... no
+checking how to run the C preprocessor... egrep: warning: egrep is obsolescent; using grep -E
+egrep: warning: egrep is obsolescent; using grep -E
+gcc -E
+egrep: warning: egrep is obsolescent; using grep -E
+egrep: warning: egrep is obsolescent; using grep -E
+checking for inttypes.h... egrep: warning: egrep is obsolescent; using grep -E
+yes
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/config.h
+egrep: warning: egrep is obsolescent; using grep -E
+
+Could not find libsndfile - needed if you want to
+compile tests/resample-sndfile
+
+Could not find libsamplerate - only needed if you want to
+compile tests/compareresample to compare their performance.
+
+Type 'configure --help' to see options.
+
+Type 'make' to build libresample and tests.
+gcc -c -O2 -pipe -Wall src/resample.c -o src/resample.c.o
+gcc -c -O2 -pipe -Wall src/resamplesubs.c -o src/resamplesubs.c.o
+gcc -c -O2 -pipe -Wall src/filterkit.c -o src/filterkit.c.o
+/usr/bin/ar ruv libresample.a src/resample.c.o src/resamplesubs.c.o src/filterkit.c.o
+/usr/bin/ar: creating libresample.a
+a - src/resample.c.o
+a - src/resamplesubs.c.o
+a - src/filterkit.c.o
+ranlib libresample.a
+gcc -o tests/testresample \
+	-O2 -pipe -Wall ./tests/testresample.c \
+	libresample.a -lm
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: libresample: build failed

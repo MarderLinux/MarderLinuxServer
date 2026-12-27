@@ -1,0 +1,4 @@
+status: ok
+version: 0.11.1-1
+package: libaacs-0.11.1-1-x86_64.emperor.tar.zst, 78322 bytes, 7 files
+program: /usr/bin/aacs_info --version gives 0: aacs.c:464: Unable to open AACS/Content000.cer

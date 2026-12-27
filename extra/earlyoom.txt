@@ -1,0 +1,4 @@
+status: ok
+version: 1.9.0-1
+package: earlyoom-1.9.0-1-x86_64.emperor.tar.zst, 20168 bytes, 4 files
+program: /usr/bin/earlyoom --version gives 13: earlyoom (unknown version)

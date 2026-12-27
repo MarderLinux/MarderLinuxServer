@@ -1,0 +1,4 @@
+status: ok
+version: 2.4.0-1
+package: bombadillo-2.4.0-1-x86_64.emperor.tar.zst, 2711149 bytes, 5 files
+program: /usr/bin/bombadillo --version gives 2: flag provided but not defined: -version

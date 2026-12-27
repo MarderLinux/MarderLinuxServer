@@ -1,0 +1,72 @@
+status: failed
+version: 2.8.2-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+  lua 5.5.1-1
+  pcre2 10.50-1
+2 packages, 1.6 MB to fetch at most
+Fetching lua 5.5.1-1
+Fetching pcre2 10.50-1
+Installing lua 5.5.1-1
+Installing pcre2 10.50-1
+== sources
+== build
+cd src && make all
+make[1]: Entering directory '/build/work/imapfilter/build/src'
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o buffer.o buffer.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o cert.o cert.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o core.o core.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o file.o file.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o imapfilter.o imapfilter.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o list.o list.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o log.o log.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o lua.o lua.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o memory.o memory.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o misc.o misc.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o namespace.o namespace.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o pcre.o pcre.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o regexp.o regexp.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o request.o request.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o response.o response.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o session.o session.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o signal.o signal.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o socket.o socket.c
+cc -Wall -Wextra -O -DCONFIG_SHAREDIR='"/usr/share/imapfilter"' -DCONFIG_SSL_CAPATH='"/etc/ssl/certs"' -DCONFIG_SSL_CAFILE='"/etc/ssl/cert.pem"'     -c -o system.o system.c
+cc -o imapfilter   buffer.o cert.o core.o file.o imapfilter.o list.o log.o lua.o memory.o misc.o namespace.o pcre.o regexp.o request.o response.o session.o signal.o socket.o system.o -lm -ldl -llua -lpcre2-8 -lssl -lcrypto 
+make[1]: Leaving directory '/build/work/imapfilter/build/src'
+cd src && make install
+make[1]: Entering directory '/build/work/imapfilter/build/src'
+mkdir -p /build/work/imapfilter/stage/usr/bin && \
+cp -f imapfilter /build/work/imapfilter/stage/usr/bin && \
+chmod 0755 /build/work/imapfilter/stage/usr/bin/imapfilter
+mkdir -p /build/work/imapfilter/stage/usr/share/imapfilter && \
+cp -f common.lua set.lua regex.lua account.lua mailbox.lua message.lua options.lua auxiliary.lua /build/work/imapfilter/stage/usr/share/imapfilter && \
+chmod 0644 /build/work/imapfilter/stage/usr/share/imapfilter/common.lua set.lua regex.lua account.lua mailbox.lua message.lua options.lua auxiliary.lua
+mkdir -p /build/work/imapfilter/stage/usr/man/man1 && \
+cp -f ../doc/imapfilter.1 /build/work/imapfilter/stage/usr/man/man1 && \
+chmod 0644 /build/work/imapfilter/stage/usr/man/man1/imapfilter.1
+mkdir -p /build/work/imapfilter/stage/usr/man/man5 && \
+cp -f ../doc/imapfilter_config.5 /build/work/imapfilter/stage/usr/man/man5 && \
+chmod 0644 /build/work/imapfilter/stage/usr/man/man5/imapfilter_config.5
+make[1]: Leaving directory '/build/work/imapfilter/build/src'
+/build/output/imapfilter-2.8.2-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  readline 8.3-2
+  lua 5.5.1-1
+  zlib 1.4-1
+  pcre2 10.50-1
+  imapfilter 2.8.2-1
+6 packages, 3.0 MB to fetch at most
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing lua 5.5.1-1
+Installing zlib 1.4-1
+Installing pcre2 10.50-1
+Installing imapfilter 2.8.2-1
+Installed without conflicts.
+missing library: /usr/bin/imapfilter
+/usr/bin/imapfilter: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

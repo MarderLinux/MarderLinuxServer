@@ -1,0 +1,4 @@
+status: ok
+version: 0.5.1-1
+package: pipectl-0.5.1-1-x86_64.emperor.tar.zst, 20144 bytes, 2 files
+program: /usr/bin/pipectl --version gives 1: error: invalid option '--version'

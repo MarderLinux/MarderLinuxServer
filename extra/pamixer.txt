@@ -1,0 +1,4 @@
+status: ok
+version: 1.6-1
+package: pamixer-1.6-1-x86_64.emperor.tar.zst, 131749 bytes, 3 files
+program: /usr/bin/pamixer --version gives 0: 1.6

@@ -1,0 +1,6 @@
+status: ok
+version: 9100h-1
+package: anthy-9100h-1-x86_64.emperor.tar.zst, 6920346 bytes, 16 files
+program: /usr/bin/anthy-agent --version gives 0: anthy-agent 9100h
+program: /usr/bin/anthy-dic-tool --version gives 0: Anthy-dic-util 9100h.
+program: /usr/bin/anthy-morphological-analyzer --version gives 0: morphological analyzer

@@ -1,0 +1,18 @@
+status: failed
+version: 4.2.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  luajit 2.1_p20251030-1
+1 packages, 0.5 MB to fetch at most
+Fetching luajit 2.1_p20251030-1
+Installing luajit 2.1_p20251030-1
+== sources
+== build
+echo LuaJIT-2.1
+LuaJIT-2.1
+make: unzip: No such file or directory
+make: *** [Makefile:82: obj/LuaJIT-2.1] Error 127
+make: *** Waiting for unfinished jobs....
+emperor-build: wrk: build failed

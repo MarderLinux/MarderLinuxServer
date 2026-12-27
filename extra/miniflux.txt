@@ -1,0 +1,56 @@
+status: failed
+version: 2.3.6-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  go 1.27.5-1
+1 packages, 60.3 MB to fetch at most
+Fetching go 1.27.5-1
+Installing go 1.27.5-1
+== sources
+== build
+go: downloading golang.org/x/term v0.48.0
+go: downloading github.com/lib/pq v1.12.3
+go: downloading github.com/prometheus/client_golang v1.25.0
+go: downloading golang.org/x/crypto v0.59.0
+go: downloading github.com/go-webauthn/webauthn v0.18.2
+go: downloading github.com/tdewolff/minify/v2 v2.25.0
+go: downloading github.com/andybalholm/cascadia v1.3.5
+go: downloading github.com/andybalholm/brotli v1.3.0
+go: downloading golang.org/x/net v0.63.0
+go: downloading github.com/PuerkitoBio/goquery v1.14.0
+go: downloading golang.org/x/image v0.48.0
+go: downloading github.com/coreos/go-oidc/v3 v3.21.0
+go: downloading golang.org/x/oauth2 v0.38.0
+go: downloading golang.org/x/text v0.44.0
+internal/cli/ask_credentials.go:13:2: golang.org/x/term@v0.48.0: Get "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/database/postgresql.go:10:2: github.com/lib/pq@v1.12.3: Get "https://proxy.golang.org/github.com/lib/pq/@v/v1.12.3.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/crypto/crypto.go:15:2: golang.org/x/crypto@v0.59.0: Get "https://proxy.golang.org/golang.org/x/crypto/@v/v0.59.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/http/server/metrics.go:14:2: github.com/prometheus/client_golang@v1.25.0: Get "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.25.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/http/server/server.go:20:2: golang.org/x/crypto@v0.59.0: Get "https://proxy.golang.org/golang.org/x/crypto/@v/v0.59.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/http/server/server.go:21:2: golang.org/x/crypto@v0.59.0: Get "https://proxy.golang.org/golang.org/x/crypto/@v/v0.59.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/model/web_session.go:14:2: github.com/go-webauthn/webauthn@v0.18.2: Get "https://proxy.golang.org/github.com/go-webauthn/webauthn/@v/v0.18.2.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/mediaproxy/rewriter.go:14:2: github.com/PuerkitoBio/goquery@v1.14.0: Get "https://proxy.golang.org/github.com/%21puerkito%21bio/goquery/@v/v1.14.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/sanitizer/sanitizer.go:17:2: golang.org/x/net@v0.63.0: Get "https://proxy.golang.org/golang.org/x/net/@v/v0.63.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/http/response/builder.go:20:2: github.com/andybalholm/brotli@v1.3.0: Get "https://proxy.golang.org/github.com/andybalholm/brotli/@v/v1.3.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/fetcher/request_builder.go:25:2: golang.org/x/net@v0.63.0: Get "https://proxy.golang.org/golang.org/x/net/@v/v0.63.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/fetcher/request_builder.go:26:2: golang.org/x/net@v0.63.0: Get "https://proxy.golang.org/golang.org/x/net/@v/v0.63.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/fetcher/request_builder.go:27:2: golang.org/x/net@v0.63.0: Get "https://proxy.golang.org/golang.org/x/net/@v/v0.63.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/icon/finder.go:29:2: github.com/tdewolff/minify/v2@v2.25.0: Get "https://proxy.golang.org/github.com/tdewolff/minify/v2/@v/v2.25.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/icon/finder.go:30:2: github.com/tdewolff/minify/v2@v2.25.0: Get "https://proxy.golang.org/github.com/tdewolff/minify/v2/@v/v2.25.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/icon/finder.go:31:2: golang.org/x/image@v0.48.0: Get "https://proxy.golang.org/golang.org/x/image/@v/v0.48.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/icon/finder.go:32:2: golang.org/x/image@v0.48.0: Get "https://proxy.golang.org/golang.org/x/image/@v/v0.48.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/encoding/encoding.go:12:2: golang.org/x/net@v0.63.0: Get "https://proxy.golang.org/golang.org/x/net/@v/v0.63.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/xml/decoder.go:13:2: golang.org/x/text@v0.44.0: Get "https://proxy.golang.org/golang.org/x/text/@v/v0.44.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/processor/utils.go:14:2: github.com/tdewolff/minify/v2@v2.25.0: Get "https://proxy.golang.org/github.com/tdewolff/minify/v2/@v/v2.25.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/metric/metric.go:13:2: github.com/prometheus/client_golang@v1.25.0: Get "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.25.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/rewrite/content_rewrite_validation.go:10:2: github.com/andybalholm/cascadia@v1.3.5: Get "https://proxy.golang.org/github.com/andybalholm/cascadia/@v/v1.3.5.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/reader/rewrite/content_rewrite_functions.go:22:2: golang.org/x/net@v0.63.0: Get "https://proxy.golang.org/golang.org/x/net/@v/v0.63.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/ui/webauthn.go:14:2: github.com/go-webauthn/webauthn@v0.18.2: Get "https://proxy.golang.org/github.com/go-webauthn/webauthn/@v/v0.18.2.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/oauth2/oidc.go:16:2: github.com/coreos/go-oidc/v3@v3.21.0: Get "https://proxy.golang.org/github.com/coreos/go-oidc/v3/@v/v3.21.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/oauth2/authorization.go:10:2: golang.org/x/oauth2@v0.38.0: Get "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.38.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/ui/static/static.go:16:2: github.com/tdewolff/minify/v2@v2.25.0: Get "https://proxy.golang.org/github.com/tdewolff/minify/v2/@v/v2.25.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+internal/ui/static/static.go:17:2: github.com/tdewolff/minify/v2@v2.25.0: Get "https://proxy.golang.org/github.com/tdewolff/minify/v2/@v/v2.25.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+make: *** [Makefile:41: miniflux] Error 1
+emperor-build: miniflux: build failed

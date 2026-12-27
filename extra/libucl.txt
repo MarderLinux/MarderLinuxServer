@@ -1,0 +1,3 @@
+status: ok
+version: 0.9.0-1
+package: libucl-0.9.0-1-x86_64.emperor.tar.zst, 101716 bytes, 6 files

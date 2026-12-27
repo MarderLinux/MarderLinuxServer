@@ -1,0 +1,4 @@
+status: ok
+version: 1.36-1
+package: evtest-1.36-1-x86_64.emperor.tar.zst, 23582 bytes, 2 files
+program: /usr/bin/evtest --version gives 0: /usr/bin/evtest 1.36

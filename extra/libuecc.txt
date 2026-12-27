@@ -1,0 +1,3 @@
+status: ok
+version: 7-1
+package: libuecc-7-1-x86_64.emperor.tar.zst, 21624 bytes, 5 files

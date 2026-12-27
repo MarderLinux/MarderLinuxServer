@@ -1,0 +1,4 @@
+status: ok
+version: 1.7.1-1
+package: jpeginfo-1.7.1-1-x86_64.emperor.tar.zst, 48735 bytes, 4 files
+program: /usr/bin/jpeginfo --version gives 0: jpeginfo v1.7.1  x86_64-pc-linux-gnu (Jan  1 1970)

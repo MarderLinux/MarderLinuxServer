@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.1-1
+package: minisign-2.0.1-1-x86_64.emperor.tar.zst, 35077 bytes, 3 files
+program: /usr/bin/minisign --version gives 2: /usr/bin/minisign: invalid option -- '-'

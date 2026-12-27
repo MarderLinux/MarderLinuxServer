@@ -1,0 +1,5 @@
+status: ok
+version: 2.0.32-1
+package: kexec-tools-2.0.32-1-x86_64.emperor.tar.zst, 102822 bytes, 6 files
+program: /usr/bin/kexec --version gives 0: kexec-tools 2.0.32
+program: /usr/bin/vmcore-dmesg --version gives 2: Cannot open --version: No such file or directory

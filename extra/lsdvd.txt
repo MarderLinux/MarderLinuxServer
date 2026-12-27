@@ -1,0 +1,4 @@
+status: ok
+version: 0.17-1
+package: lsdvd-0.17-1-x86_64.emperor.tar.zst, 23017 bytes, 3 files
+program: /usr/bin/lsdvd --version gives 0: /usr/bin/lsdvd: invalid option -- '-'

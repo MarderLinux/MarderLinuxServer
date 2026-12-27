@@ -1,0 +1,6 @@
+status: ok
+version: 2.1.2-1
+package: libraw1394-2.1.2-1-x86_64.emperor.tar.zst, 63362 bytes, 13 files
+program: /usr/bin/dumpiso --version gives 1: /usr/bin/dumpiso: unrecognized option '--version'
+program: /usr/bin/sendiso --version gives 1: /usr/bin/sendiso: unrecognized option '--version'
+program: /usr/bin/testlibraw --version gives 0: successfully got handle

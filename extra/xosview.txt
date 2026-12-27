@@ -1,0 +1,4 @@
+status: ok
+version: 1.25-1
+package: xosview-1.25-1-x86_64.emperor.tar.zst, 156680 bytes, 7 files
+program: /usr/bin/xosview --version gives 0: xosview version: Git

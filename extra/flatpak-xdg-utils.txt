@@ -1,0 +1,6 @@
+status: ok
+version: 1.0.6-1
+package: flatpak-xdg-utils-1.0.6-1-x86_64.emperor.tar.zst, 31174 bytes, 4 files
+program: /usr/bin/flatpak-spawn --version gives 1: /usr/bin/flatpak-spawn: Unknown option --version
+program: /usr/bin/xdg-email --version gives 0: 1.0.6
+program: /usr/bin/xdg-open --version gives 0: 1.0.6

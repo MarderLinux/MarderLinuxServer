@@ -1,0 +1,4 @@
+status: ok
+version: 4.2.0-1
+package: xmp-4.2.0-1-x86_64.emperor.tar.zst, 35953 bytes, 5 files
+program: /usr/bin/xmp --version gives 0: Extended Module Player 4.2.0

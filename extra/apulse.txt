@@ -1,0 +1,124 @@
+status: failed
+version: 0.1.14-1
+failed at: build
+
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for modules 'glib-2.0;alsa'
+--   Found glib-2.0, version 2.90.3
+--   Found alsa, version 1.2.16.1
+-- Checking for module 'libpulse>=5.0'
+--   Found libpulse, version 17.0
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    CMAKE_INSTALL_LIBDIR
+    CMAKE_INSTALL_SBINDIR
+
+
+-- Build files have been written to: /build/work/apulse/build/build
+[1/25] Building C object CMakeFiles/pulse.dir/src/apulse-context.c.o
+FAILED: [code=1] CMakeFiles/pulse.dir/src/apulse-context.c.o 
+/usr/bin/cc -Dpulse_EXPORTS -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -std=gnu99 -Wall -fPIC -fvisibility=hidden -Werror=implicit-function-declaration -pthread -DCONFIG_TRACE_LEVEL=0 -DCONFIG_LOG_TO_STDERR=0 -O3 -DNDEBUG -fPIC -MD -MT CMakeFiles/pulse.dir/src/apulse-context.c.o -MF CMakeFiles/pulse.dir/src/apulse-context.c.o.d -o CMakeFiles/pulse.dir/src/apulse-context.c.o -c /
+/build/work/apulse/build/src/apulse-context.c:83:1: error: conflicting types for 'pa_context_errno'; have 'int(pa_context *)'
+   83 | pa_context_errno(pa_context *c)
+      | ^~~~~~~~~~~~~~~~
+In file included from /usr/include/pulse/pulseaudio.h:29,
+                 from /build/work/apulse/build/src/apulse.h:33,
+                 from /build/work/apulse/build/src/apulse-context.c:25:
+/usr/include/pulse/context.h:193:5: note: previous declaration of 'pa_context_errno' with type 'int(const pa_context *)'
+  193 | int pa_context_errno(const pa_context *c);
+      |     ^~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:92:1: error: conflicting types for 'pa_context_get_protocol_version'; have 'uint32_t(pa_context *)' {aka 'unsigned int(pa_context *)'}
+   92 | pa_context_get_protocol_version(pa_context *c)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:239:10: note: previous declaration of 'pa_context_get_protocol_version' with type 'uint32_t(const pa_context *)' {aka 'unsigned int(const pa_context *)'}
+  239 | uint32_t pa_context_get_protocol_version(const pa_context *c);
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:146:1: error: conflicting types for 'pa_context_get_server_protocol_version'; have 'uint32_t(pa_context *)' {aka 'unsigned int(pa_context *)'}
+  146 | pa_context_get_server_protocol_version(pa_context *c)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:243:10: note: previous declaration of 'pa_context_get_server_protocol_version' with type 'uint32_t(const pa_context *)' {aka 'unsigned int(const pa_context *)'}
+  243 | uint32_t pa_context_get_server_protocol_version(const pa_context *c);
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:517:1: error: conflicting types for 'pa_context_get_state'; have 'pa_context_state_t(pa_context *)' {aka 'enum pa_context_state(pa_context *)'}
+  517 | pa_context_get_state(pa_context *c)
+      | ^~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:199:20: note: previous declaration of 'pa_context_get_state' with type 'pa_context_state_t(const pa_context *)' {aka 'enum pa_context_state(const pa_context *)'}
+  199 | pa_context_state_t pa_context_get_state(const pa_context *c);
+      |                    ^~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:538:1: error: conflicting types for 'pa_context_new_with_proplist'; have 'pa_context *(pa_mainloop_api *, const char *, pa_proplist *)'
+  538 | pa_context_new_with_proplist(pa_mainloop_api *mainloop_api, const char *name,
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:177:13: note: previous declaration of 'pa_context_new_with_proplist' with type 'pa_context *(pa_mainloop_api *, const char *, const pa_proplist *)'
+  177 | pa_context *pa_context_new_with_proplist(pa_mainloop_api *mainloop, const char *name, const pa_proplist *proplist);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:572:1: error: conflicting types for 'pa_context_rttime_new'; have 'pa_time_event *(pa_context *, pa_usec_t,  void (*)(pa_mainloop_api *, pa_time_event *, const struct timeval *, void *), void *)' {aka 'pa_time_event *(pa_context *, long unsigned int,  void (*)(pa_mainloop_api *, pa_time_event *, const struct timeval *, void *), void *)'}
+  572 | pa_context_rttime_new(pa_context *c, pa_usec_t usec, pa_time_event_cb_t cb,
+      | ^~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:263:16: note: previous declaration of 'pa_context_rttime_new' with type 'pa_time_event *(const pa_context *, pa_usec_t,  void (*)(pa_mainloop_api *, pa_time_event *, const struct timeval *, void *), void *)' {aka 'pa_time_event *(const pa_context *, long unsigned int,  void (*)(pa_mainloop_api *, pa_time_event *, const struct timeval *, void *), void *)'}
+  263 | pa_time_event* pa_context_rttime_new(const pa_context *c, pa_usec_t usec, pa_time_event_cb_t cb, void *userdata);
+      |                ^~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:1243:1: error: conflicting types for 'pa_context_is_local'; have 'int(pa_context *)'
+ 1243 | pa_context_is_local(pa_context *c)
+      | ^~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:230:5: note: previous declaration of 'pa_context_is_local' with type 'int(const pa_context *)'
+  230 | int pa_context_is_local(const pa_context *c);
+      |     ^~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:1260:1: error: conflicting types for 'pa_context_get_server'; have 'const char *(pa_context *)'
+ 1260 | pa_context_get_server(pa_context *c)
+      | ^~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:236:13: note: previous declaration of 'pa_context_get_server' with type 'const char *(const pa_context *)'
+  236 | const char* pa_context_get_server(const pa_context *c);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:1268:1: error: conflicting types for 'pa_context_proplist_update'; have 'pa_operation *(pa_context *, pa_update_mode_t,  pa_proplist *, void (*)(pa_context *, int,  void *), void *)' {aka 'pa_operation *(pa_context *, enum pa_update_mode,  pa_proplist *, void (*)(pa_context *, int,  void *), void *)'}
+ 1268 | pa_context_proplist_update(pa_context *c, pa_update_mode_t mode, pa_proplist *p,
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:250:15: note: previous declaration of 'pa_context_proplist_update' with type 'pa_operation *(pa_context *, pa_update_mode_t,  const pa_proplist *, void (*)(pa_context *, int,  void *), void *)' {aka 'pa_operation *(pa_context *, enum pa_update_mode,  const pa_proplist *, void (*)(pa_context *, int,  void *), void *)'}
+  250 | pa_operation *pa_context_proplist_update(pa_context *c, pa_update_mode_t mode, const pa_proplist *p, pa_context_success_cb_t cb, void *userdata);
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:1286:1: error: conflicting types for 'pa_context_get_index'; have 'uint32_t(pa_context *)' {aka 'unsigned int(pa_context *)'}
+ 1286 | pa_context_get_index(pa_context *s)
+      | ^~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:259:10: note: previous declaration of 'pa_context_get_index' with type 'uint32_t(const pa_context *)' {aka 'unsigned int(const pa_context *)'}
+  259 | uint32_t pa_context_get_index(const pa_context *s);
+      |          ^~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:1294:1: error: conflicting types for 'pa_context_rttime_restart'; have 'void(pa_context *, pa_time_event *, pa_usec_t)' {aka 'void(pa_context *, pa_time_event *, long unsigned int)'}
+ 1294 | pa_context_rttime_restart(pa_context *c, pa_time_event *e, pa_usec_t usec)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:267:6: note: previous declaration of 'pa_context_rttime_restart' with type 'void(const pa_context *, pa_time_event *, pa_usec_t)' {aka 'void(const pa_context *, pa_time_event *, long unsigned int)'}
+  267 | void pa_context_rttime_restart(const pa_context *c, pa_time_event *e, pa_usec_t usec);
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:1301:1: error: conflicting types for 'pa_context_get_tile_size'; have 'size_t(pa_context *, const pa_sample_spec *)' {aka 'long unsigned int(pa_context *, const pa_sample_spec *)'}
+ 1301 | pa_context_get_tile_size(pa_context *c, const pa_sample_spec *ss)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:283:8: note: previous declaration of 'pa_context_get_tile_size' with type 'size_t(const pa_context *, const pa_sample_spec *)' {aka 'long unsigned int(const pa_context *, const pa_sample_spec *)'}
+  283 | size_t pa_context_get_tile_size(const pa_context *c, const pa_sample_spec *ss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:1328:1: error: conflicting types for 'pa_context_is_pending'; have 'int(pa_context *)'
+ 1328 | pa_context_is_pending(pa_context *c)
+      | ^~~~~~~~~~~~~~~~~~~~~
+/usr/include/pulse/context.h:196:5: note: previous declaration of 'pa_context_is_pending' with type 'int(const pa_context *)'
+  196 | int pa_context_is_pending(const pa_context *c);
+      |     ^~~~~~~~~~~~~~~~~~~~~
+/build/work/apulse/build/src/apulse-context.c:1346:1: error: conflicting types for 'pa_context_play_sample_with_proplist'; have 'pa_operation *(pa_context *, const char *, const char *, pa_volume_t,  pa_proplist *, void (*)(pa_context *, uint32_t,  void *), void *)' {aka 'pa_operation *(pa_context *, const char *, const char *, unsigned int,  pa_proplist *, void (*)(pa_context *, unsigned int,  vo
+ 1346 | pa_context_play_sample_with_proplist(pa_context *c, const char *name,
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/pulse/pulseaudio.h:33:
+/usr/include/pulse/scache.h:114:15: note: previous declaration of 'pa_context_play_sample_with_proplist' with type 'pa_operation *(pa_context *, const char *, const char *, pa_volume_t,  const pa_proplist *, void (*)(pa_context *, uint32_t,  void *), void *)' {aka 'pa_operation *(pa_context *, const char *, const char *, unsigned int,  const pa_proplist *, void (*)(pa_context *, unsigned int,  voi
+  114 | pa_operation* pa_context_play_sample_with_proplist(
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[2/25] Building C object CMakeFiles/pulse.dir/src/apulse-common.c.o
+[3/25] Building C object CMakeFiles/trace-helper.dir/src/trace.c.o
+[4/25] Building C object CMakeFiles/pulse.dir/src/apulse-channel-map.c.o
+ninja: build stopped: subcommand failed.
+emperor-build: apulse: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 0.2.4-1
+package: pdf2svg-0.2.4-1-x86_64.emperor.tar.zst, 11570 bytes, 3 files
+program: /usr/bin/pdf2svg --version gives 254: Usage: pdf2svg <in file.pdf> <out file.svg> [<page no>]

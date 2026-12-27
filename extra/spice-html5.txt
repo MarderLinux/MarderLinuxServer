@@ -1,0 +1,3 @@
+status: ok
+version: 0.3.0-1
+package: spice-html5-0.3.0-1-x86_64.emperor.tar.zst, 405806 bytes, 39 files

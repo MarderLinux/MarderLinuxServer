@@ -1,0 +1,8 @@
+status: ok
+version: 0git20201025-1
+package: bluez-tools-0git20201025-1-x86_64.emperor.tar.zst, 178272 bytes, 11 files
+program: /usr/bin/bt-adapter --version gives 1: bt-adapter: Unknown option --version
+program: /usr/bin/bt-agent --version gives 1: bt-agent: Unknown option --version
+program: /usr/bin/bt-device --version gives 1: bt-device: Unknown option --version
+program: /usr/bin/bt-network --version gives 1: bt-network: Unknown option --version
+program: /usr/bin/bt-obex --version gives 1: bt-obex: Unknown option --version

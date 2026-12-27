@@ -1,0 +1,4 @@
+status: ok
+version: 1.5-1
+package: vdpauinfo-1.5-1-x86_64.emperor.tar.zst, 9890 bytes, 2 files
+program: /usr/bin/vdpauinfo --version gives 255: /usr/bin/vdpauinfo: unrecognized option '--version'

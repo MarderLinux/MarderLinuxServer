@@ -1,0 +1,15 @@
+status: ok
+version: 2.19-1
+package: cc65-2.19-1-x86_64.emperor.tar.zst, 2718161 bytes, 478 files
+program: /usr/bin/ar65 --version gives 1: Unknown option: --version
+program: /usr/bin/ca65 --version gives 0: ca65 V2.18 - N/A
+program: /usr/bin/cc65 --version gives 0: cc65 V2.18 - N/A
+program: /usr/bin/chrcvt65 --version gives 0: chrcvt65 V2.18 - N/A
+program: /usr/bin/cl65 --version gives 0: cl65 V2.18 - N/A
+program: /usr/bin/co65 --version gives 0: co65 V2.18 - N/A
+program: /usr/bin/da65 --version gives 0: da65 V2.18 - N/A
+program: /usr/bin/grc65 --version gives 0: grc65 V2.18 - N/A
+program: /usr/bin/ld65 --version gives 0: ld65 V2.18 - N/A
+program: /usr/bin/od65 --version gives 0: od65 V2.18 - N/A
+program: /usr/bin/sim65 --version gives 0: sim65 V2.18 - N/A
+program: /usr/bin/sp65 --version gives 0: sp65 V2.18 - N/A

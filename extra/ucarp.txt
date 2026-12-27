@@ -1,0 +1,124 @@
+status: failed
+version: 1.5.2-1
+failed at: build
+
+checking for waitpid... yes
+checking for setproctitle... no
+checking for getopt_long... yes
+checking for seteuid... yes
+checking for setreuid... yes
+checking for setresuid... yes
+checking for setegid... yes
+checking for setregid... yes
+checking for setresgid... yes
+checking for strtoull... yes
+checking for strtoq... yes
+checking for memset... yes
+checking for munmap... yes
+checking for strdup... yes
+checking for fileno... yes
+checking for getaddrinfo... yes
+checking for getnameinfo... yes
+checking for inet_ntop... yes
+checking for inet_pton... yes
+checking for snprintf... yes
+checking for vsnprintf... yes
+checking for vfprintf... yes
+checking for gethostname... yes
+checking for setlocale... yes
+checking for random... yes
+checking for srandomdev... no
+checking for arc4random... yes
+checking for getifaddrs... yes
+configure: You have /dev/urandom - Great
+configure: You have /dev/random - Great
+checking whether snprintf is C99 conformant... done
+checking whether you already have a standard SHA1 implementation... no
+checking whether syslog names are available... yes
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating examples/Makefile
+config.status: creating examples/linux/Makefile
+config.status: creating examples/bsd/Makefile
+config.status: creating po/Makefile.in
+config.status: creating m4/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing po-directories commands
+config.status: creating po/POTFILES
+config.status: creating po/Makefile
+configure: +--------------------------------------------------------+
+configure: | You can subscribe to the UCARP users mailing-list to   |
+configure: | ask for help and to stay informed of new releases.     |
+configure: | Go to http://www.ucarp.org/ml/ now!                    |
+configure: +--------------------------------------------------------+
+make  all-recursive
+make[1]: Entering directory '/build/work/ucarp/build'
+Making all in m4
+make[2]: Entering directory '/build/work/ucarp/build/m4'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/ucarp/build/m4'
+Making all in po
+make[2]: Entering directory '/build/work/ucarp/build/po'
+make[2]: Leaving directory '/build/work/ucarp/build/po'
+Making all in src
+make[2]: Entering directory '/build/work/ucarp/build/src'
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT ucarp.o -MD -MP -MF ".deps/ucarp.Tpo" -c -o ucarp.o ucarp.c; \
+then mv -f ".deps/ucarp.Tpo" ".deps/ucarp.Po"; else rm -f ".deps/ucarp.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT carp.o -MD -MP -MF ".deps/carp.Tpo" -c -o carp.o carp.c; \
+then mv -f ".deps/carp.Tpo" ".deps/carp.Po"; else rm -f ".deps/carp.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT crypto-sha1.o -MD -MP -MF ".deps/crypto-sha1.Tpo" -c -o crypto-sha1.o crypto-sha1.c; \
+then mv -f ".deps/crypto-sha1.Tpo" ".deps/crypto-sha1.Po"; else rm -f ".deps/crypto-sha1.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT fillmac.o -MD -MP -MF ".deps/fillmac.Tpo" -c -o fillmac.o fillmac.c; \
+then mv -f ".deps/fillmac.Tpo" ".deps/fillmac.Po"; else rm -f ".deps/fillmac.Tpo"; exit 1; fi
+ucarp.c: In function 'main':
+ucarp.c:252:9: warning: 'pcap_lookupdev' is deprecated: use 'pcap_findalldevs' and use the first device [-Wdeprecated-declarations]
+  252 |         interface = pcap_lookupdev(NULL);
+      |         ^~~~~~~~~
+In file included from /usr/include/pcap.h:43,
+                 from ucarp.h:63,
+                 from ucarp.c:5:
+/usr/include/pcap/pcap.h:421:18: note: declared here
+  421 | PCAP_API char   *pcap_lookupdev(char *);
+      |                  ^~~~~~~~~~~~~~
+carp.c: In function 'docarp':
+carp.c:758:5: warning: ignoring return value of 'pcap_setfilter' declared with attribute 'warn_unused_result' [-Wunused-result]
+  758 |     pcap_setfilter(dev_desc, &bpfp);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+carp.c:880:13: warning: ignoring return value of 'pcap_dispatch' declared with attribute 'warn_unused_result' [-Wunused-result]
+  880 |             pcap_dispatch(dev_desc, 1, packethandler, NULL);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT bsd-getopt_long.o -MD -MP -MF ".deps/bsd-getopt_long.Tpo" -c -o bsd-getopt_long.o bsd-getopt_long.c; \
+then mv -f ".deps/bsd-getopt_long.Tpo" ".deps/bsd-getopt_long.Po"; else rm -f ".deps/bsd-getopt_long.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT garp.o -MD -MP -MF ".deps/garp.Tpo" -c -o garp.o garp.c; \
+then mv -f ".deps/garp.Tpo" ".deps/garp.Po"; else rm -f ".deps/garp.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT spawn.o -MD -MP -MF ".deps/spawn.Tpo" -c -o spawn.o spawn.c; \
+then mv -f ".deps/spawn.Tpo" ".deps/spawn.Po"; else rm -f ".deps/spawn.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT fakesnprintf.o -MD -MP -MF ".deps/fakesnprintf.Tpo" -c -o fakesnprintf.o fakesnprintf.c; \
+then mv -f ".deps/fakesnprintf.Tpo" ".deps/fakesnprintf.Po"; else rm -f ".deps/fakesnprintf.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT mysnprintf.o -MD -MP -MF ".deps/mysnprintf.Tpo" -c -o mysnprintf.o mysnprintf.c; \
+then mv -f ".deps/mysnprintf.Tpo" ".deps/mysnprintf.Po"; else rm -f ".deps/mysnprintf.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT log.o -MD -MP -MF ".deps/log.Tpo" -c -o log.o log.c; \
+then mv -f ".deps/log.Tpo" ".deps/log.Po"; else rm -f ".deps/log.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I.. -DLOCALEDIR=\"/usr/share/locale\"  -DCONFDIR=\"/etc\"  -O2 -pipe -MT daemonize.o -MD -MP -MF ".deps/daemonize.Tpo" -c -o daemonize.o daemonize.c; \
+then mv -f ".deps/daemonize.Tpo" ".deps/daemonize.Po"; else rm -f ".deps/daemonize.Tpo"; exit 1; fi
+/bin/sh ../libtool --tag=CC --mode=link gcc  -O2 -pipe   -o ucarp  ucarp.o carp.o crypto-sha1.o fillmac.o bsd-getopt_long.o garp.o spawn.o fakesnprintf.o mysnprintf.o log.o daemonize.o  -lpcap 
+mkdir .libs
+gcc -O2 -pipe -o ucarp ucarp.o carp.o crypto-sha1.o fillmac.o bsd-getopt_long.o garp.o spawn.o fakesnprintf.o mysnprintf.o log.o daemonize.o  -lpcap  
+/usr/bin/ld: carp.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+/usr/bin/ld: crypto-sha1.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+/usr/bin/ld: fillmac.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+/usr/bin/ld: bsd-getopt_long.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+/usr/bin/ld: garp.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+/usr/bin/ld: spawn.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+/usr/bin/ld: fakesnprintf.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+/usr/bin/ld: log.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+/usr/bin/ld: daemonize.o:(.bss+0x0): multiple definition of `__packed'; ucarp.o:(.bss+0x60): first defined here
+collect2: error: ld returned 1 exit status
+make[2]: *** [Makefile:301: ucarp] Error 1
+make[2]: Leaving directory '/build/work/ucarp/build/src'
+make[1]: *** [Makefile:283: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/ucarp/build'
+make: *** [Makefile:212: all] Error 2
+emperor-build: ucarp: build failed

@@ -1,0 +1,3 @@
+status: ok
+version: 20261111-1
+package: mobile-broadband-provider-info-20261111-1-x86_64.emperor.tar.zst, 68897 bytes, 5 files

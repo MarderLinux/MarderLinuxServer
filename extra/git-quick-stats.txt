@@ -1,0 +1,4 @@
+status: ok
+version: 2.11.0-1
+package: git-quick-stats-2.11.0-1-x86_64.emperor.tar.zst, 17791 bytes, 3 files
+program: /usr/bin/git-quick-stats --version gives 127: chroot: failed to run command '/usr/bin/git-quick-stats': No such file or directory (os error 2)

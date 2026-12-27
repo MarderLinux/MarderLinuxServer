@@ -1,0 +1,4 @@
+status: ok
+version: 0.5.0-1
+package: xwaylandvideobridge-0.5.0-1-x86_64.emperor.tar.zst, 83152 bytes, 39 files
+program: /usr/bin/xwaylandvideobridge --version gives 134: 

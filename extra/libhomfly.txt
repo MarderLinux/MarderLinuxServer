@@ -1,0 +1,3 @@
+status: ok
+version: 1.02p6-1
+package: libhomfly-1.02p6-1-x86_64.emperor.tar.zst, 16755 bytes, 3 files

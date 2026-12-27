@@ -1,0 +1,17 @@
+status: failed
+version: 11.1.516-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+766
+Installing C-Kermit version 11.1.516...
+DESTDIR=/build/work/ckermit/stage
+/build/work/ckermit/stage exists...\n
+BINARY=wermit
+?wermit not found
+make: *** [makefile:1388: install] Error 1
+emperor-build: ckermit: build failed

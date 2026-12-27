@@ -1,0 +1,4 @@
+status: ok
+version: 2.6.3-2
+package: fluidsynth-2.6.3-2-x86_64.emperor.tar.zst, 414415 bytes, 27 files
+program: /usr/bin/fluidsynth --version gives 0: FluidSynth runtime version 2.6.3

@@ -1,0 +1,124 @@
+status: failed
+version: 2.3-1
+failed at: test in a clean system
+
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -DUSE_READLINE   -O2 -pipe -MT wrudf-cdr.o -MD -MP -MF .deps/wrudf-cdr.Tpo -c -o wrudf-cdr.o wrudf-cdr.c
+mv -f .deps/wrudf.Tpo .deps/wrudf.Po
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -DUSE_READLINE   -O2 -pipe -MT ide-pc.o -MD -MP -MF .deps/ide-pc.Tpo -c -o ide-pc.o ide-pc.c
+mv -f .deps/wrudf-cdr.Tpo .deps/wrudf-cdr.Po
+mv -f .deps/wrudf-cdrw.Tpo .deps/wrudf-cdrw.Po
+mv -f .deps/wrudf-cmnd.Tpo .deps/wrudf-cmnd.Po
+mv -f .deps/ide-pc.Tpo .deps/ide-pc.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o wrudf wrudf.o wrudf-cmnd.o wrudf-desc.o wrudf-cdrw.o wrudf-cdr.o ide-pc.o ../libudffs/libudffs.la -lreadline 
+libtool: link: gcc -O2 -pipe -o wrudf wrudf.o wrudf-cmnd.o wrudf-desc.o wrudf-cdrw.o wrudf-cdr.o ide-pc.o  ../libudffs/.libs/libudffs.a -lreadline
+make[1]: Leaving directory '/build/work/udftools/build/wrudf'
+Making all in doc
+make[1]: Entering directory '/build/work/udftools/build/doc'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/build/work/udftools/build/doc'
+make[1]: Entering directory '/build/work/udftools/build'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/build/work/udftools/build'
+Making install in libudffs
+make[1]: Entering directory '/build/work/udftools/build/libudffs'
+make[2]: Entering directory '/build/work/udftools/build/libudffs'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/udftools/build/libudffs'
+make[1]: Leaving directory '/build/work/udftools/build/libudffs'
+Making install in mkudffs
+make[1]: Entering directory '/build/work/udftools/build/mkudffs'
+make[2]: Entering directory '/build/work/udftools/build/mkudffs'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c mkudffs '/build/work/udftools/stage/usr/bin'
+libtool: install: /usr/bin/install -c mkudffs /build/work/udftools/stage/usr/bin/mkudffs
+make  install-exec-hook
+make[3]: Entering directory '/build/work/udftools/build/mkudffs'
+cd "/build/work/udftools/stage/usr/bin" && ln -s -f mkudffs mkfs.udf
+make[3]: Leaving directory '/build/work/udftools/build/mkudffs'
+make[2]: Leaving directory '/build/work/udftools/build/mkudffs'
+make[1]: Leaving directory '/build/work/udftools/build/mkudffs'
+Making install in cdrwtool
+make[1]: Entering directory '/build/work/udftools/build/cdrwtool'
+make[2]: Entering directory '/build/work/udftools/build/cdrwtool'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c cdrwtool '/build/work/udftools/stage/usr/bin'
+libtool: install: /usr/bin/install -c cdrwtool /build/work/udftools/stage/usr/bin/cdrwtool
+make[2]: Leaving directory '/build/work/udftools/build/cdrwtool'
+make[1]: Leaving directory '/build/work/udftools/build/cdrwtool'
+Making install in pktsetup
+make[1]: Entering directory '/build/work/udftools/build/pktsetup'
+make[2]: Entering directory '/build/work/udftools/build/pktsetup'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c pktsetup pktcdvd-check '/build/work/udftools/stage/usr/bin'
+libtool: install: /usr/bin/install -c pktsetup /build/work/udftools/stage/usr/bin/pktsetup
+libtool: install: /usr/bin/install -c pktcdvd-check /build/work/udftools/stage/usr/bin/pktcdvd-check
+make[2]: Leaving directory '/build/work/udftools/build/pktsetup'
+make[1]: Leaving directory '/build/work/udftools/build/pktsetup'
+Making install in udffsck
+make[1]: Entering directory '/build/work/udftools/build/udffsck'
+make[2]: Entering directory '/build/work/udftools/build/udffsck'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/udftools/build/udffsck'
+make[1]: Leaving directory '/build/work/udftools/build/udffsck'
+Making install in udfinfo
+make[1]: Entering directory '/build/work/udftools/build/udfinfo'
+make[2]: Entering directory '/build/work/udftools/build/udfinfo'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c udfinfo '/build/work/udftools/stage/usr/bin'
+libtool: install: /usr/bin/install -c udfinfo /build/work/udftools/stage/usr/bin/udfinfo
+make[2]: Leaving directory '/build/work/udftools/build/udfinfo'
+make[1]: Leaving directory '/build/work/udftools/build/udfinfo'
+Making install in udflabel
+make[1]: Entering directory '/build/work/udftools/build/udflabel'
+make[2]: Entering directory '/build/work/udftools/build/udflabel'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c udflabel '/build/work/udftools/stage/usr/bin'
+libtool: install: /usr/bin/install -c udflabel /build/work/udftools/stage/usr/bin/udflabel
+make[2]: Leaving directory '/build/work/udftools/build/udflabel'
+make[1]: Leaving directory '/build/work/udftools/build/udflabel'
+Making install in wrudf
+make[1]: Entering directory '/build/work/udftools/build/wrudf'
+make[2]: Entering directory '/build/work/udftools/build/wrudf'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c wrudf '/build/work/udftools/stage/usr/bin'
+libtool: install: /usr/bin/install -c wrudf /build/work/udftools/stage/usr/bin/wrudf
+make[2]: Leaving directory '/build/work/udftools/build/wrudf'
+make[1]: Leaving directory '/build/work/udftools/build/wrudf'
+Making install in doc
+make[1]: Entering directory '/build/work/udftools/build/doc'
+make[2]: Entering directory '/build/work/udftools/build/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/share/doc/udftools'
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 HOWTO.udf UDF-Specifications '/build/work/udftools/stage/usr/share/doc/udftools'
+ /usr/bin/install -c -m 644 cdrwtool.1 udfinfo.1 wrudf.1 '/build/work/udftools/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 mkfs.udf.8 mkudffs.8 pktsetup.8 udflabel.8 '/build/work/udftools/stage/usr/share/man/man8'
+make[2]: Leaving directory '/build/work/udftools/build/doc'
+make[1]: Leaving directory '/build/work/udftools/build/doc'
+make[1]: Entering directory '/build/work/udftools/build'
+make[2]: Entering directory '/build/work/udftools/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/udftools/stage/usr/share/doc/udftools'
+ /usr/bin/install -c -m 644 AUTHORS COPYING NEWS README '/build/work/udftools/stage/usr/share/doc/udftools'
+make[2]: Leaving directory '/build/work/udftools/build'
+make[1]: Leaving directory '/build/work/udftools/build'
+/build/output/udftools-2.3-1-x86_64.emperor.tar.zst
+== test in a clean system
+  systemd-libs 263-6
+  udftools 2.3-1
+2 packages, 0.8 MB to fetch at most
+Installing systemd-libs 263-6
+Installing udftools 2.3-1
+Installed without conflicts.
+missing library: /usr/bin/wrudf
+/usr/bin/wrudf: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

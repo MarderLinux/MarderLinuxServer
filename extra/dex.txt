@@ -1,0 +1,4 @@
+status: ok
+version: 0.10.1-1
+package: dex-0.10.1-1-x86_64.emperor.tar.zst, 10741 bytes, 5 files
+program: /usr/bin/dex --version gives 127: chroot: failed to run command '/usr/bin/dex': No such file or directory (os error 2)

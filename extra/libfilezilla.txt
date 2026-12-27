@@ -1,0 +1,124 @@
+status: failed
+version: 0.49.0-1
+failed at: build
+
+checking for posix_fadvise... yes
+checking for pipe2... yes
+checking for accept4... yes
+checking for eventfd... yes
+checking for d_type member in directory struct... yes
+checking for localtime_r... yes
+checking for gmtime_r... yes
+checking for timegm... yes
+checking for clock_gettime... yes
+checking for st_mtim member in stat struct... yes
+checking whether pthread_condattr_setclock is declared... yes
+checking whether iconv can be used without link library... yes
+checking for memfd_create... yes
+checking for getrandom... yes
+checking whether dlsym needs -ldl... no
+checking for TCP_INFO... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gmp >= 6.2... yes
+checking for nettle >= 3.3... yes
+checking for hogweed >= 3.3... yes
+checking for gnutls >= 3.7.0... yes
+checking whether to use windres... no
+checking whether the linker accepts -Wl,--dynamicbase... no
+checking whether the linker accepts -Wl,--nxcompat... no
+checking for cppunit >= 1.13.0... no
+checking for doxygen... no
+configure: WARNING: doxygen not found - will not generate any doxygen documentation
+checking for perl... /usr/bin/perl
+checking for xgettext... /usr/bin/xgettext
+checking for msgfmt... /usr/bin/msgfmt
+checking for msgmerge... /usr/bin/msgmerge
+checking whether msgmerge version >= 0.11.0... yes, 1.0
+checking available libfilezilla message catalogs... an ar az bg_BG ca ca_ES@valencia co cs_CZ cy da de el es et eu fa_IR fi_FI fr gl_ES he_IL hr hu_HU hy id_ID is it ja_JP kab ko_KR ky lo_LA lt_LT lv_LV mk_MK nb_NO ne nl nn_NO oc pl_PL pt_BR pt_PT ro_RO ru sk_SK sl_SI sr sv th_TH tr uk_UA vi_VN zh_CN zh_TW
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating lib/Makefile
+config.status: creating lib/libfilezilla.pc
+config.status: creating lib/libfilezilla/version.hpp
+config.status: creating lib/windows/version.rc
+config.status: creating demos/Makefile
+config.status: creating doc/Doxyfile
+config.status: creating doc/Makefile
+config.status: creating locales/Makefile
+config.status: creating tests/Makefile
+config.status: creating config/config.hpp
+config.status: executing depfiles commands
+config.status: executing libtool commands
+Making all in .
+make[1]: Entering directory '/build/work/libfilezilla/build'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/build/work/libfilezilla/build'
+Making all in lib
+make[1]: Entering directory '/build/work/libfilezilla/build/lib'
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -std=c++17 -DHAVE_CONFIG_H    -I../config -DBUILDING_LIBFILEZILLA    -I. -I./libfilezilla   -fvisibility=hidden -O2 -pipe -Wall -g -MT libfilezilla_la-ascii_layer.lo -MD -MP -MF .deps/libfilezilla_la-ascii_layer.Tpo -c -o libfilezilla_la-ascii_layer.lo `test -f 'ascii_layer.cpp' || echo './'`ascii_layer.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -std=c++17 -DHAVE_CONFIG_H    -I../config -DBUILDING_LIBFILEZILLA    -I. -I./libfilezilla   -fvisibility=hidden -O2 -pipe -Wall -g -MT libfilezilla_la-buffer.lo -MD -MP -MF .deps/libfilezilla_la-buffer.Tpo -c -o libfilezilla_la-buffer.lo `test -f 'buffer.cpp' || echo './'`buffer.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -std=c++17 -DHAVE_CONFIG_H    -I../config -DBUILDING_LIBFILEZILLA    -I. -I./libfilezilla   -fvisibility=hidden -O2 -pipe -Wall -g -MT libfilezilla_la-encode.lo -MD -MP -MF .deps/libfilezilla_la-encode.Tpo -c -o libfilezilla_la-encode.lo `test -f 'encode.cpp' || echo './'`encode.cpp
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -std=c++17 -DHAVE_CONFIG_H    -I../config -DBUILDING_LIBFILEZILLA    -I. -I./libfilezilla   -fvisibility=hidden -O2 -pipe -Wall -g -MT libfilezilla_la-encryption.lo -MD -MP -MF .deps/libfilezilla_la-encryption.Tpo -c -o libfilezilla_la-encryption.lo `test -f 'encryption.cpp' || echo './'`encryption.cpp
+libtool: compile:  g++ -std=gnu++11 -std=c++17 -DHAVE_CONFIG_H -I../config -DBUILDING_LIBFILEZILLA -I. -I./libfilezilla -fvisibility=hidden -O2 -pipe -Wall -g -MT libfilezilla_la-buffer.lo -MD -MP -MF .deps/libfilezilla_la-buffer.Tpo -c buffer.cpp  -fPIC -DPIC -o .libs/libfilezilla_la-buffer.o
+libtool: compile:  g++ -std=gnu++11 -std=c++17 -DHAVE_CONFIG_H -I../config -DBUILDING_LIBFILEZILLA -I. -I./libfilezilla -fvisibility=hidden -O2 -pipe -Wall -g -MT libfilezilla_la-encryption.lo -MD -MP -MF .deps/libfilezilla_la-encryption.Tpo -c encryption.cpp  -fPIC -DPIC -o .libs/libfilezilla_la-encryption.o
+libtool: compile:  g++ -std=gnu++11 -std=c++17 -DHAVE_CONFIG_H -I../config -DBUILDING_LIBFILEZILLA -I. -I./libfilezilla -fvisibility=hidden -O2 -pipe -Wall -g -MT libfilezilla_la-encode.lo -MD -MP -MF .deps/libfilezilla_la-encode.Tpo -c encode.cpp  -fPIC -DPIC -o .libs/libfilezilla_la-encode.o
+libtool: compile:  g++ -std=gnu++11 -std=c++17 -DHAVE_CONFIG_H -I../config -DBUILDING_LIBFILEZILLA -I. -I./libfilezilla -fvisibility=hidden -O2 -pipe -Wall -g -MT libfilezilla_la-ascii_layer.lo -MD -MP -MF .deps/libfilezilla_la-ascii_layer.Tpo -c ascii_layer.cpp  -fPIC -DPIC -o .libs/libfilezilla_la-ascii_layer.o
+In file included from encryption.cpp:12:
+encryption.cpp: In function 'std::vector<unsigned char> fz::{anonymous}::encrypt(const uint8_t*, size_t, const fz::public_key&, const uint8_t*, size_t, bool)':
+encryption.cpp:180:56: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  180 |                         nettle_gcm_aes256_digest(&ctx, GCM_DIGEST_SIZE, ret.data() + public_key::key_size + public_key::salt_size + size);
+      |                                                        ^~~~~~~~~~~~~~~
+      |                                                        |
+      |                                                        int
+encryption.cpp:180:49: error: too many arguments to function 'void nettle_gcm_aes256_digest(gcm_aes256_ctx*, uint8_t*)'
+  180 |                         nettle_gcm_aes256_digest(&ctx, GCM_DIGEST_SIZE, ret.data() + public_key::key_size + public_key::salt_size + size);
+      |                         ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/nettle/gcm.h:268:1: note: declared here
+  268 | gcm_aes256_digest(struct gcm_aes256_ctx *ctx,
+      | ^~~~~~~~~~~~~~~~~
+encryption.cpp: In function 'std::vector<unsigned char> fz::{anonymous}::decrypt(const uint8_t*, size_t, const fz::private_key&, const uint8_t*, size_t, bool)':
+encryption.cpp:279:56: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  279 |                         nettle_gcm_aes256_digest(&ctx, GCM_DIGEST_SIZE, tag);
+      |                                                        ^~~~~~~~~~~~~~~
+      |                                                        |
+      |                                                        int
+encryption.cpp:279:49: error: too many arguments to function 'void nettle_gcm_aes256_digest(gcm_aes256_ctx*, uint8_t*)'
+  279 |                         nettle_gcm_aes256_digest(&ctx, GCM_DIGEST_SIZE, tag);
+      |                         ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/nettle/gcm.h:268:1: note: declared here
+  268 | gcm_aes256_digest(struct gcm_aes256_ctx *ctx,
+      | ^~~~~~~~~~~~~~~~~
+encryption.cpp: In function 'std::vector<unsigned char> fz::encrypt(const uint8_t*, size_t, const symmetric_key&, const uint8_t*, size_t)':
+encryption.cpp:473:48: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  473 |                 nettle_gcm_aes256_digest(&ctx, GCM_DIGEST_SIZE, ret.data() + symmetric_key::salt_size + size);
+      |                                                ^~~~~~~~~~~~~~~
+      |                                                |
+      |                                                int
+encryption.cpp:473:41: error: too many arguments to function 'void nettle_gcm_aes256_digest(gcm_aes256_ctx*, uint8_t*)'
+  473 |                 nettle_gcm_aes256_digest(&ctx, GCM_DIGEST_SIZE, ret.data() + symmetric_key::salt_size + size);
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/nettle/gcm.h:268:1: note: declared here
+  268 | gcm_aes256_digest(struct gcm_aes256_ctx *ctx,
+      | ^~~~~~~~~~~~~~~~~
+encryption.cpp: In function 'std::vector<unsigned char> fz::decrypt(const uint8_t*, size_t, const symmetric_key&, const uint8_t*, size_t)':
+encryption.cpp:538:48: error: invalid conversion from 'int' to 'uint8_t*' {aka 'unsigned char*'} [-fpermissive]
+  538 |                 nettle_gcm_aes256_digest(&ctx, GCM_DIGEST_SIZE, tag);
+      |                                                ^~~~~~~~~~~~~~~
+      |                                                |
+      |                                                int
+encryption.cpp:538:41: error: too many arguments to function 'void nettle_gcm_aes256_digest(gcm_aes256_ctx*, uint8_t*)'
+  538 |                 nettle_gcm_aes256_digest(&ctx, GCM_DIGEST_SIZE, tag);
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/nettle/gcm.h:268:1: note: declared here
+  268 | gcm_aes256_digest(struct gcm_aes256_ctx *ctx,
+      | ^~~~~~~~~~~~~~~~~
+make[1]: *** [Makefile:944: libfilezilla_la-encryption.lo] Error 1
+make[1]: *** Waiting for unfinished jobs....
+mv -f .deps/libfilezilla_la-buffer.Tpo .deps/libfilezilla_la-buffer.Plo
+mv -f .deps/libfilezilla_la-ascii_layer.Tpo .deps/libfilezilla_la-ascii_layer.Plo
+mv -f .deps/libfilezilla_la-encode.Tpo .deps/libfilezilla_la-encode.Plo
+make[1]: Leaving directory '/build/work/libfilezilla/build/lib'
+make: *** [Makefile:494: all-recursive] Error 1
+emperor-build: libfilezilla: build failed

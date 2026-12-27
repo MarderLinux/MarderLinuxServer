@@ -1,0 +1,5 @@
+status: ok
+version: 2.0.10-1
+package: libqb-2.0.10-1-x86_64.emperor.tar.zst, 134461 bytes, 24 files
+program: /usr/bin/doxygen2man --version gives 0: /usr/bin/doxygen2man: invalid option -- '-'
+program: /usr/bin/qb-blackbox --version gives 0: [error] qb_log_blackbox_print_from_file: No such file or directory (2)

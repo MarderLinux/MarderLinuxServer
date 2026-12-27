@@ -1,0 +1,7 @@
+status: ok
+version: 1.5.0-1
+package: bvi-1.5.0-1-x86_64.emperor.tar.zst, 72774 bytes, 8 files
+program: /usr/bin/bmore --version gives 1: Usage: bmore [-acdir] [-lines] [+linenum | +/pattern] name1 name2 ...
+program: /usr/bin/bvedit --version gives 1: Input is not from a terminal
+program: /usr/bin/bvi --version gives 1: Input is not from a terminal
+program: /usr/bin/bview --version gives 1: Input is not from a terminal

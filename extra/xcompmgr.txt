@@ -1,0 +1,4 @@
+status: ok
+version: 1.1.10-1
+package: xcompmgr-1.1.10-1-x86_64.emperor.tar.zst, 18901 bytes, 3 files
+program: /usr/bin/xcompmgr --version gives 1: /usr/bin/xcompmgr: invalid option -- '-'

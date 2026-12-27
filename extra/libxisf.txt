@@ -1,0 +1,3 @@
+status: ok
+version: 0.2.13-1
+package: libxisf-0.2.13-1-x86_64.emperor.tar.zst, 196130 bytes, 5 files

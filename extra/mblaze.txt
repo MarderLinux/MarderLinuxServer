@@ -1,0 +1,96 @@
+status: failed
+version: 1.4-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o blaze822.o blaze822.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mymemmem.o mymemmem.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mytimegm.o mytimegm.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o seq.o seq.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o slurp.o slurp.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mystrverscmp.o mystrverscmp.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o rfc2047.o rfc2047.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o maddr.o maddr.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o rfc2045.o rfc2045.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o magrep.o magrep.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mdate.o mdate.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mdeliver.o mdeliver.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mdirs.o mdirs.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mexport.o mexport.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mflag.o mflag.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mflow.o mflow.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mgenmid.o mgenmid.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mhdr.o mhdr.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o squeeze_slash.o squeeze_slash.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o minc.o minc.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mlist.o mlist.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mmime.o mmime.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mpick.o mpick.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o pipeto.o pipeto.c
+mmime.c: In function 'basenam':
+mmime.c:150:19: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  150 |         char *r = strrchr(s, '/');
+      |                   ^~~~~~~
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mscan.o mscan.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o msed.o msed.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mseq.o mseq.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o filter.o filter.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o safe_u8putstr.o safe_u8putstr.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o rfc2231.o rfc2231.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mshow.o mshow.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o msort.o msort.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mthread.o mthread.c
+mshow.c: In function 'basenam':
+mshow.c:463:19: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  463 |         char *r = strrchr(s, '/');
+      |                   ^~~~~~~
+cc -fstack-protector-strong  maddr.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o rfc2047.o  -lrt -o maddr
+cc -fstack-protector-strong  magrep.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o rfc2047.o rfc2045.o  -lrt -o magrep
+cc -fstack-protector-strong  mdate.o  -lrt -o mdate
+cc -fstack-protector-strong  mdeliver.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o  -lrt -o mdeliver
+cc -fstack-protector-strong  mdirs.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o  -lrt -o mdirs
+cc -fstack-protector-strong  mexport.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o  -lrt -o mexport
+cc -fstack-protector-strong  mflag.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o  -lrt -o mflag
+cc -fstack-protector-strong  mflow.o blaze822.o mymemmem.o mytimegm.o rfc2047.o rfc2045.o  -lrt -o mflow
+cc -fstack-protector-strong  mgenmid.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o  -lrt -o mgenmid
+cc -fstack-protector-strong  mhdr.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o rfc2047.o rfc2045.o  -lrt -o mhdr
+cc -fstack-protector-strong  minc.o seq.o slurp.o mystrverscmp.o squeeze_slash.o  -lrt -o minc
+cc -fstack-protector-strong  mlist.o seq.o slurp.o mystrverscmp.o squeeze_slash.o  -lrt -o mlist
+cc -fstack-protector-strong  mmime.o slurp.o  -lrt -o mmime
+cc -fstack-protector-strong  mpick.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o rfc2047.o  -lrt -o mpick
+cc -fstack-protector-strong  mscan.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o rfc2047.o pipeto.o  -lrt -o mscan
+cc -fstack-protector-strong  msed.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o  -lrt -o msed
+cc -fstack-protector-strong  mseq.o seq.o slurp.o mystrverscmp.o  -lrt -o mseq
+cc -fstack-protector-strong  msort.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o  -lrt -o msort
+cc -fstack-protector-strong  mthread.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o  -lrt -o mthread
+cc -fstack-protector-strong  mshow.o blaze822.o mymemmem.o mytimegm.o seq.o slurp.o mystrverscmp.o rfc2047.o rfc2045.o filter.o safe_u8putstr.o rfc2231.o pipeto.o  -lrt -o mshow
+rm mexport.o maddr.o mflow.o mmime.o msed.o msort.o mdirs.o mgenmid.o mseq.o magrep.o mscan.o mdate.o mhdr.o mshow.o mdeliver.o minc.o mlist.o mflag.o mthread.o mpick.o
+mkdir -p /build/work/mblaze/stage/usr/bin \
+	/build/work/mblaze/stage/usr/share/man/man1 \
+	/build/work/mblaze/stage/usr/share/man/man5 \
+	/build/work/mblaze/stage/usr/share/man/man7
+install -m0755 maddr magrep mdate mdeliver mdirs mexport mflag mflow mgenmid mhdr minc mlist mmime mpick mscan msed mseq mshow msort mthread mcolor mcom mless mmkdir mquote museragent /build/work/mblaze/stage/usr/bin
+ln -sf mcom /build/work/mblaze/stage/usr/bin/mbnc
+ln -sf mcom /build/work/mblaze/stage/usr/bin/mfwd
+ln -sf mcom /build/work/mblaze/stage/usr/bin/mrep
+ln -sf mdeliver /build/work/mblaze/stage/usr/bin/mrefile
+install -m0644 man/*.1 /build/work/mblaze/stage/usr/share/man/man1
+install -m0644 man/*.5 /build/work/mblaze/stage/usr/share/man/man5
+install -m0644 man/*.7 /build/work/mblaze/stage/usr/share/man/man7
+/build/output/mblaze-1.4-1-x86_64.emperor.tar.zst
+== test in a clean system
+  mblaze 1.4-1
+1 packages, 0.0 MB to fetch at most
+Installing mblaze 1.4-1
+Installed without conflicts.
+missing program: /usr/bin/mcolor needs /usr/bin/awk
+missing program: /usr/bin/mcom needs /bin/sh
+missing program: /usr/bin/mless needs /bin/sh
+missing program: /usr/bin/mmkdir needs /bin/sh
+missing program: /usr/bin/mquote needs /bin/sh
+missing program: /usr/bin/museragent needs /bin/sh
+Add the packages with these files to depends.

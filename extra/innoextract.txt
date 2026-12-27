@@ -1,0 +1,124 @@
+status: failed
+version: 1.9-1
+failed at: build
+
+-- Checking compiler flag: -Wmissing-declarations
+-- Checking compiler flag: -Wnoexcept
+-- Checking compiler flag: -Woverflow
+-- Checking compiler flag: -Woverloaded-virtual
+-- Checking compiler flag: -Wpessimizing-move
+-- Checking compiler flag: -Wpointer-arith
+-- Checking compiler flag: -Wredundant-decls
+-- Checking compiler flag: -Wreserved-id-macro - unsupported
+-- Checking compiler flag: -Wshift-overflow
+-- Checking compiler flag: -Wsign-conversion
+-- Checking compiler flag: -Wstrict-null-sentinel
+-- Checking compiler flag: -Wstringop-overflow=4
+-- Checking compiler flag: -Wundef
+-- Checking compiler flag: -Wunused-const-variable=1
+-- Checking compiler flag: -Wunused-macros
+-- Checking compiler flag: -Wvla
+-- Checking compiler flag: -Wold-style-cast
+-- Checking compiler flag: -Wshadow
+-- Checking linker flag: -Wl,--no-undefined
+-- Checking compiler flag: -Wmaybe-uninitialized
+-- Checking compiler flag: -Wno-maybe-uninitialized
+-- Checking linker flag: -Wl,--as-needed
+-- Checking compiler flag: -ffast-math
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+CMake Warning (policy) at cmake/StyleCheck.cmake:20 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  CMakeLists.txt:116 (include)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found PythonInterp: /usr/bin/python (found version "3.14.11")
+-- Checking for module 'liblzma'
+--   Found liblzma, version 5.8.5
+-- Found LZMA: /usr/lib/liblzma.so
+CMake Warning (policy) at CMakeLists.txt:154 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /usr/lib64/cmake/Boost-1.92.0/BoostConfig.cmake (found version "1.92.0") found components: iostreams filesystem date_time system program_options
+-- Found iconv: /usr/include
+-- Checking compiler flag: -std=c++17
+-- Checking compiler flag: -pedantic
+-- Checking C++11 feature: alignof
+-- Checking C++11 feature: std::unique_ptr
+-- Checking compiler flag: -fvisibility=hidden
+-- Checking compiler flag: -fvisibility-inlines-hidden
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Looking for isatty
+-- Looking for isatty - found
+-- Looking for ioctl
+-- Looking for ioctl - found
+-- Looking for timegm
+-- Looking for timegm - found
+-- Looking for gmtime_r
+-- Looking for gmtime_r - found
+-- Looking for AT_FDCWD
+-- Looking for AT_FDCWD - found
+-- Looking for utimensat
+-- Looking for utimensat - found
+-- Looking for posix_spawnp
+-- Looking for posix_spawnp - found
+-- Looking for environ
+-- Looking for environ - found
+-- Looking for waitpid
+-- Looking for waitpid - found
+-- Checking compiler builtin: __builtin_bswap16
+-- Checking compiler builtin: __builtin_bswap32
+-- Checking compiler builtin: __builtin_bswap64
+
+Configuration:
+ - Build type: Release
+ - ARC4 decryption: enabled
+ - LZMA decompression: enabled
+ - File time precision: nanoseconds
+ - Charset conversion: iconv, builtin
+
+-- Configuring done (5.3s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /build/work/innoextract/build/build
+[1/49] cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/src/release.cpp.in -DOUTPUT=/build/work/innoextract/build/build/release.cpp "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;LICENSE;/build/work/innoextract/build/LICENSE" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E touc
+FAILED: [code=1] release.cpp /build/work/innoextract/build/build/release.cpp 
+cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/src/release.cpp.in -DOUTPUT=/build/work/innoextract/build/build/release.cpp "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;LICENSE;/build/work/innoextract/build/LICENSE" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E touch /buil
+CMake Error at /build/work/innoextract/build/cmake/VersionScript.cmake:20 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 has been removed from CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+
+
+[2/49] cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/doc/innoextract.1.in -DOUTPUT=/build/work/innoextract/build/build/innoextract.1 "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;CHANGELOG;/build/work/innoextract/build/CHANGELOG" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake
+FAILED: [code=1] innoextract.1 /build/work/innoextract/build/build/innoextract.1 
+cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/doc/innoextract.1.in -DOUTPUT=/build/work/innoextract/build/build/innoextract.1 "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;CHANGELOG;/build/work/innoextract/build/CHANGELOG" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E tou
+CMake Error at /build/work/innoextract/build/cmake/VersionScript.cmake:20 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 has been removed from CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+
+
+ninja: build stopped: subcommand failed.
+emperor-build: innoextract: build failed

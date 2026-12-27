@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kteatime-26.08.3-1-x86_64.emperor.tar.zst, 394152 bytes, 123 files
+program: /usr/bin/kteatime --version gives 134: 

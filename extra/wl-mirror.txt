@@ -1,0 +1,4 @@
+status: ok
+version: 0.18.5-1
+package: wl-mirror-0.18.5-1-x86_64.emperor.tar.zst, 63381 bytes, 2 files
+program: /usr/bin/wl-mirror --version gives 0: wl-mirror v0.18.5

@@ -1,0 +1,4 @@
+status: ok
+version: 1.22.0-1
+package: fswatch-1.22.0-1-x86_64.emperor.tar.zst, 253310 bytes, 47 files
+program: /usr/bin/fswatch --version gives 0: fswatch 1.22.0

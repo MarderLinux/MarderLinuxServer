@@ -1,0 +1,5 @@
+status: ok
+version: 0.2.0-1
+package: wmenu-0.2.0-1-x86_64.emperor.tar.zst, 26823 bytes, 4 files
+program: /usr/bin/wmenu --version gives 1: /usr/bin/wmenu: invalid option -- '-'
+program: /usr/bin/wmenu-run --version gives 1: /usr/bin/wmenu-run: invalid option -- '-'

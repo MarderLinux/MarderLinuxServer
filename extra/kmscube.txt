@@ -1,0 +1,5 @@
+status: ok
+version: 0git20220902-1
+package: kmscube-0git20220902-1-x86_64.emperor.tar.zst, 104422 bytes, 3 files
+program: /usr/bin/kmscube --version gives 255: /usr/bin/kmscube: unrecognized option '--version'
+program: /usr/bin/texturator --version gives 255: /usr/bin/texturator: unrecognized option '--version'

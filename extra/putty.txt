@@ -1,0 +1,11 @@
+status: ok
+version: 0.85-1
+package: putty-0.85-1-x86_64.emperor.tar.zst, 1468955 bytes, 18 files
+program: /usr/bin/pageant --version gives 0: pageant: Release 0.85
+program: /usr/bin/plink --version gives 0: plink: Release 0.85
+program: /usr/bin/pscp --version gives 0: pscp: Release 0.85
+program: /usr/bin/psftp --version gives 0: psftp: Release 0.85
+program: /usr/bin/psusan --version gives 0: psusan: Release 0.85
+program: /usr/bin/pterm --version gives 1: 
+program: /usr/bin/putty --version gives 1: 
+program: /usr/bin/puttygen --version gives 0: puttygen: Release 0.85

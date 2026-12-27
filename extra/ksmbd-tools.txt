@@ -1,0 +1,124 @@
+status: failed
+version: 3.5.7-1
+failed at: build
+
+  AR       libcontrol.a
+make[2]: Leaving directory '/build/work/ksmbd-tools/build/control'
+Making all in mountd
+make[2]: Entering directory '/build/work/ksmbd-tools/build/mountd'
+  CC       worker.o
+  CC       ipc.o
+  CC       rpc.o
+  CC       rpc_srvsvc.o
+  CC       rpc_wkssvc.o
+  CC       mountd.o
+  CC       smbacl.o
+  CC       rpc_samr.o
+  CC       rpc_lsarpc.o
+  AR       libmountd.a
+make[2]: Leaving directory '/build/work/ksmbd-tools/build/mountd'
+Making all in tools
+make[2]: Entering directory '/build/work/ksmbd-tools/build/tools'
+  CC       config_parser.o
+  CC       tools.o
+  CC       management/tree_conn.o
+  CC       management/user.o
+  CC       management/share.o
+  CC       management/session.o
+  CCLD     ksmbd.tools
+make[2]: Leaving directory '/build/work/ksmbd-tools/build/tools'
+make[2]: Entering directory '/build/work/ksmbd-tools/build'
+make[2]: Leaving directory '/build/work/ksmbd-tools/build'
+make[1]: Leaving directory '/build/work/ksmbd-tools/build'
+Making install in addshare
+make[1]: Entering directory '/build/work/ksmbd-tools/build/addshare'
+make[2]: Entering directory '/build/work/ksmbd-tools/build/addshare'
+make  install-exec-hook
+ /usr/bin/mkdir -p '/build/work/ksmbd-tools/stage/usr/share/man/man8'
+make[3]: Entering directory '/build/work/ksmbd-tools/build/addshare'
+rm /build/work/ksmbd-tools/stage/usr/bin/ksmbd.addshare
+rm: cannot remove '/build/work/ksmbd-tools/stage/usr/bin/ksmbd.addshare': No such file or directory
+make[3]: [Makefile:718: uninstall-hook] Error 1 (ignored)
+/usr/bin/mkdir -p /build/work/ksmbd-tools/stage/usr/bin
+( cd /build/work/ksmbd-tools/stage/usr/bin && \
+  ln -s /usr/lib/ksmbd.tools ksmbd.addshare )
+ /usr/bin/install -c -m 644 ksmbd.addshare.8 '/build/work/ksmbd-tools/stage/usr/share/man/man8'
+make[3]: Leaving directory '/build/work/ksmbd-tools/build/addshare'
+make[2]: Leaving directory '/build/work/ksmbd-tools/build/addshare'
+make[1]: Leaving directory '/build/work/ksmbd-tools/build/addshare'
+Making install in adduser
+make[1]: Entering directory '/build/work/ksmbd-tools/build/adduser'
+make[2]: Entering directory '/build/work/ksmbd-tools/build/adduser'
+make  install-exec-hook
+ /usr/bin/mkdir -p '/build/work/ksmbd-tools/stage/usr/share/man/man8'
+make[3]: Entering directory '/build/work/ksmbd-tools/build/adduser'
+rm /build/work/ksmbd-tools/stage/usr/bin/ksmbd.adduser
+rm: cannot remove '/build/work/ksmbd-tools/stage/usr/bin/ksmbd.adduser': No such file or directory
+make[3]: [Makefile:722: uninstall-hook] Error 1 (ignored)
+/usr/bin/mkdir -p /build/work/ksmbd-tools/stage/usr/bin
+( cd /build/work/ksmbd-tools/stage/usr/bin && \
+  ln -s /usr/lib/ksmbd.tools ksmbd.adduser )
+ /usr/bin/install -c -m 644 ksmbd.adduser.8 '/build/work/ksmbd-tools/stage/usr/share/man/man8'
+make[3]: Leaving directory '/build/work/ksmbd-tools/build/adduser'
+make[2]: Leaving directory '/build/work/ksmbd-tools/build/adduser'
+make[1]: Leaving directory '/build/work/ksmbd-tools/build/adduser'
+Making install in control
+make[1]: Entering directory '/build/work/ksmbd-tools/build/control'
+make[2]: Entering directory '/build/work/ksmbd-tools/build/control'
+make  install-exec-hook
+make[3]: Entering directory '/build/work/ksmbd-tools/build/control'
+rm /build/work/ksmbd-tools/stage/usr/bin/ksmbd.control
+ /usr/bin/mkdir -p '/build/work/ksmbd-tools/stage/usr/share/man/man8'
+rm: cannot remove '/build/work/ksmbd-tools/stage/usr/bin/ksmbd.control': No such file or directory
+make[3]: [Makefile:714: uninstall-hook] Error 1 (ignored)
+/usr/bin/mkdir -p /build/work/ksmbd-tools/stage/usr/bin
+( cd /build/work/ksmbd-tools/stage/usr/bin && \
+  ln -s /usr/lib/ksmbd.tools ksmbd.control )
+make[3]: Leaving directory '/build/work/ksmbd-tools/build/control'
+ /usr/bin/install -c -m 644 ksmbd.control.8 '/build/work/ksmbd-tools/stage/usr/share/man/man8'
+make[2]: Leaving directory '/build/work/ksmbd-tools/build/control'
+make[1]: Leaving directory '/build/work/ksmbd-tools/build/control'
+Making install in mountd
+make[1]: Entering directory '/build/work/ksmbd-tools/build/mountd'
+make[2]: Entering directory '/build/work/ksmbd-tools/build/mountd'
+make  install-exec-hook
+ /usr/bin/mkdir -p '/build/work/ksmbd-tools/stage/usr/share/man/man8'
+make[3]: Entering directory '/build/work/ksmbd-tools/build/mountd'
+rm /build/work/ksmbd-tools/stage/usr/bin/ksmbd.mountd
+rm: cannot remove '/build/work/ksmbd-tools/stage/usr/bin/ksmbd.mountd': No such file or directory
+make[3]: [Makefile:746: uninstall-hook] Error 1 (ignored)
+/usr/bin/mkdir -p /build/work/ksmbd-tools/stage/usr/bin
+( cd /build/work/ksmbd-tools/stage/usr/bin && \
+  ln -s /usr/lib/ksmbd.tools ksmbd.mountd )
+ /usr/bin/install -c -m 644 ksmbd.mountd.8 '/build/work/ksmbd-tools/stage/usr/share/man/man8'
+make[3]: Leaving directory '/build/work/ksmbd-tools/build/mountd'
+make[2]: Leaving directory '/build/work/ksmbd-tools/build/mountd'
+make[1]: Leaving directory '/build/work/ksmbd-tools/build/mountd'
+Making install in tools
+make[1]: Entering directory '/build/work/ksmbd-tools/build/tools'
+make[2]: Entering directory '/build/work/ksmbd-tools/build/tools'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/ksmbd-tools/stage/usr/lib'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c ksmbd.tools '/build/work/ksmbd-tools/stage/usr/lib'
+libtool: install: /usr/bin/install -c ksmbd.tools /build/work/ksmbd-tools/stage/usr/lib/ksmbd.tools
+make[2]: Leaving directory '/build/work/ksmbd-tools/build/tools'
+make[1]: Leaving directory '/build/work/ksmbd-tools/build/tools'
+make[1]: Entering directory '/build/work/ksmbd-tools/build'
+make[2]: Entering directory '/build/work/ksmbd-tools/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/ksmbd-tools/stage/etc/ksmbd'
+ /usr/bin/mkdir -p '/build/work/ksmbd-tools/stage/usr/lib/systemd/system'
+ /usr/bin/mkdir -p '/build/work/ksmbd-tools/stage/usr/share/man/man5'
+ /usr/bin/install -c -m 644 ksmbd.conf.example '/build/work/ksmbd-tools/stage/etc/ksmbd'
+ /usr/bin/install -c -m 644 ksmbd.service '/build/work/ksmbd-tools/stage/usr/lib/systemd/system'
+ /usr/bin/install -c -m 644 ksmbd.conf.5 ksmbdpwd.db.5 '/build/work/ksmbd-tools/stage/usr/share/man/man5'
+make  install-data-hook
+make[3]: Entering directory '/build/work/ksmbd-tools/build'
+/usr/bin/mkdir -p /build/work/ksmbd-tools/stage/var/run
+chmod 755 /build/work/ksmbd-tools/stage/var/run
+/usr/bin/mkdir -p /build/work/ksmbd-tools/stage/etc/ksmbd
+Installing default ksmbd.conf to /etc/ksmbd/
+make[3]: Leaving directory '/build/work/ksmbd-tools/build'
+make[2]: Leaving directory '/build/work/ksmbd-tools/build'
+make[1]: Leaving directory '/build/work/ksmbd-tools/build'
+emperor-build: ksmbd-tools: files in /var/run are not allowed

@@ -1,0 +1,4 @@
+status: ok
+version: 20-1
+package: genimage-20-1-x86_64.emperor.tar.zst, 64618 bytes, 2 files
+program: /usr/bin/genimage --version gives 0: 20

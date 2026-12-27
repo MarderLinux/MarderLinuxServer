@@ -1,0 +1,4 @@
+status: ok
+version: 1.44-1
+package: libidn-1.44-1-x86_64.emperor.tar.zst, 208610 bytes, 65 files
+program: /usr/bin/idn --version gives 0: idn (GNU Libidn) 1.44

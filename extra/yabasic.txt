@@ -1,0 +1,4 @@
+status: ok
+version: 2.92.1-1
+package: yabasic-2.92.1-1-x86_64.emperor.tar.zst, 203037 bytes, 4 files
+program: /usr/bin/yabasic --version gives 0: yabasic 2.92.1, built on x86_64-unknown-linux-gnu

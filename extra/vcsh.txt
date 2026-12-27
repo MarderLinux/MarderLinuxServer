@@ -1,0 +1,108 @@
+status: failed
+version: 2.0.5-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+  pcre2 10.50-1
+  git 2.98.0-1
+2 packages, 7.2 MB to fetch at most
+Fetching pcre2 10.50-1
+Fetching git 2.98.0-1
+Installing pcre2 10.50-1
+Installing git 2.98.0-1
+== sources
+== build
+configure: WARNING: unrecognized options: --disable-static
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking for gawk... (cached) gawk
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for comm... /usr/bin/comm
+checking for cmp... /usr/bin/cmp
+checking for git... /usr/bin/git
+checking for wc... /usr/bin/wc
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for BASH_COMPLETION... no
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating vcsh
+config.status: creating doc/vcsh.1.ronn
+configure: WARNING: unrecognized options: --disable-static
+[ -e ".version" ] && mv ".version" ".version-prev" || cp "./.tarball-version" ".version-prev"
+printf "2.0.5" > ".version"
+/usr/bin/cmp -s ".version" ".version-prev" || autoreconf configure.ac --force
+make  all-am
+make[1]: Entering directory '/build/work/vcsh/build'
+mkdir -p completions/
+install completions/vcsh.bash completions/vcsh
+mkdir -p completions/
+install completions/vcsh.zsh completions/_vcsh
+make[1]: Leaving directory '/build/work/vcsh/build'
+make  install-am
+make[1]: Entering directory '/build/work/vcsh/build'
+make[2]: Entering directory '/build/work/vcsh/build'
+ /usr/bin/mkdir -p '/build/work/vcsh/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/vcsh/stage/usr/share/doc/vcsh'
+ /usr/bin/mkdir -p '/build/work/vcsh/stage/usr/share/licenses/vcsh'
+ /usr/bin/mkdir -p '/build/work/vcsh/stage/usr/share/doc/vcsh/sample_hooks'
+ /usr/bin/install -c vcsh '/build/work/vcsh/stage/usr/bin'
+ /usr/bin/install -c -m 644 doc/sample_hooks/post-init-add-origin doc/sample_hooks/post-init-setup-mr doc/sample_hooks/post-merge-unclobber doc/sample_hooks/pre-merge-unclobber '/build/work/vcsh/stage/usr/share/doc/vcsh/sample_hooks'
+ /usr/bin/install -c -m 644 changelog doc/INSTALL.md doc/README.md doc/error_codes.md '/build/work/vcsh/stage/usr/share/doc/vcsh'
+ /usr/bin/install -c -m 644 LICENSE CONTRIBUTORS '/build/work/vcsh/stage/usr/share/licenses/vcsh'
+ /usr/bin/mkdir -p '/build/work/vcsh/stage/usr/share/bash-completion/completions'
+ /usr/bin/mkdir -p '/build/work/vcsh/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/vcsh/stage/usr/share/zsh/site-functions'
+ /usr/bin/install -c -m 644 completions/vcsh '/build/work/vcsh/stage/usr/share/bash-completion/completions'
+ /usr/bin/install -c -m 644 completions/_vcsh '/build/work/vcsh/stage/usr/share/zsh/site-functions'
+ /usr/bin/install -c -m 644 doc/vcsh.1 '/build/work/vcsh/stage/usr/share/man/man1'
+make[2]: Leaving directory '/build/work/vcsh/build'
+make[1]: Leaving directory '/build/work/vcsh/build'
+/build/output/vcsh-2.0.5-1-x86_64.emperor.tar.zst
+== test in a clean system
+  openssl 3.5.10-1
+  ca-certificates 20261203-1
+  libunistring 1.5-1
+  libidn2 2.3.8-1
+  nghttp2 1.72.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  curl 8.24.0-2
+  expat 2.11.0-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  perl 5.44.0-1
+  git 2.98.0-1
+  vcsh 2.0.5-1
+16 packages, 31.4 MB to fetch at most
+Installing openssl 3.5.10-1
+Installing ca-certificates 20261203-1
+Installing libunistring 1.5-1
+Installing libidn2 2.3.8-1
+Installing nghttp2 1.72.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing curl 8.24.0-2
+Installing expat 2.11.0-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing perl 5.44.0-1
+Installing git 2.98.0-1
+Installing vcsh 2.0.5-1
+Installed without conflicts.
+missing program: /usr/bin/vcsh needs /bin/sh
+Add the packages with these files to depends.

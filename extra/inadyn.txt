@@ -1,0 +1,4 @@
+status: ok
+version: 2.13.0-1
+package: inadyn-2.13.0-1-x86_64.emperor.tar.zst, 94173 bytes, 17 files
+program: /usr/bin/inadyn --version gives 0: 2.13.0

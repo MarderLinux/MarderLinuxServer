@@ -1,0 +1,32 @@
+status: failed
+version: 1.0.3-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC -M ppstest.c ppsctl.c ppswatch.c ppsldisc.c > .depend
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC    ppstest.c  -lm -o ppstest
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC    ppsctl.c  -lm -o ppsctl
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC    ppswatch.c  -lm -o ppswatch
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC    ppsldisc.c  -lm -o ppsldisc
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC   -c -o ppstest.o ppstest.c
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC   -c -o ppsctl.o ppsctl.c
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC   -c -o ppswatch.o ppswatch.c
+cc -O2 -pipe -Wall -O2 -D_GNU_SOURCE -ggdb -fPIC   -c -o ppsldisc.o ppsldisc.c
+cc   ppsldisc.o  -lm -o ppsldisc
+cc   ppsctl.o  -lm -o ppsctl
+cc   ppstest.o  -lm -o ppstest
+cc   ppswatch.o  -lm -o ppswatch
+install -D -m 755 -t /build/work/pps-tools/stage/usr/bin ppsfind ppstest ppsctl ppswatch ppsldisc
+install -D -m 644 -t /build/work/pps-tools/stage/usr/include/sys timepps.h
+/build/output/pps-tools-1.0.3-1-x86_64.emperor.tar.zst
+== test in a clean system
+  pps-tools 1.0.3-1
+1 packages, 0.0 MB to fetch at most
+Installing pps-tools 1.0.3-1
+Installed without conflicts.
+missing program: /usr/bin/ppsfind needs /bin/sh
+Add the packages with these files to depends.

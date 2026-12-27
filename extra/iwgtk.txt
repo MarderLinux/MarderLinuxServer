@@ -1,0 +1,4 @@
+status: ok
+version: 0.9-1
+package: iwgtk-0.9-1-x86_64.emperor.tar.zst, 53456 bytes, 9 files
+program: /usr/bin/iwgtk --version gives 0: iwgtk 0.9

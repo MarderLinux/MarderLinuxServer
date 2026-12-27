@@ -1,0 +1,8 @@
+status: ok
+version: 1.5.5-3
+package: bzip3-1.5.5-3-x86_64.emperor.tar.zst, 60144 bytes, 16 files
+program: /usr/bin/bunzip3 --version gives 0: bzip3 1.5.5
+program: /usr/bin/bz3cat --version gives 0: bzip3 1.5.5
+program: /usr/bin/bz3grep --version gives 1: bz3grep: missing pattern
+program: /usr/bin/bz3less --version gives 0: bzip3 1.5.5
+program: /usr/bin/bzip3 --version gives 0: bzip3 1.5.5

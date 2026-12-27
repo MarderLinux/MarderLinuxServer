@@ -1,0 +1,81 @@
+status: failed
+version: 37-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+cc -Wall -O -g -o aoeping.o -c aoeping.c
+cc -Wall -O -g -o linux.o -c linux.c
+cc -Wall -O -g -o aoecfg.o -c aoecfg.c
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-discover.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-interfaces.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-mkshelf.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-revalidate.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-flush.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-stat.in
+cc -Wall -O -g -o aoe-sancheck.o -c aoe-sancheck.c
+aoecfg.c: In function 'cfgquery':
+aoecfg.c:133:13: warning: 'write' reading 1056 bytes from a region of size 1048 [-Wstringop-overread]
+  133 |         if (write(sfd, c, sizeof *c) == -1) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+aoecfg.c:111:15: note: source object 'buf' of size 1048
+  111 |         uchar buf[1024 + sizeof *h];
+      |               ^~~
+In file included from aoecfg.c:8:
+/usr/include/unistd.h:378:16: note: in a call to function 'write' declared with attribute 'access (read_only, 2, 3)'
+  378 | extern ssize_t write (int __fd, const void *__buf, size_t __n) __wur
+      |                ^~~~~
+cc -Wall -O -g -o aoecfg aoecfg.o linux.o
+cc -Wall -O -g -o aoeping aoeping.o linux.o
+cc -Wall -O -g -o aoe-sancheck aoe-sancheck.o -lpthread
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-discover.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-interfaces.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-mkshelf.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-revalidate.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-flush.in
++ sed -e 's!@devdir@!/dev/etherd!g' -e 's!@npershelf@!16!g' aoe-stat.in
+mkdir -p /build/work/aoetools/stage/usr/usr/sbin
+mkdir -p /build/work/aoetools/stage/usr/usr/share/man/man8
++ install -m 700 aoe-discover /build/work/aoetools/stage/usr/usr/sbin/aoe-discover
++ install -m 664 aoe-discover.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-discover.8
++ install -m 700 aoe-interfaces /build/work/aoetools/stage/usr/usr/sbin/aoe-interfaces
++ install -m 664 aoe-interfaces.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-interfaces.8
++ install -m 700 aoe-mkshelf /build/work/aoetools/stage/usr/usr/sbin/aoe-mkshelf
++ install -m 664 aoe-mkshelf.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-mkshelf.8
++ install -m 700 aoe-revalidate /build/work/aoetools/stage/usr/usr/sbin/aoe-revalidate
++ install -m 664 aoe-revalidate.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-revalidate.8
++ install -m 700 aoe-flush /build/work/aoetools/stage/usr/usr/sbin/aoe-flush
++ install -m 664 aoe-flush.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-flush.8
++ install -m 700 aoe-stat /build/work/aoetools/stage/usr/usr/sbin/aoe-stat
++ install -m 664 aoe-stat.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-stat.8
++ install -m 700 aoe-mkdevs /build/work/aoetools/stage/usr/usr/sbin/aoe-mkdevs
++ install -m 664 aoe-mkdevs.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-mkdevs.8
++ install -m 700 aoe-version /build/work/aoetools/stage/usr/usr/sbin/aoe-version
++ install -m 664 aoe-version.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-version.8
++ install -m 700 coraid-update /build/work/aoetools/stage/usr/usr/sbin/coraid-update
++ install -m 664 coraid-update.8 /build/work/aoetools/stage/usr/usr/share/man/man8/coraid-update.8
++ install -m 700 aoeping /build/work/aoetools/stage/usr/usr/sbin/aoeping
++ install -m 664 aoeping.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoeping.8
++ install -m 700 aoecfg /build/work/aoetools/stage/usr/usr/sbin/aoecfg
++ install -m 664 aoecfg.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoecfg.8
++ install -m 700 aoe-sancheck /build/work/aoetools/stage/usr/usr/sbin/aoe-sancheck
++ install -m 664 aoe-sancheck.8 /build/work/aoetools/stage/usr/usr/share/man/man8/aoe-sancheck.8
+/build/output/aoetools-37-1-x86_64.emperor.tar.zst
+== test in a clean system
+  aoetools 37-1
+1 packages, 0.0 MB to fetch at most
+Installing aoetools 37-1
+Installed without conflicts.
+missing program: /usr/usr/sbin/aoe-discover needs /bin/sh
+missing program: /usr/usr/sbin/aoe-flush needs /bin/sh
+missing program: /usr/usr/sbin/aoe-interfaces needs /bin/sh
+missing program: /usr/usr/sbin/aoe-mkdevs needs /bin/sh
+missing program: /usr/usr/sbin/aoe-mkshelf needs /bin/sh
+missing program: /usr/usr/sbin/aoe-revalidate needs /bin/sh
+missing program: /usr/usr/sbin/aoe-stat needs /bin/bash
+missing program: /usr/usr/sbin/aoe-version needs /bin/sh
+missing program: /usr/usr/sbin/coraid-update needs /bin/sh
+Add the packages with these files to depends.

@@ -1,0 +1,4 @@
+status: ok
+version: 1.4-1
+package: cd-discid-1.4-1-x86_64.emperor.tar.zst, 11770 bytes, 3 files
+program: /usr/bin/cd-discid --version gives 0: cd-discid 1.4.

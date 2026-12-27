@@ -1,0 +1,108 @@
+status: failed
+version: 2.3.1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  attr 2.6.0-1
+  acl 2.4.0-1
+  lzo 2.10-1
+3 packages, 0.3 MB to fetch at most
+Fetching attr 2.6.0-1
+Fetching acl 2.4.0-1
+Fetching lzo 2.10-1
+Installing attr 2.6.0-1
+Installing acl 2.4.0-1
+Installing lzo 2.10-1
+== sources
+== build
+configure: WARNING: unrecognized options: --disable-static, --enable-tests
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for ar... ar
+checking for ranlib... ranlib
+checking for gcc option to enable large file support... none needed
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking how to run the C preprocessor... gcc -E
+checking whether compiler handles -Wall... yes
+checking whether compiler handles -Wextra... yes
+checking whether compiler handles -Wunused... yes
+checking whether compiler handles -Wmissing-prototypes... yes
+checking whether compiler handles -Wmissing-declarations... yes
+checking whether compiler handles -Wwrite-strings... yes
+checking whether compiler handles -Wjump-misses-init... yes
+checking whether compiler handles -Wuninitialized... yes
+checking whether compiler handles -Winit-self... yes
+checking whether compiler handles -Wlogical-op... yes
+checking whether compiler handles -Wunused-but-set-parameter... yes
+checking whether compiler handles -Wunused-but-set-variable... yes
+checking whether compiler handles -Wunused-parameter... yes
+checking whether compiler handles -Wunused-result... yes
+checking whether compiler handles -Wunused-variable... yes
+checking whether compiler handles -Wduplicated-cond... yes
+checking whether compiler handles -Wduplicated-branches... yes
+checking whether compiler handles -Wrestrict... yes
+checking whether compiler handles -Wnull-dereference... yes
+checking whether compiler handles -Wno-shadow... yes
+checking whether compiler handles -Wno-sign-compare... yes
+checking for zlib... yes
+checking for uuid... yes
+checking for library containing clock_gettime... none required
+checking for clock_gettime... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for egrep -e... /usr/bin/grep -E
+checking whether gcc is Clang... no
+checking whether pthreads work with "-pthread" and "-lpthread"... yes
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking whether more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+checking for lzo1x_1_15_compress in -llzo2... yes
+checking for libzstd... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for sys/xattr.h... yes
+checking for sys/acl.h... yes
+checking for libselinux... no
+checking for selinux/selinux.h... no
+checking for selinux/label.h... no
+checking for openssl/rand.h... yes
+checking for openssl... yes
+checking for sys/random.h... yes
+checking for cmocka... no
+checking for execinfo.h... yes
+configure: WARNING: cannot find CMocka library required for unit tests
+configure: unit tests can optionally be disabled
+configure: error: missing one or more dependencies
+emperor-build: mtd-utils: build failed

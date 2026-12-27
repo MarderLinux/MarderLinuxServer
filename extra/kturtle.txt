@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kturtle-26.08.3-1-x86_64.emperor.tar.zst, 2094983 bytes, 214 files
+program: /usr/bin/kturtle --version gives 134: 

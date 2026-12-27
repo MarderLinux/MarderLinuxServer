@@ -1,0 +1,124 @@
+status: failed
+version: 1.4.1-1
+failed at: test in a clean system
+
+/bin/sh ../../ylwrap cue_parse.y y.tab.c cue_parse.c y.tab.h `echo cue_parse.c | sed -e s/cc$/hh/ -e s/cpp$/hpp/ -e s/cxx$/hxx/ -e s/c++$/h++/ -e s/c$/h/` y.output cue_parse.output -- bison -y -d 
+/bin/sh ../../ylwrap toc_parse.y y.tab.c toc_parse.c y.tab.h `echo toc_parse.c | sed -e s/cc$/hh/ -e s/cpp$/hpp/ -e s/cxx$/hxx/ -e s/c++$/h++/ -e s/c$/h/` y.output toc_parse.output -- bison -y -d 
+/build/work/cuetools/build/src/lib/toc_parse.y:88.15-18: warning: symbol ISRC redeclared [-Wother]
+   88 | %token <ival> ISRC
+      |               ^~~~
+/build/work/cuetools/build/src/lib/toc_parse.y:62.8-11: note: previous declaration
+   62 | %token ISRC
+      |        ^~~~
+updating cue_parse.h
+updating toc_parse.h
+make  all-am
+make[4]: Entering directory '/build/work/cuetools/build/src/lib'
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT cd.o -MD -MP -MF .deps/cd.Tpo -c -o cd.o cd.c
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT cdtext.o -MD -MP -MF .deps/cdtext.Tpo -c -o cdtext.o cdtext.c
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT time.o -MD -MP -MF .deps/time.Tpo -c -o time.o time.c
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT cuefile.o -MD -MP -MF .deps/cuefile.Tpo -c -o cuefile.o cuefile.c
+mv -f .deps/time.Tpo .deps/time.Po
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT cue_print.o -MD -MP -MF .deps/cue_print.Tpo -c -o cue_print.o cue_print.c
+mv -f .deps/cuefile.Tpo .deps/cuefile.Po
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT toc_print.o -MD -MP -MF .deps/toc_print.Tpo -c -o toc_print.o toc_print.c
+mv -f .deps/cdtext.Tpo .deps/cdtext.Po
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT cue_parse.o -MD -MP -MF .deps/cue_parse.Tpo -c -o cue_parse.o cue_parse.c
+mv -f .deps/cd.Tpo .deps/cd.Po
+/bin/sh ../../ylwrap cue_scan.l lex.yy.c cue_scan.c -- flex -olex.yy.c 
+mv -f .deps/cue_print.Tpo .deps/cue_print.Po
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT toc_parse.o -MD -MP -MF .deps/toc_parse.Tpo -c -o toc_parse.o toc_parse.c
+mv -f .deps/toc_print.Tpo .deps/toc_print.Po
+/bin/sh ../../ylwrap toc_scan.l lex.yy.c toc_scan.c -- flex -olex.yy.c 
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT cue_scan.o -MD -MP -MF .deps/cue_scan.Tpo -c -o cue_scan.o cue_scan.c
+gcc -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT toc_scan.o -MD -MP -MF .deps/toc_scan.Tpo -c -o toc_scan.o toc_scan.c
+mv -f .deps/cue_parse.Tpo .deps/cue_parse.Po
+mv -f .deps/toc_parse.Tpo .deps/toc_parse.Po
+mv -f .deps/cue_scan.Tpo .deps/cue_scan.Po
+mv -f .deps/toc_scan.Tpo .deps/toc_scan.Po
+rm -f libcuefile.a
+ar cr libcuefile.a cd.o cdtext.o time.o cuefile.o cue_print.o toc_print.o cue_parse.o cue_scan.o toc_parse.o toc_scan.o  
+ranlib libcuefile.a
+make[4]: Leaving directory '/build/work/cuetools/build/src/lib'
+make[3]: Leaving directory '/build/work/cuetools/build/src/lib'
+Making all in tools
+make[3]: Entering directory '/build/work/cuetools/build/src/tools'
+gcc -DHAVE_CONFIG_H -I. -I../..  -I./../lib   -O2 -pipe -MT cuebreakpoints.o -MD -MP -MF .deps/cuebreakpoints.Tpo -c -o cuebreakpoints.o cuebreakpoints.c
+gcc -DHAVE_CONFIG_H -I. -I../..  -I./../lib   -O2 -pipe -MT cueconvert.o -MD -MP -MF .deps/cueconvert.Tpo -c -o cueconvert.o cueconvert.c
+gcc -DHAVE_CONFIG_H -I. -I../..  -I./../lib   -O2 -pipe -MT cueprint.o -MD -MP -MF .deps/cueprint.Tpo -c -o cueprint.o cueprint.c
+mv -f .deps/cueconvert.Tpo .deps/cueconvert.Po
+gcc  -O2 -pipe   -o cueconvert cueconvert.o ../lib/libcuefile.a 
+mv -f .deps/cuebreakpoints.Tpo .deps/cuebreakpoints.Po
+gcc  -O2 -pipe   -o cuebreakpoints cuebreakpoints.o ../lib/libcuefile.a 
+mv -f .deps/cueprint.Tpo .deps/cueprint.Po
+gcc  -O2 -pipe   -o cueprint cueprint.o ../lib/libcuefile.a 
+make[3]: Leaving directory '/build/work/cuetools/build/src/tools'
+make[3]: Entering directory '/build/work/cuetools/build/src'
+make[3]: Nothing to be done for 'all-am'.
+make[3]: Leaving directory '/build/work/cuetools/build/src'
+make[2]: Leaving directory '/build/work/cuetools/build/src'
+Making all in extras
+make[2]: Entering directory '/build/work/cuetools/build/extras'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/cuetools/build/extras'
+make[2]: Entering directory '/build/work/cuetools/build'
+make[2]: Leaving directory '/build/work/cuetools/build'
+make[1]: Leaving directory '/build/work/cuetools/build'
+Making install in doc
+make[1]: Entering directory '/build/work/cuetools/build/doc'
+make[2]: Entering directory '/build/work/cuetools/build/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/cuetools/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 cuebreakpoints.1 cueconvert.1 cueprint.1 '/build/work/cuetools/stage/usr/share/man/man1'
+make[2]: Leaving directory '/build/work/cuetools/build/doc'
+make[1]: Leaving directory '/build/work/cuetools/build/doc'
+Making install in src
+make[1]: Entering directory '/build/work/cuetools/build/src'
+Making install in lib
+make[2]: Entering directory '/build/work/cuetools/build/src/lib'
+make  install-am
+make[3]: Entering directory '/build/work/cuetools/build/src/lib'
+make[4]: Entering directory '/build/work/cuetools/build/src/lib'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/cuetools/build/src/lib'
+make[3]: Leaving directory '/build/work/cuetools/build/src/lib'
+make[2]: Leaving directory '/build/work/cuetools/build/src/lib'
+Making install in tools
+make[2]: Entering directory '/build/work/cuetools/build/src/tools'
+make[3]: Entering directory '/build/work/cuetools/build/src/tools'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/cuetools/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/cuetools/stage/usr/bin'
+ /usr/bin/install -c cuetag.sh '/build/work/cuetools/stage/usr/bin'
+  /usr/bin/install -c cuebreakpoints cueconvert cueprint '/build/work/cuetools/stage/usr/bin'
+make[3]: Leaving directory '/build/work/cuetools/build/src/tools'
+make[2]: Leaving directory '/build/work/cuetools/build/src/tools'
+make[2]: Entering directory '/build/work/cuetools/build/src'
+make[3]: Entering directory '/build/work/cuetools/build/src'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/cuetools/build/src'
+make[2]: Leaving directory '/build/work/cuetools/build/src'
+make[1]: Leaving directory '/build/work/cuetools/build/src'
+Making install in extras
+make[1]: Entering directory '/build/work/cuetools/build/extras'
+make[2]: Entering directory '/build/work/cuetools/build/extras'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/cuetools/build/extras'
+make[1]: Leaving directory '/build/work/cuetools/build/extras'
+make[1]: Entering directory '/build/work/cuetools/build'
+make[2]: Entering directory '/build/work/cuetools/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/cuetools/build'
+make[1]: Leaving directory '/build/work/cuetools/build'
+/build/output/cuetools-1.4.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  cuetools 1.4.1-1
+1 packages, 0.0 MB to fetch at most
+Installing cuetools 1.4.1-1
+Installed without conflicts.
+missing program: /usr/bin/cuetag.sh needs /bin/sh
+Add the packages with these files to depends.

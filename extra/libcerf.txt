@@ -1,0 +1,124 @@
+status: failed
+version: 3.9-1
+failed at: test in a clean system
+
+[26/99] Building C object testc/CMakeFiles/cerftest_c.dir/__/test/cerftest.c.o
+[27/99] Building C object testc/CMakeFiles/chebtest_c.dir/__/test/chebtest.c.o
+[28/99] Building C object testc/CMakeFiles/dawsontest_c.dir/__/test/dawsontest.c.o
+[29/99] Building CXX object testcpp/CMakeFiles/statusquotest_cpp.dir/__/test/statusquotest.c.o
+[30/99] Building C object testc/CMakeFiles/realtest_c.dir/__/test/realtest.c.o
+[31/99] Building CXX object testcpp/CMakeFiles/wofztest_cpp.dir/__/test/wofztest.c.o
+[32/99] Building C object testc/CMakeFiles/voigttest_c.dir/__/test/voigttest.c.o
+[33/99] Building C object testc/CMakeFiles/statusquotest_c.dir/__/test/statusquotest.c.o
+[34/99] Building C object run/CMakeFiles/run_erfcx.dir/run_erfcx.c.o
+[35/99] Building C object run/CMakeFiles/run_fwhm.dir/run_fwhm.c.o
+[36/99] Building C object run/CMakeFiles/run_imwofx.dir/run_imwofx.c.o
+[37/99] Building C object run/CMakeFiles/run_voigt.dir/run_voigt.c.o
+[38/99] Building C object run/CMakeFiles/run_wofz.dir/run_wofz.c.o
+[39/99] Building C object run/CMakeFiles/tabulate.dir/tabulate.c.o
+[40/99] Building C object run/CMakeFiles/bigloop.dir/bigloop.c.o
+[41/99] Linking CXX executable testcpp/cerftest_cpp
+[42/99] Linking CXX executable testcpp/chebtest_cpp
+[43/99] Building CXX object testcpp/CMakeFiles/taylortest_cpp.dir/__/test/taylortest.c.o
+[44/99] Linking CXX executable testcpp/dawsontest_cpp
+[45/99] Linking CXX executable testcpp/realtest_cpp
+[46/99] Linking CXX executable testcpp/statusquotest_cpp
+[47/99] Linking CXX executable testcpp/taylortest_cpp
+[48/99] Linking CXX executable testcpp/voigttest_cpp
+[49/99] Linking CXX executable testcpp/wofztest_cpp
+[50/99] Building C object testc/CMakeFiles/wofztest_c.dir/__/test/wofztest.c.o
+[51/99] Building CXX object testcpp/CMakeFiles/hdrcheck_cpp.dir/hdrcheck_double_word.c.o
+[52/99] Building CXX object testcpp/CMakeFiles/hdrcheck_cpp.dir/hdrcheck_cerf.c.o
+[53/99] Linking C executable testc/cerftest_c
+[54/99] Building CXX object testcpp/CMakeFiles/hdrcheck_cpp.dir/hdrcheck_defs.c.o
+[55/99] Linking C executable testc/chebtest_c
+[56/99] Linking C executable testc/dawsontest_c
+[57/99] Linking C executable testc/realtest_c
+[58/99] Linking C executable testc/statusquotest_c
+[59/99] Building C object testc/CMakeFiles/taylortest_c.dir/__/test/taylortest.c.o
+[60/99] Linking C executable testc/voigttest_c
+[61/99] Linking C executable testc/wofztest_c
+[62/99] Building C object testc/CMakeFiles/hdrcheck_c.dir/hdrcheck_cerf.c.o
+[63/99] Linking C executable testc/taylortest_c
+[64/99] Building C object testc/CMakeFiles/hdrcheck_c.dir/hdrcheck_defs.c.o
+[65/99] Building C object testc/CMakeFiles/hdrcheck_c.dir/hdrcheck_double_word.c.o
+[66/99] Linking C executable run/run_erfcx
+[67/99] Linking C executable run/run_fwhm
+[68/99] Linking C executable run/run_imwofx
+[69/99] Linking C executable run/run_voigt
+[70/99] Linking C executable run/run_wofz
+[71/99] Building C object testc/CMakeFiles/hdrcheck_c.dir/hdrcheck_testtool.c.o
+[72/99] Linking C executable run/tabulate
+[73/99] Linking C executable run/bigloop
+[74/99] Generating cdawson.3
+[75/99] Generating cerf.3
+[76/99] Generating cerfc.3
+[77/99] Generating cerfi.3
+[78/99] Generating cerfcx.3
+[79/99] Generating dawson.3
+[80/99] Generating erfi.3
+[81/99] Generating erfcx.3
+[82/99] Generating im_w_of_z.3
+[83/99] Generating voigt.3
+[84/99] Generating voigt_hwhm.3
+[85/99] Generating w_of_z.3
+[86/99] Generating cdawson.html
+[87/99] Generating cerf.html
+[88/99] Generating cerfc.html
+[89/99] Generating cerfcx.html
+[90/99] Generating cerfi.html
+[91/99] Generating dawson.html
+[92/99] Generating erfcx.html
+[93/99] Generating erfi.html
+[94/99] Generating im_w_of_z.html
+[95/99] Building CXX object testcpp/CMakeFiles/hdrcheck_cpp.dir/hdrcheck_testtool.c.o
+[96/99] Generating voigt.html
+[97/99] Generating voigt_hwhm.html
+[98/99] Generating w_of_z.html
+-- Install configuration: "Release"
+-- Installing: /build/work/libcerf/stage/usr/lib/libcerfcpp.so.3.9
+-- Installing: /build/work/libcerf/stage/usr/lib/libcerfcpp.so.3
+-- Installing: /build/work/libcerf/stage/usr/lib/libcerfcpp.so
+-- Installing: /build/work/libcerf/stage/usr/include/cerf.h
+-- Installing: /build/work/libcerf/stage/usr/lib/libcerf.so.3.9
+-- Installing: /build/work/libcerf/stage/usr/lib/libcerf.so.3
+-- Installing: /build/work/libcerf/stage/usr/lib/libcerf.so
+-- Up-to-date: /build/work/libcerf/stage/usr/include/cerf.h
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/cerf.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/cerf.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/cerfc.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/cerfc.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/dawson.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/dawson.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/cdawson.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/cdawson.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/erfcx.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/erfcx.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/cerfcx.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/cerfcx.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/erfi.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/erfi.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/cerfi.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/cerfi.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/voigt.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/voigt.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/voigt_hwhm.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/voigt_hwhm.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/w_of_z.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/w_of_z.html
+-- Installing: /build/work/libcerf/stage/usr/share/man/man3/im_w_of_z.3
+-- Installing: /build/work/libcerf/stage/usr/share/doc/cerf/html/im_w_of_z.html
+-- Installing: /build/work/libcerf/stage/usr/lib/pkgconfig/libcerf.pc
+-- Installing: /build/work/libcerf/stage/usr/lib/cmake/cerf/cerfConfig.cmake
+-- Installing: /build/work/libcerf/stage/usr/lib/cmake/cerf/cerfConfigVersion.cmake
+-- Installing: /build/work/libcerf/stage/usr/lib/cmake/cerf/cerfTargets.cmake
+-- Installing: /build/work/libcerf/stage/usr/lib/cmake/cerf/cerfTargets-release.cmake
+/build/output/libcerf-3.9-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libcerf 3.9-1
+1 packages, 0.0 MB to fetch at most
+Installing libcerf 3.9-1
+Installed without conflicts.
+missing library: /usr/lib/libcerfcpp.so.3.9
+/usr/lib/libcerfcpp.so.3.9: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

@@ -1,0 +1,4 @@
+status: ok
+version: 1.10.1-1
+package: opustags-1.10.1-1-x86_64.emperor.tar.zst, 56880 bytes, 7 files
+program: /usr/bin/opustags --version gives 2: error: Unrecognized option '--version'.

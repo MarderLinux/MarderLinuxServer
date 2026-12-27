@@ -1,0 +1,5 @@
+status: ok
+version: 0.10.1-1
+package: autocutsel-0.10.1-1-x86_64.emperor.tar.zst, 18476 bytes, 3 files
+program: /usr/bin/autocutsel --version gives 1: Error: Can't open display: 
+program: /usr/bin/cutsel --version gives 1: Error: Can't open display: 

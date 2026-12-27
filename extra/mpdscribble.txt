@@ -1,0 +1,4 @@
+status: ok
+version: 0.26-1
+package: mpdscribble-0.26-1-x86_64.emperor.tar.zst, 110907 bytes, 8 files
+program: /usr/bin/mpdscribble --version gives 0: mpdscribble version 0.26

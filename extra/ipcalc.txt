@@ -1,0 +1,4 @@
+status: ok
+version: 1.2.0-1
+package: ipcalc-1.2.0-1-x86_64.emperor.tar.zst, 46635 bytes, 2 files
+program: /usr/bin/ipcalc --version gives 0: ipcalc 1.2.0

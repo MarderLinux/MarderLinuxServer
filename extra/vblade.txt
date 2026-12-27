@@ -1,0 +1,35 @@
+status: failed
+version: 25-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+gcc -O2 -pipe -Wall -g -O2 -fno-common -c aoe.c
+gcc -O2 -pipe -Wall -g -O2 -fno-common -c bpf.c
+gcc -O2 -pipe -Wall -g -O2 -fno-common -c linux.c
+gcc -O2 -pipe -Wall -g -O2 -fno-common -c ata.c
+gcc -O2 -pipe -Wall -g -O2 -fno-common -c dat.c
+aoe.c: In function 'setserial':
+aoe.c:456:42: warning: '%.*s' directive output may be truncated writing up to 32 bytes into a region of size between 0 and 16 [-Wformat-truncation=]
+  456 |         snprintf(serial, Nserial, "%d.%d:%.*s", sh, sl, (int) sizeof h, h);
+      |                                          ^~~~                           ~
+aoe.c:456:9: note: 'snprintf' output between 5 and 57 bytes into a destination of size 20
+  456 |         snprintf(serial, Nserial, "%d.%d:%.*s", sh, sl, (int) sizeof h, h);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+aoe.c: In function 'main':
+aoe.c:456:42: warning: '%.*s' directive output may be truncated writing up to 32 bytes into a region of size between 0 and 16 [-Wformat-truncation=]
+  456 |         snprintf(serial, Nserial, "%d.%d:%.*s", sh, sl, (int) sizeof h, h);
+      |                                          ^~~~                           ~
+In function 'setserial',
+    inlined from 'main' at aoe.c:516:2:
+aoe.c:456:9: note: 'snprintf' output between 5 and 57 bytes into a destination of size 20
+  456 |         snprintf(serial, Nserial, "%d.%d:%.*s", sh, sl, (int) sizeof h, h);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -o vblade aoe.o bpf.o linux.o ata.o dat.o
+install vblade /usr/sbin/
+install vbladed /usr/sbin/
+install vblade.8 /usr/share/man/man8/
+emperor-build: vblade: the package is empty

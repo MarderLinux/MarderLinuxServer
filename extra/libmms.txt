@@ -1,0 +1,3 @@
+status: ok
+version: 0.6.4-1
+package: libmms-0.6.4-1-x86_64.emperor.tar.zst, 43354 bytes, 8 files

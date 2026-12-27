@@ -1,0 +1,4 @@
+status: ok
+version: 0git20201128-1
+package: colorpicker-0git20201128-1-x86_64.emperor.tar.zst, 3942 bytes, 2 files
+program: /usr/bin/colorpicker --version gives 1: /usr/bin/colorpicker: invalid option -- '-'

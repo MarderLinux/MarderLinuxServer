@@ -1,0 +1,124 @@
+status: failed
+version: 0.8.2-1
+failed at: build
+
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking GTK version to use... gtk+-3.0
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for  gtk+-3.0 ... yes
+checking for  libpulse >= 1.0 libpulse-mainloop-glib >= 1.0 ... yes
+checking for  avahi-client >= 0.6 avahi-glib >= 0.6 ... no
+checking for  libnotify >= 0.7 ... yes
+checking for  x11 >= 1.4 ... yes
+checking for  appindicator3-0.1 ... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating src/config.h
+config.status: executing depfiles commands
+configure: WARNING: unrecognized options: --disable-static
+Making all in src
+make[1]: Entering directory '/build/work/pasystray/build/src'
+make  all-am
+make[2]: Entering directory '/build/work/pasystray/build/src'
+gcc -DHAVE_CONFIG_H -I.     -I/usr/include/gtk-3.0 -I/usr/include/pango-1.0 -I/usr/include/cairo -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/at-spi2-atk/2.0 -I/usr/include/at-spi-2.0 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/usr/include/atk-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/gio-un
+gcc -DHAVE_CONFIG_H -I.     -I/usr/include/gtk-3.0 -I/usr/include/pango-1.0 -I/usr/include/cairo -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/at-spi2-atk/2.0 -I/usr/include/at-spi-2.0 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/usr/include/atk-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/gio-un
+gcc -DHAVE_CONFIG_H -I.     -I/usr/include/gtk-3.0 -I/usr/include/pango-1.0 -I/usr/include/cairo -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/at-spi2-atk/2.0 -I/usr/include/at-spi-2.0 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/usr/include/atk-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/gio-un
+gcc -DHAVE_CONFIG_H -I.     -I/usr/include/gtk-3.0 -I/usr/include/pango-1.0 -I/usr/include/cairo -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/at-spi2-atk/2.0 -I/usr/include/at-spi-2.0 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/usr/include/atk-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/gio-un
+mv -f .deps/pasystray-notify.Tpo .deps/pasystray-notify.Po
+gcc -DHAVE_CONFIG_H -I.     -I/usr/include/gtk-3.0 -I/usr/include/pango-1.0 -I/usr/include/cairo -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/at-spi2-atk/2.0 -I/usr/include/at-spi-2.0 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/usr/include/atk-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/gio-un
+menu_info.c: In function 'menu_info_item_update':
+menu_info.c:257:9: warning: 'g_memdup' is deprecated: Use 'g_memdup2' instead [-Wdeprecated-declarations]
+  257 |         item->volume = g_memdup(vol, sizeof(pa_cvolume));
+      |         ^~~~
+In file included from /usr/include/glib-2.0/glib/gstring.h:37,
+                 from /usr/include/glib-2.0/glib/giochannel.h:36,
+                 from /usr/include/glib-2.0/glib.h:56,
+                 from menu_info.c:23:
+/usr/include/glib-2.0/glib/gstrfuncs.h:338:23: note: declared here
+  338 | gpointer              g_memdup         (gconstpointer mem,
+      |                       ^~~~~~~~
+menu_info.c: In function 'menu_info_item_add':
+menu_info.c:319:5: warning: 'g_memdup' is deprecated: Use 'g_memdup2' instead [-Wdeprecated-declarations]
+  319 |     item->volume = g_memdup(vol, sizeof(pa_cvolume));
+      |     ^~~~
+/usr/include/glib-2.0/glib/gstrfuncs.h:338:23: note: declared here
+  338 | gpointer              g_memdup         (gconstpointer mem,
+      |                       ^~~~~~~~
+menu_info.c: In function 'menu_info_item_clicked':
+menu_info.c:575:17: warning: 'gtk_menu_popup' is deprecated: Use '(gtk_menu_popup_at_widget, gtk_menu_popup_at_pointer, gtk_menu_popup_at_rect)' instead [-Wdeprecated-declarations]
+  575 |                 gtk_menu_popup(GTK_MENU(mii->context), NULL, NULL, NULL, NULL,
+      |                 ^~~~~~~~~~~~~~
+In file included from /usr/include/gtk-3.0/gtk/gtklabel.h:34,
+                 from /usr/include/gtk-3.0/gtk/gtkaccellabel.h:35,
+                 from /usr/include/gtk-3.0/gtk/gtk.h:33,
+                 from menu_info.h:25,
+                 from menu_info.c:25:
+/usr/include/gtk-3.0/gtk/gtkmenu.h:138:12: note: declared here
+  138 | void       gtk_menu_popup                 (GtkMenu             *menu,
+      |            ^~~~~~~~~~~~~~
+mv -f .deps/pasystray-avahi.Tpo .deps/pasystray-avahi.Po
+gcc -DHAVE_CONFIG_H -I.     -I/usr/include/gtk-3.0 -I/usr/include/pango-1.0 -I/usr/include/cairo -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/at-spi2-atk/2.0 -I/usr/include/at-spi-2.0 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/usr/include/atk-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/gio-un
+mv -f .deps/pasystray-options.Tpo .deps/pasystray-options.Po
+gcc -DHAVE_CONFIG_H -I.     -I/usr/include/gtk-3.0 -I/usr/include/pango-1.0 -I/usr/include/cairo -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/at-spi2-atk/2.0 -I/usr/include/at-spi-2.0 -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -I/usr/include/atk-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/gio-un
+pasystray.c: In function 'main':
+pasystray.c:53:5: error: too many arguments to function 'init'; expected 0, have 1
+   53 |     init(&settings);
+      |     ^~~~ ~~~~~~~~~
+In file included from pasystray.c:25:
+pasystray.h:25:6: note: declared here
+   25 | void init();
+      |      ^~~~
+pasystray.c:55:5: error: too many arguments to function 'destroy'; expected 0, have 1
+   55 |     destroy(&settings);
+      |     ^~~~~~~ ~~~~~~~~~
+pasystray.h:27:6: note: declared here
+   27 | void destroy();
+      |      ^~~~~~~
+pasystray.c: At top level:
+pasystray.c:60:6: error: conflicting types for 'init'; have 'void(settings_t *)' {aka 'void(struct settings_t_ *)'}
+   60 | void init(settings_t* settings)
+      |      ^~~~
+pasystray.h:25:6: note: previous declaration of 'init' with type 'void(void)'
+   25 | void init();
+      |      ^~~~
+pasystray.c:89:6: error: conflicting types for 'destroy'; have 'void(settings_t *)' {aka 'void(struct settings_t_ *)'}
+   89 | void destroy(settings_t* settings)
+      |      ^~~~~~~
+pasystray.h:27:6: note: previous declaration of 'destroy' with type 'void(void)'
+   27 | void destroy();
+      |      ^~~~~~~
+make[2]: *** [Makefile:586: pasystray-pasystray.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+mv -f .deps/pasystray-menu_info.Tpo .deps/pasystray-menu_info.Po
+mv -f .deps/pasystray-pulseaudio_action.Tpo .deps/pasystray-pulseaudio_action.Po
+mv -f .deps/pasystray-pulseaudio.Tpo .deps/pasystray-pulseaudio.Po
+make[2]: Leaving directory '/build/work/pasystray/build/src'
+make[1]: *** [Makefile:394: all] Error 2
+make[1]: Leaving directory '/build/work/pasystray/build/src'
+make: *** [Makefile:553: all-recursive] Error 1
+emperor-build: pasystray: build failed

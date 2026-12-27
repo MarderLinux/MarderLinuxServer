@@ -1,0 +1,4 @@
+status: ok
+version: 4.1.3-1
+package: pg_top-4.1.3-1-x86_64.emperor.tar.zst, 51264 bytes, 3 files
+program: /usr/bin/pg_top --version gives 0: pg_top 4.1.3

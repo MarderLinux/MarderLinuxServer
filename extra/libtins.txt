@@ -1,0 +1,3 @@
+status: ok
+version: 4.6-1
+package: libtins-4.6-1-x86_64.emperor.tar.zst, 437044 bytes, 99 files

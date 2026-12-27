@@ -1,0 +1,5 @@
+status: ok
+version: 2.3.0-1
+package: wget2-2.3.0-1-x86_64.emperor.tar.zst, 329096 bytes, 8 files
+program: /usr/bin/wget2 --version gives 0: GNU Wget2 2.3.0 - multithreaded metalink/file/website downloader
+program: /usr/bin/wget2_noinstall --version gives 0: Failed to wait for progress thread (-1 3)

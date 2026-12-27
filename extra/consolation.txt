@@ -1,0 +1,4 @@
+status: ok
+version: 0.0.10-1
+package: consolation-0.0.10-1-x86_64.emperor.tar.zst, 24384 bytes, 4 files
+program: /usr/bin/consolation --version gives 0: consolation 0.0.10

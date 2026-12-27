@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kmag-26.08.3-1-x86_64.emperor.tar.zst, 827116 bytes, 138 files
+program: /usr/bin/kmag --version gives 134: 
