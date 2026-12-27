@@ -1,0 +1,7 @@
+gcc-libs
+glibc
+libdnet
+libmnl
+libnetfilter-queue
+libnfnetlink
+libpcap
