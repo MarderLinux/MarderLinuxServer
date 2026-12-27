@@ -1,9 +1,11 @@
-commit 4377679259f6d61785d9df492525b4e04f8ab6bb
-ok 205, failed 4
+commit 2d33e5b5b4007874b736bda758edbd56eb92f8a7
+ok 208, failed 6
 
 failed libdatachannel 0.24.8-1 failed at: packages for building
+failed liboggz 1.1.1-1 failed at: test in a clean system
 failed libpeas 1.38.1-2 failed at: build
-failed libportal 0.11.0-2 failed at: build
+failed libportal 0.11.0-3 failed at: build
+failed libshout 2.4.6-1 failed at: packages for building
 failed plog 1.1.11-1 failed at: build
 ok abseil-cpp 20260817.0-1 
 ok aom 3.15.3-2 
@@ -83,6 +85,7 @@ ok libcue 2.3.0-2
 ok libdatrie 0.2.14-1 
 ok libde265 1.1.3-1 
 ok libdeflate 1.26-1 
+ok libdiscid 0.7.0-1 
 ok libdvbpsi 1.3.3-1 
 ok libdwarf 2.1.0-1 
 ok libe-book 0.1.3-2 
@@ -117,10 +120,12 @@ ok libmng 2.0.3-1
 ok libmodplug 0.8.9.0-1 
 ok libmspack 0.12alpha-1 
 ok libmwaw 0.3.22-1 
+ok libmysofa 1.3.2-1 
 ok libnice 0.1.22-1 
 ok libnotify 0.8.9-1 
 ok libodfgen 0.1.8-2 
 ok libopenmpt 0.8.10-1 
+ok libopusenc 0.3-1 
 ok libplist 2.7.0-2 
 ok libpsl 0.21.5-4 
 ok librevenge 0.0.6-3 
