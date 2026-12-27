@@ -1,5 +1,5 @@
-commit 4d4ab123ad339ea9da8932d27edef817e5eb7537
-ok 1668, failed 290
+commit 47762424724c4244675578f0a5d7fb79cc434d1b
+ok 1669, failed 289
 
 failed abook 0.6.2-1 failed at: build
 failed airwindows-lv2 40.0-1 failed at: packages for building
@@ -60,7 +60,6 @@ failed fehqlibs 31-1 failed at: build
 failed fgt 0.4.11-1 failed at: build
 failed freexl 2.0.0-1 failed at: packages for building
 failed fscryptctl 1.3.0-1 failed at: build
-failed gamescope 3.17.4-1 failed at: build
 failed gammastep 2.0.11-1 failed at: packages for building
 failed gavl 1.4.0-1 failed at: build
 failed gdnsd 3.8.3-1 failed at: build
@@ -174,7 +173,7 @@ failed makekit 0.2-1 failed at: build
 failed makepp 2.0.99.2-1 failed at: build
 failed makeself 2.5.0-1 failed at: build
 failed mingw-w64-headers 14.0.0-1 failed at: build
-failed mingw64-toolchain 14.0.0-1 failed at: build
+failed mingw64-toolchain 14.0.0-1 failed at: test in a clean system
 failed minizip 1.4-1 failed at: build
 failed motif 2.6.0-1 failed at: build
 failed mp3splt 2.6.2-1 failed at: packages for building
@@ -525,6 +524,7 @@ ok fuseiso 20260614-1
 ok futuresql 0.1.1-1 
 ok fwknop 2.6.11-1 
 ok fyi 1.0.4-1 
+ok gamescope 3.17.4-1 
 ok garcon 4.20.0-1 
 ok gc 8.2.12-1 
 ok gccmakedep 1.0.5-1 
