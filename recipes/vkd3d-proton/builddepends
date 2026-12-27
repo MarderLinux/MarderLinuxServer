@@ -1,0 +1,6 @@
+glslang
+meson
+mingw64-toolchain
+ninja
+pkgconf
+python

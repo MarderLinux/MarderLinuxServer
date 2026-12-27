@@ -1,0 +1,4 @@
+ca-certificates
+python
+python-urllib3
+python-xlib

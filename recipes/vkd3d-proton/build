@@ -1,0 +1,16 @@
+# Old processors have no AVX, and it needs a stack that Windows programs do not always align
+export CFLAGS="-O2 -pipe -mno-avx" CXXFLAGS="-O2 -pipe -mno-avx"
+unset LDFLAGS
+
+sed -i '/^basedir=/s|=.*|=/usr/lib/vkd3d-proton|' setup_vkd3d_proton.sh
+for bits in 64 32; do
+	case $bits in 64) folder=x64 cpu=x86_64 ;; 32) folder=x86 cpu=i686 ;; esac
+	printf "[binaries]\nwidl = ['%s-w64-mingw32-widl']\n" "$cpu" > "widl$bits.txt"
+	meson setup "build$bits" --cross-file "build-win$bits.txt" --cross-file "widl$bits.txt" --prefix=/usr/lib/vkd3d-proton \
+		--bindir="$folder" --libdir="$folder" --buildtype=release --strip --wrap-mode=nodownload -Denable_tests=false
+	ninja -C "build$bits" -j "$JOBS"
+	DESTDIR="$1" ninja -C "build$bits" install
+done
+find "$1" -type f -name '*.a' -delete
+rm -rf "$1/usr/lib/vkd3d-proton/include" "$1"/usr/lib/vkd3d-proton/x*/pkgconfig
+install -D -m 755 setup_vkd3d_proton.sh "$1/usr/bin/setup_vkd3d_proton.sh"

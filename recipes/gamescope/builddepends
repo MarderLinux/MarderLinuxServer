@@ -1,0 +1,11 @@
+glm
+glslang
+meson
+ninja
+patch
+pkgconf
+python
+spirv-headers
+stb
+vulkan-headers
+wayland-protocols

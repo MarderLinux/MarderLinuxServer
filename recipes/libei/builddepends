@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+python
+python-jinja
+python-markupsafe
+python-yaml

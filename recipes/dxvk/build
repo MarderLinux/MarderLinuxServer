@@ -1,0 +1,19 @@
+# Old processors have no AVX, and it needs a stack that Windows programs do not always align
+export CFLAGS="-O2 -pipe -mno-avx" CXXFLAGS="-O2 -pipe -mno-avx"
+unset LDFLAGS
+
+cp "$SOURCES/setup_dxvk.sh" .
+patch -Np1 -i "$recipe/wow64-setup.patch"
+patch -Np1 -i "$recipe/d3d8-setup.patch"
+sed -i '/^basedir=/s|=.*|=/usr/lib/dxvk|' setup_dxvk.sh
+for bits in 64 32; do
+	folder=x$bits
+	meson setup "build$bits" --cross-file "build-win$bits.txt" --prefix=/usr/lib/dxvk --bindir="$folder" --libdir="$folder" \
+		--buildtype=release --strip --wrap-mode=nodownload --force-fallback-for=libdisplay-info -Db_ndebug=true
+	ninja -C "build$bits" -j "$JOBS"
+	DESTDIR="$1" ninja -C "build$bits" install
+done
+find "$1" -type f -name '*.a' -delete
+rm -rf "$1/usr/lib/dxvk/include" "$1"/usr/lib/dxvk/x*/pkgconfig
+install -D -m 755 setup_dxvk.sh "$1/usr/bin/setup_dxvk.sh"
+install -D -m 644 dxvk.conf "$1/usr/share/doc/dxvk/dxvk.conf"

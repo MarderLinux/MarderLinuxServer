@@ -1,0 +1,4 @@
+glibc
+libevdev
+libxkbcommon
+systemd-libs

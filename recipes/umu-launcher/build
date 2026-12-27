@@ -1,0 +1,7 @@
+# Without the part for partial updates, which needs Rust: Proton is then fetched as a whole
+patch -Np1 -i "$recipe/optional-delta.patch"
+python3 -m pip install --root="$1" --prefix=/usr --no-deps --no-index --no-build-isolation --no-compile --no-warn-script-location .
+sed -i '1s|^#!.*|#!/usr/bin/python3|' "$1/usr/bin/umu-run"
+mkdir -p "$1/usr/share/man/man1" "$1/usr/share/man/man5"
+scdoc < docs/umu.1.scd > "$1/usr/share/man/man1/umu.1"
+scdoc < docs/umu.5.scd > "$1/usr/share/man/man5/umu.5"
