@@ -1,0 +1,7 @@
+gcc-libs
+glibc
+libevdev
+libevent
+libuv
+snappy
+zlib
