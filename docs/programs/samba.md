@@ -6,7 +6,7 @@ Shares directories with Windows, Linux and macOS.
 sudo emperor install samba
 ```
 
-Samba shares directories with Windows, Linux and macOS. The service is called `smb`.
+The service is called `smb`.
 
 ```sh
 sudo smbpasswd -a ben          # password for the shared directories

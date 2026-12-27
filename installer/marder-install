@@ -13,6 +13,7 @@ Installs MarderLinuxServer or MarderLinuxOS on a whole disk and asks for everyth
 FILE contains lines like name=value and answers the questions beforehand:
   system, disk, encrypt, passphrase, hostname, user, password, locale, keymap,
   timezone, channel, ssh, packages, confirm (must be the same as disk).
+  password_hash can stand for password, authorized_keys names a file for SSH.
   Names in /dev/disk/by-id always mean the same disk.
 EOF
 }
@@ -82,7 +83,7 @@ is_user() {
 	[[ $1 =~ ^[a-z_][a-z0-9_-]{0,30}$ ]] || bad "Use small letters, digits, hyphens and underscores." || return 1
 	case $1 in root|bin|daemon|nobody|sshd|systemd*|messagebus|wheel|tty|disk|kmem|audio|video|input|kvm|render|\
 	users|adm|lp|tape|cdrom|dialout|utmp|sgx|clock|nogroup|nginx|php|postgres|uuidd|valkey|dnsmasq|empower|polkitd|\
-	http|cups|haproxy|memcached|flatpak|mosquitto|openvpn|pipewire|sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers) bad "This name is reserved." ;; esac
+	http|cups|haproxy|memcached|flatpak|mosquitto|openvpn|pipewire|sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers|tor|scanner) bad "This name is reserved." ;; esac
 }
 is_zone() { [[ $1 != *..* && -f /usr/share/zoneinfo/$1 ]] || bad "Example: Europe/Berlin"; }
 is_keymap() {
@@ -234,7 +235,17 @@ if [ "$encrypt" = yes ]; then
 fi
 ask hostname "Name of this computer" marder is_host
 ask user "Your user name" "" is_user
-read_secret password "Password for $user"
+hashed=
+[ -z "$answers" ] || hashed=$(given password_hash)
+if [ -n "$hashed" ]; then
+	[[ $hashed =~ ^\$(y|6)\$[./A-Za-z0-9\$=,]{40,}$ ]] || die "the password_hash is not usable"
+	password=$hashed
+else
+	read_secret password "Password for $user"
+fi
+login_keys=
+[ -z "$answers" ] || login_keys=$(given authorized_keys)
+[ -z "$login_keys" ] || [ -s "$login_keys" ] || die "cannot read $login_keys"
 ask locale "Language" en_US.UTF-8 is_locale
 ask timezone "Time zone" UTC is_zone
 later=stable
@@ -344,7 +355,13 @@ install_packages "$repository" "$key" "$channel" $packages
 
 echo "Setting up the system"
 configure_system "$hostname" "$locale" "$keymap" "$timezone"
-printf '%s\n' "$password" | add_user "$user"
+printf '%s\n' "$password" | add_user "$user" ${hashed:+-e}
+if [ -n "$login_keys" ]; then
+	install -m 600 "$login_keys" "$root/run/login-keys"
+	inside install -d -m 700 -o "$user" -g "$user" "/home/$user/.ssh"
+	inside install -m 600 -o "$user" -g "$user" /run/login-keys "/home/$user/.ssh/authorized_keys"
+	rm "$root/run/login-keys"
+fi
 inside passwd -l root >/dev/null
 [ "$ssh" = no ] || inside systemctl enable sshd
 system_id=$(blkid -c /dev/null -s PARTUUID -o value "$system")

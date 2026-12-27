@@ -179,7 +179,7 @@ Many WiFi, graphics and sound chips need firmware that is not free software. The
    systemctl --failed
    ```
 
-The installed system does not know any package server. [server.md](server.md#updates) explains how to enter one, and how to go on from here.
+Updates come from the package server of MarderLinux. [server.md](server.md#updates) explains them and how to go on from here.
 
 ## The boot menu
 

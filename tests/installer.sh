@@ -12,7 +12,7 @@ top=$(cd "$(dirname "$0")/.." && pwd)
 [ -f "$1/index" ] || stop "no index in $1"
 [ -f "$2" ] || stop "cannot read $2"
 repo=$(cd "$1" && pwd)
-for tool in bash blkid chroot cryptsetup curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl perl \
+for tool in bash blkid chroot cryptsetup curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl python3 \
 	sfdisk sha256sum truncate wipefs zstd; do
 	command -v "$tool" >/dev/null || stop "$tool is missing"
 done
@@ -404,7 +404,7 @@ sed -n '/^is_user()/,/^}/p' "$top/installer/marder-install" > "$dir/check"
 name_ok() { bash -c 'bad() { return 1; }; . "$1"; is_user "$2"' - "$dir/check" "$1" > "$dir/out" 2>&1; }
 ok "an ordinary name is free" name_ok tester
 names=$({ sed -n 's/^[ug]!* *\([^ ]*\) .*/\1/p' /usr/lib/sysusers.d/*.conf
-	sed -n "s/^\(echo\|printf\) 'u!* \([^ ]*\) .*/\2/p" "$top"/recipes/*/build; } | sort -u)
+	sed -n "s/^\(echo\|printf\) '[ug]!* \([^ ]*\) .*/\2/p" "$top"/recipes/*/build; } | sort -u)
 ok "there are names to check" [ -n "$names" ]
 for name in $names; do
 	case $name in systemd*) continue ;; esac

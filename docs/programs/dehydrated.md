@@ -6,7 +6,7 @@ Gets free certificates for HTTPS from Let's Encrypt.
 sudo emperor install dehydrated
 ```
 
-dehydrated gets free certificates from Let's Encrypt. The domains are in `/etc/dehydrated/domains.txt`, one certificate per line:
+The domains are in `/etc/dehydrated/domains.txt`, one certificate per line:
 
 ```
 example.org www.example.org
