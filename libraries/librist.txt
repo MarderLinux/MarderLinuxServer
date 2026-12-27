@@ -1,6 +1,9 @@
-status: failed
+status: ok
 version: 0.2.15-1
-failed at: check of the recipe
-
-== check of the recipe
-librist: there is no recipe mbedtls3 in depends
+package: librist-0.2.15-1-x86_64.emperor.tar.zst, 157427 bytes, 26 files
+program: /usr/bin/rist2rist --version gives 1: 1798330214.360548|0.0|[INFO] Starting rist2rist version: 31 libRIST library: 0.2.15 API version: 4.7.0
+program: /usr/bin/ristreceiver --version gives 1: 1798330214.367475|0.0|[INFO] Starting ristreceiver version: 30 libRIST library: 0.2.15 API version: 4.7.0
+program: /usr/bin/ristsender --version gives 1: 1798330214.374609|0.0|[INFO] Starting ristsender version: 30 libRIST library: 0.2.15 API version: 4.7.0
+program: /usr/bin/ristsrppasswd --version gives 1: Usage: /usr/bin/ristsrppasswd [username] [password]
+program: /usr/bin/risttunnel --version gives 1: /usr/bin/risttunnel: unrecognized option '--version'
+program: /usr/bin/udp2udp --version gives 1: 1798330214.395331|0.0|[INFO] Starting udp2udp version: 1 libRIST library: 0.2.15 API version: 4.7.0

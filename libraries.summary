@@ -1,13 +1,10 @@
-commit efb4dcccbcea80b7b4133d66ac2a2c2bd954caf0
-ok 197, failed 6
+commit f48b16d10beae248bb0d2bc0feb568c51a726b53
+ok 202, failed 2
 
-failed aom 3.15.3-1 failed at: test in a clean system
-failed bullet 3.25-1 failed at: build
 failed libpeas 1.38.1-1 failed at: check of the recipe
-failed libportal 0.11.0-1 failed at: check of the recipe
-failed librist 0.2.15-1 failed at: check of the recipe
-failed libxml++ 5.6.1-1 failed at: check of the recipe
+failed libportal 0.11.0-2 failed at: build
 ok abseil-cpp 20260817.0-1 
+ok aom 3.15.3-2 
 ok argon2 20190702-1 
 ok assimp 6.0.4-1 
 ok aws-c-auth 1.0.4-1 
@@ -25,6 +22,7 @@ ok aws-crt-cpp 0.44.2-1
 ok blosc 1.21.7-1 
 ok boehm-gc 8.2.12-1 
 ok box2d 2.4.2-1 
+ok bullet 3.25-2 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-2 
 ok cereal 1.3.2-2 
@@ -123,6 +121,7 @@ ok libopenmpt 0.8.10-1
 ok libplist 2.7.0-2 
 ok libpsl 0.21.5-4 
 ok librevenge 0.0.6-3 
+ok librist 0.2.15-1 
 ok libsamplerate 0.2.2-1 
 ok libsecp256k1 0.5.0-1 
 ok libserialport 0.1.2-1 
@@ -141,6 +140,7 @@ ok libvdpau 1.5-1
 ok libvmaf 3.0.0-1 
 ok libwebsockets 4.3.5-4 
 ok libxaw 1.0.16-1 
+ok libxml++ 5.6.1-2 
 ok libxmp 4.7.4-1 
 ok libxpm 3.5.20-1 
 ok libxpresent 1.0.2-2 
@@ -149,6 +149,7 @@ ok libyaml 0.2.7-1
 ok libyang 3.13.6-1 
 ok lv2 1.18.10-2 
 ok lzlib 1.16-1 
+ok mbedtls3 3.6.6-1 
 ok mdds 3.1.0-1 
 ok mpg123 1.33.7-1 
 ok msgpack-c 7.0.2-1 
