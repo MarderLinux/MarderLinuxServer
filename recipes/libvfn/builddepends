@@ -1,0 +1,5 @@
+libnvme
+linux-headers
+meson
+ninja
+perl

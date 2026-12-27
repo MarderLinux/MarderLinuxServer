@@ -1,0 +1,3 @@
+./configure $options --disable-python
+make -j "$JOBS"
+make DESTDIR="$1" install
