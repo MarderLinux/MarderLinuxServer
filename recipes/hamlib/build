@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/fix-unknown-type.patch"
+patch -Np1 -i "$recipe/swig-4.5.0.patch"
+./configure $options --with-perl-binding --with-python-binding --with-tcl-binding
+make -j "$JOBS"
+make DESTDIR="$1" install
