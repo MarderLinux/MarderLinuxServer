@@ -1,0 +1,11 @@
+brotli
+bzip2
+glibc
+libidn2
+lzlib
+nghttp2
+openssl
+pcre2
+xz
+zlib
+zstd

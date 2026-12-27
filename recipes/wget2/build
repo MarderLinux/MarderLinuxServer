@@ -1,0 +1,3 @@
+./configure $options --with-libidn --with-ssl=openssl --without-libpsl --without-libhsts --without-gpgme --enable-fuzzing --disable-manylibs --disable-nls --disable-rpath
+make -j "$JOBS"
+make DESTDIR="$1" install
