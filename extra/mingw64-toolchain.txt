@@ -2,6 +2,20 @@ status: failed
 version: 14.0.0-1
 failed at: test in a clean system
 
+checking for unistd.h... (cached) yes
+checking for _Bool... yes
+checking for stdbool.h that conforms to C99 or later... yes
+checking for inline... inline
+checking for int16_t... yes
+checking for int32_t... yes
+checking for int8_t... yes
+checking for off_t... yes
+checking for size_t... yes
+checking for uint16_t... yes
+checking for uint32_t... yes
+checking for uint8_t... yes
+checking for long long... yes
+checking for error_at_line... yes
 checking for atexit... yes
 checking for gettimeofday... yes
 checking for getopt_long_only... yes
@@ -30,17 +44,17 @@ mv -f src/.deps/widl-attribute.Tpo src/.deps/widl-attribute.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/.deps/widl-client.Tpo src/.deps/widl-client.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
-mv -f src/.deps/widl-expr.Tpo src/.deps/widl-expr.Po
-gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/.deps/widl-hash.Tpo src/.deps/widl-hash.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
-mv -f src/.deps/widl-parser.yy.Tpo src/.deps/widl-parser.yy.Po
+mv -f src/.deps/widl-expr.Tpo src/.deps/widl-expr.Po
+gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
+mv -f src/.deps/widl-header.Tpo src/.deps/widl-header.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/port/.deps/widl-getopt.Tpo src/port/.deps/widl-getopt.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/port/.deps/widl-port.Tpo src/port/.deps/widl-port.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
-mv -f src/.deps/widl-header.Tpo src/.deps/widl-header.Po
+mv -f src/.deps/widl-parser.yy.Tpo src/.deps/widl-parser.yy.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/.deps/widl-metadata.Tpo src/.deps/widl-metadata.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
@@ -50,9 +64,9 @@ mv -f src/.deps/widl-parser.tab.Tpo src/.deps/widl-parser.tab.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/.deps/widl-register.Tpo src/.deps/widl-register.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
-mv -f src/.deps/widl-server.Tpo src/.deps/widl-server.Po
-gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/.deps/widl-proxy.Tpo src/.deps/widl-proxy.Po
+gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
+mv -f src/.deps/widl-server.Tpo src/.deps/widl-server.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/.deps/widl-ppl.yy.Tpo src/.deps/widl-ppl.yy.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
@@ -62,9 +76,9 @@ mv -f src/.deps/widl-utils.Tpo src/.deps/widl-utils.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/.deps/widl-wpp.Tpo src/.deps/widl-wpp.Po
 gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
-mv -f src/.deps/widl-typetree.Tpo src/.deps/widl-typetree.Po
-gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
 mv -f src/.deps/widl-widl.Tpo src/.deps/widl-widl.Po
+gcc -DHAVE_CONFIG_H -I. -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl -I./include  -I/build/work/mingw64-toolchain/build/mingw-w64-tools/widl/include -DINCLUDEDIR=\""/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include"\" -DLIBDIR="\"/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/include\"" -DBINDIR="\"/usr/lib/mingw64-toolchain/bin\""  -O3 -g -Wall -Wformat -Wpacked -Wmissing-declara
+mv -f src/.deps/widl-typetree.Tpo src/.deps/widl-typetree.Po
 mv -f src/.deps/widl-write_sltg.Tpo src/.deps/widl-write_sltg.Po
 mv -f src/.deps/widl-write_msft.Tpo src/.deps/widl-write_msft.Po
 mv -f src/.deps/widl-typegen.Tpo src/.deps/widl-typegen.Po
@@ -76,13 +90,17 @@ make[1]: Nothing to be done for 'install-data-am'.
 make[1]: Leaving directory '/build/work/mingw64-toolchain/build/build-widl'
 /build/output/mingw64-toolchain-14.0.0-1-x86_64.emperor.tar.zst
 == test in a clean system
+  m4 1.4.21-1
+  flex 2.6.4-1
   gcc-libs 16.2.0-1
   gmp 6.3.0-1
   mpfr 4.2.2-1
   libmpc 1.4.1-1
   zlib 1.4-1
   mingw64-toolchain 14.0.0-1
-6 packages, 2.5 MB to fetch at most
+8 packages, 3.2 MB to fetch at most
+Installing m4 1.4.21-1
+Installing flex 2.6.4-1
 Installing gcc-libs 16.2.0-1
 Installing gmp 6.3.0-1
 Installing mpfr 4.2.2-1
@@ -100,25 +118,7 @@ missing program: /usr/lib/mingw64-toolchain/bin/i686-w64-mingw32-ld needs /bin/s
 missing program: /usr/lib/mingw64-toolchain/bin/i686-w64-mingw32-ld.bfd needs /bin/sh
 missing program: /usr/lib/mingw64-toolchain/bin/i686-w64-mingw32-widl needs /bin/sh
 missing program: /usr/lib/mingw64-toolchain/bin/i686-w64-mingw32-windres needs /bin/sh
-missing library: /usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-ar
-/usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-ar: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-dlltool
-/usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-dlltool: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-ranlib
-/usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-ranlib: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-windmc
-/usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-windmc: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-windres
-/usr/lib/mingw64-toolchain/bin/x86_64-w64-mingw32-windres: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
 missing program: /usr/lib/mingw64-toolchain/libexec/gcc/x86_64-w64-mingw32/16/install-tools/fixinc.sh needs /bin/sh
 missing program: /usr/lib/mingw64-toolchain/libexec/gcc/x86_64-w64-mingw32/16/install-tools/mkheaders needs /bin/sh
 missing program: /usr/lib/mingw64-toolchain/libexec/gcc/x86_64-w64-mingw32/16/install-tools/mkinstalldirs needs /bin/sh
-missing library: /usr/lib/mingw64-toolchain/x86_64-w64-mingw32/bin/ar
-/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/bin/ar: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/lib/mingw64-toolchain/x86_64-w64-mingw32/bin/dlltool
-/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/bin/dlltool: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/lib/mingw64-toolchain/x86_64-w64-mingw32/bin/ranlib
-/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/bin/ranlib: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/lib/mingw64-toolchain/x86_64-w64-mingw32/bin/windres
-/usr/lib/mingw64-toolchain/x86_64-w64-mingw32/bin/windres: error while loading shared libraries: libfl.so.2: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.
