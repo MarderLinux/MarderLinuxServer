@@ -1,0 +1,4 @@
+https://github.com/google/woff2/archive/v1.0.2.tar.gz
+https://raw.githubusercontent.com/alpinelinux/aports/master/community/woff2/dont-set-rpath.patch
+https://raw.githubusercontent.com/alpinelinux/aports/master/community/woff2/install-executables.patch
+https://raw.githubusercontent.com/alpinelinux/aports/master/community/woff2/gcc15.patch
