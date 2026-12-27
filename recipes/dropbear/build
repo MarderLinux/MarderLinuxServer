@@ -1,0 +1,18 @@
+./configure $options
+make -j "$JOBS" PROGRAMS="dropbear dbclient dropbearkey dropbearconvert"
+make PROGRAMS="dropbear dbclient dropbearkey dropbearconvert" DESTDIR="$1" install
+mkdir -p "$1/etc/dropbear"
+mkdir -p "$1/usr/lib/systemd/system"
+cat > "$1/usr/lib/systemd/system/dropbear.service" <<'EOF'
+[Unit]
+Description=Small SSH server
+After=network.target
+Conflicts=sshd.service
+
+[Service]
+ExecStart=/usr/bin/dropbear -F -E -R
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+EOF
