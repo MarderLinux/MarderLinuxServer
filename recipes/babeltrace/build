@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/0001-bt2-replace-removed-Python-2-C-API-macros-for-SWIG-4.patch"
+./configure $options --disable-debug-info --enable-python-bindings --enable-python-plugins --disable-Werror
+make -j "$JOBS"
+make DESTDIR="$1" install
