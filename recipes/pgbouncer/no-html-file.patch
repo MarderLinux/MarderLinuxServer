@@ -1,0 +1,12 @@
+diff --git a/Makefile b/Makefile
+index d5efac7..104be4e 100644
+--- a/Makefile
++++ b/Makefile
+@@ -100,7 +100,6 @@ dist_doc_DATA = README.md NEWS.md \
+ DISTCLEANFILES = config.mak config.status lib/usual/config.h config.log
+ 
+ DIST_SUBDIRS = doc test
+-dist_man_MANS = doc/pgbouncer.1 doc/pgbouncer.5
+ 
+ pgbouncer_LDFLAGS := $(TLS_LDFLAGS)
+ pgbouncer_LDADD := $(CARES_LIBS) $(LIBEVENT_LIBS) $(TLS_LIBS) $(LIBS)

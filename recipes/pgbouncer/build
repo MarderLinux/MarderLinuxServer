@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/pgbouncer-dirs.patch"
+patch -Np1 -i "$recipe/no-html-file.patch"
+./configure $options --disable-debug
+make -j "$JOBS"
+make DESTDIR="$1" install

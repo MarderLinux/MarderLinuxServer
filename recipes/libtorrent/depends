@@ -1,0 +1,5 @@
+curl
+gcc-libs
+glibc
+libsigc++3
+zlib

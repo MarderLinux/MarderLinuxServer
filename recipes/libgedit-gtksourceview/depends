@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+gobject-introspection
+gtk3
+libgedit-amtk
+libgedit-gfls

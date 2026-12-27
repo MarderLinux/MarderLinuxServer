@@ -1,0 +1,3 @@
+./configure $options --with-db-backend=kyotocabinet --enable-opengl --disable-x11
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,7 @@
+bzip2
+gcc-libs
+glibc
+openssl
+xz
+zlib-ng
+zstd

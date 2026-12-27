@@ -1,0 +1,9 @@
+boost
+curl
+expat
+gcc-libs
+glibc
+minizip
+python
+uriparser
+zlib

@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/0002-hack-around-GLOB-BRACE-TILDE.patch"
+patch -Np1 -i "$recipe/0003-fix-pam-rules.patch"
+patch -Np1 -i "$recipe/duplicate-symlink.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

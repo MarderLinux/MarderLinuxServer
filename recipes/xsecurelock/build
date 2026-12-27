@@ -1,0 +1,3 @@
+./configure $options --with-pam-service-name=system-login
+make -j "$JOBS"
+make DESTDIR="$1" install

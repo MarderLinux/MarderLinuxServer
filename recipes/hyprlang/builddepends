@@ -1,0 +1,4 @@
+cmake
+hyprutils
+ninja
+pkgconf

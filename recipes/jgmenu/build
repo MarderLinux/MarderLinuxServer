@@ -1,0 +1,3 @@
+./configure $options --with-gtktheme --with-lx --with-pmenu --with-xfce4-panel-applet
+make -j "$JOBS"
+make DESTDIR="$1" install

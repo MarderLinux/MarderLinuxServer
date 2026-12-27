@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/force-nls.patch"
+patch -Np1 -i "$recipe/gcc-10.patch"
+patch -Np1 -i "$recipe/gcc-15.patch"
+patch -Np1 -i "$recipe/werrorformat.patch"
+./configure $options --disable-gnome --disable-audacious
+make -j "$JOBS"
+make DESTDIR="$1" install

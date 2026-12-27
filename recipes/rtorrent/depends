@@ -1,0 +1,7 @@
+gcc-libs
+glibc
+libsigc++3
+libtorrent
+lua
+ncurses
+tinyxml2

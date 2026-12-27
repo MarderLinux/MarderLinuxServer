@@ -1,0 +1,10 @@
+glibc
+libx11
+libxcomposite
+libxext
+libxfixes
+libxft
+libxmu
+libxrandr
+libxscrnsaver
+pam

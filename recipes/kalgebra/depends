@@ -1,0 +1,15 @@
+analitza
+gcc-libs
+glibc
+kconfigwidgets
+kcoreaddons
+kdoctools
+ki18n
+kio
+kwidgetsaddons
+libplasma
+ncurses
+qt6-base
+qt6-declarative
+qt6-svg
+readline

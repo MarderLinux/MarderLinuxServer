@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+hyprutils
+libffi
+pugixml

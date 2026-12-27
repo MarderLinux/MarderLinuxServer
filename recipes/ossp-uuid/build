@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/y10k.patch"
+autoreconf -fi
+./configure $options --with-libname=libossp-uuid --without-perl
+make -j "$JOBS"
+make DESTDIR="$1" install

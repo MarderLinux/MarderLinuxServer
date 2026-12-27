@@ -1,0 +1,11 @@
+bluez
+curl
+dialog
+gcc-libs
+gettext
+glibc
+libdbi
+libusb
+mariadb
+postgresql
+unixodbc

@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/dmarcfail-fix-shebang.patch"
+patch -Np1 -i "$recipe/fix-importstats-ignores-HistoryFile-path.patch"
+patch -Np1 -i "$recipe/config-defaults.patch"
+autoreconf -fi
+./configure $options --with-installdir=/usr --with-spf --with-spf2-lib=/usr/lib --with-spf2-include=/usr/include/spf2
+make -j "$JOBS"
+make DESTDIR="$1" install

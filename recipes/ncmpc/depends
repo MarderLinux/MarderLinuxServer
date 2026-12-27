@@ -1,0 +1,8 @@
+fmt
+gcc-libs
+glib
+glibc
+libmpdclient
+lirc
+ncurses
+pcre2

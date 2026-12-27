@@ -1,0 +1,3 @@
+./configure $options --with-gtk=3 --with-extra-only --with-gnu-ld
+make -j "$JOBS"
+make DESTDIR="$1" install

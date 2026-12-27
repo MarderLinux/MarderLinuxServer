@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/0001-Add-a-pkg-config-file-for-the-shared-libraries.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

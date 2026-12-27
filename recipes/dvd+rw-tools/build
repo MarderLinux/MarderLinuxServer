@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-sysmacros-header.patch"
+patch -Np1 -i "$recipe/transport.hxx.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

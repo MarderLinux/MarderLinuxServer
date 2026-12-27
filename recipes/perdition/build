@@ -1,0 +1,3 @@
+./configure $options --enable-gdbm --disable-libtool-lock --disable-mysql --disable-odbc --disable-pg --disable-cdb --disable-nis --disable-posix-regex --disable-ldap --disable-daemon-map
+make -j "$JOBS"
+make DESTDIR="$1" install

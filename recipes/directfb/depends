@@ -1,0 +1,7 @@
+freetype
+gcc-libs
+glibc
+libdrm
+libpng
+tslib
+zlib

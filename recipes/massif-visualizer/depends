@@ -1,0 +1,11 @@
+gcc-libs
+glibc
+karchive
+kconfig
+kcoreaddons
+kdiagram
+ki18n
+kio
+kparts
+qt6-base
+qt6-svg

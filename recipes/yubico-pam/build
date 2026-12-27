@@ -1,0 +1,3 @@
+./configure $options --with-pam-dir=/usr/lib/security
+make -j "$JOBS"
+make DESTDIR="$1" install

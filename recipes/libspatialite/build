@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/libxml2-nanohttp.patch"
+./configure $options --enable-freexl=no
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/includes-fix.patch"
+patch -Np1 -i "$recipe/CVE-2011-4620.patch"
+patch -Np1 -i "$recipe/CVE-2012-4552.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

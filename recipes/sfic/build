@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/sfic-0.1.7-signal.patch"
+patch -Np1 -i "$recipe/limits.patch"
+patch -Np1 -i "$recipe/automake.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

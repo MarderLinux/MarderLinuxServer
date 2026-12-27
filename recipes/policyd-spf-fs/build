@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/format-security.patch"
+patch -Np1 -i "$recipe/policyd-spf-fs-localpolicy-fix.patch"
+patch -Np1 -i "$recipe/fix-makefile.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

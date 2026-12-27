@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-dns
+make -j "$JOBS"
+make DESTDIR="$1" install

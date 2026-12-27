@@ -1,0 +1,12 @@
+expat
+freeglut
+gcc-libs
+glew
+glibc
+lcms2
+minizip-ng
+openexr
+pystring
+python
+python-pybind11
+yaml-cpp

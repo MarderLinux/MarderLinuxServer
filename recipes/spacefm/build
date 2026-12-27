@@ -1,0 +1,8 @@
+patch -Np1 -i "$recipe/spacefm-include-sysmacros.patch"
+patch -Np1 -i "$recipe/bool-keyword.patch"
+patch -Np1 -i "$recipe/function-proto.patch"
+patch -Np1 -i "$recipe/gcc-10.patch"
+patch -Np1 -i "$recipe/gcc-14.patch"
+./configure $options --with-gtk3
+make -j "$JOBS"
+make DESTDIR="$1" install

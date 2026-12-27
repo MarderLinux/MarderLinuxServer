@@ -1,0 +1,3 @@
+./configure $options --with-encodingsdir=/usr/share/fonts/encodings
+make -j "$JOBS"
+make DESTDIR="$1" install

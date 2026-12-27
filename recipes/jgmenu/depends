@@ -1,0 +1,10 @@
+bash
+desktop-file-utils
+glibc
+librsvg
+libxml2
+libxrandr
+menu-cache
+pango
+python
+xfce4-panel

@@ -1,0 +1,8 @@
+patch -Np1 -i "$recipe/0000-configure.patch"
+patch -Np1 -i "$recipe/0001-freebsd_pthread.patch"
+patch -Np1 -i "$recipe/0002-am_maintainer_mode.patch"
+patch -Np1 -i "$recipe/0003-findutils_syntax.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

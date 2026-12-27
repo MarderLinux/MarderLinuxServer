@@ -1,0 +1,15 @@
+gcc-libs
+glibc
+kconfig
+kconfigwidgets
+kcoreaddons
+kcrash
+kdeclarative
+kdoctools
+ki18n
+kio
+knewstuff
+libkeduvocdocument
+qt6-base
+qt6-declarative
+sonnet

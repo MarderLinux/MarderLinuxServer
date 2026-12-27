@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/4d79f6ddf6ad3d4c4d79a31fe278e21980db54f3.patch"
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

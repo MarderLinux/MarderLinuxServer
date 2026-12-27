@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/0001-Remove-bc-suffix-from-version.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --with-openssl --disable-rpath
+make -j "$JOBS"
+make DESTDIR="$1" install

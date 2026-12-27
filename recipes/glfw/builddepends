@@ -1,0 +1,9 @@
+cmake
+python
+libx11
+libxrandr
+libxinerama
+libxcursor
+libxi
+libxext
+xorgproto

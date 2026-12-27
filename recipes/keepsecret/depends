@@ -1,0 +1,15 @@
+gcc-libs
+glibc
+kconfig
+kcoreaddons
+kcrash
+kdbusaddons
+ki18n
+kirigami
+kirigami-addons
+kirigami-app-components
+kitemmodels
+libsecret
+qt6-base
+qt6-declarative
+qt6-svg

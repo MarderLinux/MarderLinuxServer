@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/gcc-10.patch"
+./configure $options --with-udevrulesdir=/usr/lib/udev/rules.d --with-backend=libusb-1.0
+make -j "$JOBS"
+make DESTDIR="$1" install

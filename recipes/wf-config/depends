@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+glm
+libevdev
+libxml2

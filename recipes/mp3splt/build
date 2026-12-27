@@ -1,0 +1,3 @@
+./configure $options --with-mp3splt-includes=/usr/include/libmp3splt --enable-oggsplt_symlink
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+./configure $options --with-session-info=none
+make -j "$JOBS"
+make DESTDIR="$1" install

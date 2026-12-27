@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/ax_lua_5.4_support.patch"
+autoreconf -fi
+./configure $options --enable-ipv6 --disable-debug --with-lua --with-xmlrpc-tinyxml2
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,11 @@
+gcc-libs
+glibc
+kcmutils
+kconfig
+kconfigwidgets
+kdoctools
+ki18n
+kio
+kxmlgui
+libgphoto2
+qt6-base

@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+libpcap
+lksctp-tools
+ncurses

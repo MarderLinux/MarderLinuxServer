@@ -1,0 +1,9 @@
+gcc-libs
+glib
+glibc
+libmpeg2
+libpng
+libx11
+libxi
+openal-soft
+sdl2-compat

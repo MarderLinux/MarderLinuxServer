@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/cve-2025-12121-remove-legacy-exec-function.patch"
+patch -Np1 -i "$recipe/poor-text-rendering-20260312-a17c0455.patch"
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload -Db_lto=true -Duse_system_lua=true
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install

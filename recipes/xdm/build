@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/Xsession-loginshell.patch"
+./configure $options --enable-ipv6 --with-xft --with-pam
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/gcc14.patch"
+patch -Np1 -i "$recipe/gcc15.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

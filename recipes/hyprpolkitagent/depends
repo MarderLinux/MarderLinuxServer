@@ -1,0 +1,8 @@
+gcc-libs
+glibc
+hyprland-qt-support
+hyprutils
+polkit
+polkit-qt
+qt6-base
+qt6-declarative

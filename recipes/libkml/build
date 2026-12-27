@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/10-fix-mistaken-use-of-std-cerr-instead-of-std-endl.patch"
+patch -Np1 -i "$recipe/20-fix-python3.patch"
+patch -Np1 -i "$recipe/40-dont-bytecompile.patch"
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TESTING=OFF -DWITH_SWIG=ON -DWITH_PYTHON=ON -DJAVA_HOME=/usr/lib/jvm/default-jvm -DBUILD_EXAMPLES=OFF
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build

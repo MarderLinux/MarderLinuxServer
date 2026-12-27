@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/c23.patch"
+./configure $options --enable-ogg --enable-mp3
+make -j "$JOBS"
+make DESTDIR="$1" install
