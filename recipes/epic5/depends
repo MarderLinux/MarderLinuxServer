@@ -1,5 +1,7 @@
 glibc
 libarchive
+libxcrypt
 ncurses
 openssl
 perl
+python

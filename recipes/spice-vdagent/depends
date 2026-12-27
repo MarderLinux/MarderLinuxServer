@@ -2,6 +2,7 @@ alsa-lib
 dbus
 glib
 glibc
+gtk3
 libdrm
 libpciaccess
 libxfixes

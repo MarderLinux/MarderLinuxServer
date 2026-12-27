@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
 patch -Np1 -i "$recipe/no-sd-notify.patch"
 meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
 	--buildtype=release --wrap-mode=nodownload

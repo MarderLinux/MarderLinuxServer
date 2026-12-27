@@ -3,3 +3,4 @@ autoreconf -fi
 ./configure $options --enable-capabilities --disable-debug
 make -j "$JOBS"
 make DESTDIR="$1" install
+find "$1/usr/share/doc" -type f -exec chmod 644 {} +

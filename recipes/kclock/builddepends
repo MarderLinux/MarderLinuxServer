@@ -2,3 +2,4 @@ cmake
 extra-cmake-modules
 ninja
 pkgconf
+wayland-protocols

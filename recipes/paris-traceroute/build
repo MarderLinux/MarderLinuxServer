@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -Wno-error" CXXFLAGS="$CXXFLAGS -Wno-error"
 patch -Np1 -i "$recipe/clean-errno.patch"
 patch -Np1 -i "$recipe/fix-idn.patch"
 patch -Np1 -i "$recipe/gcc-15.patch"

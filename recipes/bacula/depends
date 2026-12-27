@@ -1,9 +1,12 @@
 acl
 gcc-libs
 glibc
+libcap
 lzo
 mariadb
 ncurses
+perl
 postgresql
+python
 sqlite
 zlib

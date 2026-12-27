@@ -1,4 +1,0 @@
-export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
-./configure $options
-make -j "$JOBS"
-make DESTDIR="$1" install

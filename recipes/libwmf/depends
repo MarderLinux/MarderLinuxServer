@@ -1,5 +1,7 @@
+bash
 expat
 freetype
 glibc
 libjpeg-turbo
 libpng
+libx11

@@ -2,3 +2,5 @@ gcc-libs
 glib
 glibc
 gobject-introspection
+gtest
+systemd

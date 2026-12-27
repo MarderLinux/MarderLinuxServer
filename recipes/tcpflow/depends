@@ -1,4 +1,5 @@
 boost
+cairo
 gcc-libs
 glibc
 libpcap

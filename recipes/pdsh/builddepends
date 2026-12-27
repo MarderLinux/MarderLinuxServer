@@ -1,4 +1,5 @@
 autoconf
 automake
+git
 libtool
 pkgconf

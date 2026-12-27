@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
 patch -Np1 -i "$recipe/0001-src-x86-freq-freq.c-pthread_attr_setaffinity_np-is-n.patch"
 make -j "$JOBS" PREFIX=/usr
 make PREFIX=/usr DESTDIR="$1" install

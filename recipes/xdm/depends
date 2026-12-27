@@ -1,6 +1,8 @@
+bash
 glibc
 libxaw
 libxft
+libxinerama
 libxmu
 pam
 sessreg

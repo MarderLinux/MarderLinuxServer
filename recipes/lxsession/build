@@ -1,4 +1,7 @@
+mkdir -p "$1/usr/bin" "$1/usr/sbin" "$1/usr/lib" "$1/usr/share/man/man1" "$1/usr/share/man/man8"
 autoreconf -fi
 ./configure $options --enable-gtk3
 make -j "$JOBS"
 make DESTDIR="$1" install
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/usr/sbin" "$1/usr/bin"

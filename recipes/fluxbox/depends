@@ -1,4 +1,6 @@
+bash
 freetype
+fribidi
 gcc-libs
 glibc
 imlib2

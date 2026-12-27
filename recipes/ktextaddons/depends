@@ -5,7 +5,9 @@ kconfigwidgets
 kcoreaddons
 ki18n
 kio
+ktextwidgets
 kxmlgui
 qt6-base
 qtkeychain
+sonnet
 syntax-highlighting

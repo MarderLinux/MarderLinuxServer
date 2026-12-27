@@ -1,6 +1,8 @@
+bash
 gc
 gcc-libs
 glibc
 imlib2
 ncurses
 openssl
+perl

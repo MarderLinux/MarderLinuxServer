@@ -1,3 +1,4 @@
 ./configure $options --disable-systemd
 make -j "$JOBS"
 make DESTDIR="$1" install
+chmod 755 "$1/usr/bin/cgexec"

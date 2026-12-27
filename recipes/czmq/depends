@@ -1,4 +1,5 @@
 gcc-libs
 glibc
+lz4
 util-linux
 zeromq

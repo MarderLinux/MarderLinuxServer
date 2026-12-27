@@ -1,6 +1,7 @@
 fluidsynth
 gcc-libs
 glibc
+pipewire
 qt6-base
 qt6-svg
 qt6-tools

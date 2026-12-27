@@ -1,4 +1,5 @@
 glibc
 gmp
 libevdev
+openssl
 zlib

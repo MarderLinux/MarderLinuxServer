@@ -3,4 +3,5 @@ libice
 libx11
 libxext
 libxmu
+libxrandr
 libxt

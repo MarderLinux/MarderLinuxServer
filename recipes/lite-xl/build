@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
 patch -Np1 -i "$recipe/cve-2025-12121-remove-legacy-exec-function.patch"
 patch -Np1 -i "$recipe/poor-text-rendering-20260312-a17c0455.patch"
 meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \

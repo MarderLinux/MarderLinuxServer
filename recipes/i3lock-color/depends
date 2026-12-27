@@ -1,5 +1,6 @@
 cairo
 glibc
+libev
 libevdev
 libjpeg-turbo
 libxkbcommon

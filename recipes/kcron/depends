@@ -1,5 +1,6 @@
 gcc-libs
 glibc
+kauth
 kcmutils
 kconfigwidgets
 kdoctools

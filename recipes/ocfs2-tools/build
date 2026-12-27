@@ -9,3 +9,5 @@ NOCONFIGURE=1 ./autogen.sh
 ./configure $options --disable-glibtest
 make -j "$JOBS"
 make DESTDIR="$1" install
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/sbin" "$1/usr/bin"

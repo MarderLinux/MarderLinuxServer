@@ -1,4 +1,6 @@
 boost
+doxygen
+fftw
 gcc-libs
 glibc
 libjpeg-turbo

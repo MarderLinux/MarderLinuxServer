@@ -1,3 +1,4 @@
 glibc
 libsodium
+libxcrypt
 openssl

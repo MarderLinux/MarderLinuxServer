@@ -1,2 +1,2 @@
-make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install
+make CC=gcc -j "$JOBS" PREFIX=/usr
+make CC=gcc PREFIX=/usr DESTDIR="$1" install

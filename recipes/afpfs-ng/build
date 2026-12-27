@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
 patch -Np1 -i "$recipe/00-afpfs-ng-0.8.1-fix_afpfs-ng_includes.patch"
 patch -Np1 -i "$recipe/01-afpfs-ng-0.8.1-gcrypt.patch"
 patch -Np1 -i "$recipe/02-afpfs-ng-0.8.1-pointer.patch"

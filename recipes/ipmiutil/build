@@ -2,3 +2,5 @@ patch -Np1 -i "$recipe/ipmiutil-3.0.7-fix-sha256.patch"
 ./configure $options --disable-systemd --enable-sha256 --enable-gpl
 make -j "$JOBS"
 make DESTDIR="$1" install
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/usr/sbin" "$1/usr/bin"

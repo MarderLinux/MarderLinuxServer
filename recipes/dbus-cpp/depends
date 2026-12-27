@@ -2,6 +2,7 @@ boost
 dbus
 gcc-libs
 glibc
+gtest
 libxml2
 process-cpp
 properties-cpp

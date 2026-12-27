@@ -1,3 +1,5 @@
+bash
 curl
 gengetopt
 glibc
+python

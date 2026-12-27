@@ -1,3 +1,4 @@
+mkdir -p "$1/usr/lib/unrealircd/scripts"
 patch -Np1 -i "$recipe/0001.configure-without-running-config.patch"
 ./configure $options --enable-dynamic-linking --enable-ssl --with-bindir=/usr/bin --with-cachedir=/var/lib/unrealircd/cache --with-confdir=/etc/unrealircd --with-controlfile=/var/lib/unrealircd/data/unrealircd.ctl --with-datadir=/var/lib/unrealircd/data --with-docdir=/usr/share/doc/unrealircd --with-logdir=/var/log/unrealircd --with-modulesdir=/usr/lib/unrealircd/modules --with-nick-history=2000 --with-permissions=0600 --with-pidfile=/var/lib/unrealircd/run/unrealircd.pid --with-scriptdir=/usr/lib/unrealircd/scripts --with-tmpdir=/var/lib/unrealircd/tmp --with-system-argon2
 make -j "$JOBS"

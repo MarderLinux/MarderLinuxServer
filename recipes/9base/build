@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
 patch -Np1 -i "$recipe/dirread.patch"
 patch -Np1 -i "$recipe/gcc14.patch"
 make -j "$JOBS" PREFIX=/usr

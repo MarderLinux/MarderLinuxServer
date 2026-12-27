@@ -1,3 +1,4 @@
+bash
 glibc
 libjpeg-turbo
 libtiff
@@ -6,4 +7,6 @@ libx11
 libxft
 libxinerama
 libxmu
+libxpm
 libxrandr
+perl

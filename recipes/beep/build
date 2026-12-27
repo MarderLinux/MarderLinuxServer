@@ -1,5 +1,9 @@
 patch -Np1 -i "$recipe/0001-disable-gcc-ubsan.patch"
 patch -Np1 -i "$recipe/0002-remove-option-werror.patch"
 patch -Np1 -i "$recipe/0003-remove-option-werror.patch"
-make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install
+make -j "$JOBS" PREFIX=/usr prefix=/usr
+make PREFIX=/usr prefix=/usr DESTDIR="$1" install
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/usr/local" "$1/usr"
+move "$1/usr/sbin" "$1/usr/bin"
+move "$1/usr/man" "$1/usr/share/man"
