@@ -1,0 +1,69 @@
+status: failed
+version: 1.1.56-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+mkdir -p build/debug
+mkdir -p build/release
+sed -e 's|@version@|1.1.56|g' -e 's|@libdir@|/usr/lib|g' libgbinder.pc.in > build/libgbinder.pc
+Package libglibutil was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libglibutil.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'libglibutil' not found
+cc -c -fPIC -g -O2 -pipe -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_32 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_MAX_ALLOWED -Wall -Wstrict-aliasing -Wunused-result -Iinclude -MMD -MP  -DDEBUG -MT"build/debug/gbinder_bridge.o" -MF"build/debug/gbinder_bridge.d" src/gbinder_bridge.c -o build/debug/gbinder_bridge.o
+Package libglibutil was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libglibutil.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'libglibutil' not found
+cc -c -fPIC -g -O2 -pipe -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_32 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_MAX_ALLOWED -Wall -Wstrict-aliasing -Wunused-result -Iinclude -MMD -MP  -DDEBUG -MT"build/debug/gbinder_buffer.o" -MF"build/debug/gbinder_buffer.d" src/gbinder_buffer.c -o build/debug/gbinder_buffer.o
+Package libglibutil was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libglibutil.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'libglibutil' not found
+cc -c -fPIC -g -O2 -pipe -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_32 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_MAX_ALLOWED -Wall -Wstrict-aliasing -Wunused-result -Iinclude -MMD -MP  -DDEBUG -MT"build/debug/gbinder_client.o" -MF"build/debug/gbinder_client.d" src/gbinder_client.c -o build/debug/gbinder_client.o
+Package libglibutil was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libglibutil.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'libglibutil' not found
+cc -c -fPIC -g -O2 -pipe -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_32 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_MAX_ALLOWED -Wall -Wstrict-aliasing -Wunused-result -Iinclude -MMD -MP  -DDEBUG -MT"build/debug/gbinder_config.o" -MF"build/debug/gbinder_config.d" src/gbinder_config.c -o build/debug/gbinder_config.o
+Package libglibutil was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libglibutil.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'libglibutil' not found
+In file included from include/gbinder_bridge.h:36,
+                 from src/gbinder_bridge.c:34:
+include/gbinder_types.h:36:10: fatal error: gutil_types.h: No such file or directory
+   36 | #include <gutil_types.h>
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+In file included from include/gbinder_buffer.h:36,
+                 from src/gbinder_buffer_p.h:36,
+                 from src/gbinder_buffer.c:33:
+include/gbinder_types.h:36:10: fatal error: gutil_types.h: No such file or directory
+   36 | #include <gutil_types.h>
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:255: build/debug/gbinder_bridge.o] Error 1
+make: *** Waiting for unfinished jobs....
+make: *** [Makefile:255: build/debug/gbinder_buffer.o] Error 1
+In file included from include/gbinder_client.h:36,
+                 from src/gbinder_client_p.h:36,
+                 from src/gbinder_client.c:32:
+include/gbinder_types.h:36:10: fatal error: gutil_types.h: No such file or directory
+   36 | #include <gutil_types.h>
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:255: build/debug/gbinder_client.o] Error 1
+In file included from src/gbinder_types_p.h:35,
+                 from src/gbinder_config.h:36,
+                 from src/gbinder_config.c:34:
+include/gbinder_types.h:36:10: fatal error: gutil_types.h: No such file or directory
+   36 | #include <gutil_types.h>
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:255: build/debug/gbinder_config.o] Error 1
+emperor-build: libgbinder: build failed

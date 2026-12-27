@@ -1,0 +1,5 @@
+status: ok
+version: 0.469-1
+package: hfsfuse-0.469-1-x86_64.emperor.tar.zst, 155875 bytes, 3 files
+program: /usr/bin/hfsdump --version gives 1: could not open device
+program: /usr/bin/hfsfuse --version gives 0:     ublio v0.1

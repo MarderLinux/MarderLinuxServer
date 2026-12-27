@@ -1,0 +1,7 @@
+status: failed
+version: 3.7.7-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+lksctp-tools is not installed

@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.4-1
+package: ffmpegthumbnailer-2.2.4-1-x86_64.emperor.tar.zst, 122950 bytes, 13 files
+program: /usr/bin/ffmpegthumbnailer --version gives 255: /usr/bin/ffmpegthumbnailer: invalid option -- '-'

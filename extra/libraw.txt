@@ -1,0 +1,14 @@
+status: ok
+version: 0.22.2-1
+package: libraw-0.22.2-1-x86_64.emperor.tar.zst, 562005 bytes, 29 files
+program: /usr/bin/4channels --version gives 0: 4channels - LibRaw 0.22.2-Release sample. 1258 cameras supported
+program: /usr/bin/dcraw_emu --version gives 1: Unknown option "--version".
+program: /usr/bin/dcraw_half --version gives 0: --version: libraw  Input/output error
+program: /usr/bin/half_mt --version gives 0: 
+program: /usr/bin/mem_image --version gives 0: 
+program: /usr/bin/multirender_test --version gives 0: Cannot open_file --version: Input/output error
+program: /usr/bin/postprocessing_benchmark --version gives 1: Unknown option "--".
+program: /usr/bin/raw-identify --version gives 1: Usage: /usr/bin/raw-identify [options] inputfiles
+program: /usr/bin/rawtextdump --version gives 1: Dump (small) selection of RAW file as tab-separated text file
+program: /usr/bin/simple_dcraw --version gives 0: 
+program: /usr/bin/unprocessed_raw --version gives 0: unprocessed_raw - LibRaw 0.22.2-Release sample. 1258 cameras supported

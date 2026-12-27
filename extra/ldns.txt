@@ -1,0 +1,124 @@
+status: failed
+version: 1.9.2-1
+failed at: test in a clean system
+
+./install-sh -m 644 drill/drill.1 /build/work/ldns/stage/usr/share/man/man1/drill.1
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+./install-sh -d /build/work/ldns/stage/usr/share/man/man3
+for f in doc/man/man3/*; do \
+	./install-sh -c -m 444 $f /build/work/ldns/stage/usr/share/man/man3/; \
+done
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+for i in common.h util.h net.h; do \
+	./install-sh -c -m 644 ldns/$i /build/work/ldns/stage/usr/include/ldns/; done
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+libtool: warning: 'libldns.la' has not been installed in '/usr/lib'
+libtool: warning: './libldns.la' has not been installed in '/usr/lib'
+/build/output/ldns-1.9.2-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libpcap 1.11.1-1
+  ldns 1.9.2-1
+2 packages, 0.2 MB to fetch at most
+Installing libpcap 1.11.1-1
+Installing ldns 1.9.2-1
+Installed without conflicts.
+missing library: /usr/bin/drill
+/usr/bin/drill: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-chaos
+/usr/bin/ldns-chaos: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-compare-zones
+/usr/bin/ldns-compare-zones: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing program: /usr/bin/ldns-config needs /bin/sh
+missing library: /usr/bin/ldns-dane
+/usr/bin/ldns-dane: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-dpa
+/usr/bin/ldns-dpa: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-gen-zone
+/usr/bin/ldns-gen-zone: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-key2ds
+/usr/bin/ldns-key2ds: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-keyfetcher
+/usr/bin/ldns-keyfetcher: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-keygen
+/usr/bin/ldns-keygen: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-mx
+/usr/bin/ldns-mx: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-notify
+/usr/bin/ldns-notify: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-nsec3-hash
+/usr/bin/ldns-nsec3-hash: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-read-zone
+/usr/bin/ldns-read-zone: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-resolver
+/usr/bin/ldns-resolver: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-revoke
+/usr/bin/ldns-revoke: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-rrsig
+/usr/bin/ldns-rrsig: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-signzone
+/usr/bin/ldns-signzone: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-test-edns
+/usr/bin/ldns-test-edns: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-testns
+/usr/bin/ldns-testns: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-update
+/usr/bin/ldns-update: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-verify-zone
+/usr/bin/ldns-verify-zone: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-version
+/usr/bin/ldns-version: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-walk
+/usr/bin/ldns-walk: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-zcat
+/usr/bin/ldns-zcat: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldns-zsplit
+/usr/bin/ldns-zsplit: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/ldnsd
+/usr/bin/ldnsd: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libldns.so.3.9.0
+/usr/lib/libldns.so.3.9.0: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

@@ -1,0 +1,3 @@
+status: ok
+version: 0.2git20261001-1
+package: rlottie-0.2git20261001-1-x86_64.emperor.tar.zst, 265713 bytes, 7 files

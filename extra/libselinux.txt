@@ -1,0 +1,124 @@
+status: failed
+version: 3.11-1
+failed at: build
+
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o fsetfilecon.lo fsetfilecon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o get_context_list.lo get_context_list.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o get_default_type.lo get_default_type.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o get_initial_context.lo get_initial_context.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o getenforce.lo getenforce.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o getfilecon.lo getfilecon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o getpeercon.lo getpeercon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o init.lo init.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o is_customizable_type.lo is_customizable_type.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o label.lo label.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o label_db.lo label_db.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o label_file.lo label_file.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o label_media.lo label_media.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o label_support.lo label_support.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o label_x.lo label_x.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o lgetfilecon.lo lgetfilecon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o load_policy.lo load_policy.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o lsetfilecon.lo lsetfilecon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o mapping.lo mapping.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o matchmediacon.lo matchmediacon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o matchpathcon.lo matchpathcon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o policyvers.lo policyvers.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o procattr.lo procattr.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o query_user_context.lo query_user_context.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o regex.lo regex.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o reject_unknown.lo reject_unknown.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o selinux_check_securetty_context.lo selinux_check_securetty_context.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o selinux_config.lo selinux_config.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o selinux_internal.lo selinux_internal.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o selinux_restorecon.lo selinux_restorecon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o sestatus.lo sestatus.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o setenforce.lo setenforce.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o setexecfilecon.lo setexecfilecon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o setfilecon.lo setfilecon.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o setrans_client.lo setrans_client.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o seusers.lo seusers.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o sha1.lo sha1.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o stringrep.lo stringrep.c
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY -fPIC -DSHARED -c -o validatetrans.lo validatetrans.c
+ar rcs libselinux.a avc.o avc_internal.o avc_sidtab.o booleans.o callbacks.o canonicalize_context.o checkAccess.o check_context.o checkreqprot.o compute_av.o compute_create.o compute_member.o compute_relabel.o compute_user.o context.o deny_unknown.o disable.o enabled.o fgetfilecon.o freecon.o freeconary.o fsetfilecon.o get_context_list.o get_default_type.o get_initial_context.o getenforce.o getfil
+ranlib libselinux.a
+cc  -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE -DNO_ANDROID_BACKEND -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8 -DHAVE_STRLCPY -DHAVE_REALLOCARRAY  -fPIC -shared -o libselinux.so.1 avc.lo avc_internal.lo avc_sidtab.lo booleans.lo callbacks.lo canonicalize_context.lo checkAccess.lo check_context.lo checkreqprot.lo compute_av.lo compute_create.lo compute_member.lo comp
+ln -sf libselinux.so.1 libselinux.so
+make[1]: Leaving directory '/build/work/libselinux/build/src'
+make[1]: Entering directory '/build/work/libselinux/build/utils'
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  avcstat.c  -lselinux  -o avcstat
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  compute_av.c  -lselinux  -o compute_av
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  compute_create.c  -lselinux  -o compute_create
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  compute_member.c  -lselinux  -o compute_member
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  compute_relabel.c  -lselinux  -o compute_relabel
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getconlist.c  -lselinux  -o getconlist
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getdefaultcon.c  -lselinux  -o getdefaultcon
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getenforce.c  -lselinux  -o getenforce
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getfilecon.c  -lselinux  -o getfilecon
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getpidcon.c  -lselinux  -o getpidcon
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getpidprevcon.c  -lselinux  -o getpidprevcon
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getpolicyload.c  -lselinux  -o getpolicyload
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getsebool.c  -lselinux  -o getsebool
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  getseuser.c  -lselinux  -o getseuser
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  matchpathcon.c  -lselinux  -lpcre2-8 -o matchpathcon
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  policyvers.c  -lselinux  -o policyvers
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  sefcontext_compile.c  -lselinux  ../src/libselinux.a -lsepol -lpcre2-8 -o sefcontext_compile
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selabel_compare.c  -lselinux  -lpcre2-8 -o selabel_compare
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selabel_digest.c  -lselinux  -lpcre2-8 -o selabel_digest
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selabel_get_digests_all_partial_matches.c  -lselinux  -lpcre2-8 -o selabel_get_digests_all_partial_matches
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selabel_lookup.c  -lselinux  -lpcre2-8 -o selabel_lookup
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selabel_lookup_best_match.c  -lselinux  -lpcre2-8 -o selabel_lookup_best_match
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selabel_partial_match.c  -lselinux  -lpcre2-8 -o selabel_partial_match
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selinux_check_access.c  -lselinux  -o selinux_check_access
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selinux_check_securetty_context.c  -lselinux  -o selinux_check_securetty_context
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selinuxenabled.c  -lselinux  -o selinuxenabled
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  selinuxexeccon.c  -lselinux  -o selinuxexeccon
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  setenforce.c  -lselinux  -o setenforce
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  setfilecon.c  -lselinux  -o setfilecon
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  togglesebool.c  -lselinux  -o togglesebool
+cc -O2 -pipe -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -I../include -D_GNU_SOURCE  -DUSE_PCRE2 -DPCRE2_CODE_UNIT_WIDTH=8  -L../src  validatetrans.c  -lselinux  -o validatetrans
+make[1]: Leaving directory '/build/work/libselinux/build/utils'
+make[1]: Entering directory '/build/work/libselinux/build/man'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/build/work/libselinux/build/man'
+make[1]: Entering directory '/build/work/libselinux/build/include'
+test -d /build/work/libselinux/stage/usr/include/selinux || install -m 755 -d /build/work/libselinux/stage/usr/include/selinux
+install -m 644 selinux/avc.h selinux/context.h selinux/get_context_list.h selinux/get_default_type.h selinux/label.h selinux/restorecon.h selinux/selinux.h /build/work/libselinux/stage/usr/include/selinux
+make[1]: Leaving directory '/build/work/libselinux/build/include'
+make[1]: Entering directory '/build/work/libselinux/build/src'
+test -d /build/work/libselinux/stage/usr/lib || install -m 755 -d /build/work/libselinux/stage/usr/lib
+install -m 644 libselinux.a  /build/work/libselinux/stage/usr/lib
+test -d /build/work/libselinux/stage/usr/lib/pkgconfig || install -m 755 -d /build/work/libselinux/stage/usr/lib/pkgconfig
+install -m 644 libselinux.pc /build/work/libselinux/stage/usr/lib/pkgconfig
+test -d /build/work/libselinux/stage/lib || install -m 755 -d /build/work/libselinux/stage/lib
+install -m 755 libselinux.so.1 /build/work/libselinux/stage/lib
+ln -sf --relative /build/work/libselinux/stage/lib/libselinux.so.1 /build/work/libselinux/stage/usr/lib/libselinux.so
+make[1]: Leaving directory '/build/work/libselinux/build/src'
+make[1]: Entering directory '/build/work/libselinux/build/utils'
+mkdir -p /build/work/libselinux/stage/usr/sbin
+install -m 755 avcstat compute_av compute_create compute_member compute_relabel getconlist getdefaultcon getenforce getfilecon getpidcon getpidprevcon getpolicyload getsebool getseuser matchpathcon policyvers sefcontext_compile selabel_compare selabel_digest selabel_get_digests_all_partial_matches selabel_lookup selabel_lookup_best_match selabel_partial_match selinux_check_access selinux_check_sec
+make[1]: Leaving directory '/build/work/libselinux/build/utils'
+make[1]: Entering directory '/build/work/libselinux/build/man'
+mkdir -p /build/work/libselinux/stage/usr/share/man/man3
+mkdir -p /build/work/libselinux/stage/usr/share/man/man5
+mkdir -p /build/work/libselinux/stage/usr/share/man/man8
+install -m 644 man3/*.3 /build/work/libselinux/stage/usr/share/man/man3
+install -m 644 man5/*.5 /build/work/libselinux/stage/usr/share/man/man5
+install -m 644 man8/*.8 /build/work/libselinux/stage/usr/share/man/man8
+for lang in  ; do \
+	if [ -e ${lang}/man3 ] ; then \
+		mkdir -p /build/work/libselinux/stage/usr/share/man/${lang}/man3 ; \
+		install -m 644 ${lang}/man3/*.3 /build/work/libselinux/stage/usr/share/man/${lang}/man3 ; \
+	fi ; \
+	if [ -e ${lang}/man5 ] ; then \
+		mkdir -p /build/work/libselinux/stage/usr/share/man/${lang}/man5 ; \
+		install -m 644 ${lang}/man5/*.5 /build/work/libselinux/stage/usr/share/man/${lang}/man5 ; \
+	fi ; \
+	if [ -e ${lang}/man8 ] ; then \
+		mkdir -p /build/work/libselinux/stage/usr/share/man/${lang}/man8 ; \
+		install -m 644 ${lang}/man8/*.8 /build/work/libselinux/stage/usr/share/man/${lang}/man8 ; \
+	fi ; \
+done
+make[1]: Leaving directory '/build/work/libselinux/build/man'
+emperor-build: libselinux: files in /lib are not allowed

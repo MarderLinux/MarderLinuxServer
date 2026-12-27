@@ -1,0 +1,124 @@
+status: failed
+version: 1.0.19-1
+failed at: test in a clean system
+
+ /usr/bin/install -c -m 644 sctp_bindx.3 sctp_getladdrs.3 sctp_getpaddrs.3 sctp_opt_info.3 sctp_peeloff.3 sctp_recvmsg.3 sctp_sendmsg.3 sctp_connectx.3 sctp_send.3 sctp_sendv.3 sctp_recvv.3 '/build/work/lksctp-tools/stage/usr/share/man/man3'
+ /usr/bin/install -c -m 644 sctp.7 '/build/work/lksctp-tools/stage/usr/share/man/man7'
+make[2]: Leaving directory '/build/work/lksctp-tools/build/man'
+make[1]: Leaving directory '/build/work/lksctp-tools/build/man'
+Making install in bin
+make[1]: Entering directory '/build/work/lksctp-tools/build/bin'
+make[2]: Entering directory '/build/work/lksctp-tools/build/bin'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/lksctp-tools/build/bin'
+make[1]: Leaving directory '/build/work/lksctp-tools/build/bin'
+Making install in src
+make[1]: Entering directory '/build/work/lksctp-tools/build/src'
+Making install in apps
+make[2]: Entering directory '/build/work/lksctp-tools/build/src/apps'
+make[3]: Entering directory '/build/work/lksctp-tools/build/src/apps'
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/share/lksctp-tools'
+  /bin/sh ../../libtool   --mode=install /usr/bin/install -c sctp_darn sctp_test sctp_status '/build/work/lksctp-tools/stage/usr/bin'
+ /usr/bin/install -c -m 644 sctp_darn.c sctp_darn.h sctp_test.c sctp_status.c '/build/work/lksctp-tools/stage/usr/share/lksctp-tools'
+libtool: warning: '../../src/lib/libsctp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/sctp_darn /build/work/lksctp-tools/stage/usr/bin/sctp_darn
+libtool: warning: '../../src/lib/libsctp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/sctp_test /build/work/lksctp-tools/stage/usr/bin/sctp_test
+libtool: warning: '../../src/lib/libsctp.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/sctp_status /build/work/lksctp-tools/stage/usr/bin/sctp_status
+make[3]: Leaving directory '/build/work/lksctp-tools/build/src/apps'
+make[2]: Leaving directory '/build/work/lksctp-tools/build/src/apps'
+Making install in include
+make[2]: Entering directory '/build/work/lksctp-tools/build/src/include'
+Making install in netinet
+make[3]: Entering directory '/build/work/lksctp-tools/build/src/include/netinet'
+make[4]: Entering directory '/build/work/lksctp-tools/build/src/include/netinet'
+make[4]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/include/netinet'
+ /usr/bin/install -c -m 644 sctp.h '/build/work/lksctp-tools/stage/usr/include/netinet'
+make[4]: Leaving directory '/build/work/lksctp-tools/build/src/include/netinet'
+make[3]: Leaving directory '/build/work/lksctp-tools/build/src/include/netinet'
+make[3]: Entering directory '/build/work/lksctp-tools/build/src/include'
+make[4]: Entering directory '/build/work/lksctp-tools/build/src/include'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/lksctp-tools/build/src/include'
+make[3]: Leaving directory '/build/work/lksctp-tools/build/src/include'
+make[2]: Leaving directory '/build/work/lksctp-tools/build/src/include'
+Making install in lib
+make[2]: Entering directory '/build/work/lksctp-tools/build/src/lib'
+make[3]: Entering directory '/build/work/lksctp-tools/build/src/lib'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/lib'
+ /bin/sh ../../libtool   --mode=install /usr/bin/install -c   libsctp.la '/build/work/lksctp-tools/stage/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libsctp.so.1.0.19 /build/work/lksctp-tools/stage/usr/lib/libsctp.so.1.0.19
+libtool: install: (cd /build/work/lksctp-tools/stage/usr/lib && { ln -s -f libsctp.so.1.0.19 libsctp.so.1 || { rm -f libsctp.so.1 && ln -s libsctp.so.1.0.19 libsctp.so.1; }; })
+libtool: install: (cd /build/work/lksctp-tools/stage/usr/lib && { ln -s -f libsctp.so.1.0.19 libsctp.so || { rm -f libsctp.so && ln -s libsctp.so.1.0.19 libsctp.so; }; })
+libtool: install: /usr/bin/install -c .libs/libsctp.lai /build/work/lksctp-tools/stage/usr/lib/libsctp.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[3]: Leaving directory '/build/work/lksctp-tools/build/src/lib'
+make[2]: Leaving directory '/build/work/lksctp-tools/build/src/lib'
+Making install in testlib
+make[2]: Entering directory '/build/work/lksctp-tools/build/src/testlib'
+make[3]: Entering directory '/build/work/lksctp-tools/build/src/testlib'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/lksctp-tools/build/src/testlib'
+make[2]: Leaving directory '/build/work/lksctp-tools/build/src/testlib'
+Making install in withsctp
+make[2]: Entering directory '/build/work/lksctp-tools/build/src/withsctp'
+make[3]: Entering directory '/build/work/lksctp-tools/build/src/withsctp'
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/lib/lksctp-tools'
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/share/lksctp-tools'
+ /bin/sh ../../libtool   --mode=install /usr/bin/install -c   libwithsctp.la '/build/work/lksctp-tools/stage/usr/lib/lksctp-tools'
+ /usr/bin/install -c withsctp '/build/work/lksctp-tools/stage/usr/bin'
+  /bin/sh ../../libtool   --mode=install /usr/bin/install -c checksctp '/build/work/lksctp-tools/stage/usr/bin'
+ /usr/bin/install -c -m 644 sctp_load_libs.c sctp_socket.c sctp_bind.c sctp_sockopt.c sctp_socket.h checksctp.c '/build/work/lksctp-tools/stage/usr/share/lksctp-tools'
+libtool: install: /usr/bin/install -c .libs/libwithsctp.so.1.0.19 /build/work/lksctp-tools/stage/usr/lib/lksctp-tools/libwithsctp.so.1.0.19
+libtool: install: /usr/bin/install -c checksctp /build/work/lksctp-tools/stage/usr/bin/checksctp
+libtool: install: (cd /build/work/lksctp-tools/stage/usr/lib/lksctp-tools && { ln -s -f libwithsctp.so.1.0.19 libwithsctp.so.1 || { rm -f libwithsctp.so.1 && ln -s libwithsctp.so.1.0.19 libwithsctp.so.1; }; })
+libtool: install: (cd /build/work/lksctp-tools/stage/usr/lib/lksctp-tools && { ln -s -f libwithsctp.so.1.0.19 libwithsctp.so || { rm -f libwithsctp.so && ln -s libwithsctp.so.1.0.19 libwithsctp.so; }; })
+libtool: install: /usr/bin/install -c .libs/libwithsctp.lai /build/work/lksctp-tools/stage/usr/lib/lksctp-tools/libwithsctp.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/lksctp-tools'
+make[3]: Leaving directory '/build/work/lksctp-tools/build/src/withsctp'
+make[2]: Leaving directory '/build/work/lksctp-tools/build/src/withsctp'
+Making install in func_tests
+make[2]: Entering directory '/build/work/lksctp-tools/build/src/func_tests'
+make[3]: Entering directory '/build/work/lksctp-tools/build/src/func_tests'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/lksctp-tools/build/src/func_tests'
+make[2]: Leaving directory '/build/work/lksctp-tools/build/src/func_tests'
+make[2]: Entering directory '/build/work/lksctp-tools/build/src'
+make[3]: Entering directory '/build/work/lksctp-tools/build/src'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/lksctp-tools/build/src'
+make[2]: Leaving directory '/build/work/lksctp-tools/build/src'
+make[1]: Leaving directory '/build/work/lksctp-tools/build/src'
+Making install in doc
+make[1]: Entering directory '/build/work/lksctp-tools/build/doc'
+make[2]: Entering directory '/build/work/lksctp-tools/build/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/lksctp-tools/build/doc'
+make[1]: Leaving directory '/build/work/lksctp-tools/build/doc'
+make[1]: Entering directory '/build/work/lksctp-tools/build'
+make[2]: Entering directory '/build/work/lksctp-tools/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/lksctp-tools/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libsctp.pc '/build/work/lksctp-tools/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/lksctp-tools/build'
+make[1]: Leaving directory '/build/work/lksctp-tools/build'
+/build/output/lksctp-tools-1.0.19-1-x86_64.emperor.tar.zst
+== test in a clean system
+  lksctp-tools 1.0.19-1
+1 packages, 0.0 MB to fetch at most
+Installing lksctp-tools 1.0.19-1
+Installed without conflicts.
+missing program: /usr/bin/withsctp needs /bin/sh
+Add the packages with these files to depends.

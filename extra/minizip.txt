@@ -1,0 +1,9 @@
+status: failed
+version: 1.4-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+wrong checksum: https://zlib.net/zlib-1.4.tar.xz has 6a6efbd58b28ea1059ca4935a0539518baa13d84299b600c259bbb440d574b70

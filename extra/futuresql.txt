@@ -1,0 +1,3 @@
+status: ok
+version: 0.1.1-1
+package: futuresql-0.1.1-1-x86_64.emperor.tar.zst, 46692 bytes, 13 files

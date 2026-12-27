@@ -1,0 +1,3 @@
+status: ok
+version: 0.16.4-1
+package: libid3tag-0.16.4-1-x86_64.emperor.tar.zst, 50639 bytes, 9 files

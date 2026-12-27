@@ -1,0 +1,38 @@
+status: failed
+version: 1.0.3-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test URIPARSER_COMPILER_SUPPORTS_VISIBILITY
+-- Performing Test URIPARSER_COMPILER_SUPPORTS_VISIBILITY - Success
+-- Looking for wprintf
+-- Looking for wprintf - found
+-- Performing Test HAVE_REALLOCARRAY
+-- Performing Test HAVE_REALLOCARRAY - Success
+CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
+  Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR
+  GTEST_MAIN_LIBRARY) (Required is at least version "1.8.0")
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
+  /usr/share/cmake/Modules/FindGTest.cmake:421 (find_package_handle_standard_args)
+  CMakeLists.txt:352 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: uriparser: build failed

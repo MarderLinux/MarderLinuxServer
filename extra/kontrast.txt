@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kontrast-26.08.3-1-x86_64.emperor.tar.zst, 317295 bytes, 76 files
+program: /usr/bin/kontrast --version gives 134: 

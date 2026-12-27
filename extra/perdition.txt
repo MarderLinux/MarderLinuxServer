@@ -1,0 +1,124 @@
+status: failed
+version: 2.2-1
+failed at: build
+
+checking size of char... 1
+checking size of short... 2
+checking size of int... 4
+checking size of long... 8
+checking for uid_t in sys/types.h... yes
+checking for size_t... yes
+checking return type of signal handlers... void
+checking for wait3 that fills in rusage... yes
+checking for select... yes
+checking for socket... yes
+checking for strdup... yes
+checking for strerror... yes
+checking for parse_printf_format... yes
+checking for flim... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating debian/Makefile
+config.status: creating perdition.spec
+config.status: creating perdition/Makefile
+config.status: creating perdition/db/Makefile
+config.status: creating perdition/db/cdb/Makefile
+config.status: creating perdition/db/gdbm/Makefile
+config.status: creating perdition/db/bdb/Makefile
+config.status: creating perdition/db/posix_regex/Makefile
+config.status: creating perdition/db/mysql/Makefile
+config.status: creating perdition/db/nis/Makefile
+config.status: creating perdition/db/postgresql/Makefile
+config.status: creating perdition/db/ldap/Makefile
+config.status: creating perdition/db/ldap/doc/Makefile
+config.status: creating perdition/db/odbc/Makefile
+config.status: creating perdition/db/daemon/Makefile
+config.status: creating perdition/db/daemon/lib/Makefile
+config.status: creating makegdbm/Makefile
+config.status: creating makebdb/Makefile
+config.status: creating etc/Makefile
+config.status: creating etc/pam.d/Makefile
+config.status: creating etc/perdition/Makefile
+config.status: creating etc/perdition/Makefile.popmap
+config.status: creating etc/rc.d/Makefile
+config.status: creating etc/rc.d/init.d/Makefile
+config.status: creating etc/rc.d/init.d/perdition.debian
+config.status: creating etc/rc.d/init.d/perdition.rh
+config.status: creating etc/sysconfig/Makefile
+config.status: creating Makefile
+config.status: creating INSTALL
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-recursive
+make[1]: Entering directory '/build/work/perdition/build'
+Making all in makegdbm
+make[2]: Entering directory '/build/work/perdition/build/makegdbm'
+  CC       makegdbm.o
+  CC       options.o
+  CCLD     makegdbm
+make[2]: Leaving directory '/build/work/perdition/build/makegdbm'
+Making all in perdition
+make[2]: Entering directory '/build/work/perdition/build/perdition'
+Making all in db
+make[3]: Entering directory '/build/work/perdition/build/perdition/db'
+Making all in gdbm
+make[4]: Entering directory '/build/work/perdition/build/perdition/db/gdbm'
+  CC       perditiondb_gdbm.lo
+  CCLD     libperditiondb_gdbm.la
+make[4]: Leaving directory '/build/work/perdition/build/perdition/db/gdbm'
+make[4]: Entering directory '/build/work/perdition/build/perdition/db'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/build/work/perdition/build/perdition/db'
+make[3]: Leaving directory '/build/work/perdition/build/perdition/db'
+make[3]: Entering directory '/build/work/perdition/build/perdition'
+  CC       acap.o
+  CC       acap_token.o
+  CC       base64.o
+  CC       config_file.o
+  CC       getserver.o
+In file included from token.h:40,
+                 from acap_token.h:5,
+                 from acap_token.c:1:
+str.h:354:13: error: conflicting types for 'strcasestr'; have 'const char *(const char *, const char *)'
+  354 | const char *strcasestr(const char *haystack, const char *needle);
+      |             ^~~~~~~~~~
+In file included from token.h:33:
+/usr/include/string.h:412:14: note: previous declaration of 'strcasestr' with type 'char *(const char *, const char *)'
+  412 | extern char *strcasestr (const char *__haystack, const char *__needle)
+      |              ^~~~~~~~~~
+In file included from token.h:40,
+                 from managesieve_write.h:7,
+                 from options.h:38,
+                 from config_file.c:36:
+str.h:354:13: error: conflicting types for 'strcasestr'; have 'const char *(const char *, const char *)'
+  354 | const char *strcasestr(const char *haystack, const char *needle);
+      |             ^~~~~~~~~~
+In file included from /usr/include/vanessa_adt.h:33,
+                 from config_file.c:33:
+/usr/include/string.h:412:14: note: previous declaration of 'strcasestr' with type 'char *(const char *, const char *)'
+  412 | extern char *strcasestr (const char *__haystack, const char *__needle)
+      |              ^~~~~~~~~~
+make[3]: *** [Makefile:650: config_file.o] Error 1
+make[3]: *** Waiting for unfinished jobs....
+make[3]: *** [Makefile:650: acap_token.o] Error 1
+In file included from token.h:40,
+                 from managesieve_write.h:7,
+                 from options.h:38,
+                 from getserver.h:36,
+                 from getserver.c:100:
+str.h:354:13: error: conflicting types for 'strcasestr'; have 'const char *(const char *, const char *)'
+  354 | const char *strcasestr(const char *haystack, const char *needle);
+      |             ^~~~~~~~~~
+In file included from options.h:33:
+/usr/include/string.h:412:14: note: previous declaration of 'strcasestr' with type 'char *(const char *, const char *)'
+  412 | extern char *strcasestr (const char *__haystack, const char *__needle)
+      |              ^~~~~~~~~~
+make[3]: *** [Makefile:650: getserver.o] Error 1
+make[3]: Leaving directory '/build/work/perdition/build/perdition'
+make[2]: *** [Makefile:769: all-recursive] Error 1
+make[2]: Leaving directory '/build/work/perdition/build/perdition'
+make[1]: *** [Makefile:468: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/perdition/build'
+make: *** [Makefile:396: all] Error 2
+emperor-build: perdition: build failed

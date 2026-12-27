@@ -1,0 +1,43 @@
+status: failed
+version: 0.1.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Could not find ccache
+CMake Error at CMakeLists.txt:64 (find_package):
+  By not providing "FindCatch2.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "Catch2", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "Catch2" with any
+  of the following names:
+
+    Catch2.cps
+    catch2.cps
+    Catch2Config.cmake
+    catch2-config.cmake
+
+  Add the installation prefix of "Catch2" to CMAKE_PREFIX_PATH or set
+  "Catch2_DIR" to a directory containing one of the above files.  If "Catch2"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: zug: build failed

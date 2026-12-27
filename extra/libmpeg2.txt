@@ -1,0 +1,6 @@
+status: ok
+version: 0.5.1-1
+package: libmpeg2-0.5.1-1-x86_64.emperor.tar.zst, 101339 bytes, 12 files
+program: /usr/bin/corrupt_mpeg2 --version gives 1: /usr/bin/corrupt_mpeg2: invalid option -- '-'
+program: /usr/bin/extract_mpeg2 --version gives 1: /usr/bin/extract_mpeg2: invalid option -- '-'
+program: /usr/bin/mpeg2dec --version gives 1: libmpeg2-0.5.1 - by Michel Lespinasse <walken@zoy.org> and Aaron Holtzman

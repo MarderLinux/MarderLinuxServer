@@ -1,0 +1,124 @@
+status: failed
+version: 2.8.14-1
+failed at: build
+
+config.status: creating c++/swig/go/tests/testbase/Makefile
+config.status: creating glib/libgensioglib.pc
+config.status: creating glib/Makefile
+config.status: creating glib/include/Makefile
+config.status: creating glib/include/gensio/Makefile
+config.status: creating glib/swig/Makefile
+config.status: creating glib/swig/python/Makefile
+config.status: creating glib/c++/Makefile
+config.status: creating glib/c++/include/Makefile
+config.status: creating glib/c++/include/gensio/Makefile
+config.status: creating glib/c++/tests/Makefile
+config.status: creating glib/c++/swig/Makefile
+config.status: creating glib/c++/swig/pygensio/Makefile
+config.status: creating tcl/libgensiotcl.pc
+config.status: creating tcl/Makefile
+config.status: creating tcl/include/Makefile
+config.status: creating tcl/include/gensio/Makefile
+config.status: creating tcl/swig/Makefile
+config.status: creating tcl/swig/python/Makefile
+config.status: creating tcl/c++/Makefile
+config.status: creating tcl/c++/include/Makefile
+config.status: creating tcl/c++/include/gensio/Makefile
+config.status: creating tcl/c++/tests/Makefile
+config.status: creating tcl/c++/swig/Makefile
+config.status: creating tcl/c++/swig/pygensio/Makefile
+config.status: creating include/Makefile
+config.status: creating include/gensio/Makefile
+config.status: creating include/gensio/gensio_version.h
+config.status: creating tests/Makefile
+config.status: creating tools/Makefile
+config.status: creating man/Makefile
+config.status: creating examples/Makefile
+config.status: creating tests/runtest
+config.status: creating tests/gensios_enabled.py
+config.status: creating tests/reflector.py
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+**************************************************
+Options:
+  UUCP Locking:		Yes
+  flock Locking:	Yes
+  Broken pselect():	no
+  TCP Wrappers:		no
+  Regular Expressions:	yes
+  Install Docs:		Yes
+  epoll_pwait():	Yes
+  kevent():		no
+  pthreads:		Yes
+  c++11			Yes
+  pkgconfig:		/usr/bin/pkg-config
+  glib:			no
+  tcl:			no
+  shared libraries:	Yes
+  sctp sendv:		no
+  python:		no
+  swig:			no
+  go:			no
+  pam:			no
+  internal trace:	no
+  link ssl with main:	no
+  alsa:			no
+  win32 sound:		no
+  portaudio:		no
+
+**************************************************
+Gensios:
+  net:		 yes
+  dgram:	 yes
+  sctp:		 no
+  stdio:	 yes
+  pty:		 yes
+  dummy:	 no
+  conacc:	 no
+  serialdev:	 yes
+  echo:		 no
+  file:		 no
+  ipmisol:	 no
+  mdns:		 no
+  sound:	 no
+  cm108gpio:	 no
+  ssl:		 no
+  certauth:	 no
+  mux:		 yes
+  telnet:	 yes
+  msgdelim:	 no
+  relpkt:	 no
+  trace:	 no
+  perf:		 no
+  kiss:		 no
+  ax25:		 no
+  xlt:		 no
+  keepopen:	 no
+  script:	 no
+  ratelimit:	 no
+  afskmdm:	 no
+
+**************************************************
+
+make  all-recursive
+make[1]: Entering directory '/build/work/gensio/build'
+Making all in lib
+make[2]: Entering directory '/build/work/gensio/build/lib'
+ cd .. && /bin/sh /build/work/gensio/build/missing automake-1.16 --gnu lib/Makefile
+/build/work/gensio/build/missing: line 81: automake-1.16: command not found
+WARNING: 'automake-1.16' is missing on your system.
+         You should only need it if you modified 'Makefile.am' or
+         'configure.ac' or m4 files included by 'configure.ac'.
+         The 'automake' program is part of the GNU Automake package:
+         <https://www.gnu.org/software/automake>
+         It also requires GNU Autoconf, GNU m4 and Perl in order to run:
+         <https://www.gnu.org/software/autoconf>
+         <https://www.gnu.org/software/m4/>
+         <https://www.perl.org/>
+make[2]: *** [Makefile:1153: Makefile.in] Error 127
+make[2]: Leaving directory '/build/work/gensio/build/lib'
+make[1]: *** [Makefile:551: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/gensio/build'
+make: *** [Makefile:483: all] Error 2
+emperor-build: gensio: build failed

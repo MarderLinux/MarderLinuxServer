@@ -1,0 +1,7 @@
+status: failed
+version: 1.31.9.1-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+gd is not installed

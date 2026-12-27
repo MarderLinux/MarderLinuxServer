@@ -1,0 +1,10 @@
+status: ok
+version: 9.8.1-1
+package: proj-9.8.1-1-x86_64.emperor.tar.zst, 3624635 bytes, 65 files
+program: /usr/bin/cct --version gives 0: cct: Rel. 9.8.1, April 10th, 2026
+program: /usr/bin/cs2cs --version gives 1: Rel. 9.8.1, April 10th, 2026
+program: /usr/bin/geod --version gives 1: Rel. 9.8.1, April 10th, 2026
+program: /usr/bin/gie --version gives 0: gie: Rel. 9.8.1, April 10th, 2026
+program: /usr/bin/proj --version gives 1: Rel. 9.8.1, April 10th, 2026
+program: /usr/bin/projinfo --version gives 1: Unrecognized option: --version
+program: /usr/bin/projsync --version gives 1: usage: projsync 

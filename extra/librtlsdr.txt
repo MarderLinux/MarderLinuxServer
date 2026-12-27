@@ -1,0 +1,11 @@
+status: ok
+version: 2.0.3-1
+package: librtlsdr-2.0.3-1-x86_64.emperor.tar.zst, 121230 bytes, 18 files
+program: /usr/bin/rtl_adsb --version gives 1: /usr/bin/rtl_adsb: invalid option -- '-'
+program: /usr/bin/rtl_biast --version gives 1: /usr/bin/rtl_biast: invalid option -- '-'
+program: /usr/bin/rtl_eeprom --version gives 1: /usr/bin/rtl_eeprom: invalid option -- '-'
+program: /usr/bin/rtl_fm --version gives 1: /usr/bin/rtl_fm: invalid option -- '-'
+program: /usr/bin/rtl_power --version gives 1: /usr/bin/rtl_power: invalid option -- '-'
+program: /usr/bin/rtl_sdr --version gives 1: /usr/bin/rtl_sdr: invalid option -- '-'
+program: /usr/bin/rtl_tcp --version gives 1: /usr/bin/rtl_tcp: invalid option -- '-'
+program: /usr/bin/rtl_test --version gives 1: /usr/bin/rtl_test: invalid option -- '-'

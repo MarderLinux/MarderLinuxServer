@@ -1,0 +1,15 @@
+status: ok
+version: 0.94m-1
+package: cddlib-0.94m-1-x86_64.emperor.tar.zst, 843066 bytes, 126 files
+program: /usr/bin/adjacency --version gives 0: 
+program: /usr/bin/adjacency_gmp --version gives 0: 
+program: /usr/bin/allfaces --version gives 0: 
+program: /usr/bin/allfaces_gmp --version gives 0: 
+program: /usr/bin/cddexec --version gives 1: Unknown option: --version
+program: /usr/bin/cddexec_gmp --version gives 1: Unknown option: --version
+program: /usr/bin/fourier --version gives 0: 
+program: /usr/bin/fourier_gmp --version gives 0: 
+program: /usr/bin/lcdd --version gives 0: The input file --version not found
+program: /usr/bin/lcdd_gmp --version gives 0: The input file --version not found
+program: /usr/bin/projection --version gives 0: 
+program: /usr/bin/projection_gmp --version gives 0: 

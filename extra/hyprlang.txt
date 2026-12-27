@@ -1,0 +1,65 @@
+status: failed
+version: 0.6.8-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring hyprlang in Release
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for module 'hyprutils>=0.7.1'
+--   Found hyprutils, version 0.13.1
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/hyprlang/build/build
+[0/2] Re-checking globbed directories...
+[1/9] Building CXX object CMakeFiles/hyprlang_fuzz.dir/tests/fuzz/main.cpp.o
+[2/9] Building CXX object CMakeFiles/hyprlang.dir/src/common.cpp.o
+/build/work/hyprlang/build/src/common.cpp: In constructor 'Hyprlang::CConfigValue::CConfigValue(Hyprlang::STRING)':
+/build/work/hyprlang/build/src/common.cpp:46:12: warning: 'char* strncpy(char*, const char*, size_t)' output truncated before terminating nul copying as many bytes from a string as its length [-Wstringop-truncation]
+   46 |     strncpy((char*)m_pData, value, strlen(value));
+      |     ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/build/work/hyprlang/build/src/common.cpp:46:12: note: length computed here
+   46 |     strncpy((char*)m_pData, value, strlen(value));
+      |     ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[3/9] Building CXX object CMakeFiles/hyprlang_test.dir/tests/parse/main.cpp.o
+[4/9] Building CXX object CMakeFiles/hyprlang.dir/src/config.cpp.o
+[5/9] Linking CXX shared library libhyprlang.so.0.6.8
+[6/9] Creating library symlink libhyprlang.so.2 libhyprlang.so
+[7/9] Linking CXX executable hyprlang_fuzz
+[8/9] Linking CXX executable hyprlang_test
+-- Install configuration: "Release"
+-- Installing: /build/work/hyprlang/stage/usr/lib/libhyprlang.so.0.6.8
+-- Installing: /build/work/hyprlang/stage/usr/lib/libhyprlang.so.2
+-- Installing: /build/work/hyprlang/stage/usr/lib/libhyprlang.so
+-- Installing: /build/work/hyprlang/stage/usr/include/hyprlang.hpp
+-- Up-to-date: /build/work/hyprlang/stage/usr/lib/libhyprlang.so.0.6.8
+-- Up-to-date: /build/work/hyprlang/stage/usr/lib/libhyprlang.so.2
+-- Up-to-date: /build/work/hyprlang/stage/usr/lib/libhyprlang.so
+-- Up-to-date: /build/work/hyprlang/stage/usr/include/hyprlang.hpp
+-- Installing: /build/work/hyprlang/stage/usr/lib/pkgconfig/hyprlang.pc
+/build/output/hyprlang-0.6.8-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  hyprlang 0.6.8-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing hyprlang 0.6.8-1
+Installed without conflicts.
+missing library: /usr/lib/libhyprlang.so.0.6.8
+/usr/lib/libhyprlang.so.0.6.8: error while loading shared libraries: libhyprutils.so.12: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

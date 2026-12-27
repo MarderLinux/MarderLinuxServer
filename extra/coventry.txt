@@ -1,0 +1,111 @@
+status: failed
+version: 0.9.3-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
+-- Checking for module 'moderncli>=1.2.5'
+--   Found moderncli, version 1.4.1
+-- Checking for module 'libosip2>=5.3.0'
+--   Found libosip2, version 5.3.1
+-- Checking for one of the modules 'jemalloc'
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /build/work/coventry/build/build
+[1/27] Building CXX object src/CMakeFiles/coventry.dir/features.cpp.o
+[2/27] Building CXX object src/CMakeFiles/coventry.dir/messages.cpp.o
+[3/27] Building CXX object src/CMakeFiles/coventry.dir/events.cpp.o
+[4/27] Building CXX object src/CMakeFiles/coventry.dir/nonce.cpp.o
+[5/27] Building CXX object src/CMakeFiles/coventry.dir/calls.cpp.o
+[6/27] Building CXX object src/CMakeFiles/coventry.dir/utils.cpp.o
+[7/27] Building CXX object utils/CMakeFiles/pbx-message.dir/pbx-message.cpp.o
+[8/27] Building CXX object utils/CMakeFiles/pbx-presence.dir/pbx-presence.cpp.o
+[9/27] Building CXX object src/CMakeFiles/coventry.dir/server.cpp.o
+[10/27] Building CXX object utils/CMakeFiles/pbx-realm.dir/pbx-realm.cpp.o
+[11/27] Building CXX object utils/CMakeFiles/pbx-registry.dir/pbx-registry.cpp.o
+[12/27] Building CXX object utils/CMakeFiles/pbx-status.dir/pbx-status.cpp.o
+[13/27] Building CXX object src/CMakeFiles/coventry.dir/registry.cpp.o
+[14/27] Building CXX object utils/CMakeFiles/pbx-runstate.dir/pbx-runstate.cpp.o
+[15/27] Linking CXX executable src/coventry
+[16/27] Linking CXX executable utils/pbx-message
+[17/27] Linking CXX executable utils/pbx-presence
+[18/27] Linking CXX executable utils/pbx-registry
+[19/27] Linking CXX executable utils/pbx-realm
+[20/27] Building CXX object utils/CMakeFiles/pbx-ping.dir/pbx-ping.cpp.o
+[21/27] Linking CXX executable utils/pbx-status
+[22/27] Building CXX object utils/CMakeFiles/pbx-passwd.dir/pbx-passwd.cpp.o
+[23/27] Linking CXX executable utils/pbx-runstate
+[24/27] Linking CXX executable utils/pbx-passwd
+[25/27] Linking CXX executable utils/pbx-ping
+[26/27] Building CXX object test/CMakeFiles/test_nonce.dir/test_nonce.cpp.o
+[27/27] Linking CXX executable test/test_nonce
+-- Install configuration: "Release"
+-- Installing: /build/work/coventry/stage/usr/bin/coventry
+-- Installing: /build/work/coventry/stage/usr/etc/coventry.conf
+-- Installing: /build/work/coventry/stage/usr/share/man/man5/coventry.conf.5
+-- Installing: /build/work/coventry/stage/usr/share/man/man8/coventry.8
+-- Installing: /build/work/coventry/stage/usr/bin/pbx-message
+-- Installing: /build/work/coventry/stage/usr/bin/pbx-presence
+-- Installing: /build/work/coventry/stage/usr/bin/pbx-realm
+-- Installing: /build/work/coventry/stage/usr/bin/pbx-runstate
+-- Installing: /build/work/coventry/stage/usr/bin/pbx-status
+-- Installing: /build/work/coventry/stage/usr/bin/pbx-registry
+-- Installing: /build/work/coventry/stage/usr/bin/pbx-passwd
+-- Installing: /build/work/coventry/stage/usr/bin/pbx-ping
+-- Installing: /build/work/coventry/stage/usr/share/man/man1/pbx-message.1
+-- Installing: /build/work/coventry/stage/usr/share/man/man1/pbx-passwd.1
+-- Installing: /build/work/coventry/stage/usr/share/man/man1/pbx-ping.1
+-- Installing: /build/work/coventry/stage/usr/share/man/man1/pbx-presence.1
+-- Installing: /build/work/coventry/stage/usr/share/man/man1/pbx-realm.1
+-- Installing: /build/work/coventry/stage/usr/share/man/man1/pbx-registry.1
+-- Installing: /build/work/coventry/stage/usr/share/man/man1/pbx-runstate.1
+-- Installing: /build/work/coventry/stage/usr/share/man/man1/pbx-status.1
+/build/output/coventry-0.9.3-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  openssl 3.5.10-1
+  coventry 0.9.3-1
+3 packages, 4.8 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing openssl 3.5.10-1
+Installing coventry 0.9.3-1
+Installed without conflicts.
+missing library: /usr/bin/coventry
+/usr/bin/coventry: error while loading shared libraries: libeXosip2.so.15: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pbx-message
+/usr/bin/pbx-message: error while loading shared libraries: libfmt.so.12: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pbx-passwd
+/usr/bin/pbx-passwd: error while loading shared libraries: libfmt.so.12: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pbx-ping
+/usr/bin/pbx-ping: error while loading shared libraries: libeXosip2.so.15: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pbx-presence
+/usr/bin/pbx-presence: error while loading shared libraries: libfmt.so.12: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pbx-realm
+/usr/bin/pbx-realm: error while loading shared libraries: libfmt.so.12: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pbx-registry
+/usr/bin/pbx-registry: error while loading shared libraries: libfmt.so.12: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pbx-runstate
+/usr/bin/pbx-runstate: error while loading shared libraries: libfmt.so.12: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pbx-status
+/usr/bin/pbx-status: error while loading shared libraries: libfmt.so.12: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

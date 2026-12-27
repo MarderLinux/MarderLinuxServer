@@ -1,0 +1,3 @@
+status: ok
+version: 5.4.130-1
+package: bzrtp-5.4.130-1-x86_64.emperor.tar.zst, 78271 bytes, 8 files

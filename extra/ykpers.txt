@@ -1,0 +1,6 @@
+status: ok
+version: 1.20.0-1
+package: ykpers-1.20.0-1-x86_64.emperor.tar.zst, 69616 bytes, 16 files
+program: /usr/bin/ykchalresp --version gives 0: /usr/bin/ykchalresp: invalid option -- '-'
+program: /usr/bin/ykinfo --version gives 0: /usr/bin/ykinfo: invalid option -- '-'
+program: /usr/bin/ykpersonalize --version gives 1: Yubikey core error: no yubikey present

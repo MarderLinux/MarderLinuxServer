@@ -1,0 +1,6 @@
+status: ok
+version: 6.17-1
+package: rng-tools-6.17-1-x86_64.emperor.tar.zst, 49948 bytes, 6 files
+program: /usr/bin/randstat --version gives 0: 256
+program: /usr/bin/rngd --version gives 0: rngd 6.17
+program: /usr/bin/rngtest --version gives 0: rngtest 6.17

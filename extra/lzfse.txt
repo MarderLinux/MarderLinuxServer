@@ -1,0 +1,4 @@
+status: ok
+version: 1.0-1
+package: lzfse-1.0-1-x86_64.emperor.tar.zst, 27635 bytes, 4 files
+program: /usr/bin/lzfse --version gives 1: Usage: /usr/bin/lzfse -encode|-decode [-i input_file] [-o output_file] [-h] [-v]

@@ -1,0 +1,110 @@
+status: failed
+version: 1.7b-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  icu 78.3-1
+  lz4 1.11.1-1
+  pam 1.7.4-2
+  tzdata 2026f-1
+  postgresql 18.7-3
+5 packages, 23.8 MB to fetch at most
+Fetching icu 78.3-1
+Fetching lz4 1.11.1-1
+Fetching pam 1.7.4-2
+Fetching tzdata 2026f-1
+Fetching postgresql 18.7-3
+Installing icu 78.3-1
+Installing lz4 1.11.1-1
+Installing pam 1.7.4-2
+Installing tzdata 2026f-1
+Installing postgresql 18.7-3
+== sources
+== build
+patching file blowfish.c
+patching file rtnppd.c
+patching file testq.c
+patching file tnpppage.c
+patching file testq.c
+cc -c -O2 -pipe -O2 -pipe -g -I./ -o rtnppd.o rtnppd.c
+cc -c -O2 -pipe -O2 -pipe -g -I./ -o readcfg.o readcfg.c
+cc -c -O2 -pipe -O2 -pipe -g -I./ -o crc.o crc.c
+cc -c -O2 -pipe -O2 -pipe -g -I./ -o blowfish.o blowfish.c
+cc -c -O2 -pipe -O2 -pipe -g -I./ -o testq.o testq.c
+readcfg.c: In function 'read_config':
+readcfg.c:177:43: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  177 |                                           (void *) atoi(temp + match[0].rm_so))) {
+      |                                           ^
+readcfg.c: In function 'std_DIGITS':
+readcfg.c:249:21: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+  249 |   *((int *) addr) = (int) value;
+      |                     ^
+readcfg.c: In function 'std_BOOL':
+readcfg.c:255:21: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+  255 |   *((int *) addr) = (int) value;
+      |                     ^
+rtnppd.c: In function 'add_route':
+rtnppd.c:2028:21: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2028 |   route->low_addr = (int) value;
+      |                     ^
+rtnppd.c:2029:22: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2029 |   route->high_addr = (int) value;
+      |                      ^
+rtnppd.c: In function 'add_2route':
+rtnppd.c:2054:21: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2054 |   route->low_addr = (int) value;
+      |                     ^
+rtnppd.c:2055:22: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2055 |   route->high_addr = (int) value;
+      |                      ^
+rtnppd.c: In function 'add_3route':
+rtnppd.c:2080:21: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2080 |   route->low_addr = (int) value;
+      |                     ^
+rtnppd.c:2081:22: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2081 |   route->high_addr = (int) value;
+      |                      ^
+rtnppd.c: In function 'add_translate':
+rtnppd.c:2123:21: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2123 |   trans->old_addr = (int) value;
+      |                     ^
+rtnppd.c:2124:21: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2124 |   trans->new_addr = (int) value;
+      |                     ^
+cc -c -O2 -pipe -O2 -pipe -g -I./ -o tnpppage.o tnpppage.c
+cc -o testq testq.o
+cc -o tnpppage tnpppage.o crc.o
+cc -o rtnppd rtnppd.o readcfg.o crc.o blowfish.o 
+mkdir /usr/etc/rtnppd
+mkdir: cannot create directory '/usr/etc/rtnppd': No such file or directory
+make: [Makefile:76: key] Error 1 (ignored)
+mkdir /var/spool/rtnppd
+chmod 700 /usr/etc/rtnppd
+chmod: cannot access '/usr/etc/rtnppd': No such file or directory
+make: [Makefile:78: key] Error 1 (ignored)
+if test -f /usr/etc/rtnppd/key.sample; \
+then echo "You already have a key in /usr/etc/rtnppd"; \
+else \
+echo "Creating new key in /usr/etc/rtnppd/key.sample ..."; \
+dd if=/dev/urandom of=/usr/etc/rtnppd/key.sample bs=56 count=1; \
+chmod 600 /usr/etc/rtnppd/key.sample; \
+fi
+Creating new key in /usr/etc/rtnppd/key.sample ...
+dd: failed to open '/usr/etc/rtnppd/key.sample': No such file or directory
+chmod: cannot access '/usr/etc/rtnppd/key.sample': No such file or directory
+make: [Makefile:79: key] Error 1 (ignored)
+if test -f /usr/etc/rtnppd/rtnppd.conf; \
+then echo "You already have a config in /usr/etc/rtnppd"; \
+else \
+install -c -m 0644 rtnppd.conf /usr/etc/rtnppd/rtnppd.conf; \
+install -c -m 0644 tnpp_dev.conf /usr/etc/rtnppd/tnpp_dev.conf; \
+install -c -m 0644 tnpp_trans.conf /usr/etc/rtnppd/tnpp_trans.conf; \
+fi
+install: cannot create regular file '/usr/etc/rtnppd/rtnppd.conf': No such file or directory
+install: cannot create regular file '/usr/etc/rtnppd/tnpp_dev.conf': No such file or directory
+install: cannot create regular file '/usr/etc/rtnppd/tnpp_trans.conf': No such file or directory
+make: [Makefile:67: install.config] Error 1 (ignored)
+install -c -s rtnppd /usr/sbin/rtnppd
+install -c -s tnpppage /usr/bin/tnpppage
+emperor-build: rtnppd: the package is empty

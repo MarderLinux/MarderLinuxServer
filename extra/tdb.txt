@@ -1,0 +1,124 @@
+status: failed
+version: 1.4.15-1
+failed at: build
+
+  --pdfdir PDFDIR       PDF documentation [DOCDIR]
+  --psdir PSDIR         PostScript documentation [DOCDIR]
+
+library handling options:
+  --bundled-libraries BUNDLED_LIBS
+                        comma separated list of bundled libraries. tdb includes
+                        copies of externally maintained system libraries (such
+                        as popt, cmocka) as well as Samba-maintained libraries
+                        that can be found on the system already (such as talloc,
+                        tdb). This option, most useful for packagers, controls
+                        if each library should be forced to be obtained from
+                        inside Samba (bundled), forced to be obtained from the
+                        system (bundling disabled, ensuing that dependency
+                        errors are not silently missed) or if that choice should
+                        be automatic (best for end users). May include !LIBNAME
+                        to disable bundling a library. Can be 'NONE' or 'ALL'
+                        [auto]
+  --private-libraries PRIVATE_LIBS
+                        comma separated list of normally public libraries to
+                        build instead as private libraries. By default tdb will
+                        publish a number of public libraries for use by other
+                        software. For Samba this would include libwbclient,
+                        libsmbclient and others. This allows that to be
+                        disabled, to ensure that other software does not use
+                        these libraries and they are placed in a private
+                        filesystem prefix. Likewise, it allows the value of
+                        DEFAULT (currently '') to be overridden, allowing a
+                        private-by-default library to be exposed. May include
+                        !LIBNAME to disable making a library private in order to
+                        limit the effect of 'ALL' and 'DEFAULT'.
+  --private-library-extension PRIVATE_EXTENSION
+                        name extension for private libraries [tdb]
+  --private-extension-exception PRIVATE_EXTENSION_EXCEPTION
+                        comma separated list of libraries to not apply extension
+                        to [tdb]
+  --builtin-libraries BUILTIN_LIBRARIES
+                        comma separated list of libraries to build directly into
+                        binaries. By default tdb will build a large number of
+                        shared libraries, to reduce binary size. This overrides
+                        this behaviour and essentially statically links the
+                        specified libraries into each binary [replace]
+  --minimum-library-version MINIMUM_LIBRARY_VERSION
+                        list of minimum system library versions for otherwise
+                        bundled libraries. tdb by default requires that, in
+                        order to match what is tested in our continuous
+                        integration (CI) test-suite, that the versions of
+                        libraries that we include match that found on the
+                        system, before we will select not to 'bundle'. This
+                        option, possibly useful for packagers, allows that
+                        specified version to be overridden (say, if it is
+                        absolutely known that the newer version included in this
+                        tarball has no relevant changes). Use this with extreme
+                        care (LIBNAME1:version,LIBNAME2:version)
+  --disable-rpath       Disable use of rpath for build binaries
+  --disable-rpath-install
+                        Disable use of rpath for library path in installed files
+  --disable-rpath-private-install
+                        Disable use of rpath for private library path in
+                        installed files
+  --nonshared-binary NONSHARED_BINARIES
+                        Disable use of shared libraries internal to tdb for the
+                        listed binaries. The resulting binaries are 'statically
+                        linked' with regard to components provided by tdb, but
+                        remain dynamically linked to (eg) libc.so and
+                        libgnutls.so Currently the only tested value is
+                        'smbtorture,smbd/smbd' for Samba
+  --disable-symbol-versions
+                        Disable use of the --version-script linker option
+
+developer options:
+  -C                    enable configure caching
+  --enable-auto-reconfigure
+                        enable automatic reconfigure on build
+  --enable-debug        Turn on debugging symbols
+  --enable-developer    Turn on developer warnings and debugging
+  --pidl-developer      annotate PIDL-generated code for developers
+  --disable-warnings-as-errors
+                        Do not treat all warnings as errors (disable -Werror)
+  --fatal-errors        Stop compilation on first error (enable -Wfatal-errors)
+  --enable-gccdeps      Enable use of gcc -MD dependency module
+  --pedantic            Enable even more compiler warnings
+  --git-local-changes   mark version with + if local git changes
+  --address-sanitizer   Enable address sanitizer compile and linker flags
+  --undefined-sanitizer
+                        Enable undefined behaviour sanitizer compile and linker
+                        flags
+  --memory-sanitizer    Enable memory behaviour sanitizer compile and linker
+                        flags
+  --enable-libfuzzer    Build fuzzing binaries (use ADDITIONAL_CFLAGS to specify
+                        compiler options for libFuzzer or use
+                        CC=honggfuzz/hfuzz-cc)
+  --enable-afl-fuzzer   Build fuzzing binaries AFL-style (typically use with
+                        CC=afl-gcc)
+  --fuzz-target-ldflags FUZZ_TARGET_LDFLAGS
+                        Linker flags to be used when building fuzz targets
+  --abi-check           Check ABI signatures for libraries
+  --abi-check-disable   Disable ABI checking (used with --enable-developer)
+  --abi-update          Update ABI signature files for libraries
+  --show-deps SHOWDEPS  Show dependency tree for the given target
+  --symbol-check        check symbols in object files against project rules
+  --dup-symbol-check    check for duplicate symbols in object files and system
+                        libs (must be configured with --enable-developer)
+  --why-needed WHYNEEDED
+                        TARGET:DEPENDENCY check why TARGET needs DEPENDENCY
+  --show-duplicates     Show objects which are included in multiple binaries or
+                        libraries
+
+cross compilation options:
+  --cross-compile       configure for cross-compilation
+  --cross-execute CROSS_EXECUTE
+                        command prefix to use for cross-execution in configure
+  --cross-answers CROSS_ANSWERS
+                        answers to cross-compilation configuration (auto
+                        modified)
+  --hostcc HOSTCC       set host compiler when cross compiling
+
+dist options:
+  --sign-release        sign the release tarball created by waf dist
+  --tag TAG_RELEASE     tag release in git at the same time
+emperor-build: tdb: build failed

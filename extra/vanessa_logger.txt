@@ -1,0 +1,4 @@
+status: ok
+version: 0.0.10-1
+package: vanessa_logger-0.0.10-1-x86_64.emperor.tar.zst, 25067 bytes, 6 files
+program: /usr/bin/vanessa_logger_sample --version gives 255: vanessa_logger_sample version 0.0.10 Copyright Simon Horman

@@ -1,0 +1,3 @@
+status: ok
+version: 3.0.1-1
+package: kdiagram-3.0.1-1-x86_64.emperor.tar.zst, 871029 bytes, 269 files

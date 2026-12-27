@@ -1,0 +1,124 @@
+status: failed
+version: 0.10.2-1
+failed at: build
+
+checking for pid_t... yes
+checking for size_t... yes
+checking for int8_t... yes
+checking for int16_t... yes
+checking for int32_t... yes
+checking for int64_t... yes
+checking for uint8_t... yes
+checking for uint16_t... yes
+checking for uint32_t... yes
+checking for uint64_t... yes
+checking Figure out if getgrouplist() needs gid_t or int... gid_t
+checking for gethostname... yes
+checking for gettimeofday... yes
+checking for mkfifo... yes
+checking for select... yes
+checking for socket... yes
+checking for strdup... yes
+checking for strerror... yes
+checking for strtoul... yes
+checking for snprintf... yes
+checking for strsep... yes
+checking for vsyslog... yes
+checking for library containing dlopen... none required
+checking for daemon... yes
+checking for clock_gettime... yes
+checking python module: yaml... yes
+checking for forkpty... yes
+checking for linux kernel... yes
+checking for X... libraries , headers 
+checking for gethostbyname... yes
+checking for connect... yes
+checking for remove... yes
+checking for shmat... yes
+checking for IceConnectionNumber in -lICE... no
+checking for usb.h... no
+checking for libusb-1.0/libusb.h... no
+checking for libusb.h... no
+checking for usb_get_string in -lusb... no
+checking for libusb_get_port_number in -lusb-1.0... no
+checking for FTDI... no
+checking for FTDI... no
+checking for PORTAUDIO... no
+checking for alsa/asoundlib.h... no
+checking for devinput... yes
+checking for working poll(2)... no
+checking for linux/input.h... yes
+checking for scsi/sg.h... yes
+checking for mach/mach_time.h... no
+checking for IOKit/IOCFPlugIn.h... no
+checking for linux/input.h... (cached) yes
+checking for linux/types.h... yes
+checking for linux/hiddev.h... yes
+checking for HIDDEV_FLAG_UREF support... yes
+checking for sys/soundcard.h... yes
+checking for linux/i2c-dev.h... yes
+checking for SYSTEMD... no
+checking for SYSTEMD... yes
+checking for udev_device_new_from_device_id in -ludev... yes
+checking for libudev.h... yes
+checking for LIBUDEV... yes
+checking systemd system unit directory... /usr/lib/systemd/system
+configure: Hardwiring Ubuntu systemd setup
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating VERSION
+config.status: creating Makefile
+config.status: creating lirc.pc
+config.status: creating lirc-driver.pc
+config.status: WARNING:  'lirc-driver.pc.in' seems to ignore the --datarootdir setting
+config.status: creating daemons/Makefile
+config.status: creating plugins/Makefile
+config.status: creating tools/Makefile
+config.status: creating lib/Makefile
+config.status: creating doc/Makefile
+config.status: creating configs/Makefile
+config.status: creating doc/docpage.xsl
+config.status: creating systemd/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+
+Summary of selected options:
+----------------------------------------
+prefix:                         /usr
+lockdir:                        /var/lock
+sysconfdir:                     /etc
+x_progs:                        irxevent xmode2
+host:                           x86_64-pc-linux-gnu
+host_os:                        linux-gnu
+forkpty:                        
+LIBUSB_LIBS:                    
+PORTAUDIO_LIBS:                 
+
+Conditionals:
+
+BUILD_ALSA_SB_RC:          no          BUILD_DSP:                 yes         
+BUILD_FTDI:                no          BUILD_HIDDEV:              yes         
+BUILD_I2CUSER:             yes         BUILD_LIBALSA:             no          
+BUILD_LIBPORTAUDIO:        no          BUILD_USB:                 no          
+BUILD_XTOOLS:              yes         HAVE_DOXYGEN:              no          
+HAVE_MAN2HTML:             no          HAVE_PYMOD_YAML:           yes         
+ENABLE_UINPUT:             yes         INSTALL_ETC:               yes         
+IS_CROSS_COMPILE:          no          DEVEL:                     no          
+LINUX_KERNEL:              yes         HAVE_DEVINPUT:             yes         
+WITH_SYSTEMDSYSTEMUNITDIR: yes         HAVE_PYTHON35:             yes         
+
+configure: Don't forget to run lirc-postinstall after "make install"
+ cd . && /bin/sh /build/work/lirc/build/missing automake-1.16 --gnu Makefile
+/build/work/lirc/build/missing: line 81: automake-1.16: command not found
+WARNING: 'automake-1.16' is missing on your system.
+         You should only need it if you modified 'Makefile.am' or
+         'configure.ac' or m4 files included by 'configure.ac'.
+         The 'automake' program is part of the GNU Automake package:
+         <https://www.gnu.org/software/automake>
+         It also requires GNU Autoconf, GNU m4 and Perl in order to run:
+         <https://www.gnu.org/software/autoconf>
+         <https://www.gnu.org/software/m4/>
+         <https://www.perl.org/>
+make: *** [Makefile:592: Makefile.in] Error 127
+emperor-build: lirc: build failed

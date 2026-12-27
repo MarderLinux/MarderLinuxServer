@@ -1,0 +1,62 @@
+status: failed
+version: 2.2.8-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  fftw 3.3.11-3
+1 packages, 4.9 MB to fetch at most
+Fetching fftw 3.3.11-3
+Installing fftw 3.3.11-3
+== sources
+== build
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found FFTW3: /usr/lib/libfftw3.a
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/libkeyfinder/build/build
+[1/17] Building CXX object CMakeFiles/keyfinder.dir/src/chromatransformfactory.cpp.o
+[2/17] Building CXX object CMakeFiles/keyfinder.dir/src/chromatransform.cpp.o
+[3/17] Building CXX object CMakeFiles/keyfinder.dir/src/chromagram.cpp.o
+[4/17] Building CXX object CMakeFiles/keyfinder.dir/src/fftadapter.cpp.o
+[5/17] Building CXX object CMakeFiles/keyfinder.dir/src/keyclassifier.cpp.o
+[6/17] Building CXX object CMakeFiles/keyfinder.dir/src/keyfinder.cpp.o
+[7/17] Building CXX object CMakeFiles/keyfinder.dir/src/audiodata.cpp.o
+[8/17] Building CXX object CMakeFiles/keyfinder.dir/src/lowpassfilterfactory.cpp.o
+[9/17] Building CXX object CMakeFiles/keyfinder.dir/src/lowpassfilter.cpp.o
+[10/17] Building CXX object CMakeFiles/keyfinder.dir/src/spectrumanalyser.cpp.o
+[11/17] Building CXX object CMakeFiles/keyfinder.dir/src/windowfunctions.cpp.o
+[12/17] Building CXX object CMakeFiles/keyfinder.dir/src/temporalwindowfactory.cpp.o
+[13/17] Building CXX object CMakeFiles/keyfinder.dir/src/toneprofiles.cpp.o
+[14/17] Building CXX object CMakeFiles/keyfinder.dir/src/workspace.cpp.o
+[15/17] Building CXX object CMakeFiles/keyfinder.dir/src/constants.cpp.o
+[16/17] Linking CXX shared library libkeyfinder.so.2.2.8
+FAILED: [code=1] libkeyfinder.so.2.2.8 
+: && /usr/bin/c++ -fPIC -O2 -pipe -O3 -DNDEBUG  -shared -Wl,--dependency-file=CMakeFiles/keyfinder.dir/link.d -Wl,-soname,libkeyfinder.so.2 -o libkeyfinder.so.2.2.8 CMakeFiles/keyfinder.dir/src/audiodata.cpp.o CMakeFiles/keyfinder.dir/src/chromagram.cpp.o CMakeFiles/keyfinder.dir/src/chromatransform.cpp.o CMakeFiles/keyfinder.dir/src/chromatransformfactory.cpp.o CMakeFiles/keyfinder.dir/src/fftada
+/usr/bin/ld: /usr/lib/libfftw3.a(assert.o): warning: relocation against `stdout@@GLIBC_2.2.5' in read-only section `.text'
+/usr/bin/ld: /usr/lib/libfftw3.a(assert.o): relocation R_X86_64_PC32 against symbol `stdout@@GLIBC_2.2.5' can not be used when making a shared object; recompile with -fPIC
+/usr/bin/ld: final link failed: bad value
+collect2: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.
+emperor-build: libkeyfinder: build failed

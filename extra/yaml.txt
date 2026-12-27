@@ -1,0 +1,3 @@
+status: ok
+version: 0.2.7-1
+package: yaml-0.2.7-1-x86_64.emperor.tar.zst, 69661 bytes, 4 files

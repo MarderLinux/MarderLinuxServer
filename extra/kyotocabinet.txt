@@ -1,0 +1,15 @@
+status: ok
+version: 1.2.80-1
+package: kyotocabinet-1.2.80-1-x86_64.emperor.tar.zst, 2234805 bytes, 331 files
+program: /usr/bin/kccachetest --version gives 1: /usr/bin/kccachetest: test cases of the cache hash database of Kyoto Cabinet
+program: /usr/bin/kcdirmgr --version gives 0: Kyoto Cabinet 1.2.80 (16.14:6) on Linux
+program: /usr/bin/kcdirtest --version gives 1: /usr/bin/kcdirtest: test cases of the directory hash database of Kyoto Cabinet
+program: /usr/bin/kcforestmgr --version gives 0: Kyoto Cabinet 1.2.80 (16.14:6) on Linux
+program: /usr/bin/kcforesttest --version gives 1: /usr/bin/kcforesttest: test cases of the directory tree database of Kyoto Cabinet
+program: /usr/bin/kcgrasstest --version gives 1: /usr/bin/kcgrasstest: test cases of the cache tree database of Kyoto Cabinet
+program: /usr/bin/kchashmgr --version gives 0: Kyoto Cabinet 1.2.80 (16.14:6) on Linux
+program: /usr/bin/kchashtest --version gives 1: /usr/bin/kchashtest: test cases of the file hash database of Kyoto Cabinet
+program: /usr/bin/kclangctest --version gives 1: /usr/bin/kclangctest: test cases of the C binding of Kyoto Cabinet
+program: /usr/bin/kcpolymgr --version gives 0: Kyoto Cabinet 1.2.80 (16.14:6) on Linux
+program: /usr/bin/kcpolytest --version gives 1: /usr/bin/kcpolytest: test cases of the polymorphic database of Kyoto Cabinet
+program: /usr/bin/kcprototest --version gives 1: /usr/bin/kcprototest: test cases of the prototype database of Kyoto Cabinet

@@ -1,0 +1,4 @@
+status: ok
+version: 2.1.1.0git20220103-1
+package: xgalaga-2.1.1.0git20220103-1-x86_64.emperor.tar.zst, 367883 bytes, 78 files
+program: /usr/bin/xgalaga-sdl --version gives 0: XGalaga v2.1.1.0-sdl

@@ -1,0 +1,5 @@
+status: ok
+version: 1.20-1
+package: timblserver-1.20-1-x86_64.emperor.tar.zst, 148550 bytes, 9 files
+program: /usr/bin/timblclient --version gives 1: option-error: invalid option 'version'
+program: /usr/bin/timblserver --version gives 0: TiMBL Server 1.20 (c) CLTS/ILK/CLIPS 1998 - 2026.

@@ -1,0 +1,3 @@
+status: ok
+version: 1.6.0-1
+package: recastnavigation-1.6.0-1-x86_64.emperor.tar.zst, 273835 bytes, 36 files

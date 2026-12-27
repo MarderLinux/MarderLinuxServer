@@ -1,0 +1,4 @@
+status: ok
+version: 0.116-1
+package: dbus-glib-0.116-1-x86_64.emperor.tar.zst, 159742 bytes, 37 files
+program: /usr/bin/dbus-binding-tool --version gives 0: D-BUS Binding Tool 0.116

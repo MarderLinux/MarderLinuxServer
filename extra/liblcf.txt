@@ -1,0 +1,124 @@
+status: failed
+version: 0.8.1-1
+failed at: installation for the next recipes
+
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/start.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/state.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/stringvariable.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/switch.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/system.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/terms.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/terrain.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/testbattler.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/treemap.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/troop.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/troopmember.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/trooppage.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/trooppagecondition.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/rpg/variable.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/third_party/span.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/context.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/dbarray.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/dbarrayalloc.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/dbbitarray.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/dbstring.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/encoder.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/enum_tags.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/flag_set.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/log_handler.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/reader_lcf.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/reader_util.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/reader_xml.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/saveopt.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/scope_guard.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/span.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/string_view.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/writer_lcf.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/writer_xml.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/inireader.h
+-- Installing: /build/work/liblcf/stage/usr/include/lcf/config.h
+-- Installing: /build/work/liblcf/stage/usr/lib/pkgconfig/liblcf.pc
+-- Installing: /build/work/liblcf/stage/usr/lib/cmake/liblcf/liblcf-targets.cmake
+-- Installing: /build/work/liblcf/stage/usr/lib/cmake/liblcf/liblcf-targets-release.cmake
+-- Installing: /build/work/liblcf/stage/usr/lib/cmake/liblcf/liblcf-config.cmake
+-- Installing: /build/work/liblcf/stage/usr/lib/cmake/liblcf/liblcf-config-version.cmake
+-- Installing: /build/work/liblcf/stage/usr/lib/cmake/liblcf/Findinih.cmake
+-- Installing: /build/work/liblcf/stage/usr/share/mime/packages/liblcf.xml
+
+Note that '/build/work/liblcf/stage/usr/share' is not in the search path
+set by the XDG_DATA_HOME and XDG_DATA_DIRS
+environment variables, so applications may not
+be able to find it until you set them. The
+directories currently searched are:
+
+- /root/.local/share
+- /usr/local/share/
+- /usr/share/
+
+-- Installing: /build/work/liblcf/stage/usr/bin/lcfstrings
+-- Set non-toolchain portion of runtime path of "/build/work/liblcf/stage/usr/bin/lcfstrings" to ""
+-- Installing: /build/work/liblcf/stage/usr/bin/lcf2xml
+-- Set non-toolchain portion of runtime path of "/build/work/liblcf/stage/usr/bin/lcf2xml" to ""
+/build/output/liblcf-0.8.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  expat 2.11.0-1
+  gcc-libs 16.2.0-1
+  icu 78.3-1
+  inih 63-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  libxml2 2.15.4-1
+  shared-mime-info 2.5.1-1
+  liblcf 0.8.1-1
+21 packages, 32.2 MB to fetch at most
+Installing expat 2.11.0-1
+Installing gcc-libs 16.2.0-1
+Installing icu 78.3-1
+Installing inih 63-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libxml2 2.15.4-1
+Installing shared-mime-info 2.5.1-1
+Installing liblcf 0.8.1-1
+No schema files found: doing nothing.
+Installed without conflicts.
+== installation for the next recipes
+  liblcf 0.8.1-1
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/share/mime/XMLnamespaces exists but belongs to no package
+emperor: /usr/share/mime/aliases exists but belongs to no package
+emperor: /usr/share/mime/generic-icons exists but belongs to no package
+emperor: /usr/share/mime/globs exists but belongs to no package
+emperor: /usr/share/mime/globs2 exists but belongs to no package
+emperor: /usr/share/mime/icons exists but belongs to no package
+emperor: /usr/share/mime/magic exists but belongs to no package
+emperor: /usr/share/mime/mime.cache exists but belongs to no package
+emperor: /usr/share/mime/subclasses exists but belongs to no package
+emperor: /usr/share/mime/treemagic exists but belongs to no package
+emperor: /usr/share/mime/types exists but belongs to no package
+emperor: /usr/share/mime/version exists but belongs to no package
+emperor: nothing was changed

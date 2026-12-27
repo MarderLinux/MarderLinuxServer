@@ -1,0 +1,4 @@
+status: ok
+version: 0.2.1-1
+package: basu-0.2.1-1-x86_64.emperor.tar.zst, 380026 bytes, 10 files
+program: /usr/bin/basuctl --version gives 0: basu 0.2.1

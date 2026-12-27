@@ -1,0 +1,6 @@
+status: ok
+version: 0.6.1-1
+package: fstrm-0.6.1-1-x86_64.emperor.tar.zst, 71791 bytes, 19 files
+program: /usr/bin/fstrm_capture --version gives 0: fstrm_capture: 0.6.1
+program: /usr/bin/fstrm_dump --version gives 1: Error: fstrm_reader_open() failed.
+program: /usr/bin/fstrm_replay --version gives 0: fstrm_replay: no version information is available.

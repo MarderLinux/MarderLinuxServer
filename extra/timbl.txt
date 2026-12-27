@@ -1,0 +1,4 @@
+status: ok
+version: 7.0-1
+package: timbl-7.0-1-x86_64.emperor.tar.zst, 423892 bytes, 34 files
+program: /usr/bin/timbl --version gives 0: TiMBL 7.0 (c) CLST/ILK/CLIPS 1998 - 2026.

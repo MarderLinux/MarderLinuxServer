@@ -1,0 +1,6 @@
+status: ok
+version: 1.13-1
+package: yubico-c-1.13-1-x86_64.emperor.tar.zst, 14223 bytes, 9 files
+program: /usr/bin/modhex --version gives 0: dtdtihhgidiehkhvhu
+program: /usr/bin/ykgenerate --version gives 1: Usage: /usr/bin/ykgenerate <aeskey> <yk_internalname> <yk_counter> <yk_low> <yk_high> <yk_use>
+program: /usr/bin/ykparse --version gives 1: error: Hex encoded AES-key must be 32 characters.

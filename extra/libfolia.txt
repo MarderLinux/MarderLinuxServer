@@ -1,0 +1,5 @@
+status: ok
+version: 2.22-1
+package: libfolia-2.22-1-x86_64.emperor.tar.zst, 863565 bytes, 17 files
+program: /usr/bin/foliadiff.sh --version gives 127: chroot: failed to run command '/usr/bin/foliadiff.sh': No such file or directory (os error 2)
+program: /usr/bin/folialint --version gives 0: folialint version 0.5

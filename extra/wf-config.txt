@@ -1,0 +1,3 @@
+status: ok
+version: 0.11.0-1
+package: wf-config-0.11.0-1-x86_64.emperor.tar.zst, 191656 bytes, 16 files

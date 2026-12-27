@@ -1,0 +1,3 @@
+status: ok
+version: 1.18.8-1
+package: dqlite-1.18.8-1-x86_64.emperor.tar.zst, 233523 bytes, 4 files

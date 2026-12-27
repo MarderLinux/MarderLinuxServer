@@ -1,0 +1,14 @@
+status: ok
+version: 1.24-1
+package: tslib-1.24-1-x86_64.emperor.tar.zst, 102330 bytes, 61 files
+program: /usr/bin/ts_calibrate --version gives 0: tslib 1.24 / libts ABI version 0 (0x000A05)
+program: /usr/bin/ts_conf --version gives 0: tslib 1.24 / libts ABI version 0 (0x000A05)
+program: /usr/bin/ts_finddev --version gives 255:                  _       _ _ _
+program: /usr/bin/ts_harvest --version gives 0: tslib 1.24 / libts ABI version 0 (0x000A05)
+program: /usr/bin/ts_print --version gives 0: tslib 1.24 / libts ABI version 0 (0x000A05)
+program: /usr/bin/ts_print_mt --version gives 0: tslib 1.24 / libts ABI version 0 (0x000A05)
+program: /usr/bin/ts_print_raw --version gives 0: tslib 1.24 / libts ABI version 0 (0x000A05)
+program: /usr/bin/ts_test --version gives 0: tslib 1.24 / libts ABI version 0 (0x000A05)
+program: /usr/bin/ts_test_mt --version gives 0: /usr/bin/ts_test_mt: unrecognized option '--version'
+program: /usr/bin/ts_uinput --version gives 0: /usr/bin/ts_uinput: unrecognized option '--version'
+program: /usr/bin/ts_verify --version gives 0: /usr/bin/ts_verify: unrecognized option '--version'

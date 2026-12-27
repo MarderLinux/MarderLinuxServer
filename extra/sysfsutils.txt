@@ -1,0 +1,4 @@
+status: ok
+version: 2.1.1-1
+package: sysfsutils-2.1.1-1-x86_64.emperor.tar.zst, 33249 bytes, 7 files
+program: /usr/bin/systool --version gives 1: /usr/bin/systool: invalid option -- '-'

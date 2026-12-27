@@ -1,0 +1,73 @@
+status: failed
+version: 6.2.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  cmake 4.5.2-1
+1 packages, 22.2 MB to fetch at most
+Fetching cmake 4.5.2-1
+Installing cmake 4.5.2-1
+== sources
+== build
+patching file src/linux/mei.c
+Hunk #1 succeeded at 184 (offset -9 lines).
+Hunk #2 succeeded at 195 (offset -9 lines).
+Hunk #3 succeeded at 205 (offset -9 lines).
+Hunk #4 succeeded at 216 (offset -9 lines).
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Looking for IOCTL_MEI_CONNECT_CLIENT_VTAG
+-- Looking for IOCTL_MEI_CONNECT_CLIENT_VTAG - found
+-- Performing Test WARNING_SHADOW
+-- Performing Test WARNING_SHADOW - Success
+-- Performing Test WARNING_NULL_DEREFERENCE
+-- Performing Test WARNING_NULL_DEREFERENCE - Success
+-- Performing Test WARNING_FLOAT_CONVERSION
+-- Performing Test WARNING_FLOAT_CONVERSION - Success
+-- Performing Test WARNING_SIGN_CONVERSION
+-- Performing Test WARNING_SIGN_CONVERSION - Success
+-- Performing Test WARNING_STRINGOP_TRUNCATION
+-- Performing Test WARNING_STRINGOP_TRUNCATION - Success
+-- Performing Test WARNING_JUMP_MISSES_INIT
+-- Performing Test WARNING_JUMP_MISSES_INIT - Success
+-- Performing Test WARNING_UNSUFFIXED_FLOAT_CONSTANTS
+-- Performing Test WARNING_UNSUFFIXED_FLOAT_CONSTANTS - Success
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /build/work/metee/build/build
+[1/4] Building C object CMakeFiles/metee.dir/src/linux/mei.c.o
+FAILED: [code=1] CMakeFiles/metee.dir/src/linux/mei.c.o 
+/usr/bin/cc -DMETEE_DLL -DMETEE_DLL_EXPORT -DSYSLOG -D_GNU_SOURCE -Dmetee_EXPORTS -I/build/work/metee/build/src/linux -I/build/work/metee/build/include -O2 -pipe -O3 -DNDEBUG -fPIC -fvisibility=hidden -Wall -Werror -Wshadow -Wnull-dereference -Wfloat-conversion -Wsign-conversion -Wstringop-truncation -Wjump-misses-init -Wunsuffixed-float-constants -fstack-protector-strong -U_FORTIFY_SOURCE -D_FORT
+/build/work/metee/build/src/linux/mei.c: In function '__mei_connect':
+/build/work/metee/build/src/linux/mei.c:187:28: error: unsigned conversion from 'int' to 'long unsigned int' changes value from '-1072674815' to '18446744072636876801' [-Werror=sign-conversion]
+  187 |         rc = ioctl(me->fd, (int)IOCTL_MEI_CONNECT_CLIENT, d);
+      |                            ^
+/build/work/metee/build/src/linux/mei.c: In function '__mei_connect_vtag':
+/build/work/metee/build/src/linux/mei.c:198:28: error: unsigned conversion from 'int' to 'long unsigned int' changes value from '-1072412668' to '18446744072637138948' [-Werror=sign-conversion]
+  198 |         rc = ioctl(me->fd, (int)IOCTL_MEI_CONNECT_CLIENT_VTAG, d);
+      |                            ^
+/build/work/metee/build/src/linux/mei.c: In function '__mei_notify_get':
+/build/work/metee/build/src/linux/mei.c:219:28: error: unsigned conversion from 'int' to 'long unsigned int' changes value from '-2147203069' to '18446744071562348547' [-Werror=sign-conversion]
+  219 |         rc = ioctl(me->fd, (int)IOCTL_MEI_NOTIFY_GET, &notification);
+      |                            ^
+cc1: all warnings being treated as errors
+[2/4] Building C object CMakeFiles/metee.dir/src/linux/metee_linux.c.o
+ninja: build stopped: subcommand failed.
+emperor-build: metee: build failed

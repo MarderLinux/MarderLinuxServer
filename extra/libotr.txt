@@ -1,0 +1,9 @@
+status: ok
+version: 4.1.1-1
+package: libotr-4.1.1-1-x86_64.emperor.tar.zst, 108336 bytes, 28 files
+program: /usr/bin/otr_mackey --version gives 1: Argument ``--version'' must have even length.
+program: /usr/bin/otr_modify --version gives 1: Usage: /usr/bin/otr_modify mackey old_text new_text offset
+program: /usr/bin/otr_parse --version gives 1: Usage: /usr/bin/otr_parse
+program: /usr/bin/otr_readforge --version gives 1: Argument ``--version'' must have even length.
+program: /usr/bin/otr_remac --version gives 1: Usage: /usr/bin/otr_remac mackey sender_instance receiver_instance flags snd_keyid rcp_keyid pubkey counter encdata revealed_mackeys
+program: /usr/bin/otr_sesskeys --version gives 1: Usage: /usr/bin/otr_sesskeys our_privkey their_pubkey

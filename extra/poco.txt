@@ -1,0 +1,6 @@
+status: ok
+version: 1.15.3-1
+package: poco-1.15.3-1-x86_64.emperor.tar.zst, 5917868 bytes, 965 files
+program: /usr/bin/cpspc --version gives 78: Unknown option specified: version
+program: /usr/bin/f2cpsp --version gives 78: Unknown option specified: version
+program: /usr/bin/poco-arc --version gives 78: Unknown option specified: version

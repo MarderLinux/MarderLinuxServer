@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kget-26.08.3-1-x86_64.emperor.tar.zst, 5667813 bytes, 271 files
+program: /usr/bin/kget --version gives 134: 

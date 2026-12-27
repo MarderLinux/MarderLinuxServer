@@ -1,0 +1,3 @@
+status: ok
+version: 1.03-1
+package: noise-suppression-for-voice-1.03-1-x86_64.emperor.tar.zst, 140133 bytes, 2 files

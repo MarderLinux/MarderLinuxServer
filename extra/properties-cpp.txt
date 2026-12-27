@@ -1,0 +1,3 @@
+status: ok
+version: 0.0.4-1
+package: properties-cpp-0.0.4-1-x86_64.emperor.tar.zst, 7511 bytes, 5 files

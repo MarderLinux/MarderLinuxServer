@@ -1,0 +1,11 @@
+status: failed
+version: 0.6-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+configure: unknown option `--prefix=/usr'
+emperor-build: udns: build failed

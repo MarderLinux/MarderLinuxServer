@@ -1,0 +1,5 @@
+status: ok
+version: 1.6.12-1
+package: geoip-1.6.12-1-x86_64.emperor.tar.zst, 104188 bytes, 10 files
+program: /usr/bin/geoiplookup --version gives 0: 
+program: /usr/bin/geoiplookup6 --version gives 0: 

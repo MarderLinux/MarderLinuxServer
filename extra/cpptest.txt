@@ -1,0 +1,3 @@
+status: ok
+version: 2.0.0-1
+package: cpptest-2.0.0-1-x86_64.emperor.tar.zst, 46810 bytes, 13 files

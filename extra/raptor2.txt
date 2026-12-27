@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.16-1
+package: raptor2-2.0.16-1-x86_64.emperor.tar.zst, 336976 bytes, 114 files
+program: /usr/bin/rapper --version gives 0: 2.0.16

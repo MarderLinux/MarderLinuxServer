@@ -1,0 +1,13 @@
+status: failed
+version: 0.7-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+/usrg++ -DGMPRATIONAL -Wuninitialized -O3    -finline-limit=1000 -ffast-math -fno-omit-frame-pointer -fno-inline-functions -fdelete-null-pointer-checks  -g       -g  -std=c++2a  -c src/polynomialgcd.cpp -o src/polynomialgcd.o
+make: /usrg++: No such file or directory
+make: *** [Makefile:637: src/polynomialgcd.o] Error 127
+emperor-build: gfan: build failed

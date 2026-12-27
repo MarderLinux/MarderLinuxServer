@@ -1,0 +1,4 @@
+status: ok
+version: 0.0.13-1
+package: vanessa_socket-0.0.13-1-x86_64.emperor.tar.zst, 33146 bytes, 6 files
+program: /usr/bin/vanessa_socket_pipe --version gives 255: options: --version: unknown option

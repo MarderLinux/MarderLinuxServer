@@ -1,0 +1,124 @@
+status: failed
+version: 2.5.33-1
+failed at: test in a clean system
+
+libtool: warning: '../../libgphoto2_port/libgphoto2_port/libgphoto2_port.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/print-camera-list /build/work/libgphoto2/stage/usr/lib/libgphoto2/print-camera-list
+make[3]: Leaving directory '/build/work/libgphoto2/build/packaging/generic'
+make[2]: Leaving directory '/build/work/libgphoto2/build/packaging/generic'
+make[2]: Entering directory '/build/work/libgphoto2/build/packaging'
+make[3]: Entering directory '/build/work/libgphoto2/build/packaging'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libgphoto2/build/packaging'
+make[2]: Leaving directory '/build/work/libgphoto2/build/packaging'
+make[1]: Leaving directory '/build/work/libgphoto2/build/packaging'
+Making install in doc
+make[1]: Entering directory '/build/work/libgphoto2/build/doc'
+Making install in api
+make[2]: Entering directory '/build/work/libgphoto2/build/doc/api'
+Dummy target all-local without gtk-doc.
+make[3]: Entering directory '/build/work/libgphoto2/build/doc/api'
+make[3]: Nothing to be done for 'install-exec-am'.
+Dummy target install-data-local without gtk-doc
+Re-run configure with gtk-doc and adequate parameters and run make again to build docs.
+make[3]: Leaving directory '/build/work/libgphoto2/build/doc/api'
+make[2]: Leaving directory '/build/work/libgphoto2/build/doc/api'
+make[2]: Entering directory '/build/work/libgphoto2/build/doc'
+make[3]: Entering directory '/build/work/libgphoto2/build/doc'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/share/man/man3'
+ /usr/bin/install -c -m 644 libgphoto2.3 libgphoto2_port.3 '/build/work/libgphoto2/stage/usr/share/man/man3'
+make[3]: Leaving directory '/build/work/libgphoto2/build/doc'
+make[2]: Leaving directory '/build/work/libgphoto2/build/doc'
+make[1]: Leaving directory '/build/work/libgphoto2/build/doc'
+make[1]: Entering directory '/build/work/libgphoto2/build'
+  env CFLAGS   -O2 -pipe -Wall -Wextra -Werror=incompatible-pointer-types -Werror=implicit -Werror=int-conversion -Wno-unused-parameter
+make[2]: Entering directory '/build/work/libgphoto2/build'
+ /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/share/doc/libgphoto2'
+ /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/include'
+ /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libgphoto2.pc '/build/work/libgphoto2/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 AUTHORS COPYING NEWS ABOUT-NLS ChangeLog README.md RELEASE-HOWTO.md README.packaging '/build/work/libgphoto2/stage/usr/share/doc/libgphoto2'
+ /usr/bin/install -c gphoto2-config '/build/work/libgphoto2/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/include/gphoto2'
+ /usr/bin/install -c -m 644  gphoto2/gphoto2.h gphoto2/gphoto2-abilities-list.h gphoto2/gphoto2-camera.h gphoto2/gphoto2-context.h gphoto2/gphoto2-file.h gphoto2/gphoto2-filesys.h gphoto2/gphoto2-library.h gphoto2/gphoto2-list.h gphoto2/gphoto2-result.h gphoto2/gphoto2-setting.h gphoto2/gphoto2-version.h gphoto2/gphoto2-widget.h '/build/work/libgphoto2/stage/usr/include/gphoto2'
+make[2]: Leaving directory '/build/work/libgphoto2/build'
+make[1]: Leaving directory '/build/work/libgphoto2/build'
+/build/output/libgphoto2-2.5.33-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libexif 0.6.26-1
+  gcc-libs 16.2.0-1
+  libjpeg-turbo 3.2.2-1
+  systemd-libs 263-6
+  libusb 1.0.30-1
+  libgphoto2 2.5.33-1
+6 packages, 3.0 MB to fetch at most
+Installing libexif 0.6.26-1
+Installing gcc-libs 16.2.0-1
+Installing libjpeg-turbo 3.2.2-1
+Installing systemd-libs 263-6
+Installing libusb 1.0.30-1
+Installing libgphoto2 2.5.33-1
+Installed without conflicts.
+missing program: /usr/bin/gphoto2-config needs /bin/sh
+missing program: /usr/bin/gphoto2-port-config needs /bin/sh
+missing library: /usr/lib/libgphoto2.so.6.4.0
+/usr/lib/libgphoto2.so.6.4.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/ax203.so
+/usr/lib/libgphoto2/2.5.33/ax203.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/canon.so
+/usr/lib/libgphoto2/2.5.33/canon.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/digigr8.so
+/usr/lib/libgphoto2/2.5.33/digigr8.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/dimagev.so
+/usr/lib/libgphoto2/2.5.33/dimagev.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/directory.so
+/usr/lib/libgphoto2/2.5.33/directory.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/jl2005a.so
+/usr/lib/libgphoto2/2.5.33/jl2005a.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/jl2005c.so
+/usr/lib/libgphoto2/2.5.33/jl2005c.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/kodak_dc240.so
+/usr/lib/libgphoto2/2.5.33/kodak_dc240.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/mars.so
+/usr/lib/libgphoto2/2.5.33/mars.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/pentax.so
+/usr/lib/libgphoto2/2.5.33/pentax.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/ptp2.so
+/usr/lib/libgphoto2/2.5.33/ptp2.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/quicktake1x0.so
+/usr/lib/libgphoto2/2.5.33/quicktake1x0.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/ricoh_g3.so
+/usr/lib/libgphoto2/2.5.33/ricoh_g3.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/sierra.so
+/usr/lib/libgphoto2/2.5.33/sierra.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/sonix.so
+/usr/lib/libgphoto2/2.5.33/sonix.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/sq905.so
+/usr/lib/libgphoto2/2.5.33/sq905.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/st2205.so
+/usr/lib/libgphoto2/2.5.33/st2205.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/topfield.so
+/usr/lib/libgphoto2/2.5.33/topfield.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/tp6801.so
+/usr/lib/libgphoto2/2.5.33/tp6801.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/print-camera-list
+/usr/lib/libgphoto2/print-camera-list: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2_port.so.12.2.0
+/usr/lib/libgphoto2_port.so.12.2.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2_port/0.12.2/disk.so
+/usr/lib/libgphoto2_port/0.12.2/disk.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2_port/0.12.2/ptpip.so
+/usr/lib/libgphoto2_port/0.12.2/ptpip.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2_port/0.12.2/serial.so
+/usr/lib/libgphoto2_port/0.12.2/serial.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2_port/0.12.2/usb1.so
+/usr/lib/libgphoto2_port/0.12.2/usb1.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2_port/0.12.2/usbdiskdirect.so
+/usr/lib/libgphoto2_port/0.12.2/usbdiskdirect.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2_port/0.12.2/usbscsi.so
+/usr/lib/libgphoto2_port/0.12.2/usbscsi.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing program: /usr/lib/udev/check-ptp-camera needs /bin/sh
+Add the packages with these files to depends.

@@ -1,0 +1,40 @@
+status: failed
+version: 0.4.11-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  eigen 5.0.1-3
+1 packages, 1.3 MB to fetch at most
+Fetching eigen 5.0.1-3
+Installing eigen 5.0.1-3
+== sources
+== build
+-- The CXX compiler identification is GNU 16.2.0
+-- The C compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- [fgt] Compiler: GNU
+-- [fgt] Version: 0.4.11
+-- [fgt] With OpenMP: OFF
+CMake Error at CMakeLists.txt:37 (find_package):
+  Could not find a configuration file for package "Eigen3" that is compatible
+  with requested version "3.1".
+
+  The following configuration files were considered but not accepted:
+
+    /usr/share/eigen3/cmake/Eigen3Config.cmake, version: 5.0.1
+      The version found is not compatible with the version requested.
+
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: fgt: build failed
