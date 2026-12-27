@@ -2,3 +2,5 @@ autoconf
 automake
 libtool
 pkgconf
+
+libmd
