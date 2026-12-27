@@ -1,0 +1,4 @@
+./bootstrap
+CFLAGS="$CFLAGS -Wno-error" ./configure $options --enable-pcsc --enable-openssl --enable-readline --enable-zlib --disable-man --disable-notify
+make -j "$JOBS"
+make DESTDIR="$1" install
