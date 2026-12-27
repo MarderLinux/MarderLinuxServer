@@ -44,8 +44,8 @@ make  all-am
 make[1]: Entering directory '/build/work/stoken/build'
   CC       src/cli.o
   CC       src/common.o
-  CC       src/libstoken_la-library.lo
   CC       src/libstoken_la-securid.lo
+  CC       src/libstoken_la-library.lo
 In function 'request_devid',
     inlined from 'unlock_token' at src/cli.c:334:3:
 src/cli.c:220:33: warning: 'strncpy' specified bound 2048 equals destination size [-Wstringop-truncation]

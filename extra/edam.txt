@@ -1,35 +1,3 @@
-status: failed
+status: ok
 version: 1.0.2-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-cc -c -O2 -Wall -pedantic -fno-builtin -I. address.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. buffer.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. cmd.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. disc.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. error.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. file.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. io.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. list.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. malloc.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. misc.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. multi.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. regexp.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. edam.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. string.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. sys.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. unix.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. utf.c
-cc -c -O2 -Wall -pedantic -fno-builtin -I. xec.c
-cc  -o edam address.o buffer.o cmd.o disc.o error.o file.o io.o list.o malloc.o misc.o multi.o regexp.o edam.o string.o sys.o unix.o utf.o xec.o
-install -d /usr/local/bin /usr/local/share/man/man1
-install -s edam /usr/local/bin/
-install edamsave /usr/local/bin/
-install edam.1 /usr/local/share/man/man1/
-install sedam /usr/local/bin/
-install sedam.1 /usr/local/share/man/man1/
-emperor-build: edam: the package is empty
+package: edam-1.0.2-1-x86_64.emperor.tar.zst, 1318 bytes, 1 files

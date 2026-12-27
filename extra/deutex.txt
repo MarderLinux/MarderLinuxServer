@@ -1,0 +1,83 @@
+status: failed
+version: 5.2.3-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libpng 1.6.59-2
+  libxml2 2.15.4-1
+  docbook-xml 4.5-1
+  libxslt 1.1.45-1
+  docbook-xsl 1.79.2-2
+  asciidoc 10.2.1-1
+6 packages, 2.6 MB to fetch at most
+Fetching libpng 1.6.59-2
+Fetching libxml2 2.15.4-1
+Fetching docbook-xml 4.5-1
+Fetching libxslt 1.1.45-1
+Fetching docbook-xsl 1.79.2-2
+Fetching asciidoc 10.2.1-1
+Installing libpng 1.6.59-2
+Installing libxml2 2.15.4-1
+Installing docbook-xml 4.5-1
+Installing libxslt 1.1.45-1
+Installing docbook-xsl 1.79.2-2
+Installing asciidoc 10.2.1-1
+== sources
+== build
+configure.ac:4: installing './compile'
+configure.ac:3: installing './install-sh'
+configure.ac:3: installing './missing'
+src/Makefile.am: installing './depcomp'
+configure: WARNING: unrecognized options: --disable-static
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for a2x... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for libpng >= 1.6.0... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating man/Makefile
+config.status: creating man/deutex.txt
+config.status: creating pkg.w32/config.make
+config.status: creating src/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+configure: WARNING: unrecognized options: --disable-static
+make  all-recursive
+make[1]: Entering directory '/build/work/deutex/build'
+Making all in man
+make[2]: Entering directory '/build/work/deutex/build/man'
+a2x -f manpage deutex.txt
+a2x: ERROR: "xsltproc"  --stringparam callout.graphics 0 --stringparam navig.graphics 0 --stringparam admon.textlabel 1 --stringparam admon.graphics 0  "/usr/lib/python3.14/site-packages/asciidoc/resources/docbook-xsl/manpage.xsl" "/build/work/deutex/build/man/deutex.xml" returned non-zero exit status 5
+
+make[2]: *** [Makefile:491: deutex.6] Error 1
+make[2]: Leaving directory '/build/work/deutex/build/man'
+make[1]: *** [Makefile:369: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/deutex/build'
+make: *** [Makefile:308: all] Error 2
+emperor-build: deutex: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 5.0.6-1
+package: dbus-cpp-5.0.6-1-x86_64.emperor.tar.zst, 461157 bytes, 68 files
+program: /usr/bin/dbus-cppc --version gives 1: Could not parse command line arguments, aborting now.

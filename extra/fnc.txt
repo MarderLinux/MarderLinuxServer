@@ -7,16 +7,16 @@ failed at: build
 Already installed.
 == sources
 == build
-cc -O2 -pipe -Wall -Werror -Wsign-compare -pedantic -std=c99 -DNDEBUG=1 -DSQLITE_DQS=0 -DSQLITE_DEFAULT_MEMSTATUS=0 -DSQLITE_DEFAULT_WAL_SYNCHRONOUS=1 -DSQLITE_LIKE_DOESNT_MATCH_BLOBS -DSQLITE_OMIT_DECLTYPE -DSQLITE_OMIT_PROGRESS_CALLBACK -DSQLITE_OMIT_SHARED_CACHE -DSQLITE_OMIT_LOAD_EXTENSION -DSQLITE_MAX_EXPR_DEPTH=0 -DSQLITE_ENABLE_LOCKING_STYLE=0 -DSQLITE_DEFAULT_FILE_FORMAT=4 -DSQLITE_ENABLE_
-cc -O2 -pipe -Wall -Werror -Wsign-compare -pedantic -std=c99 -c lib/libfossil.c -o lib/libfossil.o
-cc -O2 -pipe -Wall -Werror -Wsign-compare -pedantic -std=c99 -Wstrict-prototypes -Wmissing-prototypes -fPIC -Wunused-variable -I./lib -I./include -I/usr/include/ncursesw -DFNC_VERSION=0.18 -DFNC_HASH=202e644c054759b052b4fdf02f2d159ceae2d9822dff17b876da3a4e74d220b3 -DFNC_DATE="2024-09-15 13:29:22.547" -c src/fnc.c -o src/fnc.o
-cc -O2 -pipe -Wall -Werror -Wsign-compare -pedantic -std=c99 -Wstrict-prototypes -Wmissing-prototypes -fPIC -Wunused-variable -I./lib -I./include -I/usr/include/ncursesw -DFNC_VERSION=0.18 -DFNC_HASH=202e644c054759b052b4fdf02f2d159ceae2d9822dff17b876da3a4e74d220b3 -DFNC_DATE="2024-09-15 13:29:22.547" -c src/diff.c -o src/diff.o
+cc -O2 -pipe -Wno-error -Wall -Werror -Wsign-compare -pedantic -std=c99 -DNDEBUG=1 -DSQLITE_DQS=0 -DSQLITE_DEFAULT_MEMSTATUS=0 -DSQLITE_DEFAULT_WAL_SYNCHRONOUS=1 -DSQLITE_LIKE_DOESNT_MATCH_BLOBS -DSQLITE_OMIT_DECLTYPE -DSQLITE_OMIT_PROGRESS_CALLBACK -DSQLITE_OMIT_SHARED_CACHE -DSQLITE_OMIT_LOAD_EXTENSION -DSQLITE_MAX_EXPR_DEPTH=0 -DSQLITE_ENABLE_LOCKING_STYLE=0 -DSQLITE_DEFAULT_FILE_FORMAT=4 -DSQL
+cc -O2 -pipe -Wno-error -Wall -Werror -Wsign-compare -pedantic -std=c99 -c lib/libfossil.c -o lib/libfossil.o
+cc -O2 -pipe -Wno-error -Wall -Werror -Wsign-compare -pedantic -std=c99 -Wstrict-prototypes -Wmissing-prototypes -fPIC -Wunused-variable -I./lib -I./include -I/usr/include/ncursesw -DFNC_VERSION=0.18 -DFNC_HASH=202e644c054759b052b4fdf02f2d159ceae2d9822dff17b876da3a4e74d220b3 -DFNC_DATE="2024-09-15 13:29:22.547" -c src/fnc.c -o src/fnc.o
+cc -O2 -pipe -Wno-error -Wall -Werror -Wsign-compare -pedantic -std=c99 -Wstrict-prototypes -Wmissing-prototypes -fPIC -Wunused-variable -I./lib -I./include -I/usr/include/ncursesw -DFNC_VERSION=0.18 -DFNC_HASH=202e644c054759b052b4fdf02f2d159ceae2d9822dff17b876da3a4e74d220b3 -DFNC_DATE="2024-09-15 13:29:22.547" -c src/diff.c -o src/diff.o
 lib/sqlite3.c: In function 'sqlite3ShadowTableName':
 lib/sqlite3.c:122837:9: error: assignment discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]
 122837 |   zTail = strrchr(zName, '_');
        |         ^
-cc -O2 -pipe -Wall -Werror -Wsign-compare -pedantic -std=c99 -Wstrict-prototypes -Wmissing-prototypes -fPIC -Wunused-variable -I./lib -I./include -I/usr/include/ncursesw -DFNC_VERSION=0.18 -DFNC_HASH=202e644c054759b052b4fdf02f2d159ceae2d9822dff17b876da3a4e74d220b3 -DFNC_DATE="2024-09-15 13:29:22.547" -c src/error.c -o src/error.o
-cc -O2 -pipe -Wall -Werror -Wsign-compare -pedantic -std=c99 -Wstrict-prototypes -Wmissing-prototypes -fPIC -Wunused-variable -I./lib -I./include -I/usr/include/ncursesw -DFNC_VERSION=0.18 -DFNC_HASH=202e644c054759b052b4fdf02f2d159ceae2d9822dff17b876da3a4e74d220b3 -DFNC_DATE="2024-09-15 13:29:22.547" -c compat/reallocarray.c -o compat/reallocarray.o
+cc -O2 -pipe -Wno-error -Wall -Werror -Wsign-compare -pedantic -std=c99 -Wstrict-prototypes -Wmissing-prototypes -fPIC -Wunused-variable -I./lib -I./include -I/usr/include/ncursesw -DFNC_VERSION=0.18 -DFNC_HASH=202e644c054759b052b4fdf02f2d159ceae2d9822dff17b876da3a4e74d220b3 -DFNC_DATE="2024-09-15 13:29:22.547" -c src/error.c -o src/error.o
+cc -O2 -pipe -Wno-error -Wall -Werror -Wsign-compare -pedantic -std=c99 -Wstrict-prototypes -Wmissing-prototypes -fPIC -Wunused-variable -I./lib -I./include -I/usr/include/ncursesw -DFNC_VERSION=0.18 -DFNC_HASH=202e644c054759b052b4fdf02f2d159ceae2d9822dff17b876da3a4e74d220b3 -DFNC_DATE="2024-09-15 13:29:22.547" -c compat/reallocarray.c -o compat/reallocarray.o
 lib/libfossil.c: In function 'fsl_file_size':
 lib/libfossil.c:29645:5: error: 'fst.size' may be used uninitialized [-Werror=maybe-uninitialized]
 29643 |   return ( 0 != fsl_stat(zFilename, &fst, 1) )

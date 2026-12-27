@@ -1,13 +1,4 @@
-status: failed
+status: ok
 version: 0.1.2-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-cc -Werror -Wall -Wextra -pedantic -std=gnu99 -c -o macifrename.o macifrename.c
-cc  -o macifrename macifrename.o
-install -D -m755 macifrename /build/work/macifrename/stage/usr/sbin/macifrename
-emperor-build: macifrename: files in /usr/sbin are not allowed
+package: macifrename-0.1.2-1-x86_64.emperor.tar.zst, 5277 bytes, 2 files
+program: /usr/bin/macifrename --version gives 1: macifrename: opening config file (--version) failed: No such file or directory

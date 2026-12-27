@@ -1,0 +1,3 @@
+status: ok
+version: 1.3.1-1
+package: tcl.gd-1.3.1-1-x86_64.emperor.tar.zst, 30005 bytes, 6 files

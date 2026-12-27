@@ -1,13 +1,12 @@
 status: failed
 version: 2.0.4-1
-failed at: build
+failed at: sources
 
 == check of the recipe
 == packages for building
 Already installed.
 == sources
-== build
-c99 -O2 -pipe   -c -o check.o check.c
-make: c99: No such file or directory
-make: *** [<builtin>: check.o] Error 127
-emperor-build: pdpmake: build failed
+curl: (22) The requested URL returned error: 403
+curl: (22) The requested URL returned error: 403
+curl: (22) The requested URL returned error: 403
+cannot fetch https://frippery.org/make/pdpmake-2.0.4.tgz

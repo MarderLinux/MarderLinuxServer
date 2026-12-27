@@ -1,0 +1,6 @@
+status: ok
+version: 2.14.0-1
+package: dnsperf-2.14.0-1-x86_64.emperor.tar.zst, 96761 bytes, 9 files
+program: /usr/bin/dnsperf --version gives 1: /usr/bin/dnsperf: invalid option -- '-'
+program: /usr/bin/resperf --version gives 1: /usr/bin/resperf: invalid option -- '-'
+program: /usr/bin/resperf-report --version gives 1: /usr/bin/resperf-report: line 34: date: command not found

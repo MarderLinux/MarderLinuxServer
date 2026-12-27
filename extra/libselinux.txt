@@ -121,4 +121,4 @@ for lang in  ; do \
 	fi ; \
 done
 make[1]: Leaving directory '/build/work/libselinux/build/man'
-emperor-build: libselinux: files in /lib are not allowed
+emperor-build: libselinux: files in /usr/sbin are not allowed

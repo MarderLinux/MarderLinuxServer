@@ -19,10 +19,13 @@ cp -f injectkeys /build/work/gesture/stage/usr/bin
 cp -f gesture.openrc /build/work/gesture/stage/etc/init.d/gesture
 /build/output/gesture-0.8-1-x86_64.emperor.tar.zst
 == test in a clean system
+  ncurses 6.6-1
+  bash 5.3-3
   gesture 0.8-1
-1 packages, 0.0 MB to fetch at most
+3 packages, 3.2 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
 Installing gesture 0.8-1
 Installed without conflicts.
 missing program: /etc/init.d/gesture needs /sbin/openrc-run
-missing program: /usr/bin/gesture2tty needs /bin/sh
 Add the packages with these files to depends.

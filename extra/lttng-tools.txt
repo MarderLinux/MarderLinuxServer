@@ -1,0 +1,7 @@
+status: ok
+version: 2.14.0-1
+package: lttng-tools-2.14.0-1-x86_64.emperor.tar.zst, 2035963 bytes, 117 files
+program: /usr/bin/lttng --version gives 0: /usr/bin/lttng (LTTng Trace Control) 2.14.0 - Orbitales
+program: /usr/bin/lttng-crash --version gives 0: /usr/bin/lttng-crash (LTTng Crash Trace Viewer) 2.14.0 - Orbitales
+program: /usr/bin/lttng-relayd --version gives 0: 2.14.0
+program: /usr/bin/lttng-sessiond --version gives 0: 2.14.0

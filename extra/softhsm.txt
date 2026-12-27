@@ -1,0 +1,7 @@
+status: ok
+version: 2.7.0-1
+package: softhsm-2.7.0-1-x86_64.emperor.tar.zst, 514845 bytes, 14 files
+program: /usr/bin/softhsm2-dump-db --version gives 0: can't open database file --version: 14(unable to open database file)
+program: /usr/bin/softhsm2-dump-file --version gives 0: can't open object file --version
+program: /usr/bin/softhsm2-keyconv --version gives 0: 2.7.0
+program: /usr/bin/softhsm2-util --version gives 0: 2.7.0

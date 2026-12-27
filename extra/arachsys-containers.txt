@@ -1,6 +1,6 @@
 status: ok
-version: 1.7-1
-package: arachsys-containers-1.7-1-x86_64.emperor.tar.zst, 15868 bytes, 4 files
+version: 1.7-2
+package: arachsys-containers-1.7-2-x86_64.emperor.tar.zst, 15847 bytes, 4 files
 program: /usr/bin/contain --version gives 64: Usage: /usr/bin/contain [OPTIONS] DIR [CMD [ARG]...]
 program: /usr/bin/inject --version gives 64: Usage: /usr/bin/inject PID [CMD [ARG]...]
 program: /usr/bin/pseudo --version gives 64: Usage: /usr/bin/pseudo [OPTIONS] [CMD [ARG]...]

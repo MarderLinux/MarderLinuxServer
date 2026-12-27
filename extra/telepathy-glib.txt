@@ -1,0 +1,124 @@
+status: failed
+version: 0.24.2-1
+failed at: build
+
+                 from /usr/include/glib-2.0/glib-object.h:24,
+                 from ../telepathy-glib/_gen/genums.h:8,
+                 from ../telepathy-glib/enums.h:9,
+                 from ../telepathy-glib/presence-mixin.h:28,
+                 from presence-mixin.c:292:
+presence-mixin.c: In function 'tp_presence_mixin_simple_presence_fill_contact_attributes':
+/usr/include/glib-2.0/glib/gmacros.h:1337:33: warning: Deprecated pre-processor symbol: replace with "(g_array_get_type ())"
+ 1337 | #define _GLIB_GNUC_DO_PRAGMA(x) _Pragma(G_STRINGIFY (x))
+      |                                 ^~~~~~~
+/usr/include/glib-2.0/glib/gmacros.h:1340:3: note: in expansion of macro '_GLIB_GNUC_DO_PRAGMA'
+ 1340 |   _GLIB_GNUC_DO_PRAGMA(GCC warning G_STRINGIFY (Deprecated pre-processor symbol: replace with #f))
+      |   ^~~~~~~~~~~~~~~~~~~~
+/usr/include/glib-2.0/gobject/gobject-visibility.h:142:49: note: in expansion of macro 'GLIB_DEPRECATED_MACRO_FOR'
+  142 | #define GOBJECT_DEPRECATED_MACRO_IN_2_32_FOR(f) GLIB_DEPRECATED_MACRO_FOR (f)
+      |                                                 ^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/glib-2.0/gobject/gvaluearray.h:40:56: note: in expansion of macro 'GOBJECT_DEPRECATED_MACRO_IN_2_32_FOR'
+   40 | #define G_TYPE_VALUE_ARRAY (g_value_array_get_type ()) GOBJECT_DEPRECATED_MACRO_IN_2_32_FOR(G_TYPE_ARRAY)
+      |                                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+presence-mixin.c:1547:20: note: in expansion of macro 'G_TYPE_VALUE_ARRAY'
+ 1547 |       GType type = G_TYPE_VALUE_ARRAY;
+      |                    ^~~~~~~~~~~~~~~~~~
+  CC       proxy.lo
+  CC       proxy-methods.lo
+  CC       proxy-signals.lo
+proxy.c: In function 'request_is_complete':
+proxy.c:2124:22: warning: this statement may fall through [-Wimplicit-fallthrough=]
+ 2124 |             complete = FALSE;
+proxy.c:2127:11: note: here
+ 2127 |           case FEATURE_STATE_WANTED:
+      |           ^~~~
+  CC       room-info.lo
+  CC       room-list.lo
+  CC       run.lo
+  CC       signalled-message.lo
+  CC       simple-approver.lo
+  CC       simple-client-factory.lo
+  CC       simple-handler.lo
+  CC       simple-observer.lo
+  CC       simple-password-manager.lo
+  CC       stream-tube-channel.lo
+  CC       stream-tube-connection.lo
+  CC       text-channel.lo
+stream-tube-channel.c: In function 'tp_stream_tube_channel_dispose':
+stream-tube-channel.c:229:50: warning: cast between incompatible function types from 'void (*)(ConnWaitingSig *)' to 'void (*)(void *, void *)' [-Wcast-function-type]
+  229 |   g_slist_foreach (self->priv->conn_waiting_sig, (GFunc) conn_waiting_sig_free,
+      |                                                  ^
+stream-tube-channel.c:233:50: warning: cast between incompatible function types from 'void (*)(SigWaitingConn *)' to 'void (*)(void *, void *)' [-Wcast-function-type]
+  233 |   g_slist_foreach (self->priv->sig_waiting_conn, (GFunc) sig_waiting_conn_free,
+      |                                                  ^
+stream-tube-channel.c: In function '_channel_accepted':
+stream-tube-channel.c:827:38: warning: cast between incompatible function types from 'gboolean (*)(GSocket *, GIOCondition,  TpStreamTubeChannel *)' {aka 'int (*)(struct _GSocket *, GIOCondition,  struct _TpStreamTubeChannel *)'} to 'gboolean (*)(void *)' {aka 'int (*)(void *)'} [-Wcast-function-type]
+  827 |       g_source_set_callback (source, (GSourceFunc) client_socket_cb,
+      |                                      ^
+  CC       text-mixin.lo
+text-channel.c: In function 'tp_text_channel_dispose':
+text-channel.c:120:50: warning: cast between incompatible function types from 'void (*)(void *)' to 'void (*)(void *, void *)' [-Wcast-function-type]
+  120 |   g_queue_foreach (self->priv->pending_messages, (GFunc) g_object_unref, NULL);
+      |                                                  ^
+text-channel.c: In function 'tp_text_channel_dup_pending_messages':
+text-channel.c:1294:7: warning: cast between incompatible function types from 'void * (*)(void *)' to 'void * (*)(const void *, void *)' [-Wcast-function-type]
+ 1294 |       (GCopyFunc) g_object_ref, NULL);
+      |       ^
+  CC       tls-certificate.lo
+  CC       tls-certificate-rejection.lo
+  CC       util.lo
+  CC       variant-util.lo
+  GEN      _gen/proxy-introspectable.h
+  CC       _gen/error-str.lo
+util.c: In function '_tp_object_list_copy':
+util.c:2092:35: warning: cast between incompatible function types from 'void * (*)(void *)' to 'void * (*)(const void *, void *)' [-Wcast-function-type]
+ 2092 |   return _tp_g_list_copy_deep (l, (GCopyFunc) g_object_ref, NULL);
+      |                                   ^
+  CC       _gen/genums.lo
+  CC       _gen/tp-svc-account.lo
+  CC       _gen/tp-svc-account-manager.lo
+  CC       _gen/tp-svc-call-content.lo
+  CC       _gen/tp-svc-call-content-media-description.lo
+  CC       _gen/tp-svc-call-stream.lo
+  CC       _gen/tp-svc-call-stream-endpoint.lo
+  CC       _gen/tp-svc-channel.lo
+  CC       _gen/tp-svc-channel-dispatcher.lo
+  CC       _gen/tp-svc-channel-dispatch-operation.lo
+  CC       _gen/tp-svc-channel-request.lo
+  CC       _gen/tp-svc-client.lo
+  CC       _gen/tp-svc-connection.lo
+  CC       _gen/tp-svc-connection-manager.lo
+  CC       _gen/tp-svc-debug.lo
+  CC       _gen/tp-svc-generic.lo
+  CC       _gen/tp-svc-media-session-handler.lo
+  CC       _gen/tp-svc-media-stream-handler.lo
+  CC       _gen/tp-svc-protocol.lo
+  CC       _gen/tp-svc-tls-cert.lo
+  CCLD     libtelepathy-glib-internal.la
+/usr/bin/nm -B .libs/libtelepathy-glib-internal.a > _gen/abi.nm
+grep " [DT] " < _gen/abi.nm > _gen/abi.funcs
+cut -d" " -f3 < _gen/abi.funcs > _gen/abi.funcnames
+grep "^tp" < _gen/abi.funcnames > _gen/abi.tpfuncnames
+  GEN      _gen/abi.txt
+  GEN      _gen/version-script.txt
+/usr/bin/python ../tools/make-version-script.py \
+	 --symbols=_gen/abi.txt  \
+	 --dpkg "libtelepathy-glib.so.0 libtelepathy-glib0 #MINVER#" \
+	 --dpkg-build-depends-package "libtelepathy-glib-dev" \
+	 ./versions/0.7.0.abi ./versions/0.7.1.abi ./versions/0.7.2.abi ./versions/0.7.3.abi ./versions/0.7.5.abi ./versions/0.7.6.abi ./versions/0.7.7.abi ./versions/0.7.8.abi ./versions/0.7.9.abi ./versions/0.7.10.abi ./versions/0.7.12.abi ./versions/0.7.13.abi ./versions/0.7.14.abi ./versions/0.7.15.abi ./versions/0.7.16.abi ./versions/0.7.17.abi ./versions/0.7.18.abi ./versions/0.7.19.abi ./versions/
+sed -n -e "s/^[	 ]*\\(tp_.*\\);/\\1/p" < _gen/version-script.txt > _gen/versioned-abi.tmp
+sort -u < _gen/versioned-abi.tmp > _gen/versioned-abi.txt
+: # the versioned API should always match the ^tp API
+diff -c _gen/versioned-abi.txt _gen/abi.txt
+  CCLD     libtelepathy-glib.la
+  GISCAN   TelepathyGLib-0.12.gir
+Couldn't find include 'GLib-2.0.gir' (search path: '['/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+make[3]: *** [/usr/share/gobject-introspection-1.0/Makefile.introspection:159: TelepathyGLib-0.12.gir] Error 1
+make[3]: Leaving directory '/build/work/telepathy-glib/build/telepathy-glib'
+make[2]: *** [Makefile:1255: all] Error 2
+rm _gen/tp-spec-tls-cert.xml _gen/tp-spec-media-stream-handler.xml _gen/tp-spec-channel-dispatcher.xml _gen/tp-spec-call-content.xml _gen/tp-spec-account.xml _gen/tp-spec-channel.xml _gen/tp-spec-media-session-handler.xml _gen/tp-spec-protocol.xml _gen/tp-spec-client.xml _gen/tp-spec-connection.xml _gen/tp-spec-connection-manager.xml _gen/tp-spec-account-manager.xml _gen/tp-spec-dbus-daemon.xml _g
+make[2]: Leaving directory '/build/work/telepathy-glib/build/telepathy-glib'
+make[1]: *** [Makefile:482: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/telepathy-glib/build'
+make: *** [Makefile:413: all] Error 2
+emperor-build: telepathy-glib: build failed

@@ -1,0 +1,30 @@
+status: failed
+version: 11.0.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  liburing 2.15-1
+  lz4 1.11.1-1
+  snappy 1.2.2-1
+3 packages, 0.4 MB to fetch at most
+Fetching liburing 2.15-1
+Fetching lz4 1.11.1-1
+Fetching snappy 1.2.2-1
+Installing liburing 2.15-1
+Installing lz4 1.11.1-1
+Installing snappy 1.2.2-1
+== sources
+== build
+patching file utilities/transactions/lock/range/range_tree/lib/portability/toku_time.h
+Hunk #2 succeeded at 128 with fuzz 2.
+$DEBUG_LEVEL is 1, $LIB_MODE is shared
+Makefile:184: Warning: Compiling in debug mode. Don't use the resulting binary in production
+if [ -e third-party/folly ]; then \
+	cd third-party/folly && git fetch origin; \
+else \
+	cd third-party && git clone https://github.com/facebook/folly.git; \
+fi
+/usr/bin/bash: line 4: git: command not found
+make: *** [folly.mk:107: checkout_folly] Error 127
+emperor-build: rocksdb: build failed

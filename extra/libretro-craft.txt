@@ -2,25 +2,52 @@ status: failed
 version: 0git20241006-1
 failed at: build
 
-== check of the recipe
-== packages for building
-Already installed.
+Fetching libxxf86vm 1.1.7-1
+Fetching llvm-libs 23.1.7-2
+Fetching spirv-tools 1.4.370.0-1
+Fetching libxml2 2.15.4-1
+Fetching wayland 1.26.0-1
+Fetching xcb-util-keysyms 0.4.1-1
+Fetching mesa 26.3.3-2
+Fetching pcre2 10.50-1
+Fetching git 2.98.0-1
+Installing elfutils 0.197-1
+Installing libdisplay-info 0.4.0-1
+Installing libpciaccess 0.19.1-1
+Installing libdrm 2.4.134-2
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libglvnd 1.7.1-1
+Installing libxshmfence 1.3.3-1
+Installing libxxf86vm 1.1.7-1
+Installing llvm-libs 23.1.7-2
+Installing spirv-tools 1.4.370.0-1
+Installing libxml2 2.15.4-1
+Installing wayland 1.26.0-1
+Installing xcb-util-keysyms 0.4.1-1
+Installing mesa 26.3.3-2
+Installing pcre2 10.50-1
+Installing git 2.98.0-1
 == sources
 == build
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/auth.c -osrc/auth.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/client.c -osrc/client.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/cube.c -osrc/cube.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/db.c -osrc/db.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 In file included from src/client.c:3:
 ./deps/libretro-common/include/net/net_compat.h:211:14: warning: 'struct addrinfo' declared inside parameter list will not be visible outside of this definition or declaration
   211 |       struct addrinfo *hints, struct addrinfo **res);
@@ -29,60 +56,60 @@ In file included from src/client.c:3:
   213 | void freeaddrinfo_retro(struct addrinfo *res);
       |                                ^~~~~~~~
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/item.c -osrc/item.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/main.c -osrc/main.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/map.c -osrc/map.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/matrix.c -osrc/matrix.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/ring.c -osrc/ring.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/sign.c -osrc/sign.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/world.c -osrc/world.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c src/renderer.c -osrc/renderer.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c libretro/libretro.c -olibretro/libretro.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 libretro/libretro.c: In function 'retro_set_environment':
 libretro/libretro.c:165:48: warning: passing argument 2 of 'cb' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   165 |    cb(RETRO_ENVIRONMENT_SET_INPUT_DESCRIPTORS, desc);
       |                                                ^~~~
 libretro/libretro.c:165:48: note: expected 'void *' but argument is of type 'const struct retro_input_descriptor *'
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c deps/tinycthread/tinycthread.c -odeps/tinycthread/tinycthread.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c deps/noise/noise.c -odeps/noise/noise.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c deps/lodepng/lodepng.c -odeps/lodepng/lodepng.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c deps/sqlite/sqlite3.c -odeps/sqlite/sqlite3.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c deps/libretro-common/compat/compat_snprintf.c -odeps/libretro-common/compat/compat_snprintf.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c deps/libretro-common/glsm/glsm.c -odeps/libretro-common/glsm/glsm.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c deps/libretro-common/glsym/glsym_gl.c -odeps/libretro-common/glsym/glsym_gl.o
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 cc -O2 -pipe -DSQLITE_OMIT_LOAD_EXTENSION -DGIT_VERSION=\"\" -DINLINE="inline" -std=c99 -MMD -O2 -DNDEBUG -D__LIBRETRO__ -I./src -I./deps/tinycthread -I./deps/noise -I./deps/lodepng -I./deps/sqlite -I./include -I./libretro -I./deps/libretro-common/include   -fPIC   -DHAVE_OPENGL  -c deps/libretro-common/glsym/rglgen.c -odeps/libretro-common/glsym/rglgen.o
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
 deps/sqlite/sqlite3.c: In function 'sqlite3SelectNew':
 deps/sqlite/sqlite3.c:96169:10: warning: function may return address of local variable [-Wreturn-local-addr]
 96169 |   return pNew;
@@ -91,7 +118,7 @@ deps/sqlite/sqlite3.c:96134:10: note: declared here
 96134 |   Select standin;
       |          ^~~~~~~
 cc -o craft_libretro.so  ./src/auth.o ./src/client.o ./src/cube.o ./src/db.o ./src/item.o ./src/main.o ./src/map.o ./src/matrix.o ./src/ring.o ./src/sign.o ./src/world.o ./src/renderer.o ./libretro/libretro.o ./deps/tinycthread/tinycthread.o ./deps/noise/noise.o ./deps/lodepng/lodepng.o ./deps/sqlite/sqlite3.o ./deps/libretro-common/compat/compat_snprintf.o ./deps/libretro-common/glsm/glsm.o ./dep
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-craft: build failed

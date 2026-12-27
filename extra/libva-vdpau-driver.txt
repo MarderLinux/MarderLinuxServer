@@ -12,7 +12,6 @@ vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter li
 vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter list will not be visible outside of this definition or declaration
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
-  CC     vdpau_dump.lo
 In file included from vdpau_decode.c:25:
 vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter list will not be visible outside of this definition or declaration
   278 |     struct v4l2_buffer *v4l2_buf,
@@ -20,6 +19,7 @@ vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter li
 vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter list will not be visible outside of this definition or declaration
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
+  CC     vdpau_dump.lo
 vdpau_decode.c: In function 'get_VdpDecoderProfile':
 vdpau_decode.c:78:5: warning: 'VAProfileH264Baseline' is deprecated [-Wdeprecated-declarations]
    78 |     case VAProfileH264Baseline: return VDP_DECODER_PROFILE_H264_BASELINE;
@@ -78,6 +78,7 @@ vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter li
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
   CC     vdpau_subpic.lo
+  CC     vdpau_video.lo
 In file included from vdpau_subpic.h:24,
                  from vdpau_subpic.c:22:
 vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter list will not be visible outside of this definition or declaration
@@ -86,7 +87,6 @@ vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter li
 vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter list will not be visible outside of this definition or declaration
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
-  CC     vdpau_video.lo
   CC     vdpau_video_x11.lo
   CC     utils_x11.lo
 In file included from vdpau_video.c:22:
@@ -108,6 +108,8 @@ vdpau_video.c:927:1: error: conflicting types for 'vdpau_CreateSurfaceFromV4L2Bu
 vdpau_video.h:274:1: note: previous declaration of 'vdpau_CreateSurfaceFromV4L2Buf' with type 'VAStatus(struct VADriverContext *, int,  struct v4l2_format *, struct v4l2_buffer *, VASurfaceID *)' {aka 'int(struct VADriverContext *, int,  struct v4l2_format *, struct v4l2_buffer *, unsigned int *)'}
   274 | vdpau_CreateSurfaceFromV4L2Buf(
       | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+make[2]: *** [Makefile:464: vdpau_video.lo] Error 1
+make[2]: *** Waiting for unfinished jobs....
 In file included from vdpau_video_x11.c:22:
 vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter list will not be visible outside of this definition or declaration
   278 |     struct v4l2_buffer *v4l2_buf,
@@ -115,8 +117,6 @@ vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter li
 vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter list will not be visible outside of this definition or declaration
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
-make[2]: *** [Makefile:464: vdpau_video.lo] Error 1
-make[2]: *** Waiting for unfinished jobs....
 make[2]: Leaving directory '/build/work/libva-vdpau-driver/build/src'
 make[1]: *** [Makefile:340: all] Error 2
 make[1]: Leaving directory '/build/work/libva-vdpau-driver/build/src'

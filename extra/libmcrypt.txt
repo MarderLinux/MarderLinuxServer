@@ -1,124 +1,124 @@
 status: failed
 version: 2.5.8-1
-failed at: build
+failed at: test in a clean system
 
-   18 | 
-3-way.c:294:19: warning: incompatible implicit declaration of built-in function 'calloc' [-Wbuiltin-declaration-mismatch]
-  294 |         keyword = calloc(1, _mcrypt_get_key_size());
-      |                   ^~~~~~
-3-way.c:294:19: note: include '<stdlib.h>' or provide a declaration of 'calloc'
-3-way.c:305:15: error: implicit declaration of function 'malloc' [-Wimplicit-function-declaration]
-  305 |         key = malloc(_mcrypt_get_size());
-      |               ^~~~~~
-3-way.c:305:15: note: include '<stdlib.h>' or provide a declaration of 'malloc'
-3-way.c:305:15: warning: incompatible implicit declaration of built-in function 'malloc' [-Wbuiltin-declaration-mismatch]
-3-way.c:305:15: note: include '<stdlib.h>' or provide a declaration of 'malloc'
-3-way.c:309:9: error: implicit declaration of function 'memcpy' [-Wimplicit-function-declaration]
-  309 |         memcpy(ciphertext, plaintext, blocksize);
-      |         ^~~~~~
-3-way.c:309:9: note: include '<string.h>' or provide a declaration of 'memcpy'
-3-way.c:309:9: warning: incompatible implicit declaration of built-in function 'memcpy' [-Wbuiltin-declaration-mismatch]
-3-way.c:309:9: note: include '<string.h>' or provide a declaration of 'memcpy'
-3-way.c:312:9: error: implicit declaration of function 'free' [-Wimplicit-function-declaration]
-  312 |         free(keyword);
-      |         ^~~~
-3-way.c:312:9: note: include '<stdlib.h>' or provide a declaration of 'free'
-3-way.c:312:9: warning: incompatible implicit declaration of built-in function 'free' [-Wbuiltin-declaration-mismatch]
-3-way.c:312:9: note: include '<stdlib.h>' or provide a declaration of 'free'
-3-way.c:317:17: error: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
-  317 |                 sprintf(&((char *) cipher_tmp)[2 * j], "%.2x",
-      |                 ^~~~~~~
-3-way.c:18:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
-   17 | #include "3-way.h"
-  +++ |+#include <stdio.h>
-   18 | 
-3-way.c:317:17: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
-  317 |                 sprintf(&((char *) cipher_tmp)[2 * j], "%.2x",
-      |                 ^~~~~~~
-3-way.c:317:17: note: include '<stdio.h>' or provide a declaration of 'sprintf'
-3-way.c:321:13: error: implicit declaration of function 'strcmp' [-Wimplicit-function-declaration]
-  321 |         if (strcmp((char *) cipher_tmp, CIPHER) != 0) {
-      |             ^~~~~~
-3-way.c:321:13: note: include '<string.h>' or provide a declaration of 'strcmp'
-3-way.c:322:17: error: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
-  322 |                 printf("failed compatibility\n");
-      |                 ^~~~~~
-3-way.c:322:17: note: include '<stdio.h>' or provide a declaration of 'printf'
-3-way.c:322:17: warning: incompatible implicit declaration of built-in function 'printf' [-Wbuiltin-declaration-mismatch]
-3-way.c:322:17: note: include '<stdio.h>' or provide a declaration of 'printf'
-3-way.c:332:17: warning: incompatible implicit declaration of built-in function 'printf' [-Wbuiltin-declaration-mismatch]
-  332 |                 printf("failed internally\n");
-      |                 ^~~~~~
-3-way.c:332:17: note: include '<stdio.h>' or provide a declaration of 'printf'
-cast-128.c: In function 'cast_128_LTX__mcrypt_self_test':
-cast-128.c:344:19: error: implicit declaration of function 'calloc' [-Wimplicit-function-declaration]
-  344 |         keyword = calloc(1, _mcrypt_get_key_size());
-      |                   ^~~~~~
-cast-128.c:39:1: note: include '<stdlib.h>' or provide a declaration of 'calloc'
-   38 | #include "cast-128_sboxes.h"
-  +++ |+#include <stdlib.h>
-   39 | 
-cast-128.c:344:19: warning: incompatible implicit declaration of built-in function 'calloc' [-Wbuiltin-declaration-mismatch]
-  344 |         keyword = calloc(1, _mcrypt_get_key_size());
-      |                   ^~~~~~
-cast-128.c:344:19: note: include '<stdlib.h>' or provide a declaration of 'calloc'
-cast-128.c:355:15: error: implicit declaration of function 'malloc' [-Wimplicit-function-declaration]
-  355 |         key = malloc(_mcrypt_get_size());
-      |               ^~~~~~
-cast-128.c:355:15: note: include '<stdlib.h>' or provide a declaration of 'malloc'
-cast-128.c:355:15: warning: incompatible implicit declaration of built-in function 'malloc' [-Wbuiltin-declaration-mismatch]
-cast-128.c:355:15: note: include '<stdlib.h>' or provide a declaration of 'malloc'
-cast-128.c:359:9: error: implicit declaration of function 'memcpy' [-Wimplicit-function-declaration]
-  359 |         memcpy(ciphertext, plaintext, blocksize);
-      |         ^~~~~~
-cast-128.c:39:1: note: include '<string.h>' or provide a declaration of 'memcpy'
-   38 | #include "cast-128_sboxes.h"
-  +++ |+#include <string.h>
-   39 | 
-cast-128.c:359:9: warning: incompatible implicit declaration of built-in function 'memcpy' [-Wbuiltin-declaration-mismatch]
-  359 |         memcpy(ciphertext, plaintext, blocksize);
-      |         ^~~~~~
-cast-128.c:359:9: note: include '<string.h>' or provide a declaration of 'memcpy'
-cast-128.c:362:9: error: implicit declaration of function 'free' [-Wimplicit-function-declaration]
-  362 |         free(keyword);
-      |         ^~~~
-cast-128.c:362:9: note: include '<stdlib.h>' or provide a declaration of 'free'
-cast-128.c:362:9: warning: incompatible implicit declaration of built-in function 'free' [-Wbuiltin-declaration-mismatch]
-cast-128.c:362:9: note: include '<stdlib.h>' or provide a declaration of 'free'
-cast-128.c:366:17: error: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
-  366 |                 sprintf(&((char *) cipher_tmp)[2 * j], "%.2x",
-      |                 ^~~~~~~
-cast-128.c:39:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
-   38 | #include "cast-128_sboxes.h"
-  +++ |+#include <stdio.h>
-   39 | 
-cast-128.c:366:17: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
-  366 |                 sprintf(&((char *) cipher_tmp)[2 * j], "%.2x",
-      |                 ^~~~~~~
-cast-128.c:366:17: note: include '<stdio.h>' or provide a declaration of 'sprintf'
-cast-128.c:370:13: error: implicit declaration of function 'strcmp' [-Wimplicit-function-declaration]
-  370 |         if (strcmp((char *) cipher_tmp, CIPHER) != 0) {
-      |             ^~~~~~
-cast-128.c:370:13: note: include '<string.h>' or provide a declaration of 'strcmp'
-cast-128.c:371:17: error: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
-  371 |                 printf("failed compatibility\n");
-      |                 ^~~~~~
-cast-128.c:371:17: note: include '<stdio.h>' or provide a declaration of 'printf'
-cast-128.c:371:17: warning: incompatible implicit declaration of built-in function 'printf' [-Wbuiltin-declaration-mismatch]
-cast-128.c:371:17: note: include '<stdio.h>' or provide a declaration of 'printf'
-cast-128.c:381:17: warning: incompatible implicit declaration of built-in function 'printf' [-Wbuiltin-declaration-mismatch]
-  381 |                 printf("failed internally\n");
-      |                 ^~~~~~
-cast-128.c:381:17: note: include '<stdio.h>' or provide a declaration of 'printf'
-make[3]: *** [Makefile:517: gost.lo] Error 1
-make[3]: *** Waiting for unfinished jobs....
-make[3]: *** [Makefile:517: rijndael-128.lo] Error 1
-make[3]: *** [Makefile:517: 3-way.lo] Error 1
-make[3]: *** [Makefile:517: cast-128.lo] Error 1
-make[3]: Leaving directory '/build/work/libmcrypt/build/modules/algorithms'
-make[2]: *** [Makefile:245: all-recursive] Error 1
-make[2]: Leaving directory '/build/work/libmcrypt/build/modules'
-make[1]: *** [Makefile:290: all-recursive] Error 1
+mcrypt_symb.c:309:8: warning: type defaults to 'int' in declaration of 'tripledes_LTX__mcrypt_get_supported_key_sizes' [-Wimplicit-int]
+  309 | extern tripledes_LTX__mcrypt_get_supported_key_sizes();
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mcrypt_symb.c:310:8: warning: type defaults to 'int' in declaration of 'tripledes_LTX__mcrypt_get_algorithms_name' [-Wimplicit-int]
+  310 | extern tripledes_LTX__mcrypt_get_algorithms_name();
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mcrypt_symb.c:311:8: warning: type defaults to 'int' in declaration of 'tripledes_LTX__mcrypt_self_test' [-Wimplicit-int]
+  311 | extern tripledes_LTX__mcrypt_self_test();
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mcrypt_symb.c:312:8: warning: type defaults to 'int' in declaration of 'tripledes_LTX__mcrypt_algorithm_version' [-Wimplicit-int]
+  312 | extern tripledes_LTX__mcrypt_algorithm_version();
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/bin/sh ../libtool --tag=CC --mode=link gcc  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion   -o libmcrypt.la -rpath /usr/lib -version-info 8:8:4 -version-info 8:8:4 -export-symbols libmcrypt.sym   mcrypt_extra.lo mcrypt.lo bzero.lo xmemory.lo mcrypt_modules.lo win32_comp.lo mcrypt_threads.lo mcr
+echo "{ global:" > .libs/libmcrypt.ver
+ cat libmcrypt.sym | sed -e "s/\(.*\)/\1;/" >> .libs/libmcrypt.ver
+ echo "local: *; };" >> .libs/libmcrypt.ver
+ gcc -shared  .libs/mcrypt_extra.o .libs/mcrypt.o .libs/bzero.o .libs/xmemory.o .libs/mcrypt_modules.o .libs/win32_comp.o .libs/mcrypt_threads.o .libs/mcrypt_symb.o ../modules/modes/.libs/cbc.o ../modules/modes/.libs/cfb.o ../modules/modes/.libs/ctr.o ../modules/modes/.libs/ecb.o ../modules/modes/.libs/ncfb.o ../modules/modes/.libs/nofb.o ../modules/modes/.libs/ofb.o ../modules/modes/.libs/stream.
+(cd .libs && rm -f libmcrypt.so.4 && ln -s libmcrypt.so.4.4.8 libmcrypt.so.4)
+(cd .libs && rm -f libmcrypt.so && ln -s libmcrypt.so.4.4.8 libmcrypt.so)
+creating libmcrypt.la
+(cd .libs && rm -f libmcrypt.la && ln -s ../libmcrypt.la libmcrypt.la)
+make[2]: Leaving directory '/build/work/libmcrypt/build/lib'
+Making all in src
+make[2]: Entering directory '/build/work/libmcrypt/build/src'
+if gcc -DHAVE_CONFIG_H -I. -I. -I..     -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT cipher_test.o -MD -MP -MF ".deps/cipher_test.Tpo" -c -o cipher_test.o cipher_test.c; \
+then mv -f ".deps/cipher_test.Tpo" ".deps/cipher_test.Po"; else rm -f ".deps/cipher_test.Tpo"; exit 1; fi
+if gcc -DHAVE_CONFIG_H -I. -I. -I..     -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT aes_test.o -MD -MP -MF ".deps/aes_test.Tpo" -c -o aes_test.o aes_test.c; \
+then mv -f ".deps/aes_test.Tpo" ".deps/aes_test.Po"; else rm -f ".deps/aes_test.Tpo"; exit 1; fi
+/bin/sh ../libtool --tag=CC --mode=link gcc  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion   -o aestest  aes_test.o ../lib/libmcrypt.la   
+mkdir .libs
+/bin/sh ../libtool --tag=CC --mode=link gcc  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion   -o ciphertest  cipher_test.o ../lib/libmcrypt.la   
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -o .libs/aestest aes_test.o  ../lib/.libs/libmcrypt.so  -Wl,--rpath -Wl,/usr/lib
+creating aestest
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -o .libs/ciphertest cipher_test.o  ../lib/.libs/libmcrypt.so  -Wl,--rpath -Wl,/usr/lib
+creating ciphertest
+make[2]: Leaving directory '/build/work/libmcrypt/build/src'
+Making all in doc
+make[2]: Entering directory '/build/work/libmcrypt/build/doc'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/libmcrypt/build/doc'
+make[2]: Entering directory '/build/work/libmcrypt/build'
+make[2]: Leaving directory '/build/work/libmcrypt/build'
 make[1]: Leaving directory '/build/work/libmcrypt/build'
-make: *** [Makefile:215: all] Error 2
-emperor-build: libmcrypt: build failed
+Making install in modules
+make[1]: Entering directory '/build/work/libmcrypt/build/modules'
+Making install in algorithms
+make[2]: Entering directory '/build/work/libmcrypt/build/modules/algorithms'
+make[3]: Entering directory '/build/work/libmcrypt/build/modules/algorithms'
+test -z "/usr/lib/libmcrypt" || mkdir -p -- "/build/work/libmcrypt/stage/usr/lib/libmcrypt"
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libmcrypt/build/modules/algorithms'
+make[2]: Leaving directory '/build/work/libmcrypt/build/modules/algorithms'
+Making install in modes
+make[2]: Entering directory '/build/work/libmcrypt/build/modules/modes'
+make[3]: Entering directory '/build/work/libmcrypt/build/modules/modes'
+test -z "/usr/lib/libmcrypt" || mkdir -p -- "/build/work/libmcrypt/stage/usr/lib/libmcrypt"
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libmcrypt/build/modules/modes'
+make[2]: Leaving directory '/build/work/libmcrypt/build/modules/modes'
+make[2]: Entering directory '/build/work/libmcrypt/build/modules'
+make[3]: Entering directory '/build/work/libmcrypt/build/modules'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libmcrypt/build/modules'
+make[2]: Leaving directory '/build/work/libmcrypt/build/modules'
+make[1]: Leaving directory '/build/work/libmcrypt/build/modules'
+Making install in include
+make[1]: Entering directory '/build/work/libmcrypt/build/include'
+make[2]: Entering directory '/build/work/libmcrypt/build/include'
+make[2]: Nothing to be done for 'install-exec-am'.
+test -z "/usr/include" || mkdir -p -- "/build/work/libmcrypt/stage/usr/include"
+ /build/work/libmcrypt/build/install-sh -c -m 644 'mcrypt.h' '/build/work/libmcrypt/stage/usr/include/mcrypt.h'
+ /build/work/libmcrypt/build/install-sh -c -m 644 'mutils/mcrypt.h' '/build/work/libmcrypt/stage/usr/include/mutils/mcrypt.h'
+make[2]: Leaving directory '/build/work/libmcrypt/build/include'
+make[1]: Leaving directory '/build/work/libmcrypt/build/include'
+Making install in lib
+make[1]: Entering directory '/build/work/libmcrypt/build/lib'
+make[2]: Entering directory '/build/work/libmcrypt/build/lib'
+test -z "/usr/bin" || mkdir -p -- "/build/work/libmcrypt/stage/usr/bin"
+test -z "/usr/lib" || mkdir -p -- "/build/work/libmcrypt/stage/usr/lib"
+test -z "/usr/share/aclocal" || mkdir -p -- "/build/work/libmcrypt/stage/usr/share/aclocal"
+ /usr/bin/install -c 'libmcrypt-config' '/build/work/libmcrypt/stage/usr/bin/libmcrypt-config'
+ /bin/sh ../libtool --mode=install /usr/bin/install -c  'libmcrypt.la' '/build/work/libmcrypt/stage/usr/lib/libmcrypt.la'
+ /usr/bin/install -c -m 644 'libmcrypt.m4' '/build/work/libmcrypt/stage/usr/share/aclocal/libmcrypt.m4'
+/usr/bin/install -c .libs/libmcrypt.so.4.4.8 /build/work/libmcrypt/stage/usr/lib/libmcrypt.so.4.4.8
+(cd /build/work/libmcrypt/stage/usr/lib && { ln -s -f libmcrypt.so.4.4.8 libmcrypt.so.4 || { rm -f libmcrypt.so.4 && ln -s libmcrypt.so.4.4.8 libmcrypt.so.4; }; })
+(cd /build/work/libmcrypt/stage/usr/lib && { ln -s -f libmcrypt.so.4.4.8 libmcrypt.so || { rm -f libmcrypt.so && ln -s libmcrypt.so.4.4.8 libmcrypt.so; }; })
+/usr/bin/install -c .libs/libmcrypt.lai /build/work/libmcrypt/stage/usr/lib/libmcrypt.la
+libtool: install: warning: remember to run `libtool --finish /usr/lib'
+make[2]: Leaving directory '/build/work/libmcrypt/build/lib'
+make[1]: Leaving directory '/build/work/libmcrypt/build/lib'
+Making install in src
+make[1]: Entering directory '/build/work/libmcrypt/build/src'
+make[2]: Entering directory '/build/work/libmcrypt/build/src'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libmcrypt/build/src'
+make[1]: Leaving directory '/build/work/libmcrypt/build/src'
+Making install in doc
+make[1]: Entering directory '/build/work/libmcrypt/build/doc'
+make[2]: Entering directory '/build/work/libmcrypt/build/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+test -z "/usr/man/man3" || mkdir -p -- "/build/work/libmcrypt/stage/usr/man/man3"
+ /usr/bin/install -c -m 644 './mcrypt.3' '/build/work/libmcrypt/stage/usr/man/man3/mcrypt.3'
+make[2]: Leaving directory '/build/work/libmcrypt/build/doc'
+make[1]: Leaving directory '/build/work/libmcrypt/build/doc'
+make[1]: Entering directory '/build/work/libmcrypt/build'
+make[2]: Entering directory '/build/work/libmcrypt/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libmcrypt/build'
+make[1]: Leaving directory '/build/work/libmcrypt/build'
+/build/output/libmcrypt-2.5.8-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libmcrypt 2.5.8-1
+1 packages, 0.0 MB to fetch at most
+Installing libmcrypt 2.5.8-1
+Installed without conflicts.
+missing program: /usr/bin/libmcrypt-config needs /bin/sh
+Add the packages with these files to depends.

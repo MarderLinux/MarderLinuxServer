@@ -9,6 +9,4 @@ Already installed.
 == build
 make: Nothing to be done for 'all'.
 cp roffit /build/work/roffit/stage/usr/local/bin
-cp: cannot create regular file '/build/work/roffit/stage/usr/local/bin': No such file or directory
-make: *** [Makefile:24: install] Error 1
-emperor-build: roffit: build failed
+emperor-build: roffit: files in /usr/local are not allowed

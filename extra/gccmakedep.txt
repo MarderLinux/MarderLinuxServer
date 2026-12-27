@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.5-1
+package: gccmakedep-1.0.5-1-x86_64.emperor.tar.zst, 4303 bytes, 3 files
+program: /usr/bin/gccmakedep --version gives 0: /usr/bin/gccmakedep: line 43: rm: command not found

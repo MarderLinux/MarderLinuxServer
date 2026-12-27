@@ -90,17 +90,17 @@ mv -f src/.deps/src_updatedb-updatedb.Tpo src/.deps/src_updatedb-updatedb.Po
 gcc  -O2 -pipe  -Wall -W -Wcast-align -Wmissing-noreturn -Wpointer-arith -Wshadow -Wstrict-prototypes -Wwrite-strings   -o src/updatedb src/src_updatedb-conf.o src/src_updatedb-updatedb.o src/liblib.a gnulib/lib/libgnu.a  
 make[2]: Entering directory '/build/work/mlocate/build'
 /usr/bin/mkdir -p "/build/work/mlocate/stage/var/mlocate"
+ /usr/bin/mkdir -p '/build/work/mlocate/stage/usr/share/man/man1'
 chgrp mlocate "/build/work/mlocate/stage/var/mlocate" 2>/dev/null \
 	&& chmod g=rx,o= "/build/work/mlocate/stage/var/mlocate"
- /usr/bin/mkdir -p '/build/work/mlocate/stage/usr/share/man/man1'
- /usr/bin/mkdir -p '/build/work/mlocate/stage/usr/share/man/man8'
  /usr/bin/mkdir -p '/build/work/mlocate/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/mlocate/stage/usr/share/man/man8'
 make[2]: [Makefile:1397: install-exec-local] Error 1 (ignored)
  /usr/bin/mkdir -p '/build/work/mlocate/stage/usr/bin'
- /usr/bin/install -c -m 644 doc/locate.1 '/build/work/mlocate/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 doc/mlocate.db.5 doc/updatedb.conf.5 '/build/work/mlocate/stage/usr/share/man/man5'
- /usr/bin/install -c -m 644 doc/updatedb.8 '/build/work/mlocate/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 doc/locate.1 '/build/work/mlocate/stage/usr/share/man/man1'
   /usr/bin/install -c src/locate src/updatedb '/build/work/mlocate/stage/usr/bin'
+ /usr/bin/install -c -m 644 doc/updatedb.8 '/build/work/mlocate/stage/usr/share/man/man8'
 make  install-exec-hook
 make[3]: Entering directory '/build/work/mlocate/build'
 chgrp mlocate "/build/work/mlocate/stage/usr/bin/locate" 2>/dev/null \

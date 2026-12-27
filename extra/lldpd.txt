@@ -1,0 +1,5 @@
+status: ok
+version: 1.0.23-1
+package: lldpd-1.0.23-1-x86_64.emperor.tar.zst, 225032 bytes, 19 files
+program: /usr/bin/lldpcli --version gives 1: /usr/bin/lldpcli: invalid option -- '-'
+program: /usr/bin/lldpd --version gives 1: /usr/bin/lldpd: invalid option -- '-'

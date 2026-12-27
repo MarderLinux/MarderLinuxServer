@@ -2,6 +2,8 @@ status: failed
 version: 2.4git20190330-1
 failed at: build
 
+ 2516 | #define MD5_Update(ctx,data,len)        md5_update(ctx,len,data)
+      |                                                            ^~~~
 /usr/include/nettle/md5.h:69:27: note: expected 'const uint8_t *' {aka 'const unsigned char *'} but argument is of type 'char *'
    69 |            const uint8_t *data);
       |            ~~~~~~~~~~~~~~~^~~~
@@ -87,22 +89,6 @@ rtmp.c: In function 'RTMP_ReadPacket':
 rtmp.c:3583:7: warning: variable 'didAlloc' set but not used [-Wunused-but-set-variable=]
  3583 |   int didAlloc = FALSE;
       |       ^~~~~~~~
-rtmp.c: At top level:
-rtmp.c:2930:19: warning: 'av_NetConnection_Connect_Rejected' defined but not used [-Wunused-const-variable=]
- 2930 | static const AVal av_NetConnection_Connect_Rejected =
-      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-rtmp.c:1559:35: warning: 'av_record' defined but not used [-Wunused-const-variable=]
- 1559 | #define SAVC(x) static const AVal av_##x = AVC(#x)
-      |                                   ^~~
-rtmp.c:1905:1: note: in expansion of macro 'SAVC'
- 1905 | SAVC(record);
-      | ^~~~
-make[1]: *** [<builtin>: rtmp.o] Error 1
-gcc -Wall   -DRTMPDUMP_VERSION=\"v2.4\"   -O2   -c -o rtmpsrv.o rtmpsrv.c
-make[1]: *** Waiting for unfinished jobs....
-make[1]: Leaving directory '/build/work/rtmpdump/build/librtmp'
-make: *** [Makefile:76: librtmp/librtmp.a] Error 2
-make: *** Waiting for unfinished jobs....
 rtmpsrv.c:147:35: warning: 'av_secureToken' defined but not used [-Wunused-const-variable=]
   147 | #define SAVC(x) static const AVal av_##x = AVC(#x)
       |                                   ^~~
@@ -121,4 +107,18 @@ rtmpsrv.c:147:35: warning: 'av_fpad' defined but not used [-Wunused-const-variab
 rtmpsrv.c:155:1: note: in expansion of macro 'SAVC'
   155 | SAVC(fpad);
       | ^~~~
+rtmp.c: At top level:
+rtmp.c:2930:19: warning: 'av_NetConnection_Connect_Rejected' defined but not used [-Wunused-const-variable=]
+ 2930 | static const AVal av_NetConnection_Connect_Rejected =
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+rtmp.c:1559:35: warning: 'av_record' defined but not used [-Wunused-const-variable=]
+ 1559 | #define SAVC(x) static const AVal av_##x = AVC(#x)
+      |                                   ^~~
+rtmp.c:1905:1: note: in expansion of macro 'SAVC'
+ 1905 | SAVC(record);
+      | ^~~~
+make[1]: *** [<builtin>: rtmp.o] Error 1
+make[1]: Leaving directory '/build/work/rtmpdump/build/librtmp'
+make: *** [Makefile:76: librtmp/librtmp.a] Error 2
+make: *** Waiting for unfinished jobs....
 emperor-build: rtmpdump: build failed

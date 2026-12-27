@@ -21,27 +21,27 @@ go: downloading github.com/gorilla/handlers v1.5.2
 go: downloading github.com/spf13/pflag v1.0.10
 go: downloading github.com/spf13/viper v1.21.0
 go: downloading golang.org/x/sys v0.45.0
-go: downloading github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 go: downloading github.com/gorilla/handlers v1.5.2
 go: downloading github.com/jarcoal/httpmock v1.4.1
 go: downloading github.com/spf13/pflag v1.0.10
 go: downloading github.com/spf13/viper v1.21.0
 go: downloading golang.org/x/sys v0.45.0
+go: downloading github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 settings.go:8:2: github.com/google/shlex@v0.0.0-20191202100458-e7afc7fbc510: Get "https://proxy.golang.org/github.com/google/shlex/@v/v0.0.0-20191202100458-e7afc7fbc510.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 main.go:11:2: github.com/gorilla/handlers@v1.5.2: Get "https://proxy.golang.org/github.com/gorilla/handlers/@v/v1.5.2.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 settings.go:9:2: github.com/spf13/pflag@v1.0.10: Get "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 settings.go:10:2: github.com/spf13/viper@v1.21.0: Get "https://proxy.golang.org/github.com/spf13/viper/@v/v1.21.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 vrf_linux.go:8:2: golang.org/x/sys@v0.45.0: Get "https://proxy.golang.org/golang.org/x/sys/@v/v0.45.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
-make[1]: *** [Makefile:3: all] Error 1
-make[1]: Leaving directory '/build/work/bird-lg-go/build/proxy'
-make: *** [Makefile:5: proxy] Error 2
-make: *** Waiting for unfinished jobs....
 whois.go:10:2: github.com/google/shlex@v0.0.0-20191202100458-e7afc7fbc510: Get "https://proxy.golang.org/github.com/google/shlex/@v/v0.0.0-20191202100458-e7afc7fbc510.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 webserver.go:17:2: github.com/gorilla/handlers@v1.5.2: Get "https://proxy.golang.org/github.com/gorilla/handlers/@v/v1.5.2.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 lgproxy.go:12:2: github.com/jarcoal/httpmock@v1.4.1: Get "https://proxy.golang.org/github.com/jarcoal/httpmock/@v/v1.4.1.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 settings.go:7:2: github.com/spf13/pflag@v1.0.10: Get "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 settings.go:8:2: github.com/spf13/viper@v1.21.0: Get "https://proxy.golang.org/github.com/spf13/viper/@v/v1.21.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
 vrf_linux.go:8:2: golang.org/x/sys@v0.45.0: Get "https://proxy.golang.org/golang.org/x/sys/@v/v0.45.0.zip": dial tcp: lookup proxy.golang.org on [::1]:53: dial udp [::1]:53: connect: cannot assign requested address
+make[1]: *** [Makefile:3: all] Error 1
+make[1]: Leaving directory '/build/work/bird-lg-go/build/proxy'
+make: *** [Makefile:5: proxy] Error 2
+make: *** Waiting for unfinished jobs....
 make[1]: *** [Makefile:3: all] Error 1
 make[1]: Leaving directory '/build/work/bird-lg-go/build/frontend'
 make: *** [Makefile:2: frontend] Error 2

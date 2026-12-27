@@ -122,3 +122,5 @@ WARNING: 'automake-1.16' is missing on your system.
          <https://www.perl.org/>
 make: *** [Makefile:592: Makefile.in] Error 127
 emperor-build: lirc: build failed
+n] Error 127
+emperor-build: lirc: build failed

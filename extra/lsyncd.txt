@@ -57,7 +57,7 @@ This warning is for project developers.  Use -Wno-author or -Wno-deprecated
 to suppress it.
 
 -- Found Lua: /usr/lib/liblua.a;/usr/lib/libm.so (found version "..")
--- Configuring done (0.3s)
+-- Configuring done (0.2s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:

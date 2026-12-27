@@ -5,37 +5,33 @@ failed at: build
 == check of the recipe
 == packages for building
   dbus 1.16.6-2
-  elfutils 0.197-1
-  pcre2 10.50-1
-  glib 2.90.3-1
   icu 78.3-1
   libical 3.0.20-1
   bluez 5.88-2
+  doxygen 1.18.0-1
+  libusb 1.0.30-1
   docbook-xml 4.5-1
   libxslt 1.1.45-1
   docbook-xsl 1.79.2-2
-10 packages, 24.4 MB to fetch at most
+9 packages, 25.9 MB to fetch at most
 Fetching dbus 1.16.6-2
-Fetching elfutils 0.197-1
-Fetching pcre2 10.50-1
-Fetching glib 2.90.3-1
 Fetching icu 78.3-1
 Fetching libical 3.0.20-1
 Fetching bluez 5.88-2
+Fetching doxygen 1.18.0-1
+Fetching libusb 1.0.30-1
 Fetching docbook-xml 4.5-1
 Fetching libxslt 1.1.45-1
 Fetching docbook-xsl 1.79.2-2
 Installing dbus 1.16.6-2
-Installing elfutils 0.197-1
-Installing pcre2 10.50-1
-Installing glib 2.90.3-1
 Installing icu 78.3-1
 Installing libical 3.0.20-1
 Installing bluez 5.88-2
+Installing doxygen 1.18.0-1
+Installing libusb 1.0.30-1
 Installing docbook-xml 4.5-1
 Installing libxslt 1.1.45-1
 Installing docbook-xsl 1.79.2-2
-No schema files found: doing nothing.
 == sources
 == build
 CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
@@ -79,7 +75,7 @@ suppress it.
 
 -- Checking for module 'udev'
 --   Package 'udev' not found
--- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Found Doxygen: /usr/bin/doxygen (found version "1.18.0") found components: doxygen missing components: dot
 -- Could NOT find Java (missing: Java_JAVA_EXECUTABLE Java_JAR_EXECUTABLE Java_JAVAC_EXECUTABLE Java_JAVAH_EXECUTABLE Java_JAVADOC_EXECUTABLE) 
 /build/work/openobex/build/build/doc/referenceinfo.xml:2: I/O warning : failed to load "http://www.oasis-open.org/docbook/xml/4.2/docbookx.dtd": No such file or directory
 D DocBook XML V4.2//EN" "http://www.oasis-open.org/docbook/xml/4.2/docbookx.dtd"

@@ -2,8 +2,6 @@ status: failed
 version: 0.7.4-1
 failed at: test in a clean system
 
-cc -o bin/slibtool-default src/arbits/slbt_archive_ctx.o src/arbits/slbt_archive_dlsyms.o src/arbits/slbt_archive_mapfile.o src/arbits/slbt_archive_mapstrv.o src/arbits/slbt_archive_merge.o src/arbits/slbt_archive_meta.o src/arbits/slbt_archive_store.o src/arbits/slbt_archive_symfile.o src/arbits/slbt_archive_syminfo.o src/arbits/slbt_armap_bsd_32.o src/arbits/slbt_armap_bsd_64.o src/arbits/slbt_a
-rm -f lib/libslibtool.so.0.tmp
 rm -f lib/libslibtool.so.tmp
 ln -s libslibtool.so.0.7.4 lib/libslibtool.so.0.tmp
 ln -s libslibtool.so.0.7.4 lib/libslibtool.so.tmp
@@ -35,18 +33,18 @@ PKGCONF_NAME='slibtool' \
 	PKGCONF_VERSION='0.7.4' \
 ./sofort/tools/pkgconf.sh > build/slibtool.pc
 cp lib/libslibtool.so.0.7.4 /build/work/slibtool/stage/usr/lib
-cp ./include/slibtool/slibtool.h  ./include/slibtool/slibtool_api.h  ./include/slibtool/slibtool_arbits.h  ./include/slibtool/slibtool_output.h   /build/work/slibtool/stage/usr/include/slibtool
 cp -p ./aux/ltmain.sh             /build/work/slibtool/stage/usr/share/slibtool
+cp ./include/slibtool/slibtool.h  ./include/slibtool/slibtool_api.h  ./include/slibtool/slibtool_arbits.h  ./include/slibtool/slibtool_output.h   /build/work/slibtool/stage/usr/include/slibtool
 rm -f lib/libslibtool.so.0.tmp
-rm -f lib/libslibtool.so.tmp
-ln -s libslibtool.so.0.7.4 lib/libslibtool.so.0.tmp
 cp -p ./aux/slibtool.sh           /build/work/slibtool/stage/usr/share/slibtool
-ln -s libslibtool.so.0.7.4 lib/libslibtool.so.tmp
-mv lib/libslibtool.so.0.tmp /build/work/slibtool/stage/usr/lib/libslibtool.so.0
+ln -s libslibtool.so.0.7.4 lib/libslibtool.so.0.tmp
 cp -p ./aux/ar-lib                /build/work/slibtool/stage/usr/share/slibtool
-mv lib/libslibtool.so.tmp /build/work/slibtool/stage/usr/lib/libslibtool.so
+rm -f lib/libslibtool.so.tmp
+mv lib/libslibtool.so.0.tmp /build/work/slibtool/stage/usr/lib/libslibtool.so.0
 cp -p ./aux/sltdl.h.in            /build/work/slibtool/stage/usr/share/slibtool
+ln -s libslibtool.so.0.7.4 lib/libslibtool.so.tmp
 cp -p ./aux/sltdl.mk.in           /build/work/slibtool/stage/usr/share/slibtool
+mv lib/libslibtool.so.tmp /build/work/slibtool/stage/usr/lib/libslibtool.so
 mkdir -p /build/work/slibtool/stage/usr/bin
 rm -f bin/slibtool-shared.tmp
 rm -f bin/slibtool-static.tmp
@@ -56,10 +54,10 @@ rm -f bin/dlibtool-shared.tmp
 rm -f bin/dlibtool-static.tmp
 rm -f bin/dlibtool-ar.tmp
 rm -f bin/clibtool.tmp
-mkdir -p /build/work/slibtool/stage/usr/lib/pkgconfig
 rm -f bin/clibtool-shared.tmp
-cp -p build/slibtool.pc    /build/work/slibtool/stage/usr/lib/pkgconfig
+mkdir -p /build/work/slibtool/stage/usr/lib/pkgconfig
 rm -f bin/clibtool-static.tmp
+cp -p build/slibtool.pc    /build/work/slibtool/stage/usr/lib/pkgconfig
 rm -f bin/clibtool-ar.tmp
 rm -f bin/dclibtool.tmp
 rm -f bin/dclibtool-shared.tmp
@@ -114,11 +112,13 @@ mkdir -p /build/work/slibtool/stage/usr/bin
 cp bin/slibtool /build/work/slibtool/stage/usr/bin
 /build/output/slibtool-0.7.4-1-x86_64.emperor.tar.zst
 == test in a clean system
+  ncurses 6.6-1
+  bash 5.3-3
   slibtool 0.7.4-1
-1 packages, 0.0 MB to fetch at most
+3 packages, 3.2 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
 Installing slibtool 0.7.4-1
 Installed without conflicts.
-missing program: /usr/share/slibtool/ar-lib needs /bin/sh
 missing program: /usr/share/slibtool/ltmain.sh needs /dev/null
-missing program: /usr/share/slibtool/slibtool.sh needs /bin/sh
 Add the packages with these files to depends.

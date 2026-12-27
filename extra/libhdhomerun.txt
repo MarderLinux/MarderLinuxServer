@@ -1,0 +1,3 @@
+status: ok
+version: 20250815-1
+package: libhdhomerun-20250815-1-x86_64.emperor.tar.zst, 9794 bytes, 1 files

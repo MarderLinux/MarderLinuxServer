@@ -1,0 +1,24 @@
+status: failed
+version: 5.1.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file Makefile
+patching file src/Makefile
+patching file src/luaconf.h
+patching file src/luaconf.h
+Please do
+   make PLATFORM
+where PLATFORM is one of these:
+   aix ansi bsd freebsd generic linux macosx mingw posix solaris
+See INSTALL for complete instructions.
+cd src && mkdir -p /usr/local/bin /usr/local/include /usr/local/lib /usr/local/man/man1 /usr/local/share/lua/5.1 /usr/local/lib/lua/5.1
+cd src && install -p -m 0755 lua luac /usr/local/bin
+install: cannot stat 'lua': No such file or directory
+install: cannot stat 'luac': No such file or directory
+make: *** [Makefile:63: install] Error 1
+emperor-build: lua5.1: build failed

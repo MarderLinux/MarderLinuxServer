@@ -1,124 +1,124 @@
 status: failed
 version: 1.9-1
-failed at: build
+failed at: test in a clean system
 
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-sex-ast.lo -MD -MP -MF .deps/rec-sex-ast.Tpo -c rec-sex-ast.c  -fPIC -DPIC -o .libs/rec-sex-ast.o
-depbase=`echo rec-sex-tab.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-sex-tab.lo -MD -MP -MF $depbase.Tpo -c -o rec-sex-tab.lo rec-sex-tab.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo rec-sex-lex.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-sex-lex.lo -MD -MP -MF $depbase.Tpo -c -o rec-sex-lex.lo rec-sex-lex.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-sex-tab.lo -MD -MP -MF .deps/rec-sex-tab.Tpo -c rec-sex-tab.c  -fPIC -DPIC -o .libs/rec-sex-tab.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-sex-lex.lo -MD -MP -MF .deps/rec-sex-lex.Tpo -c rec-sex-lex.c  -fPIC -DPIC -o .libs/rec-sex-lex.o
-depbase=`echo rec-sex.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-sex.lo -MD -MP -MF $depbase.Tpo -c -o rec-sex.lo rec-sex.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-sex.lo -MD -MP -MF .deps/rec-sex.Tpo -c rec-sex.c  -fPIC -DPIC -o .libs/rec-sex.o
-depbase=`echo rec-fex.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-fex.lo -MD -MP -MF $depbase.Tpo -c -o rec-fex.lo rec-fex.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo rec-types.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-types.lo -MD -MP -MF $depbase.Tpo -c -o rec-types.lo rec-types.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-fex.lo -MD -MP -MF .deps/rec-fex.Tpo -c rec-fex.c  -fPIC -DPIC -o .libs/rec-fex.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-types.lo -MD -MP -MF .deps/rec-types.Tpo -c rec-types.c  -fPIC -DPIC -o .libs/rec-types.o
-depbase=`echo rec-buf.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-buf.lo -MD -MP -MF $depbase.Tpo -c -o rec-buf.lo rec-buf.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo rec-aggregate.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-aggregate.lo -MD -MP -MF $depbase.Tpo -c -o rec-aggregate.lo rec-aggregate.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-buf.lo -MD -MP -MF .deps/rec-buf.Tpo -c rec-buf.c  -fPIC -DPIC -o .libs/rec-buf.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-aggregate.lo -MD -MP -MF .deps/rec-aggregate.Tpo -c rec-aggregate.c  -fPIC -DPIC -o .libs/rec-aggregate.o
-depbase=`echo rec-crypt.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-crypt.lo -MD -MP -MF $depbase.Tpo -c -o rec-crypt.lo rec-crypt.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-crypt.lo -MD -MP -MF .deps/rec-crypt.Tpo -c rec-crypt.c  -fPIC -DPIC -o .libs/rec-crypt.o
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe -version-info 1:0:0  -o librec.la -rpath /usr/lib rec.lo rec-mset.lo rec-utils.lo rec-comment.lo rec-field-name.lo rec-field.lo rec-record.lo rec-rset.lo rec-db.lo rec-parser.lo rec-writer.lo rec-int.lo rec-sex-parser.lo rec-sex-ast.lo rec-sex-tab.lo rec-sex-lex.lo rec-sex.lo rec-fex.lo rec-types.lo rec-buf.lo rec-aggregate.lo rec-crypt.lo 
-libtool: link: gcc -shared  -fPIC -DPIC  .libs/rec.o .libs/rec-mset.o .libs/rec-utils.o .libs/rec-comment.o .libs/rec-field-name.o .libs/rec-field.o .libs/rec-record.o .libs/rec-rset.o .libs/rec-db.o .libs/rec-parser.o .libs/rec-writer.o .libs/rec-int.o .libs/rec-sex-parser.o .libs/rec-sex-ast.o .libs/rec-sex-tab.o .libs/rec-sex-lex.o .libs/rec-sex.o .libs/rec-fex.o .libs/rec-types.o .libs/rec-buf
-libtool: link: (cd ".libs" && rm -f "librec.so.1" && ln -s "librec.so.1.0.0" "librec.so.1")
-libtool: link: (cd ".libs" && rm -f "librec.so" && ln -s "librec.so.1.0.0" "librec.so")
-libtool: link: ( cd ".libs" && rm -f "librec.la" && ln -s "../librec.la" "librec.la" )
-make[2]: Leaving directory '/build/work/recutils/build/src'
-make[1]: Leaving directory '/build/work/recutils/build/src'
-Making all in utils
-make[1]: Entering directory '/build/work/recutils/build/utils'
-depbase=`echo recutl.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT recutl.o -MD -MP -MF $depbase.Tpo -c -o recutl.o recutl.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo recinf.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT recinf.o -MD -MP -MF $depbase.Tpo -c -o recinf.o recinf.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo recsel.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT recsel.o -MD -MP -MF $depbase.Tpo -c -o recsel.o recsel.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo recins.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT recins.o -MD -MP -MF $depbase.Tpo -c -o recins.o recins.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo recdel.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT recdel.o -MD -MP -MF $depbase.Tpo -c -o recdel.o recdel.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo recset.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT recset.o -MD -MP -MF $depbase.Tpo -c -o recset.o recset.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo recfix.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT recfix.o -MD -MP -MF $depbase.Tpo -c -o recfix.o recfix.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo recfmt.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT recfmt.o -MD -MP -MF $depbase.Tpo -c -o recfmt.o recfmt.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo csv2rec.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT csv2rec.o -MD -MP -MF $depbase.Tpo -c -o csv2rec.o csv2rec.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo rec2csv.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -I../libcsv -DLOCALEDIR=\"/usr/share/locale\" -DMDB_DATETIME=   -O2 -pipe -MT rec2csv.o -MD -MP -MF $depbase.Tpo -c -o rec2csv.o rec2csv.c &&\
-mv -f $depbase.Tpo $depbase.Po
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o recinf recutl.o recinf.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error 
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o recsel recutl.o recsel.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error 
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o recins recutl.o recins.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error 
-libtool: link: gcc -O2 -pipe -o .libs/recinf recutl.o recinf.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o recdel recutl.o recdel.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error 
-libtool: link: gcc -O2 -pipe -o .libs/recsel recutl.o recsel.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error
-libtool: link: gcc -O2 -pipe -o .libs/recins recutl.o recins.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o recset recutl.o recset.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error 
-libtool: link: gcc -O2 -pipe -o .libs/recdel recutl.o recdel.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o recfix recutl.o recfix.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error 
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o recfmt recutl.o recfmt.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error 
-libtool: link: gcc -O2 -pipe -o .libs/recset recutl.o recset.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o csv2rec recutl.o csv2rec.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error ../libcsv/libcsv.la 
-libtool: link: gcc -O2 -pipe -o .libs/recfix recutl.o recfix.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error
-libtool: link: gcc -O2 -pipe -o .libs/recfmt recutl.o recfmt.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o rec2csv recutl.o rec2csv.o ../lib/librecutils.la ../src/librec.la -L/usr/lib -lgcrypt -L/usr/lib -lgpg-error ../libcsv/libcsv.la 
-libtool: link: gcc -O2 -pipe -o .libs/csv2rec recutl.o csv2rec.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error ../libcsv/.libs/libcsv.a
-libtool: link: gcc -O2 -pipe -o .libs/rec2csv recutl.o rec2csv.o  ../lib/.libs/librecutils.a -lm -L/usr/lib -lreadline ../src/.libs/librec.so -lgcrypt -lgpg-error ../libcsv/.libs/libcsv.a
-make[1]: Leaving directory '/build/work/recutils/build/utils'
-Making all in bash
-make[1]: Entering directory '/build/work/recutils/build/bash'
-depbase=`echo readrec.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -DHAVE_CONFIG_H -I/usr/include/bash -I/usr/include/bash/lib -I/usr/include/bash/builtins -I/usr/include/bash/include   -O2 -pipe -MT readrec.lo -MD -MP -MF $depbase.Tpo -c -o readrec.lo readrec.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo testrec.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -DHAVE_CONFIG_H -I/usr/include/bash -I/usr/include/bash/lib -I/usr/include/bash/builtins -I/usr/include/bash/include   -O2 -pipe -MT testrec.lo -MD -MP -MF $depbase.Tpo -c -o testrec.lo testrec.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../src -I../lib -I../lib -I../src -DHAVE_CONFIG_H -I/usr/include/bash -I/usr/include/bash/lib -I/usr/include/bash/builtins -I/usr/include/bash/include -O2 -pipe -MT readrec.lo -MD -MP -MF .deps/readrec.Tpo -c readrec.c  -fPIC -DPIC -o .libs/readrec.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../src -I../lib -I../lib -I../src -DHAVE_CONFIG_H -I/usr/include/bash -I/usr/include/bash/lib -I/usr/include/bash/builtins -I/usr/include/bash/include -O2 -pipe -MT testrec.lo -MD -MP -MF .deps/testrec.Tpo -c testrec.c  -fPIC -DPIC -o .libs/testrec.o
-testrec.c: In function 'testrec_builtin':
-testrec.c:63:8: error: assignment to 'const char **' from incompatible pointer type 'char **' [-Wincompatible-pointer-types]
-   63 |   argv = make_builtin_argv (list, &argc);
-      |        ^
-readrec.c: In function 'readrec_builtin':
-testrec.c:71:11: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-   71 |   sex_str = argv[1];
-      |           ^
-readrec.c:97:28: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-   97 |           char *var_name = rec_field_name (field);
-      |                            ^~~~~~~~~~~~~~
-readrec.c:121:33: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  121 |               char *var_value = rec_field_value (field);
-      |                                 ^~~~~~~~~~~~~~~
-make[1]: *** [Makefile:1957: testrec.lo] Error 1
-make[1]: *** Waiting for unfinished jobs....
+libtool: install: (cd /build/work/recutils/stage/usr/lib && { ln -s -f readrec.so.0.0.0 readrec.so || { rm -f readrec.so && ln -s readrec.so.0.0.0 readrec.so; }; })
+libtool: install: /usr/bin/install -c .libs/readrec.lai /build/work/recutils/stage/usr/lib/readrec.la
+libtool: warning: relinking 'testrec.la'
+libtool: install: (cd /build/work/recutils/build/bash; /bin/sh "/build/work/recutils/build/libtool"  --tag CC --mode=relink gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -module -o testrec.la -rpath /usr/lib testrec.lo ../src/librec.la -inst-prefix-dir /build/work/recutils/stage)
+libtool: relink: gcc -shared  -fPIC -DPIC  .libs/testrec.o   -L/build/work/recutils/stage/usr/lib -L/usr/lib -lrec  -O2   -Wl,-soname -Wl,testrec.so.0 -o .libs/testrec.so.0.0.0
+libtool: install: /usr/bin/install -c .libs/testrec.so.0.0.0T /build/work/recutils/stage/usr/lib/testrec.so.0.0.0
+libtool: install: (cd /build/work/recutils/stage/usr/lib && { ln -s -f testrec.so.0.0.0 testrec.so.0 || { rm -f testrec.so.0 && ln -s testrec.so.0.0.0 testrec.so.0; }; })
+libtool: install: (cd /build/work/recutils/stage/usr/lib && { ln -s -f testrec.so.0.0.0 testrec.so || { rm -f testrec.so && ln -s testrec.so.0.0.0 testrec.so; }; })
+libtool: install: /usr/bin/install -c .libs/testrec.lai /build/work/recutils/stage/usr/lib/testrec.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[2]: Leaving directory '/build/work/recutils/build/bash'
 make[1]: Leaving directory '/build/work/recutils/build/bash'
-make: *** [Makefile:1889: all-recursive] Error 1
-emperor-build: recutils: build failed
+Making install in doc
+make[1]: Entering directory '/build/work/recutils/build/doc'
+make[2]: Entering directory '/build/work/recutils/build/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/recutils/stage/usr/share/info'
+ /usr/bin/install -c -m 644 ./recutils.info '/build/work/recutils/stage/usr/share/info'
+ install-info --info-dir='/build/work/recutils/stage/usr/share/info' '/build/work/recutils/stage/usr/share/info/recutils.info'
+make[2]: Leaving directory '/build/work/recutils/build/doc'
+make[1]: Leaving directory '/build/work/recutils/build/doc'
+Making install in po
+make[1]: Entering directory '/build/work/recutils/build/po'
+installing de.gmo as /build/work/recutils/stage/usr/share/locale/de/LC_MESSAGES/recutils.mo
+installing es.gmo as /build/work/recutils/stage/usr/share/locale/es/LC_MESSAGES/recutils.mo
+installing fi.gmo as /build/work/recutils/stage/usr/share/locale/fi/LC_MESSAGES/recutils.mo
+installing fr.gmo as /build/work/recutils/stage/usr/share/locale/fr/LC_MESSAGES/recutils.mo
+installing nl.gmo as /build/work/recutils/stage/usr/share/locale/nl/LC_MESSAGES/recutils.mo
+installing pt_BR.gmo as /build/work/recutils/stage/usr/share/locale/pt_BR/LC_MESSAGES/recutils.mo
+installing sr.gmo as /build/work/recutils/stage/usr/share/locale/sr/LC_MESSAGES/recutils.mo
+installing sv.gmo as /build/work/recutils/stage/usr/share/locale/sv/LC_MESSAGES/recutils.mo
+installing uk.gmo as /build/work/recutils/stage/usr/share/locale/uk/LC_MESSAGES/recutils.mo
+installing vi.gmo as /build/work/recutils/stage/usr/share/locale/vi/LC_MESSAGES/recutils.mo
+if test "recutils" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/recutils/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/recutils/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/recutils/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/build/work/recutils/build/po'
+Making install in man
+make[1]: Entering directory '/build/work/recutils/build/man'
+make[2]: Entering directory '/build/work/recutils/build/man'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/recutils/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 recdel.1 recfix.1 recinf.1 recins.1 recsel.1 recset.1 recfmt.1 csv2rec.1 rec2csv.1 '/build/work/recutils/stage/usr/share/man/man1'
+make[2]: Leaving directory '/build/work/recutils/build/man'
+make[1]: Leaving directory '/build/work/recutils/build/man'
+Making install in torture
+make[1]: Entering directory '/build/work/recutils/build/torture'
+Making install in .
+make[2]: Entering directory '/build/work/recutils/build/torture'
+make[3]: Entering directory '/build/work/recutils/build/torture'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/recutils/build/torture'
+make[2]: Leaving directory '/build/work/recutils/build/torture'
+Making install in utils
+make[2]: Entering directory '/build/work/recutils/build/torture/utils'
+make[3]: Entering directory '/build/work/recutils/build/torture/utils'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/recutils/build/torture/utils'
+make[2]: Leaving directory '/build/work/recutils/build/torture/utils'
+make[1]: Leaving directory '/build/work/recutils/build/torture'
+Making install in etc
+make[1]: Entering directory '/build/work/recutils/build/etc'
+make[2]: Entering directory '/build/work/recutils/build/etc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/recutils/stage/usr/share/recutils/etc'
+ /usr/bin/install -c -m 644 FSD.rec '/build/work/recutils/stage/usr/share/recutils/etc'
+make[2]: Leaving directory '/build/work/recutils/build/etc'
+make[1]: Leaving directory '/build/work/recutils/build/etc'
+make[1]: Entering directory '/build/work/recutils/build'
+make[2]: Entering directory '/build/work/recutils/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/recutils/build'
+make[1]: Leaving directory '/build/work/recutils/build'
+/build/output/recutils-1.9-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libgpg-error 1.62-1
+  libgcrypt 1.12.5-1
+  recutils 1.9-1
+3 packages, 1.0 MB to fetch at most
+Installing libgpg-error 1.62-1
+Installing libgcrypt 1.12.5-1
+Installing recutils 1.9-1
+Installed without conflicts.
+missing library: /usr/bin/csv2rec
+/usr/bin/csv2rec: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/rec2csv
+/usr/bin/rec2csv: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/recdel
+/usr/bin/recdel: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/recfix
+/usr/bin/recfix: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/recfmt
+/usr/bin/recfmt: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/recinf
+/usr/bin/recinf: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/recins
+/usr/bin/recins: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/recsel
+/usr/bin/recsel: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/bin/recset
+/usr/bin/recset: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/lib/librec.so.1.0.0
+/usr/lib/librec.so.1.0.0: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/lib/readrec.so.0.0.0
+/usr/lib/readrec.so.0.0.0: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+missing library: /usr/lib/testrec.so.0.0.0
+/usr/lib/testrec.so.0.0.0: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

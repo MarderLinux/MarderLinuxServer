@@ -4,7 +4,22 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  libxml2 2.15.4-1
+  doxygen 1.18.0-1
+  cmake 4.5.2-1
+  pcre2 10.50-1
+  git 2.98.0-1
+5 packages, 38.0 MB to fetch at most
+Fetching libxml2 2.15.4-1
+Fetching doxygen 1.18.0-1
+Fetching cmake 4.5.2-1
+Fetching pcre2 10.50-1
+Fetching git 2.98.0-1
+Installing libxml2 2.15.4-1
+Installing doxygen 1.18.0-1
+Installing cmake 4.5.2-1
+Installing pcre2 10.50-1
+Installing git 2.98.0-1
 == sources
 == build
 -- The CXX compiler identification is GNU 16.2.0
@@ -14,7 +29,7 @@ Already installed.
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
 -- Failed to find LLVM FileCheck
--- Could NOT find Git (missing: GIT_EXECUTABLE) 
+-- Found Git: /usr/bin/git (found version "2.98.0")
 -- Google Benchmark version: v1.10.0, normalized to 1.10.0
 -- Looking for shm_open in rt
 -- Looking for shm_open in rt - found
@@ -63,12 +78,20 @@ Already installed.
 -- Found Threads: TRUE
 -- Compiling and running to test HAVE_PTHREAD_AFFINITY
 -- Performing Test HAVE_PTHREAD_AFFINITY -- success
-CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
-  Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE)
-Call Stack (most recent call first):
-  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
-  /usr/share/cmake/Modules/FindDoxygen.cmake:986 (find_package_handle_standard_args)
-  src/CMakeLists.txt:188 (find_package)
+-- Found Doxygen: /usr/bin/doxygen (found version "1.18.0") found components: doxygen missing components: dot
+CMake Error at CMakeLists.txt:361 (find_package):
+  Could not find a package configuration file provided by "GTest" with any of
+  the following names:
+
+    GTest.cps
+    gtest.cps
+    GTestConfig.cmake
+    gtest-config.cmake
+
+  Add the installation prefix of "GTest" to CMAKE_PREFIX_PATH or set
+  "GTest_DIR" to a directory containing one of the above files.  If "GTest"
+  provides a separate development package or SDK, be sure it has been
+  installed.
 
 
 -- Configuring incomplete, errors occurred!

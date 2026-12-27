@@ -1,6 +1,6 @@
 status: ok
-version: 3.2.0-1
-package: libcgroup-3.2.0-1-x86_64.emperor.tar.zst, 159512 bytes, 43 files
+version: 3.2.0-2
+package: libcgroup-3.2.0-2-x86_64.emperor.tar.zst, 159508 bytes, 43 files
 program: /usr/bin/cgclassify --version gives 129: /usr/bin/cgclassify: unrecognized option '--version'
 program: /usr/bin/cgconfigparser --version gives 0: /usr/bin/cgconfigparser: libcgroup initialization failed: Cgroup is not mounted
 program: /usr/bin/cgcreate --version gives 129: /usr/bin/cgcreate: unrecognized option '--version'

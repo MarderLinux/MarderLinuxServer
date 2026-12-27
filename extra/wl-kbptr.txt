@@ -4,19 +4,44 @@ failed at: build
 
 == check of the recipe
 == packages for building
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
+  lzo 2.10-1
+  pixman 0.46.4-1
+  cairo 1.18.6-4
+  libxml2 2.15.4-1
   xkeyboard-config 2.49-1
   libxkbcommon 1.13.3-2
+  wayland 1.26.0-1
   cmake 4.5.2-1
   wayland-protocols 1.50-1
-4 packages, 23.8 MB to fetch at most
+12 packages, 32.4 MB to fetch at most
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
+Fetching lzo 2.10-1
+Fetching pixman 0.46.4-1
+Fetching cairo 1.18.6-4
+Fetching libxml2 2.15.4-1
 Fetching xkeyboard-config 2.49-1
 Fetching libxkbcommon 1.13.3-2
+Fetching wayland 1.26.0-1
 Fetching cmake 4.5.2-1
 Fetching wayland-protocols 1.50-1
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
+Installing lzo 2.10-1
+Installing pixman 0.46.4-1
+Installing cairo 1.18.6-4
+Installing libxml2 2.15.4-1
 Installing xkeyboard-config 2.49-1
 Installing libxkbcommon 1.13.3-2
+Installing wayland 1.26.0-1
 Installing cmake 4.5.2-1
 Installing wayland-protocols 1.50-1
+No schema files found: doing nothing.
 == sources
 == build
 The Meson build system

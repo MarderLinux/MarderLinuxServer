@@ -7,7 +7,7 @@ failed at: build
 Already installed.
 == sources
 == build
-cc -O2 -pipe $(curl-config --cflags) -W -Wall -Wshadow -pedantic -Wconversion -Wmissing-prototypes -Wwrite-strings -Wsign-compare -Wno-sign-conversion -Werror -g   -c -o trurl.o trurl.c
+cc -O2 -pipe -Wno-error $(curl-config --cflags) -W -Wall -Wshadow -pedantic -Wconversion -Wmissing-prototypes -Wwrite-strings -Wsign-compare -Wno-sign-conversion -Werror -g   -c -o trurl.o trurl.c
 ./scripts/cd2nroff trurl.md > trurl.1
 trurl.c: In function 'encodeassign':
 trurl.c:486:13: error: initialization discards 'const' qualifier from pointer target type [-Werror=discarded-qualifiers]

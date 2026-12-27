@@ -37,7 +37,6 @@ In file included from csync2.h:33,
       |               ^~~~~~~
 make[1]: *** [Makefile:584: rsync.o] Error 1
 make[1]: *** Waiting for unfinished jobs....
-mv -f .deps/daemon.Tpo .deps/daemon.Po
 In file included from update.c:21:
 update.c: In function 'csync_find_files_recursive':
 csync2.h:206:13: warning: variable 'SQL_COUNT' set but not used [-Wunused-but-set-variable=]
@@ -110,6 +109,7 @@ csync2.h:206:13: warning: variable 'SQL_COUNT' set but not used [-Wunused-but-se
 update.c:1174:9: note: in expansion of macro 'SQL_BEGIN'
  1174 |         SQL_BEGIN("Query file DB",
       |         ^~~~~~~~~
+mv -f .deps/daemon.Tpo .deps/daemon.Po
 mv -f .deps/groups.Tpo .deps/groups.Po
 update.c: In function 'csync_diff':
 update.c:915:9: warning: 'fclose' called on pointer returned from a mismatched allocation function [-Wmismatched-dealloc]

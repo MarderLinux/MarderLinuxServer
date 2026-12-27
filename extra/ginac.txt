@@ -1,0 +1,5 @@
+status: ok
+version: 1.8.10-1
+package: ginac-1.8.10-1-x86_64.emperor.tar.zst, 1531951 bytes, 62 files
+program: /usr/bin/ginsh --version gives 1: Can't open --version
+program: /usr/bin/viewgar --version gives 0: --version: not a GiNaC archive (signature not found)

@@ -4,7 +4,10 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  cmake 4.5.2-1
+1 packages, 22.2 MB to fetch at most
+Fetching cmake 4.5.2-1
+Installing cmake 4.5.2-1
 == sources
 == build
 patching file sources/Archive.h
@@ -50,13 +53,13 @@ CMake Warning (unused-cli):
 [3/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Evaluate.cpp.o
 [4/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Particle.cpp.o
 [5/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/DESolver.cpp.o
-[6/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/PSOSolver.cpp.o
-[7/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Rule.cpp.o
+[6/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Rule.cpp.o
+[7/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/PSOSolver.cpp.o
 [8/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Archive.cpp.o
 [9/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/stat.cpp.o
 [10/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Problem.cpp.o
-[11/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Squash.cpp.o
-[12/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Setup.cpp.o
+[11/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Setup.cpp.o
+[12/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Squash.cpp.o
 [13/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/uARMSolver.cpp.o
 [14/14] Linking CXX executable uARMSolver
 -- Install configuration: "Release"

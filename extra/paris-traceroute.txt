@@ -12,111 +12,111 @@ Debug code:       yes
 Debug level:      1
 Endianess:        little-endian
 OS:               unix
-CFLAGS:           -O2 -pipe -Wall -Werror
+CFLAGS:           -O2 -pipe -Wno-error -Wall -Werror
 LDFLAGS:          
 Making all in libparistraceroute
 make[1]: Entering directory '/build/work/paris-traceroute/build/libparistraceroute'
 make  all-am
 make[2]: Entering directory '/build/work/paris-traceroute/build/libparistraceroute'
 depbase=`echo address.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT address.lo -MD -MP -MF $depbase.Tpo -c -o address.lo address.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT address.lo -MD -MP -MF $depbase.Tpo -c -o address.lo address.c &&\
 mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo algorithm.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT algorithm.lo -MD -MP -MF $depbase.Tpo -c -o algorithm.lo algorithm.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT algorithm.lo -MD -MP -MF $depbase.Tpo -c -o algorithm.lo algorithm.c &&\
 mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo algorithms/ping.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT algorithms/ping.lo -MD -MP -MF $depbase.Tpo -c -o algorithms/ping.lo algorithms/ping.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT algorithms/ping.lo -MD -MP -MF $depbase.Tpo -c -o algorithms/ping.lo algorithms/ping.c &&\
 mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo algorithms/traceroute.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT algorithms/traceroute.lo -MD -MP -MF $depbase.Tpo -c -o algorithms/traceroute.lo algorithms/traceroute.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT algorithms/traceroute.lo -MD -MP -MF $depbase.Tpo -c -o algorithms/traceroute.lo algorithms/traceroute.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT algorithm.lo -MD -MP -MF .deps/algorithm.Tpo -c algorithm.c  -fPIC -DPIC -o .libs/algorithm.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT address.lo -MD -MP -MF .deps/address.Tpo -c address.c  -fPIC -DPIC -o .libs/address.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT algorithms/ping.lo -MD -MP -MF algorithms/.deps/ping.Tpo -c algorithms/ping.c  -fPIC -DPIC -o algorithms/.libs/ping.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT algorithms/traceroute.lo -MD -MP -MF algorithms/.deps/traceroute.Tpo -c algorithms/traceroute.c  -fPIC -DPIC -o algorithms/.libs/traceroute.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT address.lo -MD -MP -MF .deps/address.Tpo -c address.c  -fPIC -DPIC -o .libs/address.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT algorithm.lo -MD -MP -MF .deps/algorithm.Tpo -c algorithm.c  -fPIC -DPIC -o .libs/algorithm.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT algorithms/traceroute.lo -MD -MP -MF algorithms/.deps/traceroute.Tpo -c algorithms/traceroute.c  -fPIC -DPIC -o algorithms/.libs/traceroute.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT algorithms/ping.lo -MD -MP -MF algorithms/.deps/ping.Tpo -c algorithms/ping.c  -fPIC -DPIC -o algorithms/.libs/ping.o
 depbase=`echo bitfield.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT bitfield.lo -MD -MP -MF $depbase.Tpo -c -o bitfield.lo bitfield.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT bitfield.lo -MD -MP -MF $depbase.Tpo -c -o bitfield.lo bitfield.c &&\
 mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo bits.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT bits.lo -MD -MP -MF $depbase.Tpo -c -o bits.lo bits.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT bits.lo -MD -MP -MF $depbase.Tpo -c -o bits.lo bits.c &&\
 mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo buffer.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT buffer.lo -MD -MP -MF $depbase.Tpo -c -o buffer.lo buffer.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT buffer.lo -MD -MP -MF $depbase.Tpo -c -o buffer.lo buffer.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT bitfield.lo -MD -MP -MF .deps/bitfield.Tpo -c bitfield.c  -fPIC -DPIC -o .libs/bitfield.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT bits.lo -MD -MP -MF .deps/bits.Tpo -c bits.c  -fPIC -DPIC -o .libs/bits.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT buffer.lo -MD -MP -MF .deps/buffer.Tpo -c buffer.c  -fPIC -DPIC -o .libs/buffer.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT bitfield.lo -MD -MP -MF .deps/bitfield.Tpo -c bitfield.c  -fPIC -DPIC -o .libs/bitfield.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT bits.lo -MD -MP -MF .deps/bits.Tpo -c bits.c  -fPIC -DPIC -o .libs/bits.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT buffer.lo -MD -MP -MF .deps/buffer.Tpo -c buffer.c  -fPIC -DPIC -o .libs/buffer.o
 depbase=`echo common.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT common.lo -MD -MP -MF $depbase.Tpo -c -o common.lo common.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT common.lo -MD -MP -MF $depbase.Tpo -c -o common.lo common.c &&\
 mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo dynarray.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT dynarray.lo -MD -MP -MF $depbase.Tpo -c -o dynarray.lo dynarray.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT dynarray.lo -MD -MP -MF $depbase.Tpo -c -o dynarray.lo dynarray.c &&\
 mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo event.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT event.lo -MD -MP -MF $depbase.Tpo -c -o event.lo event.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT event.lo -MD -MP -MF $depbase.Tpo -c -o event.lo event.c &&\
 mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT common.lo -MD -MP -MF .deps/common.Tpo -c common.c  -fPIC -DPIC -o .libs/common.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT dynarray.lo -MD -MP -MF .deps/dynarray.Tpo -c dynarray.c  -fPIC -DPIC -o .libs/dynarray.o
 depbase=`echo field.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT field.lo -MD -MP -MF $depbase.Tpo -c -o field.lo field.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT field.lo -MD -MP -MF $depbase.Tpo -c -o field.lo field.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT common.lo -MD -MP -MF .deps/common.Tpo -c common.c  -fPIC -DPIC -o .libs/common.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT dynarray.lo -MD -MP -MF .deps/dynarray.Tpo -c dynarray.c  -fPIC -DPIC -o .libs/dynarray.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT event.lo -MD -MP -MF .deps/event.Tpo -c event.c  -fPIC -DPIC -o .libs/event.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT field.lo -MD -MP -MF .deps/field.Tpo -c field.c  -fPIC -DPIC -o .libs/field.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT event.lo -MD -MP -MF .deps/event.Tpo -c event.c  -fPIC -DPIC -o .libs/event.o
 depbase=`echo group.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT group.lo -MD -MP -MF $depbase.Tpo -c -o group.lo group.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT group.lo -MD -MP -MF $depbase.Tpo -c -o group.lo group.c &&\
 mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT field.lo -MD -MP -MF .deps/field.Tpo -c field.c  -fPIC -DPIC -o .libs/field.o
 depbase=`echo generator.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT generator.lo -MD -MP -MF $depbase.Tpo -c -o generator.lo generator.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT generator.lo -MD -MP -MF $depbase.Tpo -c -o generator.lo generator.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT group.lo -MD -MP -MF .deps/group.Tpo -c group.c  -fPIC -DPIC -o .libs/group.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT generator.lo -MD -MP -MF .deps/generator.Tpo -c generator.c  -fPIC -DPIC -o .libs/generator.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT group.lo -MD -MP -MF .deps/group.Tpo -c group.c  -fPIC -DPIC -o .libs/group.o
 depbase=`echo lattice.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT lattice.lo -MD -MP -MF $depbase.Tpo -c -o lattice.lo lattice.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT lattice.lo -MD -MP -MF $depbase.Tpo -c -o lattice.lo lattice.c &&\
 mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT generator.lo -MD -MP -MF .deps/generator.Tpo -c generator.c  -fPIC -DPIC -o .libs/generator.o
 depbase=`echo layer.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT layer.lo -MD -MP -MF $depbase.Tpo -c -o layer.lo layer.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT layer.lo -MD -MP -MF $depbase.Tpo -c -o layer.lo layer.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT lattice.lo -MD -MP -MF .deps/lattice.Tpo -c lattice.c  -fPIC -DPIC -o .libs/lattice.o
 depbase=`echo list.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT list.lo -MD -MP -MF $depbase.Tpo -c -o list.lo list.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT list.lo -MD -MP -MF $depbase.Tpo -c -o list.lo list.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT layer.lo -MD -MP -MF .deps/layer.Tpo -c layer.c  -fPIC -DPIC -o .libs/layer.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT list.lo -MD -MP -MF .deps/list.Tpo -c list.c  -fPIC -DPIC -o .libs/list.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT lattice.lo -MD -MP -MF .deps/lattice.Tpo -c lattice.c  -fPIC -DPIC -o .libs/lattice.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT layer.lo -MD -MP -MF .deps/layer.Tpo -c layer.c  -fPIC -DPIC -o .libs/layer.o
 depbase=`echo metafield.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT metafield.lo -MD -MP -MF $depbase.Tpo -c -o metafield.lo metafield.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT metafield.lo -MD -MP -MF $depbase.Tpo -c -o metafield.lo metafield.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT metafield.lo -MD -MP -MF .deps/metafield.Tpo -c metafield.c  -fPIC -DPIC -o .libs/metafield.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT list.lo -MD -MP -MF .deps/list.Tpo -c list.c  -fPIC -DPIC -o .libs/list.o
 depbase=`echo network.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT network.lo -MD -MP -MF $depbase.Tpo -c -o network.lo network.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT network.lo -MD -MP -MF $depbase.Tpo -c -o network.lo network.c &&\
 mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT metafield.lo -MD -MP -MF .deps/metafield.Tpo -c metafield.c  -fPIC -DPIC -o .libs/metafield.o
 depbase=`echo optparse.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT optparse.lo -MD -MP -MF $depbase.Tpo -c -o optparse.lo optparse.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT optparse.lo -MD -MP -MF $depbase.Tpo -c -o optparse.lo optparse.c &&\
 mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT network.lo -MD -MP -MF .deps/network.Tpo -c network.c  -fPIC -DPIC -o .libs/network.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT optparse.lo -MD -MP -MF .deps/optparse.Tpo -c optparse.c  -fPIC -DPIC -o .libs/optparse.o
 depbase=`echo options.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT options.lo -MD -MP -MF $depbase.Tpo -c -o options.lo options.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT options.lo -MD -MP -MF $depbase.Tpo -c -o options.lo options.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT network.lo -MD -MP -MF .deps/network.Tpo -c network.c  -fPIC -DPIC -o .libs/network.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT optparse.lo -MD -MP -MF .deps/optparse.Tpo -c optparse.c  -fPIC -DPIC -o .libs/optparse.o
-depbase=`echo packet.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT packet.lo -MD -MP -MF $depbase.Tpo -c -o packet.lo packet.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT options.lo -MD -MP -MF .deps/options.Tpo -c options.c  -fPIC -DPIC -o .libs/options.o
 network.c: In function 'network_get_matching_probe':
 network.c:280:16: error: variable 'tag_probe' set but not used [-Werror=unused-but-set-variable=]
   280 |     uint16_t   tag_probe, tag_reply;
       |                ^~~~~~~~~
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT packet.lo -MD -MP -MF .deps/packet.Tpo -c packet.c  -fPIC -DPIC -o .libs/packet.o
+depbase=`echo packet.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT packet.lo -MD -MP -MF $depbase.Tpo -c -o packet.lo packet.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT options.lo -MD -MP -MF .deps/options.Tpo -c options.c  -fPIC -DPIC -o .libs/options.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT packet.lo -MD -MP -MF .deps/packet.Tpo -c packet.c  -fPIC -DPIC -o .libs/packet.o
 depbase=`echo probe.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT probe.lo -MD -MP -MF $depbase.Tpo -c -o probe.lo probe.c &&\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT probe.lo -MD -MP -MF $depbase.Tpo -c -o probe.lo probe.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo probe_group.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -Werror -MT probe_group.lo -MD -MP -MF $depbase.Tpo -c -o probe_group.lo probe_group.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT probe.lo -MD -MP -MF .deps/probe.Tpo -c probe.c  -fPIC -DPIC -o .libs/probe.o
 cc1: all warnings being treated as errors
+depbase=`echo probe_group.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wno-error -Wall -Werror -MT probe_group.lo -MD -MP -MF $depbase.Tpo -c -o probe_group.lo probe_group.c &&\
+mv -f $depbase.Tpo $depbase.Plo
 make[2]: *** [Makefile:770: network.lo] Error 1
 make[2]: *** Waiting for unfinished jobs....
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wall -Werror -MT probe_group.lo -MD -MP -MF .deps/probe_group.Tpo -c probe_group.c  -fPIC -DPIC -o .libs/probe_group.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT probe.lo -MD -MP -MF .deps/probe.Tpo -c probe.c  -fPIC -DPIC -o .libs/probe.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -O2 -pipe -Wno-error -Wall -Werror -MT probe_group.lo -MD -MP -MF .deps/probe_group.Tpo -c probe_group.c  -fPIC -DPIC -o .libs/probe_group.o
 make[2]: Leaving directory '/build/work/paris-traceroute/build/libparistraceroute'
 make[1]: *** [Makefile:522: all] Error 2
 make[1]: Leaving directory '/build/work/paris-traceroute/build/libparistraceroute'

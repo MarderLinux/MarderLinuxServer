@@ -1,0 +1,3 @@
+status: ok
+version: 3.1.1-1
+package: pgtcl-3.1.1-1-x86_64.emperor.tar.zst, 78906 bytes, 41 files

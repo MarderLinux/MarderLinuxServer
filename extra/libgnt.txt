@@ -4,10 +4,20 @@ failed at: build
 
 == check of the recipe
 == packages for building
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
   libxml2 2.15.4-1
-1 packages, 0.7 MB to fetch at most
+4 packages, 7.2 MB to fetch at most
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
 Fetching libxml2 2.15.4-1
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
 Installing libxml2 2.15.4-1
+No schema files found: doing nothing.
 == sources
 == build
 The Meson build system

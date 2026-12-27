@@ -1,0 +1,42 @@
+status: failed
+version: 0.5.5-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  brotli 1.2.1-1
+  libssh2 1.11.1-1
+2 packages, 0.8 MB to fetch at most
+Fetching brotli 1.2.1-1
+Fetching libssh2 1.11.1-1
+Installing brotli 1.2.1-1
+Installing libssh2 1.11.1-1
+== sources
+== build
+sed "s/%CHA_VERSION%/$(cat res/version)/g" res/chawan.html.in > res/chawan.html~
+(cd lib/chaseccomp && make)
+mv res/chawan.html~ res/chawan.html
+nim c   --nimcache:".obj/chac_cache" -o:.obj/chac src/chac.nim
+/bin/sh: line 1: nim: command not found
+make: *** [Makefile:260: .obj/chac] Error 127
+make: *** Waiting for unfinished jobs....
+make[1]: Entering directory '/build/work/chawan/build/lib/chaseccomp'
+cc -O2 -pipe -Wall -Wextra    dummy.c   -o dummy
+install -m755 adapter/tools/mancha "target/release/bin"
+./read_nr dummy > audit_nr.h~
+mv audit_nr.h~ audit_nr.h
+./gen_defs <common.chasc >chasc_defs_common.c~
+mv chasc_defs_common.c~ chasc_defs_common.c
+cc -O2 -pipe -Wall -Wextra  -E -P chasc_defs_common.c -o common.chasc.expanded
+./gen_defs <network.chasc >chasc_defs_network.c~
+./gen_defs <buffer.chasc >chasc_defs_buffer.c~
+mv chasc_defs_network.c~ chasc_defs_network.c
+mv chasc_defs_buffer.c~ chasc_defs_buffer.c
+cc -O2 -pipe -Wall -Wextra  -E -P chasc_defs_network.c -o network.chasc.expanded
+cc -O2 -pipe -Wall -Wextra  -E -P chasc_defs_buffer.c -o buffer.chasc.expanded
+./gen_syscalls buffer.chasc.expanded chasc_buffer.h
+./gen_syscalls network.chasc.expanded chasc_network.h
+cc -O2 -pipe -Wall -Wextra   -c -o chaseccomp.o chaseccomp.c
+rm buffer.chasc.expanded network.chasc.expanded chasc_defs_common.c
+make[1]: Leaving directory '/build/work/chawan/build/lib/chaseccomp'
+emperor-build: chawan: build failed

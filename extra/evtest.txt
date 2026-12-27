@@ -1,9 +1,4 @@
-status: failed
+status: ok
 version: 1.36-1
-failed at: sources
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-wrong checksum: https://gitlab.freedesktop.org/libevdev/evtest/-/archive/evtest-1.36/evtest-evtest-1.36.tar.gz has 835f8504143f94493019afc150381b8013d9daca3fb41f71ee758d6c59f7f975
+package: evtest-1.36-1-x86_64.emperor.tar.zst, 23582 bytes, 2 files
+program: /usr/bin/evtest --version gives 0: /usr/bin/evtest 1.36

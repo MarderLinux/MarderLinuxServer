@@ -1,14 +1,7 @@
 status: failed
 version: 0.12-1
-failed at: build
+failed at: test in a clean system
 
-cc -fPIC -shared  -Iinclude  -DSEXP_USE_NTPGETTIME -DSEXP_USE_INTTYPES -Wall -g -g3 -O3 -O2 -pipe  -o lib/chibi/io/io.so lib/chibi/io/io.c -L.   -lchibi-scheme
-cc -fPIC -shared  -Iinclude  -DSEXP_USE_NTPGETTIME -DSEXP_USE_INTTYPES -Wall -g -g3 -O3 -O2 -pipe  -o lib/chibi/crypto/crypto.so lib/chibi/crypto/crypto.c -L.   -lchibi-scheme
-cc -fPIC -shared  -Iinclude  -DSEXP_USE_NTPGETTIME -DSEXP_USE_INTTYPES -Wall -g -g3 -O3 -O2 -pipe  -o lib/srfi/144/math.so lib/srfi/144/math.c -L.   -lchibi-scheme
-cc -fPIC -shared  -Iinclude  -DSEXP_USE_NTPGETTIME -DSEXP_USE_INTTYPES -Wall -g -g3 -O3 -O2 -pipe  -o lib/srfi/160/uvprims.so lib/srfi/160/uvprims.c -L.   -lchibi-scheme
-cc -fPIC -shared  -Iinclude  -DSEXP_USE_NTPGETTIME -DSEXP_USE_INTTYPES -Wall -g -g3 -O3 -O2 -pipe  -o lib/scheme/bytevector.so lib/scheme/bytevector.c -L.   -lchibi-scheme
-cc -fPIC -shared  -Iinclude  -DSEXP_USE_NTPGETTIME -DSEXP_USE_INTTYPES -Wall -g -g3 -O3 -O2 -pipe  -o lib/chibi/filesystem.so lib/chibi/filesystem.c -L.   -lchibi-scheme
-find lib/chibi/ -name \*.sld | \
  LD_LIBRARY_PATH=".:" DYLD_LIBRARY_PATH=".:" CHIBI_IGNORE_SYSTEM_PATH=1 CHIBI_MODULE_PATH=lib ./chibi-scheme tools/generate-install-meta.scm 0.12.0 > lib/.chibi.meta
 find lib/scheme/ -name \*.sld | \
  LD_LIBRARY_PATH=".:" DYLD_LIBRARY_PATH=".:" CHIBI_IGNORE_SYSTEM_PATH=1 CHIBI_MODULE_PATH=lib ./chibi-scheme tools/generate-install-meta.scm 0.12.0 > lib/.scheme.meta
@@ -121,4 +114,11 @@ make: [Makefile:426: install] Error 1 (ignored)
 make: [Makefile:427: install] Error 1 (ignored)
 [ -z "/build/work/chibi-scheme/stage" ] && LD_LIBRARY_PATH="/usr/local/lib:" DYLD_LIBRARY_PATH="/usr/local/lib:" CHIBI_MODULE_PATH="/usr/local/share/chibi:/usr/local/lib/chibi" /usr/local/bin/chibi-scheme -mchibi.snow.commands -mchibi.snow.interface -mchibi.snow.package -mchibi.snow.utils -d /build/work/chibi-scheme/stage/usr/local/share/chibi/snow.img
 make: [Makefile:428: install] Error 1 (ignored)
-emperor-build: chibi-scheme: files in /usr/local are not allowed
+/build/output/chibi-scheme-0.12-1-x86_64.emperor.tar.zst
+== test in a clean system
+  chibi-scheme 0.12-1
+1 packages, 0.0 MB to fetch at most
+Installing chibi-scheme 0.12-1
+Installed without conflicts.
+missing program: /usr/bin/snow-chibi needs /bin/sh
+Add the packages with these files to depends.

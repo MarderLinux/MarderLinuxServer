@@ -1,12 +1,4 @@
-status: failed
+status: ok
 version: 1.5-1
-failed at: sources
-
-== check of the recipe
-== packages for building
-  libvdpau 1.5-1
-1 packages, 0.1 MB to fetch at most
-Fetching libvdpau 1.5-1
-Installing libvdpau 1.5-1
-== sources
-wrong checksum: https://gitlab.freedesktop.org/vdpau/vdpauinfo/-/archive/1.5/vdpauinfo-1.5.tar.gz has fb35038a8c72e40b99aa7baa62795b69c5827ea6cc0a7bfea0fe3fc7c9768530
+package: vdpauinfo-1.5-1-x86_64.emperor.tar.zst, 9890 bytes, 2 files
+program: /usr/bin/vdpauinfo --version gives 255: /usr/bin/vdpauinfo: unrecognized option '--version'

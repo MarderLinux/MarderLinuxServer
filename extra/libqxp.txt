@@ -2,9 +2,9 @@ status: failed
 version: 0.0.3-1
 failed at: build
 
-== check of the recipe
-== packages for building
-Already installed.
+Installing icu 78.3-1
+Installing boost 1.92.0-2
+Installing librevenge 0.0.6-3
 == sources
 == build
 checking for a BSD-compatible install... /usr/bin/install -c

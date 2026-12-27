@@ -1,0 +1,124 @@
+status: failed
+version: 0git20250117-1
+failed at: build
+
+      |                                               ^
+bsnes/gb/Core/save_state.c:641:47: warning: multi-character character constant [-Wmultichar]
+  641 |             bess_core.full_model = BE32('SP  '); break;
+      |                                               ^
+bsnes/gb/Core/save_state.c:645:47: warning: multi-character character constant [-Wmultichar]
+  645 |             bess_core.full_model = BE32('S2  '); break;
+      |                                               ^
+bsnes/gb/Core/save_state.c:648:64: warning: multi-character character constant [-Wmultichar]
+  648 |         case GB_MODEL_CGB_C: bess_core.full_model = BE32('CCC '); break;
+      |                                                                ^
+bsnes/gb/Core/save_state.c:649:64: warning: multi-character character constant [-Wmultichar]
+  649 |         case GB_MODEL_CGB_E: bess_core.full_model = BE32('CCE '); break;
+      |                                                                ^
+bsnes/gb/Core/save_state.c:650:62: warning: multi-character character constant [-Wmultichar]
+  650 |         case GB_MODEL_AGB: bess_core.full_model = BE32('CA  '); break; // SameBoy doesn't emulate a specific AGB revision yet
+      |                                                              ^
+bsnes/gb/Core/save_state.c:692:50: warning: multi-character character constant [-Wmultichar]
+  692 |     bess_xoam.header = (BESS_block_t){BE32('XOAM'), LE32(sizeof(bess_xoam) - sizeof(bess_xoam.header))};
+      |                                                  ^
+bsnes/gb/Core/save_state.c:705:58: warning: multi-character character constant [-Wmultichar]
+  705 |             bess_tpp1.header = (BESS_block_t){BE32('TPP1'), LE32(sizeof(bess_tpp1) - sizeof(bess_tpp1.header))};
+      |                                                          ^
+bsnes/gb/Core/save_state.c:720:57: warning: multi-character character constant [-Wmultichar]
+  720 |             bess_rtc.header = (BESS_block_t){BE32('RTC '), LE32(sizeof(bess_rtc) - sizeof(bess_rtc.header))};
+      |                                                         ^
+bsnes/gb/Core/save_state.c:738:58: warning: multi-character character constant [-Wmultichar]
+  738 |             bess_huc3.header = (BESS_block_t){BE32('HUC3'), LE32(sizeof(bess_huc3) - sizeof(bess_huc3.header))};
+      |                                                          ^
+bsnes/gb/Core/save_state.c:761:48: warning: multi-character character constant [-Wmultichar]
+  761 |             BESS_SGB_t bess_sgb = {{BE32('SGB '), LE32(sizeof(bess_sgb) - sizeof(bess_sgb.header))}, };
+      |                                                ^
+bsnes/gb/Core/save_state.c:788:54: warning: multi-character character constant [-Wmultichar]
+  788 |     static const BESS_block_t bess_end = {BE32('END '), 0};
+      |                                                      ^
+bsnes/gb/Core/save_state.c: In function 'load_bess_save':
+bsnes/gb/Core/save_state.c:904:36: warning: multi-character character constant [-Wmultichar]
+  904 |     if (footer.magic != BE32('BESS')) {
+      |                                    ^
+bsnes/gb/Core/save_state.c:925:29: warning: multi-character character constant [-Wmultichar]
+  925 |             case BE32('CORE'):
+      |                             ^
+bsnes/gb/Core/save_state.c:1040:29: warning: multi-character character constant [-Wmultichar]
+ 1040 |             case BE32('NAME'):
+      |                             ^
+bsnes/gb/Core/save_state.c:1048:29: warning: multi-character character constant [-Wmultichar]
+ 1048 |             case BE32('INFO'): {
+      |                             ^
+bsnes/gb/Core/save_state.c:1065:29: warning: multi-character character constant [-Wmultichar]
+ 1065 |             case BE32('XOAM'):
+      |                             ^
+bsnes/gb/Core/save_state.c:1070:29: warning: multi-character character constant [-Wmultichar]
+ 1070 |             case BE32('MBC '):
+      |                             ^
+bsnes/gb/Core/save_state.c:1082:29: warning: multi-character character constant [-Wmultichar]
+ 1082 |             case BE32('RTC '):
+      |                             ^
+bsnes/gb/Core/save_state.c:1103:29: warning: multi-character character constant [-Wmultichar]
+ 1103 |             case BE32('HUC3'):
+      |                             ^
+bsnes/gb/Core/save_state.c:1118:29: warning: multi-character character constant [-Wmultichar]
+ 1118 |             case BE32('TPP1'):
+      |                             ^
+bsnes/gb/Core/save_state.c:1133:29: warning: multi-character character constant [-Wmultichar]
+ 1133 |             case BE32('SGB '):
+      |                             ^
+bsnes/gb/Core/save_state.c:1145:29: warning: multi-character character constant [-Wmultichar]
+ 1145 |             case BE32('END '):
+      |                             ^
+bsnes/gb/Core/save_state.c: In function 'GB_is_save_state':
+bsnes/gb/Core/save_state.c:1352:29: warning: multi-character character constant [-Wmultichar]
+ 1352 |     if (magic == BE32('BESS')) {
+      |                             ^
+cc -c -o bsnes/gb/Core/sgb.o bsnes/gb/Core/sgb.c -O3  -fPIC  -I. -I./bsnes -I./bsnes/gb -I./bsnes/sfc  -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized  -Wno-strict-aliasing  -DSTDC_HEADERS -D__STDC_LIMIT_MACROS -D__LIBRETRO__ -DSFC_LAGFIX -DGB_INTERNAL -DGB_DISABLE_DEBUGGER -DGB_DISABLE_CHEATS   -DGB_VERSION=\"0.14.7\"
+In file included from bsnes/gb/Core/gb.h:9,
+                 from bsnes/gb/Core/sgb.c:1:
+bsnes/gb/Core/save_state.h: In function 'state_magic':
+bsnes/gb/Core/save_state.h:34:35: warning: multi-character character constant [-Wmultichar]
+   34 |     if (sizeof(bool) == 1) return 'SAME';
+      |                                   ^~~~~~
+bsnes/gb/Core/save_state.h:35:12: warning: multi-character character constant [-Wmultichar]
+   35 |     return 'S4ME';
+      |            ^~~~~~
+cc -c -o bsnes/gb/Core/sm83_cpu.o bsnes/gb/Core/sm83_cpu.c -O3  -fPIC  -I. -I./bsnes -I./bsnes/gb -I./bsnes/sfc  -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized  -Wno-strict-aliasing  -DSTDC_HEADERS -D__STDC_LIMIT_MACROS -D__LIBRETRO__ -DSFC_LAGFIX -DGB_INTERNAL -DGB_DISABLE_DEBUGGER -DGB_DISABLE_CHEATS   -DGB_VERSION=\"0.14.7\"
+In file included from bsnes/gb/Core/gb.h:9,
+                 from bsnes/gb/Core/sm83_cpu.c:4:
+bsnes/gb/Core/save_state.h: In function 'state_magic':
+bsnes/gb/Core/save_state.h:34:35: warning: multi-character character constant [-Wmultichar]
+   34 |     if (sizeof(bool) == 1) return 'SAME';
+      |                                   ^~~~~~
+bsnes/gb/Core/save_state.h:35:12: warning: multi-character character constant [-Wmultichar]
+   35 |     return 'S4ME';
+      |            ^~~~~~
+bsnes/gb/Core/sm83_cpu.c: In function 'rlc_r':
+bsnes/gb/Core/sm83_cpu.c:1357:17: warning: '<<' in boolean context, did you mean '<'? [-Wint-in-bool-context]
+ 1357 |     if (!(value << 1)) {
+      |          ~~~~~~~^~~~~
+cc -c -o bsnes/gb/Core/symbol_hash.o bsnes/gb/Core/symbol_hash.c -O3  -fPIC  -I. -I./bsnes -I./bsnes/gb -I./bsnes/sfc  -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized  -Wno-strict-aliasing  -DSTDC_HEADERS -D__STDC_LIMIT_MACROS -D__LIBRETRO__ -DSFC_LAGFIX -DGB_INTERNAL -DGB_DISABLE_DEBUGGER -DGB_DISABLE_CHEATS   -DGB_VERSION=\"0.14.7\"
+In file included from bsnes/gb/Core/gb.h:9,
+                 from bsnes/gb/Core/symbol_hash.c:1:
+bsnes/gb/Core/save_state.h: In function 'state_magic':
+bsnes/gb/Core/save_state.h:34:35: warning: multi-character character constant [-Wmultichar]
+   34 |     if (sizeof(bool) == 1) return 'SAME';
+      |                                   ^~~~~~
+bsnes/gb/Core/save_state.h:35:12: warning: multi-character character constant [-Wmultichar]
+   35 |     return 'S4ME';
+      |            ^~~~~~
+cc -c -o bsnes/gb/Core/timing.o bsnes/gb/Core/timing.c -O3  -fPIC  -I. -I./bsnes -I./bsnes/gb -I./bsnes/sfc  -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized  -Wno-strict-aliasing  -DSTDC_HEADERS -D__STDC_LIMIT_MACROS -D__LIBRETRO__ -DSFC_LAGFIX -DGB_INTERNAL -DGB_DISABLE_DEBUGGER -DGB_DISABLE_CHEATS   -DGB_VERSION=\"0.14.7\"
+In file included from bsnes/gb/Core/gb.h:9,
+                 from bsnes/gb/Core/timing.c:1:
+bsnes/gb/Core/save_state.h: In function 'state_magic':
+bsnes/gb/Core/save_state.h:34:35: warning: multi-character character constant [-Wmultichar]
+   34 |     if (sizeof(bool) == 1) return 'SAME';
+      |                                   ^~~~~~
+bsnes/gb/Core/save_state.h:35:12: warning: multi-character character constant [-Wmultichar]
+   35 |     return 'S4ME';
+      |            ^~~~~~
+g++ -o bsnes_libretro.so bsnes/target-libretro/program.o bsnes/target-libretro/libretro.o bsnes/emulator/emulator.o bsnes/filter/filter.o bsnes/lzma/lzma.o bsnes/sfc/interface/interface.o bsnes/sfc/system/system.o bsnes/sfc/controller/controller.o bsnes/sfc/cartridge/cartridge.o bsnes/sfc/memory/memory.o bsnes/sfc/cpu/cpu.o bsnes/sfc/smp/smp.o bsnes/sfc/dsp/dsp.o bsnes/sfc/ppu/ppu.o bsnes/sfc/ppu-
+fatal: not a git repository (or any of the parent directories): .git
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: libretro-bsnes: build failed

@@ -1,0 +1,3 @@
+status: ok
+version: 0.6.8-1
+package: hyprlang-0.6.8-1-x86_64.emperor.tar.zst, 140084 bytes, 5 files

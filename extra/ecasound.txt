@@ -1,124 +1,13 @@
-status: failed
+status: ok
 version: 2.9.3-1
-failed at: test in a clean system
-
-make[1]: Leaving directory '/build/work/ecasound/build/pyecasound'
-Making install in rubyecasound
-make[1]: Entering directory '/build/work/ecasound/build/rubyecasound'
-make[2]: Entering directory '/build/work/ecasound/build/rubyecasound'
-make  install-exec-hook
-make[2]: Nothing to be done for 'install-data-am'.
-make[3]: Entering directory '/build/work/ecasound/build/rubyecasound'
-make[3]: Nothing to be done for 'install-exec-hook'.
-make[3]: Leaving directory '/build/work/ecasound/build/rubyecasound'
-make[2]: Leaving directory '/build/work/ecasound/build/rubyecasound'
-make[1]: Leaving directory '/build/work/ecasound/build/rubyecasound'
-Making install in ecatools
-make[1]: Entering directory '/build/work/ecasound/build/ecatools'
-make[2]: Entering directory '/build/work/ecasound/build/ecatools'
-test -z "/usr/bin" || mkdir -p -- "/build/work/ecasound/stage/usr/bin"
-test -z "/usr/bin" || mkdir -p -- "/build/work/ecasound/stage/usr/bin"
-make[2]: Nothing to be done for 'install-data-am'.
- /usr/bin/install -c 'ecamonitor' '/build/work/ecasound/stage/usr/bin/ecamonitor'
-  /bin/sh ../libtool --mode=install /usr/bin/install -c 'ecaconvert' '/build/work/ecasound/stage/usr/bin/ecaconvert'
-libtool: install: /usr/bin/install -c ecaconvert /build/work/ecasound/stage/usr/bin/ecaconvert
-  /bin/sh ../libtool --mode=install /usr/bin/install -c 'ecafixdc' '/build/work/ecasound/stage/usr/bin/ecafixdc'
-libtool: install: /usr/bin/install -c ecafixdc /build/work/ecasound/stage/usr/bin/ecafixdc
-  /bin/sh ../libtool --mode=install /usr/bin/install -c 'ecalength' '/build/work/ecasound/stage/usr/bin/ecalength'
-libtool: install: /usr/bin/install -c ecalength /build/work/ecasound/stage/usr/bin/ecalength
-  /bin/sh ../libtool --mode=install /usr/bin/install -c 'ecanormalize' '/build/work/ecasound/stage/usr/bin/ecanormalize'
-libtool: install: /usr/bin/install -c ecanormalize /build/work/ecasound/stage/usr/bin/ecanormalize
-  /bin/sh ../libtool --mode=install /usr/bin/install -c 'ecaplay' '/build/work/ecasound/stage/usr/bin/ecaplay'
-libtool: install: /usr/bin/install -c ecaplay /build/work/ecasound/stage/usr/bin/ecaplay
-  /bin/sh ../libtool --mode=install /usr/bin/install -c 'ecasignalview' '/build/work/ecasound/stage/usr/bin/ecasignalview'
-libtool: install: /usr/bin/install -c ecasignalview /build/work/ecasound/stage/usr/bin/ecasignalview
-make[2]: Leaving directory '/build/work/ecasound/build/ecatools'
-make[1]: Leaving directory '/build/work/ecasound/build/ecatools'
-Making install in Documentation
-make[1]: Entering directory '/build/work/ecasound/build/Documentation'
-Making install in users_guide
-make[2]: Entering directory '/build/work/ecasound/build/Documentation/users_guide'
-make[3]: Entering directory '/build/work/ecasound/build/Documentation/users_guide'
-make[3]: Nothing to be done for 'install-exec-am'.
-make[3]: Nothing to be done for 'install-data-am'.
-make[3]: Leaving directory '/build/work/ecasound/build/Documentation/users_guide'
-make[2]: Leaving directory '/build/work/ecasound/build/Documentation/users_guide'
-Making install in programmers_guide
-make[2]: Entering directory '/build/work/ecasound/build/Documentation/programmers_guide'
-make[3]: Entering directory '/build/work/ecasound/build/Documentation/programmers_guide'
-make[3]: Nothing to be done for 'install-exec-am'.
-make[3]: Nothing to be done for 'install-data-am'.
-make[3]: Leaving directory '/build/work/ecasound/build/Documentation/programmers_guide'
-make[2]: Leaving directory '/build/work/ecasound/build/Documentation/programmers_guide'
-make[2]: Entering directory '/build/work/ecasound/build/Documentation'
-make[3]: Entering directory '/build/work/ecasound/build/Documentation'
-make[3]: Nothing to be done for 'install-exec-am'.
-mkdir -p /build/work/ecasound/stage/usr/share/man/man1
-mkdir -p /build/work/ecasound/stage/usr/share/man/man5
-for f in ecasound.1 ecasound-iam.1 ecatools.1 ecaconvert.1 ecafixdc.1 ecalength.1 ecaplay.1 ecamonitor.1 ecanormalize.1 ecasignalview.1 ; do if test -f $f ; then cp -v $f /build/work/ecasound/stage/usr/share/man/man1/; fi ; done 
-'ecasound.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecasound.1'
-'ecasound-iam.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecasound-iam.1'
-'ecatools.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecatools.1'
-'ecaconvert.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecaconvert.1'
-'ecafixdc.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecafixdc.1'
-'ecalength.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecalength.1'
-'ecaplay.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecaplay.1'
-'ecamonitor.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecamonitor.1'
-'ecanormalize.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecanormalize.1'
-'ecasignalview.1' -> '/build/work/ecasound/stage/usr/share/man/man1/ecasignalview.1'
-for f in ecasoundrc.5 ; do if test -f $f ; then cp -v $f /build/work/ecasound/stage/usr/share/man/man5/; fi ; done
-'ecasoundrc.5' -> '/build/work/ecasound/stage/usr/share/man/man5/ecasoundrc.5'
-make[3]: Leaving directory '/build/work/ecasound/build/Documentation'
-make[2]: Leaving directory '/build/work/ecasound/build/Documentation'
-make[1]: Leaving directory '/build/work/ecasound/build/Documentation'
-Making install in examples
-make[1]: Entering directory '/build/work/ecasound/build/examples'
-make[2]: Entering directory '/build/work/ecasound/build/examples'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/ecasound/build/examples'
-make[1]: Leaving directory '/build/work/ecasound/build/examples'
-make[1]: Entering directory '/build/work/ecasound/build'
-make[2]: Entering directory '/build/work/ecasound/build'
-make[2]: Nothing to be done for 'install-exec-am'.
-sed -e "s%[@]VERSION[@]%2.9.3%" \
-            -e "s%[@]prefix[@]%/usr%" \
-            -e "s%[@]pkgdatadir[@]%/usr/share/ecasound%" \
-            < ./ecasoundrc.in > ecasoundrc 
-/usr/bin/install -c -d /build/work/ecasound/stage/usr/share/ecasound
-/usr/bin/install -c -m 644 ./ecasoundrc /build/work/ecasound/stage/usr/share/ecasound/ecasoundrc
-/usr/bin/install -c -m 644 ./effect_presets /build/work/ecasound/stage/usr/share/ecasound/effect_presets
-/usr/bin/install -c -m 644 ./ecatools/ecasound.el /build/work/ecasound/stage/usr/share/ecasound/ecasound.el
-/usr/bin/install -c -m 644 ./generic_oscillators /build/work/ecasound/stage/usr/share/ecasound/generic_oscillators
-make[2]: Leaving directory '/build/work/ecasound/build'
-make[1]: Leaving directory '/build/work/ecasound/build'
-/build/output/ecasound-2.9.3-1-x86_64.emperor.tar.zst
-== test in a clean system
-  alsa-topology-conf 1.2.5.1-1
-  alsa-ucm-conf 1.2.16.1-1
-  alsa-lib 1.2.16.1-1
-  gcc-libs 16.2.0-1
-  ncurses 6.6-1
-  lame 3.100-1
-  libsamplerate 0.2.2-1
-  libsndfile 1.2.2-1
-  mpg123 1.33.7-1
-  readline 8.3-2
-  ecasound 2.9.3-1
-11 packages, 5.9 MB to fetch at most
-Installing alsa-topology-conf 1.2.5.1-1
-Installing alsa-ucm-conf 1.2.16.1-1
-Installing alsa-lib 1.2.16.1-1
-Installing gcc-libs 16.2.0-1
-Installing ncurses 6.6-1
-Installing lame 3.100-1
-Installing libsamplerate 0.2.2-1
-Installing libsndfile 1.2.2-1
-Installing mpg123 1.33.7-1
-Installing readline 8.3-2
-Installing ecasound 2.9.3-1
-Installed without conflicts.
-missing program: /usr/bin/ecamonitor needs /usr/bin/python
-missing program: /usr/bin/libecasound-config needs /bin/sh
-missing program: /usr/bin/libecasoundc-config needs /bin/sh
-Add the packages with these files to depends.
+package: ecasound-2.9.3-1-x86_64.emperor.tar.zst, 1670683 bytes, 174 files
+program: /usr/bin/ecaconvert --version gives 0: 
+program: /usr/bin/ecafixdc --version gives 0: 
+program: /usr/bin/ecalength --version gives 1: /usr/bin/ecalength: invalid option -- '-'
+program: /usr/bin/ecamonitor --version gives 127: chroot: failed to run command '/usr/bin/ecamonitor': No such file or directory (os error 2)
+program: /usr/bin/ecanormalize --version gives 0: ---
+program: /usr/bin/ecaplay --version gives 0: Ecaplay v20061206-45 (2.9.3)
+program: /usr/bin/ecasignalview --version gives 1: 
+program: /usr/bin/ecasound --version gives 1: ecasound v2.9.3
+program: /usr/bin/libecasound-config --version gives 0: 2.9.3
+program: /usr/bin/libecasoundc-config --version gives 0: 2.9.3

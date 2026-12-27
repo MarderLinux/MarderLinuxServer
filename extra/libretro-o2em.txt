@@ -7,7 +7,7 @@ failed at: build
 Already installed.
 == sources
 == build
-/bin/sh: line 1: git: command not found
+fatal: not a git repository (or any of the parent directories): .git
 cc -c -osrc/audio.o src/audio.c -O2 -pipe -O2 -DNDEBUG -fPIC  -I. -I./src -I./allegrowrapper -I./libretro-common/include  -DHAVE_VOICE -DHAVE_RWAV -D__LIBRETRO__ -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized -Wno-strict-aliasing -Wno-overflow -fno-strict-overflow
 cc -c -osrc/cpu.o src/cpu.c -O2 -pipe -O2 -DNDEBUG -fPIC  -I. -I./src -I./allegrowrapper -I./libretro-common/include  -DHAVE_VOICE -DHAVE_RWAV -D__LIBRETRO__ -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized -Wno-strict-aliasing -Wno-overflow -fno-strict-overflow
 cc -c -osrc/cset.o src/cset.c -O2 -pipe -O2 -DNDEBUG -fPIC  -I. -I./src -I./allegrowrapper -I./libretro-common/include  -DHAVE_VOICE -DHAVE_RWAV -D__LIBRETRO__ -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized -Wno-strict-aliasing -Wno-overflow -fno-strict-overflow
@@ -55,6 +55,6 @@ cc -c -olibretro-common/lists/string_list.o libretro-common/lists/string_list.c 
 cc -c -olibretro-common/memmap/memalign.o libretro-common/memmap/memalign.c -O2 -pipe -O2 -DNDEBUG -fPIC  -I. -I./src -I./allegrowrapper -I./libretro-common/include  -DHAVE_VOICE -DHAVE_RWAV -D__LIBRETRO__ -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized -Wno-strict-aliasing -Wno-overflow -fno-strict-overflow
 cc -c -ocore_audio_mixer.o core_audio_mixer.c -O2 -pipe -O2 -DNDEBUG -fPIC  -I. -I./src -I./allegrowrapper -I./libretro-common/include  -DHAVE_VOICE -DHAVE_RWAV -D__LIBRETRO__ -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitialized -Wno-strict-aliasing -Wno-overflow -fno-strict-overflow
 cc -o o2em_libretro.so src/audio.o src/cpu.o src/cset.o src/keyboard.o src/score.o src/table.o src/vdc.o src/vmachine.o src/voice.o src/vpp.o src/vpp_cset.o libretro.o allegrowrapper/wrapalleg.o src/vkeyb/ui.o src/vkeyb/vkeyb.o src/vkeyb/vkeyb_config.o src/vkeyb/vkeyb_layout.o libretro-common/compat/compat_posix_string.o libretro-common/compat/compat_snprintf.o libretro-common/compat/compat_strcas
-/bin/sh: line 1: git: command not found
+fatal: not a git repository (or any of the parent directories): .git
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-o2em: build failed

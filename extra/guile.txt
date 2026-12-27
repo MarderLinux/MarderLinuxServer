@@ -1,0 +1,124 @@
+status: failed
+version: 3.0.9-1
+failed at: build
+
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |   ^~~~~~
+jit.c:2046:3: note: in expansion of macro 'ASSERT_HAS_REGISTER_STATE'
+ 2046 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+jit.c: In function 'compile_assert_nargs_ee_locals':
+jit.c:2137:61: error: macro 'unreachable' passed 1 arguments, but takes just 0
+ 2137 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |                                                             ^
+/usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/include/stddef.h:468:9: note: macro 'unreachable' defined here
+  468 | #define unreachable() (__builtin_unreachable ())
+      |         ^~~~~~~~~~~
+jit.c:385:11: error: 'unreachable' undeclared (first use in this function)
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |           ^~~~~~~~~~~
+../config.h:1962:34: note: in definition of macro '__builtin_expect'
+ 1962 | # define __builtin_expect(e, c) (e)
+      |                                  ^
+jit.c:326:12: note: in expansion of macro 'SCM_UNLIKELY'
+  326 |   do { if (SCM_UNLIKELY (!(x))) DIE ("assertion failed"); } while (0)
+      |            ^~~~~~~~~~~~
+jit.c:385:3: note: in expansion of macro 'ASSERT'
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |   ^~~~~~
+jit.c:2137:3: note: in expansion of macro 'ASSERT_HAS_REGISTER_STATE'
+ 2137 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+jit.c:385:11: note: 'unreachable' is a function-like macro and might be used incorrectly
+../config.h:1962:34: note: in definition of macro '__builtin_expect'
+ 1962 | # define __builtin_expect(e, c) (e)
+      |                                  ^
+jit.c:326:12: note: in expansion of macro 'SCM_UNLIKELY'
+  326 |   do { if (SCM_UNLIKELY (!(x))) DIE ("assertion failed"); } while (0)
+      |            ^~~~~~~~~~~~
+jit.c:385:3: note: in expansion of macro 'ASSERT'
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |   ^~~~~~
+jit.c:2137:3: note: in expansion of macro 'ASSERT_HAS_REGISTER_STATE'
+ 2137 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+jit.c: In function 'compile_bind_optionals':
+jit.c:2271:61: error: macro 'unreachable' passed 1 arguments, but takes just 0
+ 2271 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |                                                             ^
+/usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/include/stddef.h:468:9: note: macro 'unreachable' defined here
+  468 | #define unreachable() (__builtin_unreachable ())
+      |         ^~~~~~~~~~~
+jit.c:385:11: error: 'unreachable' undeclared (first use in this function)
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |           ^~~~~~~~~~~
+../config.h:1962:34: note: in definition of macro '__builtin_expect'
+ 1962 | # define __builtin_expect(e, c) (e)
+      |                                  ^
+jit.c:326:12: note: in expansion of macro 'SCM_UNLIKELY'
+  326 |   do { if (SCM_UNLIKELY (!(x))) DIE ("assertion failed"); } while (0)
+      |            ^~~~~~~~~~~~
+jit.c:385:3: note: in expansion of macro 'ASSERT'
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |   ^~~~~~
+jit.c:2271:3: note: in expansion of macro 'ASSERT_HAS_REGISTER_STATE'
+ 2271 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+jit.c:385:11: note: 'unreachable' is a function-like macro and might be used incorrectly
+../config.h:1962:34: note: in definition of macro '__builtin_expect'
+ 1962 | # define __builtin_expect(e, c) (e)
+      |                                  ^
+jit.c:326:12: note: in expansion of macro 'SCM_UNLIKELY'
+  326 |   do { if (SCM_UNLIKELY (!(x))) DIE ("assertion failed"); } while (0)
+      |            ^~~~~~~~~~~~
+jit.c:385:3: note: in expansion of macro 'ASSERT'
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |   ^~~~~~
+jit.c:2271:3: note: in expansion of macro 'ASSERT_HAS_REGISTER_STATE'
+ 2271 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+jit.c: In function 'compile_check_positional_arguments':
+jit.c:4221:61: error: macro 'unreachable' passed 1 arguments, but takes just 0
+ 4221 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |                                                             ^
+/usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/include/stddef.h:468:9: note: macro 'unreachable' defined here
+  468 | #define unreachable() (__builtin_unreachable ())
+      |         ^~~~~~~~~~~
+jit.c:385:11: error: 'unreachable' undeclared (first use in this function)
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |           ^~~~~~~~~~~
+../config.h:1962:34: note: in definition of macro '__builtin_expect'
+ 1962 | # define __builtin_expect(e, c) (e)
+      |                                  ^
+jit.c:326:12: note: in expansion of macro 'SCM_UNLIKELY'
+  326 |   do { if (SCM_UNLIKELY (!(x))) DIE ("assertion failed"); } while (0)
+      |            ^~~~~~~~~~~~
+jit.c:385:3: note: in expansion of macro 'ASSERT'
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |   ^~~~~~
+jit.c:4221:3: note: in expansion of macro 'ASSERT_HAS_REGISTER_STATE'
+ 4221 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+jit.c:385:11: note: 'unreachable' is a function-like macro and might be used incorrectly
+../config.h:1962:34: note: in definition of macro '__builtin_expect'
+ 1962 | # define __builtin_expect(e, c) (e)
+      |                                  ^
+jit.c:326:12: note: in expansion of macro 'SCM_UNLIKELY'
+  326 |   do { if (SCM_UNLIKELY (!(x))) DIE ("assertion failed"); } while (0)
+      |            ^~~~~~~~~~~~
+jit.c:385:3: note: in expansion of macro 'ASSERT'
+  385 |   ASSERT (unreachable (j) || has_register_state (j, state));
+      |   ^~~~~~
+jit.c:4221:3: note: in expansion of macro 'ASSERT_HAS_REGISTER_STATE'
+ 4221 |   ASSERT_HAS_REGISTER_STATE (FP_IN_REGISTER | SP_IN_REGISTER);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+  CC       libguile_3.0_la-list.lo
+make[3]: *** [Makefile:3425: libguile_3.0_la-jit.lo] Error 1
+make[3]: *** Waiting for unfinished jobs....
+make[3]: Leaving directory '/build/work/guile/build/libguile'
+make[2]: *** [Makefile:2725: all] Error 2
+make[2]: Leaving directory '/build/work/guile/build/libguile'
+make[1]: *** [Makefile:2152: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/guile/build'
+make: *** [Makefile:2038: all] Error 2
+emperor-build: guile: build failed

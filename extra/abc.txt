@@ -1,0 +1,124 @@
+status: failed
+version: 0git20260802-1
+failed at: build
+
+`` Compiling: /src/bdd/cudd/cuddBddAbs.c
+`` Compiling: /src/bdd/cudd/cuddBddCorr.c
+`` Compiling: /src/bdd/cudd/cuddBddIte.c
+`` Compiling: /src/bdd/cudd/cuddBridge.c
+`` Compiling: /src/bdd/cudd/cuddCache.c
+`` Compiling: /src/bdd/cudd/cuddCheck.c
+`` Compiling: /src/bdd/cudd/cuddClip.c
+`` Compiling: /src/bdd/cudd/cuddCof.c
+`` Compiling: /src/bdd/cudd/cuddCompose.c
+`` Compiling: /src/bdd/cudd/cuddDecomp.c
+`` Compiling: /src/bdd/cudd/cuddEssent.c
+`` Compiling: /src/bdd/cudd/cuddExact.c
+`` Compiling: /src/bdd/cudd/cuddExport.c
+`` Compiling: /src/bdd/cudd/cuddGenCof.c
+`` Compiling: /src/bdd/cudd/cuddGenetic.c
+`` Compiling: /src/bdd/cudd/cuddGroup.c
+`` Compiling: /src/bdd/cudd/cuddHarwell.c
+`` Compiling: /src/bdd/cudd/cuddInit.c
+`` Compiling: /src/bdd/cudd/cuddInteract.c
+`` Compiling: /src/bdd/cudd/cuddLCache.c
+`` Compiling: /src/bdd/cudd/cuddLevelQ.c
+`` Compiling: /src/bdd/cudd/cuddLinear.c
+`` Compiling: /src/bdd/cudd/cuddLiteral.c
+`` Compiling: /src/bdd/cudd/cuddMatMult.c
+`` Compiling: /src/bdd/cudd/cuddPriority.c
+`` Compiling: /src/bdd/cudd/cuddRead.c
+`` Compiling: /src/bdd/cudd/cuddRef.c
+`` Compiling: /src/bdd/cudd/cuddReorder.c
+`` Compiling: /src/bdd/cudd/cuddSat.c
+`` Compiling: /src/bdd/cudd/cuddSign.c
+`` Compiling: /src/bdd/cudd/cuddSolve.c
+`` Compiling: /src/bdd/cudd/cuddSplit.c
+`` Compiling: /src/bdd/cudd/cuddSubsetHB.c
+`` Compiling: /src/bdd/cudd/cuddSubsetSP.c
+`` Compiling: /src/bdd/cudd/cuddSymmetry.c
+`` Compiling: /src/bdd/cudd/cuddTable.c
+`` Compiling: /src/bdd/cudd/cuddUtil.c
+`` Compiling: /src/bdd/cudd/cuddWindow.c
+`` Compiling: /src/bdd/cudd/cuddZddCount.c
+`` Compiling: /src/bdd/cudd/cuddZddFuncs.c
+`` Compiling: /src/bdd/cudd/cuddZddGroup.c
+`` Compiling: /src/bdd/cudd/cuddZddIsop.c
+`` Compiling: /src/bdd/cudd/cuddZddLin.c
+`` Compiling: /src/bdd/cudd/cuddZddMisc.c
+`` Compiling: /src/bdd/cudd/cuddZddPort.c
+`` Compiling: /src/bdd/cudd/cuddZddReord.c
+`` Compiling: /src/bdd/cudd/cuddZddSetop.c
+`` Compiling: /src/bdd/cudd/cuddZddSymm.c
+`` Compiling: /src/bdd/cudd/cuddZddUtil.c
+`` Compiling: /src/bdd/extrab/extraBddAuto.c
+`` Compiling: /src/bdd/extrab/extraBddCas.c
+`` Compiling: /src/bdd/extrab/extraBddImage.c
+`` Compiling: /src/bdd/extrab/extraBddKmap.c
+`` Compiling: /src/bdd/extrab/extraBddMaxMin.c
+`` Compiling: /src/bdd/extrab/extraBddMisc.c
+`` Compiling: /src/bdd/extrab/extraBddSet.c
+`` Compiling: /src/bdd/extrab/extraBddSymm.c
+`` Compiling: /src/bdd/extrab/extraBddThresh.c
+`` Compiling: /src/bdd/extrab/extraBddTime.c
+`` Compiling: /src/bdd/extrab/extraBddUnate.c
+`` Compiling: /src/bdd/dsd/dsdApi.c
+`` Compiling: /src/bdd/dsd/dsdCheck.c
+`` Compiling: /src/bdd/dsd/dsdLocal.c
+`` Compiling: /src/bdd/dsd/dsdMan.c
+`` Compiling: /src/bdd/dsd/dsdProc.c
+`` Compiling: /src/bdd/dsd/dsdTree.c
+`` Compiling: /src/bdd/epd/epd.c
+`` Compiling: /src/bdd/mtr/mtrBasic.c
+`` Compiling: /src/bdd/mtr/mtrGroup.c
+`` Compiling: /src/bdd/reo/reoApi.c
+`` Compiling: /src/bdd/reo/reoCore.c
+`` Compiling: /src/bdd/reo/reoProfile.c
+`` Compiling: /src/bdd/reo/reoShuffle.c
+`` Compiling: /src/bdd/reo/reoSift.c
+`` Compiling: /src/bdd/reo/reoSwap.c
+`` Compiling: /src/bdd/reo/reoTransfer.c
+`` Compiling: /src/bdd/reo/reoUnits.c
+`` Compiling: /src/bdd/cas/casCore.c
+`` Compiling: /src/bdd/cas/casDec.c
+`` Compiling: /src/bdd/bbr/bbrCex.c
+`` Compiling: /src/bdd/bbr/bbrImage.c
+`` Compiling: /src/bdd/bbr/bbrNtbdd.c
+`` Compiling: /src/bdd/bbr/bbrReach.c
+`` Compiling: /src/bdd/llb/llb1Cluster.c
+`` Compiling: /src/bdd/llb/llb1Constr.c
+`` Compiling: /src/bdd/llb/llb1Core.c
+`` Compiling: /src/bdd/llb/llb1Group.c
+`` Compiling: /src/bdd/llb/llb1Hint.c
+`` Compiling: /src/bdd/llb/llb1Man.c
+`` Compiling: /src/bdd/llb/llb1Matrix.c
+`` Compiling: /src/bdd/llb/llb1Pivot.c
+`` Compiling: /src/bdd/llb/llb1Reach.c
+`` Compiling: /src/bdd/llb/llb1Sched.c
+`` Compiling: /src/bdd/llb/llb2Bad.c
+`` Compiling: /src/bdd/llb/llb2Core.c
+`` Compiling: /src/bdd/llb/llb2Driver.c
+`` Compiling: /src/bdd/llb/llb2Dump.c
+src/bdd/llb/llb2Dump.c: In function 'Llb_ManDumpReached':
+src/bdd/llb/llb2Dump.c:48:25: warning: '%0*d' directive writing between 1 and 2147483647 bytes into a region of size 1998 [-Wformat-overflow=]
+   48 |     sprintf( Buffer, "%s%0*d", pPrefix, nDigits, Num );
+      |                         ^~~~
+In function 'Llb_ManGetDummyName',
+    inlined from 'Llb_ManDumpReached' at src/bdd/llb/llb2Dump.c:77:17:
+src/bdd/llb/llb2Dump.c:48:22: note: directive argument in the range [0, 2147483646]
+   48 |     sprintf( Buffer, "%s%0*d", pPrefix, nDigits, Num );
+      |                      ^~~~~~~~
+src/bdd/llb/llb2Dump.c:48:5: note: 'sprintf' output between 4 and 2147483650 bytes into a destination of size 2000
+   48 |     sprintf( Buffer, "%s%0*d", pPrefix, nDigits, Num );
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+`` Compiling: /src/bdd/llb/llb2Flow.c
+`` Compiling: /src/bdd/llb/llb2Image.c
+`` Compiling: /src/bdd/llb/llb3Image.c
+`` Compiling: /src/bdd/llb/llb3Nonlin.c
+`` Compiling: /src/bdd/llb/llb4Cex.c
+`` Compiling: /src/bdd/llb/llb4Image.c
+`` Compiling: /src/bdd/llb/llb4Nonlin.c
+`` Compiling: /src/bdd/llb/llb4Sweep.c
+`` Building binary: abc
+make: *** No rule to make target 'install'.  Stop.
+emperor-build: abc: build failed

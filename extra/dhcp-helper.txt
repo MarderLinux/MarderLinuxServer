@@ -1,19 +1,4 @@
-status: failed
+status: ok
 version: 1.2-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-patching file Makefile
-cc -O2 -pipe  -DVERSION=\"UNKNOWN\" -Wall -W dhcp-helper.c -o dhcp-helper
-dhcp-helper.c: In function 'main':
-dhcp-helper.c:119:13: warning: 'strncpy' specified bound 16 equals destination size [-Wstringop-truncation]
-  119 |             strncpy(new->name, optarg, IF_NAMESIZE);
-      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-install -d /build/work/dhcp-helper/stage/usr/sbin -d /build/work/dhcp-helper/stage/usr/man/man8
-install -m 644 dhcp-helper.8 /build/work/dhcp-helper/stage/usr/man/man8 
-install -m 755 dhcp-helper /build/work/dhcp-helper/stage/usr/sbin
-emperor-build: dhcp-helper: files in /usr/sbin are not allowed
+package: dhcp-helper-1.2-1-x86_64.emperor.tar.zst, 23521 bytes, 4 files
+program: /usr/bin/dhcp-helper --version gives 1: /usr/bin/dhcp-helper: invalid option -- '-'

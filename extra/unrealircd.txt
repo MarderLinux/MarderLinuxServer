@@ -1,0 +1,124 @@
+status: failed
+version: 6.2.8-1
+failed at: test in a clean system
+
+cd rpc; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/rpc'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/rpc'
+cd third; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/third'
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/third'
+make[3]: Leaving directory '/build/work/unrealircd/build/src/modules'
+make[2]: Leaving directory '/build/work/unrealircd/build/src'
+make[1]: Leaving directory '/build/work/unrealircd/build/src'
+
+* UnrealIRCd compiled successfully
+* YOU ARE NOT DONE YET! Run "make install" to install UnrealIRCd !
+
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/bin
+/usr/bin/install -m 0700 src/ircd /build/work/unrealircd/stage/usr/bin/unrealircd
+/usr/bin/install -m 0700 src/unrealircdctl /build/work/unrealircd/stage/usr/bin/unrealircdctl
+/usr/bin/install -m 0700 extras/unrealircd-upgrade-script /build/work/unrealircd/stage/usr/bin/unrealircd-upgrade-script
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/share/doc/unrealircd
+/usr/bin/install -m 0600 doc/Authors doc/coding-guidelines doc/tao.of.irc doc/KEYS doc/RELEASE-NOTES.md /build/work/unrealircd/stage/usr/share/doc/unrealircd
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd
+/usr/bin/install -m 0600 doc/conf/*.default.conf /build/work/unrealircd/stage/etc/unrealircd
+/usr/bin/install -m 0600 doc/conf/*.optional.conf /build/work/unrealircd/stage/etc/unrealircd
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd/aliases
+/usr/bin/install -m 0600 doc/conf/aliases/*.conf /build/work/unrealircd/stage/etc/unrealircd/aliases
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd/help
+/usr/bin/install -m 0600 doc/conf/help/*.conf /build/work/unrealircd/stage/etc/unrealircd/help
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd/examples
+/usr/bin/install -m 0600 doc/conf/examples/*.conf /build/work/unrealircd/stage/etc/unrealircd/examples
+/usr/bin/install -m 0700 unrealircd /build/work/unrealircd/stage/usr/lib/unrealircd/scripts
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/lib/unrealircd/modules
+/usr/bin/install -m 0700 src/modules/*.so /build/work/unrealircd/stage/usr/lib/unrealircd/modules
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/lib/unrealircd/modules/usermodes
+/usr/bin/install -m 0700 src/modules/usermodes/*.so /build/work/unrealircd/stage/usr/lib/unrealircd/modules/usermodes
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/lib/unrealircd/modules/chanmodes
+/usr/bin/install -m 0700 src/modules/chanmodes/*.so /build/work/unrealircd/stage/usr/lib/unrealircd/modules/chanmodes
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/lib/unrealircd/modules/extbans
+/usr/bin/install -m 0700 src/modules/extbans/*.so /build/work/unrealircd/stage/usr/lib/unrealircd/modules/extbans
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/lib/unrealircd/modules/rpc
+/usr/bin/install -m 0700 src/modules/rpc/*.so /build/work/unrealircd/stage/usr/lib/unrealircd/modules/rpc
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd/tls
+/usr/bin/install -m 0600 doc/conf/tls/curl-ca-bundle.crt /build/work/unrealircd/stage/etc/unrealircd/tls
+/usr/bin/install -m 0600 doc/conf/tls/tls.cnf /build/work/unrealircd/stage/etc/unrealircd/tls
+rm -rf /build/work/unrealircd/stage/usr/lib/unrealircd/modules/cap
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/lib/unrealircd/modules/third
+/usr/bin/install -m 0700 src/modules/third/*.so /build/work/unrealircd/stage/usr/lib/unrealircd/modules/third
+install: cannot stat 'src/modules/third/*.so': No such file or directory
+make: [Makefile:232: install] Error 1 (ignored)
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/var/lib/unrealircd/tmp
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/var/lib/unrealircd/cache
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/var/lib/unrealircd/data
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/var/log/unrealircd
+ln -s /build/work/unrealircd/build /build/work/unrealircd/stage/usr/lib/unrealircd/scripts/source
+
+* UnrealIRCd is now installed.
+* Directory layout:
+  * Configuration files: /etc/unrealircd
+  * Log files: /var/log/unrealircd
+  * Modules: /usr/lib/unrealircd/modules
+* To start/stop UnrealIRCd run: /usr/lib/unrealircd/scripts/unrealircd"
+
+* Consult the documentation online at:
+  * https://www.unrealircd.org/docs/
+  * https://www.unrealircd.org/docs/FAQ
+
+* To ensure UnrealIRCd automatically starts on system startup:
+  * Install a cron job: https://www.unrealircd.org/docs/Cron_job
+  * Or, use systemd: https://www.unrealircd.org/docs/Using_systemd_with_UnrealIRCd
+
+/build/output/unrealircd-6.2.8-1-x86_64.emperor.tar.zst
+== test in a clean system
+  argon2 20190702-1
+  gcc-libs 16.2.0-1
+  c-ares 1.34.9-1
+  openssl 3.5.10-1
+  ca-certificates 20261203-1
+  libunistring 1.5-1
+  libidn2 2.3.8-1
+  nghttp2 1.72.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  curl 8.24.0-2
+  jansson 2.15.1-1
+  libtirpc 1.3.8-1
+  libnsl 2.0.1-1
+  libsodium 1.0.22-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  unrealircd 6.2.8-1
+20 packages, 11.5 MB to fetch at most
+Installing argon2 20190702-1
+Installing gcc-libs 16.2.0-1
+Installing c-ares 1.34.9-1
+Installing openssl 3.5.10-1
+Installing ca-certificates 20261203-1
+Installing libunistring 1.5-1
+Installing libidn2 2.3.8-1
+Installing nghttp2 1.72.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing curl 8.24.0-2
+Installing jansson 2.15.1-1
+Installing libtirpc 1.3.8-1
+Installing libnsl 2.0.1-1
+Installing libsodium 1.0.22-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing unrealircd 6.2.8-1
+Installed without conflicts.
+missing library: /usr/bin/unrealircd
+/usr/bin/unrealircd: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing program: /usr/bin/unrealircd-upgrade-script needs /usr/bin/bash
+missing library: /usr/bin/unrealircdctl
+/usr/bin/unrealircdctl: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing program: /usr/lib/unrealircd/scripts/unrealircd needs /bin/sh
+Add the packages with these files to depends.

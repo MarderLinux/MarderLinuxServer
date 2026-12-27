@@ -1,0 +1,4 @@
+status: ok
+version: 1.1.0-1
+package: freealut-1.1.0-1-x86_64.emperor.tar.zst, 32557 bytes, 5 files
+program: /usr/bin/freealut-config --version gives 0: 1.1.0

@@ -1,0 +1,124 @@
+status: failed
+version: 0.9.2-1
+failed at: test in a clean system
+
+ /usr/bin/install -c -m 644 ../include/libmp3splt/mp3splt.h ../include/libmp3splt/version.h '/build/work/libmp3splt/stage/usr/include/libmp3splt/'
+libtool: install: /usr/bin/install -c .libs/libmp3splt.so.0.0.9 /build/work/libmp3splt/stage/usr/lib/libmp3splt.so.0.0.9
+libtool: install: (cd /build/work/libmp3splt/stage/usr/lib && { ln -s -f libmp3splt.so.0.0.9 libmp3splt.so.0 || { rm -f libmp3splt.so.0 && ln -s libmp3splt.so.0.0.9 libmp3splt.so.0; }; })
+libtool: install: (cd /build/work/libmp3splt/stage/usr/lib && { ln -s -f libmp3splt.so.0.0.9 libmp3splt.so || { rm -f libmp3splt.so && ln -s libmp3splt.so.0.0.9 libmp3splt.so; }; })
+libtool: install: /usr/bin/install -c .libs/libmp3splt.lai /build/work/libmp3splt/stage/usr/lib/libmp3splt.la
+libtool: install: warning: remember to run `libtool --finish /usr/lib'
+make[2]: Leaving directory '/build/work/libmp3splt/build/src'
+make[1]: Leaving directory '/build/work/libmp3splt/build/src'
+Making install in plugins
+make[1]: Entering directory '/build/work/libmp3splt/build/plugins'
+make[2]: Entering directory '/build/work/libmp3splt/build/plugins'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libmp3splt/stage/usr/lib/libmp3splt0'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libsplt_mp3.la libsplt_ogg.la '/build/work/libmp3splt/stage/usr/lib/libmp3splt0'
+libtool: install: warning: relinking `libsplt_mp3.la'
+libtool: install: (cd /build/work/libmp3splt/build/plugins; /bin/sh /build/work/libmp3splt/build/libtool  --tag CC --mode=relink gcc -O2 -pipe -O3 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -L../src -L../src/.libs -no-undefined -lm -lmp3splt -L/usr/lib -lmad -o libsplt_mp3.la -rpath /usr/lib/libmp3splt0 libsplt_mp3_la-mp3.lo libsplt_mp3_la-mp3_silence.lo libsplt_mp3_la-mp3_utils.lo libsplt_mp3_la-
+libtool: relink: gcc -shared  -fPIC -DPIC  .libs/libsplt_mp3_la-mp3.o .libs/libsplt_mp3_la-mp3_silence.o .libs/libsplt_mp3_la-mp3_utils.o .libs/libsplt_mp3_la-silence_processors.o   -L../src -L../src/.libs -lm -L/build/work/libmp3splt/stage/usr/lib -L/usr/lib -lmp3splt -lmad -lid3tag  -O2 -O3   -Wl,-soname -Wl,libsplt_mp3.so.0 -o .libs/libsplt_mp3.so.0.0.0
+libtool: install: /usr/bin/install -c .libs/libsplt_mp3.so.0.0.0T /build/work/libmp3splt/stage/usr/lib/libmp3splt0/libsplt_mp3.so.0.0.0
+libtool: install: (cd /build/work/libmp3splt/stage/usr/lib/libmp3splt0 && { ln -s -f libsplt_mp3.so.0.0.0 libsplt_mp3.so.0 || { rm -f libsplt_mp3.so.0 && ln -s libsplt_mp3.so.0.0.0 libsplt_mp3.so.0; }; })
+libtool: install: (cd /build/work/libmp3splt/stage/usr/lib/libmp3splt0 && { ln -s -f libsplt_mp3.so.0.0.0 libsplt_mp3.so || { rm -f libsplt_mp3.so && ln -s libsplt_mp3.so.0.0.0 libsplt_mp3.so; }; })
+libtool: install: /usr/bin/install -c .libs/libsplt_mp3.lai /build/work/libmp3splt/stage/usr/lib/libmp3splt0/libsplt_mp3.la
+libtool: install: warning: relinking `libsplt_ogg.la'
+libtool: install: (cd /build/work/libmp3splt/build/plugins; /bin/sh /build/work/libmp3splt/build/libtool  --tag CC --mode=relink gcc -O2 -pipe -O3 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -L../src -L../src/.libs -no-undefined -lm -lmp3splt -lvorbisfile -L/usr/lib -lvorbis -lm -L/usr/lib -logg -o libsplt_ogg.la -rpath /usr/lib/libmp3splt0 libsplt_ogg_la-ogg.lo libsplt_ogg_la-ogg_silence.lo libspl
+libtool: relink: gcc -shared  -fPIC -DPIC  .libs/libsplt_ogg_la-ogg.o .libs/libsplt_ogg_la-ogg_silence.o .libs/libsplt_ogg_la-ogg_utils.o .libs/libsplt_ogg_la-silence_processors.o .libs/libsplt_ogg_la-ogg_new_stream_handler.o   -L../src -L../src/.libs -L/build/work/libmp3splt/stage/usr/lib -L/usr/lib -lmp3splt -lvorbisfile -lvorbis -lm -logg  -O2 -O3   -Wl,-soname -Wl,libsplt_ogg.so.0 -o .libs/lib
+libtool: install: /usr/bin/install -c .libs/libsplt_ogg.so.0.0.0T /build/work/libmp3splt/stage/usr/lib/libmp3splt0/libsplt_ogg.so.0.0.0
+libtool: install: (cd /build/work/libmp3splt/stage/usr/lib/libmp3splt0 && { ln -s -f libsplt_ogg.so.0.0.0 libsplt_ogg.so.0 || { rm -f libsplt_ogg.so.0 && ln -s libsplt_ogg.so.0.0.0 libsplt_ogg.so.0; }; })
+libtool: install: (cd /build/work/libmp3splt/stage/usr/lib/libmp3splt0 && { ln -s -f libsplt_ogg.so.0.0.0 libsplt_ogg.so || { rm -f libsplt_ogg.so && ln -s libsplt_ogg.so.0.0.0 libsplt_ogg.so; }; })
+libtool: install: /usr/bin/install -c .libs/libsplt_ogg.lai /build/work/libmp3splt/stage/usr/lib/libmp3splt0/libsplt_ogg.la
+libtool: install: warning: remember to run `libtool --finish /usr/lib/libmp3splt0'
+make[2]: Leaving directory '/build/work/libmp3splt/build/plugins'
+make[1]: Leaving directory '/build/work/libmp3splt/build/plugins'
+Making install in test
+make[1]: Entering directory '/build/work/libmp3splt/build/test'
+make[2]: Entering directory '/build/work/libmp3splt/build/test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libmp3splt/build/test'
+make[1]: Leaving directory '/build/work/libmp3splt/build/test'
+Making install in m4
+make[1]: Entering directory '/build/work/libmp3splt/build/m4'
+make[2]: Entering directory '/build/work/libmp3splt/build/m4'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libmp3splt/build/m4'
+make[1]: Leaving directory '/build/work/libmp3splt/build/m4'
+Making install in po
+make[1]: Entering directory '/build/work/libmp3splt/build/po'
+/usr/bin/mkdir -p /build/work/libmp3splt/stage/usr/share
+installing fr_FR.gmo as /build/work/libmp3splt/stage/usr/share/locale/fr_FR/LC_MESSAGES/libmp3splt0.mo
+installing de_DE.gmo as /build/work/libmp3splt/stage/usr/share/locale/de_DE/LC_MESSAGES/libmp3splt0.mo
+installing es.gmo as /build/work/libmp3splt/stage/usr/share/locale/es/LC_MESSAGES/libmp3splt0.mo
+installing cs.gmo as /build/work/libmp3splt/stage/usr/share/locale/cs/LC_MESSAGES/libmp3splt0.mo
+installing hr.gmo as /build/work/libmp3splt/stage/usr/share/locale/hr/LC_MESSAGES/libmp3splt0.mo
+if test "libmp3splt0" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/libmp3splt/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/libmp3splt/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/libmp3splt/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/build/work/libmp3splt/build/po'
+Making install in doc
+make[1]: Entering directory '/build/work/libmp3splt/build/doc'
+Making install in examples
+make[2]: Entering directory '/build/work/libmp3splt/build/doc/examples'
+make[3]: Entering directory '/build/work/libmp3splt/build/doc/examples'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libmp3splt/build/doc/examples'
+make[2]: Leaving directory '/build/work/libmp3splt/build/doc/examples'
+make[2]: Entering directory '/build/work/libmp3splt/build/doc'
+make[3]: Entering directory '/build/work/libmp3splt/build/doc'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libmp3splt/build/doc'
+make[2]: Leaving directory '/build/work/libmp3splt/build/doc'
+make[1]: Leaving directory '/build/work/libmp3splt/build/doc'
+make[1]: Entering directory '/build/work/libmp3splt/build'
+make[2]: Entering directory '/build/work/libmp3splt/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libmp3splt/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libmp3splt.pc '/build/work/libmp3splt/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/libmp3splt/build'
+make[1]: Leaving directory '/build/work/libmp3splt/build'
+/build/output/libmp3splt-0.9.2-1-x86_64.emperor.tar.zst
+== test in a clean system
+  zlib 1.4-1
+  libid3tag 0.16.4-1
+  libmad 0.15.1b-1
+  libogg 1.3.6-1
+  libvorbis 1.3.7-1
+  ncurses 6.6-1
+  bash 5.3-3
+  gcc-libs 16.2.0-1
+  pcre 8.45-1
+  libmp3splt 0.9.2-1
+10 packages, 5.3 MB to fetch at most
+Installing zlib 1.4-1
+Installing libid3tag 0.16.4-1
+Installing libmad 0.15.1b-1
+Installing libogg 1.3.6-1
+Installing libvorbis 1.3.7-1
+Installing ncurses 6.6-1
+Installing bash 5.3-3
+Installing gcc-libs 16.2.0-1
+Installing pcre 8.45-1
+Installing libmp3splt 0.9.2-1
+Installed without conflicts.
+missing library: /usr/lib/libmp3splt.so.0.0.9
+/usr/lib/libmp3splt.so.0.0.9: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmp3splt0/libsplt_mp3.so.0.0.0
+/usr/lib/libmp3splt0/libsplt_mp3.so.0.0.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmp3splt0/libsplt_ogg.so.0.0.0
+/usr/lib/libmp3splt0/libsplt_ogg.so.0.0.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

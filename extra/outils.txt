@@ -16,7 +16,6 @@ cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isr
 cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isrc/bin/md5 -D_GNU_SOURCE -D_DEFAULT_SOURCE -DNO_UTIL -D_PATH_INCLUDE="\"-I/usr/share/calendar\""  -c -o src/liboutils/arc4random.o src/liboutils/arc4random.c
 cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isrc/bin/md5 -D_GNU_SOURCE -D_DEFAULT_SOURCE -DNO_UTIL -D_PATH_INCLUDE="\"-I/usr/share/calendar\""  -c -o src/liboutils/arc4random_uniform.o src/liboutils/arc4random_uniform.c
 cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isrc/bin/md5 -D_GNU_SOURCE -D_DEFAULT_SOURCE -DNO_UTIL -D_PATH_INCLUDE="\"-I/usr/share/calendar\""  -c -o src/liboutils/getentropy_linux.o src/liboutils/getentropy_linux.c
-cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isrc/bin/md5 -D_GNU_SOURCE -D_DEFAULT_SOURCE -DNO_UTIL -D_PATH_INCLUDE="\"-I/usr/share/calendar\""  -c -o src/liboutils/explicit_bzero.o src/liboutils/explicit_bzero.c
 src/liboutils/getentropy_linux.c:23:9: warning: '_POSIX_C_SOURCE' redefined
    23 | #define _POSIX_C_SOURCE 199309L
       |         ^~~~~~~~~~~~~~~
@@ -27,6 +26,7 @@ In file included from /usr/include/bits/libc-header-start.h:33,
 /usr/include/features.h:319:10: note: this is the location of the previous definition
   319 | # define _POSIX_C_SOURCE        202405L
       |          ^~~~~~~~~~~~~~~
+cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isrc/bin/md5 -D_GNU_SOURCE -D_DEFAULT_SOURCE -DNO_UTIL -D_PATH_INCLUDE="\"-I/usr/share/calendar\""  -c -o src/liboutils/explicit_bzero.o src/liboutils/explicit_bzero.c
 cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isrc/bin/md5 -D_GNU_SOURCE -D_DEFAULT_SOURCE -DNO_UTIL -D_PATH_INCLUDE="\"-I/usr/share/calendar\""  -c -o src/liboutils/sha2.o src/liboutils/sha2.c
 cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isrc/bin/md5 -D_GNU_SOURCE -D_DEFAULT_SOURCE -DNO_UTIL -D_PATH_INCLUDE="\"-I/usr/share/calendar\""  -c -o src/usr.bin/lam/lam.o src/usr.bin/lam/lam.c
 cc -O2 -pipe -include src/liboutils/outils.h -isystem src/liboutils/include -Isrc/bin/md5 -D_GNU_SOURCE -D_DEFAULT_SOURCE -DNO_UTIL -D_PATH_INCLUDE="\"-I/usr/share/calendar\""  -c -o src/usr.bin/lam/utf8.o src/usr.bin/lam/utf8.c

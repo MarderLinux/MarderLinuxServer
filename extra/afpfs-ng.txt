@@ -2,46 +2,6 @@ status: failed
 version: 0.8.1-1
 failed at: build
 
-checking for working fork... yes
-checking for working vfork... (cached) yes
-checking for stdlib.h... (cached) yes
-checking for GNU libc compatible malloc... yes
-checking sys/select.h usability... yes
-checking sys/select.h presence... yes
-checking for sys/select.h... yes
-checking for sys/socket.h... (cached) yes
-checking types of arguments for select... int,fd_set *,struct timeval *
-checking for bzero... yes
-checking for gethostbyname... yes
-checking for gettimeofday... yes
-checking for inet_ntoa... yes
-checking for memset... yes
-checking for select... yes
-checking for socket... yes
-checking for strchr... yes
-checking for strerror... yes
-checking for strstr... yes
-checking for strtol... yes
-checking for gcry_cipher_open in -lgcrypt... yes
-checking for __gmpz_init in -lgmp... no
-configure: creating ./config.status
- /bin/sh ./config.status
-config.status: creating lib/Makefile
-config.status: creating fuse/Makefile
-config.status: creating cmdline/Makefile
-config.status: creating Makefile
-config.status: creating docs/Makefile
-config.status: creating config.h
-config.status: config.h is unchanged
-config.status: executing depfiles commands
-cd . && /bin/sh /build/work/afpfs-ng/build/missing --run autoheader
-aclocal.m4:14: error: this file was generated for autoconf 2.61.
-You have another version of autoconf.  If you want to use that,
-you should regenerate the build system entirely.
-aclocal.m4:14: the top level
-autom4te: error: /usr/bin/m4 failed with exit status: 63
-autoheader: error: '/usr/bin/autom4te' failed with exit status: 63
-WARNING: `autoheader' is probably too old.  You should only need it if
          you modified `acconfig.h' or `configure.ac'.  You might want
          to install the `Autoconf' and `GNU m4' packages.  Grab them
          from any GNU archive site.
@@ -54,57 +14,29 @@ make  all-recursive
 make[1]: Entering directory '/build/work/afpfs-ng/build'
 Making all in lib
 make[2]: Entering directory '/build/work/afpfs-ng/build/lib'
-/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-afp.lo -MD -MP -MF .deps/libafpclient_la-afp.Tpo -c -o libafpclient_la-afp.lo `test -f 'afp.c' || echo './'`afp.c
-/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-codepage.lo -MD -MP -MF .deps/libafpclient_la-codepage.Tpo -c -o libafpclient_la-codepage.lo `test -f 'codepage.c' || echo './'`codepage.c
-/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-did.lo -MD -MP -MF .deps/libafpclient_la-did.Tpo -c -o libafpclient_la-did.lo `test -f 'did.c' || echo './'`did.c
-/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-dsi.lo -MD -MP -MF .deps/libafpclient_la-dsi.Tpo -c -o libafpclient_la-dsi.lo `test -f 'dsi.c' || echo './'`dsi.c
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
 mkdir .libs
-mkdir .libs
-mkdir: cannot create directory '.libs': File exists
- gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-codepage.lo -MD -MP -MF .deps/libafpclient_la-codepage.Tpo -c codepage.c  -fPIC -DPIC -o .libs/libafpclient_la-codepage.o
- gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-afp.lo -MD -MP -MF .deps/libafpclient_la-afp.Tpo -c afp.c  -fPIC -DPIC -o .libs/libafpclient_la-afp.o
- gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-dsi.lo -MD -MP -MF .deps/libafpclient_la-dsi.Tpo -c dsi.c  -fPIC -DPIC -o .libs/libafpclient_la-dsi.o
- gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-did.lo -MD -MP -MF .deps/libafpclient_la-did.Tpo -c did.c  -fPIC -DPIC -o .libs/libafpclient_la-did.o
-codepage.c: In function 'convert_utf8dec_to_utf8pre':
-codepage.c:99:21: error: too many arguments to function 'UTF8toUCS2'; expected 0, have 1
-   99 |         path16dec = UTF8toUCS2(src);
-      |                     ^~~~~~~~~~ ~~~
-In file included from codepage.c:19:
-unicode.h:163:16: note: declared here
-  163 | extern char16 *UTF8toUCS2(
-      |                ^~~~~~~~~~
-codepage.c:107:32: error: too many arguments to function 'UCS2precompose'; expected 0, have 2
-  107 |                         comp = UCS2precompose(prev, c);
-      |                                ^~~~~~~~~~~~~~ ~~~~
-unicode.h:190:12: note: declared here
-  190 | extern int UCS2precompose(
-      |            ^~~~~~~~~~~~~~
-codepage.c:129:23: error: too many arguments to function 'UCS2toUTF8'; expected 0, have 1
-  129 |         pathUTF8pre = UCS2toUTF8(path16pre);
-      |                       ^~~~~~~~~~ ~~~~~~~~~
-unicode.h:175:14: note: declared here
-  175 | extern char *UCS2toUTF8(
-      |              ^~~~~~~~~~
-did.c: In function 'get_dirid':
-did.c:181:16: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  181 |         if (((p=strrchr(path,'/')))==NULL) return -1;
-      |                ^
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-afp.lo -MD -MP
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-codepage.lo -M
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-did.lo -MD -MP
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-dsi.lo -MD -MP
+afp.c: In function 'afp_server_connect':
+afp.c:668:9: warning: implicit declaration of function 'afp_server_identify'; did you mean 'afp_server_destroy'? [-Wimplicit-function-declaration]
+  668 |         afp_server_identify(server);
+      |         ^~~~~~~~~~~~~~~~~~~
+      |         afp_server_destroy
 dsi.c: In function 'dsi_opensession':
 dsi.c:92:33: warning: taking address of packed member of 'struct <anonymous>' may result in an unaligned pointer value [-Waddress-of-packed-member]
    92 |         dsi_setup_header(server,&dsi_opensession_header.dsi_header,DSI_DSIOpenSession);
       |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-make[2]: *** [Makefile:337: libafpclient_la-codepage.lo] Error 1
-make[2]: *** Waiting for unfinished jobs....
 dsi.c: In function 'dsi_getstatus_reply':
 dsi.c:481:20: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
   481 |         p=(void *)((unsigned int) server->incoming_buffer + sizeof(*reply1));
       |                    ^
-afp.c: In function 'afp_server_connect':
-afp.c:668:9: error: implicit declaration of function 'afp_server_identify'; did you mean 'afp_server_destroy'? [-Wimplicit-function-declaration]
-  668 |         afp_server_identify(server);
-      |         ^~~~~~~~~~~~~~~~~~~
-      |         afp_server_destroy
-dsi.c:531:17: error: implicit declaration of function 'convert_utf8dec_to_utf8pre' [-Wimplicit-function-declaration]
+dsi.c:531:17: warning: implicit declaration of function 'convert_utf8dec_to_utf8pre' [-Wimplicit-function-declaration]
   531 |                 convert_utf8dec_to_utf8pre(server->server_name_utf8,
       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
 dsi.c: In function 'dsi_recv':
@@ -114,9 +46,77 @@ dsi.c:765:19: warning: cast from pointer to integer of different size [-Wpointer
 dsi.c:764:40: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
   764 |                 ret = read(server->fd, (void *)
       |                                        ^
-make[2]: *** [Makefile:330: libafpclient_la-afp.lo] Error 1
-make[2]: *** [Makefile:351: libafpclient_la-dsi.lo] Error 1
+mv -f .deps/libafpclient_la-codepage.Tpo .deps/libafpclient_la-codepage.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
 mv -f .deps/libafpclient_la-did.Tpo .deps/libafpclient_la-did.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-map_def.lo -MD
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-uams.lo -MD -M
+mv -f .deps/libafpclient_la-afp.Tpo .deps/libafpclient_la-afp.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+mv -f .deps/libafpclient_la-dsi.Tpo .deps/libafpclient_la-dsi.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+mv -f .deps/libafpclient_la-map_def.Tpo .deps/libafpclient_la-map_def.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+uams.c:53:17: warning: initialization of 'int (*)(struct afp_server *, char *, char *, char *)' from incompatible pointer type 'int (*)(struct afp_server *, char *, char *)' [-Wincompatible-pointer-types]
+   53 |                 &cleartxt_passwd,NULL};
+      |                 ^
+uams.c:53:17: note: (near initialization for 'uam_cleartxt.do_server_passwd')
+uams.c:38:12: note: 'cleartxt_passwd' declared here
+   38 | static int cleartxt_passwd(struct afp_server *server, char *username,
+      |            ^~~~~~~~~~~~~~~
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-users.lo -MD -
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-uams_def.lo -M
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-unicode.lo -MD
+mv -f .deps/libafpclient_la-uams_def.Tpo .deps/libafpclient_la-uams_def.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+mv -f .deps/libafpclient_la-users.Tpo .deps/libafpclient_la-users.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+mv -f .deps/libafpclient_la-unicode.Tpo .deps/libafpclient_la-unicode.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+mv -f .deps/libafpclient_la-uams.Tpo .deps/libafpclient_la-uams.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-utils.lo -MD -
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-resource.lo -M
+resource.c: In function 'appledouble_truncate':
+resource.c:365:33: warning: implicit declaration of function 'remove_opened_fork' [-Wimplicit-function-declaration]
+  365 |                                 remove_opened_fork(volume,fp);
+      |                                 ^~~~~~~~~~~~~~~~~~
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-log.lo -MD -MP
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-client.lo -MD 
+mv -f .deps/libafpclient_la-utils.Tpo .deps/libafpclient_la-utils.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+mv -f .deps/libafpclient_la-log.Tpo .deps/libafpclient_la-log.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+mv -f .deps/libafpclient_la-client.Tpo .deps/libafpclient_la-client.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-server.lo -MD 
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-loop.lo -MD -M
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-connect.lo -MD
+server.c: In function 'afp_server_complete_connection':
+server.c:75:17: warning: implicit declaration of function 'gettimeofday' [-Wimplicit-function-declaration]
+   75 |                 gettimeofday(&tv,NULL);
+      |                 ^~~~~~~~~~~~
+mv -f .deps/libafpclient_la-resource.Tpo .deps/libafpclient_la-resource.Plo
+/bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=in
+loop.c: In function 'just_end_it_now':
+loop.c:90:21: error: 'return' with no value, in function returning non-void [-Wreturn-mismatch]
+   90 |         if (ending) return;
+      |                     ^~~~~~
+loop.c:88:8: note: declared here
+   88 | void * just_end_it_now(void * ignore)
+      |        ^~~~~~~~~~~~~~~
+make[2]: *** [Makefile:435: libafpclient_la-loop.lo] Error 1
+make[2]: *** Waiting for unfinished jobs....
+mv -f .deps/libafpclient_la-server.Tpo .deps/libafpclient_la-server.Plo
+mv -f .deps/libafpclient_la-connect.Tpo .deps/libafpclient_la-connect.Plo
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -MT libafpclient_la-midlevel.lo -M
+midlevel.c: In function 'ml_write':
+midlevel.c:735:13: warning: implicit declaration of function 'appledouble_write'; did you mean 'appledouble_utime'? [-Wimplicit-function-declaration]
+  735 |         ret=appledouble_write(volume,fp,data,size,offset,&totalwritten);
+      |             ^~~~~~~~~~~~~~~~~
+      |             appledouble_utime
+mv -f .deps/libafpclient_la-midlevel.Tpo .deps/libafpclient_la-midlevel.Plo
 make[2]: Leaving directory '/build/work/afpfs-ng/build/lib'
 make[1]: *** [Makefile:255: all-recursive] Error 1
 make[1]: Leaving directory '/build/work/afpfs-ng/build'

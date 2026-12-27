@@ -1,0 +1,123 @@
+status: failed
+version: 2.8.2-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+  libdaemon 0.14-1
+  kmod 34.4-1
+  libseccomp 2.6.2-1
+  pam 1.7.4-2
+  systemd 263-6
+  avahi 0.9rc5-2
+  json-glib 1.10.8-1
+  libnotify 0.8.9-1
+  brotli 1.2.1-1
+  libpsl 0.21.5-4
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  libgpg-error 1.62-1
+  libgcrypt 1.12.5-1
+  glib-networking 2.90.1-3
+  libsoup3 3.6.6-1
+  libgudev 238-1
+  duktape 2.7.0-1
+  polkit 128-1
+  modemmanager 1.24.2-1
+  vala 0.56.19-3
+23 packages, 20.1 MB to fetch at most
+Fetching libdaemon 0.14-1
+Fetching kmod 34.4-1
+Fetching libseccomp 2.6.2-1
+Fetching pam 1.7.4-2
+Fetching systemd 263-6
+Fetching avahi 0.9rc5-2
+Fetching json-glib 1.10.8-1
+Fetching libnotify 0.8.9-1
+Fetching brotli 1.2.1-1
+Fetching libpsl 0.21.5-4
+Fetching gmp 6.3.0-1
+Fetching libtasn1 4.21.0-1
+Fetching nettle 4.0-1
+Fetching gnutls 3.8.14-1
+Fetching libgpg-error 1.62-1
+Fetching libgcrypt 1.12.5-1
+Fetching glib-networking 2.90.1-3
+Fetching libsoup3 3.6.6-1
+Fetching libgudev 238-1
+Fetching duktape 2.7.0-1
+Fetching polkit 128-1
+Fetching modemmanager 1.24.2-1
+Fetching vala 0.56.19-3
+Installing libdaemon 0.14-1
+Installing kmod 34.4-1
+Installing libseccomp 2.6.2-1
+Installing pam 1.7.4-2
+Installing systemd 263-6
+Installing avahi 0.9rc5-2
+Installing json-glib 1.10.8-1
+Installing libnotify 0.8.9-1
+Installing brotli 1.2.1-1
+Installing libpsl 0.21.5-4
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing libgpg-error 1.62-1
+Installing libgcrypt 1.12.5-1
+Installing glib-networking 2.90.1-3
+Installing libsoup3 3.6.6-1
+Installing libgudev 238-1
+Installing duktape 2.7.0-1
+Installing polkit 128-1
+Installing modemmanager 1.24.2-1
+Installing vala 0.56.19-3
+Creating group 'adm' with GID 999.
+Creating group 'wheel' with GID 998.
+Creating group 'empower' with GID 997.
+Creating group 'utmp' with GID 996.
+Creating group 'audio' with GID 995.
+Creating group 'cdrom' with GID 994.
+Creating group 'clock' with GID 993.
+Creating group 'dialout' with GID 992.
+Creating group 'disk' with GID 991.
+Creating group 'input' with GID 990.
+Creating group 'kmem' with GID 989.
+Creating group 'kvm' with GID 988.
+Creating group 'lp' with GID 987.
+Creating group 'render' with GID 986.
+Creating group 'sgx' with GID 985.
+Creating group 'tape' with GID 984.
+Creating group 'video' with GID 983.
+Creating group 'users' with GID 982.
+Creating group 'pipewire' with GID 981.
+Creating group 'systemd-journal' with GID 980.
+Creating group 'avahi' with GID 979.
+Creating user 'avahi' (Finds devices in the local network) with UID 979 and GID 979.
+Creating group 'messagebus' with GID 978.
+Creating user 'messagebus' (System Message Bus) with UID 978 and GID 978.
+Creating group 'polkitd' with GID 977.
+Creating user 'polkitd' (User for polkitd) with UID 977 and GID 977.
+Creating group 'systemd-coredump' with GID 976.
+Creating user 'systemd-coredump' (systemd Core Dumper) with UID 976 and GID 976.
+Creating group 'systemd-imds' with GID 975.
+Creating user 'systemd-imds' (systemd Instance Metadata) with UID 975 and GID 975.
+Creating group 'systemd-network' with GID 974.
+Creating user 'systemd-network' (systemd Network Management) with UID 974 and GID 974.
+Creating group 'systemd-oom' with GID 973.
+Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 973 and GID 973.
+Creating group 'systemd-resolve' with GID 972.
+Creating user 'systemd-resolve' (systemd Resolver) with UID 972 and GID 972.
+Creating group 'systemd-timesync' with GID 971.
+Creating user 'systemd-timesync' (systemd Time Synchronization) with UID 971 and GID 971.
+Creating group 'uuidd' with GID 970.
+Creating user 'uuidd' (UUID generator helper daemon) with UID 970 and GID 970.
+Failed to parse ACL "d:group::r-x,d:group:adm:r-x,d:group:wheel:r-x,group::r-x,group:adm:r-x,group:wheel:r-x", ignoring: Operation not supported
+Failed to parse ACL "d:group::r-x,d:group:adm:r-x,d:group:wheel:r-x,group::r-x,group:adm:r-x,group:wheel:r-x", ignoring: Operation not supported
+== sources
+wrong checksum: https://gitlab.freedesktop.org/geoclue/geoclue/-/archive/2.8.2/geoclue-2.8.2.tar.bz2 has 5435f7d48105fe89a4259f807658281e854881267254bcd4eeac6e26c222055b
+l:r-x,group::r-x,group:adm:r-x,group:wheel:r-x", ignoring: Operation not supported
+== sources
+wrong checksum: https://gitlab.freedesktop.org/geoclue/geoclue/-/archive/2.8.2/geoclue-2.8.2.tar.bz2 has 5435f7d48105fe89a4259f807658281e854881267254bcd4eeac6e26c222055b

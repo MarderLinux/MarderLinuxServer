@@ -1,0 +1,4 @@
+status: ok
+version: 2.14.2-1
+package: lttng-ust-2.14.2-1-x86_64.emperor.tar.zst, 462216 bytes, 150 files
+program: /usr/bin/lttng-gen-tp --version gives 127: chroot: failed to run command '/usr/bin/lttng-gen-tp': No such file or directory (os error 2)

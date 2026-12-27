@@ -14,6 +14,7 @@ grepcidr.c:542:19: warning: assignment discards 'const' qualifier from pointer t
   542 |                 p = strchr(line, '\n');
       |                   ^
 install grepcidr /build/work/grepcidr3/stage/usr/local/bin
-install: cannot create regular file '/build/work/grepcidr3/stage/usr/local/bin': No such file or directory
-make: *** [Makefile:28: install] Error 1
+install -m 0644 grepcidr.1 /build/work/grepcidr3/stage/usr/local/share/man/man1
+install: cannot create regular file '/build/work/grepcidr3/stage/usr/local/share/man/man1': No such file or directory
+make: *** [Makefile:29: install] Error 1
 emperor-build: grepcidr3: build failed

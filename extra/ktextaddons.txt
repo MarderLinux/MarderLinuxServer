@@ -1,0 +1,124 @@
+status: failed
+version: 2.2.0-1
+failed at: build
+
+-- Found WrapOpenGL: TRUE
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Found Gettext: /usr/bin/msgmerge (found version "1.0")
+-- Found KF6I18n: /usr/lib64/cmake/KF6I18n/KF6I18nConfig.cmake (found version "6.33.0")
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Found KF6ColorScheme: /usr/lib64/cmake/KF6ColorScheme/KF6ColorSchemeConfig.cmake (found version "6.33.0")
+-- Found KF6Archive: /usr/lib64/cmake/KF6Archive/KF6ArchiveConfig.cmake (found version "6.33.0")
+-- Found KF6CoreAddons: /usr/lib64/cmake/KF6CoreAddons/KF6CoreAddonsConfig.cmake (found version "6.33.0")
+-- Found KF6Sonnet: /usr/lib64/cmake/KF6Sonnet/KF6SonnetConfig.cmake (found version "6.33.0")
+-- Found KF6Service: /usr/lib64/cmake/KF6Service/KF6ServiceConfig.cmake (found version "6.33.0")
+-- Found KF6SyntaxHighlighting: /usr/lib64/cmake/KF6SyntaxHighlighting/KF6SyntaxHighlightingConfig.cmake (found version "6.33.0")
+-- Found KF6WidgetsAddons: /usr/lib64/cmake/KF6WidgetsAddons/KF6WidgetsAddonsConfig.cmake (found version "6.33.0")
+-- Found KF6TextWidgets: /usr/lib64/cmake/KF6TextWidgets/KF6TextWidgetsConfig.cmake (found version "6.33.0")
+-- Found KF6ItemViews: /usr/lib64/cmake/KF6ItemViews/KF6ItemViewsConfig.cmake (found version "6.33.0")
+-- Found KF6IconThemes: /usr/lib64/cmake/KF6IconThemes/KF6IconThemesConfig.cmake (found version "6.33.0")
+-- Found KF6: success (found suitable version "6.33.0", minimum required is "6.26.0") found components: I18n ColorScheme Archive CoreAddons Sonnet Service SyntaxHighlighting WidgetsAddons TextWidgets ItemViews IconThemes
+-- Found X11: /usr/include
+-- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so
+-- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- Found KF6KIO: /usr/lib64/cmake/KF6KIO/KF6KIOConfig.cmake (found version "6.33.0")
+-- Found KF6: success (found suitable version "6.33.0", minimum required is "6.26.0") found components: KIO
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- Qt6Tools or Qt6ToolsTools not found, not generating API documentation
+-- The following features have been enabled:
+
+ * KIO_SUPPORT, Build with KIO support
+ * DESIGNERPLUGIN, Build plugin for Qt Designer
+
+-- The following OPTIONAL packages have been found:
+
+ * Python3
+   Required to run tests of module ECMCheckOutboundLicense
+ * OpenGL
+ * Qt6Sql (required version >= 6.10.0)
+ * Qt6QmlTools (required version >= 6.12.1)
+ * Qt6GuiTools (required version >= 6.12.1)
+ * Qt6WidgetsTools (required version >= 6.12.1)
+ * Qt6Widgets (required version >= 6.10.0)
+ * Qt6Xml (required version >= 6.10.0)
+ * Qt6Network (required version >= 6.10.0)
+ * Qt6Core
+ * Qt6CoreTools (required version >= 6.12.1)
+ * Qt6DBusTools (required version >= 6.12.1)
+ * Qt6TextToSpeech (required version >= 6.10.0), Add support for text to speech
+ * Qt6MultimediaWidgets (required version >= 6.10.0)
+
+-- The following REQUIRED packages have been found:
+
+ * ECM (required version >= 6.26.0), Extra CMake Modules., <https://invent.kde.org/frameworks/extra-cmake-modules>
+ * KF6ColorScheme (required version >= 6.26.0)
+ * KF6Archive (required version >= 6.26.0)
+ * KF6CoreAddons (required version >= 6.33.0)
+ * KF6SyntaxHighlighting (required version >= 6.26.0)
+ * KF6Sonnet (required version >= 6.33.0)
+ * Gettext
+ * KF6I18n (required version >= 6.33.0)
+ * KF6TextWidgets (required version >= 6.26.0)
+ * KF6IconThemes (required version >= 6.26.0)
+ * KF6WidgetsAddons (required version >= 6.33.0)
+ * KF6ItemViews (required version >= 6.33.0)
+ * KF6Service (required version >= 6.33.0)
+ * KF6KIO (required version >= 6.26.0)
+ * KF6 (required version >= 6.26.0)
+ * Qt6DBus
+ * Qt6Keychain (required version >= 0.15.0), Provides support for secure credentials storage, <https://github.com/frankosterfeld/qtkeychain>
+ * Qt6
+
+-- The following features have been disabled:
+
+ * SPDX_LICENSE_TESTING, Automatic license testing based on SPDX definitions (requires reuse tool)
+ * BERGAMOT_TRANSLATOR_PLUGIN, Bergamot translator plugin (local translation) (Need to download bergamot source code first)
+ * SPEAK_TO_TEXT_VOSK_PLUGIN, Vosk speak to text plugin (local text to speak) (Experimental)
+
+-- The following OPTIONAL packages have not been found:
+
+ * ReuseTool
+   Required to run tests of module ECMCheckOutboundLicense
+ * WrapVulkanHeaders
+
+-- The following REQUIRED packages have not been found:
+
+ * Qt6UiPlugin
+   Required to build Qt Designer plugins
+   Required to build Qt Designer plugins
+
+CMake Error at /usr/share/cmake/Modules/FeatureSummary.cmake:869 (message):
+  feature_summary() Error: REQUIRED package(s) are missing, aborting CMake
+  run.
+Call Stack (most recent call first):
+  CMakeLists.txt:348 (feature_summary)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: ktextaddons: build failed

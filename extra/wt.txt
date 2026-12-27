@@ -1,0 +1,124 @@
+status: failed
+version: 4.15.1-1
+failed at: build
+
+[321/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Json/Object.C.o
+[322/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Json/Serializer.C.o
+[323/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/HttpUtils.C.o
+[324/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Json/Value.C.o
+[325/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/HostCookie.C.o
+[326/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/Cookie.C.o
+[327/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/Message.C.o
+[328/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/Response.C.o
+[329/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/ResponseContinuation.C.o
+[330/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/SecureCookie.C.o
+[331/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Json/Parser.C.o
+[332/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/Request.C.o
+[333/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Mail/Mailbox.C.o
+[334/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Mail/Message.C.o
+[335/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Payment/Address.C.o
+[336/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/Client.C.o
+[337/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Payment/Customer.C.o
+[338/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Payment/PayPal.C.o
+[339/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Mail/Client.C.o
+[340/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Payment/Money.C.o
+[341/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Payment/OrderItem.C.o
+[342/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Payment/Order.C.o
+[343/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Payment/Result.C.o
+[344/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/CssData.C.o
+[345/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Http/WtClient.C.o
+[346/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/CssData_p.C.o
+[347/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/LayoutBox.C.o
+[348/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/Line.C.o
+[349/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/RenderUtils.C.o
+[350/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/Specificity.C.o
+[351/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Signals/signals.cpp.o
+[352/647] Building C object src/CMakeFiles/wt.dir/web/md5.c.o
+[353/647] Building C object src/CMakeFiles/wt.dir/web/sha1.c.o
+[354/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/WTextRenderer.C.o
+[355/647] Building CXX object src/CMakeFiles/wt.dir/web/CgiParser.C.o
+[356/647] Building CXX object src/CMakeFiles/wt.dir/web/DateUtils.C.o
+[357/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/Block.C.o
+[358/647] Building CXX object src/CMakeFiles/wt.dir/web/EntryPoint.C.o
+[359/647] Building CXX object src/CMakeFiles/wt.dir/web/EntryPointManager.C.o
+[360/647] Building CXX object src/CMakeFiles/wt.dir/web/EscapeOStream.C.o
+[361/647] Building CXX object src/CMakeFiles/wt.dir/web/FileServe.C.o
+[362/647] Building CXX object src/CMakeFiles/wt.dir/web/DomElement.C.o
+[363/647] Building CXX object src/CMakeFiles/wt.dir/web/ImageUtils.C.o
+[364/647] Building CXX object src/CMakeFiles/wt.dir/web/ColorUtils.C.o
+[365/647] Building CXX object src/CMakeFiles/wt.dir/web/InfraUtils.C.o
+[366/647] Building CXX object src/CMakeFiles/wt.dir/web/SoundManager.C.o
+[367/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/CssParser.C.o
+[368/647] Building CXX object src/CMakeFiles/wt.dir/web/Configuration.C.o
+[369/647] Building CXX object src/CMakeFiles/wt.dir/web/WebMain.C.o
+[370/647] Building CXX object src/CMakeFiles/wt.dir/web/WebStream.C.o
+[371/647] Building CXX object src/CMakeFiles/wt.dir/web/WebController.C.o
+[372/647] Building CXX object src/CMakeFiles/wt.dir/web/RefEncoder.C.o
+[373/647] Building CXX object src/CMakeFiles/wt.dir/web/WebSocketMessage.C.o
+[374/647] Building CXX object src/CMakeFiles/wt.dir/web/WebRequest.C.o
+[375/647] Building CXX object src/CMakeFiles/wt.dir/web/FileUtils.C.o
+[376/647] Building CXX object src/CMakeFiles/wt.dir/web/PdfUtils.C.o
+[377/647] Building CXX object src/CMakeFiles/wt.dir/web/StringUtils.cpp.o
+[378/647] Building CXX object src/CMakeFiles/wt.dir/web/TimeUtil.C.o
+[379/647] Building CXX object src/CMakeFiles/wt.dir/web/WebSession.C.o
+[380/647] Building CXX object src/CMakeFiles/wt.dir/web/XSSFilter.C.o
+[381/647] Building CXX object src/CMakeFiles/wt.dir/web/XSSUtils.C.o
+[382/647] Building CXX object src/CMakeFiles/wt.dir/web/UriUtils.C.o
+[383/647] Building CXX object src/CMakeFiles/wt.dir/web/base32.cpp.o
+[384/647] Building CXX object src/CMakeFiles/wt.dir/web/base64.cpp.o
+[385/647] Building CXX object src/CMakeFiles/wt.dir/Plain_html.C.o
+[386/647] Building CXX object src/CMakeFiles/wt.dir/Boot_html.C.o
+[387/647] Building CXX object src/CMakeFiles/wt.dir/Hybrid_html.C.o
+[388/647] Building CXX object src/CMakeFiles/wt.dir/Boot_js.C.o
+[389/647] Building CXX object src/CMakeFiles/wt.dir/Wt_js.C.o
+[390/647] Building CXX object src/CMakeFiles/wt.dir/WCartesianChart_js.C.o
+[391/647] Building CXX object src/CMakeFiles/wt.dir/Wt_strings_xml.C.o
+[392/647] Building CXX object src/CMakeFiles/wt.dir/Wt_templates_xml.C.o
+[393/647] Building CXX object src/CMakeFiles/wt.dir/AuthStrings_xml.C.o
+[394/647] Building CXX object src/CMakeFiles/wt.dir/BootstrapTheme_xml.C.o
+[395/647] Building CXX object src/CMakeFiles/wt.dir/Bootstrap2Theme_xml.C.o
+[396/647] Building CXX object src/CMakeFiles/wt.dir/Bootstrap3Theme_xml.C.o
+[397/647] Building CXX object src/CMakeFiles/wt.dir/Bootstrap5Theme_xml.C.o
+[398/647] Building CXX object src/CMakeFiles/wt.dir/AuthCssTheme_xml.C.o
+[399/647] Building CXX object src/CMakeFiles/wt.dir/web/SslUtils.C.o
+[400/647] Building CXX object src/CMakeFiles/wt.dir/web/WebRenderer.C.o
+[401/647] Building CXX object src/CMakeFiles/wt.dir/web/WebUtils.C.o
+[402/647] Building C object src/CMakeFiles/wt.dir/Wt/Auth/bcrypt/crypt_gensalt.c.o
+[403/647] Building C object src/CMakeFiles/wt.dir/Wt/Auth/bcrypt/wrapper.c.o
+[404/647] Building C object src/CMakeFiles/wt.dir/Wt/Auth/bcrypt/crypt_blowfish.c.o
+[405/647] Building CXX object src/CMakeFiles/wt.dir/web/SocketNotifier.C.o
+[406/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Render/WPdfRenderer.C.o
+[407/647] Building CXX object src/CMakeFiles/wt.dir/Wt/Date/src/tz.cpp.o
+[408/647] Building CXX object src/CMakeFiles/wt.dir/Wt/WPdfImage.C.o
+[409/647] Building CXX object src/CMakeFiles/wt.dir/Wt/WRasterFavicon.C.o
+[410/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/Exception.C.o
+[411/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/NotificationListener.C.o
+[412/647] Building CXX object src/CMakeFiles/wt.dir/Wt/FontSupportPango.C.o
+[413/647] Building CXX object src/CMakeFiles/wt.dir/Wt/WRasterImage-gm.C.o
+[414/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/FixedSqlConnectionPool.C.o
+[415/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/Json.C.o
+[416/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/SqlConnection.C.o
+[417/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/SqlConnectionPool.C.o
+[418/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/Query.C.o
+[419/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/SqlStatement.C.o
+[420/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/StdSqlTraits.C.o
+[421/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/SqlTraits.C.o
+[422/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/Transaction.C.o
+[423/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/WtSqlTraits.C.o
+[424/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/EscapeOStream.C.o
+[425/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/SqlQueryParse.C.o
+[426/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/Session.C.o
+[427/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/StringStream.C.o
+[428/647] Building CXX object src/http/CMakeFiles/wthttp.dir/Android.C.o
+[429/647] Linking CXX shared library src/libwt.so.4.15.1
+FAILED: [code=1] src/libwt.so.4.15.1 
+: && /usr/bin/c++ -fPIC -O2 -pipe -O3 -DNDEBUG  -shared -Wl,--dependency-file=src/CMakeFiles/wt.dir/link.d -Wl,-soname,libwt.so.4.15.1 -o src/libwt.so.4.15.1 src/CMakeFiles/wt.dir/Wt/DateTimeRegexFormatter.C.o src/CMakeFiles/wt.dir/Wt/FlexLayoutImpl.C.o src/CMakeFiles/wt.dir/Wt/FlexItemImpl.C.o src/CMakeFiles/wt.dir/Wt/FromStringDataInfo.C.o src/CMakeFiles/wt.dir/Wt/PopupWindow.C.o src/CMakeFiles/
+/usr/bin/ld: /usr/lib/libGraphicsMagick.a(libGraphicsMagick_la-compress.o): warning: relocation against `BlobWriteByteHook' in read-only section `.text'
+/usr/bin/ld: /usr/lib/libGraphicsMagick.a(libGraphicsMagick_la-blob.o): relocation R_X86_64_PC32 against symbol `stdout@@GLIBC_2.2.5' can not be used when making a shared object; recompile with -fPIC
+/usr/bin/ld: final link failed: bad value
+collect2: error: ld returned 1 exit status
+[430/647] Building CXX object src/Wt/Dbo/CMakeFiles/wtdbo.dir/Logger.C.o
+[431/647] Building CXX object src/CMakeFiles/wttest.dir/Wt/Test/WTestEnvironment.C.o
+[432/647] Building CXX object src/http/CMakeFiles/wthttp.dir/AccessLogger.C.o
+ninja: build stopped: subcommand failed.
+emperor-build: wt: build failed

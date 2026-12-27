@@ -2,55 +2,6 @@ status: failed
 version: 1.7.0-1
 failed at: test in a clean system
 
-  470 | struct mgmt_body_t {
-      |        ^~~~~~~~~~~
-wifipcap/wifipcap.cpp: In member function 'int WifiPacket::handle_reassoc_request(const mgmt_header_t*, const u_char*, size_t)':
-wifipcap/wifipcap.cpp:732:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'struct mgmt_body_t'; use assignment or value-initialization instead [-Wclass-memaccess]
-  732 |     memset(&pbody, 0, sizeof(pbody));
-      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-wifipcap/wifipcap.h:470:8: note: 'struct mgmt_body_t' declared here
-  470 | struct mgmt_body_t {
-      |        ^~~~~~~~~~~
-wifipcap/wifipcap.cpp: In member function 'int WifiPacket::handle_probe_request(const mgmt_header_t*, const u_char*, size_t)':
-wifipcap/wifipcap.cpp:768:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'struct mgmt_body_t'; use assignment or value-initialization instead [-Wclass-memaccess]
-  768 |     memset(&pbody, 0, sizeof(pbody));
-      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-wifipcap/wifipcap.h:470:8: note: 'struct mgmt_body_t' declared here
-  470 | struct mgmt_body_t {
-      |        ^~~~~~~~~~~
-wifipcap/wifipcap.cpp: In member function 'int WifiPacket::handle_probe_response(const mgmt_header_t*, const u_char*, size_t)':
-wifipcap/wifipcap.cpp:787:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'struct mgmt_body_t'; use assignment or value-initialization instead [-Wclass-memaccess]
-  787 |     memset(&pbody, 0, sizeof(pbody));
-      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-wifipcap/wifipcap.h:470:8: note: 'struct mgmt_body_t' declared here
-  470 | struct mgmt_body_t {
-      |        ^~~~~~~~~~~
-wifipcap/wifipcap.cpp: In member function 'int WifiPacket::handle_disassoc(const mgmt_header_t*, const u_char*, size_t)':
-wifipcap/wifipcap.cpp:827:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'struct mgmt_body_t'; use assignment or value-initialization instead [-Wclass-memaccess]
-  827 |     memset(&pbody, 0, sizeof(pbody));
-      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-wifipcap/wifipcap.h:470:8: note: 'struct mgmt_body_t' declared here
-  470 | struct mgmt_body_t {
-      |        ^~~~~~~~~~~
-wifipcap/wifipcap.cpp: In member function 'int WifiPacket::handle_auth(const mgmt_header_t*, const u_char*, size_t)':
-wifipcap/wifipcap.cpp:850:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'struct mgmt_body_t'; use assignment or value-initialization instead [-Wclass-memaccess]
-  850 |     memset(&pbody, 0, sizeof(pbody));
-      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-wifipcap/wifipcap.h:470:8: note: 'struct mgmt_body_t' declared here
-  470 | struct mgmt_body_t {
-      |        ^~~~~~~~~~~
-wifipcap/wifipcap.cpp: In member function 'int WifiPacket::handle_deauth(const mgmt_header_t*, const u_char*, size_t)':
-wifipcap/wifipcap.cpp:900:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'struct mgmt_body_t'; use assignment or value-initialization instead [-Wclass-memaccess]
-  900 |     memset(&pbody, 0, sizeof(pbody));
-      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-wifipcap/wifipcap.h:470:8: note: 'struct mgmt_body_t' declared here
-  470 | struct mgmt_body_t {
-      |        ^~~~~~~~~~~
-wifipcap/wifipcap.cpp: In member function 'void Wifipcap::Run(WifipcapCallbacks*, int)':
-wifipcap/wifipcap.cpp:1783:18: warning: ignoring return value of 'int pcap_loop(pcap_t*, int, pcap_handler, u_char*)' declared with attribute 'warn_unused_result' [-Wunused-result]
- 1783 |         pcap_loop(descr, maxpkts > 0 ? maxpkts - packetsProcessed : 0,
-      |         ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
- 1784 |                   Wifipcap::handle_packet_callback, reinterpret_cast<u_char *>(&data));
       |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 g++ -std=gnu++11 -std=c++17  -g -O3 -pipe -Wall -MD -D_FORTIFY_SOURCE=2 -Wpointer-arith -Wshadow -Wwrite-strings -Wcast-align -Wredundant-decls -Wdisabled-optimization -Wfloat-equal -Wmultichar -Wmissing-noreturn -Woverloaded-virtual -Wsign-promo -fno-new-ttp-matching -funit-at-a-time -Weffc++ -Wno-address-of-packed-member   -o tcpflow be13_api/dfxml/src/dfxml_writer.o netviz/plot_view.o netviz/ti
 make[2]: Leaving directory '/build/work/tcpflow/build/src'
@@ -105,9 +56,33 @@ make[1]: Leaving directory '/build/work/tcpflow/build'
   zlib 1.4-1
   zstd 1.6.0-1
   boost 1.92.0-2
+  expat 2.11.0-1
+  libpng 1.6.59-2
+  freetype 2.15.0-1
+  fontconfig 2.18.4-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libxrender 0.9.13-1
+  lzo 2.10-1
+  pixman 0.46.4-1
+  cairo 1.18.6-4
   libpcap 1.11.1-1
   tcpflow 1.7.0-1
-10 packages, 36.9 MB to fetch at most
+34 packages, 55.5 MB to fetch at most
 Installing bzip2 1.0.8-1
 Installing gcc-libs 16.2.0-1
 Installing icu 78.3-1
@@ -116,9 +91,34 @@ Installing xz 5.8.5-1
 Installing zlib 1.4-1
 Installing zstd 1.6.0-1
 Installing boost 1.92.0-2
+Installing expat 2.11.0-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing fontconfig 2.18.4-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxrender 0.9.13-1
+Installing lzo 2.10-1
+Installing pixman 0.46.4-1
+Installing cairo 1.18.6-4
 Installing libpcap 1.11.1-1
 Installing tcpflow 1.7.0-1
+No schema files found: doing nothing.
 Installed without conflicts.
 missing library: /usr/bin/tcpflow
-/usr/bin/tcpflow: error while loading shared libraries: libcairo.so.2: cannot open shared object file: No such file or directory
+/usr/bin/tcpflow: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

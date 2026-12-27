@@ -2,7 +2,6 @@ status: failed
 version: 1.248-1
 failed at: build
 
-WARNING: Skipping sequence due to collision:
 WARNING:   Skip: dead_tilde o
 WARNING:   Preserve: asciitilde o
 WARNING: Skipping sequence due to collision:
@@ -68,6 +67,7 @@ WARNING:   Preserve: dead_diaeresis u
 WARNING: Skipping sequence due to collision:
 WARNING:   Skip: quotedbl y
 WARNING:   Preserve: dead_diaeresis y
+/build/work/ckbcomp/build/Keyboard/dkey_bsd /build/work/ckbcomp/build/Keyboard/../acm/CP1255.acm /build/work/ckbcomp/build/Keyboard/dkey_sequences >/build/work/ckbcomp/build/Keyboard/dkey.CP1255.inc
 /build/work/ckbcomp/build/Keyboard/dkey_bsd /build/work/ckbcomp/build/Keyboard/../acm/CP1256.acm /build/work/ckbcomp/build/Keyboard/dkey_sequences >/build/work/ckbcomp/build/Keyboard/dkey.CP1256.inc
 /build/work/ckbcomp/build/Keyboard/dkey_bsd /build/work/ckbcomp/build/Keyboard/../acm/GEORGIAN-ACADEMY.acm /build/work/ckbcomp/build/Keyboard/dkey_sequences >/build/work/ckbcomp/build/Keyboard/dkey.GEORGIAN-ACADEMY.inc
 /build/work/ckbcomp/build/Keyboard/dkey_bsd /build/work/ckbcomp/build/Keyboard/../acm/GEORGIAN-PS.acm /build/work/ckbcomp/build/Keyboard/dkey_sequences >/build/work/ckbcomp/build/Keyboard/dkey.GEORGIAN-PS.inc

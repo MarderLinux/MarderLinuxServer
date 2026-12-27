@@ -4,7 +4,10 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  xdotool 4.20260303.1-1
+1 packages, 0.1 MB to fetch at most
+Fetching xdotool 4.20260303.1-1
+Installing xdotool 4.20260303.1-1
 == sources
 == build
 The Meson build system
@@ -29,7 +32,8 @@ Run-time dependency x11 found: YES 1.8.14
 Run-time dependency xtst found: YES 1.2.6
 Run-time dependency xi found: YES 1.8.4
 Library xdo found: YES
-Found CMake: /usr/bin/cmake (4.5.2)
+Did not find CMake 'cmake'
+Found CMake: NO
 Run-time dependency libmutter-3 found: NO  (tried pkg-config and cmake)
 Run-time dependency mutter-clutter-3 found: NO  (tried pkg-config and cmake)
 Run-time dependency libmutter-4 found: NO  (tried pkg-config and cmake)

@@ -2,24 +2,22 @@ status: failed
 version: 0.19-1
 failed at: test in a clean system
 
-config.status: creating _stdint.h : _TERMREC__STDINT_H
-config.status: executing tests/atconfig commands
 make  all-recursive
 make[1]: Entering directory '/build/work/termrec/build'
 Making all in .
 make[2]: Entering directory '/build/work/termrec/build'
   CC       sys/unix/ttysize.lo
   POD      doc/libtty.3
+/bin/sh: line 1: git: command not found
   POD      doc/libttyrec.3
-/bin/sh: line 1: git: command not found
-/bin/sh: line 1: git: command not found
   POD      doc/termrec.1
+/bin/sh: line 1: git: command not found
 /bin/sh: line 1: git: command not found
   POD      doc/termplay.1
 /bin/sh: line 1: git: command not found
   POD      doc/termtime.1
-  POD      doc/termcat.1
 /bin/sh: line 1: git: command not found
+  POD      doc/termcat.1
 /bin/sh: line 1: git: command not found
   CC       rec/termrec.o
   CC       rec/pty.o
@@ -70,13 +68,13 @@ Making install in .
 make[1]: Entering directory '/build/work/termrec/build'
 make[2]: Entering directory '/build/work/termrec/build'
  /usr/bin/mkdir -p '/build/work/termrec/stage/usr/include'
- /usr/bin/mkdir -p '/build/work/termrec/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/termrec/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/termrec/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/termrec/stage/usr/share/man/man3'
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libtty.la '/build/work/termrec/stage/usr/lib'
  /usr/bin/install -c -m 644 libtty/tty.h libtty/ttyrec.h '/build/work/termrec/stage/usr/include'
- /usr/bin/install -c -m 644 doc/termrec.1 doc/termplay.1 doc/termtime.1 doc/termcat.1 '/build/work/termrec/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 doc/libtty.3 doc/libttyrec.3 '/build/work/termrec/stage/usr/share/man/man3'
+ /usr/bin/install -c -m 644 doc/termrec.1 doc/termplay.1 doc/termtime.1 doc/termcat.1 '/build/work/termrec/stage/usr/share/man/man1'
 libtool: install: /usr/bin/install -c .libs/libtty.so.1.0.0 /build/work/termrec/stage/usr/lib/libtty.so.1.0.0
 libtool: install: (cd /build/work/termrec/stage/usr/lib && { ln -s -f libtty.so.1.0.0 libtty.so.1 || { rm -f libtty.so.1 && ln -s libtty.so.1.0.0 libtty.so.1; }; })
 libtool: install: (cd /build/work/termrec/stage/usr/lib && { ln -s -f libtty.so.1.0.0 libtty.so || { rm -f libtty.so && ln -s libtty.so.1.0.0 libtty.so; }; })
@@ -104,21 +102,23 @@ make[1]: Leaving directory '/build/work/termrec/build/tests'
 /build/output/termrec-0.19-1-x86_64.emperor.tar.zst
 == test in a clean system
   bzip2 1.0.8-1
+  xz 5.8.5-1
   zlib 1.4-1
   termrec 0.19-1
-3 packages, 0.2 MB to fetch at most
+4 packages, 0.5 MB to fetch at most
 Installing bzip2 1.0.8-1
+Installing xz 5.8.5-1
 Installing zlib 1.4-1
 Installing termrec 0.19-1
 Installed without conflicts.
 missing library: /usr/bin/termcat
-/usr/bin/termcat: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/termcat: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/termplay
-/usr/bin/termplay: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/termplay: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/termrec
-/usr/bin/termrec: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/termrec: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/termtime
-/usr/bin/termtime: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/bin/termtime: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libtty.so.1.0.0
-/usr/lib/libtty.so.1.0.0: error while loading shared libraries: liblzma.so.5: cannot open shared object file: No such file or directory
+/usr/lib/libtty.so.1.0.0: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

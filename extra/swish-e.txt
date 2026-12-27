@@ -1,0 +1,6 @@
+status: ok
+version: 2.4.7-1
+package: swish-e-2.4.7-1-x86_64.emperor.tar.zst, 566509 bytes, 104 files
+program: /usr/bin/swish-config --version gives 0: 2.4.7
+program: /usr/bin/swish-e --version gives 1: err: Unknown switch '--'.  Use -h for options.
+program: /usr/bin/swish-filter-test --version gives 13: Unknown option: version

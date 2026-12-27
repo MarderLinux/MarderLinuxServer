@@ -1,13 +1,3 @@
-status: failed
+status: ok
 version: 1.0.1-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-cc -DTB_OPT_TRUECOLOR -DTB_OPT_EGC -std=c99 -Wall -Wextra -pedantic -Wno-unused-result -g -O0 -D_XOPEN_SOURCE -D_DEFAULT_SOURCE -O2 -pipe demo/keyboard.c -o demo/keyboard
-install -d /build/work/ictree/stage/usr/local/include
-install -p -m 644 termbox.h /build/work/ictree/stage/usr/local/include/termbox.h
-emperor-build: ictree: files in /usr/local are not allowed
+package: ictree-1.0.1-1-x86_64.emperor.tar.zst, 20530 bytes, 2 files

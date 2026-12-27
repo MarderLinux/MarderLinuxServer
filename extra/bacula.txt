@@ -1,124 +1,15 @@
-status: failed
+status: ok
 version: 15.0.3-1
-failed at: test in a clean system
-
-mkdir -p -- /build/work/bacula/stage//usr/share/man/man1
-for I in bsmtp.1 bat.1; \
-  do (/usr/bin/rm -f $I.gz; gzip -c $I >$I.gz; \
-     /usr/bin/install -c -m 644 $I.gz /build/work/bacula/stage/usr/share/man/man1/$I.gz; \
-     rm -f $I.gz); \
-done
-make[1]: Leaving directory '/build/work/bacula/build/manpages'
-/build/output/bacula-15.0.3-1-x86_64.emperor.tar.zst
-== test in a clean system
-  attr 2.6.0-1
-  acl 2.4.0-1
-  gcc-libs 16.2.0-1
-  lzo 2.10-1
-  ncurses 6.6-1
-  bash 5.3-3
-  bzip2 1.0.8-1
-  openssl 3.5.10-1
-  coreutils 9.12-1
-  ca-certificates 20261203-1
-  libunistring 1.5-1
-  libidn2 2.3.8-1
-  nghttp2 1.72.0-1
-  zlib 1.4-1
-  xz 5.8.5-1
-  zstd 1.6.0-1
-  curl 8.24.0-2
-  libaio 0.3.113-1
-  liburing 2.15-1
-  libxcrypt 4.5.2-1
-  readline 8.3-2
-  libxml2 2.15.4-1
-  lz4 1.11.1-1
-  pam 1.7.4-2
-  pcre2 10.50-1
-  systemd-libs 263-6
-  mariadb 13.1.2-3
-  icu 78.3-1
-  tzdata 2026f-1
-  file 5.48-1
-  util-linux 2.42.4-3
-  postgresql 18.7-3
-  sqlite 3.55.0-1
-  bacula 15.0.3-1
-34 packages, 100.4 MB to fetch at most
-Installing attr 2.6.0-1
-Installing acl 2.4.0-1
-Installing gcc-libs 16.2.0-1
-Installing lzo 2.10-1
-Installing ncurses 6.6-1
-Installing bash 5.3-3
-Installing bzip2 1.0.8-1
-Installing openssl 3.5.10-1
-Installing coreutils 9.12-1
-Installing ca-certificates 20261203-1
-Installing libunistring 1.5-1
-Installing libidn2 2.3.8-1
-Installing nghttp2 1.72.0-1
-Installing zlib 1.4-1
-Installing xz 5.8.5-1
-Installing zstd 1.6.0-1
-Installing curl 8.24.0-2
-Installing libaio 0.3.113-1
-Installing liburing 2.15-1
-Installing libxcrypt 4.5.2-1
-Installing readline 8.3-2
-Installing libxml2 2.15.4-1
-Installing lz4 1.11.1-1
-Installing pam 1.7.4-2
-Installing pcre2 10.50-1
-Installing systemd-libs 263-6
-Installing mariadb 13.1.2-3
-Installing icu 78.3-1
-Installing tzdata 2026f-1
-Installing file 5.48-1
-Installing util-linux 2.42.4-3
-Installing postgresql 18.7-3
-Installing sqlite 3.55.0-1
-Installing bacula 15.0.3-1
-Installed without conflicts.
-missing program: /etc/key-manager.py needs /usr/bin/python3
-missing program: /etc/make_catalog_backup.pl needs /usr/bin/perl
-missing library: /usr/bin/bacula-dir
-/usr/bin/bacula-dir: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bacula-fd
-/usr/bin/bacula-fd: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bacula-sd
-/usr/bin/bacula-sd: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bbconsjson
-/usr/bin/bbconsjson: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bconsole
-/usr/bin/bconsole: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bcopy
-/usr/bin/bcopy: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bdirjson
-/usr/bin/bdirjson: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bextract
-/usr/bin/bextract: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bfdjson
-/usr/bin/bfdjson: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bls
-/usr/bin/bls: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bregex
-/usr/bin/bregex: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bscan
-/usr/bin/bscan: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bsdjson
-/usr/bin/bsdjson: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bsmtp
-/usr/bin/bsmtp: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/btape
-/usr/bin/btape: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/bwild
-/usr/bin/bwild: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/dbcheck
-/usr/bin/dbcheck: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing program: /usr/bin/get_malware_abuse.ch needs /usr/bin/perl
-missing program: /usr/bin/md5tobase64.py needs /usr/bin/python3
-missing library: /usr/lib/libbac-15.0.3.so
-/usr/lib/libbac-15.0.3.so: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-Add the packages with these files to depends.
+package: bacula-15.0.3-1-x86_64.emperor.tar.zst, 1651213 bytes, 113 files
+program: /usr/bin/bacula --version gives 1: Usage: /usr/bin/bacula {start|stop|restart|status}
+program: /usr/bin/bacula-dir --version gives 1: /usr/bin/bacula-dir: invalid option -- '-'
+program: /usr/bin/bacula-fd --version gives 1: /usr/bin/bacula-fd: invalid option -- '-'
+program: /usr/bin/bacula-sd --version gives 1: /usr/bin/bacula-sd: invalid option -- '-'
+program: /usr/bin/bbconsjson --version gives 1: /usr/bin/bbconsjson: invalid option -- '-'
+program: /usr/bin/bconsole --version gives 1: /usr/bin/bconsole: invalid option -- '-'
+program: /usr/bin/bcopy --version gives 1: /usr/bin/bcopy: invalid option -- '-'
+program: /usr/bin/bdirjson --version gives 1: /usr/bin/bdirjson: invalid option -- '-'
+program: /usr/bin/bextract --version gives 1: /usr/bin/bextract: invalid option -- '-'
+program: /usr/bin/bfdjson --version gives 1: /usr/bin/bfdjson: invalid option -- '-'
+program: /usr/bin/bls --version gives 1: /usr/bin/bls: invalid option -- '-'
+program: /usr/bin/bregex --version gives 1: /usr/bin/bregex: invalid option -- '-'

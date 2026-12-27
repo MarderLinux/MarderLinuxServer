@@ -4,58 +4,53 @@ failed at: build
 
 == check of the recipe
 == packages for building
-  libxi 1.8.4-1
+  dbus 1.16.6-2
   libxtst 1.2.6-1
   at-spi2-core 2.62.2-1
-  lzo 2.10-1
-  pixman 0.46.4-1
-  cairo 1.18.6-3
   dejavu-fonts 2.37-1
   desktop-file-utils 0.29-1
+  shared-mime-info 2.5.1-1
   gdk-pixbuf 2.44.8-1
   hicolor-icon-theme 0.18-1
   libepoxy 1.5.10-1
   libxcomposite 0.4.7-1
-  libxcursor 1.2.3-1
   libxdamage 1.1.7-1
   libxinerama 1.1.6-1
   pango 1.59.0-1
   gtk3 3.24.52-1
-17 packages, 16.2 MB to fetch at most
-Fetching libxi 1.8.4-1
+14 packages, 16.2 MB to fetch at most
+Fetching dbus 1.16.6-2
 Fetching libxtst 1.2.6-1
 Fetching at-spi2-core 2.62.2-1
-Fetching lzo 2.10-1
-Fetching pixman 0.46.4-1
-Fetching cairo 1.18.6-3
 Fetching dejavu-fonts 2.37-1
 Fetching desktop-file-utils 0.29-1
+Fetching shared-mime-info 2.5.1-1
 Fetching gdk-pixbuf 2.44.8-1
 Fetching hicolor-icon-theme 0.18-1
 Fetching libepoxy 1.5.10-1
 Fetching libxcomposite 0.4.7-1
-Fetching libxcursor 1.2.3-1
 Fetching libxdamage 1.1.7-1
 Fetching libxinerama 1.1.6-1
 Fetching pango 1.59.0-1
 Fetching gtk3 3.24.52-1
-Installing libxi 1.8.4-1
+Installing dbus 1.16.6-2
 Installing libxtst 1.2.6-1
 Installing at-spi2-core 2.62.2-1
-Installing lzo 2.10-1
-Installing pixman 0.46.4-1
-Installing cairo 1.18.6-3
 Installing dejavu-fonts 2.37-1
 Installing desktop-file-utils 0.29-1
+Installing shared-mime-info 2.5.1-1
 Installing gdk-pixbuf 2.44.8-1
 Installing hicolor-icon-theme 0.18-1
 Installing libepoxy 1.5.10-1
 Installing libxcomposite 0.4.7-1
-Installing libxcursor 1.2.3-1
 Installing libxdamage 1.1.7-1
 Installing libxinerama 1.1.6-1
 Installing pango 1.59.0-1
 Installing gtk3 3.24.52-1
+Creating group 'messagebus' with GID 973.
+Creating user 'messagebus' (System Message Bus) with UID 973 and GID 973.
+Failed to parse ACL "d:group::r-x,d:group:adm:r-x,d:group:wheel:r-x,group::r-x,group:adm:r-x,group:wheel:r-x", ignoring: Operation not supported
+Failed to parse ACL "d:group::r-x,d:group:adm:r-x,d:group:wheel:r-x,group::r-x,group:adm:r-x,group:wheel:r-x", ignoring: Operation not supported
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0
@@ -75,15 +70,49 @@ Installing gtk3 3.24.52-1
 --   Found glib-2.0, version 2.90.3
 --   Found gtk+-3.0, version 3.24.52
 -- Checking for module 'gobject-introspection-1.0'
---   Package 'gobject-introspection-1.0' not found
-CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
-  Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR
-  GTEST_MAIN_LIBRARY)
-Call Stack (most recent call first):
-  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
-  /usr/share/cmake/Modules/FindGTest.cmake:421 (find_package_handle_standard_args)
-  tests/CMakeLists.txt:1 (find_package)
-
-
--- Configuring incomplete, errors occurred!
+--   Found gobject-introspection-1.0, version 1.86.0
+-- Found GTest: /usr/lib64/cmake/GTest/GTestConfig.cmake (found version "1.18.0")
+-- Install prefix: /usr
+-- Unit tests: ON
+-- Build with -Werror: OFF
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/ayatana-ido/build/build
+[1/36] Generating idotypebuiltins.h
+[2/36] Generating idotypebuiltins.c
+[3/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/libayatana-ido.c.o
+[4/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idomenuitemfactory.c.o
+[5/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idotimestampmenuitem.c.o
+[6/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idodetaillabel.c.o
+[7/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoactionhelper.c.o
+[8/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoapplicationmenuitem.c.o
+[9/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idomediaplayermenuitem.c.o
+[10/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/ayatanamenuitemfactory.c.o
+[11/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idocalendarmenuitem.c.o
+[12/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoprogressmenuitem.c.o
+[13/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoplaybackmenuitem.c.o
+[14/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idolocationmenuitem.c.o
+[15/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoalarmmenuitem.c.o
+[16/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoscalemenuitem.c.o
+[17/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idorange.c.o
+[18/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoentrymenuitem.c.o
+[19/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoappointmentmenuitem.c.o
+[20/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoswitchmenuitem.c.o
+[21/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idoremovablemenuitem.c.o
+[22/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idobasicmenuitem.c.o
+[23/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idosourcemenuitem.c.o
+[24/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idousermenuitem.c.o
+[25/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idolevelmenuitem.c.o
+[26/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idotimeline.c.o
+[27/36] Building C object src/CMakeFiles/ayatana-ido3-0.4.dir/idotypebuiltins.c.o
+[28/36] Building C object example/CMakeFiles/menus.dir/menus.c.o
+[29/36] Linking C shared library src/libayatana-ido3-0.4.so.0.0.0
+[30/36] Creating library symlink src/libayatana-ido3-0.4.so.0 src/libayatana-ido3-0.4.so
+[31/36] Linking C executable example/menus
+[32/36] Generating AyatanaIdo3-0.4.gir
+FAILED: [code=1] src/AyatanaIdo3-0.4.gir /build/work/ayatana-ido/build/build/src/AyatanaIdo3-0.4.gir 
+cd /build/work/ayatana-ido/build/src && /usr/bin/g-ir-scanner idotimestampmenuitem.c idodetaillabel.c libayatana-ido.c idomenuitemfactory.c idoactionhelper.c idoapplicationmenuitem.c idoplaybackmenuitem.c idomediaplayermenuitem.c idocalendarmenuitem.c ayatanamenuitemfactory.c idoprogressmenuitem.c idolocationmenuitem.c idoscalemenuitem.c idoentrymenuitem.c idoalarmmenuitem.c idorange.c idoappointm
+Couldn't find include 'Gtk-3.0.gir' (search path: '['/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+[33/36] Building CXX object tests/CMakeFiles/gtest-menuitems.dir/gtest-menuitems.cpp.o
+ninja: build stopped: subcommand failed.
 emperor-build: ayatana-ido: build failed

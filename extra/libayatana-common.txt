@@ -1,0 +1,124 @@
+status: failed
+version: 0.9.13-1
+failed at: build
+
+[26/146] Generating cv.gmo
+[27/146] Generating cy.gmo
+[28/146] Generating da.gmo
+[29/146] Generating de.gmo
+[30/146] Generating dv.gmo
+[31/146] Generating el.gmo
+[32/146] Generating en_AU.gmo
+[33/146] Generating en_CA.gmo
+[34/146] Generating en_GB.gmo
+[35/146] Generating eo.gmo
+[36/146] Generating es.gmo
+[37/146] Generating et.gmo
+[38/146] Generating eu.gmo
+[39/146] Generating fa.gmo
+[40/146] Generating fi.gmo
+[41/146] Generating fil.gmo
+[42/146] Generating fo.gmo
+[43/146] Generating fr.gmo
+[44/146] Generating fr_CA.gmo
+[45/146] Generating frp.gmo
+[46/146] Generating fur.gmo
+[47/146] Generating fy.gmo
+[48/146] Generating ga.gmo
+[49/146] Generating gd.gmo
+[50/146] Generating gl.gmo
+[51/146] Generating gu.gmo
+[52/146] Generating gv.gmo
+[53/146] Generating he.gmo
+[54/146] Generating hi.gmo
+[55/146] Generating hr.gmo
+[56/146] Generating ht.gmo
+[57/146] Generating hu.gmo
+[58/146] Generating hy.gmo
+[59/146] Generating ia.gmo
+[60/146] Generating id.gmo
+[61/146] Generating is.gmo
+[62/146] Generating it.gmo
+[63/146] Generating it_CARES.gmo
+[64/146] Generating ja.gmo
+[65/146] Generating ka.gmo
+[66/146] Generating kk.gmo
+[67/146] Generating kl.gmo
+[68/146] Generating km.gmo
+[69/146] Generating kmr.gmo
+[70/146] Generating kn.gmo
+[71/146] Generating ko.gmo
+[72/146] Generating ku.gmo
+[73/146] Generating kw.gmo
+[74/146] Generating ky.gmo
+[75/146] Generating la.gmo
+[76/146] Generating lb.gmo
+[77/146] Generating lo.gmo
+[78/146] Generating lt.gmo
+[79/146] Generating lv.gmo
+[80/146] Generating mg.gmo
+[81/146] Generating mhr.gmo
+[82/146] Generating mi.gmo
+[83/146] Generating mk.gmo
+[84/146] Generating ml.gmo
+[85/146] Generating mr.gmo
+[86/146] Generating ms.gmo
+[87/146] Generating my.gmo
+[88/146] Generating nb.gmo
+[89/146] Generating ne.gmo
+[90/146] Generating nl.gmo
+[91/146] Generating nn.gmo
+[92/146] Generating ny.gmo
+[93/146] Generating oc.gmo
+[94/146] Generating os.gmo
+[95/146] Generating pa.gmo
+[96/146] Generating pl.gmo
+[97/146] Generating ps.gmo
+[98/146] Generating pt.gmo
+[99/146] Generating pt_BR.gmo
+[100/146] Generating ro.gmo
+[101/146] Generating ru.gmo
+[102/146] Generating sa.gmo
+[103/146] Generating sc.gmo
+[104/146] Generating sd.gmo
+[105/146] Generating sdh.gmo
+[106/146] Generating se.gmo
+[107/146] Generating shn.gmo
+[108/146] Generating si.gmo
+[109/146] Generating sk.gmo
+[110/146] Generating sl.gmo
+[111/146] Generating sq.gmo
+[112/146] Generating sr.gmo
+[113/146] Generating sv.gmo
+[114/146] Generating sw.gmo
+[115/146] Generating szl.gmo
+[116/146] Generating ta.gmo
+[117/146] Generating ta_LK.gmo
+[118/146] Generating te.gmo
+[119/146] Generating tg.gmo
+[120/146] Generating th.gmo
+[121/146] Generating ti.gmo
+[122/146] Generating tr.gmo
+[123/146] Generating tt.gmo
+[124/146] Generating ug.gmo
+[125/146] Generating uk.gmo
+[126/146] Generating ur.gmo
+[127/146] Generating uz.gmo
+[128/146] Generating vi.gmo
+[129/146] Generating vec.gmo
+[130/146] Building C object src/CMakeFiles/ayatana-common.dir/utils.c.o
+[131/146] Generating wae.gmo
+[132/146] Generating wo.gmo
+[133/146] Generating zh_CN.gmo
+[134/146] Generating zh_LATN@pinyin.gmo
+[135/146] Generating zh_HK.gmo
+[136/146] Generating zh_TW.gmo
+[137/146] Linking C shared library src/libayatana-common.so.0.1.0
+[138/146] Creating library symlink src/libayatana-common.so.0 src/libayatana-common.so
+[139/146] Generating AyatanaCommon-0.1.gir
+FAILED: [code=1] src/AyatanaCommon-0.1.gir /build/work/libayatana-common/build/build/src/AyatanaCommon-0.1.gir 
+cd /build/work/libayatana-common/build/src && /usr/bin/g-ir-scanner utils.c utils.h --no-libtool --namespace=AyatanaCommon --nsversion=0.1 --c-include=ayatana/common/utils.h --quiet --warn-all --include=GLib-2.0 --library="ayatana-common" --library-path=/build/work/libayatana-common/build/build/src --output /build/work/libayatana-common/build/build/src/AyatanaCommon-0.1.gir
+Couldn't find include 'GLib-2.0.gir' (search path: '['/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+[140/146] Building CXX object tests/CMakeFiles/tst_utils.dir/tst_utils.cpp.o
+ninja: build stopped: subcommand failed.
+emperor-build: libayatana-common: build failed

@@ -4,9 +4,12 @@ failed at: build
 
 == check of the recipe
 == packages for building
+  imlib2 1.12.6-2
   libxft 2.3.9-1
-1 packages, 0.1 MB to fetch at most
+2 packages, 0.7 MB to fetch at most
+Fetching imlib2 1.12.6-2
 Fetching libxft 2.3.9-1
+Installing imlib2 1.12.6-2
 Installing libxft 2.3.9-1
 == sources
 == build
@@ -102,7 +105,7 @@ checking for gethostbyname... yes
 checking for connect... yes
 checking for remove... yes
 checking for shmat... yes
-checking for IceConnectionNumber in -lICE... no
+checking for IceConnectionNumber in -lICE... yes
 checking for XOpenDisplay in -lX11... yes
 checking whether to build support for the XShape extension... yes
 checking for XShapeCombineShape in -lXext... yes

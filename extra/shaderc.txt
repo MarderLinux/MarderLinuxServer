@@ -6,11 +6,14 @@ failed at: build
 == packages for building
   spirv-tools 1.4.370.0-1
   glslang 1.4.370.0-1
-2 packages, 4.2 MB to fetch at most
+  cmake 4.5.2-1
+3 packages, 26.4 MB to fetch at most
 Fetching spirv-tools 1.4.370.0-1
 Fetching glslang 1.4.370.0-1
+Fetching cmake 4.5.2-1
 Installing spirv-tools 1.4.370.0-1
 Installing glslang 1.4.370.0-1
+Installing cmake 4.5.2-1
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0

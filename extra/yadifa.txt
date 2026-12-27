@@ -1,27 +1,7 @@
 status: failed
 version: 3.0.10-1
-failed at: build
+failed at: test in a clean system
 
-make[1]: Leaving directory '/build/work/yadifa/build/tests/network-interfaces-forall-test'
-Making install in tests/notify-test
-make[1]: Entering directory '/build/work/yadifa/build/tests/notify-test'
-make[2]: Entering directory '/build/work/yadifa/build/tests/notify-test'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/yadifa/build/tests/notify-test'
-make[1]: Leaving directory '/build/work/yadifa/build/tests/notify-test'
-Making install in tests/nsec3-answer
-make[1]: Entering directory '/build/work/yadifa/build/tests/nsec3-answer'
-make[2]: Entering directory '/build/work/yadifa/build/tests/nsec3-answer'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/yadifa/build/tests/nsec3-answer'
-make[1]: Leaving directory '/build/work/yadifa/build/tests/nsec3-answer'
-Making install in tests/nsec3-hash
-make[1]: Entering directory '/build/work/yadifa/build/tests/nsec3-hash'
-make[2]: Entering directory '/build/work/yadifa/build/tests/nsec3-hash'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
 make[2]: Leaving directory '/build/work/yadifa/build/tests/nsec3-hash'
 make[1]: Leaving directory '/build/work/yadifa/build/tests/nsec3-hash'
 Making install in tests/pid-file-test
@@ -121,4 +101,24 @@ make[2]: Nothing to be done for 'install-exec-am'.
 make[2]: Nothing to be done for 'install-data-am'.
 make[2]: Leaving directory '/build/work/yadifa/build'
 make[1]: Leaving directory '/build/work/yadifa/build'
-emperor-build: yadifa: files in /var/run are not allowed
+/build/output/yadifa-3.0.10-1-x86_64.emperor.tar.zst
+== test in a clean system
+  openssl 3.5.10-1
+  yadifa 3.0.10-1
+2 packages, 3.4 MB to fetch at most
+Installing openssl 3.5.10-1
+Installing yadifa 3.0.10-1
+Installed without conflicts.
+missing library: /usr/bin/yadifa
+/usr/bin/yadifa: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/yadifad
+/usr/bin/yadifad: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/yakeyrolld
+/usr/bin/yakeyrolld: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libdnscore.so.10.0.0
+/usr/lib/libdnscore.so.10.0.0: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libdnsdb.so.10.0.0
+/usr/lib/libdnsdb.so.10.0.0: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libdnslg.so.10.0.0
+/usr/lib/libdnslg.so.10.0.0: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

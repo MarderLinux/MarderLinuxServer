@@ -2,22 +2,6 @@ status: failed
 version: 0.6.2-1
 failed at: build
 
-checking if the linker (/usr/bin/ld) is GNU ld... yes
-checking for shared library run path origin... done
-checking whether NLS is requested... yes
-checking for GNU gettext in libc... yes
-checking whether to use NLS... yes
-checking where the gettext function comes from... libc
-checking for GNUTLS includes... ""
-checking gnutls/gnutls.h, usability... no
-checking gnutls/gnutls.h, presence... no
-checking for gnutls/gnutls.h,... no
-checking gnutls/openssl.h usability... no
-checking gnutls/openssl.h presence... no
-checking for gnutls/openssl.h... no
-checking for GNUTLS libraries... no
-checking for long long... yes
-checking for unsigned long long... yes
 checking for int... yes
 checking size of int... 4
 checking for short... yes
@@ -37,14 +21,10 @@ make[1]: Nothing to be done for 'all'.
 make[1]: Leaving directory '/build/work/wput/build/po'
 cd src && make  all
 make[1]: Entering directory '/build/work/wput/build/src'
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o wput.o wput.c
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o netrc.o netrc.c
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o ftp.o ftp.c
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o ftplib.o ftplib.c
-ftplib.c: In function 'ftp_do_chmod':
-ftplib.c:607:13: warning: variable 'res' set but not used [-Wunused-but-set-variable=]
-  607 |         int res;
-      |             ^~~
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o wput.o wput.c
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o netrc.o netrc.c
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o ftp.o ftp.c
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o ftplib.o ftplib.c
 wput.c: In function 'readwputrc':
 wput.c:586:11: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
   586 |     tmp = (char *) set_option(com, val);
@@ -56,6 +36,10 @@ wput.c:680:47: warning: format '%d' expects argument of type 'int', but argument
       |                                               |                     |
       |                                               int                   long unsigned int
       |                                              %ld
+ftplib.c: In function 'ftp_do_chmod':
+ftplib.c:607:13: warning: variable 'res' set but not used [-Wunused-but-set-variable=]
+  607 |         int res;
+      |             ^~~
 ftp.c: In function 'try_do_cwd':
 ftp.c:105:11: warning: 'res' may be used uninitialized [-Wmaybe-uninitialized]
   105 |         if(res < 0 && opt.no_directories)
@@ -63,7 +47,7 @@ ftp.c:105:11: warning: 'res' may be used uninitialized [-Wmaybe-uninitialized]
 ftp.c:92:13: note: 'res' was declared here
    92 |         int res;
       |             ^~~
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o utils.o utils.c
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o utils.o utils.c
 ftp.c: In function 'open_input_file':
 ftp.c:254:16: warning: 'fd' may be used uninitialized [-Wmaybe-uninitialized]
   254 |         return fd;
@@ -71,8 +55,7 @@ ftp.c:254:16: warning: 'fd' may be used uninitialized [-Wmaybe-uninitialized]
 ftp.c:206:13: note: 'fd' was declared here
   206 |         int fd;
       |             ^~
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o progress.o progress.c
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o socketlib.o socketlib.c
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o progress.o progress.c
 progress.c: In function 'bar_create':
 progress.c:336:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
   336 |     if(fsession->local_fname)   /* input-pipe */
@@ -80,7 +63,8 @@ progress.c:336:5: warning: this 'if' clause does not guard... [-Wmisleading-inde
 progress.c:339:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
   339 |         bar.dots = 0;
       |         ^~~
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o queue.o queue.c
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o socketlib.o socketlib.c
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o queue.o queue.c
 socketlib.c: In function 'proxy_init':
 socketlib.c:473:7: warning: this 'else' clause does not guard... [-Wmisleading-indentation]
   473 |     } else
@@ -88,7 +72,7 @@ socketlib.c:473:7: warning: this 'else' clause does not guard... [-Wmisleading-i
 socketlib.c:481:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
   481 |         return sock;
       |         ^~~~~~
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o ftp-ls.o ftp-ls.c
+gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o ftp-ls.o ftp-ls.c
 progress.c: In function 'calculate_eta':
 progress.c:312:39: warning: '%02d' directive writing 2 bytes into a region of size between 1 and 4 [-Wformat-overflow=]
   312 |                 sprintf(buf, "ETA %2d:%02dd", remain / (3600 * 24), (remain % (24 * 3600)) / 3600);
@@ -109,16 +93,32 @@ progress.c:306:17: note: 'sprintf' output between 11 and 20 bytes into a destina
   306 |                 sprintf(buf, "ETA    %02ds", remain);
       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ftp-ls.c: In function 'ftp_parse_vms_ls':
-ftp-ls.c:850:7: error: implicit declaration of function 'strptime'; did you mean 'strftime'? [-Wimplicit-function-declaration]
+ftp-ls.c:850:7: warning: implicit declaration of function 'strptime'; did you mean 'strftime'? [-Wimplicit-function-declaration]
   850 |       strptime( date_str, "%d-%b-%Y %H:%M:%S", &timestruct);
       |       ^~~~~~~~
       |       strftime
-make[1]: *** [<builtin>: ftp-ls.o] Error 1
-make[1]: *** Waiting for unfinished jobs....
 progress.c: In function 'bar_update':
 progress.c:385:25: warning: 'memcpy' accessing 92 bytes at offsets 32 and 36 overlaps 88 bytes at offset 36 [-Wrestrict]
   385 |                         memcpy(bar.last_transfered, bar.last_transfered+1, sizeof(int)*(SPEED_BACKTRACE-1));
       |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ftp-ls.c: In function 'ftp_parse_unix_ls.isra':
+ftp-ls.c:352:42: warning: 'cur.perms' may be used uninitialized [-Wmaybe-uninitialized]
+  352 |                            && (cur.perms & 0111)
+      |                               ~~~~~~~~~~~^~~~~~~
+ftp-ls.c:119:29: note: 'cur.perms' was declared here
+  119 |   struct fileinfo *dir, *l, cur; /* list creation */
+      |                             ^~~
+gcc -o ../wput wput.o netrc.o ftp.o ftplib.o utils.o progress.o socketlib.o queue.o ftp-ls.o   
+/usr/bin/ld: netrc.o:(.bss+0x0): multiple definition of `opt'; wput.o:(.bss+0x20): first defined here
+/usr/bin/ld: ftp.o:(.bss+0x0): multiple definition of `opt'; wput.o:(.bss+0x20): first defined here
+/usr/bin/ld: ftplib.o:(.bss+0x20): multiple definition of `opt'; wput.o:(.bss+0x20): first defined here
+/usr/bin/ld: utils.o:(.bss+0x0): multiple definition of `opt'; wput.o:(.bss+0x20): first defined here
+/usr/bin/ld: progress.o:(.bss+0x0): multiple definition of `opt'; wput.o:(.bss+0x20): first defined here
+/usr/bin/ld: socketlib.o:(.bss+0x0): multiple definition of `opt'; wput.o:(.bss+0x20): first defined here
+/usr/bin/ld: queue.o:(.bss+0x20): multiple definition of `opt'; wput.o:(.bss+0x20): first defined here
+/usr/bin/ld: ftp-ls.o:(.bss+0x0): multiple definition of `opt'; wput.o:(.bss+0x20): first defined here
+collect2: error: ld returned 1 exit status
+make[1]: *** [Makefile:26: wput] Error 1
 make[1]: Leaving directory '/build/work/wput/build/src'
 make: *** [Makefile:11: all] Error 2
 emperor-build: wput: build failed

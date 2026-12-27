@@ -2,7 +2,9 @@ status: failed
 version: 0.13.80-1
 failed at: build
 
-[38/73] Generating manpages.tar
+[38/73] Building C object bins/CMakeFiles/unzzip-big.dir/unzzipdir-big.c.o
+[39/73] Building C object bins/CMakeFiles/unzzip-big.dir/unzzipcat-big.c.o
+[40/73] Generating manpages.tar
 DEBUG:dbk2man:mkdir man3/man3
 DEBUG:dbk2man:written man3/man3/zzip_rewinddir.3 [.TH "zzip_rewinddir" "3" "0\&.13\&.80" "zziplib" "zziplib Function List"]
 DEBUG:dbk2man:written man3/man3/zzip_telldir.3 [.so man3/zzip_rewinddir.3]
@@ -76,49 +78,47 @@ DEBUG:dbk2man:written man3/man3/zzip_entry_ffile.3 [.so man3/zzip_entry_fopen.3]
 DEBUG:dbk2man:written man3/man3/zzip_entry_fread.3 [.so man3/zzip_entry_fopen.3]
 DEBUG:dbk2man:written man3/man3/zzip_entry_fclose.3 [.so man3/zzip_entry_fopen.3]
 DEBUG:dbk2man:written man3/man3/zzip_entry_feof.3 [.so man3/zzip_entry_fopen.3]
--rw-r--r-- 1 root root 122880 Dec 27 01:40 /build/work/zziplib/build/build/docs/manpages.tar
-[39/73] Building C object bins/CMakeFiles/unzzip-big.dir/unzzipdir-big.c.o
-[40/73] Building C object bins/CMakeFiles/unzzip-big.dir/unzzipcat-big.c.o
+-rw-r--r-- 1 root root 122880 Dec 27 07:46 /build/work/zziplib/build/build/docs/manpages.tar
 [41/73] Building C object bins/CMakeFiles/unzzip-mem.dir/unzzip.c.o
 /build/work/zziplib/build/bins/unzzip.c: In function 'makedirs':
 /build/work/zziplib/build/bins/unzzip.c:118:15: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   118 |     char* p = strrchr(name, '/');
       |               ^~~~~~~
-[42/73] Building C object bins/CMakeFiles/unzzip-mem.dir/unzzipcat-mem.c.o
-[43/73] Building C object bins/CMakeFiles/zzip.dir/zzip.c.o
-[44/73] Building C object bins/CMakeFiles/unzzip-mem.dir/unzzipdir-mem.c.o
-[45/73] Building C object bins/CMakeFiles/zzip.dir/zzipmake-zip.c.o
-[46/73] Building C object test/CMakeFiles/zzipself.dir/zzipself.c.o
-[47/73] Generating compat/zzip.h
-[48/73] Building C object test/CMakeFiles/zzipsetstub.dir/zzipsetstub.c.o
+[42/73] Building C object bins/CMakeFiles/unzzip-mem.dir/unzzipdir-mem.c.o
+[43/73] Building C object bins/CMakeFiles/unzzip-mem.dir/unzzipcat-mem.c.o
+[44/73] Building C object bins/CMakeFiles/zzip.dir/zzip.c.o
+[45/73] Building C object test/CMakeFiles/zzipself.dir/zzipself.c.o
+[46/73] Building C object bins/CMakeFiles/zzip.dir/zzipmake-zip.c.o
+[47/73] Generating zziplib.pc
+[48/73] Generating compat/zzip.h
 [49/73] cd /build/work/zziplib/build/build/zzip && /usr/bin/cmake -E create_symlink libzzip-0.so.13.0.80 libzzip-0.so.10 && /usr/bin/cmake -E create_symlink libzzip-0.so.13.0.80 libzzip-0.so.11 && /usr/bin/cmake -E create_symlink libzzip-0.so.13.0.80 libzzip-0.so.12
-[50/73] Generating zziplib.pc
-[51/73] cd /build/work/zziplib/build/build/zzip && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.10 && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.11 && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.12
+[50/73] cd /build/work/zziplib/build/build/zzip && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.10 && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.11 && /usr/bin/cmake -E create_symlink libzzipfseeko-0.so.13.0.80 libzzipfseeko-0.so.12
+[51/73] Building C object test/CMakeFiles/zzipsetstub.dir/zzipsetstub.c.o
 [52/73] Generating libzzip.so
 [53/73] Generating libzzipfseeko.so
-[54/73] cd /build/work/zziplib/build/build/docs && /usr/bin/bash -c ls\ -l\ manpages.tar
--rw-r--r-- 1 root root 122880 Dec 27 01:40 manpages.tar
-[55/73] Generating libzzipmmapped.so
+[54/73] Generating libzzipmmapped.so
+[55/73] cd /build/work/zziplib/build/build/docs && /usr/bin/bash -c ls\ -l\ manpages.tar
+-rw-r--r-- 1 root root 122880 Dec 27 07:46 manpages.tar
 [56/73] cd /build/work/zziplib/build/build/zzip && /usr/bin/cmake -E create_symlink libzzipmmapped-0.so.13.0.80 libzzipmmapped-0.so.10 && /usr/bin/cmake -E create_symlink libzzipmmapped-0.so.13.0.80 libzzipmmapped-0.so.11 && /usr/bin/cmake -E create_symlink libzzipmmapped-0.so.13.0.80 libzzipmmapped-0.so.12
 [57/73] Linking C executable bins/zzcat
 [58/73] Linking C executable bins/zzdir
-[59/73] Building C object bins/CMakeFiles/unzip-mem.dir/unzip-mem.c.o
-[60/73] Linking C executable bins/zzxorcat
-[61/73] Linking C executable bins/zzxordir
-[62/73] Linking C executable bins/zzxorcopy
-[63/73] Linking C executable bins/zzobfuscated
+[59/73] Linking C executable bins/zzxorcat
+[60/73] Linking C executable bins/zzxordir
+[61/73] Linking C executable bins/zzxorcopy
+[62/73] Linking C executable bins/zzobfuscated
+[63/73] Building C object bins/CMakeFiles/unzip-mem.dir/unzip-mem.c.o
 [64/73] Linking C executable bins/zziptest
 [65/73] Linking C executable bins/unzzip
 [66/73] Linking C executable bins/unzzip-mix
 [67/73] Linking C executable bins/unzzip-big
 [68/73] Linking C executable bins/unzzip-mem
-[69/73] Linking C executable test/zzipself
-[70/73] Linking C executable test/zzipsetstub
-[71/73] Linking C executable bins/unzip-mem
-[72/73] Linking C executable bins/zzip
-[73/73] Generating test0.zip
+[69/73] Linking C executable bins/unzip-mem
+[70/73] Linking C executable bins/zzip
+[71/73] Generating test0.zip
 FAILED: [code=127] test/test0.zip test/test.zip /build/work/zziplib/build/build/test/test0.zip /build/work/zziplib/build/build/test/test.zip 
 cd /build/work/zziplib/build/build/test && /usr/bin/bash -c "test -d tmp || mkdir tmp" && /usr/bin/cp /build/work/zziplib/build/test/README tmp/README && /usr/bin/bash -c "cd tmp && MKZIP-NOTFOUND ../test0.zip README" && /usr/bin/cp test0.zip test.zip
 /usr/bin/bash: line 1: MKZIP-NOTFOUND: command not found
+[72/73] Linking C executable test/zzipsetstub
+[73/73] Linking C executable test/zzipself
 ninja: build stopped: subcommand failed.
 emperor-build: zziplib: build failed

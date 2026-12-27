@@ -1,0 +1,124 @@
+status: failed
+version: 6.2.0-1
+failed at: build
+
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:6155:13: note: in expansion of macro 'g_once_init_enter'
+ 6155 |         if (g_once_init_enter (&granite_widgets_source_list_cell_renderer_spacer_type_id__once)) {
+      |             ^~~~~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_column_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:6218:13: note: in expansion of macro 'g_once_init_enter'
+ 6218 |         if (g_once_init_enter (&granite_widgets_source_list_tree_column_type_id__once)) {
+      |             ^~~~~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_real_drag_motion':
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:6346:33: warning: variable 'suggested_pos' set but not used [-Wunused-but-set-variable=]
+ 6346 |         GtkTreeViewDropPosition suggested_pos = 0;
+      |                                 ^~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_real_drag_data_received':
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:6479:33: warning: variable 'pos' set but not used [-Wunused-but-set-variable=]
+ 6479 |         GtkTreeViewDropPosition pos = 0;
+      |                                 ^~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_configure_drag_source':
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:6592:14: warning: variable '_entries_size_' set but not used [-Wunused-but-set-variable=]
+ 6592 |         gint _entries_size_;
+      |              ^~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_configure_drag_dest':
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:6613:14: warning: variable '_entries_size_' set but not used [-Wunused-but-set-variable=]
+ 6613 |         gint _entries_size_;
+      |              ^~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_append_row_target_entry':
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:6839:30: warning: unused variable '_target_entry_collection_size_' [-Wunused-variable]
+ 6839 |                         gint _target_entry_collection_size_ = 0;
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_real_button_release_event':
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:7797:22: warning: variable 'cell_y' set but not used [-Wunused-but-set-variable=]
+ 7797 |                 gint cell_y = 0;
+      |                      ^~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:7796:22: warning: variable 'cell_x' set but not used [-Wunused-but-set-variable=]
+ 7796 |                 gint cell_x = 0;
+      |                      ^~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_real_button_press_event':
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:7877:14: warning: variable 'cell_y' set but not used [-Wunused-but-set-variable=]
+ 7877 |         gint cell_y = 0;
+      |              ^~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_class_init':
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:9125:31: warning: passing argument 1 of 'g_param_spec_unref' from incompatible pointer type [-Wincompatible-pointer-types]
+ 9125 |         _g_param_spec_unref0 (_tmp1_);
+      |                               ^~~~~~
+      |                               |
+      |                               GParamSpecInt * {aka struct _GParamSpecInt *}
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:266:87: note: in definition of macro '_g_param_spec_unref0'
+  266 | #define _g_param_spec_unref0(var) ((var == NULL) ? NULL : (var = (g_param_spec_unref (var), NULL)))
+      |                                                                                       ^~~
+In file included from /usr/include/glib-2.0/gobject/gobject.h:28,
+                 from /usr/include/glib-2.0/gobject/gbinding.h:31,
+                 from /usr/include/glib-2.0/glib-object.h:24,
+                 from /usr/include/glib-2.0/gio/gioenums.h:30,
+                 from /usr/include/glib-2.0/gio/giotypes.h:30,
+                 from /usr/include/glib-2.0/gio/gio.h:28,
+                 from /usr/include/gtk-3.0/gdk/gdkapplaunchcontext.h:28,
+                 from /usr/include/gtk-3.0/gdk/gdk.h:32:
+/usr/include/glib-2.0/gobject/gparam.h:291:65: note: expected 'GParamSpec *' {aka 'struct _GParamSpec *'} but argument is of type 'GParamSpecInt *' {aka 'struct _GParamSpecInt *'}
+  291 | void            g_param_spec_unref              (GParamSpec    *pspec);
+      |                                                  ~~~~~~~~~~~~~~~^~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:9129:31: warning: passing argument 1 of 'g_param_spec_unref' from incompatible pointer type [-Wincompatible-pointer-types]
+ 9129 |         _g_param_spec_unref0 (_tmp3_);
+      |                               ^~~~~~
+      |                               |
+      |                               GParamSpecInt * {aka struct _GParamSpecInt *}
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:266:87: note: in definition of macro '_g_param_spec_unref0'
+  266 | #define _g_param_spec_unref0(var) ((var == NULL) ? NULL : (var = (g_param_spec_unref (var), NULL)))
+      |                                                                                       ^~~
+/usr/include/glib-2.0/gobject/gparam.h:291:65: note: expected 'GParamSpec *' {aka 'struct _GParamSpec *'} but argument is of type 'GParamSpecInt *' {aka 'struct _GParamSpecInt *'}
+  291 | void            g_param_spec_unref              (GParamSpec    *pspec);
+      |                                                  ~~~~~~~~~~~~~~~^~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:9133:31: warning: passing argument 1 of 'g_param_spec_unref' from incompatible pointer type [-Wincompatible-pointer-types]
+ 9133 |         _g_param_spec_unref0 (_tmp5_);
+      |                               ^~~~~~
+      |                               |
+      |                               GParamSpecInt * {aka struct _GParamSpecInt *}
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:266:87: note: in definition of macro '_g_param_spec_unref0'
+  266 | #define _g_param_spec_unref0(var) ((var == NULL) ? NULL : (var = (g_param_spec_unref (var), NULL)))
+      |                                                                                       ^~~
+/usr/include/glib-2.0/gobject/gparam.h:291:65: note: expected 'GParamSpec *' {aka 'struct _GParamSpec *'} but argument is of type 'GParamSpecInt *' {aka 'struct _GParamSpecInt *'}
+  291 | void            g_param_spec_unref              (GParamSpec    *pspec);
+      |                                                  ~~~~~~~~~~~~~~~^~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_tree_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:9182:13: note: in expansion of macro 'g_once_init_enter'
+ 9182 |         if (g_once_init_enter (&granite_widgets_source_list_tree_type_id__once)) {
+      |             ^~~~~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: In function 'granite_widgets_source_list_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:9470:13: note: in expansion of macro 'g_once_init_enter'
+ 9470 |         if (g_once_init_enter (&granite_widgets_source_list_type_id__once)) {
+      |             ^~~~~~~~~~~~~~~~~
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c: At top level:
+lib/libgranite.so.6.2.0.p/Widgets/SourceList.c:224:20: warning: 'granite_widgets_source_list_cell_renderer_icon_properties' defined but not used [-Wunused-variable]
+  224 | static GParamSpec* granite_widgets_source_list_cell_renderer_icon_properties[GRANITE_WIDGETS_SOURCE_LIST_CELL_RENDERER_ICON_NUM_PROPERTIES];
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[253/279] Linking target lib/libgranite.so.6.2.0
+[254/279] Generating lib/Granite-1.0.typelib with a custom command
+FAILED: [code=1] lib/Granite-1.0.typelib 
+/usr/bin/g-ir-compiler --shared-library libgranite.so.6.2.0 --output lib/Granite-1.0.typelib /build/work/granite/build/build/lib/Granite-1.0.gir
+Could not find GIR file 'GLib-2.0.gir'; check XDG_DATA_DIRS or use --includedir
+error parsing file /build/work/granite/build/build/lib/Granite-1.0.gir: Failed to parse included gir GLib-2.0
+[255/279] Generating symbol file lib/libgranite.so.6.2.0.p/libgranite.so.6.2.0.symbols
+[256/279] Compiling Vala source ../demo/GraniteDemo.vala ../demo/Views/AccelLabelView.vala ../demo/Views/AlertViewView.vala ../demo/Views/ApplicationView.vala ../demo/Views/AsyncImageView.vala ../demo/Views/CSSView.vala ../demo/Views/DateTimePickerView.vala ../demo/Views/DialogsView.vala ../demo/Views/DynamicNotebookView.vala ../demo/Views/FormView.vala ../demo/Views/HyperTextViewGrid.vala ../demo
+ninja: build stopped: subcommand failed.
+emperor-build: granite: build failed

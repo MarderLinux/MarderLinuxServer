@@ -1,0 +1,15 @@
+status: ok
+version: 1.8.7-1
+package: ocfs2-tools-1.8.7-1-x86_64.emperor.tar.zst, 740354 bytes, 62 files
+program: /usr/bin/debugfs.ocfs2 --version gives 0: debugfs.ocfs2 1.8.7
+program: /usr/bin/defragfs.ocfs2 --version gives 0: /usr/bin/defragfs.ocfs2: invalid option -- '-'
+program: /usr/bin/fsck.ocfs2 --version gives 16: /usr/bin/fsck.ocfs2: invalid option -- '-'
+program: /usr/bin/mkfs.ocfs2 --version gives 0: mkfs.ocfs2 1.8.7
+program: /usr/bin/mount.ocfs2 --version gives 1: /usr/bin/mount.ocfs2: invalid option -- '-'
+program: /usr/bin/mounted.ocfs2 --version gives 13: /usr/bin/mounted.ocfs2: invalid option -- '-'
+program: /usr/bin/o2cb --version gives 1: o2cb 1.8.7
+program: /usr/bin/o2cb_ctl --version gives 0: o2cb_ctl version 1.8.7
+program: /usr/bin/o2cluster --version gives 1: o2cluster 1.8.7
+program: /usr/bin/o2hbmonitor --version gives 1: /usr/bin/o2hbmonitor: invalid option -- '-'
+program: /usr/bin/o2image --version gives 1: /usr/bin/o2image: invalid option -- '-'
+program: /usr/bin/o2info --version gives 0: o2info 1.8.7

@@ -2,10 +2,10 @@ status: failed
 version: 1.0.2-1
 failed at: build
 
-stdio.c: In function 'sm_stdfdopen':
 stdio.c:404:1: warning: old-style function definition [-Wold-style-definition]
   404 | sm_stdfdopen(fp, info, flags, rpool)
       | ^~~~~~~~~~~~
+cc -O2 -I. -I../../include       -c -o strio.o strio.c
 cc -O2 -I. -I../../include       -c -o ungetc.o ungetc.c
 cc -O2 -I. -I../../include       -c -o vasprintf.o vasprintf.c
 strio.c: In function 'sm_strgrow':
@@ -20,6 +20,10 @@ strio.c: In function 'sm_strwrite':
 strio.c:125:1: warning: old-style function definition [-Wold-style-definition]
   125 | sm_strwrite(fp, buf, n)
       | ^~~~~~~~~~~
+ungetc.c: In function 'sm_submore_x':
+ungetc.c:50:1: warning: old-style function definition [-Wold-style-definition]
+   50 | sm_submore_x(fp)
+      | ^~~~~~~~~~~~
 strio.c: In function 'sm_strseek':
 strio.c:164:1: warning: old-style function definition [-Wold-style-definition]
   164 | sm_strseek(fp, offset, whence)
@@ -28,6 +32,10 @@ strio.c: In function 'sm_stropen':
 strio.c:217:1: warning: old-style function definition [-Wold-style-definition]
   217 | sm_stropen(fp, info, flags, rpool)
       | ^~~~~~~~~~
+ungetc.c: In function 'sm_io_ungetc':
+ungetc.c:96:1: warning: old-style function definition [-Wold-style-definition]
+   96 | sm_io_ungetc(fp, timeout, c)
+      | ^~~~~~~~~~~~
 strio.c: In function 'sm_strclose':
 strio.c:292:1: warning: old-style function definition [-Wold-style-definition]
   292 | sm_strclose(fp)
@@ -52,14 +60,6 @@ strio.c: In function 'sm_strio_init':
 strio.c:474:1: warning: old-style function definition [-Wold-style-definition]
   474 | sm_strio_init(fp, buf, size)
       | ^~~~~~~~~~~~~
-ungetc.c: In function 'sm_submore_x':
-ungetc.c:50:1: warning: old-style function definition [-Wold-style-definition]
-   50 | sm_submore_x(fp)
-      | ^~~~~~~~~~~~
-ungetc.c: In function 'sm_io_ungetc':
-ungetc.c:96:1: warning: old-style function definition [-Wold-style-definition]
-   96 | sm_io_ungetc(fp, timeout, c)
-      | ^~~~~~~~~~~~
 vasprintf.c: In function 'sm_vasprintf':
 vasprintf.c:56:1: warning: old-style function definition [-Wold-style-definition]
    56 | sm_vasprintf(str, fmt, ap)
@@ -83,11 +83,11 @@ vfprintf.c: In function 'sm_find_arguments':
 vfprintf.c:828:1: warning: old-style function definition [-Wold-style-definition]
   828 | sm_find_arguments(fmt0, ap, argtable)
       | ^~~~~~~~~~~~~~~~~
-cc -O2 -I. -I../../include       -c -o vsnprintf.o vsnprintf.c
 vfprintf.c: In function 'sm_grow_type_table_x':
 vfprintf.c:1098:1: warning: old-style function definition [-Wold-style-definition]
  1098 | sm_grow_type_table_x(typetable, tablesize)
       | ^~~~~~~~~~~~~~~~~~~~
+cc -O2 -I. -I../../include       -c -o vsnprintf.o vsnprintf.c
 vprintf.c: In function 'sm_vprintf':
 vprintf.c:33:1: warning: old-style function definition [-Wold-style-definition]
    33 | sm_vprintf(timeout, fmt, ap)

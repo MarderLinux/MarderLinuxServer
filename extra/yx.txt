@@ -1,17 +1,4 @@
-status: failed
+status: ok
 version: 1.0.2-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  libyaml 0.2.7-1
-1 packages, 0.1 MB to fetch at most
-Fetching libyaml 0.2.7-1
-Installing libyaml 0.2.7-1
-== sources
-== build
-cc -Os -o yx yx.c -lyaml
-chmod +x yx
-install -sDm0755 -t "/usr"/bin yx
-install -Dm0644 -t "/usr"/share/man/man1 yx.1
-emperor-build: yx: the package is empty
+package: yx-1.0.2-1-x86_64.emperor.tar.zst, 6962 bytes, 3 files
+program: /usr/bin/yx --version gives 0: yx v1.0.2

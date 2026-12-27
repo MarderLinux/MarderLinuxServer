@@ -1,31 +1,13 @@
 status: failed
 version: 1.1.11-1
-failed at: build
+failed at: test in a clean system
 
-      | ^~~~~~~~~~~~~~~~~
-/build/work/cdrkit/build/genisoimage/sha512.c: In function 'sha512_process_bytes':
-/build/work/cdrkit/build/genisoimage/sha512.c:266:1: warning: old-style function definition [-Wold-style-definition]
-  266 | sha512_process_bytes (buffer, len, ctx)
-      | ^~~~~~~~~~~~~~~~~~~~
-[170/243] Building C object genisoimage/CMakeFiles/devdump.dir/diag/dump.c.o
-[171/243] Building C object genisoimage/CMakeFiles/devdump.dir/scsi.c.o
-[172/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/checksum.c.o
-[173/243] Building C object genisoimage/CMakeFiles/isodebug.dir/diag/isodebug.c.o
-[174/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/sha1.c.o
-[175/243] Building C object genisoimage/CMakeFiles/isodebug.dir/scsi.c.o
-[176/243] Building C object genisoimage/CMakeFiles/isodump.dir/scsi.c.o
-[177/243] Building C object genisoimage/CMakeFiles/isoinfo.dir/scsi.c.o
-[178/243] Building C object genisoimage/CMakeFiles/isovfy.dir/scsi.c.o
-[179/243] Building C object genisoimage/CMakeFiles/isodump.dir/diag/isodump.c.o
-[180/243] Building C object wodim/CMakeFiles/wodim.dir/audiosize.c.o
-[181/243] Building C object genisoimage/CMakeFiles/isovfy.dir/diag/isovfy.c.o
-[182/243] Building C object wodim/CMakeFiles/wodim.dir/cdr_drv.c.o
 [183/243] Building C object genisoimage/CMakeFiles/isoinfo.dir/diag/isoinfo.c.o
 [184/243] Building C object wodim/CMakeFiles/wodim.dir/auinfo.c.o
 [185/243] Building C object wodim/CMakeFiles/wodim.dir/clone.c.o
 [186/243] Building C object wodim/CMakeFiles/wodim.dir/crc16.c.o
-[187/243] Building C object wodim/CMakeFiles/wodim.dir/cdtext.c.o
-[188/243] Building C object wodim/CMakeFiles/wodim.dir/diskid.c.o
+[187/243] Building C object wodim/CMakeFiles/wodim.dir/diskid.c.o
+[188/243] Building C object wodim/CMakeFiles/wodim.dir/cdtext.c.o
 [189/243] Building C object wodim/CMakeFiles/wodim.dir/cue.c.o
 [190/243] Building C object wodim/CMakeFiles/wodim.dir/drv_jvc.c.o
 [191/243] Building C object wodim/CMakeFiles/wodim.dir/drv_7501.c.o
@@ -37,23 +19,23 @@ failed at: build
 [197/243] Building C object wodim/CMakeFiles/wodim.dir/scsi_cdr_mmc4.c.o
 [198/243] Building C object wodim/CMakeFiles/wodim.dir/scsi_mmc4.c.o
 [199/243] Building C object wodim/CMakeFiles/wodim.dir/sector.c.o
-[200/243] Building C object wodim/CMakeFiles/wodim.dir/wm_packet.c.o
-[201/243] Building C object wodim/CMakeFiles/wodim.dir/wm_session.c.o
-[202/243] Building C object wodim/CMakeFiles/wodim.dir/wm_track.c.o
-[203/243] Building C object wodim/CMakeFiles/wodim.dir/xio.c.o
+[200/243] Building C object wodim/CMakeFiles/wodim.dir/wodim.c.o
+[201/243] Building C object wodim/CMakeFiles/wodim.dir/wm_packet.c.o
+[202/243] Building C object wodim/CMakeFiles/wodim.dir/wm_session.c.o
+[203/243] Building C object wodim/CMakeFiles/wodim.dir/wm_track.c.o
 [204/243] Linking C static library wodim/libwodimstuff.a
 [205/243] Linking C static library libedc/libedc.a
 [206/243] Linking C static library libhfs_iso/libhfs_iso.a
-[207/243] Linking C static library libparanoia/libparanoia.a
-[208/243] Building C object wodim/CMakeFiles/wodim.dir/subchan.c.o
-[209/243] Building C object wodim/CMakeFiles/wodim.dir/wodim.c.o
-[210/243] Building C object icedax/CMakeFiles/icedax.dir/aifc.c.o
-[211/243] Building C object icedax/CMakeFiles/icedax.dir/base64.c.o
-[212/243] Building C object icedax/CMakeFiles/icedax.dir/aiff.c.o
-[213/243] Building C object icedax/CMakeFiles/icedax.dir/interface.c.o
+[207/243] Building C object wodim/CMakeFiles/wodim.dir/xio.c.o
+[208/243] Linking C static library libparanoia/libparanoia.a
+[209/243] Building C object wodim/CMakeFiles/wodim.dir/subchan.c.o
+[210/243] Building C object icedax/CMakeFiles/icedax.dir/aiff.c.o
+[211/243] Building C object icedax/CMakeFiles/icedax.dir/aifc.c.o
+[212/243] Building C object icedax/CMakeFiles/icedax.dir/base64.c.o
+[213/243] Building C object wodim/CMakeFiles/wodim.dir/drv_mmc.c.o
 [214/243] Building C object icedax/CMakeFiles/icedax.dir/ioctl.c.o
-[215/243] Building C object icedax/CMakeFiles/icedax.dir/raw.c.o
-[216/243] Building C object wodim/CMakeFiles/wodim.dir/drv_mmc.c.o
+[215/243] Building C object icedax/CMakeFiles/icedax.dir/interface.c.o
+[216/243] Building C object icedax/CMakeFiles/icedax.dir/raw.c.o
 [217/243] Building C object icedax/CMakeFiles/icedax.dir/ringbuff.c.o
 [218/243] Building C object icedax/CMakeFiles/icedax.dir/semshm.c.o
 [219/243] Building C object icedax/CMakeFiles/icedax.dir/setuid.c.o
@@ -70,19 +52,19 @@ failed at: build
 /build/work/cdrkit/build/icedax/scsi_cmds.c:1512:6: warning: old-style function definition [-Wold-style-definition]
  1512 | void SpeedSelectSCSIYamaha (usalp, speed)
       |      ^~~~~~~~~~~~~~~~~~~~~
-[225/243] Linking C static library libusal/libusal.a
-[226/243] Building C object icedax/CMakeFiles/icedax.dir/sha_func.c.o
+[225/243] Building C object icedax/CMakeFiles/icedax.dir/sha_func.c.o
+[226/243] Linking C static library libusal/libusal.a
 [227/243] Building C object icedax/CMakeFiles/icedax.dir/wav.c.o
-[228/243] Linking C static library librols/librols.a
-[229/243] Linking C static library libunls/libunls.a
+[228/243] Linking C static library libunls/libunls.a
+[229/243] Linking C static library librols/librols.a
 [230/243] Building C object readom/CMakeFiles/readom.dir/io.c.o
 [231/243] Linking C executable genisoimage/genisoimage
 [232/243] Linking C executable genisoimage/devdump
 [233/243] Linking C executable genisoimage/isodebug
 [234/243] Linking C executable genisoimage/isodump
-[235/243] Linking C executable genisoimage/isoinfo
-[236/243] Linking C executable genisoimage/isovfy
-[237/243] Building C object netscsid/CMakeFiles/netscsid.dir/netscsid.c.o
+[235/243] Building C object netscsid/CMakeFiles/netscsid.dir/netscsid.c.o
+[236/243] Linking C executable genisoimage/isoinfo
+[237/243] Linking C executable genisoimage/isovfy
 [238/243] Linking C executable wodim/wodim
 [239/243] Linking C executable netscsid/netscsid
 [240/243] Building C object readom/CMakeFiles/readom.dir/readom.c.o
@@ -121,4 +103,22 @@ failed at: build
 -- Set non-toolchain portion of runtime path of "/build/work/cdrkit/stage/usr/sbin/netscsid" to ""
 -- Installing: /build/work/cdrkit/stage/usr/bin/dirsplit
 -- Installing: /build/work/cdrkit/stage/usr/share/man/man1/dirsplit.1
-emperor-build: cdrkit: files in /usr/sbin are not allowed
+/build/output/cdrkit-1.1.11-1-x86_64.emperor.tar.zst
+== test in a clean system
+  bzip2 1.0.8-1
+  libcap 2.78-1
+  zlib 1.4-1
+  cdrkit 1.1.11-1
+4 packages, 0.3 MB to fetch at most
+Installing bzip2 1.0.8-1
+Installing libcap 2.78-1
+Installing zlib 1.4-1
+Installing cdrkit 1.1.11-1
+Installed without conflicts.
+missing program: /usr/bin/cdda2ogg needs /bin/sh
+missing program: /usr/bin/dirsplit needs /usr/bin/perl
+missing library: /usr/bin/genisoimage
+/usr/bin/genisoimage: error while loading shared libraries: libmagic.so.1: cannot open shared object file: No such file or directory
+missing program: /usr/bin/pitchplay needs /bin/sh
+missing program: /usr/bin/readmult needs /bin/sh
+Add the packages with these files to depends.

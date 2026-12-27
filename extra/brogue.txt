@@ -2,7 +2,6 @@ status: failed
 version: 1.15.1-1
 failed at: build
 
-src/brogue/Time.c: In function 'handleHealthAlerts':
 src/brogue/Time.c:901:17: warning: 'flashCreatureAlert' accessing 200 bytes in a region of size 79 [-Wstringop-overflow=]
   901 |                 flashCreatureAlert(&player, buf, &badMessageColor, &darkRed);
       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -17,12 +16,10 @@ src/brogue/Time.c:918:21: note: referencing argument 2 of type 'char[200]'
 src/brogue/Time.c:867:13: note: in a call to function 'flashCreatureAlert'
   867 | static void flashCreatureAlert(creature *monst, char msg[200], const color *foreColor, const color *backColor) {
       |             ^~~~~~~~~~~~~~~~~~
+cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/brogue/Utilities.c -o src/brogue/Utilities.o
 cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/brogue/Wizard.c -o src/brogue/Wizard.o
 cc -DDATADIR=. -DBROGUE_SDL -DBROGUE_EXTRA_VERSION='"-dev"' -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/variants/GlobalsBrogue.c -o src/variants/GlobalsBrogue.o
 cc -DDATADIR=. -DBROGUE_SDL -DBROGUE_EXTRA_VERSION='"-dev"' -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/variants/GlobalsBulletBrogue.c -o src/variants/GlobalsBulletBrogue.o
-src/variants/GlobalsBulletBrogue.c:1080:6: warning: no previous prototype for 'initializeGameVariantBulletBrogue' [-Wmissing-prototypes]
- 1080 | void initializeGameVariantBulletBrogue() {
-      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 In function 'dialogCreateMonster',
     inlined from 'dialogCreateItemOrMonster' at src/brogue/Wizard.c:520:9:
 src/brogue/Wizard.c:351:9: warning: 'strncpy' specified bound 100 equals destination size [-Wstringop-truncation]
@@ -45,6 +42,9 @@ In function 'dialogCreateItemChooseKind',
 src/brogue/Wizard.c:188:9: warning: 'strncpy' specified bound 100 equals destination size [-Wstringop-truncation]
   188 |         strncpy(buttonText, kindTable[i].name, COLS);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/variants/GlobalsBulletBrogue.c:1080:6: warning: no previous prototype for 'initializeGameVariantBulletBrogue' [-Wmissing-prototypes]
+ 1080 | void initializeGameVariantBulletBrogue() {
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 cc -DDATADIR=. -DBROGUE_SDL -DBROGUE_EXTRA_VERSION='"-dev"' -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/variants/GlobalsRapidBrogue.c -o src/variants/GlobalsRapidBrogue.o
 cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/platform/main.c -o src/platform/main.o
 cc -DDATADIR=. -DBROGUE_SDL -Isrc/brogue -Isrc/platform -Isrc/variants -std=c99 -Wall -Wpedantic -Werror=implicit -Wno-parentheses -Wno-unused-result -Wformat -Werror=format-security -Wformat-overflow=0 -Wmissing-prototypes -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -O2 -pipe -c src/platform/platformdependent.c -o src/platform/platformdependent.o

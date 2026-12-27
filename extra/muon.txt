@@ -6,22 +6,19 @@ failed at: build
 == packages for building
   attr 2.6.0-1
   acl 2.4.0-1
-  libxml2 2.15.4-1
   lz4 1.11.1-1
   libarchive 3.8.12-1
   python-yaml 6.0.5-1
   scdoc 1.11.5-1
-7 packages, 1.7 MB to fetch at most
+6 packages, 1.0 MB to fetch at most
 Fetching attr 2.6.0-1
 Fetching acl 2.4.0-1
-Fetching libxml2 2.15.4-1
 Fetching lz4 1.11.1-1
 Fetching libarchive 3.8.12-1
 Fetching python-yaml 6.0.5-1
 Fetching scdoc 1.11.5-1
 Installing attr 2.6.0-1
 Installing acl 2.4.0-1
-Installing libxml2 2.15.4-1
 Installing lz4 1.11.1-1
 Installing libarchive 3.8.12-1
 Installing python-yaml 6.0.5-1

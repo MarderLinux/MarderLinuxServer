@@ -1,0 +1,4 @@
+status: ok
+version: 4.6.1-1
+package: sqlcipher-4.6.1-1-x86_64.emperor.tar.zst, 1499515 bytes, 8 files
+program: /usr/bin/sqlcipher --version gives 0: 3.46.1 2024-08-13 09:16:08 c9c2ab54ba1f5f46360f1b4f35d849cd3f080e6fc2b6c60e91b16c63f69aalt1 (64-bit)

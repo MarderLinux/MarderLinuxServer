@@ -1,0 +1,124 @@
+status: failed
+version: 0git20260904-1
+failed at: test in a clean system
+
+[6/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Fixer.c.o
+[7/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_FormatMistake.c.o
+[8/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Linter.c.o
+[9/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_ParseResult.c.o
+[10/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Parser.c.o
+[11/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Utils.c.o
+[12/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_ValaReporter.c.o
+[13/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_BlockOpeningBraceSpaceBeforeCheck.c.o
+[14/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_DoubleSemicolonCheck.c.o
+[15/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_DoubleSpacesCheck.c.o
+[16/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_ValaVisitor.c.o
+[17/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_EllipsisCheck.c.o
+[18/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_NoSpaceCheck.c.o
+[19/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_LineLengthCheck.c.o
+[20/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_NamingConventionCheck.c.o
+[21/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_NoteCheck.c.o
+[22/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_TabCheck.c.o
+[23/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_SpaceBeforeParenCheck.c.o
+[24/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_TrailingNewlinesCheck.c.o
+[25/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_TrailingWhitespaceCheck.c.o
+[26/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_UnnecessaryStringTemplateCheck.c.o
+[27/59] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_UsingDirectiveCheck.c.o
+[28/59] Linking target lib/libvala-linter-1.0.so.1
+[29/59] Compiling Vala source ../src/IgnoreMatcher.vala lib/vala-linter-1.vapi
+[30/59] Compiling Vala source ../lib/vlint-linter.vala lib/vala-linter-1.vapi
+[31/59] Compiling Vala source ../test/checks.vala ../test/FileTest.vala lib/vala-linter-1.vapi
+[32/59] Compiling C object src/libignore-matcher.a.p/meson-generated_IgnoreMatcher.c.o
+[33/59] Compiling Vala source ../test/checks.vala ../test/ContentTest.vala lib/vala-linter-1.vapi
+[34/59] Compiling Vala source ../test/AutoFixTest.vala lib/vala-linter-1.vapi
+[35/59] Compiling Vala source ../src/Application.vala ../src/FileData.vala lib/vala-linter-1.vapi src/ignore-matcher.vapi
+../src/Application.vala:235.9-235.54: warning: unreachable code detected
+  235 |         foreach (FileData file_data in file_data_list) {
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  
+Compilation succeeded - 1 warning(s)
+[36/59] Compiling Vala source ../test/IgnoreMatcherTest.vala lib/vala-linter-1.vapi src/ignore-matcher.vapi
+[37/59] Compiling Vala source ../test/UtilsTest.vala lib/vala-linter-1.vapi
+[38/59] Linking static target src/libignore-matcher.a
+[39/59] Generating symbol file lib/libvala-linter-1.0.so.1.p/libvala-linter-1.0.so.1.symbols
+[40/59] Compiling Vala source ../test/StdinTest.vala lib/vala-linter-1.vapi
+[41/59] Compiling C object src/io.elementary.vala-lint.p/meson-generated_FileData.c.o
+[42/59] Compiling C object lib/libvlint-1.so.1.p/meson-generated_vlint-linter.c.o
+[43/59] Compiling C object test/file-test.p/meson-generated_checks.c.o
+[44/59] Compiling C object test/file-test.p/meson-generated_FileTest.c.o
+[45/59] Compiling C object test/content-test.p/meson-generated_checks.c.o
+[46/59] Compiling C object src/io.elementary.vala-lint.p/meson-generated_Application.c.o
+[47/59] Compiling C object test/content-test.p/meson-generated_ContentTest.c.o
+[48/59] Compiling C object test/ignore-matcher-test.p/meson-generated_IgnoreMatcherTest.c.o
+[49/59] Compiling C object test/auto-fix-test.p/meson-generated_AutoFixTest.c.o
+[50/59] Linking target lib/libvlint-1.so.1
+[51/59] Linking target src/io.elementary.vala-lint
+[52/59] Compiling C object test/utils-test.p/meson-generated_UtilsTest.c.o
+[53/59] Linking target test/file-test
+[54/59] Linking target test/content-test
+[55/59] Linking target test/ignore-matcher-test
+[56/59] Linking target test/auto-fix-test
+[57/59] Compiling C object test/stdin-test.p/meson-generated_StdinTest.c.o
+[58/59] Linking target test/utils-test
+[59/59] Linking target test/stdin-test
+ninja: Entering directory `build'
+[0/1] Installing files
+Installing lib/libvala-linter-1.0.so.1 to /build/work/vala-lint/stage/usr/lib
+Installing lib/vala-linter.h to /build/work/vala-lint/stage/usr/include/vala-linter-1.0
+Installing lib/vala-linter-1.vapi to /build/work/vala-lint/stage/usr/share/vala/vapi
+Installing lib/libvlint-1.so.1 to /build/work/vala-lint/stage/usr/lib
+Installing lib/vlint.h to /build/work/vala-lint/stage/usr/include/vlint-1
+Installing lib/vlint-1.vapi to /build/work/vala-lint/stage/usr/share/vala/vapi
+Installing lib/Vlint-1.gir to /build/work/vala-lint/stage/usr/share/gir-1.0
+Installing src/io.elementary.vala-lint to /build/work/vala-lint/stage/usr/bin
+Installing /build/work/vala-lint/build/build/data/vala-linter-1.pc to /build/work/vala-lint/stage/usr/lib/pkgconfig
+Installing /build/work/vala-lint/build/build/data/vlint-1.pc to /build/work/vala-lint/stage/usr/lib/pkgconfig
+Installing symlink pointing to libvala-linter-1.0.so.1 to /build/work/vala-lint/stage/usr/lib/libvala-linter-1.0.so.1.0.0
+Installing symlink pointing to libvala-linter-1.0.so.1.0.0 to /build/work/vala-lint/stage/usr/lib/libvala-linter-1.0.so
+Installing symlink pointing to libvlint-1.so.1 to /build/work/vala-lint/stage/usr/lib/libvlint-1.so.1.0.0
+Installing symlink pointing to libvlint-1.so.1.0.0 to /build/work/vala-lint/stage/usr/lib/libvlint-1.so
+/build/output/vala-lint-0git20260904-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  json-glib 1.10.8-1
+  vala-lint 0git20260904-1
+17 packages, 16.3 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing json-glib 1.10.8-1
+Installing vala-lint 0git20260904-1
+No schema files found: doing nothing.
+Installed without conflicts.
+missing library: /usr/bin/io.elementary.vala-lint
+/usr/bin/io.elementary.vala-lint: error while loading shared libraries: libvala-0.56.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libvala-linter-1.0.so.1
+/usr/lib/libvala-linter-1.0.so.1: error while loading shared libraries: libvala-0.56.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libvlint-1.so.1
+/usr/lib/libvlint-1.so.1: error while loading shared libraries: libvala-0.56.so.0: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

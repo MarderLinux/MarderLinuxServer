@@ -1,0 +1,124 @@
+status: failed
+version: 3.1.0-1
+failed at: build
+
+Hunk #15 succeeded at 4559 (offset 4 lines).
+Hunk #16 succeeded at 6711 (offset 4 lines).
+Hunk #17 succeeded at 6732 (offset 4 lines).
+Hunk #18 succeeded at 6770 (offset 4 lines).
+Hunk #19 succeeded at 6797 (offset 4 lines).
+Hunk #20 succeeded at 6816 (offset 4 lines).
+Hunk #21 succeeded at 6848 (offset 4 lines).
+Hunk #22 succeeded at 6900 (offset 4 lines).
+Hunk #23 succeeded at 6927 (offset 4 lines).
+Hunk #24 succeeded at 6943 (offset 4 lines).
+Hunk #25 succeeded at 6975 (offset 4 lines).
+Hunk #26 succeeded at 7122 (offset 4 lines).
+Hunk #27 succeeded at 7141 (offset 4 lines).
+Hunk #28 succeeded at 7184 (offset 4 lines).
+Hunk #29 succeeded at 7211 (offset 4 lines).
+Hunk #30 succeeded at 7249 (offset 4 lines).
+Hunk #31 succeeded at 7277 (offset 4 lines).
+Hunk #32 succeeded at 7380 (offset 4 lines).
+Hunk #33 succeeded at 7397 (offset 4 lines).
+Hunk #34 succeeded at 7591 (offset 4 lines).
+Hunk #35 succeeded at 7601 (offset 4 lines).
+Hunk #36 succeeded at 7610 (offset 4 lines).
+Hunk #37 succeeded at 7656 (offset 4 lines).
+Hunk #38 succeeded at 7677 (offset 4 lines).
+Hunk #39 succeeded at 7698 (offset 4 lines).
+Hunk #40 succeeded at 7810 (offset 4 lines).
+Hunk #41 succeeded at 7936 (offset 4 lines).
+Hunk #42 succeeded at 7968 (offset 4 lines).
+Hunk #43 succeeded at 8005 (offset 4 lines).
+Hunk #44 succeeded at 8045 (offset 4 lines).
+Hunk #45 succeeded at 8092 (offset 4 lines).
+Hunk #46 succeeded at 8116 (offset 4 lines).
+Hunk #47 succeeded at 8150 (offset 4 lines).
+Hunk #48 succeeded at 8179 (offset 4 lines).
+Hunk #49 succeeded at 8273 (offset 4 lines).
+Hunk #50 succeeded at 8322 (offset 4 lines).
+Hunk #51 succeeded at 8332 (offset 4 lines).
+Hunk #52 succeeded at 8340 (offset 4 lines).
+Hunk #53 succeeded at 8351 (offset 4 lines).
+Hunk #54 succeeded at 8402 (offset 4 lines).
+Hunk #55 succeeded at 8412 (offset 4 lines).
+Hunk #56 succeeded at 8425 (offset 4 lines).
+Hunk #57 succeeded at 8558 (offset 4 lines).
+Hunk #58 succeeded at 8632 (offset 4 lines).
+Hunk #59 succeeded at 8654 (offset 4 lines).
+Hunk #60 succeeded at 8673 (offset 4 lines).
+Hunk #61 succeeded at 8699 (offset 4 lines).
+Hunk #62 succeeded at 8715 (offset 4 lines).
+Hunk #63 succeeded at 8732 (offset 4 lines).
+Hunk #64 succeeded at 8740 (offset 4 lines).
+Hunk #65 succeeded at 8790 (offset 4 lines).
+Hunk #66 succeeded at 8802 (offset 4 lines).
+Hunk #67 succeeded at 8829 (offset 4 lines).
+Hunk #68 succeeded at 8851 (offset 4 lines).
+Hunk #69 succeeded at 8902 (offset 4 lines).
+Hunk #70 succeeded at 8910 (offset 4 lines).
+Hunk #71 succeeded at 8956 (offset 4 lines).
+Hunk #72 succeeded at 8974 (offset 4 lines).
+Hunk #73 succeeded at 9257 (offset 4 lines).
+Hunk #74 succeeded at 9359 (offset 4 lines).
+Hunk #75 succeeded at 9372 (offset 4 lines).
+Hunk #76 succeeded at 9387 (offset 4 lines).
+Hunk #77 succeeded at 9407 (offset 4 lines).
+Hunk #78 succeeded at 9416 (offset 4 lines).
+Hunk #79 succeeded at 9431 (offset 4 lines).
+Hunk #80 succeeded at 9439 (offset 4 lines).
+Hunk #81 succeeded at 9510 (offset 4 lines).
+Hunk #82 succeeded at 9518 (offset 4 lines).
+Hunk #83 succeeded at 9533 (offset 4 lines).
+Hunk #84 succeeded at 9541 (offset 4 lines).
+Hunk #85 succeeded at 9549 (offset 4 lines).
+Hunk #86 succeeded at 9557 (offset 4 lines).
+Hunk #87 succeeded at 9565 (offset 4 lines).
+Hunk #88 succeeded at 9573 (offset 4 lines).
+Hunk #89 succeeded at 9581 (offset 4 lines).
+Hunk #90 succeeded at 9602 (offset 4 lines).
+Hunk #91 succeeded at 9615 (offset 4 lines).
+Hunk #92 succeeded at 9628 (offset 4 lines).
+Hunk #93 succeeded at 9641 (offset 4 lines).
+Hunk #94 succeeded at 9653 (offset 4 lines).
+Hunk #95 succeeded at 9673 (offset 4 lines).
+Hunk #96 succeeded at 9692 (offset 4 lines).
+Hunk #97 succeeded at 9711 (offset 4 lines).
+Hunk #98 succeeded at 9744 (offset 4 lines).
+Hunk #99 succeeded at 9766 (offset 4 lines).
+Hunk #100 succeeded at 9776 (offset 4 lines).
+Hunk #101 succeeded at 9785 (offset 4 lines).
+Hunk #102 succeeded at 10058 (offset 4 lines).
+Hunk #103 succeeded at 10082 (offset 4 lines).
+Hunk #104 succeeded at 11436 (offset 4 lines).
+Hunk #105 succeeded at 11661 (offset 4 lines).
+patching file bim.h
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+cc -O2 -pipe -DGIT_TAG='""'   -c -o bim.o bim.c
+fatal: not a git repository (or any of the parent directories): .git
+bim.c: In function 'html_convert_color':
+bim.c:4927:25: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4927 |         char * italic = strstr(color_string,";3");
+      |                         ^~~~~~
+bim.c:4931:23: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4931 |         char * bold = strstr(color_string,";1");
+      |                       ^~~~~~
+bim.c:4935:28: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4935 |         char * underline = strstr(color_string,";4");
+      |                            ^~~~~~
+cc -rdynamic  bim.o  -l:libkuroko.a -ldl -lpthread -o bim
+fatal: not a git repository (or any of the parent directories): .git
+/usr/bin/ld: /usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/../../../../lib/libkuroko.a(obj_numeric.o): in function `_float___rfloordiv__':
+(.text+0x1591): undefined reference to `floor'
+/usr/bin/ld: /usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/../../../../lib/libkuroko.a(obj_numeric.o): in function `_float___floordiv__':
+(.text+0x1626): undefined reference to `floor'
+/usr/bin/ld: /usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/../../../../lib/libkuroko.a(obj_numeric.o): in function `_int___floordiv__':
+(.text+0x3304): undefined reference to `floor'
+/usr/bin/ld: /usr/lib/gcc/x86_64-moth-linux-gnu/16.2.0/../../../../lib/libkuroko.a(obj_numeric.o): in function `_int___rfloordiv__':
+(.text+0x4e3c): undefined reference to `floor'
+collect2: error: ld returned 1 exit status
+make: *** [<builtin>: bim] Error 1
+emperor-build: bim: build failed

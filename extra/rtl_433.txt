@@ -1,0 +1,4 @@
+status: ok
+version: 25.12-1
+package: rtl_433-25.12-1-x86_64.emperor.tar.zst, 513298 bytes, 57 files
+program: /usr/bin/rtl_433 --version gives 1: rtl_433 version 25.12 (2025-12-12) inputs file rtl_tcp RTL-SDR with TLS

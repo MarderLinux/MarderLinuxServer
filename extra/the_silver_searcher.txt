@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.0-1
+package: the_silver_searcher-2.2.0-1-x86_64.emperor.tar.zst, 50842 bytes, 6 files
+program: /usr/bin/ag --version gives 0: ag version 2.2.0

@@ -1,0 +1,124 @@
+status: failed
+version: 0.1.0-1
+failed at: build
+
+Creating group 'kmem' with GID 989.
+Creating group 'kvm' with GID 988.
+Creating group 'lp' with GID 987.
+Creating group 'render' with GID 986.
+Creating group 'sgx' with GID 985.
+Creating group 'tape' with GID 984.
+Creating group 'video' with GID 983.
+Creating group 'users' with GID 982.
+Creating group 'systemd-journal' with GID 981.
+Creating group 'avahi' with GID 980.
+Creating user 'avahi' (Finds devices in the local network) with UID 980 and GID 980.
+Creating group 'cups' with GID 979.
+Creating user 'cups' (Printing) with UID 979 and GID 979.
+Creating group 'messagebus' with GID 978.
+Creating user 'messagebus' (System Message Bus) with UID 978 and GID 978.
+Creating group 'systemd-coredump' with GID 977.
+Creating user 'systemd-coredump' (systemd Core Dumper) with UID 977 and GID 977.
+Creating group 'systemd-imds' with GID 976.
+Creating user 'systemd-imds' (systemd Instance Metadata) with UID 976 and GID 976.
+Creating group 'systemd-network' with GID 975.
+Creating user 'systemd-network' (systemd Network Management) with UID 975 and GID 975.
+Creating group 'systemd-oom' with GID 974.
+Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 974 and GID 974.
+Creating group 'systemd-resolve' with GID 973.
+Creating user 'systemd-resolve' (systemd Resolver) with UID 973 and GID 973.
+Creating group 'systemd-timesync' with GID 972.
+Creating user 'systemd-timesync' (systemd Time Synchronization) with UID 972 and GID 972.
+Creating group 'uuidd' with GID 971.
+Creating user 'uuidd' (UUID generator helper daemon) with UID 971 and GID 971.
+No schema files found: doing nothing.
+== sources
+== build
+CMake Warning at cmake/install-qml-module.cmake:6 (message):
+  Neither INSTALL_QMLDIR nor INSTALL_QML_PREFIX is set.  QML modules will not
+  be installed.
+Call Stack (most recent call first):
+  CMakeLists.txt:7 (include)
+
+
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for module 'hyprlang>=0.6.0'
+--   Found hyprlang, version 0.6.8
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /build/work/hyprland-qt-support/build/build
+[1/51] Copying hyprland-quick-style-impl qml resources into build dir
+[2/51] Copying hyprland-quick-style qml sources into build dir
+[3/51] Copying hyprland-quick-style-impl qml sources into build dir
+[4/51] Copying hyprland-quick-style qml resources into build dir
+[5/51] Populating .qmlls.build.ini file at /build/work/hyprland-qt-support/build/build/.qt/.qmlls.build.ini
+[6/51] Automatic MOC and UIC for target hyprland-quick-style-impl
+[7/51] Running AUTOMOC file extraction for target hyprland-quick-style-impl
+[8/51] Running rcc for resource qmake_org_hyprland_style_impl
+[9/51] Running rcc for resource hyprland-quick-style-impl_raw_qml_0
+[10/51] Running moc --collect-json for target hyprland-quick-style-impl
+[11/51] Generating .rcc/qmlcache/hyprland-quick-style-impl_qmlcache_loader.cpp
+[12/51] Automatic QML type registration for target hyprland-quick-style-impl
+[13/51] Generating .rcc/qmlcache/hyprland-quick-style-impl_HyprlandStyle_qml.cpp, .rcc/qmlcache/hyprland-quick-style-impl_HyprlandStyle_qml.cpp.aotstats
+[14/51] Generating .rcc/qmlcache/hyprland-quick-style-impl_MotionBehavior_qml.cpp, .rcc/qmlcache/hyprland-quick-style-impl_MotionBehavior_qml.cpp.aotstats
+[15/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/hyprland-quick-style-impl_qmltyperegistrations.cpp.o
+[16/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/.qt/rcc/qrc_qmake_org_hyprland_style_impl.cpp.o
+[17/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/checkdelegate.cpp.o
+[18/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/hyprlandstyle.cpp.o
+[19/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/hyprland-quick-style-impl_autogen/mocs_compilation.cpp.o
+[20/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/.qt/rcc/qrc_hyprland-quick-style-impl_raw_qml_0.cpp.o
+[21/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/.rcc/qmlcache/hyprland-quick-style-impl_HyprlandStyle_qml.cpp.o
+[22/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/.rcc/qmlcache/hyprland-quick-style-impl_qmlcache_loader.cpp.o
+[23/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-impl.dir/.rcc/qmlcache/hyprland-quick-style-impl_MotionBehavior_qml.cpp.o
+[24/51] Linking CXX shared library src/style/impl/libhyprland-quick-style-impl.so
+[25/51] Automatic MOC and UIC for target hyprland-quick-style
+[26/51] Running AUTOMOC file extraction for target hyprland-quick-style
+[27/51] Running rcc for resource qmake_org_hyprland_style
+[28/51] Running moc --collect-json for target hyprland-quick-style
+[29/51] Generating .rcc/qmlcache/hyprland-quick-style_qmlcache_loader.cpp
+[30/51] Running rcc for resource hyprland-quick-style_raw_qml_0
+[31/51] Automatic QML type registration for target hyprland-quick-style
+[32/51] Generating .rcc/qmlcache/hyprland-quick-style_CheckBox_qml.cpp, .rcc/qmlcache/hyprland-quick-style_CheckBox_qml.cpp.aotstats
+[33/51] Generating .rcc/qmlcache/hyprland-quick-style_TextField_qml.cpp, .rcc/qmlcache/hyprland-quick-style_TextField_qml.cpp.aotstats
+[34/51] Generating .rcc/qmlcache/hyprland-quick-style_Button_qml.cpp, .rcc/qmlcache/hyprland-quick-style_Button_qml.cpp.aotstats
+[35/51] Building CXX object src/style/CMakeFiles/hyprland-quick-style.dir/hyprland-quick-style_autogen/mocs_compilation.cpp.o
+[36/51] Building CXX object src/style/CMakeFiles/hyprland-quick-style.dir/.qt/rcc/qrc_qmake_org_hyprland_style.cpp.o
+[37/51] Automatic MOC and UIC for target hyprland-quick-style-implplugin
+[38/51] Building CXX object src/style/CMakeFiles/hyprland-quick-style.dir/hyprland-quick-style_qmltyperegistrations.cpp.o
+[39/51] Building CXX object src/style/CMakeFiles/hyprland-quick-style.dir/.rcc/qmlcache/hyprland-quick-style_qmlcache_loader.cpp.o
+[40/51] Building CXX object src/style/CMakeFiles/hyprland-quick-style.dir/.qt/rcc/qrc_hyprland-quick-style_raw_qml_0.cpp.o
+[41/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-implplugin.dir/hyprland-quick-style-implplugin_autogen/mocs_compilation.cpp.o
+[42/51] Building CXX object src/style/impl/CMakeFiles/hyprland-quick-style-implplugin.dir/hyprland-quick-style-implplugin_org_hyprland_style_implPlugin.cpp.o
+[43/51] Linking CXX shared module qml/org/hyprland/style/impl/libhyprland-quick-style-implplugin.so
+[44/51] Building CXX object src/style/CMakeFiles/hyprland-quick-style.dir/.rcc/qmlcache/hyprland-quick-style_CheckBox_qml.cpp.o
+[45/51] Building CXX object src/style/CMakeFiles/hyprland-quick-style.dir/.rcc/qmlcache/hyprland-quick-style_Button_qml.cpp.o
+[46/51] Building CXX object src/style/CMakeFiles/hyprland-quick-style.dir/.rcc/qmlcache/hyprland-quick-style_TextField_qml.cpp.o
+[47/51] Linking CXX shared library src/style/libhyprland-quick-style.so
+[48/51] Automatic MOC and UIC for target hyprland-quick-styleplugin
+[49/51] Building CXX object src/style/CMakeFiles/hyprland-quick-styleplugin.dir/hyprland-quick-styleplugin_autogen/mocs_compilation.cpp.o
+[50/51] Building CXX object src/style/CMakeFiles/hyprland-quick-styleplugin.dir/plugin.cpp.o
+[51/51] Linking CXX shared module qml/org/hyprland/style/libhyprland-quick-styleplugin.so
+-- Install configuration: "Release"
+emperor-build: hyprland-qt-support: the package is empty

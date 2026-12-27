@@ -2,11 +2,6 @@ status: failed
 version: 1.11-1
 failed at: build
 
-./compile ndelay_off.c
-./compile ndelay_on.c
-./compile open_append.c
-./compile open_read.c
-./compile open_trunc.c
 ./compile open_write.c
 ./compile openreadclose.c
 ./compile pathexec_env.c
@@ -81,7 +76,6 @@ In file included from multilog.c:1:
 ./compile sig_block.c
 ./compile sig_catch.c
 ./compile sig_pause.c
-./compile wait_nohang.c
 sig_block.c: In function 'sig_block':
 sig_block.c:20:3: warning: 'sigblock' is deprecated [-Wdeprecated-declarations]
    20 |   sigblock(1 << (sig - 1));
@@ -110,15 +104,21 @@ sig_block.c:43:3: warning: 'sigsetmask' is deprecated [-Wdeprecated-declarations
 /usr/include/signal.h:176:12: note: declared here
   176 | extern int sigsetmask (int __mask) __THROW __attribute_deprecated__;
       |            ^~~~~~~~~~
+./compile wait_nohang.c
 sig_pause.c: In function 'sig_pause':
 sig_pause.c:14:3: error: implicit declaration of function 'sigpause'; did you mean 'sig_pause'? [-Wimplicit-function-declaration]
    14 |   sigpause(0);
       |   ^~~~~~~~
       |   sig_pause
+./compile wait_pid.c
 make: *** [Makefile:429: sig_pause.o] Error 1
 make: *** Waiting for unfinished jobs....
 wait_nohang.c: In function 'wait_nohang':
 wait_nohang.c:7:5: warning: old-style function definition [-Wold-style-definition]
     7 | int wait_nohang(wstat) int *wstat;
       |     ^~~~~~~~~~~
+wait_pid.c: In function 'wait_pid':
+wait_pid.c:27:5: warning: old-style function definition [-Wold-style-definition]
+   27 | int wait_pid(wstat,pid) int *wstat; int pid;
+      |     ^~~~~~~~
 emperor-build: daemontools-encore: build failed

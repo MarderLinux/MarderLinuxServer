@@ -4,7 +4,16 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  libmnl 1.0.5-1
+  libnfnetlink 1.0.2-1
+  libnetfilter-conntrack 1.1.1-1
+3 packages, 0.1 MB to fetch at most
+Fetching libmnl 1.0.5-1
+Fetching libnfnetlink 1.0.2-1
+Fetching libnetfilter-conntrack 1.1.1-1
+Installing libmnl 1.0.5-1
+Installing libnfnetlink 1.0.2-1
+Installing libnetfilter-conntrack 1.1.1-1
 == sources
 == build
 +------------------------------------------------------------+
@@ -24,6 +33,6 @@ g++  -O2 -pipe  iptstate.cc -o iptstate -lncursesw -lnetfilter_conntrack -lnfnet
 
 All done. Do 'make install' as root and you should be set to go!
 
-/usr/bin/install -D --mode=755 iptstate /usr/sbin/iptstate
-/usr/bin/install -D --mode=444 iptstate.8 /usr/share/man/man8/iptstate.8
-emperor-build: iptstate: the package is empty
+/usr/bin/install -D --mode=755 iptstate /build/work/iptstate/stage/usr/sbin/iptstate
+/usr/bin/install -D --mode=444 iptstate.8 /build/work/iptstate/stage/usr/share/man/man8/iptstate.8
+emperor-build: iptstate: files in /usr/sbin are not allowed

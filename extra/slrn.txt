@@ -2,14 +2,6 @@ status: failed
 version: 1.0.3-1
 failed at: build
 
-checking for ncursesw5-config... (cached) no
-checking for terminfo... yes
-checking for the slang library and header files ... yes: /usr/lib and /usr/include
-configure: creating ./config.status
-config.status: creating po/Makefile.in
-config.status: creating src/slrnfeat.h
-config.status: creating src/sysconf.h
-config.status: executing po-directories commands
 config.status: creating po/POTFILES
 config.status: creating po/Makefile
 configure: WARNING: unrecognized options: --disable-static
@@ -95,30 +87,38 @@ make[1]: Entering directory '/build/work/slrn/build/src'
 ../autoconf/mkinsdir.sh /build/work/slrn/stage/usr/bin
 /usr/bin/install -c  -m 755 -s /build/work/slrn/build/src/objs/slrn /build/work/slrn/stage/usr/bin
 slrnpull created in /build/work/slrn/build/src/objs
-install: cannot create regular file '/build/work/slrn/stage/usr/bin': No such file or directory
-make[1]: *** [Makefile:210: installbin] Error 1
-make[1]: *** Waiting for unfinished jobs....
 /usr/bin/install -c -m 644 ../doc/slrn.1 /build/work/slrn/stage/usr/share/man/man1/
-install: cannot create regular file '/build/work/slrn/stage/usr/share/man/man1/': No such file or directory
-make[1]: *** [Makefile:157: installdocs] Error 1
-mkdir /build/work/slrn/stage/usr
-/usr/bin/install -c -m 644 ../macros/slrn.sl /build/work/slrn/stage/usr/share/slrn/slang
-mkdir /build/work/slrn/stage/usr/bin
-install: cannot create regular file '/build/work/slrn/stage/usr/share/slrn/slang': No such file or directory
-make[1]: *** [Makefile:191: installslang] Error 1
+/usr/bin/install -c -m 644 ../doc/slrnpull.1 /build/work/slrn/stage/usr/share/man/man1/
 ../autoconf/mkinsdir.sh /build/work/slrn/stage/usr/share/doc/slrn
-mkdir /build/work/slrn/stage/usr/share
+/usr/bin/install -c -m 644 ../macros/slrn.sl /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c  -m 755 -s /build/work/slrn/build/src/objs/slrnpull /build/work/slrn/stage/usr/bin
+/usr/bin/install -c -m 644 ../COPYRIGHT /build/work/slrn/stage/usr/share/doc/slrn
+/usr/bin/install -c -m 644 ../macros/color.sl /build/work/slrn/stage/usr/share/slrn/slang
+install: cannot create regular file '/build/work/slrn/stage/usr/share/doc/slrn': No such file or directory
+make[1]: *** [Makefile:158: installdocs] Error 1
+make[1]: *** Waiting for unfinished jobs....
+/usr/bin/install -c -m 644 ../macros/gsort.sl /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c -m 644 ../macros/ispell.sl /build/work/slrn/stage/usr/share/slrn/slang
 mkdir /build/work/slrn/stage/usr/share/doc
+/usr/bin/install -c -m 644 ../macros/latin2.sl /build/work/slrn/stage/usr/share/slrn/slang
 mkdir /build/work/slrn/stage/usr/share/doc/slrn
+/usr/bin/install -c -m 644 ../macros/multipart.sl /build/work/slrn/stage/usr/share/slrn/slang
 ../autoconf/mkinsdir.sh /build/work/slrn/stage/usr/share/doc/slrn/slrnpull
+/usr/bin/install -c -m 644 ../macros/nn.sl /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c -m 644 ../macros/posthook.sl /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c -m 644 ../macros/search.sl /build/work/slrn/stage/usr/share/slrn/slang
 mkdir /build/work/slrn/stage/usr/share/doc/slrn/slrnpull
+/usr/bin/install -c -m 644 ../macros/tin-art.sl /build/work/slrn/stage/usr/share/slrn/slang
 ../autoconf/mkinsdir.sh /build/work/slrn/stage/usr/share/man/man1
-mkdir /build/work/slrn/stage/usr/share/man
-mkdir /build/work/slrn/stage/usr/share/man/man1
+/usr/bin/install -c -m 644 ../macros/tin-group.sl /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c -m 644 ../macros/ttyprint.sl /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c -m 644 ../macros/util.sl /build/work/slrn/stage/usr/share/slrn/slang
 ../autoconf/mkinsdir.sh /build/work/slrn/stage/usr/share/slrn
-mkdir /build/work/slrn/stage/usr/share/slrn
+/usr/bin/install -c -m 644 ../macros/varset.sl /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c -m 644 ../macros/xcomment.sl /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c -m 644 ../macros/mime.sl /build/work/slrn/stage/usr/share/slrn/slang
 ../autoconf/mkinsdir.sh /build/work/slrn/stage/usr/share/slrn/slang
-mkdir /build/work/slrn/stage/usr/share/slrn/slang
+/usr/bin/install -c -m 644 ../macros/mailcap.sl /build/work/slrn/stage/usr/share/slrn/slang
 make[1]: Leaving directory '/build/work/slrn/build/src'
 make: *** [Makefile:32: install] Error 2
 emperor-build: slrn: build failed

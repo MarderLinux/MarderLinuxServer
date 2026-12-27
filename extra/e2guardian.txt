@@ -1,0 +1,4 @@
+status: ok
+version: 5.5.10r-1
+package: e2guardian-5.5.10r-1-x86_64.emperor.tar.zst, 896661 bytes, 386 files
+program: /usr/bin/e2guardian --version gives 0: Usage: /usr/bin/e2guardian [-c ConfigFileName|-v|-h|-N|-q|-Q|-s|-r|-g|-i] [-d debuglevel]

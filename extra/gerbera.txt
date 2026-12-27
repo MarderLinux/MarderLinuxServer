@@ -1,0 +1,4 @@
+status: ok
+version: 2.6.1-1
+package: gerbera-2.6.1-1-x86_64.emperor.tar.zst, 3056183 bytes, 88 files
+program: /usr/bin/gerbera --version gives 0: 

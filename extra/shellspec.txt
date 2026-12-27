@@ -104,7 +104,7 @@ Examples:
 
             # spec/core/matchers/has/stat_spec.sh:41
 
-Finished in 15.23 seconds (user 11.30 seconds, sys 7.99 seconds)
+Finished in 22.80 seconds (user 18.94 seconds, sys 10.52 seconds)
 1619 examples, 0 failures, 40 skips (muted 30 skips)
 
 

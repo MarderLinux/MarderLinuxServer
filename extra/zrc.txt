@@ -8,10 +8,10 @@ Already installed.
 == sources
 == build
   CXX     src/pch.hpp
-  CXX     src/command.cpp
-  CXX     src/custom_cmd.cpp
-  CXX     src/expr.cpp
   CXX     src/dispatch.cpp
+  CXX     src/custom_cmd.cpp
+  CXX     src/command.cpp
+  CXX     src/expr.cpp
   CXX     src/list.cpp
   CXX     src/main.cpp
   CXX     src/path.cpp

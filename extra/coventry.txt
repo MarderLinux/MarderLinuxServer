@@ -1,0 +1,12 @@
+status: ok
+version: 0.9.3-1
+package: coventry-0.9.3-1-x86_64.emperor.tar.zst, 278783 bytes, 21 files
+program: /usr/bin/coventry --version gives 0: Version: 0.9.3
+program: /usr/bin/pbx-message --version gives 255: Usage: pbx-message [options] "text"
+program: /usr/bin/pbx-passwd --version gives 255: Usage: pbx-passwd [options] id
+program: /usr/bin/pbx-ping --version gives 255: Usage: pbx-ping [options] uri
+program: /usr/bin/pbx-presence --version gives 255: Usage: pbx-presence line [presence]
+program: /usr/bin/pbx-realm --version gives 255: Usage: pbx-realm [options]
+program: /usr/bin/pbx-registry --version gives 255: Usage: pbx-registry [options] line [key [value]]
+program: /usr/bin/pbx-runstate --version gives 255: Usage: pbx-runstate [new-state]
+program: /usr/bin/pbx-status --version gives 255: Usage: pbx-status [options]

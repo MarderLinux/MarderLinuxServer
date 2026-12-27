@@ -1,0 +1,12 @@
+status: ok
+version: 9.8zp2-1
+package: vile-9.8zp2-1-x86_64.emperor.tar.zst, 1261612 bytes, 165 files
+program: /usr/bin/lxvile --version gives 127: chroot: failed to run command '/usr/bin/lxvile': No such file or directory (os error 2)
+program: /usr/bin/lxvile-fonts --version gives 127: chroot: failed to run command '/usr/bin/lxvile-fonts': No such file or directory (os error 2)
+program: /usr/bin/uxvile --version gives 13: /usr/bin/uxvile: line 56: sed: command not found
+program: /usr/bin/vileget --version gives 127: chroot: failed to run command '/usr/bin/vileget': No such file or directory (os error 2)
+program: /usr/bin/xshell.sh --version gives 2: /usr/bin/xshell.sh: line 19: eval: --: invalid option
+program: /usr/bin/xvile --version gives 1: Warning: This program is an suid-root program or is being run by the root user.
+program: /usr/bin/xvile-libdir-path --version gives 1: ?? cannot find --version
+program: /usr/bin/xvile-pager --version gives 1: /usr/bin/xvile-pager: line 14: cat: command not found
+program: /usr/bin/xvile-to-html --version gives 0: /usr/bin/xvile-to-html: line 7: vile-libdir-path: command not found

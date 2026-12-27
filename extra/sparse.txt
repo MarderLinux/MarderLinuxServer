@@ -1,7 +1,8 @@
 status: ok
 version: 0.6.4-1
-package: sparse-0.6.4-1-x86_64.emperor.tar.zst, 339072 bytes, 8 files
+package: sparse-0.6.4-1-x86_64.emperor.tar.zst, 387778 bytes, 9 files
 program: /usr/bin/c2xml --version gives 0: 0.6.4
 program: /usr/bin/cgcc --version gives 0: Can't exec "cc": No such file or directory at /usr/bin/cgcc line 120.
 program: /usr/bin/semind --version gives 1: /usr/bin/semind: unrecognized option '--version'
 program: /usr/bin/sparse --version gives 0: 0.6.4
+program: /usr/bin/test-inspect --version gives 1: 

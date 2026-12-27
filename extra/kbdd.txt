@@ -1,0 +1,4 @@
+status: ok
+version: pkgver.git20210426-1
+package: kbdd-pkgver.git20210426-1-x86_64.emperor.tar.zst, 21865 bytes, 4 files
+program: /usr/bin/kbdd --version gives 0: kbdd 0.7.1, see -h/--help for brief info

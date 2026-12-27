@@ -1,0 +1,4 @@
+status: ok
+version: 1.1.17-1
+package: xdm-1.1.17-1-x86_64.emperor.tar.zst, 119646 bytes, 19 files
+program: /usr/bin/xdm --version gives 0: xdm error (pid 2): extra arguments on command line: "--version"

@@ -4,7 +4,10 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  qt6-tools 6.12.1-2
+1 packages, 7.7 MB to fetch at most
+Fetching qt6-tools 6.12.1-2
+Installing qt6-tools 6.12.1-2
 == sources
 == build
 mkdir -p build

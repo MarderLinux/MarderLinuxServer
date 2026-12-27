@@ -4,7 +4,10 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  cmake 4.5.2-1
+1 packages, 22.2 MB to fetch at most
+Fetching cmake 4.5.2-1
+Installing cmake 4.5.2-1
 == sources
 == build
 CMake Warning (deprecated) at CMakeLists.txt:2 (cmake_minimum_required):

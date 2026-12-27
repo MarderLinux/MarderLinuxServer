@@ -1,0 +1,5 @@
+status: ok
+version: 0..pkgver-1
+package: quickjs-0..pkgver-1-x86_64.emperor.tar.zst, 1006907 bytes, 7 files
+program: /usr/bin/qjs --version gives 1: qjs: unknown option '--version'
+program: /usr/bin/qjsc --version gives 1: qjsc: unknown option '--version'

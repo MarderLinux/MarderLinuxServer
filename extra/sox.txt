@@ -1,0 +1,124 @@
+status: failed
+version: 14.4.2-1
+failed at: build
+
+checking sun/audioio.h presence... no
+checking for sun/audioio.h... no
+checking whether to enable symlinks... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating libgsm/Makefile
+config.status: creating lpc10/Makefile
+config.status: creating msvc9/Makefile
+config.status: creating msvc10/Makefile
+config.status: creating sox.pc
+config.status: creating src/soxconfig.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+
+BUILD OPTIONS
+Debugging build............no
+Distro name ...............not specified!
+Dynamic loading support....yes
+Pkg-config location........$(libdir)/pkgconfig
+Play and rec symlinks......yes
+Symlinks enabled...........yes
+
+OPTIONAL DEVICE DRIVERS
+ao (Xiph)..................dyn
+alsa (Linux)...............dyn
+coreaudio (Mac OS X).......no
+sndio (OpenBSD)............no
+oss........................dyn
+pulseaudio.................no
+sunaudio...................no
+waveaudio (MS-Windows).....no
+
+OPTIONAL FILE FORMATS
+amrnb......................no
+amrwb......................no
+flac.......................dyn
+gsm........................dyn (external)
+lpc10......................dyn (in-tree)
+mp2/mp3....................dyn
+ id3tag....................yes
+ lame......................yes
+ lame id3tag...............yes
+ dlopen lame...............no
+ mad.......................yes
+ dlopen mad................no
+ twolame...................no
+oggvorbis..................dyn
+opus.......................dyn
+sndfile....................dyn
+wavpack....................no
+
+OTHER OPTIONS
+ladspa effects.............yes
+magic support..............yes
+png support................yes
+OpenMP support.............yes, -fopenmp
+
+Configure finished.  Do 'make -s && make install' to compile and install SoX.
+
+Making all in lpc10
+make[1]: Entering directory '/build/work/sox/build/lpc10'
+  CC       analys.lo
+  CC       bsynz.lo
+  CC       chanwr.lo
+  CC       dcbias.lo
+  CC       decode.lo
+  CC       deemp.lo
+  CC       difmag.lo
+  CC       dyptrk.lo
+  CC       encode.lo
+  CC       energy.lo
+  CC       f2clib.lo
+  CC       ham84.lo
+  CC       hp100.lo
+  CC       invert.lo
+  CC       irc2pc.lo
+  CC       ivfilt.lo
+  CC       lpcdec.lo
+  CC       lpcenc.lo
+  CC       lpcini.lo
+  CC       lpfilt.lo
+  CC       median.lo
+  CC       mload.lo
+  CC       onset.lo
+  CC       pitsyn.lo
+  CC       placea.lo
+  CC       placev.lo
+  CC       preemp.lo
+  CC       prepro.lo
+  CC       random.lo
+  CC       rcchk.lo
+  CC       synths.lo
+  CC       tbdm.lo
+  CC       voicin.lo
+  CC       vparms.lo
+  CCLD     liblpc10.la
+make[1]: Leaving directory '/build/work/sox/build/lpc10'
+Making all in libgsm
+make[1]: Entering directory '/build/work/sox/build/libgsm'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/build/work/sox/build/libgsm'
+Making all in src
+make[1]: Entering directory '/build/work/sox/build/src'
+ cd .. && /bin/sh /build/work/sox/build/missing automake-1.14 --gnu src/Makefile
+/build/work/sox/build/missing: line 81: automake-1.14: command not found
+WARNING: 'automake-1.14' is missing on your system.
+         You should only need it if you modified 'Makefile.am' or
+         'configure.ac' or m4 files included by 'configure.ac'.
+         The 'automake' program is part of the GNU Automake package:
+         <http://www.gnu.org/software/automake>
+         It also requires GNU Autoconf, GNU m4 and Perl in order to run:
+         <http://www.gnu.org/software/autoconf>
+         <http://www.gnu.org/software/m4/>
+         <http://www.perl.org/>
+make[1]: *** [Makefile:1131: Makefile.in] Error 127
+make[1]: Leaving directory '/build/work/sox/build/src'
+make: *** [Makefile:644: all-recursive] Error 1
+emperor-build: sox: build failed

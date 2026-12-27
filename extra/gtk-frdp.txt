@@ -1,0 +1,124 @@
+status: failed
+version: 3.37.1git20240313-1
+failed at: build
+
+      |         ^~~~~~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:68:43: note: declared here
+   68 |         SETTINGS_DEPRECATED(ALIGN64 char* ServerHostname);          /* 20 */
+      |                                           ^~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/winpr3/winpr/platform.h:616:46: note: in definition of macro 'WINPR_DEPRECATED'
+  616 | #define WINPR_DEPRECATED(obj) [[deprecated]] obj
+      |                                              ^~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:68:9: note: in expansion of macro 'SETTINGS_DEPRECATED'
+   68 |         SETTINGS_DEPRECATED(ALIGN64 char* ServerHostname);          /* 20 */
+      |         ^~~~~~~~~~~~~~~~~~~
+../src/frdp-session.c:1094:9: warning: 'ServerPort' is deprecated [-Wdeprecated-declarations]
+ 1094 |         g_value_set_uint (value, settings->ServerPort);
+      |         ^~~~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:67:44: note: declared here
+   67 |         SETTINGS_DEPRECATED(ALIGN64 UINT32 ServerPort);             /* 19 */
+      |                                            ^~~~~~~~~~
+/usr/lib/pkgconfig/../../include/winpr3/winpr/platform.h:616:46: note: in definition of macro 'WINPR_DEPRECATED'
+  616 | #define WINPR_DEPRECATED(obj) [[deprecated]] obj
+      |                                              ^~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:67:9: note: in expansion of macro 'SETTINGS_DEPRECATED'
+   67 |         SETTINGS_DEPRECATED(ALIGN64 UINT32 ServerPort);             /* 19 */
+      |         ^~~~~~~~~~~~~~~~~~~
+../src/frdp-session.c:1097:9: warning: 'Username' is deprecated [-Wdeprecated-declarations]
+ 1097 |         g_value_set_string (value, settings->Username);
+      |         ^~~~~~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:69:43: note: declared here
+   69 |         SETTINGS_DEPRECATED(ALIGN64 char* Username);                /* 21 */
+      |                                           ^~~~~~~~
+/usr/lib/pkgconfig/../../include/winpr3/winpr/platform.h:616:46: note: in definition of macro 'WINPR_DEPRECATED'
+  616 | #define WINPR_DEPRECATED(obj) [[deprecated]] obj
+      |                                              ^~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:69:9: note: in expansion of macro 'SETTINGS_DEPRECATED'
+   69 |         SETTINGS_DEPRECATED(ALIGN64 char* Username);                /* 21 */
+      |         ^~~~~~~~~~~~~~~~~~~
+../src/frdp-session.c:1100:9: warning: 'Password' is deprecated [-Wdeprecated-declarations]
+ 1100 |         g_value_set_string (value, settings->Password);
+      |         ^~~~~~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:70:43: note: declared here
+   70 |         SETTINGS_DEPRECATED(ALIGN64 char* Password);                /* 22 */
+      |                                           ^~~~~~~~
+/usr/lib/pkgconfig/../../include/winpr3/winpr/platform.h:616:46: note: in definition of macro 'WINPR_DEPRECATED'
+  616 | #define WINPR_DEPRECATED(obj) [[deprecated]] obj
+      |                                              ^~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:70:9: note: in expansion of macro 'SETTINGS_DEPRECATED'
+   70 |         SETTINGS_DEPRECATED(ALIGN64 char* Password);                /* 22 */
+      |         ^~~~~~~~~~~~~~~~~~~
+../src/frdp-session.c:1103:9: warning: 'Domain' is deprecated [-Wdeprecated-declarations]
+ 1103 |         g_value_set_string (value, settings->Domain);
+      |         ^~~~~~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:71:43: note: declared here
+   71 |         SETTINGS_DEPRECATED(ALIGN64 char* Domain);                  /* 23 */
+      |                                           ^~~~~~
+/usr/lib/pkgconfig/../../include/winpr3/winpr/platform.h:616:46: note: in definition of macro 'WINPR_DEPRECATED'
+  616 | #define WINPR_DEPRECATED(obj) [[deprecated]] obj
+      |                                              ^~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/settings_types_private.h:71:9: note: in expansion of macro 'SETTINGS_DEPRECATED'
+   71 |         SETTINGS_DEPRECATED(ALIGN64 char* Domain);                  /* 23 */
+      |         ^~~~~~~~~~~~~~~~~~~
+../src/frdp-session.c: In function 'frdp_session_send_key':
+../src/frdp-session.c:1469:5: warning: 'freerdp_keyboard_get_rdp_scancode_from_x11_keycode' is deprecated: [deprecated] since 3.11.0, implement yourself in client [-Wdeprecated-declarations]
+ 1469 |     freerdp_keyboard_get_rdp_scancode_from_x11_keycode (key->hardware_keycode);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/locale/keyboard.h:279:30: note: declared here
+  279 |                              freerdp_keyboard_get_rdp_scancode_from_x11_keycode(DWORD keycode));
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/winpr3/winpr/platform.h:617:78: note: in definition of macro 'WINPR_DEPRECATED_VAR'
+  617 | #define WINPR_DEPRECATED_VAR(text, obj) [[deprecated("[deprecated] " text)]] obj
+      |                                                                              ^~~
+[5/15] Compiling C object examples/gtk-frdp-viewer.p/gtk-frdp-viewer.c.o
+../examples/gtk-frdp-viewer.c: In function 'main':
+../examples/gtk-frdp-viewer.c:73:3: warning: 'G_APPLICATION_FLAGS_NONE' is deprecated: Use 'G_APPLICATION_DEFAULT_FLAGS' instead [-Wdeprecated-declarations]
+   73 |   app = gtk_application_new ("org.gnome.GtkFrdpViewer", G_APPLICATION_FLAGS_NONE);
+      |   ^~~
+In file included from /usr/include/glib-2.0/gio/giotypes.h:30,
+                 from /usr/include/glib-2.0/gio/gio.h:28,
+                 from /usr/include/gtk-3.0/gdk/gdkapplaunchcontext.h:28,
+                 from /usr/include/gtk-3.0/gdk/gdk.h:32,
+                 from /usr/include/gtk-3.0/gtk/gtk.h:30,
+                 from ../src/frdp-display.h:21,
+                 from ../src/gtk-frdp.h:22,
+                 from ../examples/gtk-frdp-viewer.c:19:
+/usr/include/glib-2.0/gio/gioenums.h:1573:3: note: declared here
+ 1573 |   G_APPLICATION_FLAGS_NONE GIO_DEPRECATED_ENUMERATOR_IN_2_74_FOR(G_APPLICATION_DEFAULT_FLAGS),
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+[6/15] Compiling C object src/libgtk-frdp-0.2.so.p/frdp-channel-clipboard.c.o
+In file included from /usr/lib/pkgconfig/../../include/freerdp3/freerdp/client/rdpgfx.h:28,
+                 from /usr/lib/pkgconfig/../../include/freerdp3/freerdp/gdi/gdi.h:34,
+                 from /usr/lib/pkgconfig/../../include/freerdp3/freerdp/freerdp.h:35,
+                 from ../src/frdp-channel-clipboard.c:21:
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/codecs.h:118:9: warning: 'codecs_free' is deprecated: [deprecated] [since 3.6.0] Use freerdp_client_codecs_free [-Wdeprecated-declarations]
+  118 |         WINPR_DEPRECATED_VAR(
+      |         ^~~~~~~~~~~~~~~~~~~~
+In file included from /usr/lib/pkgconfig/../../include/winpr3/winpr/winpr.h:22,
+                 from /usr/lib/pkgconfig/../../include/winpr3/winpr/stream.h:26,
+                 from /usr/lib/pkgconfig/../../include/freerdp3/freerdp/freerdp.h:25:
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/codecs.h:116:47: note: declared here
+  116 |                              FREERDP_API void codecs_free(rdpCodecs* codecs));
+      |                                               ^~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/winpr3/winpr/platform.h:617:78: note: in definition of macro 'WINPR_DEPRECATED_VAR'
+  617 | #define WINPR_DEPRECATED_VAR(text, obj) [[deprecated("[deprecated] " text)]] obj
+      |                                                                              ^~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/freerdp.h:551:17: warning: 'pVerifyCertificate' is deprecated: [deprecated] Use pVerifyCertificateEx [-Wdeprecated-declarations]
+  551 |                 WINPR_DEPRECATED_VAR("Use VerifyCertificateEx or VerifyX509Certificate  instead",
+      |                 ^~~~~~~~~~~~~~~~~~~~
+/usr/lib/pkgconfig/../../include/freerdp3/freerdp/freerdp.h:554:17: warning: 'pVerifyChangedCertificate' is deprecated: [deprecated] Use pVerifyChangedCertificateEx [-Wdeprecated-declarations]
+  554 |                 WINPR_DEPRECATED_VAR("Use VerifyChangedCertificateEx or VerifyX509Certificate  instead",
+      |                 ^~~~~~~~~~~~~~~~~~~~
+../src/frdp-channel-clipboard.c: In function 'fuse_session_thread_func':
+../src/frdp-channel-clipboard.c:626:32: warning: variable 'result' set but not used [-Wunused-but-set-variable=]
+  626 |   gint                         result;
+      |                                ^~~~~~
+[7/15] Linking target src/libgtk-frdp-0.2.so
+[8/15] Generating symbol file src/libgtk-frdp-0.2.so.p/libgtk-frdp-0.2.so.symbols
+[9/15] Generating src/GtkFrdp-0.2.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] src/GtkFrdp-0.2.gir 
+env PKG_CONFIG_PATH=/build/work/gtk-frdp/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=GtkFrdp --nsversion=0.2 --warn-all --output src/GtkFrdp-0.2.gir --c-include=gtk-frdp.h --quiet -I/build/work/gtk-frdp/build/src -I/build/work/gtk-frdp/build/build/src --filelist=/build/work/gtk-frdp/build/build/src/lib
+Couldn't find include 'Gio-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+[10/15] Linking target examples/gtk-frdp-viewer
+ninja: build stopped: subcommand failed.
+emperor-build: gtk-frdp: build failed

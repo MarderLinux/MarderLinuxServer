@@ -1,0 +1,18 @@
+status: failed
+version: 20051105-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+  libpcap 1.11.1-1
+  tcl 8.6.18-2
+2 packages, 3.3 MB to fetch at most
+Fetching libpcap 1.11.1-1
+Fetching tcl 8.6.18-2
+Installing libpcap 1.11.1-1
+Installing tcl 8.6.18-2
+== sources
+curl: (22) The requested URL returned error: 401
+curl: (22) The requested URL returned error: 401
+curl: (22) The requested URL returned error: 401
+cannot fetch https://fossies.org/linux/privat/old/hping3-20051105.tar.gz

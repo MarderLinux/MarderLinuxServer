@@ -23,9 +23,9 @@ mv -f .deps/spf_dns_null.Tpo .deps/spf_dns_null.Plo
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_dns_resolv.lo -MD -MP -MF .deps/spf_dns_resolv.Tpo -c spf_dns_resolv.c  -fPIC -DPIC -o .libs/spf_dns_resolv.o
 mv -f .deps/spf_dns.Tpo .deps/spf_dns.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_dns_rr.lo -MD -MP -MF .deps/spf_dns_rr.Tpo -c -o spf_dns_rr.lo spf_dns_rr.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_dns_rr.lo -MD -MP -MF .deps/spf_dns_rr.Tpo -c spf_dns_rr.c  -fPIC -DPIC -o .libs/spf_dns_rr.o
 mv -f .deps/spf_dns_cache.Tpo .deps/spf_dns_cache.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_dns_test.lo -MD -MP -MF .deps/spf_dns_test.Tpo -c -o spf_dns_test.lo spf_dns_test.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_dns_rr.lo -MD -MP -MF .deps/spf_dns_rr.Tpo -c spf_dns_rr.c  -fPIC -DPIC -o .libs/spf_dns_rr.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_dns_test.lo -MD -MP -MF .deps/spf_dns_test.Tpo -c spf_dns_test.c  -fPIC -DPIC -o .libs/spf_dns_test.o
 mv -f .deps/spf_dns_test.Tpo .deps/spf_dns_test.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_dns_windns.lo -MD -MP -MF .deps/spf_dns_windns.Tpo -c -o spf_dns_windns.lo spf_dns_windns.c
@@ -46,17 +46,17 @@ spf_expand.c:90:26: warning: variable 'p_err' set but not used [-Wunused-but-set
 mv -f .deps/spf_get_exp.Tpo .deps/spf_get_exp.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_get_spf.lo -MD -MP -MF .deps/spf_get_spf.Tpo -c -o spf_get_spf.lo spf_get_spf.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_get_spf.lo -MD -MP -MF .deps/spf_get_spf.Tpo -c spf_get_spf.c  -fPIC -DPIC -o .libs/spf_get_spf.o
-mv -f .deps/spf_dns_zone.Tpo .deps/spf_dns_zone.Plo
-/bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_id2str.lo -MD -MP -MF .deps/spf_id2str.Tpo -c -o spf_id2str.lo spf_id2str.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_id2str.lo -MD -MP -MF .deps/spf_id2str.Tpo -c spf_id2str.c  -fPIC -DPIC -o .libs/spf_id2str.o
 mv -f .deps/spf_compile.Tpo .deps/spf_compile.Plo
+/bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_id2str.lo -MD -MP -MF .deps/spf_id2str.Tpo -c -o spf_id2str.lo spf_id2str.c
+mv -f .deps/spf_dns_zone.Tpo .deps/spf_dns_zone.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_interpret.lo -MD -MP -MF .deps/spf_interpret.Tpo -c -o spf_interpret.lo spf_interpret.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_id2str.lo -MD -MP -MF .deps/spf_id2str.Tpo -c spf_id2str.c  -fPIC -DPIC -o .libs/spf_id2str.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_interpret.lo -MD -MP -MF .deps/spf_interpret.Tpo -c spf_interpret.c  -fPIC -DPIC -o .libs/spf_interpret.o
 mv -f .deps/spf_get_spf.Tpo .deps/spf_get_spf.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_log.lo -MD -MP -MF .deps/spf_log.Tpo -c -o spf_log.lo spf_log.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_interpret.lo -MD -MP -MF .deps/spf_interpret.Tpo -c spf_interpret.c  -fPIC -DPIC -o .libs/spf_interpret.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_log.lo -MD -MP -MF .deps/spf_log.Tpo -c spf_log.c  -fPIC -DPIC -o .libs/spf_log.o
 mv -f .deps/spf_expand.Tpo .deps/spf_expand.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_log_default.lo -MD -MP -MF .deps/spf_log_default.Tpo -c -o spf_log_default.lo spf_log_default.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_log.lo -MD -MP -MF .deps/spf_log.Tpo -c spf_log.c  -fPIC -DPIC -o .libs/spf_log.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_log_default.lo -MD -MP -MF .deps/spf_log_default.Tpo -c spf_log_default.c  -fPIC -DPIC -o .libs/spf_log_default.o
 mv -f .deps/spf_log_default.Tpo .deps/spf_log_default.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_log_stdio.lo -MD -MP -MF .deps/spf_log_stdio.Tpo -c -o spf_log_stdio.lo spf_log_stdio.c
@@ -66,8 +66,8 @@ mv -f .deps/spf_log.Tpo .deps/spf_log.Plo
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_log_syslog.lo -MD -MP -MF .deps/spf_log_syslog.Tpo -c spf_log_syslog.c  -fPIC -DPIC -o .libs/spf_log_syslog.o
 mv -f .deps/spf_log_stdio.Tpo .deps/spf_log_stdio.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_print.lo -MD -MP -MF .deps/spf_print.Tpo -c -o spf_print.lo spf_print.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_print.lo -MD -MP -MF .deps/spf_print.Tpo -c spf_print.c  -fPIC -DPIC -o .libs/spf_print.o
 mv -f .deps/spf_id2str.Tpo .deps/spf_id2str.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_print.lo -MD -MP -MF .deps/spf_print.Tpo -c spf_print.c  -fPIC -DPIC -o .libs/spf_print.o
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_record.lo -MD -MP -MF .deps/spf_record.Tpo -c -o spf_record.lo spf_record.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_record.lo -MD -MP -MF .deps/spf_record.Tpo -c spf_record.c  -fPIC -DPIC -o .libs/spf_record.o
 mv -f .deps/spf_log_syslog.Tpo .deps/spf_log_syslog.Plo
@@ -75,26 +75,26 @@ mv -f .deps/spf_log_syslog.Tpo .deps/spf_log_syslog.Plo
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_request.lo -MD -MP -MF .deps/spf_request.Tpo -c spf_request.c  -fPIC -DPIC -o .libs/spf_request.o
 mv -f .deps/spf_print.Tpo .deps/spf_print.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_response.lo -MD -MP -MF .deps/spf_response.Tpo -c -o spf_response.lo spf_response.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_response.lo -MD -MP -MF .deps/spf_response.Tpo -c spf_response.c  -fPIC -DPIC -o .libs/spf_response.o
 spf_request.c: In function 'SPF_request_set_env_from':
 spf_request.c:151:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   151 |         cp = strrchr(from, '@');
       |            ^
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_response.lo -MD -MP -MF .deps/spf_response.Tpo -c spf_response.c  -fPIC -DPIC -o .libs/spf_response.o
 mv -f .deps/spf_record.Tpo .deps/spf_record.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_server.lo -MD -MP -MF .deps/spf_server.Tpo -c -o spf_server.lo spf_server.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_server.lo -MD -MP -MF .deps/spf_server.Tpo -c spf_server.c  -fPIC -DPIC -o .libs/spf_server.o
+mv -f .deps/spf_interpret.Tpo .deps/spf_interpret.Plo
 mv -f .deps/spf_request.Tpo .deps/spf_request.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_strerror.lo -MD -MP -MF .deps/spf_strerror.Tpo -c -o spf_strerror.lo spf_strerror.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_strerror.lo -MD -MP -MF .deps/spf_strerror.Tpo -c spf_strerror.c  -fPIC -DPIC -o .libs/spf_strerror.o
-mv -f .deps/spf_response.Tpo .deps/spf_response.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_utils.lo -MD -MP -MF .deps/spf_utils.Tpo -c -o spf_utils.lo spf_utils.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_utils.lo -MD -MP -MF .deps/spf_utils.Tpo -c spf_utils.c  -fPIC -DPIC -o .libs/spf_utils.o
-mv -f .deps/spf_strerror.Tpo .deps/spf_strerror.Plo
+mv -f .deps/spf_response.Tpo .deps/spf_response.Plo
 /bin/sh ../../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src    -O2 -pipe -Wall -MT spf_win32.lo -MD -MP -MF .deps/spf_win32.Tpo -c -o spf_win32.lo spf_win32.c
-mv -f .deps/spf_interpret.Tpo .deps/spf_interpret.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_utils.lo -MD -MP -MF .deps/spf_utils.Tpo -c spf_utils.c  -fPIC -DPIC -o .libs/spf_utils.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_strerror.lo -MD -MP -MF .deps/spf_strerror.Tpo -c spf_strerror.c  -fPIC -DPIC -o .libs/spf_strerror.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../.. -I../../src/include -I../../src -O2 -pipe -Wall -MT spf_win32.lo -MD -MP -MF .deps/spf_win32.Tpo -c spf_win32.c  -fPIC -DPIC -o .libs/spf_win32.o
 mv -f .deps/spf_win32.Tpo .deps/spf_win32.Plo
 mv -f .deps/spf_server.Tpo .deps/spf_server.Plo
+mv -f .deps/spf_strerror.Tpo .deps/spf_strerror.Plo
 mv -f .deps/spf_utils.Tpo .deps/spf_utils.Plo
 /bin/sh ../../libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -version-info 3:0:1  -o libspf2.la -rpath /usr/lib spf_compile.lo spf_dns.lo spf_dns_cache.lo spf_dns_null.lo spf_dns_resolv.lo spf_dns_rr.lo spf_dns_test.lo spf_dns_windns.lo spf_dns_zone.lo spf_expand.lo spf_get_exp.lo spf_get_spf.lo spf_id2str.lo spf_interpret.lo spf_log.lo spf_log_default.lo spf_log_stdio.lo spf_log_syslog.lo sp
 libtool: link: gcc -shared  -fPIC -DPIC  .libs/spf_compile.o .libs/spf_dns.o .libs/spf_dns_cache.o .libs/spf_dns_null.o .libs/spf_dns_resolv.o .libs/spf_dns_rr.o .libs/spf_dns_test.o .libs/spf_dns_windns.o .libs/spf_dns_zone.o .libs/spf_expand.o .libs/spf_get_exp.o .libs/spf_get_spf.o .libs/spf_id2str.o .libs/spf_interpret.o .libs/spf_log.o .libs/spf_log_default.o .libs/spf_log_stdio.o .libs/spf_l

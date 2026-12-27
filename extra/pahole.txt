@@ -1,0 +1,15 @@
+status: ok
+version: 1.32git20261003-1
+package: pahole-1.32git20261003-1-x86_64.emperor.tar.zst, 230855 bytes, 38 files
+program: /usr/bin/btfdiff --version gives 0: /usr/bin/btfdiff: line 21: mktemp: command not found
+program: /usr/bin/codiff --version gives 0: v1.32
+program: /usr/bin/ctracer --version gives 0: v1.32
+program: /usr/bin/dtagnames --version gives 1: dtagnames: --version: Invalid argument
+program: /usr/bin/fullcircle --version gives 13: /usr/bin/fullcircle: line 15: readelf: command not found
+program: /usr/bin/ostra-cg --version gives 1: Traceback (most recent call last):
+program: /usr/bin/pahole --version gives 0: v1.32
+program: /usr/bin/pdwtags --version gives 0: v1.32
+program: /usr/bin/pfunct --version gives 0: v1.32
+program: /usr/bin/pglobal --version gives 0: v1.32
+program: /usr/bin/prefcnt --version gives 1: prefcnt: --version: Invalid argument
+program: /usr/bin/scncopy --version gives 1: usage: pjoc -s section 0 [[-s section1] ... -s sectionN] -o outfile infile

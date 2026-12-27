@@ -2,72 +2,123 @@ status: failed
 version: 1.8.1-1
 failed at: build
 
-== check of the recipe
-== packages for building
-  icu 78.3-1
-  boost 1.92.0-2
-2 packages, 30.9 MB to fetch at most
-Fetching icu 78.3-1
-Fetching boost 1.92.0-2
-Installing icu 78.3-1
-Installing boost 1.92.0-2
-== sources
-== build
-CMake Warning (deprecated) at CMakeLists.txt:19 (cmake_minimum_required):
-  Compatibility with CMake < 3.10 will be removed from a future version of
-  CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-This warning is for project developers.  Use -Wno-author or -Wno-deprecated
-to suppress it.
-
--- The C compiler identification is GNU 16.2.0
--- The CXX compiler identification is GNU 16.2.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/bin/cc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /usr/bin/c++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
--- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
--- Performing Test HAVE_W_GNU_VARIADIC_MACROS
--- Performing Test HAVE_W_GNU_VARIADIC_MACROS - Failed
--- Looking for INSTANTIATE_TEST_SUITE_P
--- Looking for INSTANTIATE_TEST_SUITE_P - not found
-CMake Warning (policy) at CMakeLists.txt:78 (find_package):
-  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
-  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
-  set the policy and suppress this warning.
-This warning is for project developers.  Use -Wno-author or -Wno-policy to
-suppress it.
-
--- Found Boost: /usr/lib64/cmake/Boost-1.92.0/BoostConfig.cmake (found version "1.92.0")
--- Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR GTEST_MAIN_LIBRARY) 
-CMake Error at /usr/share/cmake/Modules/ExternalProject/shared_internal_commands.cmake:1332 (message):
-  No download info given for 'GTest' and its source directory:
-
-   /build/work/wlcs/build/build/gtest/src/GTest
-
-  is not an existing non-empty directory.  Please specify one of:
-
-   * SOURCE_DIR with an existing non-empty directory
-   * DOWNLOAD_COMMAND
-   * URL
-   * GIT_REPOSITORY
-   * SVN_REPOSITORY
-   * HG_REPOSITORY
-   * CVS_REPOSITORY and CVS_MODULE
-Call Stack (most recent call first):
-  /usr/share/cmake/Modules/ExternalProject.cmake:3313 (_ep_add_download_command)
-  cmake/FindGtestGmock.cmake:13 (ExternalProject_Add)
-  CMakeLists.txt:79 (find_package)
-
-
--- Configuring incomplete, errors occurred!
+[4/101] Generating generated/primary-selection-unstable-v1-client.h
+[5/101] Generating generated/xdg-shell-unstable-v6.c
+[6/101] Generating generated/xdg-shell-unstable-v6-client.h
+[7/101] Generating generated/wayland.c
+[8/101] Generating generated/wayland-client.h
+[9/101] Generating generated/xdg-shell.c
+[10/101] Generating generated/xdg-shell-client.h
+[11/101] Generating generated/wlr-layer-shell-unstable-v1.c
+[12/101] Generating generated/xdg-output-unstable-v1.c
+[13/101] Generating generated/wlr-layer-shell-unstable-v1-client.h
+[14/101] Generating generated/xdg-output-unstable-v1-client.h
+[15/101] Generating generated/wlr-foreign-toplevel-management-unstable-v1.c
+[16/101] Generating generated/wlr-foreign-toplevel-management-unstable-v1-client.h
+[17/101] Generating generated/pointer-constraints-unstable-v1.c
+[18/101] Generating generated/pointer-constraints-unstable-v1-client.h
+[19/101] Generating generated/relative-pointer-unstable-v1.c
+[20/101] Generating generated/relative-pointer-unstable-v1-client.h
+[21/101] Generating generated/text-input-unstable-v2.c
+[22/101] Generating generated/text-input-unstable-v2-client.h
+[23/101] Generating generated/text-input-unstable-v3.c
+[24/101] Generating generated/text-input-unstable-v3-client.h
+[25/101] Generating generated/input-method-unstable-v1.c
+[26/101] Generating generated/input-method-unstable-v1-client.h
+[27/101] Generating generated/input-method-unstable-v2.c
+[28/101] Generating generated/input-method-unstable-v2-client.h
+[29/101] Generating generated/wlr-virtual-pointer-unstable-v1.c
+[30/101] Generating generated/wlr-virtual-pointer-unstable-v1-client.h
+[31/101] Generating generated/xdg-decoration-unstable-v1.c
+[32/101] Generating generated/xdg-decoration-unstable-v1-client.h
+[33/101] Generating generated/viewporter.c
+[34/101] Generating generated/viewporter-client.h
+[35/101] Generating generated/fractional-scale-v1.c
+[36/101] Generating generated/fractional-scale-v1-client.h
+[37/101] Building C object CMakeFiles/test_c_compile.dir/src/test_c_compile.c.o
+[38/101] Building CXX object CMakeFiles/wlcs.dir/src/gtk_primary_selection.cpp.o
+[39/101] Building CXX object CMakeFiles/wlcs.dir/src/data_device.cpp.o
+[40/101] Building CXX object CMakeFiles/wlcs.dir/src/helpers.cpp.o
+[41/101] Building CXX object CMakeFiles/wlcs.dir/src/layer_shell_v1.cpp.o
+[42/101] Building CXX object CMakeFiles/wlcs.dir/src/main.cpp.o
+[43/101] Building CXX object CMakeFiles/wlcs.dir/src/xdg_shell_v6.cpp.o
+[44/101] Building CXX object CMakeFiles/wlcs.dir/src/xdg_shell_stable.cpp.o
+[45/101] Building CXX object CMakeFiles/wlcs.dir/src/primary_selection.cpp.o
+[46/101] Building CXX object CMakeFiles/wlcs.dir/src/shared_library.cpp.o
+[47/101] Building CXX object CMakeFiles/wlcs.dir/src/pointer_constraints_unstable_v1.cpp.o
+[48/101] Building CXX object CMakeFiles/wlcs.dir/src/in_process_server.cpp.o
+[49/101] Building CXX object CMakeFiles/wlcs.dir/src/xfail_supporting_test_listener.cpp.o
+[50/101] Building CXX object CMakeFiles/wlcs.dir/src/xdg_output_v1.cpp.o
+[51/101] Building CXX object CMakeFiles/wlcs.dir/src/relative_pointer_unstable_v1.cpp.o
+[52/101] Building CXX object CMakeFiles/wlcs.dir/src/version_specifier.cpp.o
+[53/101] Building C object CMakeFiles/wlcs.dir/generated/gtk-primary-selection.c.o
+[54/101] Building C object CMakeFiles/wlcs.dir/generated/primary-selection-unstable-v1.c.o
+[55/101] Building C object CMakeFiles/wlcs.dir/generated/wayland.c.o
+[56/101] Building C object CMakeFiles/wlcs.dir/generated/xdg-shell-unstable-v6.c.o
+[57/101] Building C object CMakeFiles/wlcs.dir/generated/xdg-shell.c.o
+[58/101] Building C object CMakeFiles/wlcs.dir/generated/wlr-layer-shell-unstable-v1.c.o
+[59/101] Building C object CMakeFiles/wlcs.dir/generated/xdg-output-unstable-v1.c.o
+[60/101] Building C object CMakeFiles/wlcs.dir/generated/wlr-foreign-toplevel-management-unstable-v1.c.o
+[61/101] Building C object CMakeFiles/wlcs.dir/generated/pointer-constraints-unstable-v1.c.o
+[62/101] Building C object CMakeFiles/wlcs.dir/generated/relative-pointer-unstable-v1.c.o
+[63/101] Building C object CMakeFiles/wlcs.dir/generated/text-input-unstable-v2.c.o
+[64/101] Building C object CMakeFiles/wlcs.dir/generated/text-input-unstable-v3.c.o
+[65/101] Building C object CMakeFiles/wlcs.dir/generated/input-method-unstable-v1.c.o
+[66/101] Building C object CMakeFiles/wlcs.dir/generated/input-method-unstable-v2.c.o
+[67/101] Building C object CMakeFiles/wlcs.dir/generated/wlr-virtual-pointer-unstable-v1.c.o
+[68/101] Building C object CMakeFiles/wlcs.dir/generated/xdg-decoration-unstable-v1.c.o
+[69/101] Building C object CMakeFiles/wlcs.dir/generated/viewporter.c.o
+[70/101] Building C object CMakeFiles/wlcs.dir/generated/fractional-scale-v1.c.o
+[71/101] Building CXX object CMakeFiles/wlcs.dir/src/input_method.cpp.o
+[72/101] Building CXX object CMakeFiles/wlcs.dir/src/surface_builder.cpp.o
+[73/101] Building CXX object CMakeFiles/wlcs.dir/src/xdg_decoration_unstable_v1.cpp.o
+[74/101] Building CXX object CMakeFiles/wlcs.dir/tests/test_bad_buffer.cpp.o
+[75/101] Building CXX object CMakeFiles/wlcs.dir/tests/pointer_constraints.cpp.o
+[76/101] Building CXX object CMakeFiles/wlcs.dir/tests/copy_cut_paste.cpp.o
+FAILED: [code=1] CMakeFiles/wlcs.dir/tests/copy_cut_paste.cpp.o 
+/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -I/build/work/wlcs/build/include -I/build/work/wlcs/build/build -O2 -pipe -pthread -g -Wall -fno-strict-aliasing -pedantic -Wnon-virtual-dtor -Wextra -fPIC -Werror -Wno-error=maybe-uninitialized -Wno-error=array-bounds -O3 -DNDEBUG -std=c++20 -MD -MT CMakeFiles/wlcs.dir/tests/copy_cut_paste.cpp.o -MF CMakeFiles/wl
+/build/work/wlcs/build/tests/copy_cut_paste.cpp: In member function 'virtual void CopyCutPaste_given_source_has_offered_when_sink_gets_focus_it_sees_offer_Test::TestBody()':
+/build/work/wlcs/build/tests/copy_cut_paste.cpp:111:25: error: 'typename std::decay<_Tp>::type testing::Invoke(FunctionImpl&&) [with FunctionImpl = CopyCutPaste_given_source_has_offered_when_sink_gets_focus_it_sees_offer_Test::TestBody()::<lambda(wl_data_device*, wl_data_offer*)>; typename std::decay<_Tp>::type = CopyCutPaste_given_source_has_offered_when_sink_gets_focus_it_sees_offer_Test::TestBo
+  111 |         .WillOnce(Invoke([&](struct wl_data_device*, struct wl_data_offer* id)
+      |                   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  112 |         { mdol.listen_to(id); }));
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/gmock/gmock.h:56,
+                 from /build/work/wlcs/build/tests/copy_cut_paste.cpp:25:
+/usr/include/gmock/gmock-actions.h:2042:41: note: declared here
+ 2042 | typename std::decay<FunctionImpl>::type Invoke(FunctionImpl&& function_impl) {
+      |                                         ^~~~~~
+/build/work/wlcs/build/tests/copy_cut_paste.cpp: In member function 'virtual void CopyCutPaste_given_sink_has_focus_when_source_makes_offer_sink_sees_offer_Test::TestBody()':
+/build/work/wlcs/build/tests/copy_cut_paste.cpp:123:25: error: 'typename std::decay<_Tp>::type testing::Invoke(FunctionImpl&&) [with FunctionImpl = CopyCutPaste_given_sink_has_focus_when_source_makes_offer_sink_sees_offer_Test::TestBody()::<lambda(wl_data_device*, wl_data_offer*)>; typename std::decay<_Tp>::type = CopyCutPaste_given_sink_has_focus_when_source_makes_offer_sink_sees_offer_Test::Test
+  123 |         .WillOnce(Invoke([&](struct wl_data_device*, struct wl_data_offer* id)
+      |                   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  124 |         { mdol.listen_to(id); }));
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/gmock/gmock-actions.h:2042:41: note: declared here
+ 2042 | typename std::decay<FunctionImpl>::type Invoke(FunctionImpl&& function_impl) {
+      |                                         ^~~~~~
+cc1plus: all warnings being treated as errors
+[77/101] Building CXX object CMakeFiles/wlcs.dir/tests/test_surface_events.cpp.o
+[78/101] Building CXX object CMakeFiles/wlcs.dir/tests/gtk_primary_selection.cpp.o
+FAILED: [code=1] CMakeFiles/wlcs.dir/tests/gtk_primary_selection.cpp.o 
+/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -I/build/work/wlcs/build/include -I/build/work/wlcs/build/build -O2 -pipe -pthread -g -Wall -fno-strict-aliasing -pedantic -Wnon-virtual-dtor -Wextra -fPIC -Werror -Wno-error=maybe-uninitialized -Wno-error=array-bounds -O3 -DNDEBUG -std=c++20 -MD -MT CMakeFiles/wlcs.dir/tests/gtk_primary_selection.cpp.o -MF CMakeF
+/build/work/wlcs/build/tests/gtk_primary_selection.cpp: In member function 'virtual void GtkPrimarySelection_sink_can_listen_Test::TestBody()':
+/build/work/wlcs/build/tests/gtk_primary_selection.cpp:166:25: error: 'typename std::decay<_Tp>::type testing::Invoke(FunctionImpl&&) [with FunctionImpl = GtkPrimarySelection_sink_can_listen_Test::TestBody()::<lambda(auto:43*, auto:44*)>; typename std::decay<_Tp>::type = GtkPrimarySelection_sink_can_listen_Test::TestBody()::<lambda(auto:43*, auto:44*)>]' is deprecated: Actions can now be implicitl
+  166 |         .WillOnce(Invoke([&](auto*, auto* id) { offer_listener.listen_to(id); }));
+      |                   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/gmock/gmock.h:56,
+                 from /build/work/wlcs/build/tests/gtk_primary_selection.cpp:24:
+/usr/include/gmock/gmock-actions.h:2042:41: note: declared here
+ 2042 | typename std::decay<FunctionImpl>::type Invoke(FunctionImpl&& function_impl) {
+      |                                         ^~~~~~
+/build/work/wlcs/build/tests/gtk_primary_selection.cpp: In member function 'virtual void GtkPrimarySelection_source_sees_request_Test::TestBody()':
+/build/work/wlcs/build/tests/gtk_primary_selection.cpp:204:31: error: 'typename std::decay<_Tp>::type testing::Invoke(FunctionImpl&&) [with FunctionImpl = GtkPrimarySelection_source_sees_request_Test::TestBody()::<lambda(auto:45*, auto:46*, int)>; typename std::decay<_Tp>::type = GtkPrimarySelection_source_sees_request_Test::TestBody()::<lambda(auto:45*, auto:46*, int)>]' is deprecated: Actions ca
+  204 |         .WillRepeatedly(Invoke([&](auto*, auto*, int fd) { close(fd); }));
+      |                         ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/gmock/gmock-actions.h:2042:41: note: declared here
+ 2042 | typename std::decay<FunctionImpl>::type Invoke(FunctionImpl&& function_impl) {
+      |                                         ^~~~~~
+cc1plus: all warnings being treated as errors
+[79/101] Building CXX object CMakeFiles/wlcs.dir/tests/touches.cpp.o
+ninja: build stopped: subcommand failed.
 emperor-build: wlcs: build failed

@@ -1,0 +1,4 @@
+status: ok
+version: 1.2.4-1
+package: mythes-1.2.4-1-x86_64.emperor.tar.zst, 8913 bytes, 5 files
+program: /usr/bin/th_gen_idx.pl --version gives 0: 

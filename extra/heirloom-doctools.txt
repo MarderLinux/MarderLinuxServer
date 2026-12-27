@@ -4,7 +4,10 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  byacc 20260126-1
+1 packages, 0.1 MB to fetch at most
+Fetching byacc 20260126-1
+Installing byacc 20260126-1
 == sources
 == build
 patching file troff/n5.c

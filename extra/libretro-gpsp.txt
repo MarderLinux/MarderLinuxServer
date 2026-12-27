@@ -2,6 +2,7 @@ status: failed
 version: 0git20250120-1
 failed at: build
 
+      |                                                 ^
 gba_memory.h:219:43: warning: 'regparm' attribute ignored [-Wattributes]
   219 | u32 function_cc read_memory16s(u32 address);
       |                                           ^
@@ -33,7 +34,6 @@ In file included from common.h:171:
 main.h:85:48: warning: 'regparm' attribute ignored [-Wattributes]
    85 | u32 function_cc update_gba(int remaining_cycles);
       |                                                ^
-g++ -I./libretro -I./libretro/libretro-common/include  -I./ -O2 -pipe  -DMMAP_JIT_CACHE -DHAVE_STRINGS_H -DHAVE_STDINT_H -DHAVE_INTTYPES_H -D__LIBRETRO__ -DINLINE=inline -Wall -DHAVE_DYNAREC -DX86_ARCH   -DNDEBUG=1 -fPIC -DFRONTEND_SUPPORTS_RGB565 -fno-rtti -fno-exceptions -std=c++11 -O3 -DNDEBUG -c  -o cpu.o cpu.cc
 In file included from common.h:165,
                  from cpu.cc:21:
 cpu.h:118:44: warning: 'regparm' attribute ignored [-Wattributes]

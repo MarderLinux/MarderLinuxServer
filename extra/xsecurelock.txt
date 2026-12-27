@@ -1,0 +1,4 @@
+status: ok
+version: 1.9.0-1
+package: xsecurelock-1.9.0-1-x86_64.emperor.tar.zst, 72655 bytes, 13 files
+program: /usr/bin/xsecurelock --version gives 0: XSecureLock - X11 screen lock utility designed for security.

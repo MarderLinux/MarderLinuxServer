@@ -1,43 +1,19 @@
-status: failed
+status: ok
 version: 2.0.0-1
-failed at: test in a clean system
-
-make[2]: Nothing to be done for 'all'.
-make[2]: Leaving directory '/build/work/xapian-core/build/docs'
-Making all in tests
-make[2]: Entering directory '/build/work/xapian-core/build/tests'
-make  all-am
-make[3]: Entering directory '/build/work/xapian-core/build/tests'
-make[3]: Nothing to be done for 'all-am'.
-make[3]: Leaving directory '/build/work/xapian-core/build/tests'
-make[2]: Leaving directory '/build/work/xapian-core/build/tests'
-make[1]: Leaving directory '/build/work/xapian-core/build'
-make  install-recursive
-make[1]: Entering directory '/build/work/xapian-core/build'
-Making install in .
-make[2]: Entering directory '/build/work/xapian-core/build'
-make[3]: Entering directory '/build/work/xapian-core/build'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/lib/cmake/xapian'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/share/aclocal'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/share/xapian-core/stopwords'
- /usr/bin/install -c -m 644 cmake/xapian-config.cmake cmake/xapian-config-version.cmake '/build/work/xapian-core/stage/usr/lib/cmake/xapian'
- /usr/bin/install -c installable/xapian-config '/build/work/xapian-core/stage/usr/bin'
- /usr/bin/install -c -m 644 m4-macros/xapian.m4 '/build/work/xapian-core/stage/usr/share/aclocal'
- /usr/bin/install -c -m 644 languages/stopwords/arabic.list languages/stopwords/danish.list languages/stopwords/dutch.list languages/stopwords/english.list languages/stopwords/finnish.list languages/stopwords/french.list languages/stopwords/german.list languages/stopwords/hungarian.list languages/stopwords/indonesian.list languages/stopwords/italian.list languages/stopwords/norwegian.list language
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/include'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/lib/pkgconfig'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/share/man/man1'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/include/xapian'
- /usr/bin/install -c -m 644 include/xapian.h '/build/work/xapian-core/stage/usr/include'
- /usr/bin/install -c -m 644 pkgconfig/xapian-core.pc '/build/work/xapian-core/stage/usr/lib/pkgconfig'
- /usr/bin/install -c -m 644 include/xapian/version.h '/build/work/xapian-core/stage/usr/include/xapian'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/include/xapian'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/lib'
- /usr/bin/install -c -m 644 xapian-config.1 bin/xapian-check.1 bin/xapian-compact.1 bin/xapian-delve.1 bin/xapian-quest.1 bin/xapian-progsrv.1 bin/xapian-replicate.1 bin/xapian-replicate-server.1 bin/xapian-tcpsrv.1 examples/copydatabase.1 examples/xapian-metadata.1 examples/xapian-pos.1 '/build/work/xapian-core/stage/usr/share/man/man1'
- /bin/sh ./libtool   --mode=install /usr/bin/install -c   libxapian.la '/build/work/xapian-core/stage/usr/lib'
- /usr/bin/install -c -m 644 include/xapian/attributes.h include/xapian/cluster.h include/xapian/compactor.h include/xapian/constants.h include/xapian/constinfo.h include/xapian/database.h include/xapian/dbfactory.h include/xapian/deprecated.h include/xapian/derefwrapper.h include/xapian/document.h include/xapian/enquire.h include/xapian/eset.h include/xapian/expanddecider.h include/xapian/intrusiv
-libtool: install: /usr/bin/install -c .libs/libxapian.so.45.0.0 /build/work/xapian-core/stage/usr/lib/libxapian.so.45.0.0
+package: xapian-core-2.0.0-1-x86_64.emperor.tar.zst, 2813596 bytes, 551 files
+program: /usr/bin/copydatabase --version gives 0: copydatabase - xapian-core 2.0.0
+program: /usr/bin/simpleexpand --version gives 0: simpleexpand
+program: /usr/bin/simpleindex --version gives 0: simpleindex
+program: /usr/bin/simplesearch --version gives 0: simplesearch
+program: /usr/bin/xapian-check --version gives 0: xapian-check - xapian-core 2.0.0
+program: /usr/bin/xapian-compact --version gives 0: xapian-compact - xapian-core 2.0.0
+program: /usr/bin/xapian-config --version gives 0: /usr/bin/xapian-config: line 148: sed: command not found
+program: /usr/bin/xapian-delve --version gives 0: delve - xapian-core 2.0.0
+program: /usr/bin/xapian-metadata --version gives 0: xapian-metadata - xapian-core 2.0.0
+program: /usr/bin/xapian-pos --version gives 0: xapian-pos - xapian-core 2.0.0
+program: /usr/bin/xapian-progsrv --version gives 0: xapian-progsrv - xapian-core 2.0.0
+program: /usr/bin/xapian-quest --version gives 0: xapian-quest - xapian-core 2.0.0
+ibxapian.so.45.0.0 /build/work/xapian-core/stage/usr/lib/libxapian.so.45.0.0
 libtool: install: (cd /build/work/xapian-core/stage/usr/lib && { ln -s -f libxapian.so.45.0.0 libxapian.so.45 || { rm -f libxapian.so.45 && ln -s libxapian.so.45.0.0 libxapian.so.45; }; })
 libtool: install: (cd /build/work/xapian-core/stage/usr/lib && { ln -s -f libxapian.so.45.0.0 libxapian.so || { rm -f libxapian.so && ln -s libxapian.so.45.0.0 libxapian.so; }; })
 libtool: install: /usr/bin/install -c .libs/libxapian.lai /build/work/xapian-core/stage/usr/lib/libxapian.la
@@ -100,25 +76,56 @@ make[2]: Leaving directory '/build/work/xapian-core/build/tests'
 make[1]: Leaving directory '/build/work/xapian-core/build'
 /build/output/xapian-core-2.0.0-1-x86_64.emperor.tar.zst
 == test in a clean system
+  ncurses 6.6-1
+  bash 5.3-3
   gcc-libs 16.2.0-1
   zlib 1.4-1
   file 5.48-1
   libxcrypt 4.5.2-1
-  ncurses 6.6-1
   readline 8.3-2
   systemd-libs 263-6
   util-linux 2.42.4-3
   xapian-core 2.0.0-1
-9 packages, 8.7 MB to fetch at most
+10 packages, 10.9 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
 Installing gcc-libs 16.2.0-1
 Installing zlib 1.4-1
 Installing file 5.48-1
 Installing libxcrypt 4.5.2-1
-Installing ncurses 6.6-1
 Installing readline 8.3-2
 Installing systemd-libs 263-6
 Installing util-linux 2.42.4-3
 Installing xapian-core 2.0.0-1
 Installed without conflicts.
-missing program: /usr/bin/xapian-config needs /bin/sh
+missing library: /usr/bin/copydatabase
+/usr/bin/copydatabase: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/simpleexpand
+/usr/bin/simpleexpand: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/simpleindex
+/usr/bin/simpleindex: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/simplesearch
+/usr/bin/simplesearch: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-check
+/usr/bin/xapian-check: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-compact
+/usr/bin/xapian-compact: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-delve
+/usr/bin/xapian-delve: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-metadata
+/usr/bin/xapian-metadata: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-pos
+/usr/bin/xapian-pos: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-progsrv
+/usr/bin/xapian-progsrv: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-quest
+/usr/bin/xapian-quest: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-replicate
+/usr/bin/xapian-replicate: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-replicate-server
+/usr/bin/xapian-replicate-server: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/bin/xapian-tcpsrv
+/usr/bin/xapian-tcpsrv: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libxapian.so.45.0.0
+/usr/lib/libxapian.so.45.0.0: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

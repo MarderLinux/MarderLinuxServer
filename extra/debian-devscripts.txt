@@ -17,12 +17,12 @@ make: *** [Makefile:11: version] Error 127
 make: *** Waiting for unfinished jobs....
 make -C ../doc devscripts.7
 make[2]: Entering directory '/build/work/debian-devscripts/build/doc'
-cat devscripts.7.in > devscripts.7.tmp.110793-110792
+cat devscripts.7.in > devscripts.7.tmp.74835-74834
 cat ../README.md | \
 	awk '/^- annotate-output/,/^  mailing lists./'|sed -e '/^[[:space:]]*$/d' -e 's/^/ /g' | \
 	perl genmanpage.pl \
-	>> devscripts.7.tmp.110793-110792
-mv devscripts.7.tmp.110793-110792 devscripts.7
+	>> devscripts.7.tmp.74835-74834
+mv devscripts.7.tmp.74835-74834 devscripts.7
 make[2]: Leaving directory '/build/work/debian-devscripts/build/doc'
 po4a --previous --no-backups --keep=0 devscripts-po4a.conf
 make[1]: po4a: No such file or directory

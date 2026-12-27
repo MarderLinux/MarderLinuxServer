@@ -1,0 +1,7 @@
+status: ok
+version: 0.92.1-1
+package: libstatgrab-0.92.1-1-x86_64.emperor.tar.zst, 100223 bytes, 122 files
+program: /usr/bin/saidar --version gives 1: /usr/bin/saidar: invalid option -- '-'
+program: /usr/bin/statgrab --version gives 1: Usage: statgrab [OPTION]... [STAT]...
+program: /usr/bin/statgrab-make-mrtg-config --version gives 255: Unknown option: version
+program: /usr/bin/statgrab-make-mrtg-index --version gives 2: Can't exec "hostname": No such file or directory at /usr/bin/statgrab-make-mrtg-index line 44.

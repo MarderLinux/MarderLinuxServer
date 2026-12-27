@@ -1,51 +1,10 @@
-status: failed
+status: ok
 version: 4-1
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-  libjpeg-turbo 3.2.2-1
-  libpng 1.6.59-2
-2 packages, 0.9 MB to fetch at most
-Fetching libjpeg-turbo 3.2.2-1
-Fetching libpng 1.6.59-2
-Installing libjpeg-turbo 3.2.2-1
-Installing libpng 1.6.59-2
-== sources
-== build
-cc -c -D_DEFAULT_SOURCE -std=c99 -pedantic -Wall -Wextra -Os png2ff.c
-cc -c -D_DEFAULT_SOURCE -std=c99 -pedantic -Wall -Wextra -Os util.c
-cc -c -D_DEFAULT_SOURCE -std=c99 -pedantic -Wall -Wextra -Os ff2png.c
-cc -c -D_DEFAULT_SOURCE -std=c99 -pedantic -Wall -Wextra -Os jpg2ff.c
-cc -c -D_DEFAULT_SOURCE -std=c99 -pedantic -Wall -Wextra -Os ff2jpg.c
-cc -c -D_DEFAULT_SOURCE -std=c99 -pedantic -Wall -Wextra -Os ff2pam.c
-cc -c -D_DEFAULT_SOURCE -std=c99 -pedantic -Wall -Wextra -Os ff2ppm.c
-cc -o png2ff -s png2ff.o util.o -lpng
-cc -o ff2png -s ff2png.o util.o -lpng
-cc -o jpg2ff -s jpg2ff.o util.o -ljpeg
-cc -o ff2pam -s ff2pam.o util.o 
-cc -o ff2ppm -s ff2ppm.o util.o 
-cc -o ff2jpg -s ff2jpg.o util.o -ljpeg
-mkdir -p "/build/work/farbfeld/stage/usr/bin"
-cp -f 2ff png2ff ff2png jpg2ff ff2jpg ff2pam ff2ppm "/build/work/farbfeld/stage/usr/bin"
-for f in png2ff ff2png jpg2ff ff2jpg ff2pam ff2ppm 2ff; do chmod 755 "/build/work/farbfeld/stage/usr/bin/$f"; done
-mkdir -p "/build/work/farbfeld/stage/usr/share/man/man1"
-cp -f 2ff.1 png2ff.1 ff2png.1 jpg2ff.1 ff2jpg.1 ff2pam.1 ff2ppm.1 "/build/work/farbfeld/stage/usr/share/man/man1"
-for m in 2ff.1 png2ff.1 ff2png.1 jpg2ff.1 ff2jpg.1 ff2pam.1 ff2ppm.1; do chmod 644 "/build/work/farbfeld/stage/usr/share/man/man1/$m"; done
-mkdir -p "/build/work/farbfeld/stage/usr/share/man/man5"
-cp -f farbfeld.5 "/build/work/farbfeld/stage/usr/share/man/man5"
-for m in farbfeld.5; do chmod 644 "/build/work/farbfeld/stage/usr/share/man/man5/$m"; done
-/build/output/farbfeld-4-1-x86_64.emperor.tar.zst
-== test in a clean system
-  libjpeg-turbo 3.2.2-1
-  zlib 1.4-1
-  libpng 1.6.59-2
-  farbfeld 4-1
-4 packages, 1.0 MB to fetch at most
-Installing libjpeg-turbo 3.2.2-1
-Installing zlib 1.4-1
-Installing libpng 1.6.59-2
-Installing farbfeld 4-1
-Installed without conflicts.
-missing program: /usr/bin/2ff needs /bin/sh
-Add the packages with these files to depends.
+package: farbfeld-4-1-x86_64.emperor.tar.zst, 16184 bytes, 16 files
+program: /usr/bin/2ff --version gives 1: usage: /usr/bin/2ff
+program: /usr/bin/ff2jpg --version gives 1: usage: /usr/bin/ff2jpg [-b colour] [-o] [-q quality]
+program: /usr/bin/ff2pam --version gives 1: usage: /usr/bin/ff2pam
+program: /usr/bin/ff2png --version gives 1: usage: /usr/bin/ff2png
+program: /usr/bin/ff2ppm --version gives 1: usage: /usr/bin/ff2ppm [-b colour]
+program: /usr/bin/jpg2ff --version gives 1: usage: /usr/bin/jpg2ff
+program: /usr/bin/png2ff --version gives 1: usage: /usr/bin/png2ff

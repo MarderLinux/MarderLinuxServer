@@ -1,0 +1,6 @@
+status: ok
+version: 0.7.15-1
+package: backup-manager-0.7.15-1-x86_64.emperor.tar.zst, 87229 bytes, 35 files
+program: /usr/bin/backup-manager --version gives 127: chroot: failed to run command '/usr/bin/backup-manager': No such file or directory (os error 2)
+program: /usr/bin/backup-manager-purge --version gives 1: setlogsock(): type='unix': path not available at /usr/lib/perl5/site_perl/BackupManager/Logger.pm line 71.
+program: /usr/bin/backup-manager-upload --version gives 1: setlogsock(): type='unix': path not available at /usr/lib/perl5/site_perl/BackupManager/Logger.pm line 71.

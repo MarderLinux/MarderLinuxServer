@@ -1,0 +1,8 @@
+status: ok
+version: 2.0.0-1
+package: xapian-omega-2.0.0-1-x86_64.emperor.tar.zst, 436715 bytes, 25 files
+program: /usr/bin/dbi2omega --version gives 2: Can't locate DBI.pm in @INC (you may need to install the DBI module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/vendor_perl /usr/l
+program: /usr/bin/mbox2omega --version gives 0: Can't open --version: No such file or directory at /usr/bin/mbox2omega line 40.
+program: /usr/bin/omindex --version gives 0: omindex - xapian-omega 2.0.0
+program: /usr/bin/omindex-list --version gives 0: omindex-list - xapian-omega 2.0.0
+program: /usr/bin/scriptindex --version gives 0: scriptindex - xapian-omega 2.0.0

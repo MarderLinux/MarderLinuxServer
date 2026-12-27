@@ -4,7 +4,10 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  cmake 4.5.2-1
+1 packages, 22.2 MB to fetch at most
+Fetching cmake 4.5.2-1
+Installing cmake 4.5.2-1
 == sources
 == build
 patching file src/linux/mei.c
@@ -40,7 +43,7 @@ Hunk #4 succeeded at 216 (offset -9 lines).
 -- Performing Test WARNING_JUMP_MISSES_INIT - Success
 -- Performing Test WARNING_UNSUFFIXED_FLOAT_CONSTANTS
 -- Performing Test WARNING_UNSUFFIXED_FLOAT_CONSTANTS - Success
--- Configuring done (0.5s)
+-- Configuring done (0.7s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -51,7 +54,7 @@ CMake Warning (unused-cli):
 -- Build files have been written to: /build/work/metee/build/build
 [1/4] Building C object CMakeFiles/metee.dir/src/linux/mei.c.o
 FAILED: [code=1] CMakeFiles/metee.dir/src/linux/mei.c.o 
-/usr/bin/cc -DMETEE_DLL -DMETEE_DLL_EXPORT -DSYSLOG -D_GNU_SOURCE -Dmetee_EXPORTS -I/build/work/metee/build/src/linux -I/build/work/metee/build/include -O2 -pipe -O3 -DNDEBUG -fPIC -fvisibility=hidden -Wall -Werror -Wshadow -Wnull-dereference -Wfloat-conversion -Wsign-conversion -Wstringop-truncation -Wjump-misses-init -Wunsuffixed-float-constants -fstack-protector-strong -U_FORTIFY_SOURCE -D_FORT
+/usr/bin/cc -DMETEE_DLL -DMETEE_DLL_EXPORT -DSYSLOG -D_GNU_SOURCE -Dmetee_EXPORTS -I/build/work/metee/build/src/linux -I/build/work/metee/build/include -O2 -pipe -Wno-error -O3 -DNDEBUG -fPIC -fvisibility=hidden -Wall -Werror -Wshadow -Wnull-dereference -Wfloat-conversion -Wsign-conversion -Wstringop-truncation -Wjump-misses-init -Wunsuffixed-float-constants -fstack-protector-strong -U_FORTIFY_SOU
 /build/work/metee/build/src/linux/mei.c: In function '__mei_connect':
 /build/work/metee/build/src/linux/mei.c:187:28: error: unsigned conversion from 'int' to 'long unsigned int' changes value from '-1072674815' to '18446744072636876801' [-Werror=sign-conversion]
   187 |         rc = ioctl(me->fd, (int)IOCTL_MEI_CONNECT_CLIENT, d);

@@ -61,8 +61,8 @@ libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/downcase.c -o lib/downcase.lo
 chmod 0755 bin
 libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c fstrcmp/main.c  -fPIC -DPIC -o fstrcmp/.libs/main.o
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/ac/string.c  -fPIC -DPIC -o lib/ac/.libs/string.o
 libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/downcase.c  -fPIC -DPIC -o lib/.libs/downcase.o
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/ac/string.c  -fPIC -DPIC -o lib/ac/.libs/string.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fmemcmp.c -o lib/fmemcmp.lo
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
@@ -71,54 +71,54 @@ libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fmemcmp.c  -f
 libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fmemcmpi.c  -fPIC -DPIC -o lib/.libs/fmemcmpi.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fstrcasecmp.c -o lib/fstrcasecmp.lo
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcasecmp.c  -fPIC -DPIC -o lib/.libs/fstrcasecmp.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fstrcasecmpi.c -o lib/fstrcasecmpi.lo
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcasecmp.c  -fPIC -DPIC -o lib/.libs/fstrcasecmp.o
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcasecmpi.c  -fPIC -DPIC -o lib/.libs/fstrcasecmpi.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fstrcmp.c -o lib/fstrcmp.lo
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcasecmpi.c  -fPIC -DPIC -o lib/.libs/fstrcasecmpi.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fstrcmpi.c -o lib/fstrcmpi.lo
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcmp.c  -fPIC -DPIC -o lib/.libs/fstrcmp.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fstrcoll.c -o lib/fstrcoll.lo
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcmp.c  -fPIC -DPIC -o lib/.libs/fstrcmp.o
 libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcmpi.c  -fPIC -DPIC -o lib/.libs/fstrcmpi.o
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcoll.c  -fPIC -DPIC -o lib/.libs/fstrcoll.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fstrcolli.c -o lib/fstrcolli.lo
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcoll.c  -fPIC -DPIC -o lib/.libs/fstrcoll.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fwcscmp.c -o lib/fwcscmp.lo
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcolli.c  -fPIC -DPIC -o lib/.libs/fstrcolli.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/fwcscmpi.c -o lib/fwcscmpi.lo
 libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fwcscmp.c  -fPIC -DPIC -o lib/.libs/fwcscmp.o
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fstrcolli.c  -fPIC -DPIC -o lib/.libs/fstrcolli.o
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fwcscmpi.c  -fPIC -DPIC -o lib/.libs/fwcscmpi.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/mbs_to_wcs.c -o lib/mbs_to_wcs.lo
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/fwcscmpi.c  -fPIC -DPIC -o lib/.libs/fwcscmpi.o
 libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/mbs_to_wcs.c  -fPIC -DPIC -o lib/.libs/mbs_to_wcs.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/nmalloc.c -o lib/nmalloc.lo
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/nmalloc.c  -fPIC -DPIC -o lib/.libs/nmalloc.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/program_name.c -o lib/program_name.lo
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/nmalloc.c  -fPIC -DPIC -o lib/.libs/nmalloc.o
 libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/program_name.c  -fPIC -DPIC -o lib/.libs/program_name.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/version.c -o lib/version.lo
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	lib/version_print.c -o lib/version_print.lo
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/version.c  -fPIC -DPIC -o lib/.libs/version.o
 CONFIG_FILES=script/test_prelude.sh:script/test_prelude.sh.in CONFIG_HEADERS= /bin/sh \
 	config.status
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/version.c  -fPIC -DPIC -o lib/.libs/version.o
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/version_print.c  -fPIC -DPIC -o lib/.libs/version_print.o
 libtool --mode=compile --tag=CC gcc  -O2 -pipe -Wall -Wextra -Wshadow -I. -c \
 	test_user/main.c -o test_user/main.lo
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c lib/version_print.c  -fPIC -DPIC -o lib/.libs/version_print.o
 config.status: creating script/test_prelude.sh
 Tps -s -I. -t -man etc/building.man > etc/building.ps
-libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c test_user/main.c  -fPIC -DPIC -o test_user/.libs/main.o
 /bin/sh: line 1: Tps: command not found
 make: [Makefile:158: etc/building.pdf] Error 127 (ignored)
 ps2pdf etc/building.ps etc/building.pdf
 make: ps2pdf: No such file or directory
 make: *** [Makefile:159: etc/building.pdf] Error 127
 make: *** Waiting for unfinished jobs....
+libtool: compile:  gcc -O2 -pipe -Wall -Wextra -Wshadow -I. -c test_user/main.c  -fPIC -DPIC -o test_user/.libs/main.o
 emperor-build: fstrcmp: build failed

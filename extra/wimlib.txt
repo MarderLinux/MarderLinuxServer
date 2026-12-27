@@ -1,124 +1,15 @@
-status: failed
+status: ok
 version: 1.14.4-1
-failed at: test in a clean system
-
-  CC       src/libwim_la-delete_image.lo
-  CC       src/libwim_la-dentry.lo
-  CC       src/libwim_la-divsufsort.lo
-  CC       src/libwim_la-encoding.lo
-  CC       src/libwim_la-error.lo
-  CC       src/libwim_la-export_image.lo
-  CC       src/libwim_la-extract.lo
-  CC       src/libwim_la-file_io.lo
-  CC       src/libwim_la-header.lo
-  CC       src/libwim_la-inode.lo
-  CC       src/libwim_la-inode_fixup.lo
-  CC       src/libwim_la-inode_table.lo
-  CC       src/libwim_la-integrity.lo
-  CC       src/libwim_la-iterate_dir.lo
-  CC       src/libwim_la-join.lo
-  CC       src/libwim_la-lcpit_matchfinder.lo
-  CC       src/libwim_la-lzms_common.lo
-  CC       src/libwim_la-lzms_compress.lo
-  CC       src/libwim_la-lzms_decompress.lo
-  CC       src/libwim_la-lzx_common.lo
-  CC       src/libwim_la-lzx_compress.lo
-  CC       src/libwim_la-lzx_decompress.lo
-  CC       src/libwim_la-metadata_resource.lo
-  CC       src/libwim_la-mount_image.lo
-  CC       src/libwim_la-pathlist.lo
-  CC       src/libwim_la-paths.lo
-  CC       src/libwim_la-pattern.lo
-  CC       src/libwim_la-progress.lo
-  CC       src/libwim_la-reference.lo
-  CC       src/libwim_la-registry.lo
-  CC       src/libwim_la-reparse.lo
-  CC       src/libwim_la-resource.lo
-  CC       src/libwim_la-scan.lo
-  CC       src/libwim_la-security.lo
-  CC       src/libwim_la-sha1.lo
-  CC       src/libwim_la-solid.lo
-  CC       src/libwim_la-split.lo
-  CC       src/libwim_la-tagged_items.lo
-  CC       src/libwim_la-template.lo
-  CC       src/libwim_la-textfile.lo
-  CC       src/libwim_la-threads.lo
-  CC       src/libwim_la-timestamp.lo
-  CC       src/libwim_la-update_image.lo
-  CC       src/libwim_la-util.lo
-  CC       src/libwim_la-verify.lo
-  CC       src/libwim_la-wim.lo
-  CC       src/libwim_la-write.lo
-  CC       src/libwim_la-xml.lo
-  CC       src/libwim_la-xml_windows.lo
-  CC       src/libwim_la-xmlproc.lo
-  CC       src/libwim_la-xpress_compress.lo
-  CC       src/libwim_la-xpress_decompress.lo
-  CC       src/libwim_la-ntfs-3g_apply.lo
-  CC       src/libwim_la-ntfs-3g_capture.lo
-  CC       src/libwim_la-unix_apply.lo
-  CC       src/libwim_la-unix_capture.lo
-  CCLD     libwim.la
-  CCLD     wimlib-imagex
-make[1]: Leaving directory '/build/work/wimlib/build'
-make[1]: Entering directory '/build/work/wimlib/build'
- /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/include'
- /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/lib/pkgconfig'
- /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/share/man/man1'
- /usr/bin/install -c -m 644 include/wimlib.h '/build/work/wimlib/stage/usr/include'
- /usr/bin/install -c -m 644 wimlib.pc '/build/work/wimlib/stage/usr/lib/pkgconfig'
- /usr/bin/install -c programs/mkwinpeimg '/build/work/wimlib/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/lib'
- /bin/sh ./libtool   --mode=install /usr/bin/install -c   libwim.la '/build/work/wimlib/stage/usr/lib'
- /usr/bin/install -c -m 644 doc/man1/wimlib-imagex.1 doc/man1/wimappend.1 doc/man1/wimapply.1 doc/man1/wimcapture.1 doc/man1/wimdelete.1 doc/man1/wimdir.1 doc/man1/wimexport.1 doc/man1/wimextract.1 doc/man1/wiminfo.1 doc/man1/wimjoin.1 doc/man1/wimmount.1 doc/man1/wimmountrw.1 doc/man1/wimoptimize.1 doc/man1/wimsplit.1 doc/man1/wimunmount.1 doc/man1/wimupdate.1 doc/man1/wimverify.1 doc/man1/mkwinp
-make  install-data-hook
-make[2]: Entering directory '/build/work/wimlib/build'
-for cmd in append apply capture delete dir export extract info join mount mountrw optimize split unmount update verify; do				\
-	cd /build/work/wimlib/stage/usr/share/man/man1 &&				\
-		ln -sf wim${cmd}.1 wimlib-imagex-${cmd}.1;	\
-done
-libtool: install: /usr/bin/install -c .libs/libwim.so.15.26.0 /build/work/wimlib/stage/usr/lib/libwim.so.15.26.0
-libtool: install: (cd /build/work/wimlib/stage/usr/lib && { ln -s -f libwim.so.15.26.0 libwim.so.15 || { rm -f libwim.so.15 && ln -s libwim.so.15.26.0 libwim.so.15; }; })
-make[2]: Leaving directory '/build/work/wimlib/build'
-libtool: install: (cd /build/work/wimlib/stage/usr/lib && { ln -s -f libwim.so.15.26.0 libwim.so || { rm -f libwim.so && ln -s libwim.so.15.26.0 libwim.so; }; })
-libtool: install: /usr/bin/install -c .libs/libwim.lai /build/work/wimlib/stage/usr/lib/libwim.la
-libtool: warning: remember to run 'libtool --finish /usr/lib'
- /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/bin'
-  /bin/sh ./libtool   --mode=install /usr/bin/install -c wimlib-imagex '/build/work/wimlib/stage/usr/bin'
-libtool: warning: './libwim.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/wimlib-imagex /build/work/wimlib/stage/usr/bin/wimlib-imagex
-make  install-exec-hook
-make[2]: Entering directory '/build/work/wimlib/build'
-for cmd in append apply capture delete dir export extract info join mount mountrw optimize split unmount update verify; do				\
-	cd /build/work/wimlib/stage/usr/bin &&				\
-		ln -f wimlib-imagex wim${cmd};			\
-done
-make[2]: Leaving directory '/build/work/wimlib/build'
-make[1]: Leaving directory '/build/work/wimlib/build'
-/build/output/wimlib-1.14.4-1-x86_64.emperor.tar.zst
-== test in a clean system
-  fuse3 3.18.3-1
-  zlib 1.4-1
-  file 5.48-1
-  libxcrypt 4.5.2-1
-  ncurses 6.6-1
-  readline 8.3-2
-  systemd-libs 263-6
-  util-linux 2.42.4-3
-  ntfs-3g 2026.11.30-2
-  wimlib 1.14.4-1
-10 packages, 8.2 MB to fetch at most
-Installing fuse3 3.18.3-1
-Installing zlib 1.4-1
-Installing file 5.48-1
-Installing libxcrypt 4.5.2-1
-Installing ncurses 6.6-1
-Installing readline 8.3-2
-Installing systemd-libs 263-6
-Installing util-linux 2.42.4-3
-Installing ntfs-3g 2026.11.30-2
-Installing wimlib 1.14.4-1
-Installed without conflicts.
-missing program: /usr/bin/mkwinpeimg needs /usr/bin/bash
-Add the packages with these files to depends.
+package: wimlib-1.14.4-1-x86_64.emperor.tar.zst, 351940 bytes, 42 files
+program: /usr/bin/mkwinpeimg --version gives 127: chroot: failed to run command '/usr/bin/mkwinpeimg': No such file or directory (os error 2)
+program: /usr/bin/wimappend --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimapply --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimcapture --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimdelete --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimdir --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimexport --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimextract --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wiminfo --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimjoin --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimlib-imagex --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)
+program: /usr/bin/wimmount --version gives 0: wimlib-imagex 1.14.4 (using wimlib 1.14.4)

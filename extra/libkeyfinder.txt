@@ -5,9 +5,12 @@ failed at: build
 == check of the recipe
 == packages for building
   fftw 3.3.11-3
-1 packages, 4.9 MB to fetch at most
+  cmake 4.5.2-1
+2 packages, 27.1 MB to fetch at most
 Fetching fftw 3.3.11-3
+Fetching cmake 4.5.2-1
 Installing fftw 3.3.11-3
+Installing cmake 4.5.2-1
 == sources
 == build
 CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
@@ -42,13 +45,13 @@ to suppress it.
 [4/17] Building CXX object CMakeFiles/keyfinder.dir/src/fftadapter.cpp.o
 [5/17] Building CXX object CMakeFiles/keyfinder.dir/src/keyclassifier.cpp.o
 [6/17] Building CXX object CMakeFiles/keyfinder.dir/src/keyfinder.cpp.o
-[7/17] Building CXX object CMakeFiles/keyfinder.dir/src/audiodata.cpp.o
-[8/17] Building CXX object CMakeFiles/keyfinder.dir/src/lowpassfilterfactory.cpp.o
-[9/17] Building CXX object CMakeFiles/keyfinder.dir/src/lowpassfilter.cpp.o
+[7/17] Building CXX object CMakeFiles/keyfinder.dir/src/lowpassfilter.cpp.o
+[8/17] Building CXX object CMakeFiles/keyfinder.dir/src/audiodata.cpp.o
+[9/17] Building CXX object CMakeFiles/keyfinder.dir/src/lowpassfilterfactory.cpp.o
 [10/17] Building CXX object CMakeFiles/keyfinder.dir/src/spectrumanalyser.cpp.o
-[11/17] Building CXX object CMakeFiles/keyfinder.dir/src/temporalwindowfactory.cpp.o
-[12/17] Building CXX object CMakeFiles/keyfinder.dir/src/toneprofiles.cpp.o
-[13/17] Building CXX object CMakeFiles/keyfinder.dir/src/windowfunctions.cpp.o
+[11/17] Building CXX object CMakeFiles/keyfinder.dir/src/windowfunctions.cpp.o
+[12/17] Building CXX object CMakeFiles/keyfinder.dir/src/temporalwindowfactory.cpp.o
+[13/17] Building CXX object CMakeFiles/keyfinder.dir/src/toneprofiles.cpp.o
 [14/17] Building CXX object CMakeFiles/keyfinder.dir/src/workspace.cpp.o
 [15/17] Building CXX object CMakeFiles/keyfinder.dir/src/constants.cpp.o
 [16/17] Linking CXX shared library libkeyfinder.so.2.2.8

@@ -1,0 +1,4 @@
+status: ok
+version: 6.4.6-1
+package: captagent-6.4.6-1-x86_64.emperor.tar.zst, 203123 bytes, 37 files
+program: /usr/bin/captagent --version gives 0: /usr/bin/captagent: invalid option -- '-'

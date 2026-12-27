@@ -119,6 +119,6 @@ g++ -c -o mednafen/endian.o mednafen/endian.cpp -O2 -pipe -DWANT_32BPP -DWANT_ST
 g++ -c -o libretro.o libretro.cpp -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unused-variable -Wno-unused-function -Wno-uninitial
 cc -c -o mednafen/snes/src/lib/libco/libco.o mednafen/snes/src/lib/libco/libco.c -O2 -pipe -DWANT_32BPP -DWANT_STEREO_SOUND -DFRONTEND_SUPPORTS_RGB565 -O2 -DNDEBUG -fPIC  -I. -I./mednafen/snes/src/lib -I./mednafen -I./mednafen/include -I./mednafen/intl -I./mednafen/hw_sound -I./mednafen/hw_cpu -I./mednafen/hw_misc -I./mednafen/snes/src/lib/libco  -DSIZEOF_DOUBLE=8 -Wall -Wno-sign-compare -Wno-unus
 g++ -o mednafen_snes_libretro.so mednafen/snes/interface.o mednafen/snes/src/cartridge/cartridge.o mednafen/snes/src/cheat/cheat.o mednafen/snes/src/chip/srtc/srtc.o mednafen/snes/src/chip/21fx/21fx.o mednafen/snes/src/chip/bsx/bsx.o mednafen/snes/src/chip/cx4/cx4.o mednafen/snes/src/chip/dsp1/dsp1.o mednafen/snes/src/chip/dsp2/dsp2.o mednafen/snes/src/chip/dsp3/dsp3.o mednafen/snes/src/chip/dsp4/
-/bin/sh: line 1: git: command not found
+fatal: not a git repository (or any of the parent directories): .git
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-beetle-bsnes: build failed

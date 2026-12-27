@@ -8,18 +8,24 @@ Already installed.
 == sources
 == build
 patching file baiacu.h
-cc -include baiacu.h -c -O2 -pipe backupfile.c
-cc -include baiacu.h -c -O2 -pipe ed.c
-cc -include baiacu.h -c -O2 -pipe inp.c
-cc -include baiacu.h -c -O2 -pipe mkpath.c
+cc -include baiacu.h -c -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion backupfile.c
+cc -include baiacu.h -c -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion ed.c
+cc -include baiacu.h -c -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion inp.c
+cc -include baiacu.h -c -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion mkpath.c
 inp.c: In function 'plan_b':
-inp.c:290:21: error: implicit declaration of function 'fgetln'; did you mean 'fgets'? [-Wimplicit-function-declaration]
+inp.c:290:21: warning: implicit declaration of function 'fgetln'; did you mean 'fgets'? [-Wimplicit-function-declaration]
   290 |         while ((p = fgetln(ifp, &len)) != NULL) {
       |                     ^~~~~~
       |                     fgets
-inp.c:290:19: error: assignment to 'char *' from 'int' makes pointer from integer without a cast [-Wint-conversion]
+inp.c:290:19: warning: assignment to 'char *' from 'int' makes pointer from integer without a cast [-Wint-conversion]
   290 |         while ((p = fgetln(ifp, &len)) != NULL) {
       |                   ^
-make: *** [Makefile:26: inp.o] Error 1
-make: *** Waiting for unfinished jobs....
+cc -include baiacu.h -c -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion patch.c
+cc -include baiacu.h -c -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion pch.c
+cc -include baiacu.h -c -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion util.c
+cc -o patch backupfile.o ed.o inp.o mkpath.o patch.o pch.o util.o
+/usr/bin/ld: inp.o: in function `scan_input':
+inp.c:(.text+0x378): undefined reference to `fgetln'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:30: patch] Error 1
 emperor-build: opatch: build failed

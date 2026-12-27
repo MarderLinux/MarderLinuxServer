@@ -1,14 +1,4 @@
-status: failed
+status: ok
 version: 2.0-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-patching file Makefile
-c99 -c ii.c -O2 -pipe  -DVERSION=\"2.0\" -D_DEFAULT_SOURCE
-make: c99: No such file or directory
-make: *** [Makefile:32: ii.o] Error 127
-emperor-build: ii: build failed
+package: ii-2.0-1-x86_64.emperor.tar.zst, 14032 bytes, 6 files
+program: /usr/bin/ii --version gives 1: usage: /usr/bin/ii -s host [-p port | -u sockname] [-i ircdir]

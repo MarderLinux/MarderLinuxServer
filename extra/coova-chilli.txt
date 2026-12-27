@@ -1,0 +1,10 @@
+status: ok
+version: 1.7-1
+package: coova-chilli-1.7-1-x86_64.emperor.tar.zst, 404051 bytes, 113 files
+program: /usr/bin/chilli --version gives 0: chilli[2]: (Re)processing options [/var/run/chilli.2.cfg.bin]
+program: /usr/bin/chilli_opt --version gives 2: coova-chilli 1.7
+program: /usr/bin/chilli_query --version gives 124: 
+program: /usr/bin/chilli_radconfig --version gives 0: coova-chilli 1.7
+program: /usr/bin/chilli_redir --version gives 0: coova-chilli 1.7
+program: /usr/bin/chilli_response --version gives 1: Usage: /usr/bin/chilli_response <challenge> <uamsecret> <password>
+program: /usr/bin/chilli_script --version gives 255: /usr/bin/chilli_script chilli-bin script-path [script-arguments]

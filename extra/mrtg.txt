@@ -1,0 +1,8 @@
+status: ok
+version: 2.17.10-1
+package: mrtg-2.17.10-1-x86_64.emperor.tar.zst, 380231 bytes, 107 files
+program: /usr/bin/cfgmaker --version gives 2: cfgmaker for mrtg-2.17.10
+program: /usr/bin/indexmaker --version gives 255: Indexmaker for mrtg-2.17.10
+program: /usr/bin/mrtg --version gives 2: Unknown option: version
+program: /usr/bin/mrtg-traffic-sum --version gives 0: mrtg-traffic-sum 1.9
+program: /usr/bin/rateup --version gives 1: 2026-12-27 07:35:03, /usr/bin/rateup for MRTG 2.17.10

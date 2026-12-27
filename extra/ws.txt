@@ -6,11 +6,14 @@ failed at: build
 == packages for building
   fmt 12.2.1-1
   spdlog 1.17.0-2
-2 packages, 0.4 MB to fetch at most
+  cmake 4.5.2-1
+3 packages, 22.7 MB to fetch at most
 Fetching fmt 12.2.1-1
 Fetching spdlog 1.17.0-2
+Fetching cmake 4.5.2-1
 Installing fmt 12.2.1-1
 Installing spdlog 1.17.0-2
+Installing cmake 4.5.2-1
 == sources
 == build
 patching file CMakeLists.txt
@@ -35,7 +38,7 @@ patching file ws/CMakeLists.txt
 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
 -- Found Threads: TRUE
--- Configuring done (0.4s)
+-- Configuring done (0.3s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -49,8 +52,8 @@ CMake Warning (unused-cli):
 [3/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXBench.cpp.o
 [4/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXConnectionState.cpp.o
 [5/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXGzipCodec.cpp.o
-[6/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXDNSLookup.cpp.o
-[7/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXGetFreePort.cpp.o
+[6/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXGetFreePort.cpp.o
+[7/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXDNSLookup.cpp.o
 [8/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXNetSystem.cpp.o
 [9/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterrupt.cpp.o
 [10/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterruptFactory.cpp.o
@@ -62,13 +65,13 @@ CMake Warning (unused-cli):
 [16/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocket.cpp.o
 [17/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketConnect.cpp.o
 [18/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketFactory.cpp.o
-[19/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketTLSOptions.cpp.o
-[20/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXStrCaseCompare.cpp.o
+[19/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXStrCaseCompare.cpp.o
+[20/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketTLSOptions.cpp.o
 [21/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXHttpClient.cpp.o
 [22/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUdpSocket.cpp.o
-[23/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUserAgent.cpp.o
-[24/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUuid.cpp.o
-[25/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUrlParser.cpp.o
+[23/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUrlParser.cpp.o
+[24/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUserAgent.cpp.o
+[25/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUuid.cpp.o
 [26/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketCloseConstants.cpp.o
 [27/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketServer.cpp.o
 [28/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflate.cpp.o
@@ -76,9 +79,9 @@ CMake Warning (unused-cli):
 [30/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflateCodec.cpp.o
 [31/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflateOptions.cpp.o
 [32/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocket.cpp.o
-[33/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketHandshake.cpp.o
-[34/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketProxyServer.cpp.o
-[35/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketServer.cpp.o
+[33/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketProxyServer.cpp.o
+[34/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketServer.cpp.o
+[35/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketHandshake.cpp.o
 [36/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketOpenSSL.cpp.o
 /build/work/ws/build/ixwebsocket/IXSocketOpenSSL.cpp: In member function 'bool ix::SocketOpenSSL::checkHost(const std::string&, const char*)':
 /build/work/ws/build/ixwebsocket/IXSocketOpenSSL.cpp:295:54: warning: unused parameter 'host' [-Wunused-parameter]
@@ -87,8 +90,7 @@ CMake Warning (unused-cli):
 /build/work/ws/build/ixwebsocket/IXSocketOpenSSL.cpp:295:72: warning: unused parameter 'pattern' [-Wunused-parameter]
   295 |     bool SocketOpenSSL::checkHost(const std::string& host, const char* pattern)
       |                                                            ~~~~~~~~~~~~^~~~~~~
-[37/43] Building CXX object ws/CMakeFiles/ws.dir/__/third_party/cpp-linenoise/linenoise.cpp.o
-[38/43] Building CXX object ws/CMakeFiles/ws.dir/ws.cpp.o
+[37/43] Building CXX object ws/CMakeFiles/ws.dir/ws.cpp.o
 FAILED: [code=1] ws/CMakeFiles/ws.dir/ws.cpp.o 
 /usr/bin/c++ -DIXWEBSOCKET_USE_OPEN_SSL -DIXWEBSOCKET_USE_TLS -DIXWEBSOCKET_USE_ZLIB -I/build/work/ws/build/ws/ws -I/build/work/ws/build/ws/. -I/build/work/ws/build/ws/.. -I/build/work/ws/build/ws/../third_party/cpp-linenoise -I/build/work/ws/build/ws/../third_party/cli11 -I/build/work/ws/build/ws/../third_party/msgpack11 -I/build/work/ws/build -O2 -pipe -Wall -Wextra -pedantic -Wall -Wextra -peda
 In file included from /usr/include/spdlog/common.h:50,
@@ -99,6 +101,7 @@ In file included from /usr/include/spdlog/common.h:50,
    23 | #include <spdlog/fmt/bundled/format.h>
       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 compilation terminated.
+[38/43] Building CXX object ws/CMakeFiles/ws.dir/__/third_party/cpp-linenoise/linenoise.cpp.o
 [39/43] Building CXX object CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketTransport.cpp.o
 [40/43] Building CXX object ws/CMakeFiles/ws.dir/__/third_party/msgpack11/msgpack11.cpp.o
 ninja: build stopped: subcommand failed.

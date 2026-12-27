@@ -2,9 +2,14 @@ status: failed
 version: 3.0-1
 failed at: build
 
-== check of the recipe
 == packages for building
-Already installed.
+  libdnet 1.18.2-1
+  cmake 4.5.2-1
+2 packages, 22.3 MB to fetch at most
+Fetching libdnet 1.18.2-1
+Fetching cmake 4.5.2-1
+Installing libdnet 1.18.2-1
+Installing cmake 4.5.2-1
 == sources
 == build
 patching file src/opt.c
@@ -82,7 +87,7 @@ to suppress it.
 -- Found library: Libpcap
 -- Found library: Libnet1
 -- Found library: Libdnet
--- Configuring done (1.4s)
+-- Configuring done (1.2s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -95,7 +100,7 @@ CMake Warning (unused-cli):
 -- Build files have been written to: /build/work/arpon/build/build
 [1/20] Building C object src/CMakeFiles/arpon.dir/darpi.c.o
 FAILED: [code=1] src/CMakeFiles/arpon.dir/darpi.c.o 
-/usr/bin/cc  -I/build/work/arpon/build/build -I/build/work/arpon/build/src -I/build/work/arpon/build -I/usr/local/include -I/usr/local/include/libnet11 -I/usr/local/include/libnet-1.1 -I/build/work/arpon/build/build/src -O2 -pipe -Wall -Werror -Wextra -O3 -DNDEBUG -O3 -DNDEBUG -MD -MT src/CMakeFiles/arpon.dir/darpi.c.o -MF src/CMakeFiles/arpon.dir/darpi.c.o.d -o src/CMakeFiles/arpon.dir/darpi.c.o 
+/usr/bin/cc  -I/build/work/arpon/build/build -I/build/work/arpon/build/src -I/build/work/arpon/build -I/usr/local/include -I/usr/local/include/libnet11 -I/usr/local/include/libnet-1.1 -I/build/work/arpon/build/build/src -O2 -pipe -Wno-error -Wall -Werror -Wextra -O3 -DNDEBUG -O3 -DNDEBUG -MD -MT src/CMakeFiles/arpon.dir/darpi.c.o -MF src/CMakeFiles/arpon.dir/darpi.c.o.d -o src/CMakeFiles/arpon.dir
 /build/work/arpon/build/src/darpi.c: In function 'darpi_handler':
 /build/work/arpon/build/src/darpi.c:69:9: error: 'strncpy' specified bound 18 equals destination size [-Werror=stringop-truncation]
    69 |         strncpy(smacsrc, ether_ntoa(macsrc), INTF_ETHERSTRLEN);
@@ -108,7 +113,7 @@ cc1: all warnings being treated as errors
 [3/20] Building C object src/CMakeFiles/arpon.dir/darpica.c.o
 [4/20] Building C object src/CMakeFiles/arpon.dir/arpca.c.o
 FAILED: [code=1] src/CMakeFiles/arpon.dir/arpca.c.o 
-/usr/bin/cc  -I/build/work/arpon/build/build -I/build/work/arpon/build/src -I/build/work/arpon/build -I/usr/local/include -I/usr/local/include/libnet11 -I/usr/local/include/libnet-1.1 -I/build/work/arpon/build/build/src -O2 -pipe -Wall -Werror -Wextra -O3 -DNDEBUG -O3 -DNDEBUG -MD -MT src/CMakeFiles/arpon.dir/arpca.c.o -MF src/CMakeFiles/arpon.dir/arpca.c.o.d -o src/CMakeFiles/arpon.dir/arpca.c.o 
+/usr/bin/cc  -I/build/work/arpon/build/build -I/build/work/arpon/build/src -I/build/work/arpon/build -I/usr/local/include -I/usr/local/include/libnet11 -I/usr/local/include/libnet-1.1 -I/build/work/arpon/build/build/src -O2 -pipe -Wno-error -Wall -Werror -Wextra -O3 -DNDEBUG -O3 -DNDEBUG -MD -MT src/CMakeFiles/arpon.dir/arpca.c.o -MF src/CMakeFiles/arpon.dir/arpca.c.o.d -o src/CMakeFiles/arpon.dir
 In function 'arpca_add',
     inlined from 'arpca_overwrite' at /build/work/arpon/build/src/arpca.c:373:13:
 /build/work/arpon/build/src/arpca.c:439:9: error: 'strncpy' specified bound 16 equals destination size [-Werror=stringop-truncation]

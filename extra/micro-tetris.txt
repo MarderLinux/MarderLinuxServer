@@ -1,12 +1,4 @@
-status: failed
+status: ok
 version: 1.5.0-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-cc -O2 -pipe -DENABLE_SCORE -DENABLE_PREVIEW -DENABLE_HIGH_SCORE  -c -o tetris.o tetris.c
-cc   tetris.o   -o tetris
-emperor-build: micro-tetris: files in /bin are not allowed
+package: micro-tetris-1.5.0-1-x86_64.emperor.tar.zst, 7855 bytes, 3 files
+program: /usr/bin/tetris --version gives 1: 7[r[999;999H[6n8Terminal too small (min: 43x21)

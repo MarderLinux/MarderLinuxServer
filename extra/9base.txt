@@ -2,123 +2,123 @@ status: failed
 version: 6-1
 failed at: build
 
-                 from ./u.h:38,
-                 from atoll.c:1:
+                 from ../lib9/u.h:38,
+                 from basename.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC atnotify.c
-CC await.c
+LD basename
+built basename
+make[1]: Leaving directory '/build/work/9base/build/basename'
+make[1]: Entering directory '/build/work/9base/build/bc'
+make[2]: Entering directory '/build/work/9base/build/bc'
+YACC bc.y
+make[2]: Leaving directory '/build/work/9base/build/bc'
+make[2]: Entering directory '/build/work/9base/build/bc'
+CC y.tab.c
 In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from atnotify.c:1:
+                 from ../lib9/u.h:38,
+                 from /build/work/9base/build/bc/bc.y:2:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC cistrcmp.c
-CC cistrncmp.c
+LD bc
+make[2]: Leaving directory '/build/work/9base/build/bc'
+built bc
+make[1]: Leaving directory '/build/work/9base/build/bc'
+make[1]: Entering directory '/build/work/9base/build/cal'
+CC cal.c
 In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from await.c:2:
+                 from ../lib9/u.h:38,
+                 from cal.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
+LD cal
+/usr/bin/ld: ../lib9/lib9.a(_p9dir.o): in function `_p9dir':
+_p9dir.c:(.text+0x384): warning: Using 'getgrgid' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/ld: _p9dir.c:(.text+0x332): warning: Using 'getpwuid' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+built cal
+make[1]: Leaving directory '/build/work/9base/build/cal'
+make[1]: Entering directory '/build/work/9base/build/cat'
+CC cat.c
 In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from cistrcmp.c:1:
+                 from ../lib9/u.h:38,
+                 from cat.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from cistrncmp.c:1:
-/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
-  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
-      |   ^~~~~~~
-CC cistrstr.c
+LD cat
+built cat
+make[1]: Leaving directory '/build/work/9base/build/cat'
+make[1]: Entering directory '/build/work/9base/build/cleanname'
 CC cleanname.c
-CC create.c
 In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from cistrstr.c:1:
-/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
-  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
-      |   ^~~~~~~
-In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
+                 from ../lib9/u.h:38,
                  from cleanname.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
+LD cleanname
+built cleanname
+make[1]: Leaving directory '/build/work/9base/build/cleanname'
+make[1]: Entering directory '/build/work/9base/build/cmp'
+CC cmp.c
 In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from create.c:2:
+                 from ../lib9/u.h:38,
+                 from cmp.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC ctime.c
+LD cmp
+built cmp
+make[1]: Leaving directory '/build/work/9base/build/cmp'
+make[1]: Entering directory '/build/work/9base/build/date'
+CC date.c
 In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from ctime.c:33:
+                 from ../lib9/u.h:38,
+                 from date.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC dial.c
+LD date
+/usr/bin/ld: ../lib9/lib9.a(_p9dir.o): in function `_p9dir':
+_p9dir.c:(.text+0x384): warning: Using 'getgrgid' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/ld: _p9dir.c:(.text+0x332): warning: Using 'getpwuid' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+built date
+make[1]: Leaving directory '/build/work/9base/build/date'
+make[1]: Entering directory '/build/work/9base/build/dc'
+CC dc.c
 In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from dial.c:1:
+                 from ../lib9/u.h:38,
+                 from dc.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC dirfstat.c
+LD dc
+/usr/bin/ld: ../lib9/lib9.a(_p9dir.o): in function `_p9dir':
+_p9dir.c:(.text+0x384): warning: Using 'getgrgid' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/ld: _p9dir.c:(.text+0x332): warning: Using 'getpwuid' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+built dc
+make[1]: Leaving directory '/build/work/9base/build/dc'
+make[1]: Entering directory '/build/work/9base/build/du'
+CC du.c
 In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from dirfstat.c:1:
+                 from ../lib9/u.h:38,
+                 from du.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC dirfwstat.c
-In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from dirfwstat.c:2:
-/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
-  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
-      |   ^~~~~~~
-CC dirmodefmt.c
-CC dirread.c
-In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from dirread.c:1:
-/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
-  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
-      |   ^~~~~~~
-In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from dirmodefmt.c:1:
-/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
-  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
-      |   ^~~~~~~
-CC dirstat.c
-CC dirwstat.c
-In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from dirstat.c:1:
-/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
-  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
-      |   ^~~~~~~
-In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from dirwstat.c:1:
-/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
-  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
-      |   ^~~~~~~
-dirread.c: In function 'mygetdents':
-dirread.c:13:16: error: implicit declaration of function 'getdents'; did you mean 'mygetdents'? [-Wimplicit-function-declaration]
-   13 |         return getdents(fd, buf, n);
-      |                ^~~~~~~~
-      |                mygetdents
-make[1]: *** [Makefile:225: dirread.o] Error 1
-make[1]: *** Waiting for unfinished jobs....
-make[1]: Leaving directory '/build/work/9base/build/lib9'
+LD du
+/usr/bin/ld: ../lib9/lib9.a(_p9dir.o): in function `_p9dir':
+_p9dir.c:(.text+0x384): warning: Using 'getgrgid' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/ld: _p9dir.c:(.text+0x332): warning: Using 'getpwuid' in statically linked applications requires at runtime the shared libraries from the glibc version used for linking
+/usr/bin/ld: ../lib9/lib9.a(dirread.o): in function `dirread':
+dirread.c:(.text+0x5a6): undefined reference to `getdents'
+/usr/bin/ld: ../lib9/lib9.a(dirread.o): in function `dirreadall':
+dirread.c:(.text+0x720): undefined reference to `getdents'
+collect2: error: ld returned 1 exit status
+make[1]: *** [../std.mk:35: du] Error 1
+make[1]: Leaving directory '/build/work/9base/build/du'
 make: *** [Makefile:63: all] Error 2
 emperor-build: 9base: build failed

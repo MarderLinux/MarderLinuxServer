@@ -2,45 +2,13 @@ status: failed
 version: 6.2.1-1
 failed at: test in a clean system
 
-peg/toml.c: In function 'pcc_evaluate_rule_zeroPrefixableInt':
-peg/toml.c:3816:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 3816 |         int i;
       |             ^
-peg/elm.c: In function 'pcc_evaluate_rule_ignoreRestOfStatement':
-peg/elm.c:5166:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 5166 |         int i;
+peg/toml.c: In function 'pcc_evaluate_rule_mlLiteralBody':
+peg/toml.c:2984:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2984 |         int i;
       |             ^
-peg/elm.c: In function 'pcc_evaluate_rule_multilineString':
-peg/elm.c:5203:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 5203 |         int i;
-      |             ^
-peg/elm.c: In function 'pcc_evaluate_rule_naiveIdentifier':
-peg/elm.c:5269:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 5269 |         int i;
-      |             ^
-peg/elm.c: In function 'pcc_evaluate_rule_upperStartIdentifier':
-peg/elm.c:5307:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 5307 |         int i;
-      |             ^
-peg/elm.c: In function 'pcc_evaluate_rule_lowerStartIdentifier':
-peg/elm.c:5354:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 5354 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_arrayValues':
-peg/toml.c:4728:17: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 4728 |             int i;
-      |                 ^
-peg/elm.c: In function 'pcc_evaluate_rule_dottedIdentifier':
-peg/elm.c:5738:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 5738 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_wsCommentNewline':
-peg/toml.c:4784:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 4784 |         int i;
-      |             ^
-peg/elm.c: In function 'pcc_evaluate_rule_oneLineString':
-peg/elm.c:6040:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 6040 |         int i;
+peg/toml.c:2998:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 2998 |         int i;
       |             ^
 peg/elm.c: In function 'pcc_evaluate_rule_delimitedComment':
 peg/elm.c:6538:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
@@ -58,11 +26,35 @@ peg/elm.c: In function 'pcc_evaluate_rule_TLSS_short':
 peg/elm.c:6765:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
  6765 |         int i;
       |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_hexInt':
+peg/toml.c:3554:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 3554 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_octInt':
+peg/toml.c:3603:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 3603 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_binInt':
+peg/toml.c:3652:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 3652 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_zeroPrefixableInt':
+peg/toml.c:3816:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 3816 |         int i;
+      |             ^
+peg/toml.c: In function 'pcc_evaluate_rule_arrayValues':
+peg/toml.c:4728:17: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 4728 |             int i;
+      |                 ^
+peg/toml.c: In function 'pcc_evaluate_rule_wsCommentNewline':
+peg/toml.c:4784:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 4784 |         int i;
+      |             ^
   CCLD     readtags
   CCLD     utiltest
   AR       libctags.a
-  CCLD     ctags
   CCLD     optscript
+  CCLD     ctags
   CCLD     mini-geany
 make[2]: Leaving directory '/build/work/ctags/build'
 Making all in man
@@ -109,16 +101,24 @@ make[1]: Leaving directory '/build/work/ctags/build'
 == test in a clean system
   gcc-libs 16.2.0-1
   jansson 2.15.1-1
+  ncurses 6.6-1
+  readline 8.3-2
+  zlib 1.4-1
+  libxml2 2.15.4-1
   libyaml 0.2.7-1
   ctags 6.2.1-1
-4 packages, 1.5 MB to fetch at most
+8 packages, 3.7 MB to fetch at most
 Installing gcc-libs 16.2.0-1
 Installing jansson 2.15.1-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing zlib 1.4-1
+Installing libxml2 2.15.4-1
 Installing libyaml 0.2.7-1
 Installing ctags 6.2.1-1
 Installed without conflicts.
 missing library: /usr/bin/ctags
-/usr/bin/ctags: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+/usr/bin/ctags: error while loading shared libraries: libpcre2-8.so.0: cannot open shared object file: No such file or directory
 missing library: /usr/bin/optscript
-/usr/bin/optscript: error while loading shared libraries: libxml2.so.16: cannot open shared object file: No such file or directory
+/usr/bin/optscript: error while loading shared libraries: libpcre2-8.so.0: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

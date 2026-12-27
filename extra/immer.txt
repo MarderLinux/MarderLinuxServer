@@ -4,7 +4,16 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  icu 78.3-1
+  boost 1.92.0-2
+  cmake 4.5.2-1
+3 packages, 53.1 MB to fetch at most
+Fetching icu 78.3-1
+Fetching boost 1.92.0-2
+Fetching cmake 4.5.2-1
+Installing icu 78.3-1
+Installing boost 1.92.0-2
+Installing cmake 4.5.2-1
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0
@@ -25,7 +34,6 @@ Already installed.
 -- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
 -- Found GC library: BoehmGC_LIBRARIES-NOTFOUND
 -- Could NOT find BoehmGC (missing: BoehmGC_LIBRARIES BoehmGC_INCLUDE_DIR) 
--- Could NOT find Boost (missing: Boost_DIR)
 -- Could not find ccache
 CMake Error at test/CMakeLists.txt:7 (find_package):
   By not providing "FindCatch2.cmake" in CMAKE_MODULE_PATH this project has

@@ -1,39 +1,4 @@
-status: failed
+status: ok
 version: 0.3-1
-failed at: build
-
-== check of the recipe
-== packages for building
-  libxau 1.0.12-1
-  libxdmcp 1.1.5-1
-  libxcb 1.17.0-1
-  xorgproto 2026.1-1
-  libx11 1.8.14-1
-  libxrender 0.9.13-1
-6 packages, 2.4 MB to fetch at most
-Fetching libxau 1.0.12-1
-Fetching libxdmcp 1.1.5-1
-Fetching libxcb 1.17.0-1
-Fetching xorgproto 2026.1-1
-Fetching libx11 1.8.14-1
-Fetching libxrender 0.9.13-1
-Installing libxau 1.0.12-1
-Installing libxdmcp 1.1.5-1
-Installing libxcb 1.17.0-1
-Installing xorgproto 2026.1-1
-Installing libx11 1.8.14-1
-Installing libxrender 0.9.13-1
-== sources
-== build
-cc -O2 -pipe  -std=c99 -Wall -Wextra -pedantic -DSYSCONFDIR='"/usr/local/etc"' -c -o src/conf.o src/conf.c
-cc -O2 -pipe  -std=c99 -Wall -Wextra -pedantic -DSYSCONFDIR='"/usr/local/etc"' -c -o src/display.o src/display.c
-cc -O2 -pipe  -std=c99 -Wall -Wextra -pedantic -DSYSCONFDIR='"/usr/local/etc"' -c -o src/main.o src/main.c
-cc -O2 -pipe  -std=c99 -Wall -Wextra -pedantic -DSYSCONFDIR='"/usr/local/etc"' -c -o src/display_xrender.o src/display_xrender.c
-cc -o xob src/conf.o src/display.o src/main.o src/display_xrender.o -lconfig -lXrender -lX11
-mkdir --parents "/build/work/xob/stage/usr/local/bin"
-install "xob" -t "/build/work/xob/stage/usr/local/bin"
-mkdir --parents "/build/work/xob/stage/usr/local/share/man/man1"
-install -m 644 "doc/xob.1" -t "/build/work/xob/stage/usr/local/share/man/man1"
-mkdir --parents "/build/work/xob/stage/usr/local/etc/xob"
-install -m 644 "styles.cfg" -t "/build/work/xob/stage/usr/local/etc/xob"
-emperor-build: xob: files in /usr/local are not allowed
+package: xob-0.3-1-x86_64.emperor.tar.zst, 26949 bytes, 4 files
+program: /usr/bin/xob --version gives 1: /usr/bin/xob: invalid option -- '-'

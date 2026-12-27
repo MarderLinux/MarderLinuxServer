@@ -4,10 +4,16 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  pcre2 10.50-1
+  git 2.98.0-1
+2 packages, 7.2 MB to fetch at most
+Fetching pcre2 10.50-1
+Fetching git 2.98.0-1
+Installing pcre2 10.50-1
+Installing git 2.98.0-1
 == sources
 == build
-/bin/sh: line 1: git: command not found
+fatal: not a git repository (or any of the parent directories): .git
 g++ -c -o src/sound.o src/sound.cpp -O2 -pipe -O2 -DNDEBUG -fPIC -D__LIBRETRO__ -DHAVE_HLE_BIOS -DINLINE=inline -DFRONTEND_SUPPORTS_RGB565 -DUSE_CHEATS -DLOAD_FROM_MEMORY -DTILED_RENDERING   -DHAVE_STDINT_H -DHAVE_INTTYPES_H  -I. -I./libretro-common/include
 g++ -c -o src/memory.o src/memory.cpp -O2 -pipe -O2 -DNDEBUG -fPIC -D__LIBRETRO__ -DHAVE_HLE_BIOS -DINLINE=inline -DFRONTEND_SUPPORTS_RGB565 -DUSE_CHEATS -DLOAD_FROM_MEMORY -DTILED_RENDERING   -DHAVE_STDINT_H -DHAVE_INTTYPES_H  -I. -I./libretro-common/include
 g++ -c -o src/gba.o src/gba.cpp -O2 -pipe -O2 -DNDEBUG -fPIC -D__LIBRETRO__ -DHAVE_HLE_BIOS -DINLINE=inline -DFRONTEND_SUPPORTS_RGB565 -DUSE_CHEATS -DLOAD_FROM_MEMORY -DTILED_RENDERING   -DHAVE_STDINT_H -DHAVE_INTTYPES_H  -I. -I./libretro-common/include
@@ -27,6 +33,6 @@ cc -c -o libretro-common/string/stdstring.o libretro-common/string/stdstring.c -
 cc -c -o libretro-common/time/rtime.o libretro-common/time/rtime.c -O2 -pipe -O2 -DNDEBUG  -fPIC -D__LIBRETRO__ -DHAVE_HLE_BIOS -DINLINE=inline -DFRONTEND_SUPPORTS_RGB565 -DUSE_CHEATS -DLOAD_FROM_MEMORY -DTILED_RENDERING   -DHAVE_STDINT_H -DHAVE_INTTYPES_H  -I. -I./libretro-common/include
 cc -c -o libretro-common/vfs/vfs_implementation.o libretro-common/vfs/vfs_implementation.c -O2 -pipe -O2 -DNDEBUG  -fPIC -D__LIBRETRO__ -DHAVE_HLE_BIOS -DINLINE=inline -DFRONTEND_SUPPORTS_RGB565 -DUSE_CHEATS -DLOAD_FROM_MEMORY -DTILED_RENDERING   -DHAVE_STDINT_H -DHAVE_INTTYPES_H  -I. -I./libretro-common/include
 g++ -o vba_next_libretro.so -shared -Wl,-version-script=./libretro/link.T -Wl,-no-undefined ./src/sound.o ./src/memory.o ./src/gba.o ./src/system.o ./libretro/libretro.o ./libretro-common/memalign.o ./libretro-common/compat/compat_posix_string.o ./libretro-common/compat/compat_strcasestr.o ./libretro-common/compat/compat_snprintf.o ./libretro-common/compat/compat_strl.o ./libretro-common/compat/fo
-/bin/sh: line 1: git: command not found
+fatal: not a git repository (or any of the parent directories): .git
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-vba-next: build failed

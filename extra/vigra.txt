@@ -2,10 +2,13 @@ status: failed
 version: 1.12.4-1
 failed at: build
 
+Installing python-sphinxcontrib-htmlhelp 2.1.0-1
+Installing python-sphinxcontrib-jsmath 2.0.0-1
+Installing python-sphinxcontrib-qthelp 2.0.0-1
 Installing python-sphinxcontrib-serializinghtml 2.0.0-1
 Installing python-markupsafe 3.0.4-1
 Installing python-jinja 3.1.6-1
-Installing python-pygments 2.21.1-1
+Installing python-pygments 2.21.1-2
 Installing python-docutils 0.23.2-1
 Installing python-snowballstemmer 3.2.1-1
 Installing python-babel 2.19.0-1
@@ -50,14 +53,14 @@ patching file vigranumpy/docsrc/conf.py.in
 -- Found PNG: /usr/lib/libpng.so (found version "1.6.59")
 -- Searching for FFTW3
 --    in default locations
--- Could NOT find FFTW3 (missing: FFTW3_LIBRARY FFTW3_INCLUDE_DIR) 
+-- Found FFTW3: /usr/lib/libfftw3.a
 -- Searching for FFTW3F
 --    in default locations
--- Could NOT find FFTW3F (missing: FFTW3F_LIBRARY FFTW3F_INCLUDE_DIR) 
+-- Found FFTW3F: /usr/lib/libfftw3f.a
 -- Searching for HDF5
 --    in default locations
 -- Could NOT find HDF5 (missing: HDF5_INCLUDE_DIR) 
--- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Found Doxygen: /usr/bin/doxygen (found version "1.18.0") found components: doxygen
 -- Found Python: /usr/bin/python3.14 (found version "3.14.11") found components: Interpreter
 -- Checking for threading support:   std::thread
 --     (added compiler flags: -pthread
@@ -75,11 +78,7 @@ ModuleNotFoundError: No module named 'pytest'
 -- Searching for sphinx documentation generator: ok
 -- Could NOT find VIGRANUMPY_DEPENDENCIES (missing: Boost_PYTHON_LIBRARY) 
 -- ** WARNING: test_classifier::RFHDF5Test() will not be executed
--- ** WARNING: fftw not found. test_correlation will not be executed
--- ** WARNING: test_features will not be executed
--- ** WARNING: test_fourier will not be executed
 -- ** WARNING: test_hdf5impex will not be executed
--- ** WARNING: fftw not found. Fourier-domain registration tests will not be executed
 -- ---------------------------------------------------------
 -- VIGRA configuration information:
 -- ---------------------------------------------------------
@@ -89,7 +88,7 @@ ModuleNotFoundError: No module named 'pytest'
 --   Using TIFF libraries: optimized;/usr/lib/libtiff.so.6.3.0;debug;/usr/lib/libtiff.so.6.3.0
 --   Using JPEG libraries: /usr/lib/libjpeg.so
 --   OpenEXR disabled by user (WITH_OPENEXR=0)
---   FFTW libraries not found (FFTW support disabled)
+--   Using FFTW libraries: /usr/lib/libfftw3.a
 --   HDF5 libraries not found (HDF5 support disabled)
 --   Using Boost Graph Library: /boost/graph
 --   LEMON graph library disabled by user (WITH_LEMON=0)
@@ -97,16 +96,17 @@ ModuleNotFoundError: No module named 'pytest'
 -- ---------------------------------------------------------
 --   building shared lib
 --   binaries will be generated in: /build/work/vigra/build/build
+--   manuals will be generated in: /build/work/vigra/build/doc
 -- ---------------------------------------------------------
 --   includes will be installed at: /usr/include
 --   libraries will be installed at: /usr/lib
 --   binaries will be installed at: /usr/bin
---   vigra manuals cannot be generated (Doxygen or Python not found)
+--   vigra manuals will be installed at: /usr/share/doc/vigra/index.html
 --   vigranumpy will NOT be installed
 -- 
 -- Consider setting DEPENDENCY_SEARCH_PREFIX to find missing libraries
 -- ---------------------------------------------------------
--- Configuring done (2.5s)
+-- Configuring done (2.2s)
 CMake Error at CMakeLists.txt:349 (ADD_DEPENDENCIES):
   The dependency target "doc_python" of target "PACKAGE_SRC_TAR" does not
   exist.

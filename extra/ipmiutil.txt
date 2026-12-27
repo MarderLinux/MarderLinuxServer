@@ -1,49 +1,7 @@
 status: failed
 version: 3.2.1-1
-failed at: build
+failed at: test in a clean system
 
-make[1]: Leaving directory '/build/work/ipmiutil/build'
-Making install in scripts
-make[1]: Entering directory '/build/work/ipmiutil/build/scripts'
-sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/ipmiutil
-mkdir -p -- /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/sbin
-mkdir -p -- /build/work/ipmiutil/stage/usr/sbin
-sh ../mkinstalldirs  /build/work/ipmiutil/stage/etc/init.d
-mkdir -p -- /build/work/ipmiutil/stage/etc/init.d
-sh ../mkinstalldirs  /build/work/ipmiutil/stage/var/lib/ipmiutil
-mkdir -p -- /build/work/ipmiutil/stage/var/lib/ipmiutil
-sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 755 ipmi_if.sh   /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 755 evt.sh       /build/work/ipmiutil/stage/usr/share/ipmiutil
-if [ -f /etc/debian_version ]; then \
-   sysvinit=/build/work/ipmiutil/stage/etc/init.d; fi
-sh ../install-sh -c -m 755 ipmiutil_wdt /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmiutil_wdt
-sh ../install-sh -c -m 755 ipmiutil_asy /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmiutil_asy
-sh ../install-sh -c -m 755 ipmiutil_evt /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmiutil_evt
-sh ../install-sh -c -m 755 ipmi_port.sh /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmi_port
-sh ../install-sh -c -m 755 ipmi_info    /build/work/ipmiutil/stage/usr/share/ipmiutil/ipmi_info
-sh ../install-sh -c -m 755 checksel     /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 644 ipmiutil_wdt.service /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 644 ipmiutil_asy.service /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 644 ipmiutil_evt.service /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 644 ipmi_port.service    /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 755 ipmiutil.env.template    /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 755 ipmiutil.pre     /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 755 ipmiutil.setup   /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../install-sh -c -m 755 ipmi.init.basic  /build/work/ipmiutil/stage/usr/share/ipmiutil
-for f in ialarms ihealth ifru igetevent ireset icmd isol ilan isensor isel iserial iwdt iconfig ipicmg ifirewall ifwum ihpm iuser; do \
-    sh ../install-sh -c -m 755 $f /build/work/ipmiutil/stage/usr/sbin; done
-make[1]: Leaving directory '/build/work/ipmiutil/build/scripts'
-Making install in lib
-make[1]: Entering directory '/build/work/ipmiutil/build/lib'
-case "-DHAVE_LANPLUS -DHAVE_SHA256" in \
-    "-DHAVE_LANPLUS"*) \
-       sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/ipmiutil ; \
-       cd lanplus; make install ;; \
-esac
-make[2]: Entering directory '/build/work/ipmiutil/build/lib/lanplus'
-make[3]: Entering directory '/build/work/ipmiutil/build/lib/lanplus'
 test -z "/usr/lib" || /usr/bin/mkdir -p "/build/work/ipmiutil/stage/usr/lib"
 make[3]: Nothing to be done for 'install-data-am'.
 make[3]: Leaving directory '/build/work/ipmiutil/build/lib/lanplus'
@@ -62,16 +20,16 @@ cp -f ipmi_sample_evt.c /build/work/ipmiutil/stage/usr/share/ipmiutil
 cp -f ipmicmd.h   /build/work/ipmiutil/stage/usr/include
 cp -f isensor.c ievents.c /build/work/ipmiutil/stage/usr/share/ipmiutil
   /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmi_port iseltime '/build/work/ipmiutil/stage/usr/bin'
-cp -f isensor.h ievents.h /build/work/ipmiutil/stage/usr/share/ipmiutil
   /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmiutil ievents idiscover '/build/work/ipmiutil/stage/usr/bin'
+cp -f isensor.h ievents.h /build/work/ipmiutil/stage/usr/share/ipmiutil
 cp -f Makefile.sample /build/work/ipmiutil/stage/usr/share/ipmiutil/Makefile
 cp -f libipmiutil.a      /build/work/ipmiutil/stage/usr/lib
 if [ "xlibipmiutil.so.1" != "x" ]; then \
     cp -f libipmiutil.so.1     /build/work/ipmiutil/stage/usr/lib ; \
     cd /build/work/ipmiutil/stage; ln -sf /usr/lib/libipmiutil.so.1 /build/work/ipmiutil/stage/usr/lib/libipmiutil.so;  \
  fi
-libtool: install: /usr/bin/install -c ipmi_port /build/work/ipmiutil/stage/usr/bin/ipmi_port
 libtool: install: /usr/bin/install -c ipmiutil /build/work/ipmiutil/stage/usr/bin/ipmiutil
+libtool: install: /usr/bin/install -c ipmi_port /build/work/ipmiutil/stage/usr/bin/ipmi_port
 libtool: install: /usr/bin/install -c iseltime /build/work/ipmiutil/stage/usr/bin/iseltime
 libtool: install: /usr/bin/install -c ievents /build/work/ipmiutil/stage/usr/bin/ievents
 libtool: install: /usr/bin/install -c idiscover /build/work/ipmiutil/stage/usr/bin/idiscover
@@ -121,4 +79,46 @@ make[2]: Nothing to be done for 'install-exec-am'.
 make[2]: Nothing to be done for 'install-data-am'.
 make[2]: Leaving directory '/build/work/ipmiutil/build'
 make[1]: Leaving directory '/build/work/ipmiutil/build'
-emperor-build: ipmiutil: files in /usr/sbin are not allowed
+/build/output/ipmiutil-3.2.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  ipmiutil 3.2.1-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing ipmiutil 3.2.1-1
+Installed without conflicts.
+missing program: /usr/bin/ialarms needs /bin/sh
+missing program: /usr/bin/icmd needs /bin/sh
+missing program: /usr/bin/iconfig needs /bin/sh
+missing program: /usr/bin/ifirewall needs /bin/sh
+missing program: /usr/bin/ifru needs /bin/sh
+missing program: /usr/bin/ifwum needs /bin/sh
+missing program: /usr/bin/igetevent needs /bin/sh
+missing program: /usr/bin/ihealth needs /bin/sh
+missing program: /usr/bin/ihpm needs /bin/sh
+missing program: /usr/bin/ilan needs /bin/sh
+missing program: /usr/bin/ipicmg needs /bin/sh
+missing library: /usr/bin/ipmiutil
+/usr/bin/ipmiutil: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing program: /usr/bin/ireset needs /bin/sh
+missing program: /usr/bin/isel needs /bin/sh
+missing library: /usr/bin/iseltime
+/usr/bin/iseltime: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing program: /usr/bin/isensor needs /bin/sh
+missing program: /usr/bin/iserial needs /bin/sh
+missing program: /usr/bin/isol needs /bin/sh
+missing program: /usr/bin/iuser needs /bin/sh
+missing program: /usr/bin/iwdt needs /bin/sh
+missing program: /usr/share/ipmiutil/checksel needs /bin/sh
+missing program: /usr/share/ipmiutil/evt.sh needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmi.init.basic needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmi_if.sh needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmi_info needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmi_port needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmiutil.env.template needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmiutil.pre needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmiutil.setup needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmiutil_asy needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmiutil_evt needs /bin/sh
+missing program: /usr/share/ipmiutil/ipmiutil_wdt needs /bin/sh
+Add the packages with these files to depends.

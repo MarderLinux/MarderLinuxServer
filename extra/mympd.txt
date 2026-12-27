@@ -2,16 +2,15 @@ status: failed
 version: 26.1.2-1
 failed at: test in a clean system
 
-[173/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/partitions.c.o
 [174/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/pictures.c.o
 [175/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/playlistart.c.o
 [176/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/requests.c.o
 [177/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/queue.c.o
-[178/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/mympd_api_handler.c.o
-[179/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/playlists.c.o
-[180/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/search.c.o
-[181/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/smartpls.c.o
-[182/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/song.c.o
+[178/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/search.c.o
+[179/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/mympd_api_handler.c.o
+[180/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/playlists.c.o
+[181/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/song.c.o
+[182/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/smartpls.c.o
 [183/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/stats.c.o
 [184/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/tagart.c.o
 [185/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/status.c.o
@@ -20,22 +19,22 @@ failed at: test in a clean system
 [188/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/tags.c.o
 [189/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/timer_handlers.c.o
 [190/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/timer.c.o
-[191/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/trigger.c.o
-[192/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/volume.c.o
-[193/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/webradio.c.o
-[194/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/webradio_favorites.c.o
-[195/245] Building C object src/CMakeFiles/mympd.dir/webserver/albumart.c.o
-[196/245] Building C object src/CMakeFiles/mympd.dir/webserver/folderart.c.o
-[197/245] Building C object src/CMakeFiles/mympd.dir/webserver/webserver.c.o
-[198/245] Building C object src/CMakeFiles/mympd.dir/webserver/lyrics.c.o
+[191/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/volume.c.o
+[192/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/trigger.c.o
+[193/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/webradio_favorites.c.o
+[194/245] Building C object src/CMakeFiles/mympd.dir/mympd_api/webradio.c.o
+[195/245] Building C object src/CMakeFiles/mympd.dir/webserver/folderart.c.o
+[196/245] Building C object src/CMakeFiles/mympd.dir/webserver/albumart.c.o
+[197/245] Building C object src/CMakeFiles/mympd.dir/webserver/lyrics.c.o
+[198/245] Building C object src/CMakeFiles/mympd.dir/webserver/webserver.c.o
 [199/245] Building C object src/CMakeFiles/mympd.dir/webserver/placeholder.c.o
 [200/245] Building C object src/CMakeFiles/mympd.dir/webserver/proxy.c.o
 [201/245] Building C object src/CMakeFiles/mympd.dir/webserver/sessions.c.o
 [202/245] Building C object src/CMakeFiles/mympd.dir/webserver/mg_user_data.c.o
 [203/245] Building C object src/CMakeFiles/mympd.dir/webserver/parser.c.o
 [204/245] Building C object src/CMakeFiles/mympd.dir/webserver/playlistart.c.o
-[205/245] Building C object src/CMakeFiles/mympd.dir/webserver/response.c.o
-[206/245] Building C object src/CMakeFiles/mympd.dir/webserver/request_handler.c.o
+[205/245] Building C object src/CMakeFiles/mympd.dir/webserver/request_handler.c.o
+[206/245] Building C object src/CMakeFiles/mympd.dir/webserver/response.c.o
 [207/245] Building C object src/CMakeFiles/mympd.dir/webserver/webradio.c.o
 [208/245] Building C object src/CMakeFiles/mympd.dir/webserver/tagart.c.o
 [209/245] Building C object src/CMakeFiles/mympd.dir/webserver/utility.c.o
@@ -47,8 +46,8 @@ failed at: test in a clean system
 [215/245] Building C object src/CMakeFiles/mympd.dir/scripts/api_scripts.c.o
 [216/245] Building C object src/CMakeFiles/mympd.dir/scripts/events.c.o
 [217/245] Building C object src/CMakeFiles/mympd.dir/scripts/interface_caches.c.o
-[218/245] Building C object src/CMakeFiles/mympd.dir/scripts/interface_http.c.o
-[219/245] Building C object src/CMakeFiles/mympd.dir/scripts/interface_util.c.o
+[218/245] Building C object src/CMakeFiles/mympd.dir/scripts/interface_util.c.o
+[219/245] Building C object src/CMakeFiles/mympd.dir/scripts/interface_http.c.o
 [220/245] Building C object src/CMakeFiles/mympd.dir/scripts/interface_mympd_api.c.o
 [221/245] Building C object src/CMakeFiles/mympd.dir/scripts/interface.c.o
 [222/245] Building C object src/CMakeFiles/mympd.dir/scripts/scripts_worker.c.o
@@ -58,17 +57,17 @@ failed at: test in a clean system
 [226/245] Building C object src/CMakeFiles/mympd.dir/webserver/albumart_flac.c.o
 [227/245] Building C object src/CMakeFiles/mympd.dir/webserver/lyrics_flac.c.o
 [228/245] Building C object src/CMakeFiles/mympd.dir/webserver/scripts.c.o
-[229/245] Building C object src/CMakeFiles/mympd.dir/webserver/albumart_id3.c.o
-[230/245] Building C object src/CMakeFiles/mympd.dir/scripts/verify.c.o
-[231/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/mympd-script.c.o
+[229/245] Building C object src/CMakeFiles/mympd.dir/scripts/verify.c.o
+[230/245] Building C object src/CMakeFiles/mympd.dir/webserver/albumart_id3.c.o
+[231/245] Building C object src/CMakeFiles/mympd.dir/webserver/lyrics_id3.c.o
 [232/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/log.c.o
-[233/245] Building C object src/CMakeFiles/mympd.dir/webserver/lyrics_id3.c.o
+[233/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/mympd-script.c.o
 [234/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/convert.c.o
 [235/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/config/cacertstore_find.c.o
 [236/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/filehandler.c.o
 [237/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/http_client/http_client.c.o
-[238/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/mem.c.o
-[239/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/list/list.c.o
+[238/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/list/list.c.o
+[239/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/mem.c.o
 [240/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/sds/sds_extras.c.o
 [241/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/sds/sds_json.c.o
 [242/245] Building C object cli_tools/mympd-script/CMakeFiles/mympd-script.dir/__/__/src/lib/random.c.o
@@ -89,12 +88,13 @@ failed at: test in a clean system
 -- Installing: /build/work/mympd/stage/usr/bin/mympd-script
 /build/output/mympd-26.1.2-1-x86_64.emperor.tar.zst
 == test in a clean system
-  zlib 1.4-1
-  libid3tag 0.16.4-1
+  ncurses 6.6-1
+  bash 5.3-3
   gcc-libs 16.2.0-1
   libogg 1.3.6-1
   flac 1.5.0-1
-  ncurses 6.6-1
+  zlib 1.4-1
+  libid3tag 0.16.4-1
   readline 8.3-2
   lua 5.5.1-1
   slang 2.3.3-1
@@ -103,13 +103,14 @@ failed at: test in a clean system
   openssl 3.5.10-1
   pcre2 10.50-1
   mympd 26.1.2-1
-14 packages, 8.9 MB to fetch at most
-Installing zlib 1.4-1
-Installing libid3tag 0.16.4-1
+15 packages, 12.2 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
 Installing gcc-libs 16.2.0-1
 Installing libogg 1.3.6-1
 Installing flac 1.5.0-1
-Installing ncurses 6.6-1
+Installing zlib 1.4-1
+Installing libid3tag 0.16.4-1
 Installing readline 8.3-2
 Installing lua 5.5.1-1
 Installing slang 2.3.3-1
@@ -120,5 +121,4 @@ Installing pcre2 10.50-1
 Installing mympd 26.1.2-1
 Installed without conflicts.
 missing program: /etc/init.d/mympd needs /sbin/openrc-run
-missing program: /usr/bin/mympd-config needs /bin/sh
 Add the packages with these files to depends.

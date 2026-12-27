@@ -5,16 +5,16 @@ failed at: build
 make  all-recursive
 make[2]: Entering directory '/build/work/ffcall/build/gnulib-lib'
 make[3]: Entering directory '/build/work/ffcall/build/gnulib-lib'
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-lock.lo -MD -MP -MF glthread/.deps/libg
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-once.lo -MD -MP -MF glthread/.deps/libg
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-threadlib.lo -MD -MP -MF glthread/.deps
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-threadlib.lo -MD -MP -MF glthread/.deps/libgnu_la-threadlib.Tpo -c glt
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-lock.lo -MD -MP -MF glthread/.deps/libgnu_la-lock.Tpo -c glthread/lock
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-once.lo -MD -MP -MF glthread/.deps/libgnu_la-once.Tpo -c glthread/once
-mv -f glthread/.deps/libgnu_la-threadlib.Tpo glthread/.deps/libgnu_la-threadlib.Plo
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=im
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=im
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=im
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wn
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wn
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wn
 mv -f glthread/.deps/libgnu_la-once.Tpo glthread/.deps/libgnu_la-once.Plo
+mv -f glthread/.deps/libgnu_la-threadlib.Tpo glthread/.deps/libgnu_la-threadlib.Plo
 mv -f glthread/.deps/libgnu_la-lock.Tpo glthread/.deps/libgnu_la-lock.Plo
-/bin/sh ../libtool  --tag=CC   --mode=link gcc  -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe  -no-undefined      -o libgnu.la                     glthread/libgnu_la-lock.lo    glthread/l
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wn
 libtool: link: ar cr .libs/libgnu.a glthread/.libs/libgnu_la-lock.o glthread/.libs/libgnu_la-once.o glthread/.libs/libgnu_la-threadlib.o 
 libtool: link: ranlib .libs/libgnu.a
 libtool: link: ( cd ".libs" && rm -f "libgnu.la" && ln -s "../libgnu.la" "libgnu.la" )
@@ -28,13 +28,13 @@ case "linux-gnu" in \
   *) variant='';; \
 esac; \
 gcc -E `if test false = true; then echo '-DASM_UNDERSCORE'; fi` -I./../common - < ./avcall-x86_64${variant}-macro.S | grep -v '^ *#line' | grep -v '^#' | sed -e 's,% ,%,g' -e 's,\. ,.,g' -e 's,@ ,@,g' -e 's,//.*$,,' -e 's/##//g' > avcall-x86_64.s
-/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./..  -O2 -pipe -fno-strict-aliasing -c ./avcall-libapi.c
-/bin/sh ../libtool --mode=compile gcc -I./../common  -O2 -pipe -c ./avcall-structcpy.c
-/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./..  -O2 -pipe -c ./avcall-compat.c
+/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./..  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -fno-strict-aliasing -c ./avcall-libapi.c
+/bin/sh ../libtool --mode=compile gcc -I./../common  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./avcall-structcpy.c
+/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./..  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./avcall-compat.c
 /bin/sh ../libtool --mode=compile gcc -x none -c avcall-x86_64.s
-libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -c ./avcall-compat.c  -fPIC -DPIC -o .libs/avcall-compat.o
-libtool: compile:  gcc -I./../common -O2 -pipe -c ./avcall-structcpy.c  -fPIC -DPIC -o .libs/avcall-structcpy.o
-libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -fno-strict-aliasing -c ./avcall-libapi.c  -fPIC -DPIC -o .libs/avcall-libapi.o
+libtool: compile:  gcc -I./../common -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./avcall-structcpy.c  -fPIC -DPIC -o .libs/avcall-structcpy.o
+libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./avcall-compat.c  -fPIC -DPIC -o .libs/avcall-compat.o
+libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -fno-strict-aliasing -c ./avcall-libapi.c  -fPIC -DPIC -o .libs/avcall-libapi.o
 libtool: compile:  gcc -x none -c avcall-x86_64.s  -fPIC -DPIC -o .libs/avcall-x86_64.o
 rm -f avcall.lo avcall.o
 ln avcall-x86_64.lo avcall.lo
@@ -58,8 +58,8 @@ case "linux-gnu" in \
   *) variant='';; \
 esac; \
 gcc -E `if test false = true; then echo '-DASM_UNDERSCORE'; fi` -I./../common - < ./vacall-x86_64${variant}-macro.S | grep -v '^ *#line' | grep -v '^#' | sed -e 's,% ,%,g' -e 's,\. ,.,g' -e 's,@ ,@,g' -e 's,//.*$,,' -e 's/##//g' > vacall-x86_64.s
-gcc -I. -I. -I.. -I./.. -I../gnulib-lib -I./../gnulib-lib  -O2 -pipe -fno-strict-aliasing -c ./vacall-libapi.c
-gcc -I./../common  -O2 -pipe -c ./vacall-structcpy.c
+gcc -I. -I. -I.. -I./.. -I../gnulib-lib -I./../gnulib-lib  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -fno-strict-aliasing -c ./vacall-libapi.c
+gcc -I./../common  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./vacall-structcpy.c
 gcc -x none -c vacall-x86_64.s
 rm -f vacall.o
 ln vacall-x86_64.o vacall.o
@@ -69,8 +69,8 @@ ranlib libvacall.a
 make[1]: Leaving directory '/build/work/ffcall/build/vacall'
 cd trampoline && make all
 make[1]: Entering directory '/build/work/ffcall/build/trampoline'
-/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I../gnulib-lib -I./../gnulib-lib  -O2 -pipe -c ./trampoline.c
-libtool: compile:  gcc -I. -I. -I.. -I../gnulib-lib -I./../gnulib-lib -O2 -pipe -c ./trampoline.c  -fPIC -DPIC -o .libs/trampoline.o
+/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I../gnulib-lib -I./../gnulib-lib  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./trampoline.c
+libtool: compile:  gcc -I. -I. -I.. -I../gnulib-lib -I./../gnulib-lib -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./trampoline.c  -fPIC -DPIC -o .libs/trampoline.o
 /bin/sh ../libtool --mode=link gcc -o libtrampoline.la -rpath /usr/lib -no-undefined -export-symbols-regex 'trampoline' -version-info 1:4:0 trampoline.lo  ../gnulib-lib/libgnu.la  
 libtool: link: /usr/bin/nm -B  .libs/trampoline.o   ../gnulib-lib/.libs/libgnu.a | /usr/bin/sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | /usr/bin/sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > .libs/libtrampoline.exp
 libtool: link: /usr/bin/grep -E -e "trampoline" ".libs/libtrampoline.exp" > ".libs/libtrampoline.expT"
@@ -94,11 +94,11 @@ case "linux-gnu" in \
   *) variant='';; \
 esac; \
 gcc -E `if test false = true; then echo '-DASM_UNDERSCORE'; fi` -I. -I./../../common - < ./vacall-x86_64${variant}-macro.S | grep -v '^ *#line' | grep -v '^#' | sed -e 's,% ,%,g' -e 's,\. ,.,g' -e 's,@ ,@,g' -e 's,//.*$,,' -e 's/##//g' > vacall-x86_64.s
-/bin/sh ../../libtool --mode=compile gcc -I. -I. -I./../../vacall -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib  -O2 -pipe -fno-strict-aliasing -DREENTRANT -c ./vacall-libapi.c
-/bin/sh ../../libtool --mode=compile gcc -I./../../common  -O2 -pipe -c ./vacall-structcpy.c
+/bin/sh ../../libtool --mode=compile gcc -I. -I. -I./../../vacall -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -fno-strict-aliasing -DREENTRANT -c ./vacall-libapi.c
+/bin/sh ../../libtool --mode=compile gcc -I./../../common  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./vacall-structcpy.c
 /bin/sh ../../libtool --mode=compile gcc -x none -c vacall-x86_64.s
-libtool: compile:  gcc -I./../../common -O2 -pipe -c ./vacall-structcpy.c  -fPIC -DPIC -o .libs/vacall-structcpy.o
-libtool: compile:  gcc -I. -I. -I./../../vacall -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib -O2 -pipe -fno-strict-aliasing -DREENTRANT -c ./vacall-libapi.c  -fPIC -DPIC -o .libs/vacall-libapi.o
+libtool: compile:  gcc -I./../../common -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./vacall-structcpy.c  -fPIC -DPIC -o .libs/vacall-structcpy.o
+libtool: compile:  gcc -I. -I. -I./../../vacall -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -fno-strict-aliasing -DREENTRANT -c ./vacall-libapi.c  -fPIC -DPIC -o .libs/vacall-libapi.o
 libtool: compile:  gcc -x none -c vacall-x86_64.s  -fPIC -DPIC -o .libs/vacall-x86_64.o
 rm -f vacall.lo vacall.o
 ln vacall-x86_64.lo vacall.lo
@@ -111,8 +111,8 @@ libtool: link: ( cd ".libs" && rm -f "libvacall.la" && ln -s "../libvacall.la" "
 make[2]: Leaving directory '/build/work/ffcall/build/callback/vacall_r'
 cd trampoline_r && make all
 make[2]: Entering directory '/build/work/ffcall/build/callback/trampoline_r'
-/bin/sh ../../libtool --mode=compile gcc -I. -I. -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib  -O2 -pipe -c ./trampoline.c
-libtool: compile:  gcc -I. -I. -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib -O2 -pipe -c ./trampoline.c  -fPIC -DPIC -o .libs/trampoline.o
+/bin/sh ../../libtool --mode=compile gcc -I. -I. -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib  -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./trampoline.c
+libtool: compile:  gcc -I. -I. -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -c ./trampoline.c  -fPIC -DPIC -o .libs/trampoline.o
 /bin/sh ../../libtool --mode=link gcc -o libtrampoline.la -rpath /usr/lib -no-undefined trampoline.lo  ../../gnulib-lib/libgnu.la  
 libtool: link: gcc -shared  -fPIC -DPIC  .libs/trampoline.o  -Wl,--whole-archive ../../gnulib-lib/.libs/libgnu.a -Wl,--no-whole-archive     -Wl,-soname -Wl,libtrampoline.so.0 -o .libs/libtrampoline.so.0.0.0
 libtool: link: (cd ".libs" && rm -f "libtrampoline.so.0" && ln -s "libtrampoline.so.0.0.0" "libtrampoline.so.0")

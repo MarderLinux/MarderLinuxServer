@@ -1,5 +1,5 @@
 status: ok
 version: 1.2.9-1
-package: rpcbind-1.2.9-1-x86_64.emperor.tar.zst, 44799 bytes, 5 files
+package: rpcbind-1.2.9-1-x86_64.emperor.tar.zst, 44806 bytes, 5 files
 program: /usr/bin/rpcbind --version gives 1: /usr/bin/rpcbind: invalid option -- '-'
 program: /usr/bin/rpcinfo --version gives 1: /usr/bin/rpcinfo: invalid option -- '-'

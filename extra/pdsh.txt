@@ -4,11 +4,14 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  git 2.98.0-1
+1 packages, 5.8 MB to fetch at most
+Fetching git 2.98.0-1
+Installing git 2.98.0-1
 == sources
 == build
 patching file src/pdsh/privsep.c
-sh: line 1: git: command not found
+fatal: not a git repository (or any of the parent directories): .git
 configure.ac:27: error: AC_INIT should be called with package and version arguments
 /usr/share/aclocal-1.18/init.m4:29: AM_INIT_AUTOMAKE is expanded from...
 configure.ac:27: the top level

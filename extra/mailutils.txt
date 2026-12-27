@@ -1,0 +1,124 @@
+status: failed
+version: 3.21-1
+failed at: test in a clean system
+
+missing program: /usr/bin/mailutils-config needs /bin/sh
+missing library: /usr/bin/mda
+/usr/bin/mda: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/bin/messages
+/usr/bin/messages: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/movemail
+/usr/bin/movemail: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/ali
+/usr/bin/mu-mh/ali: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/anno
+/usr/bin/mu-mh/anno: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/burst
+/usr/bin/mu-mh/burst: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/comp
+/usr/bin/mu-mh/comp: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/fmtcheck
+/usr/bin/mu-mh/fmtcheck: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/folder
+/usr/bin/mu-mh/folder: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/forw
+/usr/bin/mu-mh/forw: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/inc
+/usr/bin/mu-mh/inc: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/install-mh
+/usr/bin/mu-mh/install-mh: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/mark
+/usr/bin/mu-mh/mark: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/mhl
+/usr/bin/mu-mh/mhl: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/mhn
+/usr/bin/mu-mh/mhn: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/mhparam
+/usr/bin/mu-mh/mhparam: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/mhpath
+/usr/bin/mu-mh/mhpath: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/mhseq
+/usr/bin/mu-mh/mhseq: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/msgchk
+/usr/bin/mu-mh/msgchk: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/pick
+/usr/bin/mu-mh/pick: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/prompter
+/usr/bin/mu-mh/prompter: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/refile
+/usr/bin/mu-mh/refile: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/repl
+/usr/bin/mu-mh/repl: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/rmf
+/usr/bin/mu-mh/rmf: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/rmm
+/usr/bin/mu-mh/rmm: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/scan
+/usr/bin/mu-mh/scan: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/send
+/usr/bin/mu-mh/send: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/show
+/usr/bin/mu-mh/show: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/sortm
+/usr/bin/mu-mh/sortm: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/whatnow
+/usr/bin/mu-mh/whatnow: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/mu-mh/whom
+/usr/bin/mu-mh/whom: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/pop3d
+/usr/bin/pop3d: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/popauth
+/usr/bin/popauth: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/putmail
+/usr/bin/putmail: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/bin/readmsg
+/usr/bin/readmsg: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/bin/sieve
+/usr/bin/sieve: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmu_auth.so.9.0.0
+/usr/lib/libmu_auth.so.9.0.0: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmu_dbm.so.9.0.0
+/usr/lib/libmu_dbm.so.9.0.0: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmu_imap.so.9.0.0
+/usr/lib/libmu_imap.so.9.0.0: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmu_mailer.so.9.0.0
+/usr/lib/libmu_mailer.so.9.0.0: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmu_pop.so.9.0.0
+/usr/lib/libmu_pop.so.9.0.0: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmu_py.so.9.0.0
+/usr/lib/libmu_py.so.9.0.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libmu_sieve.so.9.0.0
+/usr/lib/libmu_sieve.so.9.0.0: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/editheader.so
+/usr/lib/mailutils/editheader.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/list.so
+/usr/lib/mailutils/list.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/mailutils-dbm
+/usr/lib/mailutils/mailutils-dbm: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/mailutils-imap
+/usr/lib/mailutils/mailutils-imap: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/mailutils-pop
+/usr/lib/mailutils/mailutils-pop: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/mailutils-send
+/usr/lib/mailutils/mailutils-send: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/mailutils-smtp
+/usr/lib/mailutils/mailutils-smtp: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/mailutils-stat
+/usr/lib/mailutils/mailutils-stat: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/moderator.so
+/usr/lib/mailutils/moderator.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/numaddr.so
+/usr/lib/mailutils/numaddr.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/pipe.so
+/usr/lib/mailutils/pipe.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/spamd.so
+/usr/lib/mailutils/spamd.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/timestamp.so
+/usr/lib/mailutils/timestamp.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/uidnew.so
+/usr/lib/mailutils/uidnew.so: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+missing library: /usr/lib/mailutils/vacation.so
+/usr/lib/mailutils/vacation.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/python3.14/site-packages/mailutils/c_api.so
+/usr/lib/python3.14/site-packages/mailutils/c_api.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

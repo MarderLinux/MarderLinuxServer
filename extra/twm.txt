@@ -1,86 +1,9 @@
 status: failed
 version: 1.0.13.1-1
-failed at: test in a clean system
+failed at: sources
 
-checking if gcc supports -Werror=attributes... yes
-checking whether make supports nested variables... (cached) yes
-checking for bison... bison -y
-checking for bison... /usr/bin/bison
-checking for flex... flex
-checking for lex output file root... lex.yy
-checking for lex library... none needed
-checking whether yytext is a pointer... yes
-checking for mkstemp... yes
-checking for x11 xext xt xmu ice sm xproto >= 7.0.17... yes
-checking for xrandr... yes
-checking that generated files are newer than configure... done
-configure: creating ./config.status
-config.status: creating Makefile
-config.status: creating src/Makefile
-config.status: creating man/Makefile
-config.status: creating config.h
-config.status: executing depfiles commands
-configure: WARNING: unrecognized options: --disable-static
-make  all-recursive
-make[1]: Entering directory '/build/work/twm/build'
-Making all in src
-make[2]: Entering directory '/build/work/twm/build/src'
-make  all-am
-make[3]: Entering directory '/build/work/twm/build/src'
-  CC       add_window.o
-  CC       cursor.o
-  CC       deftwmrc.o
-  CC       events.o
-  CC       gc.o
-  CC       iconmgr.o
-  CC       icons.o
-  CC       list.o
-  CC       menus.o
-  CC       parse.o
-  CC       resize.o
-  CC       session.o
-  CC       twm.o
-  CC       util.o
-  CC       gram.o
-  CC       lex.o
-  CCLD     twm
-make[3]: Leaving directory '/build/work/twm/build/src'
-make[2]: Leaving directory '/build/work/twm/build/src'
-Making all in man
-make[2]: Entering directory '/build/work/twm/build/man'
-  GEN      twm.1
-make[2]: Leaving directory '/build/work/twm/build/man'
-make[2]: Entering directory '/build/work/twm/build'
-make[2]: Leaving directory '/build/work/twm/build'
-make[1]: Leaving directory '/build/work/twm/build'
-Making install in src
-make[1]: Entering directory '/build/work/twm/build/src'
-make  install-am
-make[2]: Entering directory '/build/work/twm/build/src'
-make[3]: Entering directory '/build/work/twm/build/src'
- /usr/bin/mkdir -p '/build/work/twm/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/twm/stage/usr/share/X11/twm'
- /usr/bin/install -c -m 644 system.twmrc '/build/work/twm/stage/usr/share/X11/twm'
-  /usr/bin/install -c twm '/build/work/twm/stage/usr/bin'
-make[3]: Leaving directory '/build/work/twm/build/src'
-make[2]: Leaving directory '/build/work/twm/build/src'
-make[1]: Leaving directory '/build/work/twm/build/src'
-Making install in man
-make[1]: Entering directory '/build/work/twm/build/man'
-make[2]: Entering directory '/build/work/twm/build/man'
-make[2]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/build/work/twm/stage/usr/share/man/man1'
- /usr/bin/install -c -m 644 twm.1 '/build/work/twm/stage/usr/share/man/man1'
-make[2]: Leaving directory '/build/work/twm/build/man'
-make[1]: Leaving directory '/build/work/twm/build/man'
-make[1]: Entering directory '/build/work/twm/build'
-make[2]: Entering directory '/build/work/twm/build'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/twm/build'
-make[1]: Leaving directory '/build/work/twm/build'
-/build/output/twm-1.0.13.1-1-x86_64.emperor.tar.zst
-== test in a clean system
+== check of the recipe
+== packages for building
   xorgproto 2026.1-1
   libice 1.1.2-1
   libxau 1.0.12-1
@@ -88,18 +11,26 @@ make[1]: Leaving directory '/build/work/twm/build'
   libxcb 1.17.0-1
   libx11 1.8.14-1
   libxext 1.3.7-1
-  zlib 1.4-1
-  file 5.48-1
-  libxcrypt 4.5.2-1
-  ncurses 6.6-1
-  readline 8.3-2
-  systemd-libs 263-6
-  util-linux 2.42.4-3
   libsm 1.2.6-1
   libxt 1.3.1-1
   libxmu 1.3.1-1
-  twm 1.0.13.1-1
-18 packages, 10.2 MB to fetch at most
+  libxrender 0.9.13-1
+  libxrandr 1.5.5-1
+  util-macros 1.20.2-1
+13 packages, 2.9 MB to fetch at most
+Fetching xorgproto 2026.1-1
+Fetching libice 1.1.2-1
+Fetching libxau 1.0.12-1
+Fetching libxdmcp 1.1.5-1
+Fetching libxcb 1.17.0-1
+Fetching libx11 1.8.14-1
+Fetching libxext 1.3.7-1
+Fetching libsm 1.2.6-1
+Fetching libxt 1.3.1-1
+Fetching libxmu 1.3.1-1
+Fetching libxrender 0.9.13-1
+Fetching libxrandr 1.5.5-1
+Fetching util-macros 1.20.2-1
 Installing xorgproto 2026.1-1
 Installing libice 1.1.2-1
 Installing libxau 1.0.12-1
@@ -107,18 +38,23 @@ Installing libxdmcp 1.1.5-1
 Installing libxcb 1.17.0-1
 Installing libx11 1.8.14-1
 Installing libxext 1.3.7-1
-Installing zlib 1.4-1
-Installing file 5.48-1
-Installing libxcrypt 4.5.2-1
-Installing ncurses 6.6-1
-Installing readline 8.3-2
-Installing systemd-libs 263-6
-Installing util-linux 2.42.4-3
 Installing libsm 1.2.6-1
 Installing libxt 1.3.1-1
 Installing libxmu 1.3.1-1
-Installing twm 1.0.13.1-1
-Installed without conflicts.
-missing library: /usr/bin/twm
-/usr/bin/twm: error while loading shared libraries: libXrandr.so.2: cannot open shared object file: No such file or directory
-Add the packages with these files to depends.
+Installing libxrender 0.9.13-1
+Installing libxrandr 1.5.5-1
+Installing util-macros 1.20.2-1
+== sources
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30001 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+cannot fetch https://www.x.org/releases/individual/app/twm-1.0.13.1.tar.xz

@@ -1,0 +1,5 @@
+status: ok
+version: 0.23.0-1
+package: spice-vdagent-0.23.0-1-x86_64.emperor.tar.zst, 73238 bytes, 6 files
+program: /usr/bin/spice-vdagent --version gives 255: Invalid arguments, Unknown option --version
+program: /usr/bin/spice-vdagentd --version gives 1: Invalid arguments, Unknown option --version

@@ -7,7 +7,7 @@ failed at: build
 Already installed.
 == sources
 == build
-c99 -pedantic -Wall -Wextra -Wno-implicit-fallthrough -Wno-missing-field-initializers -Wno-unused-parameter -Wfatal-errors -O2 -pipe -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -MMD -o vi vi.c
-make: c99: No such file or directory
-make: *** [Makefile:26: vi] Error 127
-emperor-build: nextvi: build failed
+gcc -pedantic -Wall -Wextra -Wno-implicit-fallthrough -Wno-missing-field-initializers -Wno-unused-parameter -Wfatal-errors -O2 -pipe -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -MMD -o vi vi.c
+mkdir -p "/build/work/nextvi/stage/usr/local/bin/"
+cp -f vi "/build/work/nextvi/stage/usr/local/bin/vi"
+emperor-build: nextvi: files in /usr/local are not allowed

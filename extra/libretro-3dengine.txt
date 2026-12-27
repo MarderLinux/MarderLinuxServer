@@ -70,6 +70,7 @@ glm/./core/type_half.inl:140:30: warning: ISO C++17 does not allow 'register' st
       |                              ^
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -outils/rpng.o utils/rpng.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -outils/picojpeg.o utils/picojpeg.c
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -ohelpers/location_math.o helpers/location_math.c
 utils/picojpeg.c: In function 'nextMarker':
 utils/picojpeg.c:733:10: warning: variable 'bytes' set but not used [-Wunused-but-set-variable=]
   733 |    uint8 bytes = 0;
@@ -88,7 +89,6 @@ utils/picojpeg.c:1725:13: warning: operation on 'pDstR' may be undefined [-Wsequ
 utils/picojpeg.c:1728:13: warning: operation on 'pDstG' may be undefined [-Wsequence-point]
  1728 |       *pDstG++ = subAndClamp(pDstG[0], crG);
       |        ~~~~~^~
-cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -ohelpers/location_math.o helpers/location_math.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -outils/picojpeg-util.o utils/picojpeg-util.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/string/stdstring.o libretro-common/string/stdstring.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/encodings/encoding_crc32.o libretro-common/encodings/encoding_crc32.c
@@ -104,11 +104,11 @@ cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helper
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/compat/compat_posix_string.o libretro-common/compat/compat_posix_string.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/features/features_cpu.o libretro-common/features/features_cpu.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/formats/bmp/rbmp.o libretro-common/formats/bmp/rbmp.c
-cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/formats/jpeg/rjpeg.o libretro-common/formats/jpeg/rjpeg.c
 libretro-common/features/features_cpu.c: In function 'cpu_features_get':
 libretro-common/features/features_cpu.c:654:13: warning: unused variable 'cpu_flags' [-Wunused-variable]
   654 |    uint64_t cpu_flags  = 0;
       |             ^~~~~~~~~
+cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/formats/jpeg/rjpeg.o libretro-common/formats/jpeg/rjpeg.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/formats/tga/rtga.o libretro-common/formats/tga/rtga.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/file/nbio/nbio_stdio.o libretro-common/file/nbio/nbio_stdio.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/file/archive_file.o libretro-common/file/archive_file.c
@@ -119,6 +119,6 @@ cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helper
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/glsym/rglgen.o libretro-common/glsym/rglgen.c
 cc -O2 -pipe -O2 -DNDEBUG -DINLINE="inline" -Wall -fPIC -I. -I./utils -I./helpers -I./include -I./libretro-common/include  -c -olibretro-common/glsym/glsym_gl.o libretro-common/glsym/glsym_gl.c
 g++ -fPIC -shared -Wl,--version-script=link.T -Wl,--no-undefined -o 3dengine_libretro.so ./engine/mesh.o ./engine/texture.o ./engine/object.o ./engine/shader.o ./helpers/collision_detection.o ./program/instancingviewer.o ./program/modelviewer.o ./libretro.o ./utils/rtga.o ./utils/rpng.o ./utils/picojpeg.o ./helpers/location_math.o ./utils/picojpeg-util.o ./libretro-common/string/stdstring.o ./libr
-/bin/sh: line 1: git: command not found
+fatal: not a git repository (or any of the parent directories): .git
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-3dengine: build failed

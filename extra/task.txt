@@ -2,12 +2,12 @@ status: failed
 version: 2.6.2-1
 failed at: build
 
-  gnutls 3.8.14-1
-2 packages, 1.5 MB to fetch at most
-Fetching libtasn1 4.21.0-1
-Fetching gnutls 3.8.14-1
+Installing brotli 1.2.1-1
+Installing gmp 6.3.0-1
 Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
 Installing gnutls 3.8.14-1
+Installing cmake 4.5.2-1
 == sources
 == build
 patching file src/libshared/src/JSON.h
@@ -108,7 +108,7 @@ CMake Warning (deprecated) at scripts/CMakeLists.txt:1 (cmake_minimum_required):
 This warning is for project developers.  Use -Wno-author or -Wno-deprecated
 to suppress it.
 
--- Configuring done (0.7s)
+-- Configuring done (0.6s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:

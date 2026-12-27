@@ -1,10 +1,13 @@
 status: failed
 version: 1.6.1-1
-failed at: build
+failed at: test in a clean system
 
 == check of the recipe
 == packages for building
-Already installed.
+  lua 5.5.1-1
+1 packages, 0.3 MB to fetch at most
+Fetching lua 5.5.1-1
+Installing lua 5.5.1-1
 == sources
 == build
 patching file Makefile
@@ -13,11 +16,19 @@ Hunk #2 succeeded at 113 (offset 2 lines).
 FENNEL_PATH=src/?.fnl lua bootstrap/aot.lua src/fennel/view.fnl > bootstrap/view.lua
 lua bootstrap/aot.lua src/fennel/macros.fnl --macro > bootstrap/macros.lua
 lua bootstrap/aot.lua src/fennel/match.fnl --macro > bootstrap/match.lua
-/bin/sh: line 1: lua: command not found
-/bin/sh: line 1: lua: command not found
-/bin/sh: line 1: lua: command not found
-make: *** [Makefile:66: bootstrap/view.lua] Error 127
-make: *** Waiting for unfinished jobs....
-make: *** [Makefile:63: bootstrap/macros.lua] Error 127
-make: *** [Makefile:64: bootstrap/match.lua] Error 127
-emperor-build: fennel: build failed
+FENNEL_PATH=src/?.fnl lua bootstrap/aot.lua src/fennel.fnl --require-as-include >> fennel.lua
+FENNEL_PATH=src/?.fnl lua bootstrap/aot.lua src/launcher.fnl --require-as-include >> fennel
+mkdir -p /build/work/fennel/stage/usr/bin && cp fennel /build/work/fennel/stage/usr/bin/
+mkdir -p /build/work/fennel/stage/usr/share/lua/5.5 && cp fennel.lua /build/work/fennel/stage/usr/share/lua/5.5/
+mkdir -p /build/work/fennel/stage/usr/share/man/man1/ && cp man/man1/fennel.1 /build/work/fennel/stage/usr/share/man/man1/fennel.1
+mkdir -p /build/work/fennel/stage/usr/share/man/man3/ && cp man/man3/fennel-api.3 /build/work/fennel/stage/usr/share/man/man3/fennel-api.3
+mkdir -p /build/work/fennel/stage/usr/share/man/man5/ && cp man/man5/fennel-reference.5 /build/work/fennel/stage/usr/share/man/man5/fennel-reference.5
+mkdir -p /build/work/fennel/stage/usr/share/man/man7/ && cp man/man7/fennel-tutorial.7 /build/work/fennel/stage/usr/share/man/man7/fennel-tutorial.7
+/build/output/fennel-1.6.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  fennel 1.6.1-1
+1 packages, 0.0 MB to fetch at most
+Installing fennel 1.6.1-1
+Installed without conflicts.
+missing program: /usr/bin/fennel needs /usr/bin/lua
+Add the packages with these files to depends.

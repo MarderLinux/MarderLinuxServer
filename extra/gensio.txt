@@ -60,7 +60,7 @@ Options:
   python:		no
   swig:			no
   go:			no
-  pam:			Yes
+  pam:			no
   internal trace:	no
   link ssl with main:	no
   alsa:			no

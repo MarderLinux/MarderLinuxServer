@@ -1,0 +1,3 @@
+status: ok
+version: 1.1.0-1
+package: librttopo-1.1.0-1-x86_64.emperor.tar.zst, 247712 bytes, 5 files

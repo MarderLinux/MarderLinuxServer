@@ -1,0 +1,124 @@
+status: failed
+version: 2.10.19-1
+failed at: build
+
+  267 |             return connect_impl<websocketpp::config::asio_tls_client>();
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/usr/include/websocketpp/transport/asio/endpoint.hpp:909:17: error: base operand of '->' is not a pointer
+  909 |                 tcon->get_strand()->wrap(lib::bind(
+      |                 ^~~~
+/usr/include/websocketpp/transport/asio/endpoint.hpp: In instantiation of 'void websocketpp::transport::asio::endpoint<config>::async_connect(transport_con_ptr, websocketpp::uri_ptr, websocketpp::transport::connect_handler) [with config = websocketpp::config::asio_client::transport_config; transport_con_ptr = std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client
+/usr/include/websocketpp/roles/client_endpoint.hpp:141:38:   required from 'websocketpp::client<config>::connection_ptr websocketpp::client<config>::connect(connection_ptr) [with config = websocketpp::config::asio_client; connection_ptr = std::shared_ptr<websocketpp::connection<websocketpp::config::asio_client> >]'
+  141 |         transport_type::async_connect(
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  142 |             lib::static_pointer_cast<transport_con_type>(con),
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  143 |             con->get_uri(),
+      |             ~~~~~~~~~~~~~~~           
+  144 |             lib::bind(
+      |             ~~~~~~~~~~                
+  145 |                 &type::handle_connect,
+      |                 ~~~~~~~~~~~~~~~~~~~~~~
+  146 |                 this,
+      |                 ~~~~~                 
+  147 |                 con,
+      |                 ~~~~                  
+  148 |                 lib::placeholders::_1
+      |                 ~~~~~~~~~~~~~~~~~~~~~ 
+  149 |             )
+      |             ~                         
+  150 |         );
+      |         ~                             
+/build/work/cpprestsdk/build/Release/src/websockets/client/ws_client_wspp.cpp:429:23:   required from 'pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl() [with WebsocketConfigType = websocketpp::config::asio_client]'
+  429 |         client.connect(con);
+      |         ~~~~~~~~~~~~~~^~~~~
+/build/work/cpprestsdk/build/Release/src/websockets/client/ws_client_wspp.cpp:272:66:   required from here
+  272 |             return connect_impl<websocketpp::config::asio_client>();
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/usr/include/websocketpp/transport/asio/endpoint.hpp:909:17: error: base operand of '->' is not a pointer
+  909 |                 tcon->get_strand()->wrap(lib::bind(
+      |                 ^~~~
+/usr/include/websocketpp/transport/asio/connection.hpp: In instantiation of 'void websocketpp::transport::asio::connection<config>::handle_proxy_write(websocketpp::transport::init_handler, const boost::system::error_code&) [with config = websocketpp::config::asio_tls_client::transport_config; websocketpp::transport::init_handler = std::function<void(const std::error_code&)>]':
+/usr/include/websocketpp/transport/asio/connection.hpp:643:21:   required from 'void websocketpp::transport::asio::connection<config>::proxy_write(websocketpp::transport::init_handler) [with config = websocketpp::config::asio_tls_client::transport_config; websocketpp::transport::init_handler = std::function<void(const std::error_code&)>]'
+  643 |                     &type::handle_proxy_write, get_shared(),
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/websocketpp/transport/asio/connection.hpp:490:13:   required from 'void websocketpp::transport::asio::connection<config>::handle_pre_init(websocketpp::transport::init_handler, const std::error_code&) [with config = websocketpp::config::asio_tls_client::transport_config; websocketpp::transport::init_handler = std::function<void(const std::error_code&)>]'
+  490 |             proxy_write(callback);
+      |             ^~~~~~~~~~~
+/usr/include/websocketpp/transport/asio/connection.hpp:421:17:   required from 'void websocketpp::transport::asio::connection<config>::init(websocketpp::transport::init_handler) [with config = websocketpp::config::asio_tls_client::transport_config; websocketpp::transport::init_handler = std::function<void(const std::error_code&)>]'
+  421 |                 &type::handle_pre_init,
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/websocketpp/impl/connection_impl.hpp:730:29:   required from 'void websocketpp::connection<config>::start() [with config = websocketpp::config::asio_tls_client]'
+  730 |     transport_con_type::init(
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~^
+  731 |         lib::bind(
+      |         ~~~~~~~~~~           
+  732 |             &type::handle_transport_init,
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  733 |             type::get_shared(),
+      |             ~~~~~~~~~~~~~~~~~~~
+  734 |             lib::placeholders::_1
+      |             ~~~~~~~~~~~~~~~~~~~~~
+  735 |         )
+      |         ~                    
+  736 |     );
+      |     ~                        
+/usr/include/websocketpp/roles/client_endpoint.hpp:166:23:   required from 'void websocketpp::client<config>::handle_connect(connection_ptr, const std::error_code&) [with config = websocketpp::config::asio_tls_client; connection_ptr = std::shared_ptr<websocketpp::connection<websocketpp::config::asio_tls_client> >]'
+  166 |             con->start();
+      |             ~~~~~~~~~~^~
+/usr/include/websocketpp/roles/client_endpoint.hpp:145:17:   required from 'websocketpp::client<config>::connection_ptr websocketpp::client<config>::connect(connection_ptr) [with config = websocketpp::config::asio_tls_client; connection_ptr = std::shared_ptr<websocketpp::connection<websocketpp::config::asio_tls_client> >]'
+  145 |                 &type::handle_connect,
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+/build/work/cpprestsdk/build/Release/src/websockets/client/ws_client_wspp.cpp:429:23:   required from 'pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl() [with WebsocketConfigType = websocketpp::config::asio_tls_client]'
+  429 |         client.connect(con);
+      |         ~~~~~~~~~~~~~~^~~~~
+/build/work/cpprestsdk/build/Release/src/websockets/client/ws_client_wspp.cpp:267:70:   required from here
+  267 |             return connect_impl<websocketpp::config::asio_tls_client>();
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/usr/include/websocketpp/transport/asio/connection.hpp:682:52: error: 'using std::__shared_ptr_access<boost::asio::basic_waitable_timer<std::chrono::_V2::steady_clock>, __gnu_cxx::_S_atomic, false, false>::element_type = class boost::asio::basic_waitable_timer<std::chrono::_V2::steady_clock>' {aka 'class boost::asio::basic_waitable_timer<std::chrono::_V2::steady_clock>'} has no member named 'expir
+  682 |             lib::asio::is_neg(m_proxy_data->timer->expires_from_now()))
+      |                               ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+/usr/include/websocketpp/transport/asio/connection.hpp: In instantiation of 'void websocketpp::transport::asio::connection<config>::handle_proxy_write(websocketpp::transport::init_handler, const boost::system::error_code&) [with config = websocketpp::config::asio_client::transport_config; websocketpp::transport::init_handler = std::function<void(const std::error_code&)>]':
+/usr/include/websocketpp/transport/asio/connection.hpp:643:21:   required from 'void websocketpp::transport::asio::connection<config>::proxy_write(websocketpp::transport::init_handler) [with config = websocketpp::config::asio_client::transport_config; websocketpp::transport::init_handler = std::function<void(const std::error_code&)>]'
+  643 |                     &type::handle_proxy_write, get_shared(),
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/websocketpp/transport/asio/connection.hpp:490:13:   required from 'void websocketpp::transport::asio::connection<config>::handle_pre_init(websocketpp::transport::init_handler, const std::error_code&) [with config = websocketpp::config::asio_client::transport_config; websocketpp::transport::init_handler = std::function<void(const std::error_code&)>]'
+  490 |             proxy_write(callback);
+      |             ^~~~~~~~~~~
+/usr/include/websocketpp/transport/asio/connection.hpp:421:17:   required from 'void websocketpp::transport::asio::connection<config>::init(websocketpp::transport::init_handler) [with config = websocketpp::config::asio_client::transport_config; websocketpp::transport::init_handler = std::function<void(const std::error_code&)>]'
+  421 |                 &type::handle_pre_init,
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/websocketpp/impl/connection_impl.hpp:730:29:   required from 'void websocketpp::connection<config>::start() [with config = websocketpp::config::asio_client]'
+  730 |     transport_con_type::init(
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~^
+  731 |         lib::bind(
+      |         ~~~~~~~~~~           
+  732 |             &type::handle_transport_init,
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  733 |             type::get_shared(),
+      |             ~~~~~~~~~~~~~~~~~~~
+  734 |             lib::placeholders::_1
+      |             ~~~~~~~~~~~~~~~~~~~~~
+  735 |         )
+      |         ~                    
+  736 |     );
+      |     ~                        
+/usr/include/websocketpp/roles/client_endpoint.hpp:166:23:   required from 'void websocketpp::client<config>::handle_connect(connection_ptr, const std::error_code&) [with config = websocketpp::config::asio_client; connection_ptr = std::shared_ptr<websocketpp::connection<websocketpp::config::asio_client> >]'
+  166 |             con->start();
+      |             ~~~~~~~~~~^~
+/usr/include/websocketpp/roles/client_endpoint.hpp:145:17:   required from 'websocketpp::client<config>::connection_ptr websocketpp::client<config>::connect(connection_ptr) [with config = websocketpp::config::asio_client; connection_ptr = std::shared_ptr<websocketpp::connection<websocketpp::config::asio_client> >]'
+  145 |                 &type::handle_connect,
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+/build/work/cpprestsdk/build/Release/src/websockets/client/ws_client_wspp.cpp:429:23:   required from 'pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl() [with WebsocketConfigType = websocketpp::config::asio_client]'
+  429 |         client.connect(con);
+      |         ~~~~~~~~~~~~~~^~~~~
+/build/work/cpprestsdk/build/Release/src/websockets/client/ws_client_wspp.cpp:272:66:   required from here
+  272 |             return connect_impl<websocketpp::config::asio_client>();
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/usr/include/websocketpp/transport/asio/connection.hpp:682:52: error: 'using std::__shared_ptr_access<boost::asio::basic_waitable_timer<std::chrono::_V2::steady_clock>, __gnu_cxx::_S_atomic, false, false>::element_type = class boost::asio::basic_waitable_timer<std::chrono::_V2::steady_clock>' {aka 'class boost::asio::basic_waitable_timer<std::chrono::_V2::steady_clock>'} has no member named 'expir
+  682 |             lib::asio::is_neg(m_proxy_data->timer->expires_from_now()))
+      |                               ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+[22/160] Building CXX object Release/src/CMakeFiles/cpprest.dir/pplx/pplx.cpp.o
+[23/160] Building CXX object Release/src/CMakeFiles/cpprest.dir/websockets/client/ws_client.cpp.o
+ninja: build stopped: subcommand failed.
+emperor-build: cpprestsdk: build failed

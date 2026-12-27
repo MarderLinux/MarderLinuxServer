@@ -1,0 +1,4 @@
+status: ok
+version: 2.27-1
+package: yubico-pam-2.27-1-x86_64.emperor.tar.zst, 32170 bytes, 5 files
+program: /usr/bin/ykpamcfg --version gives 0: /usr/bin/ykpamcfg: invalid option -- '-'

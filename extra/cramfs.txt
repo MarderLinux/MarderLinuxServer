@@ -93,10 +93,10 @@ mkcramfs.c:826:36: warning: pointer targets in passing argument 2 of 'crc32' dif
 mkcramfs.c:706:25: warning: this statement may fall through [-Wimplicit-fallthrough=]
   706 |                         usage(MKFS_OK);
       |                         ^~~~~~~~~~~~~~
+cramfsck.c: In function 'main':
 mkcramfs.c:707:17: note: here
   707 |                 case 'E':
       |                 ^~~~
-cramfsck.c: In function 'main':
 cramfsck.c:671:25: warning: this statement may fall through [-Wimplicit-fallthrough=]
   671 |                         usage(FSCK_OK);
       |                         ^~~~~~~~~~~~~~

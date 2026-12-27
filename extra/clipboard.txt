@@ -4,7 +4,13 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  cmake 4.5.2-1
+  wayland-protocols 1.50-1
+2 packages, 22.4 MB to fetch at most
+Fetching cmake 4.5.2-1
+Fetching wayland-protocols 1.50-1
+Installing cmake 4.5.2-1
+Installing wayland-protocols 1.50-1
 == sources
 == build
 patching file src/cb/src/platforms/linux.cpp
@@ -43,7 +49,7 @@ patching file src/cb/src/platforms/linux.cpp
 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
 -- Found Threads: TRUE
 -- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
--- Configuring done (0.9s)
+-- Configuring done (1.3s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -61,14 +67,15 @@ Run Build Command(s): /usr/bin/ninja -v -j 4
 [3/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -fPIC -MD -MT src/gui/CMakeFiles/gui.dir/src/gui.cpp.o -MF src/gui/CMakeFiles/gui.dir/src/gui.cpp.o.d -o src/gui/CMakeFiles/gui.dir/src/gui.cpp.o -c /build
 [4/75] cd /build/work/clipboard/build/build/src/cbwayland && /usr/bin/wayland-scanner --strict client-header /usr/share/wayland-protocols/stable/xdg-shell/xdg-shell.xml /build/work/clipboard/build/build/src/cbwayland/generated/include/wayland-xdg-shell.hpp
 [5/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -fPIC -MD -MT src/gui/CMakeFiles/gui.dir/src/x11wl/mime.cpp.o -MF src/gui/CMakeFiles/gui.dir/src/x11wl/mime.cpp.o.d -o src/gui/CMakeFiles/gui.dir/src/x11wl
-[6/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -fPIC -MD -MT src/gui/CMakeFiles/gui.dir/src/infermime.cpp.o -MF src/gui/CMakeFiles/gui.dir/src/infermime.cpp.o.d -o src/gui/CMakeFiles/gui.dir/src/infermi
-[7/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -Dcbx11_EXPORTS -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -fPIC -MD -MT src/cbx11/CMakeFiles/cbx11.dir/src/x11.cpp.o -MF src/cbx11/CMakeFiles/cbx11.dir/src/x11.cpp.o
+[6/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -Dcbx11_EXPORTS -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -fPIC -MD -MT src/cbx11/CMakeFiles/cbx11.dir/src/x11.cpp.o -MF src/cbx11/CMakeFiles/cbx11.dir/src/x11.cpp.o
+[7/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -fPIC -MD -MT src/gui/CMakeFiles/gui.dir/src/infermime.cpp.o -MF src/gui/CMakeFiles/gui.dir/src/infermime.cpp.o.d -o src/gui/CMakeFiles/gui.dir/src/infermi
 [8/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -fPIC -MD -MT src/gui/CMakeFiles/gui.dir/src/inferextension.cpp.o -MF src/gui/CMakeFiles/gui.dir/src/inferextension.cpp.o.d -o src/gui/CMakeFiles/gui.dir/s
 [9/75] : && /usr/bin/cmake -E rm -f libgui.a && /usr/bin/ar qc libgui.a  src/gui/CMakeFiles/gui.dir/src/fork.cpp.o src/gui/CMakeFiles/gui.dir/src/gui.cpp.o src/gui/CMakeFiles/gui.dir/src/utils.cpp.o src/gui/CMakeFiles/gui.dir/src/infermime.cpp.o src/gui/CMakeFiles/gui.dir/src/inferextension.cpp.o src/gui/CMakeFiles/gui.dir/src/x11wl/mime.cpp.o && /usr/bin/ranlib libgui.a && :
 [10/75] cd /build/work/clipboard/build/build/src/cbwayland && /usr/bin/wayland-scanner --strict private-code /usr/share/wayland-protocols/stable/xdg-shell/xdg-shell.xml /build/work/clipboard/build/build/src/cbwayland/generated/src/wayland-xdg-shell.c
 [11/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -MD -MT src/cb/CMakeFiles/cb.dir/src/main.cpp.o -MF src/cb/CMakeFiles/cb.dir/src/main.cpp.o.d -o src/cb/CMakeFiles/cb.dir/
 [12/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -MD -MT src/cb/CMakeFiles/cb.dir/src/themes.cpp.o -MF src/cb/CMakeFiles/cb.dir/src/themes.cpp.o.d -o src/cb/CMakeFiles/cb.
-[13/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -Dcbwayland_EXPORTS -I/build/work/clipboard/build/build/src/cbwayland/generated/include -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -fPIC -MD -MT src/cbwayland/CMakeF
+[13/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -MD -MT src/cb/CMakeFiles/cb.dir/src/clipboard.cpp.o -MF src/cb/CMakeFiles/cb.dir/src/clipboard.cpp.o.d -o src/cb/CMakeFil
+[14/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -Dcbwayland_EXPORTS -I/build/work/clipboard/build/build/src/cbwayland/generated/include -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -fPIC -MD -MT src/cbwayland/CMakeF
 FAILED: [code=1] src/cbwayland/CMakeFiles/cbwayland.dir/src/fd.cpp.o 
 /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -Dcbwayland_EXPORTS -I/build/work/clipboard/build/build/src/cbwayland/generated/include -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -fPIC -MD -MT src/cbwayland/CMakeFiles/cbw
 /build/work/clipboard/build/src/cbwayland/src/fd.cpp: In member function 'std::size_t FdBuffer::constrainSize(std::size_t) const':
@@ -76,9 +83,9 @@ FAILED: [code=1] src/cbwayland/CMakeFiles/cbwayland.dir/src/fd.cpp.o
   146 |     return std::min(size, static_cast<std::size_t>(SSIZE_MAX));
       |                                                    ^~~~~~~~~
       |                                                    SIZE_MAX
-[14/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -MD -MT src/cb/CMakeFiles/cb.dir/src/clipboard.cpp.o -MF src/cb/CMakeFiles/cb.dir/src/clipboard.cpp.o.d -o src/cb/CMakeFil
 [15/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -Dcbwayland_EXPORTS -I/build/work/clipboard/build/build/src/cbwayland/generated/include -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -fPIC -MD -MT src/cbwayland/CMakeF
 [16/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -Dcbwayland_EXPORTS -I/build/work/clipboard/build/build/src/cbwayland/generated/include -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -fPIC -MD -MT src/cbwayland/CMakeF
+[17/75] /usr/bin/c++ -DCLIPBOARD_VERSION=\"0.10.0\" -DGIT_BRANCH=\"\" -DGIT_COMMIT_HASH=\"\" -DHAVE_FORK -Dcbwayland_EXPORTS -I/build/work/clipboard/build/build/src/cbwayland/generated/include -I/build/work/clipboard/build/src/gui/include/all -I/build/work/clipboard/build/src/gui/include/x11wl -O2 -pipe -O3 -DNDEBUG -s -std=gnu++23 -flto=auto -fno-fat-lto-objects -fPIC -MD -MT src/cbwayland/CMakeF
 ninja: build stopped: subcommand failed.
 
 emperor-build: clipboard: build failed

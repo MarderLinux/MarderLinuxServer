@@ -1,0 +1,7 @@
+status: failed
+version: 3.5.99.27-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+font-misc-misc is not installed

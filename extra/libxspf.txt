@@ -1,0 +1,5 @@
+status: ok
+version: 1.2.1-1
+package: libxspf-1.2.1-1-x86_64.emperor.tar.zst, 114233 bytes, 29 files
+program: /usr/bin/xspf_check --version gives 0: xspf_check 1.2.1
+program: /usr/bin/xspf_strip --version gives 0: xspf_strip 1.2.1

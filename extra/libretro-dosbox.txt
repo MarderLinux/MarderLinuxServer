@@ -31,7 +31,7 @@ failed at: build
 ./include/setup.h:113:38: error: ISO C++17 does not allow dynamic exception specifications
   113 |         Value& copy(Value const& in) throw(WrongType);
       |                                      ^~~~~
-In file included from libretro/mixer-retro.cpp:39:
+In file included from libretro/dosbox.cpp:38:
 ./include/setup.h:94:35: error: ISO C++17 does not allow dynamic exception specifications
    94 |         Value& operator= (Hex in) throw(WrongType)                { return copy(Value(in));}
       |                                   ^~~~~
@@ -74,7 +74,7 @@ In file included from libretro/mixer-retro.cpp:39:
 ./include/setup.h:113:38: error: ISO C++17 does not allow dynamic exception specifications
   113 |         Value& copy(Value const& in) throw(WrongType);
       |                                      ^~~~~
-In file included from libretro/dosbox.cpp:38:
+In file included from libretro/mixer-retro.cpp:39:
 ./include/setup.h:94:35: error: ISO C++17 does not allow dynamic exception specifications
    94 |         Value& operator= (Hex in) throw(WrongType)                { return copy(Value(in));}
       |                                   ^~~~~
@@ -119,6 +119,6 @@ In file included from libretro/dosbox.cpp:38:
       |                                      ^~~~~
 make: *** [Makefile.libretro:249: libretro/libretro.o] Error 1
 make: *** Waiting for unfinished jobs....
-make: *** [Makefile.libretro:249: libretro/mixer-retro.o] Error 1
 make: *** [Makefile.libretro:249: libretro/dosbox.o] Error 1
+make: *** [Makefile.libretro:249: libretro/mixer-retro.o] Error 1
 emperor-build: libretro-dosbox: build failed

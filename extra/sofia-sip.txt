@@ -1,0 +1,124 @@
+status: failed
+version: 1.13.20-1
+failed at: test in a clean system
+
+ /usr/bin/mkdir -p '/build/work/sofia-sip/stage/usr/include/sofia-sip-1.13'
+ /usr/bin/mkdir -p '/build/work/sofia-sip/stage/usr/include/sofia-sip-1.13/sofia-sip'
+ /usr/bin/install -c -m 644  sofia-sip/su_source.h sofia-sip/su_glib.h '/build/work/sofia-sip/stage/usr/include/sofia-sip-1.13/sofia-sip'
+make[3]: Leaving directory '/build/work/sofia-sip/build/libsofia-sip-ua-glib/su-glib'
+make[2]: Leaving directory '/build/work/sofia-sip/build/libsofia-sip-ua-glib/su-glib'
+make[2]: Entering directory '/build/work/sofia-sip/build/libsofia-sip-ua-glib'
+make[3]: Entering directory '/build/work/sofia-sip/build/libsofia-sip-ua-glib'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/sofia-sip/stage/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libsofia-sip-ua-glib.la '/build/work/sofia-sip/stage/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libsofia-sip-ua-glib.so.3.0.0 /build/work/sofia-sip/stage/usr/lib/libsofia-sip-ua-glib.so.3.0.0
+libtool: install: (cd /build/work/sofia-sip/stage/usr/lib && { ln -s -f libsofia-sip-ua-glib.so.3.0.0 libsofia-sip-ua-glib.so.3 || { rm -f libsofia-sip-ua-glib.so.3 && ln -s libsofia-sip-ua-glib.so.3.0.0 libsofia-sip-ua-glib.so.3; }; })
+libtool: install: (cd /build/work/sofia-sip/stage/usr/lib && { ln -s -f libsofia-sip-ua-glib.so.3.0.0 libsofia-sip-ua-glib.so || { rm -f libsofia-sip-ua-glib.so && ln -s libsofia-sip-ua-glib.so.3.0.0 libsofia-sip-ua-glib.so; }; })
+libtool: install: /usr/bin/install -c .libs/libsofia-sip-ua-glib.lai /build/work/sofia-sip/stage/usr/lib/libsofia-sip-ua-glib.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[3]: Leaving directory '/build/work/sofia-sip/build/libsofia-sip-ua-glib'
+make[2]: Leaving directory '/build/work/sofia-sip/build/libsofia-sip-ua-glib'
+make[1]: Leaving directory '/build/work/sofia-sip/build/libsofia-sip-ua-glib'
+Making install in packages
+make[1]: Entering directory '/build/work/sofia-sip/build/packages'
+make[2]: Entering directory '/build/work/sofia-sip/build/packages'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/sofia-sip/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 sofia-sip-ua.pc sofia-sip-ua-glib.pc '/build/work/sofia-sip/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/sofia-sip/build/packages'
+make[1]: Leaving directory '/build/work/sofia-sip/build/packages'
+Making install in tests
+make[1]: Entering directory '/build/work/sofia-sip/build/tests'
+make[2]: Entering directory '/build/work/sofia-sip/build/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/sofia-sip/build/tests'
+make[1]: Leaving directory '/build/work/sofia-sip/build/tests'
+Making install in s2check
+make[1]: Entering directory '/build/work/sofia-sip/build/s2check'
+make[2]: Entering directory '/build/work/sofia-sip/build/s2check'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/sofia-sip/build/s2check'
+make[1]: Leaving directory '/build/work/sofia-sip/build/s2check'
+Making install in utils
+make[1]: Entering directory '/build/work/sofia-sip/build/utils'
+make[2]: Entering directory '/build/work/sofia-sip/build/utils'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/sofia-sip/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c sip-options sip-date sip-dig '/build/work/sofia-sip/stage/usr/bin'
+libtool: warning: '../libsofia-sip-ua/libsofia-sip-ua.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/sip-options /build/work/sofia-sip/stage/usr/bin/sip-options
+libtool: warning: '../libsofia-sip-ua/libsofia-sip-ua.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/sip-date /build/work/sofia-sip/stage/usr/bin/sip-date
+libtool: warning: '../libsofia-sip-ua/libsofia-sip-ua.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/sip-dig /build/work/sofia-sip/stage/usr/bin/sip-dig
+make[2]: Leaving directory '/build/work/sofia-sip/build/utils'
+make[1]: Leaving directory '/build/work/sofia-sip/build/utils'
+make[1]: Entering directory '/build/work/sofia-sip/build'
+make[2]: Entering directory '/build/work/sofia-sip/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/sofia-sip/build'
+make[1]: Leaving directory '/build/work/sofia-sip/build'
+/build/output/sofia-sip-1.13.20-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  bash 5.3-3
+  lksctp-tools 1.0.19-1
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  sofia-sip 1.13.20-1
+18 packages, 18.4 MB to fetch at most
+Installing ncurses 6.6-1
+Installing bash 5.3-3
+Installing lksctp-tools 1.0.19-1
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing sofia-sip 1.13.20-1
+No schema files found: doing nothing.
+Installed without conflicts.
+missing library: /usr/bin/addrinfo
+/usr/bin/addrinfo: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/localinfo
+/usr/bin/localinfo: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/sip-date
+/usr/bin/sip-date: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/sip-dig
+/usr/bin/sip-dig: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/sip-options
+/usr/bin/sip-options: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/stunc
+/usr/bin/stunc: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libsofia-sip-ua-glib.so.3.0.0
+/usr/lib/libsofia-sip-ua-glib.so.3.0.0: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libsofia-sip-ua.so.0.6.0
+/usr/lib/libsofia-sip-ua.so.0.6.0: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing program: /usr/share/sofia-sip/msg_parser.awk needs /usr/bin/awk
+missing program: /usr/share/sofia-sip/tag_dll.awk needs /usr/bin/awk
+Add the packages with these files to depends.

@@ -1,0 +1,124 @@
+status: failed
+version: 1.6.4-1
+failed at: build
+
+Creating group 'systemd-resolve' with GID 973.
+Creating user 'systemd-resolve' (systemd Resolver) with UID 973 and GID 973.
+Creating group 'systemd-timesync' with GID 972.
+Creating user 'systemd-timesync' (systemd Time Synchronization) with UID 972 and GID 972.
+Creating group 'uuidd' with GID 971.
+Creating user 'uuidd' (UUID generator helper daemon) with UID 971 and GID 971.
+No schema files found: doing nothing.
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found X11: /usr/include
+-- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so
+-- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- Looking for __func__
+-- Looking for __func__ - found
+-- Looking for __PRETTY_FUNCTION__
+-- Looking for __PRETTY_FUNCTION__ - found
+-- Looking for __FUNCTION__
+-- Looking for __FUNCTION__ - found
+-- Looking for include file windows.h
+-- Looking for include file windows.h - not found
+-- Looking for include file GL/gl.h
+-- Looking for include file GL/gl.h - found
+-- Looking for include file GL/glu.h
+-- Looking for include file GL/glu.h - found
+-- Looking for include file dlfcn.h
+-- Looking for include file dlfcn.h - found
+-- Looking for include file inttypes.h
+-- Looking for include file inttypes.h - found
+-- Looking for include file memory.h
+-- Looking for include file memory.h - found
+-- Looking for include file netinet/in.h
+-- Looking for include file netinet/in.h - found
+-- Looking for include file sys/types.h
+-- Looking for include file sys/types.h - found
+-- Performing Test HAVE_PTHREAD_TIMESPEC_NSEC
+-- Performing Test HAVE_PTHREAD_TIMESPEC_NSEC - Success
+-- Performing Test HAVE_GLX
+-- Performing Test HAVE_GLX - Success
+-- Performing Test HAVE_SBIMAGE_ADDREADIMAGECB
+-- Performing Test HAVE_SBIMAGE_ADDREADIMAGECB - Success
+-- Performing Test HAVE_SOCAMERA_SETSTEREOMODE
+-- Performing Test HAVE_SOCAMERA_SETSTEREOMODE - Success
+-- Performing Test HAVE_SOCONTEXTHANDLER
+-- Performing Test HAVE_SOCONTEXTHANDLER - Success
+-- Performing Test HAVE_SOKEYBOARDEVENT_DELETE
+-- Performing Test HAVE_SOKEYBOARDEVENT_DELETE - Success
+-- Performing Test HAVE_SOMOUSEBUTTONEVENT_BUTTON5
+-- Performing Test HAVE_SOMOUSEBUTTONEVENT_BUTTON5 - Success
+-- Performing Test HAVE_SOPOLYGONOFFSET
+-- Performing Test HAVE_SOPOLYGONOFFSET - Success
+-- Performing Test HAVE_SORTED_LAYERS_BLEND
+-- Performing Test HAVE_SORTED_LAYERS_BLEND - Success
+-- Performing Test HAVE_SOVRMLBACKGROUND
+-- Performing Test HAVE_SOVRMLBACKGROUND - Success
+-- Performing Test HAVE_SOVRMLFOG
+-- Performing Test HAVE_SOVRMLFOG - Success
+-- Performing Test HAVE_SOVRMLMATERIAL
+-- Performing Test HAVE_SOVRMLMATERIAL - Success
+-- Performing Test HAVE_SOVRMLVIEWPOINT
+-- Performing Test HAVE_SOVRMLVIEWPOINT - Success
+-- Performing Test HAVE_SBCOLORRGBA_H
+-- Performing Test HAVE_SBCOLORRGBA_H - Success
+-- Performing Test HAVE_SOSCENEMANAGER_GETBACKGROUNDCOLORRGBA
+-- Performing Test HAVE_SOSCENEMANAGER_GETBACKGROUNDCOLORRGBA - Failed
+-- Looking for include file stdint.h
+-- Looking for include file stdint.h - found
+-- Looking for include file stdlib.h
+-- Looking for include file stdlib.h - found
+-- Looking for include file strings.h
+-- Looking for include file strings.h - found
+-- Looking for include file string.h
+-- Looking for include file string.h - found
+-- Looking for include file sys/stat.h
+-- Looking for include file sys/stat.h - found
+-- Looking for include file sys/time.h
+-- Looking for include file sys/time.h - found
+-- Looking for include file unistd.h
+-- Looking for include file unistd.h - found
+-- Looking for 15 include files assert.h, ..., time.h
+-- Looking for 15 include files assert.h, ..., time.h - found
+-- Looking for include file X11/Xlib.h
+-- Looking for include file X11/Xlib.h - found
+-- Looking for include file X11/extensions/SGIMisc.h
+-- Looking for include file X11/extensions/SGIMisc.h - not found
+-- Looking for include file X11/extensions/XInput.h
+-- Looking for include file X11/extensions/XInput.h - not found
+-- Looking for include file X11/Xproto.h
+-- Looking for include file X11/Xproto.h - found
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+CMake Error at src/CMakeLists.txt:172 (message):
+  Doxygen is needed to build the documentation.
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: soqt: build failed

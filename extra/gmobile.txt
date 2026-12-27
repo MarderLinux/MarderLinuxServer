@@ -1,0 +1,124 @@
+status: failed
+version: 0.7.5-1
+failed at: build
+
+Run-time dependency epoll-shim found: NO  (tried pkg-config and cmake)
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency json-glib-1.0 found: YES 1.10.8
+Compiler for C supports arguments -Wcast-align: YES 
+Compiler for C supports arguments -Wdate-time: YES 
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -Werror=format-security -Werror=format=2: YES 
+Compiler for C supports arguments -Wendif-labels: YES 
+Compiler for C supports arguments -Werror=incompatible-pointer-types: YES 
+Compiler for C supports arguments -Werror=missing-declarations: YES 
+Compiler for C supports arguments -Werror=overflow: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Werror=shift-count-overflow: YES 
+Compiler for C supports arguments -Werror=shift-overflow=2: YES 
+Compiler for C supports arguments -Werror=implicit-fallthrough=3: YES 
+Compiler for C supports arguments -Wfloat-equal: YES 
+Compiler for C supports arguments -Wformat-nonliteral: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wmaybe-uninitialized: YES 
+Compiler for C supports arguments -Wmissing-field-initializers: YES 
+Compiler for C supports arguments -Wmissing-include-dirs: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wno-sign-compare: YES 
+Compiler for C supports arguments -Wno-strict-aliasing: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wswitch-default: YES 
+Compiler for C supports arguments -Wswitch-enum: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wunused-function: YES 
+Compiler for C supports arguments -fstack-protector-strong: YES 
+Configuring gm-config.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Library m found: YES
+Library rt found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Program vapigen found: YES (/usr/bin/vapigen)
+Build targets in project: 17
+
+gmobile 0.7.5
+
+  Build
+    Examples     : YES
+    Tests        : YES
+    Introspection: YES
+    VAPI         : YES
+    Documentation: NO
+    Manual pages : NO
+    Hwdb         : YES
+
+  User defined options
+    buildtype    : release
+    libdir       : lib
+    libexecdir   : lib
+    localstatedir: /var
+    prefix       : /usr
+    sbindir      : bin
+    sysconfdir   : /etc
+    wrap_mode    : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `build'
+[1/40] Generating data/gm-resources_h with a custom command
+[2/40] Generating data/gm-resources_c with a custom command
+[3/40] Compiling C object tests/test-cutout.p/test-cutout.c.o
+[4/40] Compiling C object tests/test-display-panel.p/test-display-panel.c.o
+[5/40] Compiling C object src/libgmobile.so.0.p/meson-generated_.._.._data_gm-resources.c.o
+[6/40] Compiling C object src/libgmobile.so.0.p/gm-cutout.c.o
+[7/40] Compiling C object src/libgmobile.so.0.p/gm-device-info.c.o
+[8/40] Compiling C object src/libgmobile.so.0.p/gm-device-tree.c.o
+[9/40] Compiling C object src/libgmobile.so.0.p/gm-error.c.o
+[10/40] Compiling C object src/libgmobile.so.0.p/gm-rect.c.o
+[11/40] Compiling C object src/libgmobile.so.0.p/gm-main.c.o
+[12/40] Compiling C object src/libgmobile.so.0.p/gm-display-panel.c.o
+[13/40] Compiling C object src/libgmobile.so.0.p/gm-mcc-mnc.c.o
+[14/40] Compiling C object src/libgmobile.so.0.p/gm-timeout.c.o
+[15/40] Compiling C object src/libgmobile.so.0.p/gm-util.c.o
+[16/40] Compiling C object tests/test-mcc-mnc.p/test-mcc-mnc.c.o
+[17/40] Compiling C object src/libgmobile.so.0.p/gm-svg-path.c.o
+[18/40] Compiling C object tests/test-timeout.p/test-timeout.c.o
+[19/40] Linking static target src/libgmobile.a
+[20/40] Compiling C object tests/test-utils.p/test-utils.c.o
+[21/40] Compiling C object tests/test-svg-path.p/test-svg-path.c.o
+[22/40] Linking target src/libgmobile.so.0
+[23/40] Generating symbol file src/libgmobile.so.0.p/libgmobile.so.0.symbols
+[24/40] Compiling C object tests/test-device-tree.p/test-device-tree.c.o
+[25/40] Compiling C object examples/gm-timeout.p/gm-timeout.c.o
+[26/40] Compiling C object examples/gm-display-panel-preview.p/gm-display-panel-preview.c.o
+[27/40] Linking target tests/test-cutout
+[28/40] Linking target tests/test-display-panel
+[29/40] Linking target tests/test-mcc-mnc
+[30/40] Linking target tests/test-svg-path
+[31/40] Linking target tests/test-timeout
+[32/40] Linking target tests/test-utils
+[33/40] Linking target tests/test-device-tree
+[34/40] Generating src/Gm-0.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] src/Gm-0.gir 
+env PKG_CONFIG_PATH=/build/work/gmobile/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=Gm --nsversion=0 --warn-all --output src/Gm-0.gir --c-include=gmobile.h -L/build/work/gmobile/build/build/src --quiet -DGMOBILE_USE_UNSTABLE_API -I/build/work/gmobile/build/src -I/build/work/gmobile/build/build/src -I/b
+Couldn't find include 'Gio-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+[35/40] Linking target examples/gm-timeout
+[36/40] Linking target examples/gm-display-panel-preview
+[37/40] Compiling C object examples/gm-display-panel-run-phosh.p/gm-display-panel-run-phosh.c.o
+ninja: build stopped: subcommand failed.
+emperor-build: gmobile: build failed

@@ -1,0 +1,42 @@
+status: failed
+version: 1-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxrender 0.9.13-1
+  libxft 2.3.9-1
+7 packages, 2.4 MB to fetch at most
+Fetching libxau 1.0.12-1
+Fetching libxdmcp 1.1.5-1
+Fetching libxcb 1.17.0-1
+Fetching xorgproto 2026.1-1
+Fetching libx11 1.8.14-1
+Fetching libxrender 0.9.13-1
+Fetching libxft 2.3.9-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxrender 0.9.13-1
+Installing libxft 2.3.9-1
+== sources
+== build
+can't find file to patch at input line 3
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|--- config.mk.orig	2017-09-19 11:39:26.939320274 +0200
+|+++ config.mk	2017-09-19 11:39:32.689379959 +0200
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+emperor-build: sent: build failed

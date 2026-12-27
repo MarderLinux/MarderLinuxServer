@@ -1,0 +1,4 @@
+status: ok
+version: 2.6.2-1
+package: zile-2.6.2-1-x86_64.emperor.tar.zst, 171467 bytes, 7 files
+program: /usr/bin/zile --version gives 0: GNU Zile 2.6.2

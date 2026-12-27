@@ -1,0 +1,95 @@
+status: failed
+version: 2.6.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libpng 1.6.59-2
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxfixes 6.0.2-1
+  libxrender 0.9.13-1
+  libxcursor 1.2.3-1
+  libxext 1.3.7-1
+  freetype 2.15.0-1
+  fontconfig 2.18.4-1
+  libxft 2.3.9-1
+  libice 1.1.2-1
+  libsm 1.2.6-1
+  libxt 1.3.1-1
+  libxmu 1.3.1-1
+  libxpm 3.5.20-1
+  libxrandr 1.5.5-1
+  xbitmaps 1.1.4-1
+  byacc 20260126-1
+21 packages, 4.3 MB to fetch at most
+Fetching libpng 1.6.59-2
+Fetching libxau 1.0.12-1
+Fetching libxdmcp 1.1.5-1
+Fetching libxcb 1.17.0-1
+Fetching xorgproto 2026.1-1
+Fetching libx11 1.8.14-1
+Fetching libxfixes 6.0.2-1
+Fetching libxrender 0.9.13-1
+Fetching libxcursor 1.2.3-1
+Fetching libxext 1.3.7-1
+Fetching freetype 2.15.0-1
+Fetching fontconfig 2.18.4-1
+Fetching libxft 2.3.9-1
+Fetching libice 1.1.2-1
+Fetching libsm 1.2.6-1
+Fetching libxt 1.3.1-1
+Fetching libxmu 1.3.1-1
+Fetching libxpm 3.5.20-1
+Fetching libxrandr 1.5.5-1
+Fetching xbitmaps 1.1.4-1
+Fetching byacc 20260126-1
+Installing libpng 1.6.59-2
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxfixes 6.0.2-1
+Installing libxrender 0.9.13-1
+Installing libxcursor 1.2.3-1
+Installing libxext 1.3.7-1
+Installing freetype 2.15.0-1
+Installing fontconfig 2.18.4-1
+Installing libxft 2.3.9-1
+Installing libice 1.1.2-1
+Installing libsm 1.2.6-1
+Installing libxt 1.3.1-1
+Installing libxmu 1.3.1-1
+Installing libxpm 3.5.20-1
+Installing libxrandr 1.5.5-1
+Installing xbitmaps 1.1.4-1
+Installing byacc 20260126-1
+== sources
+== build
+libtoolize: putting auxiliary files in AC_CONFIG_AUX_DIR, '.'.
+libtoolize: copying file './ltmain.sh'
+libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
+libtoolize: copying file 'm4/libtool.m4'
+libtoolize: copying file 'm4/ltoptions.m4'
+libtoolize: copying file 'm4/ltsugar.m4'
+libtoolize: copying file 'm4/ltversion.m4'
+libtoolize: copying file 'm4/lt~obsolete.m4'
+configure.ac:36: warning: The macro 'AC_PROG_LIBTOOL' is obsolete.
+configure.ac:36: You should run autoupdate.
+m4/libtool.m4:100: AC_PROG_LIBTOOL is expanded from...
+configure.ac:36: the top level
+configure.ac:26: installing './compile'
+configure.ac:26: installing './config.guess'
+configure.ac:26: installing './config.sub'
+configure.ac:25: installing './install-sh'
+configure.ac:25: installing './missing'
+configure.ac:202: installing './tap-driver.sh'
+clients/mwm/Makefile.am: installing './depcomp'
+parallel-tests: installing './test-driver'
+configure.ac: installing './ylwrap'
+configure: error: invalid feature name: '/--without-'
+emperor-build: motif: build failed

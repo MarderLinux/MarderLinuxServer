@@ -1,0 +1,124 @@
+status: failed
+version: 0.1.1-1
+failed at: build
+
+      |                                           ^~~~~~~~~~~~~~
+      |                                           is_reference
+/usr/include/Poco/MetaProgramming.h:32:59: error: expected primary-expression before '>' token [-Wtemplate-body]
+   32 |         static constexpr int VALUE = std::is_reference_v<T> ? 1 : 0;
+      |                                                           ^
+/usr/include/Poco/MetaProgramming.h:32:61: error: expected primary-expression before '?' token [-Wtemplate-body]
+   32 |         static constexpr int VALUE = std::is_reference_v<T> ? 1 : 0;
+      |                                                             ^
+/usr/include/Poco/MetaProgramming.h:40:43: error: 'is_const_v' is not a member of 'std'; did you mean 'is_const'? [-Wtemplate-body]
+   40 |         static constexpr int VALUE = std::is_const_v<std::remove_reference_t<T>> ? 1 : 0;
+      |                                           ^~~~~~~~~~
+      |                                           is_const
+/usr/include/Poco/MetaProgramming.h:40:79: error: expected primary-expression before '>' token [-Wtemplate-body]
+   40 |         static constexpr int VALUE = std::is_const_v<std::remove_reference_t<T>> ? 1 : 0;
+      |                                                                               ^~
+/usr/include/Poco/MetaProgramming.h:40:82: error: expected primary-expression before '?' token [-Wtemplate-body]
+   40 |         static constexpr int VALUE = std::is_const_v<std::remove_reference_t<T>> ? 1 : 0;
+      |                                                                                  ^
+In file included from /usr/include/Poco/Foundation.h:158:
+/usr/include/Poco/Any.h: In function 'bool Poco::AnyHoldsNullPtr(const Any&)':
+/usr/include/Poco/Any.h:617:9: error: 'is_pointer_v' is not a member of 'std'; did you mean 'is_pointer'? [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '>' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '||' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: 'is_same_v' is not a member of 'std'; did you mean 'is_same'? [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before ',' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '>' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '||' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: 'is_member_pointer_v' is not a member of 'std'; did you mean 'is_member_pointer'? [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '>' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '||' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: 'is_member_function_pointer_v' is not a member of 'std'; did you mean 'is_member_function_pointer'? [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '>' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '||' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: 'is_member_object_pointer_v' is not a member of 'std'; did you mean 'is_member_object_pointer'? [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before '>' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected primary-expression before ',' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/Poco/Any.h:617:9: error: expected ')' before ',' token [-Wtemplate-body]
+  617 |         poco_static_assert_ptr(ValueType);
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+make: *** [Makefile:167: obj/static/x86_64-moth-linux-gnu/src/nymph_logger.o] Error 1
+make: *** Waiting for unfinished jobs....
+make: *** [Makefile:167: obj/static/x86_64-moth-linux-gnu/src/callback_request.o] Error 1
+In file included from /usr/include/Poco/NumberFormatter.h:22,
+                 from src/nymph_listener.cpp:32:
+/usr/include/Poco/NumericString.h: In function 'bool Poco::isNegative(T)':
+/usr/include/Poco/NumericString.h:65:28: error: 'is_signed_v' is not a member of 'std'; did you mean 'is_signed'? [-Wtemplate-body]
+   65 |         if constexpr (std::is_signed_v<T>)
+      |                            ^~~~~~~~~~~
+      |                            is_signed
+/usr/include/Poco/NumericString.h:65:41: error: expected primary-expression before '>' token [-Wtemplate-body]
+   65 |         if constexpr (std::is_signed_v<T>)
+      |                                         ^
+/usr/include/Poco/NumericString.h:65:42: error: expected primary-expression before ')' token [-Wtemplate-body]
+   65 |         if constexpr (std::is_signed_v<T>)
+      |                                          ^
+/usr/include/Poco/NumericString.h: In function 'bool Poco::intToStr(T, short unsigned int, char*, std::size_t&, bool, int, char, char, bool)':
+/usr/include/Poco/NumericString.h:377:28: error: 'is_signed_v' is not a member of 'std'; did you mean 'is_signed'? [-Wtemplate-body]
+  377 |         if constexpr (std::is_signed_v<T>)
+      |                            ^~~~~~~~~~~
+      |                            is_signed
+/usr/include/Poco/NumericString.h:377:41: error: expected primary-expression before '>' token [-Wtemplate-body]
+  377 |         if constexpr (std::is_signed_v<T>)
+      |                                         ^
+/usr/include/Poco/NumericString.h:377:42: error: expected primary-expression before ')' token [-Wtemplate-body]
+  377 |         if constexpr (std::is_signed_v<T>)
+      |                                          ^
+/usr/include/Poco/NumericString.h:405:36: error: 'is_signed_v' is not a member of 'std'; did you mean 'is_signed'? [-Wtemplate-body]
+  405 |                 if constexpr (std::is_signed_v<T>)
+      |                                    ^~~~~~~~~~~
+      |                                    is_signed
+/usr/include/Poco/NumericString.h:405:49: error: expected primary-expression before '>' token [-Wtemplate-body]
+  405 |                 if constexpr (std::is_signed_v<T>)
+      |                                                 ^
+/usr/include/Poco/NumericString.h:405:50: error: expected primary-expression before ')' token [-Wtemplate-body]
+  405 |                 if constexpr (std::is_signed_v<T>)
+      |                                                  ^
+/usr/include/Poco/NumericString.h:421:28: error: 'is_signed_v' is not a member of 'std'; did you mean 'is_signed'? [-Wtemplate-body]
+  421 |         if constexpr (std::is_signed_v<T>)
+      |                            ^~~~~~~~~~~
+      |                            is_signed
+/usr/include/Poco/NumericString.h:421:41: error: expected primary-expression before '>' token [-Wtemplate-body]
+  421 |         if constexpr (std::is_signed_v<T>)
+      |                                         ^
+/usr/include/Poco/NumericString.h:421:42: error: expected primary-expression before ')' token [-Wtemplate-body]
+  421 |         if constexpr (std::is_signed_v<T>)
+      |                                          ^
+make: *** [Makefile:167: obj/static/x86_64-moth-linux-gnu/src/nymph_listener.o] Error 1
+emperor-build: nymphrpc: build failed
