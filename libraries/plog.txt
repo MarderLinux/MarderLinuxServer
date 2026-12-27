@@ -1,0 +1,58 @@
+status: failed
+version: 1.1.11-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/plog/build/build
+ninja: no work to do.
+-- Install configuration: "Release"
+-- Installing: /build/work/plog/stage/usr/lib64/cmake/plog/plogConfig.cmake
+-- Installing: /build/work/plog/stage/usr/include/plog
+-- Installing: /build/work/plog/stage/usr/include/plog/Initializers
+-- Installing: /build/work/plog/stage/usr/include/plog/Initializers/ConsoleInitializer.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Initializers/RollingFileInitializer.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Helpers
+-- Installing: /build/work/plog/stage/usr/include/plog/Helpers/HexDump.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Helpers/PrintVar.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Helpers/AscDump.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Formatters
+-- Installing: /build/work/plog/stage/usr/include/plog/Formatters/FuncMessageFormatter.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Formatters/CsvFormatter.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Formatters/MessageOnlyFormatter.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Formatters/TxtFormatter.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Record.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Logger.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Util.h
+-- Installing: /build/work/plog/stage/usr/include/plog/WinApi.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/EventLogAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/RollingFileAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/ColorConsoleAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/DebugOutputAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/AndroidAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/ConsoleAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/IAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/ArduinoAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Appenders/DynamicAppender.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Init.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Severity.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Converters
+-- Installing: /build/work/plog/stage/usr/include/plog/Converters/NativeEOLConverter.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Converters/UTF8Converter.h
+-- Installing: /build/work/plog/stage/usr/include/plog/Log.h
+-- Installing: /build/work/plog/stage/usr/share/doc/plog/README.md
+-- Installing: /build/work/plog/stage/usr/share/doc/plog/LICENSE
+-- Installing: /build/work/plog/stage/usr/lib64/cmake/plog/plogConfigVersion.cmake
+emperor-build: plog: files in /usr/lib64 are not allowed

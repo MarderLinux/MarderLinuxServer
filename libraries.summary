@@ -1,8 +1,10 @@
-commit f48b16d10beae248bb0d2bc0feb568c51a726b53
-ok 202, failed 2
+commit 4377679259f6d61785d9df492525b4e04f8ab6bb
+ok 205, failed 4
 
-failed libpeas 1.38.1-1 failed at: check of the recipe
+failed libdatachannel 0.24.8-1 failed at: packages for building
+failed libpeas 1.38.1-2 failed at: build
 failed libportal 0.11.0-2 failed at: build
+failed plog 1.1.11-1 failed at: build
 ok abseil-cpp 20260817.0-1 
 ok aom 3.15.3-2 
 ok argon2 20190702-1 
@@ -115,13 +117,14 @@ ok libmng 2.0.3-1
 ok libmodplug 0.8.9.0-1 
 ok libmspack 0.12alpha-1 
 ok libmwaw 0.3.22-1 
+ok libnice 0.1.22-1 
 ok libnotify 0.8.9-1 
 ok libodfgen 0.1.8-2 
 ok libopenmpt 0.8.10-1 
 ok libplist 2.7.0-2 
 ok libpsl 0.21.5-4 
 ok librevenge 0.0.6-3 
-ok librist 0.2.15-1 
+ok librist 0.2.15-2 
 ok libsamplerate 0.2.2-1 
 ok libsecp256k1 0.5.0-1 
 ok libserialport 0.1.2-1 
@@ -129,6 +132,7 @@ ok libsigc++ 3.8.1-1
 ok libsigsegv 2.16-1 
 ok libslirp 4.9.8-1 
 ok libsoundio 2.0.0-1 
+ok libsrtp 2.8.0-1 
 ok libssh2 1.11.1-1 
 ok libtatsu 1.0.5-1 
 ok libthai 0.1.30-1 
@@ -136,6 +140,7 @@ ok libtheora 1.2.0-1
 ok libtommath 1.3.0-1 
 ok libunwind 1.8.3-2 
 ok libusbmuxd 2.1.1-1 
+ok libusrsctp 0.9.5.0-1 
 ok libvdpau 1.5-1 
 ok libvmaf 3.0.0-1 
 ok libwebsockets 4.3.5-4 
