@@ -1,0 +1,8 @@
+meson
+ninja
+pkgconf
+python
+libxml2
+readline
+zlib
+doxygen
