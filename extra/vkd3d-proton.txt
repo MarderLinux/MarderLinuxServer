@@ -1,4 +1,4 @@
 status: ok
 version: 3.2-1
-package: vkd3d-proton-3.2-1-x86_64.emperor.tar.zst, 4480425 bytes, 7 files
-program: /usr/bin/setup_vkd3d_proton.sh --version gives 127: chroot: failed to run command '/usr/bin/setup_vkd3d_proton.sh': No such file or directory (os error 2)
+package: vkd3d-proton-3.2-1-x86_64.emperor.tar.zst, 4480433 bytes, 7 files
+program: /usr/bin/setup_vkd3d_proton.sh --version gives 1: Unrecognized action: --version

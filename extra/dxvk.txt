@@ -1,4 +1,4 @@
 status: ok
 version: 3.2.1-1
-package: dxvk-3.2.1-1-x86_64.emperor.tar.zst, 13698655 bytes, 13 files
-program: /usr/bin/setup_dxvk.sh --version gives 127: chroot: failed to run command '/usr/bin/setup_dxvk.sh': No such file or directory (os error 2)
+package: dxvk-3.2.1-1-x86_64.emperor.tar.zst, 13698664 bytes, 13 files
+program: /usr/bin/setup_dxvk.sh --version gives 1: Unrecognized action: --version
