@@ -1,0 +1,5 @@
+status: ok
+version: 1.26-1
+package: perl-net-ip-1.26-1-x86_64.emperor.tar.zst, 23327 bytes, 5 files
+program: /usr/bin/ipcount --version gives 1: /usr/bin/ipcount version [unknown] calling Getopt::Std::getopts (version 1.15 [paranoid]),
+program: /usr/bin/iptab --version gives 0: +----------------------------------------------+

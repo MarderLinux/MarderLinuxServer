@@ -1,0 +1,3 @@
+status: ok
+version: 0.900-1
+package: perl-xml-writer-0.900-1-x86_64.emperor.tar.zst, 15344 bytes, 3 files

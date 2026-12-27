@@ -1,0 +1,3 @@
+status: ok
+version: 0.13-1
+package: perl-class-container-0.13-1-x86_64.emperor.tar.zst, 19332 bytes, 3 files

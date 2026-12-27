@@ -1,0 +1,4 @@
+status: ok
+version: 1.16-1
+package: perl-devel-checklib-1.16-1-x86_64.emperor.tar.zst, 10588 bytes, 5 files
+program: /usr/bin/use-devel-checklib --version gives 2: Couldn't find your C compiler.

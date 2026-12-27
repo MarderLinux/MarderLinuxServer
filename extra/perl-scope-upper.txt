@@ -1,0 +1,3 @@
+status: ok
+version: 0.34-1
+package: perl-scope-upper-0.34-1-x86_64.emperor.tar.zst, 39765 bytes, 4 files

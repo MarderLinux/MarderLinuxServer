@@ -1,0 +1,3 @@
+status: ok
+version: 1.93-1
+package: perl-net-sftp-foreign-1.93-1-x86_64.emperor.tar.zst, 77351 bytes, 19 files

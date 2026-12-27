@@ -1,0 +1,3 @@
+status: ok
+version: 0.97-1
+package: perl-toml-0.97-1-x86_64.emperor.tar.zst, 10781 bytes, 3 files

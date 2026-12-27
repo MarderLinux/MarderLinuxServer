@@ -1,0 +1,3 @@
+status: ok
+version: 1.03-1
+package: perl-sort-naturally-1.03-1-x86_64.emperor.tar.zst, 10338 bytes, 3 files

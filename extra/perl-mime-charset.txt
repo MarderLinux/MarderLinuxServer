@@ -1,0 +1,3 @@
+status: ok
+version: 1.013.1-1
+package: perl-mime-charset-1.013.1-1-x86_64.emperor.tar.zst, 28732 bytes, 8 files

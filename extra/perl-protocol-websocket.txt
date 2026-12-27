@@ -1,0 +1,3 @@
+status: ok
+version: 0.26-1
+package: perl-protocol-websocket-0.26-1-x86_64.emperor.tar.zst, 27069 bytes, 29 files

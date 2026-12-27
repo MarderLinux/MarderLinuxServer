@@ -1,0 +1,4 @@
+status: ok
+version: 1.04-1
+package: perl-string-shellquote-1.04-1-x86_64.emperor.tar.zst, 7389 bytes, 5 files
+program: /usr/bin/shell-quote --version gives 0: shell-quote version 1.3

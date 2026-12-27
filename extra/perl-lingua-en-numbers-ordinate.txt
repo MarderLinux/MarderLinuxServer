@@ -1,0 +1,3 @@
+status: ok
+version: 1.05-1
+package: perl-lingua-en-numbers-ordinate-1.05-1-x86_64.emperor.tar.zst, 10402 bytes, 3 files

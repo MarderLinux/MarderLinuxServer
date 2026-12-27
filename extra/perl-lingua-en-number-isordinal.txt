@@ -1,0 +1,3 @@
+status: ok
+version: 0.05-1
+package: perl-lingua-en-number-isordinal-0.05-1-x86_64.emperor.tar.zst, 9765 bytes, 3 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.31-1
+package: perl-syntax-keyword-try-0.31-1-x86_64.emperor.tar.zst, 26885 bytes, 7 files

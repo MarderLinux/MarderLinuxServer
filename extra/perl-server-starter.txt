@@ -1,0 +1,4 @@
+status: ok
+version: 0.35-1
+package: perl-server-starter-0.35-1-x86_64.emperor.tar.zst, 16610 bytes, 6 files
+program: /usr/bin/start_server --version gives 0: 0.35

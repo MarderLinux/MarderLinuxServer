@@ -1,0 +1,3 @@
+status: ok
+version: 2.3-1
+package: perl-linux-inotify2-2.3-1-x86_64.emperor.tar.zst, 13228 bytes, 4 files

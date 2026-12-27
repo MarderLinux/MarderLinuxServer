@@ -1,0 +1,5 @@
+status: ok
+version: 7.00-1
+package: perl-date-manip-7.00-1-x86_64.emperor.tar.zst, 891878 bytes, 897 files
+program: /usr/bin/dm_date --version gives 255: usage: dm_date OPTIONS
+program: /usr/bin/dm_zdump --version gives 255: ERROR: Date::Manip unable to determine Time Zone.  GMT will be used. at /usr/bin/dm_zdump line 109.

@@ -1,0 +1,15 @@
+status: ok
+version: 12.10.0-6
+package: libvirt-12.10.0-6-x86_64.emperor.tar.zst, 8812386 bytes, 432 files
+program: /usr/bin/libvirtd --version gives 0: /usr/bin/libvirtd (libvirt) 12.10.0
+program: /usr/bin/virsh --version gives 0: 12.10.0
+program: /usr/bin/virt-admin --version gives 0: 12.10.0
+program: /usr/bin/virt-pki-query-dn --version gives 0: 12.10.0
+program: /usr/bin/virt-pki-validate --version gives 0: 12.10.0
+program: /usr/bin/virt-qemu-qmp-proxy --version gives 127: chroot: failed to run command '/usr/bin/virt-qemu-qmp-proxy': No such file or directory (os error 2)
+program: /usr/bin/virt-qemu-run --version gives 1: /usr/bin/virt-qemu-run: option parsing failed: Unknown option --version
+program: /usr/bin/virt-qemu-sev-validate --version gives 127: chroot: failed to run command '/usr/bin/virt-qemu-sev-validate': No such file or directory (os error 2)
+program: /usr/bin/virt-ssh-helper --version gives 0: /usr/bin/virt-ssh-helper (libvirt) 12.10.0
+program: /usr/bin/virt-xml-validate --version gives 127: /usr/bin/virt-xml-validate: line 42: cat: command not found
+program: /usr/bin/virtlockd --version gives 0: /usr/bin/virtlockd (libvirt) 12.10.0
+program: /usr/bin/virtlogd --version gives 0: /usr/bin/virtlogd (libvirt) 12.10.0

@@ -1,0 +1,4 @@
+status: ok
+version: 5.07-1
+package: perl-html-tree-5.07-1-x86_64.emperor.tar.zst, 135809 bytes, 21 files
+program: /usr/bin/htmltree --version gives 0: 

@@ -1,0 +1,3 @@
+status: ok
+version: 0.29-1
+package: perl-bytes-random-secure-0.29-1-x86_64.emperor.tar.zst, 17358 bytes, 3 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.007-1
+package: perl-bareword-filehandles-0.007-1-x86_64.emperor.tar.zst, 13046 bytes, 4 files

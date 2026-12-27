@@ -1,0 +1,3 @@
+status: ok
+version: 0.03-1
+package: perl-url-encode-0.03-1-x86_64.emperor.tar.zst, 6177 bytes, 5 files

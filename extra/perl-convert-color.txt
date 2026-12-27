@@ -1,0 +1,3 @@
+status: ok
+version: 0.18-1
+package: perl-convert-color-0.18-1-x86_64.emperor.tar.zst, 23981 bytes, 22 files

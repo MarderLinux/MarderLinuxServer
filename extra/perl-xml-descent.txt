@@ -1,0 +1,3 @@
+status: ok
+version: 1.04-1
+package: perl-xml-descent-1.04-1-x86_64.emperor.tar.zst, 9307 bytes, 3 files

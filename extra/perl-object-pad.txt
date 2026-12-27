@@ -1,0 +1,3 @@
+status: ok
+version: 0.825-1
+package: perl-object-pad-0.825-1-x86_64.emperor.tar.zst, 114294 bytes, 20 files

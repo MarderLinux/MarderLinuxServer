@@ -1,0 +1,5 @@
+status: ok
+version: 1.1004-1
+package: perl-module-cpanfile-1.1004-1-x86_64.emperor.tar.zst, 20419 bytes, 15 files
+program: /usr/bin/cpanfile-dump --version gives 2: Unknown option: version
+program: /usr/bin/mymeta-cpanfile --version gives 2: Unknown option: version

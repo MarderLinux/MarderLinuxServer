@@ -1,0 +1,3 @@
+status: ok
+version: 0.24-1
+package: perl-uri-db-0.24-1-x86_64.emperor.tar.zst, 12763 bytes, 53 files

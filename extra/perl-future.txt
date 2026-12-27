@@ -1,0 +1,3 @@
+status: ok
+version: 0.54-1
+package: perl-future-0.54-1-x86_64.emperor.tar.zst, 53560 bytes, 16 files

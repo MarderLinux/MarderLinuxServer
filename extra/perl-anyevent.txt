@@ -1,0 +1,3 @@
+status: ok
+version: 7.17-1
+package: perl-anyevent-7.17-1-x86_64.emperor.tar.zst, 258438 bytes, 62 files

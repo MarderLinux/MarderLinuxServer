@@ -1,0 +1,3 @@
+status: ok
+version: 1.60-1
+package: perl-test-www-mechanize-1.60-1-x86_64.emperor.tar.zst, 18934 bytes, 3 files

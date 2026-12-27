@@ -1,0 +1,3 @@
+status: ok
+version: 0.23-1
+package: perl-cgi-emulate-psgi-0.23-1-x86_64.emperor.tar.zst, 12440 bytes, 5 files

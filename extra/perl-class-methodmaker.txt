@@ -1,0 +1,3 @@
+status: ok
+version: 2.25-1
+package: perl-class-methodmaker-2.25-1-x86_64.emperor.tar.zst, 164744 bytes, 890 files

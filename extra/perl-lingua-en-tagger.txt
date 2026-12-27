@@ -1,0 +1,3 @@
+status: ok
+version: 0.31-1
+package: perl-lingua-en-tagger-0.31-1-x86_64.emperor.tar.zst, 555979 bytes, 8 files

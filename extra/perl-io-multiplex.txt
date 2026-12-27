@@ -1,0 +1,3 @@
+status: ok
+version: 1.16-1
+package: perl-io-multiplex-1.16-1-x86_64.emperor.tar.zst, 12003 bytes, 3 files

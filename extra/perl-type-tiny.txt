@@ -1,0 +1,3 @@
+status: ok
+version: 2.010001-1
+package: perl-type-tiny-2.010001-1-x86_64.emperor.tar.zst, 237880 bytes, 130 files

@@ -1,0 +1,3 @@
+status: ok
+version: 1.002001-1
+package: perl-data-printer-1.002001-1-x86_64.emperor.tar.zst, 81317 bytes, 49 files

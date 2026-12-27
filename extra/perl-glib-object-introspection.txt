@@ -1,0 +1,4 @@
+status: ok
+version: 0.052-1
+package: perl-glib-object-introspection-0.052-1-x86_64.emperor.tar.zst, 74959 bytes, 7 files
+program: /usr/bin/perli11ndoc --version gives 2: Can't locate XML/LibXML.pm in @INC (you may need to install the XML::LibXML module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/ven

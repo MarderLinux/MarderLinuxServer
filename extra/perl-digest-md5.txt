@@ -1,0 +1,40 @@
+status: failed
+version: 2.59-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Checking if your kit is complete...
+Looks good
+Generating a Unix-style Makefile
+Writing Makefile for Digest::MD5
+Writing MYMETA.yml and MYMETA.json
+Running Mkbootstrap for MD5 ()
+"/usr/bin/perl" "/usr/lib/perl5/core_perl/ExtUtils/xsubpp" -noprototypes -typemap '/usr/lib/perl5/core_perl/ExtUtils/typemap' -typemap '/build/work/perl-digest-md5/build/typemap'  MD5.xs > MD5.xsc
+chmod 644 "MD5.bs"
+"/usr/bin/perl" -MExtUtils::Command::MM -e 'cp_nonempty' -- MD5.bs blib/arch/auto/Digest/MD5/MD5.bs 644
+cp MD5.pm blib/lib/Digest/MD5.pm
+mv MD5.xsc MD5.c
+cc -c   -D_REENTRANT -D_GNU_SOURCE -fwrapv -fno-strict-aliasing -pipe -fstack-protector-strong -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_FORTIFY_SOURCE=2 -O2   -DVERSION=\"2.59\" -DXS_VERSION=\"2.59\" -fPIC "-I/usr/lib/perl5/core_perl/CORE"   MD5.c
+rm -f blib/arch/auto/Digest/MD5/MD5.so
+cc  -shared -O2 -fstack-protector-strong  MD5.o  -o blib/arch/auto/Digest/MD5/MD5.so  \
+      \
+  
+chmod 755 blib/arch/auto/Digest/MD5/MD5.so
+Manifying 1 pod document
+"/usr/bin/perl" -MExtUtils::Command::MM -e 'cp_nonempty' -- MD5.bs blib/arch/auto/Digest/MD5/MD5.bs 644
+Manifying 1 pod document
+Files found in blib/arch: installing files in blib/lib into architecture dependent library tree
+Installing /build/work/perl-digest-md5/stage/usr/lib/perl5/vendor_perl/auto/Digest/MD5/MD5.so
+Installing /build/work/perl-digest-md5/stage/usr/lib/perl5/vendor_perl/Digest/MD5.pm
+Installing /build/work/perl-digest-md5/stage/usr/share/man/man3/Digest::MD5.3
+/build/output/perl-digest-md5-2.59-1-x86_64.emperor.tar.zst
+== test in a clean system
+  perl 5.44.0-1
+  perl-digest-md5 2.59-1
+2 packages, 16.0 MB to fetch at most
+emperor: /usr/share/man/man3/Digest::MD5.3 belongs to perl and perl-digest-md5
+emperor: nothing was changed

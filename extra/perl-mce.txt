@@ -1,0 +1,3 @@
+status: ok
+version: 1.904-1
+package: perl-mce-1.904-1-x86_64.emperor.tar.zst, 176139 bytes, 74 files

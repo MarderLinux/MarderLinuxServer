@@ -1,0 +1,3 @@
+status: ok
+version: 1.07-1
+package: perl-font-ttf-1.07-1-x86_64.emperor.tar.zst, 227782 bytes, 158 files

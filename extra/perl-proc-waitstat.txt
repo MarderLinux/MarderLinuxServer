@@ -1,0 +1,3 @@
+status: ok
+version: 1.00-1
+package: perl-proc-waitstat-1.00-1-x86_64.emperor.tar.zst, 3952 bytes, 3 files

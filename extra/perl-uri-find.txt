@@ -1,0 +1,4 @@
+status: ok
+version: 20160806-1
+package: perl-uri-find-20160806-1-x86_64.emperor.tar.zst, 22102 bytes, 7 files
+program: /usr/bin/urifind --version gives 0: Unknown option: version

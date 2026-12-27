@@ -1,0 +1,3 @@
+status: ok
+version: 0.15-1
+package: perl-class-trigger-0.15-1-x86_64.emperor.tar.zst, 12798 bytes, 3 files

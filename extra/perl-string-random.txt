@@ -1,0 +1,3 @@
+status: ok
+version: 0.32-1
+package: perl-string-random-0.32-1-x86_64.emperor.tar.zst, 16148 bytes, 3 files

@@ -1,0 +1,28 @@
+status: failed
+version: 1.50-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Checking if your kit is complete...
+Looks good
+Generating a Unix-style Makefile
+Writing Makefile for Carp
+Writing MYMETA.yml and MYMETA.json
+cp lib/Carp.pm blib/lib/Carp.pm
+cp lib/Carp/Heavy.pm blib/lib/Carp/Heavy.pm
+Manifying 1 pod document
+Manifying 1 pod document
+Installing /build/work/perl-carp/stage/usr/lib/perl5/vendor_perl/Carp.pm
+Installing /build/work/perl-carp/stage/usr/lib/perl5/vendor_perl/Carp/Heavy.pm
+Installing /build/work/perl-carp/stage/usr/share/man/man3/Carp.3
+/build/output/perl-carp-1.50-1-x86_64.emperor.tar.zst
+== test in a clean system
+  perl 5.44.0-1
+  perl-carp 1.50-1
+2 packages, 16.0 MB to fetch at most
+emperor: /usr/share/man/man3/Carp.3 belongs to perl and perl-carp
+emperor: nothing was changed

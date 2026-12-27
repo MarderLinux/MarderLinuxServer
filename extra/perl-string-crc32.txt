@@ -1,0 +1,3 @@
+status: ok
+version: 2.100-1
+package: perl-string-crc32-2.100-1-x86_64.emperor.tar.zst, 7235 bytes, 5 files

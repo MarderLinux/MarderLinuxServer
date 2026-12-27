@@ -1,0 +1,3 @@
+status: ok
+version: 0.165-1
+package: perl-color-ansi-util-0.165-1-x86_64.emperor.tar.zst, 15180 bytes, 3 files

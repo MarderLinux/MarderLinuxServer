@@ -1,0 +1,3 @@
+status: ok
+version: 0.16-1
+package: perl-javascript-minifier-xs-0.16-1-x86_64.emperor.tar.zst, 18763 bytes, 4 files

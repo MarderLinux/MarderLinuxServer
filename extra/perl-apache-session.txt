@@ -1,0 +1,3 @@
+status: ok
+version: 1.94-1
+package: perl-apache-session-1.94-1-x86_64.emperor.tar.zst, 32193 bytes, 60 files

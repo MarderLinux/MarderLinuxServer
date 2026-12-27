@@ -1,0 +1,3 @@
+status: ok
+version: 0.88-1
+package: perl-archive-extract-0.88-1-x86_64.emperor.tar.zst, 17668 bytes, 3 files

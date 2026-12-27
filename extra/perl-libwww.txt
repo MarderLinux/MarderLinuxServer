@@ -1,0 +1,7 @@
+status: ok
+version: 6.83-1
+package: perl-libwww-6.83-1-x86_64.emperor.tar.zst, 103860 bytes, 45 files
+program: /usr/bin/lwp-download --version gives 0: Unknown option: version
+program: /usr/bin/lwp-dump --version gives 2: Unknown option: version
+program: /usr/bin/lwp-mirror --version gives 255: Unknown option: version
+program: /usr/bin/lwp-request --version gives 255: Unknown option: version

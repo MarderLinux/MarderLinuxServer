@@ -1,0 +1,3 @@
+status: ok
+version: 1.43-1
+package: perl-set-object-1.43-1-x86_64.emperor.tar.zst, 37756 bytes, 8 files

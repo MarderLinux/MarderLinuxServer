@@ -1,0 +1,3 @@
+status: ok
+version: 0.910.0-1
+package: perl-yaml-libyaml-0.910.0-1-x86_64.emperor.tar.zst, 101839 bytes, 10 files

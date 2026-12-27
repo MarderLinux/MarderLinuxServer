@@ -1,0 +1,3 @@
+status: ok
+version: 0.04-1
+package: perl-async-mergepoint-0.04-1-x86_64.emperor.tar.zst, 11569 bytes, 3 files

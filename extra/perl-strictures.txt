@@ -1,0 +1,3 @@
+status: ok
+version: 2.000006-1
+package: perl-strictures-2.000006-1-x86_64.emperor.tar.zst, 15455 bytes, 5 files

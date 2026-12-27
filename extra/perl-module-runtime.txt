@@ -1,0 +1,3 @@
+status: ok
+version: 0.018-1
+package: perl-module-runtime-0.018-1-x86_64.emperor.tar.zst, 16243 bytes, 3 files

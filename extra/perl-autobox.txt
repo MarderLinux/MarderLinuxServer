@@ -1,0 +1,3 @@
+status: ok
+version: 3.0.2-1
+package: perl-autobox-3.0.2-1-x86_64.emperor.tar.zst, 25846 bytes, 6 files

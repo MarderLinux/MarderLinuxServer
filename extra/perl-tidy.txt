@@ -1,0 +1,4 @@
+status: ok
+version: 20260705-1
+package: perl-tidy-20260705-1-x86_64.emperor.tar.zst, 716920 bytes, 19 files
+program: /usr/bin/perltidy --version gives 0: This is perltidy, v20260705

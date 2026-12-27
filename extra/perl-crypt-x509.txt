@@ -1,0 +1,3 @@
+status: ok
+version: 0.55-1
+package: perl-crypt-x509-0.55-1-x86_64.emperor.tar.zst, 14841 bytes, 3 files

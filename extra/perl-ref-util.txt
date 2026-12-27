@@ -1,0 +1,3 @@
+status: ok
+version: 0.204-1
+package: perl-ref-util-0.204-1-x86_64.emperor.tar.zst, 9566 bytes, 5 files

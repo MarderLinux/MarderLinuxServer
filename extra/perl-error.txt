@@ -1,0 +1,3 @@
+status: ok
+version: 0.17030-1
+package: perl-error-0.17030-1-x86_64.emperor.tar.zst, 21143 bytes, 5 files

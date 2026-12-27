@@ -1,0 +1,3 @@
+status: ok
+version: 6.13-1
+package: perl-html-form-6.13-1-x86_64.emperor.tar.zst, 25145 bytes, 19 files

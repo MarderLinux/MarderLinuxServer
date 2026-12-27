@@ -1,0 +1,3 @@
+status: ok
+version: 0.002-1
+package: perl-match-simple-xs-0.002-1-x86_64.emperor.tar.zst, 15101 bytes, 5 files

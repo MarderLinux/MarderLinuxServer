@@ -1,0 +1,3 @@
+status: ok
+version: 2.44-1
+package: perl-http-lite-2.44-1-x86_64.emperor.tar.zst, 17669 bytes, 3 files

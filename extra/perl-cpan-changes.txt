@@ -1,0 +1,4 @@
+status: ok
+version: 0.500005-1
+package: perl-cpan-changes-0.500005-1-x86_64.emperor.tar.zst, 24775 bytes, 18 files
+program: /usr/bin/tidy_changelog --version gives 1: Unknown option: version

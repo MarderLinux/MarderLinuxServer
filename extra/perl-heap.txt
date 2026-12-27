@@ -1,0 +1,3 @@
+status: ok
+version: 0.80-1
+package: perl-heap-0.80-1-x86_64.emperor.tar.zst, 15370 bytes, 23 files

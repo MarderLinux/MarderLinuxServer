@@ -1,0 +1,3 @@
+status: ok
+version: 0.141-1
+package: perl-log-any-adapter-screen-0.141-1-x86_64.emperor.tar.zst, 12996 bytes, 3 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.009-1
+package: perl-crypt-sysrandom-0.009-1-x86_64.emperor.tar.zst, 10137 bytes, 3 files

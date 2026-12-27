@@ -1,0 +1,4 @@
+status: ok
+version: 1.58-1
+package: perl-log-log4perl-1.58-1-x86_64.emperor.tar.zst, 186855 bytes, 105 files
+program: /usr/bin/l4p-tmpl --version gives 0: log4perl.category = WARN, Logfile

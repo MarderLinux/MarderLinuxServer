@@ -1,0 +1,3 @@
+status: ok
+version: 1.21-1
+package: perl-module-install-1.21-1-x86_64.emperor.tar.zst, 90297 bytes, 57 files

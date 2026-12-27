@@ -1,0 +1,4 @@
+status: ok
+version: 1.00-1
+package: perl-locale-maketext-lexicon-1.00-1-x86_64.emperor.tar.zst, 39428 bytes, 37 files
+program: /usr/bin/xgettext.pl --version gives 0: Unknown option: version

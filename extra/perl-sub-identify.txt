@@ -1,0 +1,3 @@
+status: ok
+version: 0.14-1
+package: perl-sub-identify-0.14-1-x86_64.emperor.tar.zst, 7223 bytes, 4 files

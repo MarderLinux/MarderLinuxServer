@@ -1,0 +1,6 @@
+status: ok
+version: 1.52-1
+package: perl-devel-cover-1.52-1-x86_64.emperor.tar.zst, 135580 bytes, 99 files
+program: /usr/bin/cover --version gives 0: /usr/bin/cover version 1.52
+program: /usr/bin/cpancover --version gives 2: Can't locate JSON/MaybeXS.pm in @INC (you may need to install the JSON::MaybeXS module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5
+program: /usr/bin/gcov2perl --version gives 0: /usr/bin/gcov2perl version 1.52

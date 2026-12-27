@@ -1,0 +1,3 @@
+status: ok
+version: 1.46-1
+package: perl-curses-1.46-1-x86_64.emperor.tar.zst, 70041 bytes, 4 files

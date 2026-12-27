@@ -1,0 +1,3 @@
+status: ok
+version: 0.049-1
+package: perl-ipc-run3-0.049-1-x86_64.emperor.tar.zst, 16953 bytes, 13 files

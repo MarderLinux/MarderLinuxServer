@@ -1,0 +1,6 @@
+status: ok
+version: 1.656-1
+package: perl-dbi-1.656-1-x86_64.emperor.tar.zst, 650177 bytes, 120 files
+program: /usr/bin/dbilogstrip --version gives 0: Can't open --version: No such file or directory at /usr/bin/dbilogstrip line 40.
+program: /usr/bin/dbiprof --version gives 1: dbiprof 1.000000
+program: /usr/bin/dbiproxy --version gives 2: Can't locate RPC/PlServer.pm in @INC (you may need to install the RPC::PlServer module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5

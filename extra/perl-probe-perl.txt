@@ -1,0 +1,3 @@
+status: ok
+version: 0.03-1
+package: perl-probe-perl-0.03-1-x86_64.emperor.tar.zst, 11696 bytes, 3 files

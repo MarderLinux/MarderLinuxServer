@@ -1,0 +1,23 @@
+status: failed
+version: 0.44-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Created MYMETA.yml and MYMETA.json
+Creating new 'Build' script for 'IO-Socket-IP' version '0.44'
+Building IO-Socket-IP
+Building IO-Socket-IP
+Installing /build/work/perl-io-socket-ip/stage/usr/lib/perl5/vendor_perl/IO/Socket/IP.pm
+Installing /build/work/perl-io-socket-ip/stage/usr/share/man/man3/IO::Socket::IP.3
+/build/output/perl-io-socket-ip-0.44-1-x86_64.emperor.tar.zst
+== test in a clean system
+  perl 5.44.0-1
+  perl-module-build 0.4234-1
+  perl-io-socket-ip 0.44-1
+3 packages, 16.0 MB to fetch at most
+emperor: /usr/share/man/man3/IO::Socket::IP.3 belongs to perl and perl-io-socket-ip
+emperor: nothing was changed

@@ -1,0 +1,3 @@
+status: ok
+version: 2.18-1
+package: perl-devel-symdump-2.18-1-x86_64.emperor.tar.zst, 8019 bytes, 4 files

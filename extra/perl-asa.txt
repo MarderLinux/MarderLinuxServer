@@ -1,0 +1,3 @@
+status: ok
+version: 1.04-1
+package: perl-asa-1.04-1-x86_64.emperor.tar.zst, 11317 bytes, 3 files

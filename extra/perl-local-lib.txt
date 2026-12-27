@@ -1,0 +1,3 @@
+status: ok
+version: 2.000029-1
+package: perl-local-lib-2.000029-1-x86_64.emperor.tar.zst, 39464 bytes, 9 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.010-1
+package: perl-perlio-utf8_strict-0.010-1-x86_64.emperor.tar.zst, 14775 bytes, 4 files

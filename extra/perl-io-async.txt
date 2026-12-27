@@ -1,0 +1,3 @@
+status: ok
+version: 0.805-1
+package: perl-io-async-0.805-1-x86_64.emperor.tar.zst, 153292 bytes, 75 files

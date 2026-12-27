@@ -1,0 +1,3 @@
+status: ok
+version: 0.56-1
+package: perl-memoize-expirelru-0.56-1-x86_64.emperor.tar.zst, 12836 bytes, 6 files

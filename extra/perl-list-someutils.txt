@@ -1,0 +1,3 @@
+status: ok
+version: 0.59-1
+package: perl-list-someutils-0.59-1-x86_64.emperor.tar.zst, 23025 bytes, 5 files

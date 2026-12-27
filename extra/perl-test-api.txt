@@ -1,0 +1,3 @@
+status: ok
+version: 0.010-1
+package: perl-test-api-0.010-1-x86_64.emperor.tar.zst, 9144 bytes, 3 files

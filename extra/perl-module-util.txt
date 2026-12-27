@@ -1,0 +1,4 @@
+status: ok
+version: 1.09-1
+package: perl-module-util-1.09-1-x86_64.emperor.tar.zst, 9089 bytes, 6 files
+program: /usr/bin/pm_which --version gives 0: pm_which 1.02

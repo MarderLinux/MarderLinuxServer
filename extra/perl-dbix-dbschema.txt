@@ -1,0 +1,3 @@
+status: ok
+version: 0.47-1
+package: perl-dbix-dbschema-0.47-1-x86_64.emperor.tar.zst, 29438 bytes, 24 files

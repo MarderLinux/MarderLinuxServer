@@ -1,0 +1,4 @@
+status: ok
+version: 1.67-1
+package: perl-pod-parser-1.67-1-x86_64.emperor.tar.zst, 59282 bytes, 15 files
+program: /usr/bin/podselect --version gives 2: Unknown option: version

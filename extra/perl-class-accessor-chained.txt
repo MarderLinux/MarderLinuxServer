@@ -1,0 +1,3 @@
+status: ok
+version: 0.01-1
+package: perl-class-accessor-chained-0.01-1-x86_64.emperor.tar.zst, 3079 bytes, 5 files

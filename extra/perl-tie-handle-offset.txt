@@ -1,0 +1,3 @@
+status: ok
+version: 0.004-1
+package: perl-tie-handle-offset-0.004-1-x86_64.emperor.tar.zst, 7831 bytes, 5 files

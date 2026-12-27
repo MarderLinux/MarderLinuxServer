@@ -1,0 +1,8 @@
+status: ok
+version: 1.064-1
+package: perl-par-packer-1.064-1-x86_64.emperor.tar.zst, 3316865 bytes, 34 files
+program: /usr/bin/par.pl --version gives 2: par.pl: Can't open perl script "--version": No such file or directory
+program: /usr/bin/parl --version gives 255: /usr/bin/parl: private subdirectory /tmp/par-726f6f74 is unsafe (please remove it and retry your operation)
+program: /usr/bin/parldyn --version gives 17: /usr/bin/parldyn: private subdirectory /tmp/par-726f6f74 is unsafe (please remove it and retry your operation)
+program: /usr/bin/pp --version gives 0: PAR Packager, version 1.064 (PAR version 1.021)
+program: /usr/bin/tkpp --version gives 0: You have to install these modules : 

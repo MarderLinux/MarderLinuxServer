@@ -1,0 +1,3 @@
+status: ok
+version: 1.08-1
+package: perl-test-taint-1.08-1-x86_64.emperor.tar.zst, 7641 bytes, 4 files

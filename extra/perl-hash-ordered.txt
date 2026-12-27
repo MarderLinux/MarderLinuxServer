@@ -1,0 +1,3 @@
+status: ok
+version: 0.014-1
+package: perl-hash-ordered-0.014-1-x86_64.emperor.tar.zst, 21430 bytes, 5 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.22-1
+package: perl-file-fcntllock-0.22-1-x86_64.emperor.tar.zst, 16697 bytes, 16 files

@@ -1,0 +1,3 @@
+status: ok
+version: 1.282-1
+package: perl-cgi-simple-1.282-1-x86_64.emperor.tar.zst, 66981 bytes, 9 files

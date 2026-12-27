@@ -1,0 +1,3 @@
+status: ok
+version: 3.010-1
+package: perl-email-abstract-3.010-1-x86_64.emperor.tar.zst, 15259 bytes, 15 files

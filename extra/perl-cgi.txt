@@ -1,0 +1,3 @@
+status: ok
+version: 5.02-1
+package: perl-cgi-5.02-1-x86_64.emperor.tar.zst, 123611 bytes, 19 files

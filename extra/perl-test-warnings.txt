@@ -1,0 +1,3 @@
+status: ok
+version: 0.038-1
+package: perl-test-warnings-0.038-1-x86_64.emperor.tar.zst, 17284 bytes, 5 files

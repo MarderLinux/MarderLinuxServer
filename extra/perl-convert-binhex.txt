@@ -1,0 +1,5 @@
+status: ok
+version: 1.125-1
+package: perl-convert-binhex-1.125-1-x86_64.emperor.tar.zst, 28006 bytes, 8 files
+program: /usr/bin/binhex.pl --version gives 255: Value of <HANDLE> construct can be "0"; test with defined() at /usr/bin/binhex.pl line 85.
+program: /usr/bin/debinhex.pl --version gives 255: /usr/bin/debinhex.pl version 1.125 calling Getopt::Std::getopts (version 1.15 [paranoid]),

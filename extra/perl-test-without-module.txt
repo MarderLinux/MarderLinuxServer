@@ -1,0 +1,3 @@
+status: ok
+version: 0.23-1
+package: perl-test-without-module-0.23-1-x86_64.emperor.tar.zst, 7070 bytes, 3 files

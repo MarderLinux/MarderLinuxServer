@@ -1,0 +1,3 @@
+status: ok
+version: 1.008-1
+package: perl-email-date-format-1.008-1-x86_64.emperor.tar.zst, 10103 bytes, 3 files

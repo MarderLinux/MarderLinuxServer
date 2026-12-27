@@ -1,0 +1,8 @@
+status: ok
+version: 3.55-1
+package: perl-xml-twig-3.55-1-x86_64.emperor.tar.zst, 152495 bytes, 15 files
+program: /usr/bin/xml_grep --version gives 0: /usr/bin/xml_grep version 0.9
+program: /usr/bin/xml_merge --version gives 0: 
+program: /usr/bin/xml_pp --version gives 255: usage: /usr/bin/xml_pp [-v] [-i<extension>] [-s (none|nsgmls|nice|indented|indented_close_tag|indented_c|wrapped|record_c|record|cvs|indented_a)] [-p 
+program: /usr/bin/xml_spellcheck --version gives 0: /usr/bin/xml_spellcheck version 0.02
+program: /usr/bin/xml_split --version gives 0: 

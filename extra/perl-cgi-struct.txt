@@ -1,0 +1,3 @@
+status: ok
+version: 1.21-1
+package: perl-cgi-struct-1.21-1-x86_64.emperor.tar.zst, 10235 bytes, 3 files

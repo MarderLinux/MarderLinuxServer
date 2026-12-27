@@ -1,0 +1,3 @@
+status: ok
+version: 0.014-1
+package: perl-const-fast-0.014-1-x86_64.emperor.tar.zst, 10445 bytes, 3 files

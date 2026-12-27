@@ -1,0 +1,3 @@
+status: ok
+version: 6.17-1
+package: perl-http-daemon-6.17-1-x86_64.emperor.tar.zst, 21339 bytes, 3 files

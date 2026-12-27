@@ -1,0 +1,3 @@
+status: ok
+version: 0.06-1
+package: perl-html-rewriteattributes-0.06-1-x86_64.emperor.tar.zst, 7480 bytes, 7 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.05-1
+package: perl-xml-tokeparser-0.05-1-x86_64.emperor.tar.zst, 11393 bytes, 3 files

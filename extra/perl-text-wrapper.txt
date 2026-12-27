@@ -1,0 +1,3 @@
+status: ok
+version: 1.05-1
+package: perl-text-wrapper-1.05-1-x86_64.emperor.tar.zst, 11306 bytes, 3 files

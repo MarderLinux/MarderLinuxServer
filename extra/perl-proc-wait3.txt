@@ -1,0 +1,3 @@
+status: ok
+version: 0.05-1
+package: perl-proc-wait3-0.05-1-x86_64.emperor.tar.zst, 12492 bytes, 4 files

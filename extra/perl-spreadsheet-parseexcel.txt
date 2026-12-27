@@ -1,0 +1,3 @@
+status: ok
+version: 0.66-1
+package: perl-spreadsheet-parseexcel-0.66-1-x86_64.emperor.tar.zst, 62850 bytes, 31 files

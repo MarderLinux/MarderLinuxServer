@@ -1,0 +1,3 @@
+status: ok
+version: 0.10014-1
+package: perl-class-accessor-grouped-0.10014-1-x86_64.emperor.tar.zst, 15011 bytes, 3 files

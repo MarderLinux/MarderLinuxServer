@@ -1,0 +1,3 @@
+status: ok
+version: 1.06-1
+package: perl-task-weaken-1.06-1-x86_64.emperor.tar.zst, 9741 bytes, 3 files

@@ -1,0 +1,4 @@
+status: ok
+version: 0.5-1
+package: perl-net-rblclient-0.5-1-x86_64.emperor.tar.zst, 8968 bytes, 5 files
+program: /usr/bin/spamalyze --version gives 2: Can't locate Net/DNS/Packet.pm in @INC (you may need to install the Net::DNS::Packet module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/

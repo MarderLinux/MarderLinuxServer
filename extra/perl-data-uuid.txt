@@ -1,0 +1,3 @@
+status: ok
+version: 1.227-1
+package: perl-data-uuid-1.227-1-x86_64.emperor.tar.zst, 14143 bytes, 4 files

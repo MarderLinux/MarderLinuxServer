@@ -1,0 +1,3 @@
+status: ok
+version: 0.44-1
+package: perl-xs-parse-sublike-0.44-1-x86_64.emperor.tar.zst, 47622 bytes, 10 files

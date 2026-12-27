@@ -1,0 +1,3 @@
+status: ok
+version: 0.009004-1
+package: perl-devel-confess-0.009004-1-x86_64.emperor.tar.zst, 13451 bytes, 7 files

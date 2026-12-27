@@ -1,0 +1,33 @@
+status: failed
+version: 2.58-1
+failed at: test in a clean system
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+
+Checking if your kit is complete...
+Looks good
+Generating a Unix-style Makefile
+Writing Makefile for Getopt::Long
+Writing MYMETA.yml and MYMETA.json
+cp lib/newgetopt.pl blib/lib/newgetopt.pl
+cp lib/Getopt/Long.pm blib/lib/Getopt/Long.pm
+cp lib/Getopt/Long/Parser.pm blib/lib/Getopt/Long/Parser.pm
+Manifying 2 pod documents
+Manifying 2 pod documents
+Installing /build/work/perl-getopt-long/stage/usr/lib/perl5/vendor_perl/newgetopt.pl
+Installing /build/work/perl-getopt-long/stage/usr/lib/perl5/vendor_perl/Getopt/Long.pm
+Installing /build/work/perl-getopt-long/stage/usr/lib/perl5/vendor_perl/Getopt/Long/Parser.pm
+Installing /build/work/perl-getopt-long/stage/usr/share/man/man3/Getopt::Long::Parser.3
+Installing /build/work/perl-getopt-long/stage/usr/share/man/man3/Getopt::Long.3
+/build/output/perl-getopt-long-2.58-1-x86_64.emperor.tar.zst
+== test in a clean system
+  perl 5.44.0-1
+  perl-getopt-long 2.58-1
+2 packages, 16.0 MB to fetch at most
+emperor: /usr/share/man/man3/Getopt::Long.3 belongs to perl and perl-getopt-long
+emperor: /usr/share/man/man3/Getopt::Long::Parser.3 belongs to perl and perl-getopt-long
+emperor: nothing was changed

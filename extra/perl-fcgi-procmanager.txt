@@ -1,0 +1,3 @@
+status: ok
+version: 0.28-1
+package: perl-fcgi-procmanager-0.28-1-x86_64.emperor.tar.zst, 20089 bytes, 5 files

@@ -1,0 +1,3 @@
+status: ok
+version: 1.905-1
+package: perl-lingua-en-inflect-1.905-1-x86_64.emperor.tar.zst, 37985 bytes, 3 files

@@ -1,0 +1,3 @@
+status: ok
+version: 2.07-1
+package: perl-devel-caller-2.07-1-x86_64.emperor.tar.zst, 7282 bytes, 4 files

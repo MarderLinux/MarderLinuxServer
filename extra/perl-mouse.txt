@@ -1,0 +1,3 @@
+status: ok
+version: 2.6.2-1
+package: perl-mouse-2.6.2-1-x86_64.emperor.tar.zst, 112150 bytes, 62 files

@@ -1,0 +1,4 @@
+status: ok
+version: 1.47-1
+package: perl-term-readline-gnu-1.47-1-x86_64.emperor.tar.zst, 75037 bytes, 54 files
+program: /usr/bin/perlsh --version gives 127: chroot: failed to run command '/usr/bin/perlsh': No such file or directory (os error 2)

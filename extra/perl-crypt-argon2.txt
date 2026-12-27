@@ -1,0 +1,4 @@
+status: ok
+version: 0.033-1
+package: perl-crypt-argon2-0.033-1-x86_64.emperor.tar.zst, 42281 bytes, 6 files
+program: /usr/bin/argon2-calibrate --version gives 255: What type of hash? [argon2id] Use of uninitialized value $ans in scalar chomp at /usr/bin/argon2-calibrate line 18.

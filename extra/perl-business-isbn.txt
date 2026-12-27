@@ -1,0 +1,3 @@
+status: ok
+version: 3.014-1
+package: perl-business-isbn-3.014-1-x86_64.emperor.tar.zst, 14213 bytes, 7 files

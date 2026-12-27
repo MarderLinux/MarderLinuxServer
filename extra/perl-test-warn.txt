@@ -1,0 +1,3 @@
+status: ok
+version: 0.37-1
+package: perl-test-warn-0.37-1-x86_64.emperor.tar.zst, 8566 bytes, 3 files

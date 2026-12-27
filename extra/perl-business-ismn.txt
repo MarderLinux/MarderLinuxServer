@@ -1,0 +1,3 @@
+status: ok
+version: 1.205-1
+package: perl-business-ismn-1.205-1-x86_64.emperor.tar.zst, 11898 bytes, 5 files

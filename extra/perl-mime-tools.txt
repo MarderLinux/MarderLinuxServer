@@ -1,0 +1,3 @@
+status: ok
+version: 5.522-1
+package: perl-mime-tools-5.522-1-x86_64.emperor.tar.zst, 120288 bytes, 45 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.3-1
+package: perl-getopt-tabular-0.3-1-x86_64.emperor.tar.zst, 28386 bytes, 4 files

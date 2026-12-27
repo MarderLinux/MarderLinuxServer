@@ -1,0 +1,3 @@
+status: ok
+version: 0.21-1
+package: perl-spreadsheet-xlsx-0.21-1-x86_64.emperor.tar.zst, 24512 bytes, 7 files

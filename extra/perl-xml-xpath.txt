@@ -1,0 +1,4 @@
+status: ok
+version: 1.49-1
+package: perl-xml-xpath-1.49-1-x86_64.emperor.tar.zst, 44689 bytes, 41 files
+program: /usr/bin/xpath --version gives 127: chroot: failed to run command '/usr/bin/xpath': No such file or directory (os error 2)

@@ -1,0 +1,12 @@
+status: failed
+version: 0.05-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+Can't locate inc/Module/Install.pm in @INC (you may need to install the inc::Module::Install module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/vendor_perl /usr/lib/perl5/core_perl) at Makefile.PL line 1.
+BEGIN failed--compilation aborted at Makefile.PL line 1.
+emperor-build: perl-symbol-global-name: build failed

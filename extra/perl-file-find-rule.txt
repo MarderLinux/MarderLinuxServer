@@ -1,0 +1,4 @@
+status: ok
+version: 0.35-1
+package: perl-file-find-rule-0.35-1-x86_64.emperor.tar.zst, 14551 bytes, 9 files
+program: /usr/bin/findrule --version gives 2: unknown option '-version'

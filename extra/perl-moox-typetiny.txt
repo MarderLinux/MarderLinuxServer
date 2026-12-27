@@ -1,0 +1,3 @@
+status: ok
+version: 0.002003-1
+package: perl-moox-typetiny-0.002003-1-x86_64.emperor.tar.zst, 10106 bytes, 4 files

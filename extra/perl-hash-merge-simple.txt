@@ -1,0 +1,3 @@
+status: ok
+version: 0.052-1
+package: perl-hash-merge-simple-0.052-1-x86_64.emperor.tar.zst, 11007 bytes, 3 files

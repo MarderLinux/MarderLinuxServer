@@ -1,0 +1,3 @@
+status: ok
+version: 0.41-1
+package: perl-crypt-openssl-rsa-0.41-1-x86_64.emperor.tar.zst, 33901 bytes, 4 files

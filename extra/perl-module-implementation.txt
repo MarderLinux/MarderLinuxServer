@@ -1,0 +1,3 @@
+status: ok
+version: 0.09-1
+package: perl-module-implementation-0.09-1-x86_64.emperor.tar.zst, 8325 bytes, 3 files

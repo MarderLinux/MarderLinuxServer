@@ -1,0 +1,3 @@
+status: ok
+version: 1.0-1
+package: perl-sql-abstract-pg-1.0-1-x86_64.emperor.tar.zst, 9275 bytes, 3 files

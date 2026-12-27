@@ -1,0 +1,3 @@
+status: ok
+version: 2.38-1
+package: perl-term-readkey-2.38-1-x86_64.emperor.tar.zst, 19697 bytes, 4 files

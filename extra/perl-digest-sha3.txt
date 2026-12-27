@@ -1,0 +1,4 @@
+status: ok
+version: 1.05-1
+package: perl-digest-sha3-1.05-1-x86_64.emperor.tar.zst, 26016 bytes, 6 files
+program: /usr/bin/sha3sum --version gives 0: 1.05

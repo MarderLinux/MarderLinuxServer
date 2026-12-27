@@ -1,0 +1,3 @@
+status: ok
+version: 1.16-1
+package: perl-snmp-session-1.16-1-x86_64.emperor.tar.zst, 52238 bytes, 8 files

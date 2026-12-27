@@ -1,0 +1,3 @@
+status: ok
+version: 1.006-1
+package: perl-file-homedir-1.006-1-x86_64.emperor.tar.zst, 25076 bytes, 21 files

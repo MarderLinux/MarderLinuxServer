@@ -1,0 +1,3 @@
+status: ok
+version: 1.07-1
+package: perl-lwp-useragent-determined-1.07-1-x86_64.emperor.tar.zst, 5703 bytes, 3 files

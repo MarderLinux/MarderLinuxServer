@@ -1,0 +1,3 @@
+status: ok
+version: 1.028-1
+package: perl-email-mime-contenttype-1.028-1-x86_64.emperor.tar.zst, 14458 bytes, 3 files

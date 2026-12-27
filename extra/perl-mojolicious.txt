@@ -1,0 +1,6 @@
+status: ok
+version: 9.55-1
+package: perl-mojolicious-9.55-1-x86_64.emperor.tar.zst, 721687 bytes, 272 files
+program: /usr/bin/hypnotoad --version gives 255: Unknown option: version
+program: /usr/bin/mojo --version gives 2: Invalid command "--version".
+program: /usr/bin/morbo --version gives 255: Unknown option: version

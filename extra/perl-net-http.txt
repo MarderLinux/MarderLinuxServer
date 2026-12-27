@@ -1,0 +1,3 @@
+status: ok
+version: 6.24-1
+package: perl-net-http-6.24-1-x86_64.emperor.tar.zst, 21276 bytes, 9 files

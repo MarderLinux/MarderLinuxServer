@@ -1,0 +1,3 @@
+status: ok
+version: 1.16-1
+package: perl-template-tiny-1.16-1-x86_64.emperor.tar.zst, 13192 bytes, 3 files

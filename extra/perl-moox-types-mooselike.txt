@@ -1,0 +1,3 @@
+status: ok
+version: 0.29-1
+package: perl-moox-types-mooselike-0.29-1-x86_64.emperor.tar.zst, 10661 bytes, 5 files

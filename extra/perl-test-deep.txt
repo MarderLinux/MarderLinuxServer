@@ -1,0 +1,3 @@
+status: ok
+version: 1.205-1
+package: perl-test-deep-1.205-1-x86_64.emperor.tar.zst, 47020 bytes, 87 files

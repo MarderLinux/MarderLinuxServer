@@ -1,0 +1,3 @@
+status: ok
+version: 1.954-1
+package: perl-email-mime-1.954-1-x86_64.emperor.tar.zst, 29412 bytes, 13 files

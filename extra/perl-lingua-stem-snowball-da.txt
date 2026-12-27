@@ -1,0 +1,3 @@
+status: ok
+version: 1.01-1
+package: perl-lingua-stem-snowball-da-1.01-1-x86_64.emperor.tar.zst, 4267 bytes, 4 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.21-1
+package: perl-sys-mmap-0.21-1-x86_64.emperor.tar.zst, 18679 bytes, 4 files

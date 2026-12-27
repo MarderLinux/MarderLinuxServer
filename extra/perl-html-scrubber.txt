@@ -1,0 +1,3 @@
+status: ok
+version: 0.19-1
+package: perl-html-scrubber-0.19-1-x86_64.emperor.tar.zst, 17739 bytes, 3 files

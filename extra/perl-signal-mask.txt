@@ -1,0 +1,3 @@
+status: ok
+version: 0.009-1
+package: perl-signal-mask-0.009-1-x86_64.emperor.tar.zst, 10312 bytes, 5 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.27-1
+package: perl-file-share-0.27-1-x86_64.emperor.tar.zst, 9984 bytes, 4 files

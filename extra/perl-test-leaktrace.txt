@@ -1,0 +1,3 @@
+status: ok
+version: 0.17-1
+package: perl-test-leaktrace-0.17-1-x86_64.emperor.tar.zst, 18402 bytes, 8 files

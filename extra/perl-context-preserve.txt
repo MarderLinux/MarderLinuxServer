@@ -1,0 +1,3 @@
+status: ok
+version: 0.03-1
+package: perl-context-preserve-0.03-1-x86_64.emperor.tar.zst, 10476 bytes, 3 files

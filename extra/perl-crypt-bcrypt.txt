@@ -1,0 +1,3 @@
+status: ok
+version: 0.011-1
+package: perl-crypt-bcrypt-0.011-1-x86_64.emperor.tar.zst, 23633 bytes, 4 files

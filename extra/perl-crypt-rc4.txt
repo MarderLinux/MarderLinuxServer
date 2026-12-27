@@ -1,0 +1,3 @@
+status: ok
+version: 2.02-1
+package: perl-crypt-rc4-2.02-1-x86_64.emperor.tar.zst, 3933 bytes, 3 files

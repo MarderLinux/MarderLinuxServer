@@ -1,0 +1,3 @@
+status: ok
+version: 2019.001-1
+package: perl-unicode-linebreak-2019.001-1-x86_64.emperor.tar.zst, 90861 bytes, 18 files

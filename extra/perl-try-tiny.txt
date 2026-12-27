@@ -1,0 +1,3 @@
+status: ok
+version: 0.32-1
+package: perl-try-tiny-0.32-1-x86_64.emperor.tar.zst, 13250 bytes, 3 files

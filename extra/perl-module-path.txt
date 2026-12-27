@@ -1,0 +1,4 @@
+status: ok
+version: 0.19-1
+package: perl-module-path-0.19-1-x86_64.emperor.tar.zst, 11976 bytes, 5 files
+program: /usr/bin/mpath --version gives 127: chroot: failed to run command '/usr/bin/mpath': No such file or directory (os error 2)

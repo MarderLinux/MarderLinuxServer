@@ -1,0 +1,3 @@
+status: ok
+version: 1.408-1
+package: perl-email-messageid-1.408-1-x86_64.emperor.tar.zst, 10395 bytes, 3 files

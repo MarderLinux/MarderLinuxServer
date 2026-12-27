@@ -1,0 +1,3 @@
+status: ok
+version: 0.03-1
+package: perl-crypt-des_ede3-0.03-1-x86_64.emperor.tar.zst, 10007 bytes, 3 files

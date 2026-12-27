@@ -1,0 +1,3 @@
+status: ok
+version: 3.75-1
+package: perl-common-sense-3.75-1-x86_64.emperor.tar.zst, 8210 bytes, 4 files

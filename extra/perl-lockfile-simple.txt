@@ -1,0 +1,3 @@
+status: ok
+version: 0.208-1
+package: perl-lockfile-simple-0.208-1-x86_64.emperor.tar.zst, 13853 bytes, 6 files

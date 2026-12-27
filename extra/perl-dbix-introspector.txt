@@ -1,0 +1,3 @@
+status: ok
+version: 0.001005-1
+package: perl-dbix-introspector-0.001005-1-x86_64.emperor.tar.zst, 15781 bytes, 6 files

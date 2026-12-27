@@ -1,0 +1,124 @@
+status: failed
+version: 6.14-1
+failed at: test in a clean system
+
+ 4143 | load_src_line_callback(Loader_state_base *cb_data, const int tag, ...)
+      |                                                    ~~~~~~~~~~^~~
+NYTProf.xs: In function 'load_sub_info_callback':
+NYTProf.xs:4178:62: warning: unused parameter 'tag' [-Wunused-parameter]
+ 4178 | load_sub_info_callback(Loader_state_base *cb_data, const int tag, ...)
+      |                                                    ~~~~~~~~~~^~~
+NYTProf.xs: In function 'load_sub_callers_callback':
+NYTProf.xs:4243:65: warning: unused parameter 'tag' [-Wunused-parameter]
+ 4243 | load_sub_callers_callback(Loader_state_base *cb_data, const int tag, ...)
+      |                                                       ~~~~~~~~~~^~~
+NYTProf.xs: In function 'load_pid_start_callback':
+NYTProf.xs:4378:63: warning: unused parameter 'tag' [-Wunused-parameter]
+ 4378 | load_pid_start_callback(Loader_state_base *cb_data, const int tag, ...)
+      |                                                     ~~~~~~~~~~^~~
+NYTProf.xs: In function 'load_pid_end_callback':
+NYTProf.xs:4410:61: warning: unused parameter 'tag' [-Wunused-parameter]
+ 4410 | load_pid_end_callback(Loader_state_base *cb_data, const int tag, ...)
+      |                                                   ~~~~~~~~~~^~~
+NYTProf.xs: In function 'load_attribute_callback':
+NYTProf.xs:4446:63: warning: unused parameter 'tag' [-Wunused-parameter]
+ 4446 | load_attribute_callback(Loader_state_base *cb_data, const int tag, ...)
+      |                                                     ~~~~~~~~~~^~~
+NYTProf.xs: In function 'load_option_callback':
+NYTProf.xs:4477:60: warning: unused parameter 'tag' [-Wunused-parameter]
+ 4477 | load_option_callback(Loader_state_base *cb_data, const int tag, ...)
+      |                                                  ~~~~~~~~~~^~~
+rm -f blib/arch/auto/Devel/NYTProf/NYTProf.so
+LD_RUN_PATH="/usr/lib" cc  -shared -O2 -fstack-protector-strong  FileHandle.o NYTProf.o  -o blib/arch/auto/Devel/NYTProf/NYTProf.so  \
+   -lrt -lz   \
+  
+chmod 755 blib/arch/auto/Devel/NYTProf/NYTProf.so
+cp blib/arch/auto/Devel/NYTProf/NYTProf.so blib/lib/Devel/auto/Devel/NYTProf/NYTProf.so
+cp bin/flamegraph.pl blib/script/flamegraph.pl
+cp bin/nytprofcalls blib/script/nytprofcalls
+cp bin/nytprofcg blib/script/nytprofcg
+"/usr/bin/perl" -MExtUtils::MY -e 'MY->fixin(shift)' -- blib/script/flamegraph.pl
+"/usr/bin/perl" -MExtUtils::MY -e 'MY->fixin(shift)' -- blib/script/nytprofcalls
+"/usr/bin/perl" -MExtUtils::MY -e 'MY->fixin(shift)' -- blib/script/nytprofcg
+cp bin/nytprofcsv blib/script/nytprofcsv
+"/usr/bin/perl" -MExtUtils::MY -e 'MY->fixin(shift)' -- blib/script/nytprofcsv
+cp bin/nytprofhtml blib/script/nytprofhtml
+cp bin/nytprofmerge blib/script/nytprofmerge
+"/usr/bin/perl" -MExtUtils::MY -e 'MY->fixin(shift)' -- blib/script/nytprofhtml
+"/usr/bin/perl" -MExtUtils::MY -e 'MY->fixin(shift)' -- blib/script/nytprofmerge
+Manifying 5 pod documents
+Manifying 9 pod documents
+"/usr/bin/perl" -MExtUtils::Command::MM -e 'cp_nonempty' -- NYTProf.bs blib/arch/auto/Devel/NYTProf/NYTProf.bs 644
+cp blib/arch/auto/Devel/NYTProf/NYTProf.so blib/lib/Devel/auto/Devel/NYTProf/NYTProf.so
+Manifying 5 pod documents
+Manifying 9 pod documents
+Files found in blib/arch: installing files in blib/lib into architecture dependent library tree
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/auto/Devel/NYTProf/NYTProf.so
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/MemoryProfiling.pod
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/ReadStream.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/Util.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/Constants.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/Reader.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/Data.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/FileHandle.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/Apache.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/Test.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/Core.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/SubCallInfo.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/Run.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/FileInfo.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/SubInfo.pm
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/bg.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/style-tablesorter.css
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jquery.tablesorter.min.js
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/desc.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jquery-min.js
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/asc.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/gradient40.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/gradient-cushion1.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/gradient.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/Treemap.css
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/gradient20.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/gradient50.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/jit.js
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/jit-yc.js
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/NYTProf/js/jit/gradient30.png
+Installing /build/work/perl-devel-nytprof/stage/usr/lib/perl5/vendor_perl/Devel/auto/Devel/NYTProf/NYTProf.so
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man1/nytprofmerge.1
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man1/nytprofcsv.1
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man1/nytprofcalls.1
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man1/nytprofcg.1
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man1/nytprofhtml.1
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::NYTProf::FileInfo.3
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::NYTProf::Core.3
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::NYTProf.3
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::NYTProf::Apache.3
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::NYTProf::Run.3
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::NYTProf::ReadStream.3
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::MemoryProfiling.3
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::NYTProf::Util.3
+Installing /build/work/perl-devel-nytprof/stage/usr/share/man/man3/Devel::NYTProf::Data.3
+Installing /build/work/perl-devel-nytprof/stage/usr/bin/nytprofcalls
+Installing /build/work/perl-devel-nytprof/stage/usr/bin/nytprofhtml
+Installing /build/work/perl-devel-nytprof/stage/usr/bin/nytprofcsv
+Installing /build/work/perl-devel-nytprof/stage/usr/bin/flamegraph.pl
+Installing /build/work/perl-devel-nytprof/stage/usr/bin/nytprofcg
+Installing /build/work/perl-devel-nytprof/stage/usr/bin/nytprofmerge
+/build/output/perl-devel-nytprof-6.14-1-x86_64.emperor.tar.zst
+== test in a clean system
+  perl 5.44.0-1
+  perl-file-which 1.27-1
+  perl-json-maybexs 1.004008-1
+  perl-devel-nytprof 6.14-1
+4 packages, 16.0 MB to fetch at most
+Installing perl 5.44.0-1
+Installing perl-file-which 1.27-1
+Installing perl-json-maybexs 1.004008-1
+Installing perl-devel-nytprof 6.14-1
+Installed without conflicts.
+missing library: /usr/lib/perl5/vendor_perl/Devel/auto/Devel/NYTProf/NYTProf.so
+/usr/lib/perl5/vendor_perl/Devel/auto/Devel/NYTProf/NYTProf.so: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/lib/perl5/vendor_perl/auto/Devel/NYTProf/NYTProf.so
+/usr/lib/perl5/vendor_perl/auto/Devel/NYTProf/NYTProf.so: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

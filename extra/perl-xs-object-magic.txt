@@ -1,0 +1,3 @@
+status: ok
+version: 0.05-1
+package: perl-xs-object-magic-0.05-1-x86_64.emperor.tar.zst, 18496 bytes, 7 files

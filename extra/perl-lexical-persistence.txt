@@ -1,0 +1,3 @@
+status: ok
+version: 1.023-1
+package: perl-lexical-persistence-1.023-1-x86_64.emperor.tar.zst, 15781 bytes, 3 files

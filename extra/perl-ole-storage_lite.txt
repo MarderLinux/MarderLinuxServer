@@ -1,0 +1,3 @@
+status: ok
+version: 0.24-1
+package: perl-ole-storage_lite-0.24-1-x86_64.emperor.tar.zst, 13540 bytes, 3 files

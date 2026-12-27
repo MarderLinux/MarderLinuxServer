@@ -1,0 +1,4 @@
+status: ok
+version: 0.4234-1
+package: perl-module-build-0.4234-1-x86_64.emperor.tar.zst, 137116 bytes, 47 files
+program: /usr/bin/config_data --version gives 255: Unknown option: version

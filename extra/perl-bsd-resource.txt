@@ -1,0 +1,3 @@
+status: ok
+version: 1.2911-1
+package: perl-bsd-resource-1.2911-1-x86_64.emperor.tar.zst, 20335 bytes, 34 files

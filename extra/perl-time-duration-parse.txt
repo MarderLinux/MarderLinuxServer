@@ -1,0 +1,3 @@
+status: ok
+version: 0.16-1
+package: perl-time-duration-parse-0.16-1-x86_64.emperor.tar.zst, 9999 bytes, 3 files

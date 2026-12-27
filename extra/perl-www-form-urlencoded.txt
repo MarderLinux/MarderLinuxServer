@@ -1,0 +1,3 @@
+status: ok
+version: 0.26-1
+package: perl-www-form-urlencoded-0.26-1-x86_64.emperor.tar.zst, 12356 bytes, 6 files

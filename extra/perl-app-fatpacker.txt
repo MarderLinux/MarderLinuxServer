@@ -1,0 +1,4 @@
+status: ok
+version: 0.010008-1
+package: perl-app-fatpacker-0.010008-1-x86_64.emperor.tar.zst, 10341 bytes, 7 files
+program: /usr/bin/fatpack --version gives 255: No such command __version at /usr/lib/perl5/vendor_perl/App/FatPacker.pm line 62.

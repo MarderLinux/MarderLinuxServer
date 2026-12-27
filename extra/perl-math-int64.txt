@@ -1,0 +1,3 @@
+status: ok
+version: 0.57-1
+package: perl-math-int64-0.57-1-x86_64.emperor.tar.zst, 38254 bytes, 10 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.22-1
+package: perl-carp-assert-0.22-1-x86_64.emperor.tar.zst, 9617 bytes, 3 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.11-1
+package: perl-test-requires-0.11-1-x86_64.emperor.tar.zst, 9799 bytes, 3 files

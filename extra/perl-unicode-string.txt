@@ -1,0 +1,3 @@
+status: ok
+version: 2.10-1
+package: perl-unicode-string-2.10-1-x86_64.emperor.tar.zst, 113361 bytes, 6 files

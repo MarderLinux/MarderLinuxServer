@@ -1,0 +1,3 @@
+status: ok
+version: 0.004014-1
+package: perl-contextual-return-0.004014-1-x86_64.emperor.tar.zst, 38306 bytes, 5 files

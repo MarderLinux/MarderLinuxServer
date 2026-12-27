@@ -1,0 +1,3 @@
+status: ok
+version: 3.92-1
+package: perl-locale-codes-3.92-1-x86_64.emperor.tar.zst, 310066 bytes, 56 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.17-1
+package: perl-ipc-sharelite-0.17-1-x86_64.emperor.tar.zst, 18955 bytes, 5 files

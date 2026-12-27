@@ -1,0 +1,3 @@
+status: ok
+version: 0.004-1
+package: perl-sub-infix-0.004-1-x86_64.emperor.tar.zst, 10760 bytes, 4 files

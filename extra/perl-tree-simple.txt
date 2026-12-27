@@ -1,0 +1,3 @@
+status: ok
+version: 1.34-1
+package: perl-tree-simple-1.34-1-x86_64.emperor.tar.zst, 29828 bytes, 5 files

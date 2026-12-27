@@ -1,0 +1,3 @@
+status: ok
+version: 0.08-1
+package: perl-http-tiny-multipart-0.08-1-x86_64.emperor.tar.zst, 6901 bytes, 3 files

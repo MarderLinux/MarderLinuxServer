@@ -1,0 +1,3 @@
+status: ok
+version: 1.46-1
+package: perl-crypt-passwdmd5-1.46-1-x86_64.emperor.tar.zst, 11204 bytes, 3 files

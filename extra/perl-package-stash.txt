@@ -1,0 +1,4 @@
+status: ok
+version: 0.40-1
+package: perl-package-stash-0.40-1-x86_64.emperor.tar.zst, 17087 bytes, 7 files
+program: /usr/bin/package-stash-conflicts --version gives 0: Unknown option: version

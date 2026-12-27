@@ -1,0 +1,3 @@
+status: ok
+version: 0.015-1
+package: perl-extutils-installpaths-0.015-1-x86_64.emperor.tar.zst, 15867 bytes, 3 files

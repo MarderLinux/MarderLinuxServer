@@ -1,0 +1,3 @@
+status: ok
+version: 0.018-1
+package: perl-test-fatal-0.018-1-x86_64.emperor.tar.zst, 13449 bytes, 3 files

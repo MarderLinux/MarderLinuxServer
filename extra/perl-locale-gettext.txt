@@ -1,0 +1,3 @@
+status: ok
+version: 1.07-1
+package: perl-locale-gettext-1.07-1-x86_64.emperor.tar.zst, 12103 bytes, 4 files

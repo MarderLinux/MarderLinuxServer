@@ -1,0 +1,3 @@
+status: ok
+version: 0.093-1
+package: perl-cryptx-0.093-1-x86_64.emperor.tar.zst, 716548 bytes, 252 files

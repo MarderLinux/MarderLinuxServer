@@ -1,0 +1,3 @@
+status: ok
+version: 1.122-1
+package: perl-system-command-1.122-1-x86_64.emperor.tar.zst, 20529 bytes, 5 files

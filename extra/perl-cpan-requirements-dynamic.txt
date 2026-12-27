@@ -1,0 +1,3 @@
+status: ok
+version: 0.003-1
+package: perl-cpan-requirements-dynamic-0.003-1-x86_64.emperor.tar.zst, 11977 bytes, 3 files

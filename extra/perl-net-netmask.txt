@@ -1,0 +1,3 @@
+status: ok
+version: 2.0003-1
+package: perl-net-netmask-2.0003-1-x86_64.emperor.tar.zst, 22781 bytes, 4 files

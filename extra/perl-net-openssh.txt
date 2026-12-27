@@ -1,0 +1,3 @@
+status: ok
+version: 0.84-1
+package: perl-net-openssh-0.84-1-x86_64.emperor.tar.zst, 66800 bytes, 22 files

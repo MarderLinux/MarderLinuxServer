@@ -1,0 +1,4 @@
+status: ok
+version: 4.85-1
+package: perl-cpanel-json-xs-4.85-1-x86_64.emperor.tar.zst, 105647 bytes, 10 files
+program: /usr/bin/cpanel_json_xs --version gives 255: Unknown option: version

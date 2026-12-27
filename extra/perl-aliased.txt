@@ -1,0 +1,3 @@
+status: ok
+version: 0.34-1
+package: perl-aliased-0.34-1-x86_64.emperor.tar.zst, 12794 bytes, 3 files

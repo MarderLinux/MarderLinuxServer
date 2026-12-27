@@ -1,0 +1,3 @@
+status: ok
+version: 0.013-1
+package: perl-test-modern-0.013-1-x86_64.emperor.tar.zst, 24960 bytes, 4 files

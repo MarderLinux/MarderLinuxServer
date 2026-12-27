@@ -1,0 +1,3 @@
+status: ok
+version: 0.014-1
+package: perl-multidimensional-0.014-1-x86_64.emperor.tar.zst, 11676 bytes, 4 files

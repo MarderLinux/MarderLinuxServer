@@ -1,0 +1,3 @@
+status: ok
+version: 0.17-1
+package: perl-test-mocktime-0.17-1-x86_64.emperor.tar.zst, 4661 bytes, 3 files

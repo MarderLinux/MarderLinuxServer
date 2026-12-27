@@ -1,0 +1,3 @@
+status: ok
+version: 4.079-1
+package: perl-netaddr-ip-4.079-1-x86_64.emperor.tar.zst, 63526 bytes, 68 files

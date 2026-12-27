@@ -1,0 +1,3 @@
+status: ok
+version: 0.010-1
+package: perl-clone-choose-0.010-1-x86_64.emperor.tar.zst, 5221 bytes, 3 files

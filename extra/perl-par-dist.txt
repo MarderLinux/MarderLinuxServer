@@ -1,0 +1,3 @@
+status: ok
+version: 0.53-1
+package: perl-par-dist-0.53-1-x86_64.emperor.tar.zst, 23199 bytes, 3 files

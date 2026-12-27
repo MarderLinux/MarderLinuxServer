@@ -1,0 +1,3 @@
+status: ok
+version: 0.16-1
+package: perl-hash-multivalue-0.16-1-x86_64.emperor.tar.zst, 14777 bytes, 3 files

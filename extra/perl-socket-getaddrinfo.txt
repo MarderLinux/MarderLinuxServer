@@ -1,0 +1,5 @@
+status: ok
+version: 0.22-1
+package: perl-socket-getaddrinfo-0.22-1-x86_64.emperor.tar.zst, 23591 bytes, 16 files
+program: /usr/bin/getaddrinfo --version gives 1: Duplicate specification "stream|s" for option "s"
+program: /usr/bin/getnameinfo --version gives 1: Unknown option: version

@@ -1,0 +1,3 @@
+status: ok
+version: 1.20190531-1
+package: perl-super-1.20190531-1-x86_64.emperor.tar.zst, 11678 bytes, 3 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.10-1
+package: perl-css-squish-0.10-1-x86_64.emperor.tar.zst, 7510 bytes, 3 files

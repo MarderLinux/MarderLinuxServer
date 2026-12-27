@@ -1,0 +1,3 @@
+status: ok
+version: 0.010-1
+package: perl-extutils-config-0.010-1-x86_64.emperor.tar.zst, 10948 bytes, 5 files

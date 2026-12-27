@@ -1,0 +1,3 @@
+status: ok
+version: 0.14-1
+package: perl-cookie-baker-0.14-1-x86_64.emperor.tar.zst, 11926 bytes, 3 files

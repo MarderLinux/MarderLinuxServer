@@ -1,0 +1,3 @@
+status: ok
+version: 1.07-1
+package: perl-encode-imaputf7-1.07-1-x86_64.emperor.tar.zst, 11238 bytes, 3 files

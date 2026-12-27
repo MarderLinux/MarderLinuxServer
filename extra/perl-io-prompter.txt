@@ -1,0 +1,3 @@
+status: ok
+version: 0.005004-1
+package: perl-io-prompter-0.005004-1-x86_64.emperor.tar.zst, 47844 bytes, 3 files

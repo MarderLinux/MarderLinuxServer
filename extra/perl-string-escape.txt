@@ -1,0 +1,3 @@
+status: ok
+version: 2010.002-1
+package: perl-string-escape-2010.002-1-x86_64.emperor.tar.zst, 11486 bytes, 3 files

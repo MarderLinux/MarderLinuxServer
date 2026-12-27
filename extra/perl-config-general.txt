@@ -1,0 +1,3 @@
+status: ok
+version: 2.67-1
+package: perl-config-general-2.67-1-x86_64.emperor.tar.zst, 38844 bytes, 7 files

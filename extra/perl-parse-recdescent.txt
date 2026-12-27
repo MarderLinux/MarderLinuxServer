@@ -1,0 +1,3 @@
+status: ok
+version: 1.967015-1
+package: perl-parse-recdescent-1.967015-1-x86_64.emperor.tar.zst, 69659 bytes, 3 files

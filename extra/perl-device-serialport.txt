@@ -1,0 +1,4 @@
+status: ok
+version: 1.04-1
+package: perl-device-serialport-1.04-1-x86_64.emperor.tar.zst, 45049 bytes, 6 files
+program: /usr/bin/modemtest --version gives 255: Unknown option '--version'.  Try '--help'.

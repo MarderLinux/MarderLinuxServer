@@ -1,0 +1,3 @@
+status: ok
+version: 0.08-1
+package: perl-class-accessor-lite-0.08-1-x86_64.emperor.tar.zst, 4751 bytes, 3 files

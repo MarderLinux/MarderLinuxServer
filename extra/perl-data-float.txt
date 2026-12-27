@@ -1,0 +1,3 @@
+status: ok
+version: 0.015-1
+package: perl-data-float-0.015-1-x86_64.emperor.tar.zst, 16572 bytes, 3 files

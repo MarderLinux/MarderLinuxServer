@@ -1,0 +1,3 @@
+status: ok
+version: 1.317-1
+package: perl-email-mime-encodings-1.317-1-x86_64.emperor.tar.zst, 10056 bytes, 3 files

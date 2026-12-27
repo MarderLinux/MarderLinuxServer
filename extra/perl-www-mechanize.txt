@@ -1,0 +1,4 @@
+status: ok
+version: 2.22-1
+package: perl-www-mechanize-2.22-1-x86_64.emperor.tar.zst, 70520 bytes, 15 files
+program: /usr/bin/mech-dump --version gives 0: 2.22

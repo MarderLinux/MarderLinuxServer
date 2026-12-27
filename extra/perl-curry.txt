@@ -1,0 +1,3 @@
+status: ok
+version: 2.000001-1
+package: perl-curry-2.000001-1-x86_64.emperor.tar.zst, 9553 bytes, 4 files

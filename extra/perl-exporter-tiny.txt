@@ -1,0 +1,3 @@
+status: ok
+version: 1.006003-1
+package: perl-exporter-tiny-1.006003-1-x86_64.emperor.tar.zst, 26486 bytes, 14 files

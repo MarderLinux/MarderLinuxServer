@@ -1,0 +1,4 @@
+status: ok
+version: 1.27-1
+package: perl-pod-spell-1.27-1-x86_64.emperor.tar.zst, 19553 bytes, 8 files
+program: /usr/bin/podspell --version gives 2: Can't open --version: No such file or directory at /usr/lib/perl5/vendor_perl/Pod/Spell.pm line 41.

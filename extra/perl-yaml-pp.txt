@@ -1,0 +1,8 @@
+status: ok
+version: 0.43.0-1
+package: perl-yaml-pp-0.43.0-1-x86_64.emperor.tar.zst, 81179 bytes, 56 files
+program: /usr/bin/yamlpp-events --version gives 1: Unknown option: version
+program: /usr/bin/yamlpp-highlight --version gives 1: Unknown option: version
+program: /usr/bin/yamlpp-load --version gives 1: Unknown option: version
+program: /usr/bin/yamlpp-load-dump --version gives 0: 
+program: /usr/bin/yamlpp-parse-emit --version gives 1: Unknown option: version

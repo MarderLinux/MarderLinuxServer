@@ -1,0 +1,4 @@
+status: ok
+version: 0.23-1
+package: perl-pod-coverage-0.23-1-x86_64.emperor.tar.zst, 9324 bytes, 10 files
+program: /usr/bin/pod_cover --version gives 2: Can't read MANIFEST: No such file or directory at /usr/bin/pod_cover line 15.

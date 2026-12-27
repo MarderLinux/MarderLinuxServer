@@ -1,0 +1,3 @@
+status: ok
+version: 0.12-1
+package: perl-net-libidn-0.12-1-x86_64.emperor.tar.zst, 13942 bytes, 4 files

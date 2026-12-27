@@ -1,0 +1,3 @@
+status: ok
+version: 1.003002-1
+package: perl-package-variant-1.003002-1-x86_64.emperor.tar.zst, 9099 bytes, 3 files

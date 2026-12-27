@@ -1,0 +1,3 @@
+status: ok
+version: 2.023-1
+package: perl-data-dumper-concise-2.023-1-x86_64.emperor.tar.zst, 7016 bytes, 7 files

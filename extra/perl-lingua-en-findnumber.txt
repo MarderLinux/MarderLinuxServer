@@ -1,0 +1,3 @@
+status: ok
+version: 1.32-1
+package: perl-lingua-en-findnumber-1.32-1-x86_64.emperor.tar.zst, 9909 bytes, 3 files

@@ -1,0 +1,3 @@
+status: ok
+version: 3.039-1
+package: perl-mime-lite-3.039-1-x86_64.emperor.tar.zst, 54558 bytes, 3 files

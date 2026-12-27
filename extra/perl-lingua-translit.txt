@@ -1,0 +1,4 @@
+status: ok
+version: 0.29-1
+package: perl-lingua-translit-0.29-1-x86_64.emperor.tar.zst, 17334 bytes, 7 files
+program: /usr/bin/translit --version gives 1: Unknown option: version

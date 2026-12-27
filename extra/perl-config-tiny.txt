@@ -1,0 +1,3 @@
+status: ok
+version: 2.30-1
+package: perl-config-tiny-2.30-1-x86_64.emperor.tar.zst, 16520 bytes, 3 files

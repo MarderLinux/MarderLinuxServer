@@ -1,0 +1,4 @@
+status: ok
+version: 6.0.1-1
+package: perl-net-snmp-6.0.1-1-x86_64.emperor.tar.zst, 77255 bytes, 19 files
+program: /usr/bin/snmpkey --version gives 2: Can't locate Crypt/DES.pm in @INC (you may need to install the Crypt::DES module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/vendo

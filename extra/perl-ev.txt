@@ -1,0 +1,3 @@
+status: ok
+version: 4.37-1
+package: perl-ev-4.37-1-x86_64.emperor.tar.zst, 181036 bytes, 10 files

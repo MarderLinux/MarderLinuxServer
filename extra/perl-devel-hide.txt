@@ -1,0 +1,3 @@
+status: ok
+version: 0.0016-1
+package: perl-devel-hide-0.0016-1-x86_64.emperor.tar.zst, 7826 bytes, 3 files

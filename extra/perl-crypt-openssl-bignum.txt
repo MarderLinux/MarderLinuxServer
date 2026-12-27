@@ -1,0 +1,3 @@
+status: ok
+version: 0.09-1
+package: perl-crypt-openssl-bignum-0.09-1-x86_64.emperor.tar.zst, 26904 bytes, 6 files

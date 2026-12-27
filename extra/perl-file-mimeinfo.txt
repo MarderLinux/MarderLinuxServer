@@ -1,0 +1,5 @@
+status: ok
+version: 0.37-1
+package: perl-file-mimeinfo-0.37-1-x86_64.emperor.tar.zst, 25627 bytes, 15 files
+program: /usr/bin/mimeopen --version gives 0: mimeopen 0.37
+program: /usr/bin/mimetype --version gives 0: mimetype 0.37

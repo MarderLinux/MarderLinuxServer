@@ -1,0 +1,3 @@
+status: ok
+version: 0.32-1
+package: perl-package-stash-xs-0.32-1-x86_64.emperor.tar.zst, 23667 bytes, 4 files

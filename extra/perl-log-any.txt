@@ -1,0 +1,3 @@
+status: ok
+version: 1.720-1
+package: perl-log-any-1.720-1-x86_64.emperor.tar.zst, 44620 bytes, 39 files

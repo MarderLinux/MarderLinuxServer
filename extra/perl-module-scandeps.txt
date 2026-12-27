@@ -1,0 +1,4 @@
+status: ok
+version: 1.37-1
+package: perl-module-scandeps-1.37-1-x86_64.emperor.tar.zst, 31502 bytes, 6 files
+program: /usr/bin/scandeps.pl --version gives 255: Unknown option: version

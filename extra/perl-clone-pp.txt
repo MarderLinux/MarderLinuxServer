@@ -1,0 +1,3 @@
+status: ok
+version: 1.09-1
+package: perl-clone-pp-1.09-1-x86_64.emperor.tar.zst, 4693 bytes, 3 files

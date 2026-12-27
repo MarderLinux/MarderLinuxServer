@@ -1,0 +1,3 @@
+status: ok
+version: 0.47-1
+package: perl-parse-pmfile-0.47-1-x86_64.emperor.tar.zst, 12187 bytes, 3 files

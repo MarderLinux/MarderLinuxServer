@@ -1,0 +1,3 @@
+status: ok
+version: 1.002005-1
+package: perl-import-into-1.002005-1-x86_64.emperor.tar.zst, 7062 bytes, 3 files

@@ -1,0 +1,3 @@
+status: ok
+version: 4.10-1
+package: perl-json-4.10-1-x86_64.emperor.tar.zst, 52081 bytes, 11 files

@@ -1,0 +1,3 @@
+status: ok
+version: 0.31-1
+package: perl-data-validate-ip-0.31-1-x86_64.emperor.tar.zst, 16197 bytes, 3 files

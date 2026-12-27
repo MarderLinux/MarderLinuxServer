@@ -1,0 +1,3 @@
+status: ok
+version: 1.023-1
+package: perl-guard-1.023-1-x86_64.emperor.tar.zst, 9730 bytes, 4 files

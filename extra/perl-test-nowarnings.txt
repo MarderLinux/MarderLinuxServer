@@ -1,0 +1,3 @@
+status: ok
+version: 1.06-1
+package: perl-test-nowarnings-1.06-1-x86_64.emperor.tar.zst, 14735 bytes, 4 files

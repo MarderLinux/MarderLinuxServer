@@ -1,0 +1,3 @@
+status: ok
+version: 0.11-1
+package: perl-text-glob-0.11-1-x86_64.emperor.tar.zst, 3823 bytes, 3 files

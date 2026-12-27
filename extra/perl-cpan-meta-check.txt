@@ -1,0 +1,3 @@
+status: ok
+version: 0.018-1
+package: perl-cpan-meta-check-0.018-1-x86_64.emperor.tar.zst, 10336 bytes, 3 files

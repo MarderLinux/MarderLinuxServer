@@ -1,0 +1,3 @@
+status: ok
+version: 0.14-1
+package: perl-class-c3-adopt-next-0.14-1-x86_64.emperor.tar.zst, 12228 bytes, 3 files

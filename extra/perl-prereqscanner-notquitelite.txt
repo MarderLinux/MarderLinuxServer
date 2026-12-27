@@ -1,0 +1,4 @@
+status: ok
+version: 0.9917-1
+package: perl-prereqscanner-notquitelite-0.9917-1-x86_64.emperor.tar.zst, 50865 bytes, 77 files
+program: /usr/bin/scan-perl-prereqs-nqlite --version gives 0: scan-perl-prereqs-nqlite v0.9917

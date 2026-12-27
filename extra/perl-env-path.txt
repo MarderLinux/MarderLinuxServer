@@ -1,0 +1,4 @@
+status: ok
+version: 0.19-1
+package: perl-env-path-0.19-1-x86_64.emperor.tar.zst, 11310 bytes, 5 files
+program: /usr/bin/envpath --version gives 2: Unknown option: version

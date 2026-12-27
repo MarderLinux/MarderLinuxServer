@@ -1,0 +1,3 @@
+status: ok
+version: 1.75-1
+package: perl-net-domain-tld-1.75-1-x86_64.emperor.tar.zst, 35275 bytes, 3 files

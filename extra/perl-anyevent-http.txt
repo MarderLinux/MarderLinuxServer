@@ -1,0 +1,3 @@
+status: ok
+version: 2.25-1
+package: perl-anyevent-http-2.25-1-x86_64.emperor.tar.zst, 22230 bytes, 3 files

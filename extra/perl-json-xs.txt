@@ -1,0 +1,4 @@
+status: ok
+version: 4.06-1
+package: perl-json-xs-4.06-1-x86_64.emperor.tar.zst, 65947 bytes, 8 files
+program: /usr/bin/json_xs --version gives 255: Unknown option: version

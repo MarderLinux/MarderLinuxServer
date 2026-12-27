@@ -1,0 +1,3 @@
+status: ok
+version: 0.52-1
+package: perl-xs-parse-keyword-0.52-1-x86_64.emperor.tar.zst, 58046 bytes, 15 files

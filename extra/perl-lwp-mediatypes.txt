@@ -1,0 +1,3 @@
+status: ok
+version: 6.05-1
+package: perl-lwp-mediatypes-6.05-1-x86_64.emperor.tar.zst, 24631 bytes, 4 files

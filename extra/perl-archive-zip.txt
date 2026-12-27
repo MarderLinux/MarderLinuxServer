@@ -1,0 +1,4 @@
+status: ok
+version: 1.68-1
+package: perl-archive-zip-1.68-1-x86_64.emperor.tar.zst, 63146 bytes, 19 files
+program: /usr/bin/crc32 --version gives 0: /usr/bin/crc32: No such file or directory

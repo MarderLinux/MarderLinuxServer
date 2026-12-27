@@ -1,0 +1,3 @@
+status: ok
+version: 2.002005-1
+package: perl-role-tiny-2.002005-1-x86_64.emperor.tar.zst, 17234 bytes, 5 files

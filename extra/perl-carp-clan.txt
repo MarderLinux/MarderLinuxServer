@@ -1,0 +1,3 @@
+status: ok
+version: 6.08-1
+package: perl-carp-clan-6.08-1-x86_64.emperor.tar.zst, 13051 bytes, 3 files
