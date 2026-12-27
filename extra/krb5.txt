@@ -1,6 +1,6 @@
 status: ok
-version: 1.22.5-2
-package: krb5-1.22.5-2-x86_64.emperor.tar.zst, 1510832 bytes, 139 files
+version: 1.22.5-3
+package: krb5-1.22.5-3-x86_64.emperor.tar.zst, 1510828 bytes, 139 files
 program: /usr/bin/compile_et --version gives 13: /usr/bin/compile_et: line 30: sed: command not found
 program: /usr/bin/gss-client --version gives 1: Usage: gss-client [-port port] [-mech mechanism] [-spnego] [-d]
 program: /usr/bin/gss-server --version gives 1: Usage: gss-server [-port port] [-verbose] [-once]

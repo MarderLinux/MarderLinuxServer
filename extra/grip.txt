@@ -1,7 +1,6 @@
 status: failed
 version: 4.2.4-1
-failed at: packages for building
+failed at: check of the recipe
 
 == check of the recipe
-== packages for building
-cdparanoia is not installed
+grip: there is no recipe cdparanoia in depends

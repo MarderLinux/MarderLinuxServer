@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-czmq is not installed
+liblogging is not installed

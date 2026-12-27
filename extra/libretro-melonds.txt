@@ -85,6 +85,16 @@ src/ARMJIT_x64/ARMJIT_Compiler.cpp:955:34: warning: comparison of integer expres
 src/ARMJIT_x64/ARMJIT_Compiler.cpp:982:38: warning: 'offsetof' within non-standard-layout type 'ARM' is conditionally-supported [-Winvalid-offsetof]
   982 |         ADD(32, MDisp(RCPU, offsetof(ARM, Cycles)), Imm8(cycles));
       |                                      ^
+src/ARMJIT_x64/ARMJIT_LoadStore.cpp: In member function 'void ARMJIT::Compiler::A_Comp_MemHalf()':
+src/ARMJIT_x64/ARMJIT_LoadStore.cpp:702:30: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  702 |         ? Op2(CurInstr.Instr & 0xF | ((CurInstr.Instr >> 4) & 0xF0))
+      |               ~~~~~~~~~~~~~~~^~~~~
+src/ARMJIT_x64/ARMJIT_LoadStore.cpp: In member function 'void ARMJIT::Compiler::A_Comp_LDM_STM()':
+src/ARMJIT_x64/ARMJIT_LoadStore.cpp:763:13: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+  762 |         writeback = Num == 0
+      |                     ~~~~~~~~
+  763 |             && (!(regs & ~BitSet16(1 << CurInstr.A_Reg(16)))) || (regs & ~BitSet16((2 << CurInstr.A_Reg(16)) - 1));
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 In file included from src/ARMJIT_x64/../ARMJIT_RegisterCache.h:27,
                  from src/ARMJIT_x64/ARMJIT_Compiler.h:26,
                  from src/ARMJIT_x64/ARMJIT_Compiler.cpp:19:
@@ -105,20 +115,10 @@ src/ARMJIT_x64/ARMJIT_Compiler.cpp:762:29:   required from here
 src/ARMJIT_x64/../ARMJIT_RegisterCache.h:65:29: warning: comparison of integer expressions of different signedness: 'Gen::X64Reg' and 'int' [-Wsign-compare]
    65 |         assert(Mapping[reg] == -1);
       |                             ^
-src/ARMJIT_x64/ARMJIT_LoadStore.cpp: In member function 'void ARMJIT::Compiler::A_Comp_MemHalf()':
-src/ARMJIT_x64/ARMJIT_LoadStore.cpp:702:30: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
-  702 |         ? Op2(CurInstr.Instr & 0xF | ((CurInstr.Instr >> 4) & 0xF0))
-      |               ~~~~~~~~~~~~~~~^~~~~
-src/ARMJIT_x64/ARMJIT_LoadStore.cpp: In member function 'void ARMJIT::Compiler::A_Comp_LDM_STM()':
-src/ARMJIT_x64/ARMJIT_LoadStore.cpp:763:13: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
-  762 |         writeback = Num == 0
-      |                     ~~~~~~~~
-  763 |             && (!(regs & ~BitSet16(1 << CurInstr.A_Reg(16)))) || (regs & ~BitSet16((2 << CurInstr.A_Reg(16)) - 1));
-      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 cc -O2 -pipe -D_GNU_SOURCE -Wall -D__LIBRETRO__ -I./src/libretro/libretro-common/include -I./src/libretro -I./src -I./src/teakra/include -I./src/teakra/src -I./src/ARMJIT_x64/ -DMELONDS_VERSION=\""0.9.3"\" -DHAVE_OPENGL -DOGLRENDERER_ENABLED -DCORE -DHAVE_THREADS -DHAVE_WIFI -DJIT_ENABLED -DARCHITECTURE_X64  -fPIC -x assembler-with-cpp  -c -osrc/ARMJIT_x64/ARMJIT_Linkage.o src/ARMJIT_x64/ARMJIT_Li
 g++ -fPIC -shared -Wl,--version-script=./src/libretro/link.T -Wl,--no-undefined  -omelonds_libretro.so ./src/xxhash/xxhash.o ./src/tiny-AES-c/aes.o ./src/fatfs/diskio.o ./src/fatfs/ff.o ./src/fatfs/ffsystem.o ./src/fatfs/ffunicode.o ./src/sha1/sha1.o ./src/libretro/libretro-common/compat/compat_strl.o ./src/libretro/libretro-common/compat/fopen_utf8.o ./src/libretro/libretro-common/compat/compat_p
 /usr/bin/ld: warning: ./src/ARMJIT_x64/ARMJIT_Linkage.o: missing .note.GNU-stack section implies executable stack
 /usr/bin/ld: NOTE: This behaviour is deprecated and will be removed in a future version of the linker
-fatal: not a git repository (or any of the parent directories): .git
+/bin/sh: line 1: git: command not found
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-melonds: build failed

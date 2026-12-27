@@ -3,13 +3,13 @@ version: 0git20241021-1
 failed at: build
 
 g++ -c -ones_emu/Nes_Oscs.o nes_emu/Nes_Oscs.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 g++ -c -ones_emu/Nes_Ppu.o nes_emu/Nes_Ppu.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 In file included from nes_emu/Nes_Ppu_Rendering.h:9,
                  from nes_emu/Nes_Ppu.h:9,
                  from nes_emu/Nes_Ppu.cpp:6:
@@ -26,13 +26,9 @@ nes_emu/Nes_Ppu_Impl.h:104:42: warning: arithmetic between different enumeration
   104 |         long chr_pages_ex [chr_addr_size / chr_page_size];
       |                            ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
 g++ -c -ones_emu/Nes_Ppu_Impl.o nes_emu/Nes_Ppu_Impl.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
-g++ -c -ones_emu/Nes_Ppu_Rendering.o nes_emu/Nes_Ppu_Rendering.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 In file included from nes_emu/Nes_Ppu_Impl.cpp:4:
 nes_emu/Nes_Ppu_Impl.h:51:47: warning: arithmetic between different enumeration types 'Nes_Ppu_Impl::<unnamed enum>' and 'Nes_Ppu_Impl::<unnamed enum>' is deprecated [-Wdeprecated-enum-enum-conversion]
    51 |         enum { chr_tile_count = chr_addr_size / bytes_per_tile };
@@ -46,6 +42,10 @@ nes_emu/Nes_Ppu_Impl.h:103:39: warning: arithmetic between different enumeration
 nes_emu/Nes_Ppu_Impl.h:104:42: warning: arithmetic between different enumeration types 'Nes_Ppu_Impl::<unnamed enum>' and 'Nes_Ppu_Impl::<unnamed enum>' is deprecated [-Wdeprecated-enum-enum-conversion]
   104 |         long chr_pages_ex [chr_addr_size / chr_page_size];
       |                            ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+g++ -c -ones_emu/Nes_Ppu_Rendering.o nes_emu/Nes_Ppu_Rendering.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 In file included from nes_emu/Nes_Ppu_Rendering.h:9,
                  from nes_emu/Nes_Ppu_Rendering.cpp:4:
 nes_emu/Nes_Ppu_Impl.h:51:47: warning: arithmetic between different enumeration types 'Nes_Ppu_Impl::<unnamed enum>' and 'Nes_Ppu_Impl::<unnamed enum>' is deprecated [-Wdeprecated-enum-enum-conversion]
@@ -61,13 +61,9 @@ nes_emu/Nes_Ppu_Impl.h:104:42: warning: arithmetic between different enumeration
   104 |         long chr_pages_ex [chr_addr_size / chr_page_size];
       |                            ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
 g++ -c -ones_emu/Nes_State.o nes_emu/Nes_State.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
-g++ -c -ones_emu/nes_util.o nes_emu/nes_util.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 In file included from nes_emu/Nes_Ppu_Rendering.h:9,
                  from nes_emu/Nes_Ppu.h:9,
                  from nes_emu/Nes_Core.h:12,
@@ -85,6 +81,10 @@ nes_emu/Nes_Ppu_Impl.h:103:39: warning: arithmetic between different enumeration
 nes_emu/Nes_Ppu_Impl.h:104:42: warning: arithmetic between different enumeration types 'Nes_Ppu_Impl::<unnamed enum>' and 'Nes_Ppu_Impl::<unnamed enum>' is deprecated [-Wdeprecated-enum-enum-conversion]
   104 |         long chr_pages_ex [chr_addr_size / chr_page_size];
       |                            ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+g++ -c -ones_emu/nes_util.o nes_emu/nes_util.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 In file included from nes_emu/Nes_Ppu_Rendering.h:9,
                  from nes_emu/Nes_Ppu.h:9,
                  from nes_emu/Nes_Core.h:12,
@@ -103,22 +103,22 @@ nes_emu/Nes_Ppu_Impl.h:104:42: warning: arithmetic between different enumeration
   104 |         long chr_pages_ex [chr_addr_size / chr_page_size];
       |                            ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
 g++ -c -ones_emu/Nes_Vrc6_Apu.o nes_emu/Nes_Vrc6_Apu.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 g++ -c -ones_emu/Data_Reader.o nes_emu/Data_Reader.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 g++ -c -ones_emu/nes_ntsc.o nes_emu/nes_ntsc.cpp -O2 -pipe -DGIT_VERSION=\"" "\" -O2 -DNDEBUG -fPIC -D__LIBRETRO__  -Wall -Wno-multichar -Wno-sign-compare -I. -I./nes_emu -I./libretro -I./libretro/libretro-common/include
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 In file included from nes_emu/nes_ntsc.cpp:3:
 nes_emu/nes_ntsc.h:114:50: warning: arithmetic between different enumeration types '<unnamed enum>' and '<unnamed enum>' is deprecated [-Wdeprecated-enum-enum-conversion]
   114 | enum { nes_ntsc_burst_size = nes_ntsc_entry_size / nes_ntsc_burst_count };
       |                              ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
 g++ -o quicknes_libretro.so -shared -Wl,-version-script=link.T -Wl,-no-undefined ./libretro/libretro.o ./nes_emu/abstract_file.o ./nes_emu/apu_state.o ./nes_emu/Blip_Buffer.o ./nes_emu/Effects_Buffer.o ./nes_emu/Multi_Buffer.o ./nes_emu/Nes_Apu.o ./nes_emu/Nes_Buffer.o ./nes_emu/Nes_Cart.o ./nes_emu/Nes_Core.o ./nes_emu/Nes_Cpu.o ./nes_emu/nes_data.o ./nes_emu/Nes_Effects_Buffer.o ./nes_emu/Nes_Em
-make: git: No such file or directory
-make: git: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-quicknes: build failed

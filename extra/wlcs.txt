@@ -6,12 +6,12 @@ failed at: build
 [5/101] Generating generated/xdg-shell-unstable-v6.c
 [6/101] Generating generated/xdg-shell-unstable-v6-client.h
 [7/101] Generating generated/wayland.c
-[8/101] Generating generated/wayland-client.h
-[9/101] Generating generated/xdg-shell.c
-[10/101] Generating generated/xdg-shell-client.h
-[11/101] Generating generated/wlr-layer-shell-unstable-v1.c
-[12/101] Generating generated/xdg-output-unstable-v1.c
-[13/101] Generating generated/wlr-layer-shell-unstable-v1-client.h
+[8/101] Generating generated/xdg-shell.c
+[9/101] Generating generated/wayland-client.h
+[10/101] Generating generated/wlr-layer-shell-unstable-v1.c
+[11/101] Generating generated/xdg-shell-client.h
+[12/101] Generating generated/wlr-layer-shell-unstable-v1-client.h
+[13/101] Generating generated/xdg-output-unstable-v1.c
 [14/101] Generating generated/xdg-output-unstable-v1-client.h
 [15/101] Generating generated/wlr-foreign-toplevel-management-unstable-v1.c
 [16/101] Generating generated/wlr-foreign-toplevel-management-unstable-v1-client.h
@@ -22,14 +22,14 @@ failed at: build
 [21/101] Generating generated/text-input-unstable-v2.c
 [22/101] Generating generated/text-input-unstable-v2-client.h
 [23/101] Generating generated/text-input-unstable-v3.c
-[24/101] Generating generated/text-input-unstable-v3-client.h
-[25/101] Generating generated/input-method-unstable-v1.c
-[26/101] Generating generated/input-method-unstable-v1-client.h
+[24/101] Generating generated/input-method-unstable-v1.c
+[25/101] Generating generated/input-method-unstable-v1-client.h
+[26/101] Generating generated/text-input-unstable-v3-client.h
 [27/101] Generating generated/input-method-unstable-v2.c
 [28/101] Generating generated/input-method-unstable-v2-client.h
 [29/101] Generating generated/wlr-virtual-pointer-unstable-v1.c
-[30/101] Generating generated/wlr-virtual-pointer-unstable-v1-client.h
-[31/101] Generating generated/xdg-decoration-unstable-v1.c
+[30/101] Generating generated/xdg-decoration-unstable-v1.c
+[31/101] Generating generated/wlr-virtual-pointer-unstable-v1-client.h
 [32/101] Generating generated/xdg-decoration-unstable-v1-client.h
 [33/101] Generating generated/viewporter.c
 [34/101] Generating generated/viewporter-client.h
@@ -42,15 +42,15 @@ failed at: build
 [41/101] Building CXX object CMakeFiles/wlcs.dir/src/layer_shell_v1.cpp.o
 [42/101] Building CXX object CMakeFiles/wlcs.dir/src/main.cpp.o
 [43/101] Building CXX object CMakeFiles/wlcs.dir/src/xdg_shell_v6.cpp.o
-[44/101] Building CXX object CMakeFiles/wlcs.dir/src/xdg_shell_stable.cpp.o
-[45/101] Building CXX object CMakeFiles/wlcs.dir/src/primary_selection.cpp.o
+[44/101] Building CXX object CMakeFiles/wlcs.dir/src/primary_selection.cpp.o
+[45/101] Building CXX object CMakeFiles/wlcs.dir/src/xdg_shell_stable.cpp.o
 [46/101] Building CXX object CMakeFiles/wlcs.dir/src/shared_library.cpp.o
 [47/101] Building CXX object CMakeFiles/wlcs.dir/src/pointer_constraints_unstable_v1.cpp.o
 [48/101] Building CXX object CMakeFiles/wlcs.dir/src/in_process_server.cpp.o
 [49/101] Building CXX object CMakeFiles/wlcs.dir/src/xfail_supporting_test_listener.cpp.o
 [50/101] Building CXX object CMakeFiles/wlcs.dir/src/xdg_output_v1.cpp.o
-[51/101] Building CXX object CMakeFiles/wlcs.dir/src/relative_pointer_unstable_v1.cpp.o
-[52/101] Building CXX object CMakeFiles/wlcs.dir/src/version_specifier.cpp.o
+[51/101] Building CXX object CMakeFiles/wlcs.dir/src/version_specifier.cpp.o
+[52/101] Building CXX object CMakeFiles/wlcs.dir/src/relative_pointer_unstable_v1.cpp.o
 [53/101] Building C object CMakeFiles/wlcs.dir/generated/gtk-primary-selection.c.o
 [54/101] Building C object CMakeFiles/wlcs.dir/generated/primary-selection-unstable-v1.c.o
 [55/101] Building C object CMakeFiles/wlcs.dir/generated/wayland.c.o
@@ -76,7 +76,7 @@ failed at: build
 [75/101] Building CXX object CMakeFiles/wlcs.dir/tests/pointer_constraints.cpp.o
 [76/101] Building CXX object CMakeFiles/wlcs.dir/tests/copy_cut_paste.cpp.o
 FAILED: [code=1] CMakeFiles/wlcs.dir/tests/copy_cut_paste.cpp.o 
-/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -I/build/work/wlcs/build/include -I/build/work/wlcs/build/build -O2 -pipe -pthread -g -Wall -fno-strict-aliasing -pedantic -Wnon-virtual-dtor -Wextra -fPIC -Werror -Wno-error=maybe-uninitialized -Wno-error=array-bounds -O3 -DNDEBUG -std=c++20 -MD -MT CMakeFiles/wlcs.dir/tests/copy_cut_paste.cpp.o -MF CMakeFiles/wl
+/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -I/build/work/wlcs/build/include -I/build/work/wlcs/build/build -O2 -pipe -Wno-error -pthread -g -Wall -fno-strict-aliasing -pedantic -Wnon-virtual-dtor -Wextra -fPIC -Werror -Wno-error=maybe-uninitialized -Wno-error=array-bounds -O3 -DNDEBUG -std=c++20 -MD -MT CMakeFiles/wlcs.dir/tests/copy_cut_paste.cpp.o -MF CM
 /build/work/wlcs/build/tests/copy_cut_paste.cpp: In member function 'virtual void CopyCutPaste_given_source_has_offered_when_sink_gets_focus_it_sees_offer_Test::TestBody()':
 /build/work/wlcs/build/tests/copy_cut_paste.cpp:111:25: error: 'typename std::decay<_Tp>::type testing::Invoke(FunctionImpl&&) [with FunctionImpl = CopyCutPaste_given_source_has_offered_when_sink_gets_focus_it_sees_offer_Test::TestBody()::<lambda(wl_data_device*, wl_data_offer*)>; typename std::decay<_Tp>::type = CopyCutPaste_given_source_has_offered_when_sink_gets_focus_it_sees_offer_Test::TestBo
   111 |         .WillOnce(Invoke([&](struct wl_data_device*, struct wl_data_offer* id)
@@ -98,10 +98,9 @@ In file included from /usr/include/gmock/gmock.h:56,
  2042 | typename std::decay<FunctionImpl>::type Invoke(FunctionImpl&& function_impl) {
       |                                         ^~~~~~
 cc1plus: all warnings being treated as errors
-[77/101] Building CXX object CMakeFiles/wlcs.dir/tests/test_surface_events.cpp.o
-[78/101] Building CXX object CMakeFiles/wlcs.dir/tests/gtk_primary_selection.cpp.o
+[77/101] Building CXX object CMakeFiles/wlcs.dir/tests/gtk_primary_selection.cpp.o
 FAILED: [code=1] CMakeFiles/wlcs.dir/tests/gtk_primary_selection.cpp.o 
-/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -I/build/work/wlcs/build/include -I/build/work/wlcs/build/build -O2 -pipe -pthread -g -Wall -fno-strict-aliasing -pedantic -Wnon-virtual-dtor -Wextra -fPIC -Werror -Wno-error=maybe-uninitialized -Wno-error=array-bounds -O3 -DNDEBUG -std=c++20 -MD -MT CMakeFiles/wlcs.dir/tests/gtk_primary_selection.cpp.o -MF CMakeF
+/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -I/build/work/wlcs/build/include -I/build/work/wlcs/build/build -O2 -pipe -Wno-error -pthread -g -Wall -fno-strict-aliasing -pedantic -Wnon-virtual-dtor -Wextra -fPIC -Werror -Wno-error=maybe-uninitialized -Wno-error=array-bounds -O3 -DNDEBUG -std=c++20 -MD -MT CMakeFiles/wlcs.dir/tests/gtk_primary_selection.cpp.o
 /build/work/wlcs/build/tests/gtk_primary_selection.cpp: In member function 'virtual void GtkPrimarySelection_sink_can_listen_Test::TestBody()':
 /build/work/wlcs/build/tests/gtk_primary_selection.cpp:166:25: error: 'typename std::decay<_Tp>::type testing::Invoke(FunctionImpl&&) [with FunctionImpl = GtkPrimarySelection_sink_can_listen_Test::TestBody()::<lambda(auto:43*, auto:44*)>; typename std::decay<_Tp>::type = GtkPrimarySelection_sink_can_listen_Test::TestBody()::<lambda(auto:43*, auto:44*)>]' is deprecated: Actions can now be implicitl
   166 |         .WillOnce(Invoke([&](auto*, auto* id) { offer_listener.listen_to(id); }));
@@ -119,6 +118,7 @@ In file included from /usr/include/gmock/gmock.h:56,
  2042 | typename std::decay<FunctionImpl>::type Invoke(FunctionImpl&& function_impl) {
       |                                         ^~~~~~
 cc1plus: all warnings being treated as errors
+[78/101] Building CXX object CMakeFiles/wlcs.dir/tests/test_surface_events.cpp.o
 [79/101] Building CXX object CMakeFiles/wlcs.dir/tests/touches.cpp.o
 ninja: build stopped: subcommand failed.
 emperor-build: wlcs: build failed

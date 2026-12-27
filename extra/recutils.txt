@@ -2,10 +2,6 @@ status: failed
 version: 1.9-1
 failed at: test in a clean system
 
-libtool: install: (cd /build/work/recutils/stage/usr/lib && { ln -s -f readrec.so.0.0.0 readrec.so || { rm -f readrec.so && ln -s readrec.so.0.0.0 readrec.so; }; })
-libtool: install: /usr/bin/install -c .libs/readrec.lai /build/work/recutils/stage/usr/lib/readrec.la
-libtool: warning: relinking 'testrec.la'
-libtool: install: (cd /build/work/recutils/build/bash; /bin/sh "/build/work/recutils/build/libtool"  --tag CC --mode=relink gcc -O2 -pipe -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -module -o testrec.la -rpath /usr/lib testrec.lo ../src/librec.la -inst-prefix-dir /build/work/recutils/stage)
 libtool: relink: gcc -shared  -fPIC -DPIC  .libs/testrec.o   -L/build/work/recutils/stage/usr/lib -L/usr/lib -lrec  -O2   -Wl,-soname -Wl,testrec.so.0 -o .libs/testrec.so.0.0.0
 libtool: install: /usr/bin/install -c .libs/testrec.so.0.0.0T /build/work/recutils/stage/usr/lib/testrec.so.0.0.0
 libtool: install: (cd /build/work/recutils/stage/usr/lib && { ln -s -f testrec.so.0.0.0 testrec.so.0 || { rm -f testrec.so.0 && ln -s testrec.so.0.0.0 testrec.so.0; }; })
@@ -91,34 +87,38 @@ make[1]: Leaving directory '/build/work/recutils/build'
 == test in a clean system
   libgpg-error 1.62-1
   libgcrypt 1.12.5-1
+  ncurses 6.6-1
+  readline 8.3-2
   recutils 1.9-1
-3 packages, 1.0 MB to fetch at most
+5 packages, 2.4 MB to fetch at most
 Installing libgpg-error 1.62-1
 Installing libgcrypt 1.12.5-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
 Installing recutils 1.9-1
 Installed without conflicts.
 missing library: /usr/bin/csv2rec
-/usr/bin/csv2rec: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/csv2rec: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/rec2csv
-/usr/bin/rec2csv: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/rec2csv: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/recdel
-/usr/bin/recdel: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/recdel: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/recfix
-/usr/bin/recfix: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/recfix: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/recfmt
-/usr/bin/recfmt: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/recfmt: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/recinf
-/usr/bin/recinf: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/recinf: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/recins
-/usr/bin/recins: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/recins: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/recsel
-/usr/bin/recsel: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/recsel: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/bin/recset
-/usr/bin/recset: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/bin/recset: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/lib/librec.so.1.0.0
-/usr/lib/librec.so.1.0.0: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/lib/librec.so.1.0.0: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/lib/readrec.so.0.0.0
-/usr/lib/readrec.so.0.0.0: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/lib/readrec.so.0.0.0: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 missing library: /usr/lib/testrec.so.0.0.0
-/usr/lib/testrec.so.0.0.0: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+/usr/lib/testrec.so.0.0.0: error while loading shared libraries: libcurl.so.4: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

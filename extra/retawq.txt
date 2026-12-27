@@ -6,6 +6,8 @@ failed at: build
 == packages for building
 Already installed.
 == sources
+curl: (22) The requested URL returned error: 504
+curl: (22) The requested URL returned error: 503
 == build
 patching file resource.c
 patching file main.c

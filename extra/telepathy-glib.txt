@@ -44,6 +44,7 @@ proxy.c:2127:11: note: here
   CC       stream-tube-channel.lo
   CC       stream-tube-connection.lo
   CC       text-channel.lo
+  CC       text-mixin.lo
 stream-tube-channel.c: In function 'tp_stream_tube_channel_dispose':
 stream-tube-channel.c:229:50: warning: cast between incompatible function types from 'void (*)(ConnWaitingSig *)' to 'void (*)(void *, void *)' [-Wcast-function-type]
   229 |   g_slist_foreach (self->priv->conn_waiting_sig, (GFunc) conn_waiting_sig_free,
@@ -55,7 +56,6 @@ stream-tube-channel.c: In function '_channel_accepted':
 stream-tube-channel.c:827:38: warning: cast between incompatible function types from 'gboolean (*)(GSocket *, GIOCondition,  TpStreamTubeChannel *)' {aka 'int (*)(struct _GSocket *, GIOCondition,  struct _TpStreamTubeChannel *)'} to 'gboolean (*)(void *)' {aka 'int (*)(void *)'} [-Wcast-function-type]
   827 |       g_source_set_callback (source, (GSourceFunc) client_socket_cb,
       |                                      ^
-  CC       text-mixin.lo
 text-channel.c: In function 'tp_text_channel_dispose':
 text-channel.c:120:50: warning: cast between incompatible function types from 'void (*)(void *)' to 'void (*)(void *, void *)' [-Wcast-function-type]
   120 |   g_queue_foreach (self->priv->pending_messages, (GFunc) g_object_unref, NULL);

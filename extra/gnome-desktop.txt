@@ -3,9 +3,6 @@ version: 51.0-1
 failed at: build
 
 Program msgfmt found: YES (/usr/bin/msgfmt)
-Program itstool found: YES (/usr/bin/itstool)
-Program msgmerge found: YES (/usr/bin/msgmerge)
-Program msgfmt found: YES (/usr/bin/msgfmt)
 Build targets in project: 380
 Total number of targets: 382
 
@@ -50,26 +47,26 @@ Found ninja-1.13.2 at /usr/bin/ninja
 ninja: Entering directory `build'
 [1/353] Compiling C object subprojects/qrcodegen/c/libqrcodegen.a.p/qrcodegen.c.o
 [2/353] Linking static target subprojects/qrcodegen/c/libqrcodegen.a
-[3/353] Generating gdbus header libgnome-desktop/meta-dbus-idle-monitor.h
-[4/353] Generating gdbus source libgnome-desktop/meta-dbus-idle-monitor.c
-[5/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-desktop-version.c.o
-[6/353] Generating gdbus source libgnome-desktop/meta-dbus-xrandr.c
-[7/353] Compiling C object libgnome-desktop/gnome-qr/libgnome-qr-4.so.0.0.1.p/gnome-qr.c.o
-[8/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-idle-monitor.c.o
+[3/353] Generating gdbus source libgnome-desktop/meta-dbus-idle-monitor.c
+[4/353] Generating gdbus header libgnome-desktop/meta-dbus-idle-monitor.h
+[5/353] Generating gdbus source libgnome-desktop/meta-dbus-xrandr.c
+[6/353] Compiling C object libgnome-desktop/gnome-qr/libgnome-qr-4.so.0.0.1.p/gnome-qr.c.o
+[7/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-desktop-version.c.o
+[8/353] Generating gdbus header libgnome-desktop/meta-dbus-xrandr.h
 [9/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/meson-generated_.._meta-dbus-idle-monitor.c.o
-[10/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-languages.c.o
-[11/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-desktop-thumbnail.c.o
-[12/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-pnp-ids.c.o
-[13/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-wall-clock.c.o
+[10/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-idle-monitor.c.o
+[11/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-languages.c.o
+[12/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-desktop-thumbnail.c.o
+[13/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-pnp-ids.c.o
+[14/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-datetime-source.c.o
+[15/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-systemd.c.o
+[16/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-wall-clock.c.o
 ../libgnome-desktop/gnome-wall-clock.c: In function 'translate_time_format_string':
 ../libgnome-desktop/gnome-wall-clock.c:299:7: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   299 |   sep = strchr (str, '\004');
       |       ^
-[14/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-systemd.c.o
-[15/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-datetime-source.c.o
-[16/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-xkb-info.c.o
 [17/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-gettext-portable.c.o
-[18/353] Generating gdbus header libgnome-desktop/meta-dbus-xrandr.h
+[18/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-xkb-info.c.o
 [19/353] Compiling C object libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/gnome-desktop-thumbnail-script.c.o
 [20/353] Compiling C object libgnome-desktop/gnome-bg/libgnome-bg-4.so.2.1.4.p/gnome-bg-slide-show.c.o
 ../libgnome-desktop/gnome-bg/gnome-bg-slide-show.c: In function 'gnome_bg_slide_show_get_current_slide':
@@ -83,10 +80,10 @@ ninja: Entering directory `build'
 [21/353] Compiling C object libgnome-desktop/gnome-bg/libgnome-bg-4.so.2.1.4.p/gnome-bg.c.o
 [22/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/meson-generated_.._meta-dbus-xrandr.c.o
 [23/353] Linking target libgnome-desktop/gnome-qr/libgnome-qr-4.so.0.0.1
-[24/353] Compiling C object libgnome-desktop/gnome-qr-gtk/libgnome-qr-gtk-4.so.0.0.1.p/gnome-qr-widget.c.o
-[25/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-desktop-version.c.o
-[26/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/meson-generated_.._meta-dbus-idle-monitor.c.o
-[27/353] Generating symbol file libgnome-desktop/gnome-qr/libgnome-qr-4.so.0.0.1.p/libgnome-qr-4.so.0.0.1.symbols
+[24/353] Generating symbol file libgnome-desktop/gnome-qr/libgnome-qr-4.so.0.0.1.p/libgnome-qr-4.so.0.0.1.symbols
+[25/353] Compiling C object libgnome-desktop/gnome-qr-gtk/libgnome-qr-gtk-4.so.0.0.1.p/gnome-qr-widget.c.o
+[26/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-desktop-version.c.o
+[27/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/meson-generated_.._meta-dbus-idle-monitor.c.o
 [28/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-desktop-thumbnail.c.o
 [29/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-bg-slide-show.c.o
 ../libgnome-desktop/gnome-bg-slide-show.c: In function 'gnome_bg_slide_show_get_current_slide':
@@ -98,8 +95,8 @@ ninja: Entering directory `build'
   592 |         int i, skipped;
       |                ^~~~~~~
 [30/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-bg.c.o
-[31/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-pnp-ids.c.o
-[32/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-systemd.c.o
+[31/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-systemd.c.o
+[32/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-pnp-ids.c.o
 [33/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-bg-crossfade.c.o
 [34/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-wall-clock.c.o
 ../libgnome-desktop/gnome-wall-clock.c: In function 'translate_time_format_string':
@@ -107,24 +104,21 @@ ninja: Entering directory `build'
   299 |   sep = strchr (str, '\004');
       |       ^
 [35/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-xkb-info.c.o
-[36/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-datetime-source.c.o
-[37/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-idle-monitor.c.o
+[36/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-idle-monitor.c.o
+[37/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-datetime-source.c.o
 [38/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-languages.c.o
 [39/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-gettext-portable.c.o
-[40/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-desktop-thumbnail-script.c.o
-[41/353] Linking target libgnome-desktop/libgnome-desktop-4.so.2.1.4
+[40/353] Linking target libgnome-desktop/libgnome-desktop-4.so.2.1.4
+[41/353] Compiling C object libgnome-desktop/libgnome-desktop-3.so.21.0.0.p/gnome-desktop-thumbnail-script.c.o
 [42/353] Generating libgnome-desktop/gnome-qr/GnomeQR-4.0.gir with a custom command (wrapped by meson to set env)
 FAILED: [code=1] libgnome-desktop/gnome-qr/GnomeQR-4.0.gir 
 env PKG_CONFIG_PATH=/build/work/gnome-desktop/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=GnomeQR --nsversion=4.0 --warn-all --output libgnome-desktop/gnome-qr/GnomeQR-4.0.gir --quiet --warn-all -I/build/work/gnome-desktop/build/libgnome-desktop/gnome-qr -I/build/work/gnome-desktop/build/build/libgnome
 Couldn't find include 'Gio-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
-[43/353] Linking target libgnome-desktop/gnome-qr-gtk/libgnome-qr-gtk-4.so.0.0.1
-[44/353] Generating symbol file libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/libgnome-desktop-4.so.2.1.4.symbols
-[45/353] Linking target libgnome-desktop/libgnome-desktop-3.so.21.0.0
-ninja: build stopped: subcommand failed.
-emperor-build: gnome-desktop: build failed
-/gnome-qr/GnomeQR-4.0.gir --quiet --warn-all -I/build/work/gnome-desktop/build/libgnome-desktop/gnome-qr -I/build/work/gnome-desktop/build/build/libgnome
-Couldn't find include 'Gio-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
-[45/353] Linking target libgnome-desktop/gnome-qr-gtk/libgnome-qr-gtk-4.so.0.0.1
-[46/353] Linking target libgnome-desktop/gnome-bg/libgnome-bg-4.so.2.1.4
+[43/353] Generating symbol file libgnome-desktop/libgnome-desktop-4.so.2.1.4.p/libgnome-desktop-4.so.2.1.4.symbols
+[44/353] Linking target libgnome-desktop/gnome-qr-gtk/libgnome-qr-gtk-4.so.0.0.1
+[45/353] Generating libgnome-desktop/GnomeDesktop-4.0.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] libgnome-desktop/GnomeDesktop-4.0.gir 
+env PKG_CONFIG_PATH=/build/work/gnome-desktop/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=GnomeDesktop --nsversion=4.0 --warn-all --output libgnome-desktop/GnomeDesktop-4.0.gir -DGNOME_DESKTOP_USE_UNSTABLE_API --quiet --warn-all -I/build/work/gnome-desktop/build/libgnome-desktop -I/build/work/gnome-des
+Couldn't find include 'GObject-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
 ninja: build stopped: subcommand failed.
 emperor-build: gnome-desktop: build failed

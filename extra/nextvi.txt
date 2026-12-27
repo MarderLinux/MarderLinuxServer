@@ -1,13 +1,4 @@
-status: failed
+status: ok
 version: 7.9-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-gcc -pedantic -Wall -Wextra -Wno-implicit-fallthrough -Wno-missing-field-initializers -Wno-unused-parameter -Wfatal-errors -O2 -pipe -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -MMD -o vi vi.c
-mkdir -p "/build/work/nextvi/stage/usr/local/bin/"
-cp -f vi "/build/work/nextvi/stage/usr/local/bin/vi"
-emperor-build: nextvi: files in /usr/local are not allowed
+package: nextvi-7.9-1-x86_64.emperor.tar.zst, 128895 bytes, 2 files
+program: /usr/bin/vi --version gives 1: Unknown option: --

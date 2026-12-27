@@ -95,25 +95,25 @@ failed at: build
 [116/146] Generating ta.gmo
 [117/146] Generating ta_LK.gmo
 [118/146] Generating te.gmo
-[119/146] Generating tg.gmo
-[120/146] Generating th.gmo
-[121/146] Generating ti.gmo
-[122/146] Generating tr.gmo
-[123/146] Generating tt.gmo
-[124/146] Generating ug.gmo
-[125/146] Generating uk.gmo
-[126/146] Generating ur.gmo
-[127/146] Generating uz.gmo
-[128/146] Generating vi.gmo
+[119/146] Building C object src/CMakeFiles/ayatana-common.dir/utils.c.o
+[120/146] Generating tg.gmo
+[121/146] Generating th.gmo
+[122/146] Generating ti.gmo
+[123/146] Generating tr.gmo
+[124/146] Generating tt.gmo
+[125/146] Generating ug.gmo
+[126/146] Generating uk.gmo
+[127/146] Generating ur.gmo
+[128/146] Generating uz.gmo
 [129/146] Generating vec.gmo
-[130/146] Building C object src/CMakeFiles/ayatana-common.dir/utils.c.o
+[130/146] Generating vi.gmo
 [131/146] Generating wae.gmo
 [132/146] Generating wo.gmo
 [133/146] Generating zh_CN.gmo
-[134/146] Generating zh_LATN@pinyin.gmo
-[135/146] Generating zh_HK.gmo
-[136/146] Generating zh_TW.gmo
-[137/146] Linking C shared library src/libayatana-common.so.0.1.0
+[134/146] Generating zh_HK.gmo
+[135/146] Linking C shared library src/libayatana-common.so.0.1.0
+[136/146] Generating zh_LATN@pinyin.gmo
+[137/146] Generating zh_TW.gmo
 [138/146] Creating library symlink src/libayatana-common.so.0 src/libayatana-common.so
 [139/146] Generating AyatanaCommon-0.1.gir
 FAILED: [code=1] src/AyatanaCommon-0.1.gir /build/work/libayatana-common/build/build/src/AyatanaCommon-0.1.gir 

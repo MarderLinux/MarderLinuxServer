@@ -1,7 +1,6 @@
 status: failed
 version: 2.6.0-1
-failed at: packages for building
+failed at: check of the recipe
 
 == check of the recipe
-== packages for building
-minizip-ng is not installed
+opencolorio: there is no recipe minizip-ng in depends

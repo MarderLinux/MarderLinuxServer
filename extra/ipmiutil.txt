@@ -1,124 +1,15 @@
-status: failed
+status: ok
 version: 3.2.1-1
-failed at: test in a clean system
-
-test -z "/usr/lib" || /usr/bin/mkdir -p "/build/work/ipmiutil/stage/usr/lib"
-make[3]: Nothing to be done for 'install-data-am'.
-make[3]: Leaving directory '/build/work/ipmiutil/build/lib/lanplus'
-make[2]: Leaving directory '/build/work/ipmiutil/build/lib/lanplus'
-make[1]: Leaving directory '/build/work/ipmiutil/build/lib'
-Making install in util
-make[1]: Entering directory '/build/work/ipmiutil/build/util'
-make[2]: Entering directory '/build/work/ipmiutil/build/util'
-test -z "/usr/bin" || /usr/bin/mkdir -p "/build/work/ipmiutil/stage/usr/bin"
-test -z "/usr/bin" || /usr/bin/mkdir -p "/build/work/ipmiutil/stage/usr/bin"
-mkdir -p /build/work/ipmiutil/stage/usr/share/ipmiutil
-mkdir -p /build/work/ipmiutil/stage/usr/lib
-mkdir -p /build/work/ipmiutil/stage/usr/include
-cp -f ipmi_sample.c /build/work/ipmiutil/stage/usr/share/ipmiutil
-cp -f ipmi_sample_evt.c /build/work/ipmiutil/stage/usr/share/ipmiutil
-cp -f ipmicmd.h   /build/work/ipmiutil/stage/usr/include
-cp -f isensor.c ievents.c /build/work/ipmiutil/stage/usr/share/ipmiutil
-  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmi_port iseltime '/build/work/ipmiutil/stage/usr/bin'
-  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmiutil ievents idiscover '/build/work/ipmiutil/stage/usr/bin'
-cp -f isensor.h ievents.h /build/work/ipmiutil/stage/usr/share/ipmiutil
-cp -f Makefile.sample /build/work/ipmiutil/stage/usr/share/ipmiutil/Makefile
-cp -f libipmiutil.a      /build/work/ipmiutil/stage/usr/lib
-if [ "xlibipmiutil.so.1" != "x" ]; then \
-    cp -f libipmiutil.so.1     /build/work/ipmiutil/stage/usr/lib ; \
-    cd /build/work/ipmiutil/stage; ln -sf /usr/lib/libipmiutil.so.1 /build/work/ipmiutil/stage/usr/lib/libipmiutil.so;  \
- fi
-libtool: install: /usr/bin/install -c ipmiutil /build/work/ipmiutil/stage/usr/bin/ipmiutil
-libtool: install: /usr/bin/install -c ipmi_port /build/work/ipmiutil/stage/usr/bin/ipmi_port
-libtool: install: /usr/bin/install -c iseltime /build/work/ipmiutil/stage/usr/bin/iseltime
-libtool: install: /usr/bin/install -c ievents /build/work/ipmiutil/stage/usr/bin/ievents
-libtool: install: /usr/bin/install -c idiscover /build/work/ipmiutil/stage/usr/bin/idiscover
-make[2]: Leaving directory '/build/work/ipmiutil/build/util'
-make[1]: Leaving directory '/build/work/ipmiutil/build/util'
-Making install in doc
-make[1]: Entering directory '/build/work/ipmiutil/build/doc'
-sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/man/man8
-mkdir -p -- /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../mkinstalldirs  /build/work/ipmiutil/stage/usr/share/ipmiutil
-sh ../mkinstalldirs  /build/work/ipmiutil/stage/var/lib/ipmiutil
-sh ../install-sh -c -m 644 isel.8      /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 isensor.8   /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ireset.8    /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ialarms.8   /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 iwdt.8      /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ifru.8      /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ilan.8      /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 iserial.8   /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 icmd.8      /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 igetevent.8 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ihealth.8   /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ipmiutil.8  /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 isol.8      /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 idiscover.8 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ievents.8   /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 iconfig.8   /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ipmi_port.8 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ipicmg.8    /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ifirewall.8 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ifwum.8     /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ihpm.8      /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 isunoem.8     /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 itsol.8    	 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 iekanalyzer.8 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 idelloem.8    /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 idcmi.8 	 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 ismcoem.8 	 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 iuser.8 	 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 iseltime.8 	 /build/work/ipmiutil/stage/usr/share/man/man8
-sh ../install-sh -c -m 644 bmclanpet.mib /build/work/ipmiutil/stage/usr/share/ipmiutil
-cd /build/work/ipmiutil/stage/usr/share/man/man8; gzip -nf *.8
-make[1]: Leaving directory '/build/work/ipmiutil/build/doc'
-make[1]: Entering directory '/build/work/ipmiutil/build'
-make[2]: Entering directory '/build/work/ipmiutil/build'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/ipmiutil/build'
-make[1]: Leaving directory '/build/work/ipmiutil/build'
-/build/output/ipmiutil-3.2.1-1-x86_64.emperor.tar.zst
-== test in a clean system
-  gcc-libs 16.2.0-1
-  ipmiutil 3.2.1-1
-2 packages, 1.4 MB to fetch at most
-Installing gcc-libs 16.2.0-1
-Installing ipmiutil 3.2.1-1
-Installed without conflicts.
-missing program: /usr/bin/ialarms needs /bin/sh
-missing program: /usr/bin/icmd needs /bin/sh
-missing program: /usr/bin/iconfig needs /bin/sh
-missing program: /usr/bin/ifirewall needs /bin/sh
-missing program: /usr/bin/ifru needs /bin/sh
-missing program: /usr/bin/ifwum needs /bin/sh
-missing program: /usr/bin/igetevent needs /bin/sh
-missing program: /usr/bin/ihealth needs /bin/sh
-missing program: /usr/bin/ihpm needs /bin/sh
-missing program: /usr/bin/ilan needs /bin/sh
-missing program: /usr/bin/ipicmg needs /bin/sh
-missing library: /usr/bin/ipmiutil
-/usr/bin/ipmiutil: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing program: /usr/bin/ireset needs /bin/sh
-missing program: /usr/bin/isel needs /bin/sh
-missing library: /usr/bin/iseltime
-/usr/bin/iseltime: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing program: /usr/bin/isensor needs /bin/sh
-missing program: /usr/bin/iserial needs /bin/sh
-missing program: /usr/bin/isol needs /bin/sh
-missing program: /usr/bin/iuser needs /bin/sh
-missing program: /usr/bin/iwdt needs /bin/sh
-missing program: /usr/share/ipmiutil/checksel needs /bin/sh
-missing program: /usr/share/ipmiutil/evt.sh needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmi.init.basic needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmi_if.sh needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmi_info needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmi_port needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmiutil.env.template needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmiutil.pre needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmiutil.setup needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmiutil_asy needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmiutil_evt needs /bin/sh
-missing program: /usr/share/ipmiutil/ipmiutil_wdt needs /bin/sh
-Add the packages with these files to depends.
+package: ipmiutil-3.2.1-1-x86_64.emperor.tar.zst, 630805 bytes, 82 files
+program: /usr/bin/ialarms --version gives 234: alarms: invalid option -- '-'
+program: /usr/bin/icmd --version gives 234: cmd: invalid option -- '-'
+program: /usr/bin/iconfig --version gives 234: config: invalid option -- '-'
+program: /usr/bin/idiscover --version gives 234: /usr/bin/idiscover: invalid option -- '-'
+program: /usr/bin/ievents --version gives 234: ievents version 3.21
+program: /usr/bin/ifirewall --version gives 0: firewall: invalid option -- '-'
+program: /usr/bin/ifru --version gives 234: fru: invalid option -- '-'
+program: /usr/bin/ifwum --version gives 234: fwum: invalid option -- '-'
+program: /usr/bin/igetevent --version gives 0: ipmiutil getevent ver 3.21
+program: /usr/bin/ihealth --version gives 234: health: invalid option -- '-'
+program: /usr/bin/ihpm --version gives 234: hpm: invalid option -- '-'
+program: /usr/bin/ilan --version gives 234: lan: invalid option -- '-'

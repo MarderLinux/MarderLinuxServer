@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-libselinux is not installed
+libsemanage is not installed

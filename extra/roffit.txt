@@ -1,12 +1,4 @@
-status: failed
+status: ok
 version: 0.17-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-make: Nothing to be done for 'all'.
-cp roffit /build/work/roffit/stage/usr/local/bin
-emperor-build: roffit: files in /usr/local are not allowed
+package: roffit-0.17-1-x86_64.emperor.tar.zst, 7547 bytes, 3 files
+program: /usr/bin/roffit --version gives 127: chroot: failed to run command '/usr/bin/roffit': No such file or directory (os error 2)

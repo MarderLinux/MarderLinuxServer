@@ -1,124 +1,13 @@
-status: failed
+status: ok
 version: 1.0.54-1
-failed at: test in a clean system
-
-  CCLD     pure-uploadscript
-At top level:
-cc1: note: unrecognized command-line option '-Wno-unused-command-line-argument' may have been intended to silence earlier diagnostics
-  AR       libpureftpd.a
-  CCLD     pure-ftpd
-make[2]: Leaving directory '/build/work/pure-ftpd/build/src'
-Making all in man
-make[2]: Entering directory '/build/work/pure-ftpd/build/man'
-make[2]: Nothing to be done for 'all'.
-make[2]: Leaving directory '/build/work/pure-ftpd/build/man'
-Making all in pam
-make[2]: Entering directory '/build/work/pure-ftpd/build/pam'
-make[2]: Nothing to be done for 'all'.
-make[2]: Leaving directory '/build/work/pure-ftpd/build/pam'
-Making all in gui
-make[2]: Entering directory '/build/work/pure-ftpd/build/gui'
-make[2]: Nothing to be done for 'all'.
-make[2]: Leaving directory '/build/work/pure-ftpd/build/gui'
-Making all in m4
-make[2]: Entering directory '/build/work/pure-ftpd/build/m4'
-make[2]: Nothing to be done for 'all'.
-make[2]: Leaving directory '/build/work/pure-ftpd/build/m4'
-make[2]: Entering directory '/build/work/pure-ftpd/build'
-make[2]: Leaving directory '/build/work/pure-ftpd/build'
-make[1]: Leaving directory '/build/work/pure-ftpd/build'
-Making install in puredb
-make[1]: Entering directory '/build/work/pure-ftpd/build/puredb'
-Making install in src
-make[2]: Entering directory '/build/work/pure-ftpd/build/puredb/src'
-make[3]: Entering directory '/build/work/pure-ftpd/build/puredb/src'
-make[3]: Nothing to be done for 'install-exec-am'.
-make[3]: Nothing to be done for 'install-data-am'.
-make[3]: Leaving directory '/build/work/pure-ftpd/build/puredb/src'
-make[2]: Leaving directory '/build/work/pure-ftpd/build/puredb/src'
-make[2]: Entering directory '/build/work/pure-ftpd/build/puredb'
-make[3]: Entering directory '/build/work/pure-ftpd/build/puredb'
-make[3]: Nothing to be done for 'install-exec-am'.
-make[3]: Nothing to be done for 'install-data-am'.
-make[3]: Leaving directory '/build/work/pure-ftpd/build/puredb'
-make[2]: Leaving directory '/build/work/pure-ftpd/build/puredb'
-make[1]: Leaving directory '/build/work/pure-ftpd/build/puredb'
-Making install in src
-make[1]: Entering directory '/build/work/pure-ftpd/build/src'
-make[2]: Entering directory '/build/work/pure-ftpd/build/src'
- /usr/bin/mkdir -p '/build/work/pure-ftpd/stage/usr/bin'
-make[2]: Nothing to be done for 'install-data-am'.
- /usr/bin/mkdir -p '/build/work/pure-ftpd/stage/usr/bin'
-  /usr/bin/install -c pure-statsdecode pure-pw pure-pwconvert '/build/work/pure-ftpd/stage/usr/bin'
-  /usr/bin/install -c pure-authd pure-certd pure-ftpd pure-ftpwho pure-mrtginfo pure-quotacheck pure-uploadscript '/build/work/pure-ftpd/stage/usr/bin'
-make[2]: Leaving directory '/build/work/pure-ftpd/build/src'
-make[1]: Leaving directory '/build/work/pure-ftpd/build/src'
-Making install in man
-make[1]: Entering directory '/build/work/pure-ftpd/build/man'
-make[2]: Entering directory '/build/work/pure-ftpd/build/man'
-make[2]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/build/work/pure-ftpd/stage/usr/share/man/man8'
- /usr/bin/install -c -m 644 pure-ftpd.8 pure-ftpwho.8 pure-mrtginfo.8 pure-uploadscript.8 pure-statsdecode.8 pure-quotacheck.8 pure-pw.8 pure-pwconvert.8 pure-authd.8 pure-certd.8 '/build/work/pure-ftpd/stage/usr/share/man/man8'
-make[2]: Leaving directory '/build/work/pure-ftpd/build/man'
-make[1]: Leaving directory '/build/work/pure-ftpd/build/man'
-Making install in pam
-make[1]: Entering directory '/build/work/pure-ftpd/build/pam'
-make[2]: Entering directory '/build/work/pure-ftpd/build/pam'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/pure-ftpd/build/pam'
-make[1]: Leaving directory '/build/work/pure-ftpd/build/pam'
-Making install in gui
-make[1]: Entering directory '/build/work/pure-ftpd/build/gui'
-make[2]: Entering directory '/build/work/pure-ftpd/build/gui'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/pure-ftpd/build/gui'
-make[1]: Leaving directory '/build/work/pure-ftpd/build/gui'
-Making install in m4
-make[1]: Entering directory '/build/work/pure-ftpd/build/m4'
-make[2]: Entering directory '/build/work/pure-ftpd/build/m4'
-make[2]: Nothing to be done for 'install-exec-am'.
-make[2]: Nothing to be done for 'install-data-am'.
-make[2]: Leaving directory '/build/work/pure-ftpd/build/m4'
-make[1]: Leaving directory '/build/work/pure-ftpd/build/m4'
-make[1]: Entering directory '/build/work/pure-ftpd/build'
-make[2]: Entering directory '/build/work/pure-ftpd/build'
-make[2]: Nothing to be done for 'install-exec-am'.
- /usr/bin/mkdir -p '/build/work/pure-ftpd/stage/usr/share/doc/pure-ftpd'
- /usr/bin/install -c -m 644 FAQ README.LDAP README.MySQL README.PGSQL README.Configuration-File README.Virtual-Users README.Authentication-Modules README.TLS README.MacOS-X pure-ftpd.conf pureftpd.schema pureftpd-ldap.conf pureftpd-mysql.conf pureftpd-pgsql.conf '/build/work/pure-ftpd/stage/usr/share/doc/pure-ftpd'
-make[2]: Leaving directory '/build/work/pure-ftpd/build'
-make[1]: Leaving directory '/build/work/pure-ftpd/build'
-/build/output/pure-ftpd-1.0.54-1-x86_64.emperor.tar.zst
-== test in a clean system
-  libsodium 1.0.22-1
-  libxcrypt 4.5.2-1
-  openssl 3.5.10-1
-  pure-ftpd 1.0.54-1
-4 packages, 3.8 MB to fetch at most
-Installing libsodium 1.0.22-1
-Installing libxcrypt 4.5.2-1
-Installing openssl 3.5.10-1
-Installing pure-ftpd 1.0.54-1
-Installed without conflicts.
-missing library: /usr/bin/pure-authd
-/usr/bin/pure-authd: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-certd
-/usr/bin/pure-certd: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-ftpd
-/usr/bin/pure-ftpd: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-ftpwho
-/usr/bin/pure-ftpwho: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-mrtginfo
-/usr/bin/pure-mrtginfo: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-pw
-/usr/bin/pure-pw: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-pwconvert
-/usr/bin/pure-pwconvert: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-quotacheck
-/usr/bin/pure-quotacheck: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-statsdecode
-/usr/bin/pure-statsdecode: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pure-uploadscript
-/usr/bin/pure-uploadscript: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
-Add the packages with these files to depends.
+package: pure-ftpd-1.0.54-1-x86_64.emperor.tar.zst, 130036 bytes, 36 files
+program: /usr/bin/pure-authd --version gives 0: Please compile the server with --with-extauth to use this feature.
+program: /usr/bin/pure-certd --version gives 0: /usr/bin/pure-certd: invalid option -- '-'
+program: /usr/bin/pure-ftpd --version gives 252: /usr/bin/pure-ftpd: invalid option -- '-'
+program: /usr/bin/pure-ftpwho --version gives 0: Please compile the server with --with-ftpwho
+program: /usr/bin/pure-mrtginfo --version gives 0: 0
+program: /usr/bin/pure-pw --version gives 0: 
+program: /usr/bin/pure-pwconvert --version gives 0: 
+program: /usr/bin/pure-quotacheck --version gives 0: /usr/bin/pure-quotacheck: invalid option -- '-'
+program: /usr/bin/pure-statsdecode --version gives 255: Can't open file: : No such file or directory
+program: /usr/bin/pure-uploadscript --version gives 0: Please compile the server with --with-uploadscript

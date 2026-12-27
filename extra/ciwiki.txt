@@ -6,6 +6,9 @@ failed at: build
 == packages for building
 Already installed.
 == sources
+curl: (22) The requested URL returned error: 504
+curl: (22) The requested URL returned error: 503
+curl: (22) The requested URL returned error: 503
 == build
 /build/repo/recipes/ciwiki/build: line 1: ./configure: No such file or directory
 emperor-build: ciwiki: build failed

@@ -4,16 +4,25 @@ failed at: build
 
 == check of the recipe
 == packages for building
+  gflags 2.3.1-2
   liburing 2.15-1
   lz4 1.11.1-1
   snappy 1.2.2-1
-3 packages, 0.4 MB to fetch at most
+  pcre2 10.50-1
+  git 2.98.0-1
+6 packages, 7.8 MB to fetch at most
+Fetching gflags 2.3.1-2
 Fetching liburing 2.15-1
 Fetching lz4 1.11.1-1
 Fetching snappy 1.2.2-1
+Fetching pcre2 10.50-1
+Fetching git 2.98.0-1
+Installing gflags 2.3.1-2
 Installing liburing 2.15-1
 Installing lz4 1.11.1-1
 Installing snappy 1.2.2-1
+Installing pcre2 10.50-1
+Installing git 2.98.0-1
 == sources
 == build
 patching file utilities/transactions/lock/range/range_tree/lib/portability/toku_time.h
@@ -25,6 +34,7 @@ if [ -e third-party/folly ]; then \
 else \
 	cd third-party && git clone https://github.com/facebook/folly.git; \
 fi
-/usr/bin/bash: line 4: git: command not found
-make: *** [folly.mk:107: checkout_folly] Error 127
+Cloning into 'folly'...
+fatal: unable to access 'https://github.com/facebook/folly.git/': Could not resolve host: github.com
+make: *** [folly.mk:107: checkout_folly] Error 128
 emperor-build: rocksdb: build failed

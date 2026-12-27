@@ -1,10 +1,124 @@
-status: ok
-version: 1.7-1
-package: coova-chilli-1.7-1-x86_64.emperor.tar.zst, 404051 bytes, 113 files
-program: /usr/bin/chilli --version gives 0: chilli[2]: (Re)processing options [/var/run/chilli.2.cfg.bin]
-program: /usr/bin/chilli_opt --version gives 2: coova-chilli 1.7
-program: /usr/bin/chilli_query --version gives 124: 
-program: /usr/bin/chilli_radconfig --version gives 0: coova-chilli 1.7
-program: /usr/bin/chilli_redir --version gives 0: coova-chilli 1.7
-program: /usr/bin/chilli_response --version gives 1: Usage: /usr/bin/chilli_response <challenge> <uamsecret> <password>
-program: /usr/bin/chilli_script --version gives 255: /usr/bin/chilli_script chilli-bin script-path [script-arguments]
+status: failed
+version: 1.7-2
+failed at: build
+
+                 from chilli.h:30,
+                 from ssl.c:21:
+/usr/include/openssl/engine.h:336:31: note: declared here
+  336 | OSSL_DEPRECATEDIN_3_0 ENGINE *ENGINE_by_id(const char *id);
+      |                               ^~~~~~~~~~~~
+ssl.c:144:7: warning: 'ENGINE_free' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  144 |       ENGINE_free(env->engine);
+      |       ^~~~~~~~~~~
+/usr/include/openssl/engine.h:493:27: note: declared here
+  493 | OSSL_DEPRECATEDIN_3_0 int ENGINE_free(ENGINE *e);
+      |                           ^~~~~~~~~~~
+ssl.c:148:5: warning: 'ENGINE_set_default' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  148 |     if (!ENGINE_set_default(env->engine, ENGINE_METHOD_ALL)) {
+      |     ^~
+/usr/include/openssl/engine.h:710:27: note: declared here
+  710 | OSSL_DEPRECATEDIN_3_0 int ENGINE_set_default(ENGINE *e, unsigned int flags);
+      |                           ^~~~~~~~~~~~~~~~~~
+ssl.c:150:7: warning: 'ENGINE_free' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  150 |       ENGINE_free(env->engine);
+      |       ^~~~~~~~~~~
+/usr/include/openssl/engine.h:493:27: note: declared here
+  493 | OSSL_DEPRECATEDIN_3_0 int ENGINE_free(ENGINE *e);
+      |                           ^~~~~~~~~~~
+ssl.c: In function 'openssl_env_free':
+ssl.c:617:3: warning: 'ENGINE_free' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  617 |   if (env->engine) ENGINE_free(env->engine);
+      |   ^~
+/usr/include/openssl/engine.h:493:27: note: declared here
+  493 | OSSL_DEPRECATEDIN_3_0 int ENGINE_free(ENGINE *e);
+      |                           ^~~~~~~~~~~
+depbase=`echo main-response.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I.. -I../json    -D_GNU_SOURCE -Wall -fno-builtin -fno-strict-aliasing -fomit-frame-pointer -funroll-loops -pipe -I../bstring -DDEFCHILLICONF='"/etc/chilli.conf"' -DDEFPIDFILE='"/var/run/chilli.pid"' -DDEFSTATEDIR='"/var/run"' -DSBINDIR='"/usr/bin"'    -O2 -pipe -MT main-response.o -MD -MP -MF $depbase.Tpo -c -o main-response.o main-response.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo main-radconfig.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I.. -I../json    -D_GNU_SOURCE -Wall -fno-builtin -fno-strict-aliasing -fomit-frame-pointer -funroll-loops -pipe -I../bstring -DDEFCHILLICONF='"/etc/chilli.conf"' -DDEFPIDFILE='"/var/run/chilli.pid"' -DDEFSTATEDIR='"/var/run"' -DSBINDIR='"/usr/bin"'    -O2 -pipe -MT main-radconfig.o -MD -MP -MF $depbase.Tpo -c -o main-radconfig.o main-radconfig.c &&\
+mv -f $depbase.Tpo $depbase.Po
+cat cmdline.ggo  | gengetopt -C 
+cat cmdline.ggo  | gengetopt -C 
+cp cmdline.c cmdline.c.orig
+patch -p0 < cmdline.patch
+patching file cmdline.c
+Hunk #1 FAILED at 1902.
+1 out of 1 hunk FAILED -- saving rejects to file cmdline.c.rej
+make[3]: *** [Makefile:1413: cmdline.c] Error 1
+make[3]: *** Waiting for unfinished jobs....
+cp cmdline.c cmdline.c.orig
+patch -p0 < cmdline.patch
+patching file cmdline.c
+Hunk #1 succeeded at 2528 (offset 626 lines).
+main-response.c: In function 'main':
+main-response.c:110:3: warning: 'MD5_Init' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  110 |   MD5Init(&context);
+      |   ^~~~~~~
+In file included from md5.h:25,
+                 from chilli.h:36,
+                 from main-response.c:23:
+/usr/include/openssl/md5.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int MD5_Init(MD5_CTX *c);
+      |                           ^~~~~~~~
+main-response.c:111:3: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  111 |   MD5Update(&context, challenge, MD5LEN);
+      |   ^~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+main-response.c:112:3: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  112 |   MD5Update(&context, (uint8_t*)argv[idx+2], strlen(argv[idx+2]));
+      |   ^~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+main-response.c:113:3: warning: 'MD5_Final' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  113 |   MD5Final(challenge, &context);
+      |   ^~~~~~~~
+/usr/include/openssl/md5.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int MD5_Final(unsigned char *md, MD5_CTX *c);
+      |                           ^~~~~~~~~
+main-response.c:157:5: warning: 'MD5_Init' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  157 |     MD5Init(&context);
+      |     ^~~~~~~
+/usr/include/openssl/md5.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int MD5_Init(MD5_CTX *c);
+      |                           ^~~~~~~~
+main-response.c:158:5: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  158 |     MD5Update(&context, (uint8_t*)&chap_ident, 1);
+      |     ^~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+main-response.c:159:5: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  159 |     MD5Update(&context, (uint8_t*)argv[idx+3], strlen(argv[idx+3]));
+      |     ^~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+main-response.c:160:5: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  160 |     MD5Update(&context, challenge, MD5LEN);
+      |     ^~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+main-response.c:161:5: warning: 'MD5_Final' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  161 |     MD5Final(response, &context);
+      |     ^~~~~~~~
+/usr/include/openssl/md5.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int MD5_Final(unsigned char *md, MD5_CTX *c);
+      |                           ^~~~~~~~~
+main-response.c:125:26: warning: writing 16 bytes into a region of size 1 [-Wstringop-overflow=]
+  125 |         user_password[m] = p[m] ^ challenge[n];
+      |         ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+main-response.c:116:13: note: at offset 128 into destination object 'user_password' of size 129
+  116 |     uint8_t user_password[RADIUS_PWSIZE + 1];
+      |             ^~~~~~~~~~~~~
+make[3]: Leaving directory '/build/work/coova-chilli/build/src'
+make[2]: *** [Makefile:1007: all-recursive] Error 1
+make[2]: Leaving directory '/build/work/coova-chilli/build/src'
+make[1]: *** [Makefile:418: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/coova-chilli/build'
+make: *** [Makefile:350: all] Error 2
+emperor-build: coova-chilli: build failed

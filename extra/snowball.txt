@@ -55,8 +55,8 @@ failed at: build
 ./snowball  charsets/ISO-8859-2.sbl algorithms/czech.sbl -o src_c/stem_ISO_8859_2_czech.h -eprefix czech_ISO_8859_2_ -r ../runtime
 ./snowball  charsets/ISO-8859-2.sbl algorithms/hungarian.sbl -o src_c/stem_ISO_8859_2_hungarian.h -eprefix hungarian_ISO_8859_2_ -r ../runtime
 cc -fPIC -O2 -W -Wall -Wcast-qual -Wmissing-prototypes -Wmissing-declarations -Wshadow  -Iinclude  -c -o src_c/stem_UTF_8_arabic.o src_c/stem_UTF_8_arabic.c
-cc -fPIC -O2 -W -Wall -Wcast-qual -Wmissing-prototypes -Wmissing-declarations -Wshadow  -Iinclude  -c -o src_c/stem_UTF_8_armenian.o src_c/stem_UTF_8_armenian.c
 ./snowball  charsets/ISO-8859-2.sbl algorithms/polish.sbl -o src_c/stem_ISO_8859_2_polish.h -eprefix polish_ISO_8859_2_ -r ../runtime
+cc -fPIC -O2 -W -Wall -Wcast-qual -Wmissing-prototypes -Wmissing-declarations -Wshadow  -Iinclude  -c -o src_c/stem_UTF_8_armenian.o src_c/stem_UTF_8_armenian.c
 cc -fPIC -O2 -W -Wall -Wcast-qual -Wmissing-prototypes -Wmissing-declarations -Wshadow  -Iinclude  -c -o src_c/stem_UTF_8_basque.o src_c/stem_UTF_8_basque.c
 cc -fPIC -O2 -W -Wall -Wcast-qual -Wmissing-prototypes -Wmissing-declarations -Wshadow  -Iinclude  -c -o src_c/stem_UTF_8_catalan.o src_c/stem_UTF_8_catalan.c
 cc -fPIC -O2 -W -Wall -Wcast-qual -Wmissing-prototypes -Wmissing-declarations -Wshadow  -Iinclude  -c -o src_c/stem_UTF_8_czech.o src_c/stem_UTF_8_czech.c

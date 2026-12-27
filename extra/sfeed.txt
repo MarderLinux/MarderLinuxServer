@@ -1,75 +1,15 @@
-status: failed
+status: ok
 version: 2.4-1
-failed at: test in a clean system
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-gcc -o sfeed.o -c sfeed.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o util.o -c util.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o xml.o -c xml.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o strlcat.o -c strlcat.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o strlcpy.o -c strlcpy.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_atom.o -c sfeed_atom.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_curses.o -c sfeed_curses.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE  -DSFEED_THEME=\"themes/mono.h\"
-gcc -o sfeed_frames.o -c sfeed_frames.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_gopher.o -c sfeed_gopher.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_html.o -c sfeed_html.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_json.o -c sfeed_json.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_mbox.o -c sfeed_mbox.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_opml_import.o -c sfeed_opml_import.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_plain.o -c sfeed_plain.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_twtxt.o -c sfeed_twtxt.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_web.o -c sfeed_web.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-gcc -o sfeed_xmlenc.o -c sfeed_xmlenc.c -O2 -pipe -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
-ar -rc libutil.a util.o
-ranlib libutil.a
-ar -rc libxml.a xml.o
-ranlib libxml.a
-gcc -o sfeed sfeed.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_atom sfeed_atom.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_frames sfeed_frames.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_gopher sfeed_gopher.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_html sfeed_html.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_json sfeed_json.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_mbox sfeed_mbox.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_opml_import sfeed_opml_import.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_plain sfeed_plain.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_twtxt sfeed_twtxt.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_web sfeed_web.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_xmlenc sfeed_xmlenc.o libutil.a libxml.a strlcat.o strlcpy.o 
-gcc -o sfeed_curses sfeed_curses.o libutil.a libxml.a strlcat.o strlcpy.o  -lcurses
-# installing executable files and scripts.
-mkdir -p "/build/work/sfeed/stage/usr/bin"
-cp -fRP sfeed sfeed_atom sfeed_curses sfeed_frames sfeed_gopher sfeed_html sfeed_json sfeed_mbox sfeed_opml_import sfeed_plain sfeed_twtxt sfeed_web sfeed_xmlenc sfeed_content sfeed_markread sfeed_opml_export sfeed_update "/build/work/sfeed/stage/usr/bin"
-for f in sfeed sfeed_atom sfeed_curses sfeed_frames sfeed_gopher sfeed_html sfeed_json sfeed_mbox sfeed_opml_import sfeed_plain sfeed_twtxt sfeed_web sfeed_xmlenc sfeed_content sfeed_markread sfeed_opml_export sfeed_update; do chmod 755 "/build/work/sfeed/stage/usr/bin/$f"; done
-# installing example files.
-mkdir -p "/build/work/sfeed/stage/usr/share/doc/sfeed"
-cp -f sfeedrc.example\
-	style.css\
-	README\
-	README.xml\
-	"/build/work/sfeed/stage/usr/share/doc/sfeed"
-# installing manual pages for general commands: section 1.
-mkdir -p "/build/work/sfeed/stage/usr/man/man1"
-cp -f sfeed.1 sfeed_atom.1 sfeed_curses.1 sfeed_frames.1 sfeed_gopher.1 sfeed_html.1 sfeed_json.1 sfeed_mbox.1 sfeed_opml_import.1 sfeed_plain.1 sfeed_twtxt.1 sfeed_web.1 sfeed_xmlenc.1 sfeed_content.1 sfeed_markread.1 sfeed_opml_export.1 sfeed_update.1 "/build/work/sfeed/stage/usr/man/man1"
-for m in sfeed.1 sfeed_atom.1 sfeed_curses.1 sfeed_frames.1 sfeed_gopher.1 sfeed_html.1 sfeed_json.1 sfeed_mbox.1 sfeed_opml_import.1 sfeed_plain.1 sfeed_twtxt.1 sfeed_web.1 sfeed_xmlenc.1 sfeed_content.1 sfeed_markread.1 sfeed_opml_export.1 sfeed_update.1; do chmod 644 "/build/work/sfeed/stage/usr/man/man1/$m"; done
-# installing manual pages for file formats: section 5.
-mkdir -p "/build/work/sfeed/stage/usr/man/man5"
-cp -f sfeed.5 sfeedrc.5 "/build/work/sfeed/stage/usr/man/man5"
-for m in sfeed.5 sfeedrc.5; do chmod 644 "/build/work/sfeed/stage/usr/man/man5/$m"; done
-/build/output/sfeed-2.4-1-x86_64.emperor.tar.zst
-== test in a clean system
-  sfeed 2.4-1
-1 packages, 0.0 MB to fetch at most
-Installing sfeed 2.4-1
-Installed without conflicts.
-missing program: /usr/bin/sfeed_content needs /bin/sh
-missing library: /usr/bin/sfeed_curses
-/usr/bin/sfeed_curses: error while loading shared libraries: libncursesw.so.6: cannot open shared object file: No such file or directory
-missing program: /usr/bin/sfeed_markread needs /bin/sh
-missing program: /usr/bin/sfeed_opml_export needs /bin/sh
-missing program: /usr/bin/sfeed_update needs /bin/sh
-Add the packages with these files to depends.
+package: sfeed-2.4-1-x86_64.emperor.tar.zst, 90514 bytes, 41 files
+program: /usr/bin/sfeed --version gives 1: baseurl incorrect or too long
+program: /usr/bin/sfeed_atom --version gives 1: fopen: --version: No such file or directory
+program: /usr/bin/sfeed_content --version gives 127: /usr/bin/sfeed_content: line 5: awk: command not found
+program: /usr/bin/sfeed_curses --version gives 1: fopen: --version: No such file or directory
+program: /usr/bin/sfeed_frames --version gives 1: fopen: --version: No such file or directory
+program: /usr/bin/sfeed_gopher --version gives 1: fopen: --version: No such file or directory
+program: /usr/bin/sfeed_html --version gives 1: fopen: --version: No such file or directory
+program: /usr/bin/sfeed_json --version gives 1: fopen: --version: No such file or directory
+program: /usr/bin/sfeed_markread --version gives 1: usage: /usr/bin/sfeed_markread <read|unread> [urlfile]
+program: /usr/bin/sfeed_mbox --version gives 1: fopen: --version: No such file or directory
+program: /usr/bin/sfeed_opml_export --version gives 1: Configuration file "--version" cannot be read.
+program: /usr/bin/sfeed_opml_import --version gives 0: #sfeedpath="$HOME/.sfeed/feeds"

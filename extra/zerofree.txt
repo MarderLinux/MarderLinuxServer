@@ -1,6 +1,6 @@
 status: failed
 version: 1.1.1-1
-failed at: build
+failed at: sources
 
 == check of the recipe
 == packages for building
@@ -9,8 +9,7 @@ failed at: build
 Fetching e2fsprogs 1.47.4-1
 Installing e2fsprogs 1.47.4-1
 == sources
-== build
-patching file zerofree.c
-gcc -O2 -pipe -o zerofree zerofree.c -lext2fs
-make: *** No rule to make target 'install'.  Stop.
-emperor-build: zerofree: build failed
+curl: (22) The requested URL returned error: 403
+curl: (22) The requested URL returned error: 403
+curl: (22) The requested URL returned error: 403
+cannot fetch https://frippery.org/uml/zerofree-1.1.1.tgz

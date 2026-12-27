@@ -1,124 +1,14 @@
-status: failed
+status: ok
 version: 0.82-1
-failed at: test in a clean system
-
-cc -c -o build/readpe.o readpe.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./config.o config.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./dylib.o dylib.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./malloc_s.o malloc_s.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./ofs2rva.o ofs2rva.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./output.o output.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./output_plugin.o output_plugin.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./pedis.o pedis.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./pehash.o pehash.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./peldd.o peldd.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./pepack.o pepack.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./peres.o peres.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./pescan.o pescan.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./pesec.o pesec.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-peres.c: In function 'peres_show_node':
-peres.c:161:39: warning: unused parameter 'ctx' [-Wunused-parameter]
-  161 | static void peres_show_node(pe_ctx_t *ctx, const pe_resource_node_t *node)
-      |                             ~~~~~~~~~~^~~
-pepack.c: In function 'main':
-pepack.c:232:25: warning: '__builtin_strncpy' output may be truncated copying 80 bytes from a string of length 2046 [-Wstringop-truncation]
-  232 |                         strncpy(packer_name, buff+1, packer_name_len);
-      |                         ^
-cc -c -o build/./pestr.o pestr.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./pev_api.o pev_api.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./plugins.o plugins.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./rva2ofs.o rva2ofs.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cc -c -o build/./compat/strlcat.o compat/strlcat.c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_GNU_SOURCE -DSHAREDIR="\"/usr/share/pev"\" -DPLUGINSDIR="\"/usr/lib/pev/plugins"\" -D_FORTIFY_SOURCE=1 
-cd ./plugins && make plugins
-make[2]: Entering directory '/build/work/pev/build/src/plugins'
-cc -c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -O2 -I/build/work/pev/build/lib/libpe -I"../../include" -W -Wall -Wextra -std=c99 -pedantic -fPIC -D_GNU_SOURCE -o .././build/plugins/csv.o csv.c
-plugins.c: In function 'plugins_load':
-plugins.c:83:33: warning: ISO C forbids assignment between function pointer and 'void *' [-Wpedantic]
-   83 |         entry->plugin_loaded_fn = dylib_get_symbol( library, "plugin_loaded" );
-      |                                 ^
-plugins.c:84:37: warning: ISO C forbids assignment between function pointer and 'void *' [-Wpedantic]
-   84 |         entry->plugin_initialize_fn = dylib_get_symbol(library, "plugin_initialize");
-      |                                     ^
-plugins.c:85:35: warning: ISO C forbids assignment between function pointer and 'void *' [-Wpedantic]
-   85 |         entry->plugin_shutdown_fn = dylib_get_symbol(library, "plugin_shutdown");
-      |                                   ^
-plugins.c:86:35: warning: ISO C forbids assignment between function pointer and 'void *' [-Wpedantic]
-   86 |         entry->plugin_unloaded_fn = dylib_get_symbol(library, "plugin_unloaded");
-      |                                   ^
-cc -c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -O2 -I/build/work/pev/build/lib/libpe -I"../../include" -W -Wall -Wextra -std=c99 -pedantic -fPIC -D_GNU_SOURCE -o .././build/plugins/html.o html.c
-cc -c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -O2 -I/build/work/pev/build/lib/libpe -I"../../include" -W -Wall -Wextra -std=c99 -pedantic -fPIC -D_GNU_SOURCE -o .././build/plugins/text.o text.c
-cc -c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -O2 -I/build/work/pev/build/lib/libpe -I"../../include" -W -Wall -Wextra -std=c99 -pedantic -fPIC -D_GNU_SOURCE -o .././build/plugins/xml.o xml.c
-cc build/readpe.o -o ./build/readpe ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D
-cc build/rva2ofs.o -o ./build/rva2ofs ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic 
-cc build/ofs2rva.o -o ./build/ofs2rva ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm
-cc -c -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -O2 -I/build/work/pev/build/lib/libpe -I"../../include" -W -Wall -Wextra -std=c99 -pedantic -fPIC -D_GNU_SOURCE -o .././build/plugins/json.o json.c
-cc -shared -Wl,-soname,csv_plugin.so.1  -o .././build/plugins/csv_plugin.so .././build/plugins/csv.o
-cc -shared -Wl,-soname,html_plugin.so.1  -o .././build/plugins/html_plugin.so .././build/plugins/html.o
-cc -shared -Wl,-soname,text_plugin.so.1  -o .././build/plugins/text_plugin.so .././build/plugins/text.o
-cc -shared -Wl,-soname,xml_plugin.so.1  -o .././build/plugins/xml_plugin.so .././build/plugins/xml.o
-cc build/pehash.o -o ./build/pehash ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D
-cc build/pesec.o -o ./build/pesec ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -lcrypto -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -peda
-cc build/pescan.o -o ./build/pescan ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedanti
-cc -shared -Wl,-soname,json_plugin.so.1  -o .././build/plugins/json_plugin.so .././build/plugins/json.o
-make[2]: Leaving directory '/build/work/pev/build/src/plugins'
-cc build/pepack.o -o ./build/pepack ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D
-cc build/pestr.o -o ./build/pestr ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_G
-cc build/pedis.o -o ./build/pedis ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -I./
-cc build/peres.o -o ./build/peres ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_G
-cc build/peldd.o -o ./build/peldd ./build/compat/strlcat.o ./build/config.o ./build/dylib.o ./build/malloc_s.o ./build/plugins.o ./build/output_plugin.o ./build/output.o ./build/pev_api.o -L/build/work/pev/build/lib/libpe -lpe -lcrypto -lssl -ldl -lm -O2 -pipe -O2 -ffast-math -I/build/work/pev/build/lib/libpe/include -I"../include" -W -Wall -Wextra -Wno-implicit-fallthrough -std=c99 -pedantic -D_G
-make[1]: Leaving directory '/build/work/pev/build/src'
-cd lib/libpe && make install
-make[1]: Entering directory '/build/work/pev/build/lib/libpe'
-install -m 644  libpe.so /build/work/pev/stage/usr/lib/libpe.so.0.82
-cd /build/work/pev/stage/usr/lib; ln -sf libpe.so.0.82 libpe.so
-cd /build/work/pev/stage/usr/lib; ln -sf libpe.so.0.82 libpe.so.1
-make[1]: Leaving directory '/build/work/pev/build/lib/libpe'
-cd src && make install
-make[1]: Entering directory '/build/work/pev/build/src'
-for prog in readpe rva2ofs ofs2rva pehash pesec pescan pepack pestr pedis peres peldd; do \
-	install  ./build/$prog /build/work/pev/stage/usr/bin; \
-	test -f ./../doc/manpages/$prog.1 && \
-		gzip -c -9 ./../doc/manpages/$prog.1 > /build/work/pev/stage/usr/share/man/man1/$prog.1.gz || \
-		echo -n; \
-done
-install -m 644 ./userdb.txt /build/work/pev/stage/usr/share/pev
-cd ./plugins && make install
-make[2]: Entering directory '/build/work/pev/build/src/plugins'
-install  -m 755 .././build/plugins/csv_plugin.* /build/work/pev/stage/usr/lib/pev/plugins
-install  -m 755 .././build/plugins/html_plugin.* /build/work/pev/stage/usr/lib/pev/plugins
-install  -m 755 .././build/plugins/text_plugin.* /build/work/pev/stage/usr/lib/pev/plugins
-install  -m 755 .././build/plugins/xml_plugin.* /build/work/pev/stage/usr/lib/pev/plugins
-install  -m 755 .././build/plugins/json_plugin.* /build/work/pev/stage/usr/lib/pev/plugins
-make[2]: Leaving directory '/build/work/pev/build/src/plugins'
-make[1]: Leaving directory '/build/work/pev/build/src'
-/build/output/pev-0.82-1-x86_64.emperor.tar.zst
-== test in a clean system
-  pev 0.82-1
-1 packages, 0.0 MB to fetch at most
-Installing pev 0.82-1
-Installed without conflicts.
-missing library: /usr/bin/ofs2rva
-/usr/bin/ofs2rva: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pedis
-/usr/bin/pedis: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pehash
-/usr/bin/pehash: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/peldd
-/usr/bin/peldd: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pepack
-/usr/bin/pepack: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/peres
-/usr/bin/peres: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pescan
-/usr/bin/pescan: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pesec
-/usr/bin/pesec: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/pestr
-/usr/bin/pestr: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/readpe
-/usr/bin/readpe: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/rva2ofs
-/usr/bin/rva2ofs: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/lib/libpe.so.0.82
-/usr/lib/libpe.so.0.82: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
-Add the packages with these files to depends.
+package: pev-0.82-1-x86_64.emperor.tar.zst, 209771 bytes, 31 files
+program: /usr/bin/ofs2rva --version gives 1: Usage: ofs2rva <offset> FILE
+program: /usr/bin/pedis --version gives 0: pedis from pev 0.82 <https://github.com/mentebinaria/readpe/> toolkit
+program: /usr/bin/pehash --version gives 0: pehash from pev 0.82 <https://github.com/mentebinaria/readpe/> toolkit
+program: /usr/bin/peldd --version gives 0: peldd from pev 0.82 <https://github.com/mentebinaria/readpe/> toolkit
+program: /usr/bin/pepack --version gives 0: pepack from pev 0.82 <https://github.com/mentebinaria/readpe/> toolkit
+program: /usr/bin/peres --version gives 1: Usage: peres OPTIONS FILE
+program: /usr/bin/pescan --version gives 0: pescan from pev 0.82 <https://github.com/mentebinaria/readpe/> toolkit
+program: /usr/bin/pesec --version gives 0: pesec from pev 0.82 <https://github.com/mentebinaria/readpe/> toolkit
+program: /usr/bin/pestr --version gives 0: pestr from pev 0.82 <https://github.com/mentebinaria/readpe/> toolkit
+program: /usr/bin/readpe --version gives 0: readpe from pev 0.82 <https://github.com/mentebinaria/readpe/> toolkit
+program: /usr/bin/rva2ofs --version gives 1: Usage: rva2ofs <rva> FILE

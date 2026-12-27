@@ -1,6 +1,6 @@
 status: ok
-version: 15.0.3-1
-package: bacula-15.0.3-1-x86_64.emperor.tar.zst, 1651213 bytes, 113 files
+version: 15.0.3-2
+package: bacula-15.0.3-2-x86_64.emperor.tar.zst, 1651976 bytes, 113 files
 program: /usr/bin/bacula --version gives 1: Usage: /usr/bin/bacula {start|stop|restart|status}
 program: /usr/bin/bacula-dir --version gives 1: /usr/bin/bacula-dir: invalid option -- '-'
 program: /usr/bin/bacula-fd --version gives 1: /usr/bin/bacula-fd: invalid option -- '-'

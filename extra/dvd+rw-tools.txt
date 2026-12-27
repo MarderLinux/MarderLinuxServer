@@ -1,7 +1,51 @@
 status: failed
 version: 7.1-1
-failed at: packages for building
+failed at: build
 
 == check of the recipe
 == packages for building
-cdrkit is not installed
+Already installed.
+== sources
+== build
+patching file growisofs.c
+patching file transport.hxx
+Hunk #2 succeeded at 124 with fuzz 1.
+make[1]: Entering directory '/build/work/dvd+rw-tools/build'
+gcc -O2 -pipe  -O2 -D_REENTRANT   -c -o growisofs.o growisofs.c
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT   -c -o growisofs_mmc.o growisofs_mmc.cpp
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT   -c -o dvd+rw-format.o dvd+rw-format.cpp
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT   -c -o dvd+rw-booktype.o dvd+rw-booktype.cpp
+In file included from growisofs.c:446:
+mp.h: In function '__thread_wait':
+mp.h:59:16: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+   59 |         return (int)ret;
+      |                ^
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT   -c -o dvd+rw-mediainfo.o dvd+rw-mediainfo.cpp
+dvd+rw-mediainfo.cpp:624:17: warning: invalid suffix on literal; C++11 requires a space between literal and string macro [-Wliteral-suffix]
+  624 |         printf (" %s    %u*2KB=%"LLU"\n",
+      |                 ^
+dvd+rw-mediainfo.cpp:944:20: warning: invalid suffix on literal; C++11 requires a space between literal and string macro [-Wliteral-suffix]
+  944 |             printf("%"LLU"\n",(unsigned long long)capacity*blocksize);
+      |                    ^
+dvd+rw-mediainfo.cpp:951:24: warning: invalid suffix on literal; C++11 requires a space between literal and string macro [-Wliteral-suffix]
+  951 |                 printf("%"LLU"\n",(unsigned long long)capacity*blocksize);
+      |                        ^
+dvd+rw-mediainfo.cpp:1124:17: warning: invalid suffix on literal; C++11 requires a space between literal and string macro [-Wliteral-suffix]
+ 1124 |         printf ("READ CAPACITY:          %u*%u=%"LLU"\n",
+      |                 ^
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT   -c -o dvd-ram-control.o dvd-ram-control.cpp
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT    dvd+rw-format.o  -lpthread -o dvd+rw-format
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT    dvd+rw-booktype.o  -lpthread -o dvd+rw-booktype
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT    dvd-ram-control.o  -lpthread -o dvd-ram-control
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT    dvd+rw-mediainfo.o  -lpthread -o dvd+rw-mediainfo
+g++ -O2 -pipe  -O2 -fno-exceptions -D_REENTRANT    growisofs.o growisofs_mmc.o  -lpthread -o growisofs
+make[1]: Leaving directory '/build/work/dvd+rw-tools/build'
+make[1]: Entering directory '/build/work/dvd+rw-tools/build'
+[ -d /usr/local/bin ] || mkdir -p /usr/local/bin
+install -o root -m 0755	 growisofs dvd+rw-format dvd+rw-booktype dvd+rw-mediainfo dvd-ram-control /usr/local/bin
+[ -d /usr/local/man/man1 ] || mkdir -p /usr/local/man/man1
+install -o root -m 0644 growisofs.1 /usr/local/man/man1
+[ -f rpl8 ] && install -o root -m 0755	 rpl8 /usr/local/bin; :
+[ -f btcflash ] && install -o root -m 0755	 btcflash /usr/local/bin; :
+make[1]: Leaving directory '/build/work/dvd+rw-tools/build'
+emperor-build: dvd+rw-tools: the package is empty

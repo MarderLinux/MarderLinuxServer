@@ -31,9 +31,6 @@ echo "CRONTABS = /var/spool/cron/crontabs" >> config
 echo "CRONSTAMPS = /var/spool/cron/cronstamps" >> config
 install -o root -D -m0700 -g root crond /build/work/dcron/stage/usr/sbin/crond
 install -o root -D -m4750 -g wheel crontab /build/work/dcron/stage/usr/bin/crontab
-install -o root -D -m0644 -g root crontab.1 /build/work/dcron/stage/usr/share/man/man1/crontab.1
-install -o root -D -m0644 -g root crond.8 /build/work/dcron/stage/usr/share/man/man8/crond.8
-install -o root -d -m0755 -g root /build/work/dcron/stage/etc/cron.d
-install -o root -d -m0755 -g root /build/work/dcron/stage/var/spool/cron/crontabs
-install -o root -d -m0755 -g root /build/work/dcron/stage/var/spool/cron/cronstamps
-emperor-build: dcron: files in /usr/sbin are not allowed
+install: invalid group 'wheel'
+make: *** [Makefile:69: install] Error 1
+emperor-build: dcron: build failed

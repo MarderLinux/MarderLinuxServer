@@ -1,5 +1,5 @@
 status: ok
-version: 0.5.12-1
-package: incron-0.5.12-1-x86_64.emperor.tar.zst, 119245 bytes, 12 files
+version: 0.5.12-2
+package: incron-0.5.12-2-x86_64.emperor.tar.zst, 119238 bytes, 12 files
 program: /usr/bin/incrond --version gives 0: incrond 0.5.12
 program: /usr/bin/incrontab --version gives 0: incrontab 0.5.12

@@ -106,8 +106,8 @@ make  all-am
 make[1]: Entering directory '/build/work/ucpp/build'
   CC       src/ucpp-cpp.o
   CC       src/assert.lo
-  CC       src/cpp.lo
   CC       src/eval.lo
+  CC       src/cpp.lo
   CC       src/hash.lo
   CC       src/lexer.lo
   CC       src/macro.lo

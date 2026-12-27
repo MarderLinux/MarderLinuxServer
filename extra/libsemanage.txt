@@ -1,7 +1,124 @@
 status: failed
 version: 3.11-1
-failed at: packages for building
+failed at: test in a clean system
 
-== check of the recipe
-== packages for building
-libselinux is not installed
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ibendports_policy.lo ibendports_policy.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ibendports_policydb.lo ibendports_policydb.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ibpkey_record.lo ibpkey_record.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ibpkeys_file.lo ibpkeys_file.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ibpkeys_local.lo ibpkeys_local.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ibpkeys_policy.lo ibpkeys_policy.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ibpkeys_policydb.lo ibpkeys_policydb.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o iface_record.lo iface_record.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o interfaces_file.lo interfaces_file.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o interfaces_local.lo interfaces_local.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o interfaces_policy.lo interfaces_policy.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o interfaces_policydb.lo interfaces_policydb.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o modules.lo modules.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o node_record.lo node_record.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o nodes_file.lo nodes_file.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o nodes_local.lo nodes_local.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o nodes_policy.lo nodes_policy.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o nodes_policydb.lo nodes_policydb.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o parse_utils.lo parse_utils.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o policy_components.lo policy_components.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o port_record.lo port_record.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ports_file.lo ports_file.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ports_local.lo ports_local.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ports_policy.lo ports_policy.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o ports_policydb.lo ports_policydb.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o semanage_store.lo semanage_store.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o seuser_record.lo seuser_record.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o seusers_file.lo seusers_file.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o seusers_local.lo seusers_local.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o seusers_policy.lo seusers_policy.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o sha256.lo sha256.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o user_base_record.lo user_base_record.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o user_extra_record.lo user_extra_record.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o user_record.lo user_record.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o users_base_file.lo users_base_file.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o users_base_policydb.lo users_base_policydb.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o users_extra_file.lo users_extra_file.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o users_join.lo users_join.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o users_local.lo users_local.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o users_policy.lo users_policy.c
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o utilities.lo utilities.c
+cc -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o conf-parse.lo conf-parse.c
+flex -s -o conf-scan.c conf-scan.l
+cc -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -c -o conf-parse.o conf-parse.c
+cc -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -fPIC -DSHARED -c -o conf-scan.lo conf-scan.c
+cc -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE -c -o conf-scan.o conf-scan.c
+ar rcs libsemanage.a boolean_record.o booleans_active.o booleans_activedb.o booleans_file.o booleans_local.o booleans_policy.o booleans_policydb.o compressed_file.o context_record.o database.o database_activedb.o database_file.o database_join.o database_llist.o database_policydb.o debug.o direct_api.o fcontext_record.o fcontexts_file.o fcontexts_local.o fcontexts_policy.o genhomedircon.o handle.o 
+ranlib libsemanage.a
+cc  -O2 -pipe -I../include -I../../libselinux/include -D_GNU_SOURCE  -fPIC -shared -o libsemanage.so.2 boolean_record.lo booleans_active.lo booleans_activedb.lo booleans_file.lo booleans_local.lo booleans_policy.lo booleans_policydb.lo compressed_file.lo context_record.lo database.lo database_activedb.lo database_file.lo database_join.lo database_llist.lo database_policydb.lo debug.lo direct_api.l
+ln -sf libsemanage.so.2 libsemanage.so
+make[1]: Leaving directory '/build/work/libsemanage/build/src'
+make -C include install
+make[1]: Entering directory '/build/work/libsemanage/build/include'
+test -d /build/work/libsemanage/stage/usr/include/semanage || install -m 755 -d /build/work/libsemanage/stage/usr/include/semanage
+install -m 644 semanage/boolean_record.h semanage/booleans_active.h semanage/booleans_local.h semanage/booleans_policy.h semanage/context_record.h semanage/debug.h semanage/fcontext_record.h semanage/fcontexts_local.h semanage/fcontexts_policy.h semanage/handle.h semanage/ibendport_record.h semanage/ibendports_local.h semanage/ibendports_policy.h semanage/ibpkey_record.h semanage/ibpkeys_local.h s
+make[1]: Leaving directory '/build/work/libsemanage/build/include'
+make -C src install
+make[1]: Entering directory '/build/work/libsemanage/build/src'
+test -d /build/work/libsemanage/stage/usr/lib || install -m 755 -d /build/work/libsemanage/stage/usr/lib
+install -m 644 libsemanage.a /build/work/libsemanage/stage/usr/lib
+test -d /build/work/libsemanage/stage/usr/lib/pkgconfig || install -m 755 -d /build/work/libsemanage/stage/usr/lib/pkgconfig
+install -m 644 libsemanage.pc /build/work/libsemanage/stage/usr/lib/pkgconfig
+test -f /build/work/libsemanage/stage/etc/selinux/semanage.conf || install -m 644 -D semanage.conf /build/work/libsemanage/stage/etc/selinux/semanage.conf
+install -m 755 libsemanage.so.2 /build/work/libsemanage/stage/usr/lib
+cd /build/work/libsemanage/stage/usr/lib && ln -sf libsemanage.so.2 libsemanage.so
+make[1]: Leaving directory '/build/work/libsemanage/build/src'
+make -C man install
+make[1]: Entering directory '/build/work/libsemanage/build/man'
+mkdir -p /build/work/libsemanage/stage/usr/share/man/man3
+mkdir -p /build/work/libsemanage/stage/usr/share/man/man5
+install -m 644 man3/*.3 /build/work/libsemanage/stage/usr/share/man/man3
+install -m 644 man5/*.5 /build/work/libsemanage/stage/usr/share/man/man5
+for lang in  ; do \
+	if [ -e ${lang}/man3 ] ; then \
+		mkdir -p /build/work/libsemanage/stage/usr/share/man/${lang}/man3 ; \
+		install -m 644 ${lang}/man3/*.3 /build/work/libsemanage/stage/usr/share/man/${lang}/man3 ; \
+	fi ; \
+	if [ -e ${lang}/man5 ] ; then \
+		mkdir -p /build/work/libsemanage/stage/usr/share/man/${lang}/man5 ; \
+		install -m 644 ${lang}/man5/*.5 /build/work/libsemanage/stage/usr/share/man/${lang}/man5 ; \
+	fi ; \
+done
+make[1]: Leaving directory '/build/work/libsemanage/build/man'
+make -C utils install
+make[1]: Entering directory '/build/work/libsemanage/build/utils'
+mkdir -p /build/work/libsemanage/stage/usr/libexec/selinux/
+install -m 755 semanage_migrate_store /build/work/libsemanage/stage/usr/libexec/selinux/
+make[1]: Leaving directory '/build/work/libsemanage/build/utils'
+/build/output/libsemanage-3.11-1-x86_64.emperor.tar.zst
+== test in a clean system
+  m4 1.4.21-1
+  flex 2.6.4-1
+  libsepol 3.11-1
+  zlib 1.4-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  libselinux 3.11-1
+  libcap-ng 1.0-1
+  bash 5.3-3
+  audit 4.2.1-2
+  bzip2 1.0.8-1
+  libsemanage 3.11-1
+13 packages, 6.8 MB to fetch at most
+Installing m4 1.4.21-1
+Installing flex 2.6.4-1
+Installing libsepol 3.11-1
+Installing zlib 1.4-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing libselinux 3.11-1
+Installing libcap-ng 1.0-1
+Installing bash 5.3-3
+Installing audit 4.2.1-2
+Installing bzip2 1.0.8-1
+Installing libsemanage 3.11-1
+Installed without conflicts.
+missing program: /usr/libexec/selinux/semanage_migrate_store needs /usr/bin/python3
+Add the packages with these files to depends.

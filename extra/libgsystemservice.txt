@@ -2,7 +2,6 @@ status: failed
 version: 0.3.0-1
 failed at: build
 
-Creating group 'clock' with GID 993.
 Creating group 'dialout' with GID 992.
 Creating group 'disk' with GID 991.
 Creating group 'input' with GID 990.
@@ -35,6 +34,7 @@ Creating group 'uuidd' with GID 972.
 Creating user 'uuidd' (UUID generator helper daemon) with UID 972 and GID 972.
 Failed to parse ACL "d:group::r-x,d:group:adm:r-x,d:group:wheel:r-x,group::r-x,group:adm:r-x,group:wheel:r-x", ignoring: Operation not supported
 Failed to parse ACL "d:group::r-x,d:group:adm:r-x,d:group:wheel:r-x,group::r-x,group:adm:r-x,group:wheel:r-x", ignoring: Operation not supported
+No schema files found: doing nothing.
 == sources
 == build
 patching file libgsystemservice/meson.build
