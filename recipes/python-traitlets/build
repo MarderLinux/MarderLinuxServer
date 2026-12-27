@@ -1,9 +1,2 @@
-site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
-mkdir -p "$1$site"
-cp -R traitlets "$1$site/"
-mkdir -p "$1$site/traitlets-$version.dist-info"
-if [ -f PKG-INFO ]; then
-    cp PKG-INFO "$1$site/traitlets-$version.dist-info/METADATA"
-else
-    printf 'Metadata-Version: 2.1\nName: traitlets\nVersion: %s\n' "$version" > "$1$site/traitlets-$version.dist-info/METADATA"
-fi
+python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr .
+find "$1" -name direct_url.json -delete
