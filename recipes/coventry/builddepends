@@ -1,0 +1,7 @@
+cmake
+fmt
+libexosip2
+libosip2
+moderncli
+ninja
+pkgconf
