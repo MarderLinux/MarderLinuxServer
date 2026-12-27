@@ -1,0 +1,10 @@
+dbus
+gettext
+glib
+glibc
+gtk3
+libical
+libnotify
+libxfce4ui
+popt
+xfce4-panel

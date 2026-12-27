@@ -1,0 +1,3 @@
+./configure $options --disable-mime-update --with-gsettings --disable-tcl --enable-gtk3
+make -j "$JOBS"
+make DESTDIR="$1" install

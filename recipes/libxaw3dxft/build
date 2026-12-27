@@ -1,0 +1,3 @@
+./configure $options --enable-internationalization --enable-multiplane-bitmaps --enable-gray-stipples --enable-arrow-scrollbars
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+./configure $options --with-audio=alsa
+make
+make -j1 DESTDIR="$1" install

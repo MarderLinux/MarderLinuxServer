@@ -1,0 +1,17 @@
+gcc-libs
+glibc
+karchive
+kcompletion
+kconfig
+kcoreaddons
+kcrash
+kdoctools
+ki18n
+kiconthemes
+kio
+kitemmodels
+ktexteditor
+kwidgetsaddons
+kwindowsystem
+kxmlgui
+qt6-base

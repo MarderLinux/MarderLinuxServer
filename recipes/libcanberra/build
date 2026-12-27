@@ -1,0 +1,3 @@
+./configure $options --disable-gtk --disable-gtk3 --disable-tdb --disable-gstreamer --disable-oss --disable-lynx --with-builtin=dso
+make
+make DESTDIR="$1" install

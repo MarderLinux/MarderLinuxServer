@@ -1,0 +1,12 @@
+glibc
+gcc-libs
+cairo
+libjpeg-turbo
+libpng
+libx11
+libxext
+libxft
+libxinerama
+mesa
+bash
+libsm

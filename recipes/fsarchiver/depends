@@ -1,0 +1,10 @@
+attr
+bzip2
+e2fsprogs
+glibc
+libgcrypt
+lz4
+lzo
+xz
+zlib
+zstd

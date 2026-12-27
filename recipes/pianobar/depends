@@ -1,0 +1,6 @@
+curl
+ffmpeg
+glibc
+json-c
+libao
+libgcrypt

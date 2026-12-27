@@ -1,0 +1,10 @@
+alsa-lib
+cmake
+git
+libpulse
+ninja
+perl
+pkgconf
+postgresql
+python
+vulkan-headers

@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-maintainer-mode
+make -j "$JOBS"
+make DESTDIR="$1" install

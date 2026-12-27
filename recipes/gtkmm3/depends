@@ -1,0 +1,7 @@
+glibc
+gcc-libs
+gtk3
+glibmm2
+cairomm1
+pangomm1
+atkmm

@@ -1,0 +1,12 @@
+freetype
+gcc-libs
+glibc
+libmodplug
+libtheora
+libvorbis
+libx11
+luajit
+mpg123
+openal-soft
+sdl2-compat
+zlib

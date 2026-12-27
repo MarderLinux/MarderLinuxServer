@@ -1,0 +1,7 @@
+dbus
+glib
+glibc
+libx11
+libxi
+libxtst
+systemd-libs

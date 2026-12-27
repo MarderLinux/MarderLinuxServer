@@ -1,0 +1,3 @@
+./configure $options --disable-introspection --disable-vala --disable-gtk-doc
+make
+make DESTDIR="$1" install

@@ -1,0 +1,4 @@
+cmake
+libpulse
+ninja
+pkgconf

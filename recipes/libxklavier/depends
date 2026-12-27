@@ -1,0 +1,9 @@
+gettext
+glib
+glibc
+gobject-introspection
+iso-codes
+libxi
+libxkbfile
+libxml2
+xkeyboard-config

@@ -1,0 +1,13 @@
+gcc-libs
+glibc
+karchive
+kdoctools
+ki18n
+kiconthemes
+kio
+knotifications
+kstatusnotifieritem
+kwidgetsaddons
+kxmlgui
+libarchive
+qt6-base

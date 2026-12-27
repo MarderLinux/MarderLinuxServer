@@ -1,0 +1,3 @@
+./configure $options --enable-tests --enable-unit-tests
+make -j "$JOBS"
+make DESTDIR="$1" install

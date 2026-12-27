@@ -1,0 +1,12 @@
+./configure --prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --sysconfdir=/etc --localstatedir=/var --with-rundir=/run/cups --with-logdir=/var/log/cups \
+	--with-docdir=/usr/share/cups/doc --with-dnssd=avahi --with-tls=openssl --with-cups-user=cups --with-cups-group=cups --with-system-groups=wheel \
+	--with-languages=all --enable-libusb --disable-default-shared --with-systemd=/usr/lib/systemd/system
+make
+make BUILDROOT="$1" install
+rm -rf "$1/run" "$1/var" "$1/etc/init.d" "$1"/etc/rc*.d
+mkdir -p "$1/etc/pam.d" "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+for kind in auth account; do echo "$kind include system-auth"; done > "$1/etc/pam.d/cups"
+echo 'u cups - "Printing" /var/spool/cups' > "$1/usr/lib/sysusers.d/cups.conf"
+printf 'd /run/cups 0755 root cups\nd /var/spool/cups 0710 root cups\nd /var/spool/cups/tmp 1770 root cups\nd /var/cache/cups 0770 root cups\nd /var/log/cups 0755 root cups\n' \
+	> "$1/usr/lib/tmpfiles.d/cups.conf"
+printf 'z /etc/cups 0755 root cups\nZ /etc/cups/cups-files.conf 0640 root cups\nZ /etc/cups/cupsd.conf 0640 root cups\n' >> "$1/usr/lib/tmpfiles.d/cups.conf"

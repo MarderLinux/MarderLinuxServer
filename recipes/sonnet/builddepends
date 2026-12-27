@@ -1,0 +1,9 @@
+cmake
+extra-cmake-modules
+gettext
+hunspell
+ninja
+pkgconf
+python
+qt6-declarative
+qt6-tools

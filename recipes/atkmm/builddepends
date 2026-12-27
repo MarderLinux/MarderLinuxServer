@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+glibc
+gcc-libs
+at-spi2-core
+glibmm2

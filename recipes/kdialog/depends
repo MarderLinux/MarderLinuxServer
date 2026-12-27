@@ -1,0 +1,10 @@
+gcc-libs
+glibc
+kdbusaddons
+kguiaddons
+kiconthemes
+kio
+knotifications
+ktextwidgets
+kwindowsystem
+qt6-base

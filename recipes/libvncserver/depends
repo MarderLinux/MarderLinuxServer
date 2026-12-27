@@ -1,0 +1,7 @@
+glibc
+libjpeg-turbo
+libpng
+zlib
+gnutls
+openssl
+libgcrypt

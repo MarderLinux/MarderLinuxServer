@@ -1,0 +1,4 @@
+cxxopts
+gcc-libs
+glibc
+libpulse

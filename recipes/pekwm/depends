@@ -1,0 +1,10 @@
+freetype
+gcc-libs
+glibc
+libjpeg-turbo
+libpng
+libx11
+libxpm
+libxrandr
+libxrender
+pango

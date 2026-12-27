@@ -1,0 +1,4 @@
+gettext
+meson
+ninja
+pkgconf

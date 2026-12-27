@@ -1,0 +1,7 @@
+./configure $options --disable-swig --without-x --without-gtk --without-libgd --without-gdk-pixbuf --without-rsvg --without-poppler --without-webp --with-included-ltdl
+make -j "$JOBS"
+make DESTDIR="$1" install
+# dot only knows the formats that are listed in this file
+LD_LIBRARY_PATH="$1/usr/lib" GVBINDIR="$1/usr/lib/graphviz" "$1/usr/bin/dot" -c
+echo 'digraph { a -> b }' | LD_LIBRARY_PATH="$1/usr/lib" GVBINDIR="$1/usr/lib/graphviz" "$1/usr/bin/dot" -Tsvg | grep -q '</svg>'
+if grep -rq "$1" "$1/usr/lib/graphviz/"config*; then exit 1; fi

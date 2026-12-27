@@ -1,0 +1,9 @@
+alsa-lib
+glibc
+libsm
+libtheora
+libvorbis
+libxdamage
+libxext
+popt
+zlib

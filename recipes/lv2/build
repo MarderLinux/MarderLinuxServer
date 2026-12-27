@@ -1,0 +1,5 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Ddocs=disabled -Dtests=disabled -Dplugins=disabled
+meson compile -C build
+DESTDIR="$1" meson install -C build
+rm -f "$1/usr/bin/lv2specgen.py"
+rm -rf "$1/usr/share/lv2specgen"

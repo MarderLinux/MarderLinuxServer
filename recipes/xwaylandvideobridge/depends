@@ -1,0 +1,10 @@
+gcc-libs
+glibc
+kcoreaddons
+kcrash
+ki18n
+knotifications
+kpipewire
+kstatusnotifieritem
+kwindowsystem
+qt6-base

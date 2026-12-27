@@ -1,0 +1,8 @@
+libx11
+libxext
+libxmu
+libxt
+libxpm
+libxrender
+xorgproto
+pkgconf

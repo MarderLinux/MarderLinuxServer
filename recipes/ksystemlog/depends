@@ -1,0 +1,15 @@
+audit
+gcc-libs
+glibc
+karchive
+kcompletion
+kconfig
+kcoreaddons
+kdoctools
+ki18n
+kio
+kitemviews
+ktextwidgets
+kwidgetsaddons
+kxmlgui
+qt6-base

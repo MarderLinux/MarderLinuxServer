@@ -1,0 +1,3 @@
+./configure $options --disable-docs --disable-specs --without-xmlto --without-fop
+make
+make DESTDIR="$1" install

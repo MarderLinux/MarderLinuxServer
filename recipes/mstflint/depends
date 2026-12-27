@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+openssl
+pciutils
+zlib

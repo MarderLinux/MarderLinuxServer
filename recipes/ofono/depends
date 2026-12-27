@@ -1,0 +1,6 @@
+bluez
+dbus
+ell
+glib
+glibc
+systemd-libs

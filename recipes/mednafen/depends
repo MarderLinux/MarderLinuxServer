@@ -1,0 +1,10 @@
+alsa-lib
+flac
+gcc-libs
+glibc
+libogg
+libsndfile
+libvorbis
+lzo
+sdl2-compat
+zlib

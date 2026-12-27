@@ -1,0 +1,8 @@
+gcc-libs
+glibc
+kconfig
+kcoreaddons
+ki18n
+kio
+kxmlgui
+qt6-base

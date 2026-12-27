@@ -1,0 +1,11 @@
+gcc-libs
+glibc
+kconfig
+kdbusaddons
+kdoctools
+ki18n
+kio
+knotifications
+kstatusnotifieritem
+kwidgetsaddons
+qt6-base

@@ -1,0 +1,5 @@
+alsa-lib
+gcc-libs
+glibc
+libpulse
+libxmp

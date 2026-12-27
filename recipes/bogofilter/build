@@ -1,0 +1,3 @@
+./configure $options --with-included-gsl --with-database=sqlite3
+make -j "$JOBS"
+make DESTDIR="$1" install

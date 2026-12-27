@@ -1,0 +1,13 @@
+gcc-libs
+glibc
+karchive
+kconfig
+kcoreaddons
+kdbusaddons
+kdoctools
+ki18n
+kio
+kwidgetsaddons
+kxmlgui
+qt6-base
+qt6-tools

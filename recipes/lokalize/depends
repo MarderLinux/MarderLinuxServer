@@ -1,0 +1,15 @@
+gcc-libs
+glibc
+hunspell
+kconfig
+kcoreaddons
+kcrash
+kdbusaddons
+kdoctools
+ki18n
+kio
+knotifications
+ktextwidgets
+kxmlgui
+qt6-base
+sonnet

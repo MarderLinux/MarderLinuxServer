@@ -1,0 +1,6 @@
+glslang
+meson
+ninja
+pkgconf
+spirv-headers
+vulkan-headers

@@ -1,0 +1,8 @@
+glibc
+glib
+gtk3
+libxfce4util
+xfconf
+libx11
+libice
+libsm

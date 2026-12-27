@@ -1,0 +1,5 @@
+gettext
+glibc
+gnutls
+libidn2
+libsecret

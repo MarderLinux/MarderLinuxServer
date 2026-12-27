@@ -1,0 +1,3 @@
+./configure $options --disable-init-scripts
+make -j "$JOBS"
+make DESTDIR="$1" install

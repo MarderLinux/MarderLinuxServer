@@ -1,0 +1,13 @@
+cmake
+bison
+flex
+pkgconf
+libtool
+expat
+cairo
+pango
+fontconfig
+freetype
+zlib
+libpng
+libjpeg-turbo

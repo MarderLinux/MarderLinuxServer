@@ -1,0 +1,6 @@
+gcc-libs
+glib
+glibc
+gtkmm3
+libpulse
+libsigc++

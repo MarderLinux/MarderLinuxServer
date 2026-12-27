@@ -1,0 +1,5 @@
+glibc
+ncurses
+openssl
+pam
+zlib

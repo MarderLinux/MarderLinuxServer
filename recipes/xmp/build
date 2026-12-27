@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --disable-oss --enable-pulseaudio
+make -j "$JOBS"
+make DESTDIR="$1" install

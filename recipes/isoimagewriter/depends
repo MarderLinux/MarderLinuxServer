@@ -1,0 +1,12 @@
+gcc-libs
+glibc
+gpgme
+kauth
+kcoreaddons
+kcrash
+ki18n
+kiconthemes
+kwidgetsaddons
+qt6-base
+solid
+systemd-libs

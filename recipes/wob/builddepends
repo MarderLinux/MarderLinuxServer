@@ -1,0 +1,6 @@
+git
+meson
+ninja
+pkgconf
+scdoc
+wayland-protocols

@@ -1,0 +1,12 @@
+gcc-libs
+glibc
+kcompletion
+kcoreaddons
+kdeclarative
+kdoctools
+ki18n
+kio
+kwidgetsaddons
+qcoro
+qt6-base
+samba

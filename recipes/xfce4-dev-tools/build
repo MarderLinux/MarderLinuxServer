@@ -1,0 +1,3 @@
+./configure $options --disable-static --disable-gtk-doc
+make -j "$JOBS"
+make DESTDIR="$1" install

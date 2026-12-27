@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+ki18n
+kio
+polkit-qt
+qt6-base

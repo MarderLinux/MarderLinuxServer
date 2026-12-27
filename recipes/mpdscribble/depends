@@ -1,0 +1,7 @@
+boost
+curl
+fmt
+gcc-libs
+glibc
+libgcrypt
+libmpdclient

@@ -1,0 +1,3 @@
+./configure $options --enable-external-ell --enable-test --with-dbusconfdir=/usr/share
+make -j "$JOBS"
+make DESTDIR="$1" install

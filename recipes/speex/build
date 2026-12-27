@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-binaries
+make
+make DESTDIR="$1" install

@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+glibc
+gcc-libs
+cairo
+libsigc++2

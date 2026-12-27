@@ -1,0 +1,5 @@
+autoconf
+automake
+libtool
+pkgconf
+xfce4-dev-tools

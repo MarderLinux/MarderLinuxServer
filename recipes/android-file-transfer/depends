@@ -1,0 +1,10 @@
+file
+fuse3
+gcc-libs
+glibc
+openssl
+qt6-base
+qt6-tools
+readline
+taglib
+zlib

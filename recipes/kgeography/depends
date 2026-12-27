@@ -1,0 +1,12 @@
+gcc-libs
+glibc
+kconfigwidgets
+kcoreaddons
+kcrash
+kdoctools
+ki18n
+kiconthemes
+kitemviews
+kwidgetsaddons
+kxmlgui
+qt6-base

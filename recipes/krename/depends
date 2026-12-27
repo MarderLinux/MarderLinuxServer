@@ -1,0 +1,16 @@
+gcc-libs
+glibc
+kcompletion
+kconfig
+kcoreaddons
+kcrash
+ki18n
+kiconthemes
+kio
+kitemviews
+kjobwidgets
+kservice
+kwidgetsaddons
+kxmlgui
+qt6-base
+qt6-declarative

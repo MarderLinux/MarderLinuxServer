@@ -1,0 +1,3 @@
+./configure $options --with-readline --with-tls
+make -j "$JOBS"
+make DESTDIR="$1" install

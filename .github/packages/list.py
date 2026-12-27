@@ -11,7 +11,7 @@ import re
 import subprocess
 import sys
 
-LIMIT = 200
+LIMIT = 48
 
 
 def git(*args):
