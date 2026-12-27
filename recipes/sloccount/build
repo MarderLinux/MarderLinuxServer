@@ -1,0 +1,4 @@
+make -j1 CC="gcc $CFLAGS -std=gnu17"
+mkdir -p "$1/usr/bin" "$1/usr/share/man/man1"
+make PREFIX="$1/usr" install_programs
+install -m 644 sloccount.1 "$1/usr/share/man/man1/"
