@@ -1,0 +1,7 @@
+usr/lib/libv4l*.so*
+usr/lib/libdvbv5.so*
+usr/include/libv4l*
+usr/include/libdvbv5/*
+usr/lib/pkgconfig/libv4l*.pc
+usr/lib/pkgconfig/libdvbv5.pc
+usr/lib/libv4l/*
