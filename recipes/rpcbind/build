@@ -1,0 +1,3 @@
+./configure $options --enable-warmstarts --with-statedir=/var/lib/rpcbind --with-rpcuser=rpc --enable-debug
+make -j "$JOBS"
+make DESTDIR="$1" install
