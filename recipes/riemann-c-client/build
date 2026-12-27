@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc-15.patch"
+autoreconf -fi
+./configure $options --enable-tls
+make -j "$JOBS"
+make DESTDIR="$1" install
