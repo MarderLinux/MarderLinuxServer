@@ -45,6 +45,8 @@ cmake -S llama/server -B ../vulkan -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_I
 	-DOLLAMA_RUNNER_DIR=vulkan -DOLLAMA_GPU_BACKEND=vulkan -DOLLAMA_LIB_DIR=lib/ollama -Wno-dev
 cmake --build ../vulkan --target ggml-vulkan
 install -D -m 755 ../vulkan/bin/libggml-vulkan.so "$1/usr/lib/ollama/vulkan/libggml-vulkan.so"
+# Its libraries are one folder up
+patchelf --set-rpath '$ORIGIN/..' "$1/usr/lib/ollama/vulkan/libggml-vulkan.so"
 unset SOURCES
 export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOFLAGS="-mod=vendor -trimpath" GOTOOLCHAIN=local HOME="$PWD/.."
 go build -o ollama -ldflags "-X github.com/ollama/ollama/version.Version=$version -X github.com/ollama/ollama/server.mode=release" .

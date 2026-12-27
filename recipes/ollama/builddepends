@@ -3,6 +3,7 @@ git
 go
 ninja
 patch
+patchelf
 pkgconf
 python
 vulkan-headers
