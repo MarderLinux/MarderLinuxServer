@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/cdw_colors.c.patch"
+patch -Np1 -i "$recipe/format-string.patch"
+patch -Np1 -i "$recipe/mbstowcs.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install
