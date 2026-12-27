@@ -1,0 +1,10 @@
+glibc
+bash
+bzip2
+diffutils
+gawk
+gettext
+patch
+perl
+sed
+util-linux
