@@ -1,0 +1,4 @@
+make -j1 GLOBALCONF=/usr/share/boxes/boxes-config
+install -D -m 755 out/boxes "$1/usr/bin/boxes"
+install -D -m 644 boxes-config "$1/usr/share/boxes/boxes-config"
+install -D -m 644 doc/boxes.1 "$1/usr/share/man/man1/boxes.1"
