@@ -1,7 +1,5 @@
 meson
 ninja
-glib2
+glib
 gtk3
-gtk4
 gobject-introspection
-vala
