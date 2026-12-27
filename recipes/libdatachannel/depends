@@ -1,0 +1,7 @@
+glibc
+gcc-libs
+libnice
+libsrtp
+libusrsctp
+openssl
+plog

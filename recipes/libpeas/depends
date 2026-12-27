@@ -1,4 +1,4 @@
 glibc
-glib2
+glib
 gtk3
 gobject-introspection
