@@ -1,0 +1,5 @@
+./configure --prefix=/usr --sysconfdir=/etc --with-timestamp
+make -j "$JOBS"
+make DESTDIR="$1" install
+mkdir -p "$1/etc/pam.d"
+printf "auth include system-auth\naccount include system-auth\nsession include system-auth\n" > "$1/etc/pam.d/doas"
