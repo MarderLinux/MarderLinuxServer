@@ -13,4 +13,5 @@ for bits in 64 32; do
 done
 find "$1" -type f -name '*.a' -delete
 rm -rf "$1/usr/lib/vkd3d-proton/include" "$1"/usr/lib/vkd3d-proton/x*/pkgconfig
+sed -i '1s|.*|#!/usr/bin/bash|' setup_vkd3d_proton.sh
 install -D -m 755 setup_vkd3d_proton.sh "$1/usr/bin/setup_vkd3d_proton.sh"

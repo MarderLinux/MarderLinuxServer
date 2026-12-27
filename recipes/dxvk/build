@@ -15,5 +15,6 @@ for bits in 64 32; do
 done
 find "$1" -type f -name '*.a' -delete
 rm -rf "$1/usr/lib/dxvk/include" "$1"/usr/lib/dxvk/x*/pkgconfig
+sed -i '1s|.*|#!/usr/bin/bash|' setup_dxvk.sh
 install -D -m 755 setup_dxvk.sh "$1/usr/bin/setup_dxvk.sh"
 install -D -m 644 dxvk.conf "$1/usr/share/doc/dxvk/dxvk.conf"
