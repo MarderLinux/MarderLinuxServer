@@ -726,6 +726,7 @@ python-jupyter-events
 python-jupyter-server-terminals
 python-libvirt
 python-matplotlib
+python-meson-python
 python-nbclient
 python-nbformat
 python-pandas
