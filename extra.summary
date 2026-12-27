@@ -1,5 +1,5 @@
-commit 1f2cfe82ba3a32b9685c9f4cc7f7caf594bbd53b
-ok 1670, failed 289
+commit bd537adb9daeb07dda73c757165c42701828bf3f
+ok 1673, failed 286
 
 failed abook 0.6.2-1 failed at: build
 failed airwindows-lv2 40.0-1 failed at: packages for building
@@ -48,7 +48,6 @@ failed drawterm 0git20261114-1 failed at: build
 failed dsfmt 2.2.5-1 failed at: build
 failed dvd+rw-tools 7.1-1 failed at: build
 failed dvdauthor 0.7.2-1 failed at: build
-failed dxvk 3.2.1-1 failed at: packages for building
 failed easyrpg-player 0.8.1.1-1 failed at: packages for building
 failed efibootmgr 18-1 failed at: build
 failed eggdrop 1.10.1-1 failed at: build
@@ -173,7 +172,6 @@ failed makekit 0.2-1 failed at: build
 failed makepp 2.0.99.2-1 failed at: build
 failed makeself 2.5.0-1 failed at: build
 failed mingw-w64-headers 14.0.0-1 failed at: build
-failed mingw64-toolchain 14.0.0-1 failed at: test in a clean system
 failed minizip 1.4-1 failed at: build
 failed motif 2.6.0-1 failed at: build
 failed mp3splt 2.6.2-1 failed at: packages for building
@@ -277,7 +275,6 @@ failed umockdev 0.20.0-1 failed at: build
 failed usbguard 1.1.4-1 failed at: build
 failed usbguard-notifier 0.1.1-1 failed at: packages for building
 failed vala-lint 0git20260904-1 failed at: test in a clean system
-failed vkd3d-proton 3.2-1 failed at: packages for building
 failed wlcs 1.8.1-1 failed at: build
 failed wolfssl 5.9.4-1 failed at: build
 failed wt 4.15.1-1 failed at: build
@@ -452,6 +449,7 @@ ok dumb-init 1.2.5-1
 ok dvdbackup 0.4.2-1 
 ok dvtm 0.15_git20210309-1 
 ok dwm 6.8-1 
+ok dxvk 3.2.1-1 
 ok dynamips 0.2.26-1 
 ok dzen 0.9.5-1 
 ok e2guardian 5.5.10r-2 
@@ -886,6 +884,7 @@ ok micro-tetris 1.5.0-1
 ok microsocks 1.0.5-1 
 ok mimalloc2 2.5.2-1 
 ok mimalloc3 3.6.1-1 
+ok mingw64-toolchain 14.0.0-1 
 ok minimodem 0.24-1 
 ok minipeg 0.1.18git20221008-1 
 ok minipro 0.7.4-1 
@@ -1852,6 +1851,7 @@ ok vidstab 1.1.2-1
 ok vile 9.8zp2-1 
 ok virt-what 1.27-1 
 ok vkbasalt 0.3.2.10-1 
+ok vkd3d-proton 3.2-1 
 ok vmtouch 1.3.1-1 
 ok vo-aacenc 0.1.3-1 
 ok vo-amrwbenc 0.1.3-1 
