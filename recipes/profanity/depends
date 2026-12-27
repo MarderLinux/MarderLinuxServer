@@ -1,0 +1,10 @@
+curl
+glib
+glibc
+libgcrypt
+libotr
+libsignal-protocol-c
+libstrophe
+ncurses
+readline
+sqlite
