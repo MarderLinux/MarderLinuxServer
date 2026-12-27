@@ -1,0 +1,5 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --with-logdir=/var/log/yadifa --enable-ctrl --enable-nsid --enable-shared --enable-keygen --enable-non-aa-axfr-support --enable-rrl
+make -j "$JOBS"
+make DESTDIR="$1" install
+rm -r "$1/var/run"
