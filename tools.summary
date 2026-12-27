@@ -1,6 +1,9 @@
-commit 04415ebfd892d861cdf7c5c62539a8a7bfa731d7
-ok 197, failed 0
+commit 15d7466d779346f6cf08458ea2064132c0a5f5e0
+ok 200, failed 2
 
+failed fortune 0.1-1 failed at: check of the recipe
+failed sloccount 2.26-1 failed at: test in a clean system
+ok 64tass 1.60.3243-1 
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -65,6 +68,7 @@ ok git-flow 1.12.3-1
 ok git-lfs 3.8.1-1 
 ok glances 5.0.1-1 
 ok glow 3.0.0-1 
+ok gnuplot 6.0.6-1 
 ok gptfdisk 1.0.10-1 
 ok grc 1.13-1 
 ok hexedit 1.6_git20230905-1 
@@ -165,6 +169,7 @@ ok stress-ng 0.22.03-5
 ok sysbench 1.0.20-1 
 ok sysstat 12.7.8-3 
 ok tarlz 0.33-3 
+ok tasksh 1.2.0-1 
 ok taskwarrior 2.6.2-3 
 ok tcl 8.6.18-2 
 ok testdisk 7.2-1 

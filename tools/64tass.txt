@@ -1,0 +1,4 @@
+status: ok
+version: 1.60.3243-1
+package: 64tass-1.60.3243-1-x86_64.emperor.tar.zst, 478117 bytes, 10 files
+program: /usr/bin/64tass --version gives 0: 64tass Turbo Assembler Macro V1.60.3243

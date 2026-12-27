@@ -1,0 +1,4 @@
+status: ok
+version: 6.0.6-1
+package: gnuplot-6.0.6-1-x86_64.emperor.tar.zst, 1096723 bytes, 40 files
+program: /usr/bin/gnuplot --version gives 0: gnuplot 6.0 patchlevel 6
