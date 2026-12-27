@@ -4,28 +4,19 @@ failed at: test in a clean system
 
 == check of the recipe
 == packages for building
-  libxau 1.0.12-1
-  libxdmcp 1.1.5-1
-  libxcb 1.17.0-1
   xcb-util 0.4.1-1
   xcb-util-image 0.4.1-1
   xcb-util-renderutil 0.3.10-1
   xcb-util-cursor 0.1.6-1
   xcb-util-keysyms 0.4.1-1
   xcb-util-wm 0.4.2-1
-9 packages, 0.7 MB to fetch at most
-Fetching libxau 1.0.12-1
-Fetching libxdmcp 1.1.5-1
-Fetching libxcb 1.17.0-1
+6 packages, 0.1 MB to fetch at most
 Fetching xcb-util 0.4.1-1
 Fetching xcb-util-image 0.4.1-1
 Fetching xcb-util-renderutil 0.3.10-1
 Fetching xcb-util-cursor 0.1.6-1
 Fetching xcb-util-keysyms 0.4.1-1
 Fetching xcb-util-wm 0.4.2-1
-Installing libxau 1.0.12-1
-Installing libxdmcp 1.1.5-1
-Installing libxcb 1.17.0-1
 Installing xcb-util 0.4.1-1
 Installing xcb-util-image 0.4.1-1
 Installing xcb-util-renderutil 0.3.10-1

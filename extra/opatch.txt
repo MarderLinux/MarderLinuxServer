@@ -20,6 +20,6 @@ inp.c:290:21: error: implicit declaration of function 'fgetln'; did you mean 'fg
 inp.c:290:19: error: assignment to 'char *' from 'int' makes pointer from integer without a cast [-Wint-conversion]
   290 |         while ((p = fgetln(ifp, &len)) != NULL) {
       |                   ^
-make: *** [Makefile:25: inp.o] Error 1
+make: *** [Makefile:26: inp.o] Error 1
 make: *** Waiting for unfinished jobs....
 emperor-build: opatch: build failed

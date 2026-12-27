@@ -1,4 +1,0 @@
-status: ok
-version: 4.7.1-1
-package: motion-4.7.1-1-x86_64.emperor.tar.zst, 538388 bytes, 32 files
-program: /usr/bin/motion --version gives 1: /usr/bin/motion: invalid option -- '-'

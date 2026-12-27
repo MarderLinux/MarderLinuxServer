@@ -1,3 +1,0 @@
-status: ok
-version: 1.8.5-1
-package: plib-1.8.5-1-x86_64.emperor.tar.zst, 874709 bytes, 55 files

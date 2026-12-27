@@ -4,17 +4,20 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+This needs newer versions of installed packages, so all packages are upgraded.
+  cairo 1.18.6-4 -> 1.18.6-3
+1 packages, 0.8 MB to fetch at most
+Installing cairo 1.18.6-3
 == sources
 == build
 x11-calc
-x11-calc-70
 x11-calc-45
-x11-calc-35
+x11-calc-70
 x11-calc-55
+x11-calc-35
 x11-calc-80
-x11-calc-21
 x11-calc-22
+x11-calc-21
 x11-calc-25
 x11-calc-25c
 x11-calc-27

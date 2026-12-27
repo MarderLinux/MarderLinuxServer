@@ -1,4 +1,0 @@
-status: ok
-version: 20190702-1
-package: argon2-20190702-1-x86_64.emperor.tar.zst, 42423 bytes, 6 files
-program: /usr/bin/argon2 --version gives 1: Error: no password read

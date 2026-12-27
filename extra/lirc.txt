@@ -2,6 +2,11 @@ status: failed
 version: 0.10.2-1
 failed at: build
 
+checking for syslog.h... yes
+checking for unistd.h... (cached) yes
+checking for util.h... no
+checking for pty.h... yes
+checking for inline... inline
 checking for pid_t... yes
 checking for size_t... yes
 checking for int8_t... yes
@@ -30,12 +35,7 @@ checking for clock_gettime... yes
 checking python module: yaml... yes
 checking for forkpty... yes
 checking for linux kernel... yes
-checking for X... libraries , headers 
-checking for gethostbyname... yes
-checking for connect... yes
-checking for remove... yes
-checking for shmat... yes
-checking for IceConnectionNumber in -lICE... no
+checking for X... no
 checking for usb.h... no
 checking for libusb-1.0/libusb.h... no
 checking for libusb.h... no
@@ -88,7 +88,7 @@ Summary of selected options:
 prefix:                         /usr
 lockdir:                        /var/lock
 sysconfdir:                     /etc
-x_progs:                        irxevent xmode2
+x_progs:                        
 host:                           x86_64-pc-linux-gnu
 host_os:                        linux-gnu
 forkpty:                        
@@ -101,7 +101,7 @@ BUILD_ALSA_SB_RC:          no          BUILD_DSP:                 yes
 BUILD_FTDI:                no          BUILD_HIDDEV:              yes         
 BUILD_I2CUSER:             yes         BUILD_LIBALSA:             no          
 BUILD_LIBPORTAUDIO:        no          BUILD_USB:                 no          
-BUILD_XTOOLS:              yes         HAVE_DOXYGEN:              yes         
+BUILD_XTOOLS:              no          HAVE_DOXYGEN:              no          
 HAVE_MAN2HTML:             no          HAVE_PYMOD_YAML:           yes         
 ENABLE_UINPUT:             yes         INSTALL_ETC:               yes         
 IS_CROSS_COMPILE:          no          DEVEL:                     no          

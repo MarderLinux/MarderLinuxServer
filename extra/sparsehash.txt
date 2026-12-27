@@ -2,6 +2,8 @@ status: failed
 version: 2.0.4-1
 failed at: build
 
+      |                                                 ^
+src/sparsetable_unittest.cc:647:53: error: no match for 'operator[]' (operand types are 'google::sparsetable<int, 48, std::allocator<int> >' and 'int')
   647 |   out += snprintf(out, LEFT, "v[39999]: %d\n", int(v[39999]));
       |                                                     ^
 ./src/sparsehash/sparsetable: In member function 'constexpr google::sparsetable<std::__cxx11::basic_string<char> >& google::sparsetable<std::__cxx11::basic_string<char> >::operator=(const google::sparsetable<std::__cxx11::basic_string<char> >&)':
@@ -15,8 +17,6 @@ src/sparsetable_unittest.cc: In function 'void TestAllocator()':
 src/sparsetable_unittest.cc:657:9: note: synthesized method 'constexpr google::sparsetable<std::__cxx11::basic_string<char> >& google::sparsetable<std::__cxx11::basic_string<char> >::operator=(const google::sparsetable<std::__cxx11::basic_string<char> >&)' first required here
   657 |     b = a;
       |         ^
-mv -f .deps/libc_allocator_with_realloc_test.Tpo .deps/libc_allocator_with_realloc_test.Po
-g++ -DHAVE_CONFIG_H -I. -I./src  -I./src  -Wall -W -Wwrite-strings -Woverloaded-virtual -Wshadow -O2 -pipe -MT simple_compat_test.o -MD -MP -MF .deps/simple_compat_test.Tpo -c -o simple_compat_test.o `test -f 'src/simple_compat_test.cc' || echo './'`src/simple_compat_test.cc
 make[1]: *** [Makefile:637: sparsetable_unittest.o] Error 1
 make[1]: *** Waiting for unfinished jobs....
 src/hashtable_test.cc: In member function 'void {anonymous}::TEST_HashtableTest_SimpleDataTypeOptimizations::Run()':

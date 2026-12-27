@@ -1,5 +1,0 @@
-status: ok
-version: 3.13.6-1
-package: libyang-3.13.6-1-x86_64.emperor.tar.zst, 785209 bytes, 37 files
-program: /usr/bin/yanglint --version gives 0: yanglint 3.13.6
-program: /usr/bin/yangre --version gives 0: yangre 3.13.6

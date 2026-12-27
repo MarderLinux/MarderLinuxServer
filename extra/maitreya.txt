@@ -1,6 +1,0 @@
-status: ok
-version: 8.2-1
-package: maitreya-8.2-1-x86_64.emperor.tar.zst, 13984584 bytes, 67 files
-program: /usr/bin/maitreya8 --version gives 255: 
-program: /usr/bin/maitreya8.bin --version gives 255: 03:32:13: Error: Unable to initialize GTK+, is DISPLAY set properly?
-program: /usr/bin/maitreya8t --version gives 255: 03:32:13: Error: Unable to initialize GTK+, is DISPLAY set properly?

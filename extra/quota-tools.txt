@@ -34,6 +34,10 @@ quotasys.c:579:21: warning: initialization discards 'const' qualifier from point
   CC       quota_nld-quota_nld.o
   AR       libquota.a
   CCLD     xqmstats
+  CCLD     edquota
+  CCLD     setquota
+  CCLD     convertquota
+  CCLD     setproject
   CCLD     quota
   CCLD     quotasync
   CCLD     quotacheck
@@ -41,10 +45,6 @@ quotasys.c:579:21: warning: initialization discards 'const' qualifier from point
   CCLD     repquota
   CCLD     warnquota
   CCLD     quotastats
-  CCLD     edquota
-  CCLD     setquota
-  CCLD     convertquota
-  CCLD     setproject
   CCLD     quota_nld
 make[2]: Leaving directory '/build/work/quota-tools/build'
 make[1]: Leaving directory '/build/work/quota-tools/build'
@@ -69,20 +69,20 @@ make[2]: Entering directory '/build/work/quota-tools/build'
 make[3]: Entering directory '/build/work/quota-tools/build'
  /usr/bin/mkdir -p '/build/work/quota-tools/stage/etc'
  /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/doc/quota'
- /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man3'
  /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man1'
- /usr/bin/install -c -m 644 README.mailserver README.ldap-support set_limits_example.c doc/quotadoc.sgml '/build/work/quota-tools/stage/usr/share/doc/quota'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man3'
  /usr/bin/install -c -m 644 warnquota.conf quotatab quotagrpadmins '/build/work/quota-tools/stage/etc'
- /usr/bin/install -c -m 644 quotasync.1 quota.1 '/build/work/quota-tools/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 README.mailserver README.ldap-support set_limits_example.c doc/quotadoc.sgml '/build/work/quota-tools/stage/usr/share/doc/quota'
  /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man5'
  /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 quotasync.1 quota.1 '/build/work/quota-tools/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 quotagrpadmins.5 quotatab.5 warnquota.conf.5 '/build/work/quota-tools/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/bin'
+ /usr/bin/install -c -m 644 convertquota.8 edquota.8 quotacheck.8 quotaon.8 quotastats.8 repquota.8 setquota.8 warnquota.8 xqmstats.8 quota_nld.8 '/build/work/quota-tools/stage/usr/share/man/man8'
  /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/bin'
   /usr/bin/install -c quota quotasync '/build/work/quota-tools/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/quota-tools/stage/usr/bin'
- /usr/bin/install -c -m 644 quotagrpadmins.5 quotatab.5 warnquota.conf.5 '/build/work/quota-tools/stage/usr/share/man/man5'
- /usr/bin/install -c -m 644 convertquota.8 edquota.8 quotacheck.8 quotaon.8 quotastats.8 repquota.8 setquota.8 warnquota.8 xqmstats.8 quota_nld.8 '/build/work/quota-tools/stage/usr/share/man/man8'
-  /usr/bin/install -c quotacheck quotaon repquota warnquota quotastats xqmstats edquota setquota convertquota setproject quota_nld '/build/work/quota-tools/stage/usr/bin'
 make  install-data-hook
+  /usr/bin/install -c quotacheck quotaon repquota warnquota quotastats xqmstats edquota setquota convertquota setproject quota_nld '/build/work/quota-tools/stage/usr/bin'
 make  install-exec-hook
 make[4]: Entering directory '/build/work/quota-tools/build'
 rm -f /build/work/quota-tools/stage/usr/share/man/man8/quotaoff.8

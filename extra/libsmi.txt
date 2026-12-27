@@ -109,8 +109,8 @@ make[2]: Entering directory '/build/work/libsmi/build'
 make[2]: Nothing to be done for 'install-exec-am'.
  /usr/bin/mkdir -p '/build/work/libsmi/stage/usr/share/aclocal'
  /usr/bin/mkdir -p '/build/work/libsmi/stage/usr/lib/pkgconfig'
- /usr/bin/install -c -m 644 libsmi.m4 '/build/work/libsmi/stage/usr/share/aclocal'
  /usr/bin/install -c -m 644 libsmi.pc '/build/work/libsmi/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libsmi.m4 '/build/work/libsmi/stage/usr/share/aclocal'
 make[2]: Leaving directory '/build/work/libsmi/build'
 make[1]: Leaving directory '/build/work/libsmi/build'
 /build/output/libsmi-0.5.0-1-x86_64.emperor.tar.zst

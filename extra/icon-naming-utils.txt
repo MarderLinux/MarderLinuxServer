@@ -1,3 +1,0 @@
-status: ok
-version: 0.8.90-1
-package: icon-naming-utils-0.8.90-1-x86_64.emperor.tar.zst, 14573 bytes, 5 files

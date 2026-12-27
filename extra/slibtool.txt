@@ -38,14 +38,14 @@ cp lib/libslibtool.so.0.7.4 /build/work/slibtool/stage/usr/lib
 cp ./include/slibtool/slibtool.h  ./include/slibtool/slibtool_api.h  ./include/slibtool/slibtool_arbits.h  ./include/slibtool/slibtool_output.h   /build/work/slibtool/stage/usr/include/slibtool
 cp -p ./aux/ltmain.sh             /build/work/slibtool/stage/usr/share/slibtool
 rm -f lib/libslibtool.so.0.tmp
-cp -p ./aux/slibtool.sh           /build/work/slibtool/stage/usr/share/slibtool
 rm -f lib/libslibtool.so.tmp
 ln -s libslibtool.so.0.7.4 lib/libslibtool.so.0.tmp
-cp -p ./aux/ar-lib                /build/work/slibtool/stage/usr/share/slibtool
+cp -p ./aux/slibtool.sh           /build/work/slibtool/stage/usr/share/slibtool
 ln -s libslibtool.so.0.7.4 lib/libslibtool.so.tmp
 mv lib/libslibtool.so.0.tmp /build/work/slibtool/stage/usr/lib/libslibtool.so.0
-cp -p ./aux/sltdl.h.in            /build/work/slibtool/stage/usr/share/slibtool
+cp -p ./aux/ar-lib                /build/work/slibtool/stage/usr/share/slibtool
 mv lib/libslibtool.so.tmp /build/work/slibtool/stage/usr/lib/libslibtool.so
+cp -p ./aux/sltdl.h.in            /build/work/slibtool/stage/usr/share/slibtool
 cp -p ./aux/sltdl.mk.in           /build/work/slibtool/stage/usr/share/slibtool
 mkdir -p /build/work/slibtool/stage/usr/bin
 rm -f bin/slibtool-shared.tmp
@@ -56,10 +56,10 @@ rm -f bin/dlibtool-shared.tmp
 rm -f bin/dlibtool-static.tmp
 rm -f bin/dlibtool-ar.tmp
 rm -f bin/clibtool.tmp
-rm -f bin/clibtool-shared.tmp
 mkdir -p /build/work/slibtool/stage/usr/lib/pkgconfig
-rm -f bin/clibtool-static.tmp
+rm -f bin/clibtool-shared.tmp
 cp -p build/slibtool.pc    /build/work/slibtool/stage/usr/lib/pkgconfig
+rm -f bin/clibtool-static.tmp
 rm -f bin/clibtool-ar.tmp
 rm -f bin/dclibtool.tmp
 rm -f bin/dclibtool-shared.tmp

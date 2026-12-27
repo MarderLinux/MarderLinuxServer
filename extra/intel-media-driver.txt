@@ -1,3 +1,0 @@
-status: ok
-version: 26.3.5-1
-package: intel-media-driver-26.3.5-1-x86_64.emperor.tar.zst, 9828860 bytes, 15 files

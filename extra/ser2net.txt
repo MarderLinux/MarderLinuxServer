@@ -1,7 +1,0 @@
-status: failed
-version: 4.6.4-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-gensio is not installed

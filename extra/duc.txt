@@ -1,4 +1,0 @@
-status: ok
-version: 1.4.5-1
-package: duc-1.4.5-1-x86_64.emperor.tar.zst, 111146 bytes, 3 files
-program: /usr/bin/duc --version gives 0: duc version: 1.4.5

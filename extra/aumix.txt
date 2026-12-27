@@ -48,8 +48,8 @@ mv -f .deps/gtk.Tpo .deps/gtk.Po
 gcc -DHAVE_CONFIG_H -I. -I.. -I../intl -DLOCALEDIR=\"/usr/share/locale\" -I/usr/include   -O2 -pipe   -O2 -pipe -MT interactive.o -MD -MP -MF .deps/interactive.Tpo -c -o interactive.o interactive.c
 mv -f .deps/gpm-xterm.Tpo .deps/gpm-xterm.Po
 gcc -DHAVE_CONFIG_H -I. -I.. -I../intl -DLOCALEDIR=\"/usr/share/locale\" -I/usr/include   -O2 -pipe   -O2 -pipe -MT mouse.o -MD -MP -MF .deps/mouse.Tpo -c -o mouse.o mouse.c
-mv -f .deps/mouse.Tpo .deps/mouse.Po
 mv -f .deps/common.Tpo .deps/common.Po
+mv -f .deps/mouse.Tpo .deps/mouse.Po
 mv -f .deps/interactive.Tpo .deps/interactive.Po
 gcc -O2 -pipe   -O2 -pipe   -o aumix common.o curses.o dummy.o gpm-xterm.o gtk.o interactive.o mouse.o -L/usr/lib -lncurses   
 make[2]: Leaving directory '/build/work/aumix/build/src'

@@ -2,6 +2,8 @@ status: failed
 version: 0.2.11-1
 failed at: build
 
+checking for memory.h... yes
+checking for strings.h... yes
 checking for inttypes.h... yes
 checking for stdint.h... yes
 checking for unistd.h... yes
@@ -89,12 +91,10 @@ depbase=`echo src/state.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`; \
 if /bin/sh ./libtool --tag=CC --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include    -O2 -pipe -MT src/state.lo -MD -MP -MF "$depbase.Tpo" -c -o src/state.lo src/state.c; \
 then mv -f "$depbase.Tpo" "$depbase.Plo"; else rm -f "$depbase.Tpo"; exit 1; fi
 mkdir src/.libs
-mkdir src/.libs
-mkdir: cannot create directory 'src/.libs': File exists
  gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/detect.lo -MD -MP -MF src/.deps/detect.Tpo -c src/detect.c  -fPIC -DPIC -o src/.libs/detect.o
- gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/ports.lo -MD -MP -MF src/.deps/ports.Tpo -c src/ports.c  -fPIC -DPIC -o src/.libs/ports.o
  gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/deviceid.lo -MD -MP -MF src/.deps/deviceid.Tpo -c src/deviceid.c  -fPIC -DPIC -o src/.libs/deviceid.o
  gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/state.lo -MD -MP -MF src/.deps/state.Tpo -c src/state.c  -fPIC -DPIC -o src/.libs/state.o
+ gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/ports.lo -MD -MP -MF src/.deps/ports.Tpo -c src/ports.c  -fPIC -DPIC -o src/.libs/ports.o
 depbase=`echo src/delay.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`; \
 if /bin/sh ./libtool --tag=CC --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include    -O2 -pipe -MT src/delay.lo -MD -MP -MF "$depbase.Tpo" -c -o src/delay.lo src/delay.c; \
 then mv -f "$depbase.Tpo" "$depbase.Plo"; else rm -f "$depbase.Tpo"; exit 1; fi
@@ -110,13 +110,13 @@ then mv -f "$depbase.Tpo" "$depbase.Plo"; else rm -f "$depbase.Tpo"; exit 1; fi
  gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/delay.lo -MD -MP -MF src/.deps/delay.Tpo -c src/delay.c  -fPIC -DPIC -o src/.libs/delay.o
  gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/default.lo -MD -MP -MF src/.deps/default.Tpo -c src/default.c  -fPIC -DPIC -o src/.libs/default.o
  gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/access_io.lo -MD -MP -MF src/.deps/access_io.Tpo -c src/access_io.c  -fPIC -DPIC -o src/.libs/access_io.o
+depbase=`echo src/access_lpt.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`; \
+if /bin/sh ./libtool --tag=CC --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include    -O2 -pipe -MT src/access_lpt.lo -MD -MP -MF "$depbase.Tpo" -c -o src/access_lpt.lo src/access_lpt.c; \
+then mv -f "$depbase.Tpo" "$depbase.Plo"; else rm -f "$depbase.Tpo"; exit 1; fi
 src/access_io.c: In function 'init':
 src/access_io.c:205:11: error: implicit declaration of function 'ioperm' [-Wimplicit-function-declaration]
   205 |       if (ioperm (port->base, 3, 1) || ioperm (0x80, 1, 1))
       |           ^~~~~~
-depbase=`echo src/access_lpt.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`; \
-if /bin/sh ./libtool --tag=CC --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include    -O2 -pipe -MT src/access_lpt.lo -MD -MP -MF "$depbase.Tpo" -c -o src/access_lpt.lo src/access_lpt.c; \
-then mv -f "$depbase.Tpo" "$depbase.Plo"; else rm -f "$depbase.Tpo"; exit 1; fi
 make: *** [Makefile:618: src/access_io.lo] Error 1
 make: *** Waiting for unfinished jobs....
  gcc -DHAVE_CONFIG_H -I. -I. -I./include -I./include -O2 -pipe -MT src/access_ppdev.lo -MD -MP -MF src/.deps/access_ppdev.Tpo -c src/access_ppdev.c  -fPIC -DPIC -o src/.libs/access_ppdev.o

@@ -2,11 +2,6 @@ status: failed
 version: 1.11-1
 failed at: build
 
-./compile error_str.c
-./compile fd_copy.c
-./compile fd_move.c
-./choose cl trymkffo hasmkffo.h1 hasmkffo.h2 > hasmkffo.h
-./choose cl tryflock hasflock.h1 hasflock.h2 > hasflock.h
 ./compile ndelay_off.c
 ./compile ndelay_on.c
 ./compile open_append.c
@@ -86,6 +81,7 @@ In file included from multilog.c:1:
 ./compile sig_block.c
 ./compile sig_catch.c
 ./compile sig_pause.c
+./compile wait_nohang.c
 sig_block.c: In function 'sig_block':
 sig_block.c:20:3: warning: 'sigblock' is deprecated [-Wdeprecated-declarations]
    20 |   sigblock(1 << (sig - 1));
@@ -121,4 +117,8 @@ sig_pause.c:14:3: error: implicit declaration of function 'sigpause'; did you me
       |   sig_pause
 make: *** [Makefile:429: sig_pause.o] Error 1
 make: *** Waiting for unfinished jobs....
+wait_nohang.c: In function 'wait_nohang':
+wait_nohang.c:7:5: warning: old-style function definition [-Wold-style-definition]
+    7 | int wait_nohang(wstat) int *wstat;
+      |     ^~~~~~~~~~~
 emperor-build: daemontools-encore: build failed

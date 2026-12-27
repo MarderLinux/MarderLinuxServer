@@ -2,24 +2,24 @@ status: failed
 version: 2.1.3-1
 failed at: test in a clean system
 
-make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/module'
+make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/ext'
 make[3]: Entering directory '/build/work/libmowgli/build/src/libmowgli/object'
 make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/ext'
 make[3]: Entering directory '/build/work/libmowgli/build/src/libmowgli/platform'
 make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-make[3]: Entering directory '/build/work/libmowgli/build/src/libmowgli/thread'
-make[3]: warning: -j4 forced in submake: resetting jobserver mode.
 make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/eventloop'
-make[3]: Entering directory '/build/work/libmowgli/build/src/libmowgli/vio'
+make[3]: Entering directory '/build/work/libmowgli/build/src/libmowgli/thread'
 make[3]: warning: -j4 forced in submake: resetting jobserver mode.
 make[4]: Entering directory '/build/work/libmowgli/build/src/libmowgli/platform/win32'
 make[4]: warning: -j4 forced in submake: resetting jobserver mode.
+make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/module'
+make[3]: Entering directory '/build/work/libmowgli/build/src/libmowgli/vio'
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
 make[4]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/platform/win32'
 make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/object'
 make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/thread'
-make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/vio'
 make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/platform'
+make[3]: Leaving directory '/build/work/libmowgli/build/src/libmowgli/vio'
 make[3]: Entering directory '/build/work/libmowgli/build/src/libmowgli/core'
 make[3]: warning: -j4 forced in submake: resetting jobserver mode.
 Install: bootstrap.h

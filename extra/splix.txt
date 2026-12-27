@@ -6,6 +6,7 @@ failed at: build
 == packages for building
   attr 2.6.0-1
   acl 2.4.0-1
+  dbus 1.16.6-2
   libdaemon 0.14-1
   kmod 34.4-1
   libseccomp 2.6.2-1
@@ -14,9 +15,10 @@ failed at: build
   avahi 0.9rc5-2
   libusb 1.0.30-1
   cups 2.4.21-1
-10 packages, 17.5 MB to fetch at most
+11 packages, 17.9 MB to fetch at most
 Fetching attr 2.6.0-1
 Fetching acl 2.4.0-1
+Fetching dbus 1.16.6-2
 Fetching libdaemon 0.14-1
 Fetching kmod 34.4-1
 Fetching libseccomp 2.6.2-1
@@ -27,6 +29,7 @@ Fetching libusb 1.0.30-1
 Fetching cups 2.4.21-1
 Installing attr 2.6.0-1
 Installing acl 2.4.0-1
+Installing dbus 1.16.6-2
 Installing libdaemon 0.14-1
 Installing kmod 34.4-1
 Installing libseccomp 2.6.2-1
@@ -78,3 +81,4 @@ Creating user 'uuidd' (UUID generator helper daemon) with UID 971 and GID 971.
 == build
      GEN               .defs.mk.make[2]: warning: -j1 forced in submake: resetting jobserver mode.
 .
+make: *** Deleting file 'optimized/src/algo0x13.d'

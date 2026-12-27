@@ -74,7 +74,7 @@ This warning is for project developers.  Use -Wno-author to suppress it.
 -- [34mCFLAGS[m                   :   -O2 -pipe
                               -O3 -DNDEBUG
 
--- Configuring done (1.9s)
+-- Configuring done (1.4s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:

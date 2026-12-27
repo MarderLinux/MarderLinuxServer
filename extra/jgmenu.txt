@@ -1,5 +1,0 @@
-status: ok
-version: 4.7.1-1
-package: jgmenu-4.7.1-1-x86_64.emperor.tar.zst, 155798 bytes, 30 files
-program: /usr/bin/jgmenu --version gives 0: jgmenu v4.7.1
-program: /usr/bin/jgmenu_run --version gives 1: fatal: '--version' is not a jgmenu_run command

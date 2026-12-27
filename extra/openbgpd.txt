@@ -33,11 +33,11 @@ make[1]: Entering directory '/build/work/openbgpd/build/src/bgpctl'
   CC       bgpctl-output_json.o
   CC       bgpctl-output_ometric.o
   CC       bgpctl-parser.o
+  CC       bgpctl-monotime.o
 parser.c: In function 'parse_prefix':
 parser.c:1012:16: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
  1012 |         if ((p = strrchr(word, '/')) != NULL) {
       |                ^
-  CC       bgpctl-monotime.o
   CC       bgpctl-mrtparser.o
   CC       bgpctl-util.o
   CC       bgpctl-json.o
@@ -88,8 +88,8 @@ make[2]: Entering directory '/build/work/openbgpd/build/src/bgpd'
  /usr/bin/mkdir -p '/build/work/openbgpd/stage/usr/share/man/man5'
  /usr/bin/mkdir -p '/build/work/openbgpd/stage/usr/share/man/man8'
   /bin/sh ../../libtool   --mode=install /usr/bin/install -c bgpd '/build/work/openbgpd/stage/usr/bin'
- /usr/bin/install -c -m 644 bgpd.8 '/build/work/openbgpd/stage/usr/share/man/man8'
  /usr/bin/install -c -m 644 bgpd.conf.5 '/build/work/openbgpd/stage/usr/share/man/man5'
+ /usr/bin/install -c -m 644 bgpd.8 '/build/work/openbgpd/stage/usr/share/man/man8'
 libtool: install: /usr/bin/install -c bgpd /build/work/openbgpd/stage/usr/bin/bgpd
 make[2]: Leaving directory '/build/work/openbgpd/build/src/bgpd'
 make[1]: Leaving directory '/build/work/openbgpd/build/src/bgpd'

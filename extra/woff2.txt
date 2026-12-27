@@ -1,6 +1,0 @@
-status: ok
-version: 1.0.2-2
-package: woff2-1.0.2-2-x86_64.emperor.tar.zst, 70362 bytes, 13 files
-program: /usr/bin/woff2_compress --version gives 1: Parsing of the input font failed.
-program: /usr/bin/woff2_decompress --version gives 1: 
-program: /usr/bin/woff2_info --version gives 1: Processing --version => --version.woff2

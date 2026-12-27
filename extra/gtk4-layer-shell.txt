@@ -1,4 +1,0 @@
-status: ok
-version: 1.3.0-1
-package: gtk4-layer-shell-1.3.0-1-x86_64.emperor.tar.zst, 50591 bytes, 13 files
-program: /usr/bin/gtk4-layer-demo --version gives 0: gtk4-layer-demo on gtk4-layer-shell v1.3.0

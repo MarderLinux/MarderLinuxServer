@@ -64,14 +64,14 @@ make[1]: Leaving directory '/build/work/wimlib/build'
 make[1]: Entering directory '/build/work/wimlib/build'
  /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/bin'
  /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/include'
- /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 include/wimlib.h '/build/work/wimlib/stage/usr/include'
+ /usr/bin/install -c -m 644 wimlib.pc '/build/work/wimlib/stage/usr/lib/pkgconfig'
  /usr/bin/install -c programs/mkwinpeimg '/build/work/wimlib/stage/usr/bin'
  /usr/bin/mkdir -p '/build/work/wimlib/stage/usr/lib'
- /usr/bin/install -c -m 644 wimlib.pc '/build/work/wimlib/stage/usr/lib/pkgconfig'
- /usr/bin/install -c -m 644 doc/man1/wimlib-imagex.1 doc/man1/wimappend.1 doc/man1/wimapply.1 doc/man1/wimcapture.1 doc/man1/wimdelete.1 doc/man1/wimdir.1 doc/man1/wimexport.1 doc/man1/wimextract.1 doc/man1/wiminfo.1 doc/man1/wimjoin.1 doc/man1/wimmount.1 doc/man1/wimmountrw.1 doc/man1/wimoptimize.1 doc/man1/wimsplit.1 doc/man1/wimunmount.1 doc/man1/wimupdate.1 doc/man1/wimverify.1 doc/man1/mkwinp
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libwim.la '/build/work/wimlib/stage/usr/lib'
+ /usr/bin/install -c -m 644 doc/man1/wimlib-imagex.1 doc/man1/wimappend.1 doc/man1/wimapply.1 doc/man1/wimcapture.1 doc/man1/wimdelete.1 doc/man1/wimdir.1 doc/man1/wimexport.1 doc/man1/wimextract.1 doc/man1/wiminfo.1 doc/man1/wimjoin.1 doc/man1/wimmount.1 doc/man1/wimmountrw.1 doc/man1/wimoptimize.1 doc/man1/wimsplit.1 doc/man1/wimunmount.1 doc/man1/wimupdate.1 doc/man1/wimverify.1 doc/man1/mkwinp
 make  install-data-hook
 make[2]: Entering directory '/build/work/wimlib/build'
 for cmd in append apply capture delete dir export extract info join mount mountrw optimize split unmount update verify; do				\
@@ -79,8 +79,8 @@ for cmd in append apply capture delete dir export extract info join mount mountr
 		ln -sf wim${cmd}.1 wimlib-imagex-${cmd}.1;	\
 done
 libtool: install: /usr/bin/install -c .libs/libwim.so.15.26.0 /build/work/wimlib/stage/usr/lib/libwim.so.15.26.0
-make[2]: Leaving directory '/build/work/wimlib/build'
 libtool: install: (cd /build/work/wimlib/stage/usr/lib && { ln -s -f libwim.so.15.26.0 libwim.so.15 || { rm -f libwim.so.15 && ln -s libwim.so.15.26.0 libwim.so.15; }; })
+make[2]: Leaving directory '/build/work/wimlib/build'
 libtool: install: (cd /build/work/wimlib/stage/usr/lib && { ln -s -f libwim.so.15.26.0 libwim.so || { rm -f libwim.so && ln -s libwim.so.15.26.0 libwim.so; }; })
 libtool: install: /usr/bin/install -c .libs/libwim.lai /build/work/wimlib/stage/usr/lib/libwim.la
 libtool: warning: remember to run 'libtool --finish /usr/lib'

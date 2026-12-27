@@ -1,4 +1,0 @@
-status: ok
-version: 2025.01-1
-package: vkmark-2025.01-1-x86_64.emperor.tar.zst, 1088558 bytes, 49 files
-program: /usr/bin/vkmark --version gives 1: /usr/bin/vkmark: unrecognized option '--version'

@@ -1,3 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: libkdcraw-26.08.3-1-x86_64.emperor.tar.zst, 57190 bytes, 18 files

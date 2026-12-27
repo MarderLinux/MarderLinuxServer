@@ -72,6 +72,7 @@ ftp.c:206:13: note: 'fd' was declared here
   206 |         int fd;
       |             ^~
 gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o progress.o progress.c
+gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o socketlib.o socketlib.c
 progress.c: In function 'bar_create':
 progress.c:336:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
   336 |     if(fsession->local_fname)   /* input-pipe */
@@ -79,7 +80,6 @@ progress.c:336:5: warning: this 'if' clause does not guard... [-Wmisleading-inde
 progress.c:339:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
   339 |         bar.dots = 0;
       |         ^~~
-gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o socketlib.o socketlib.c
 gcc -O2 -pipe -Wall -DLOCALEDIR=\"/usr/share/locale\"    -c -o queue.o queue.c
 socketlib.c: In function 'proxy_init':
 socketlib.c:473:7: warning: this 'else' clause does not guard... [-Wmisleading-indentation]

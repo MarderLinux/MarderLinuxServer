@@ -15,20 +15,20 @@ In file included from /usr/include/inttypes.h:25,
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
+CC cistrcmp.c
+CC cistrncmp.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from await.c:2:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC cistrcmp.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from cistrcmp.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC cistrncmp.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from cistrncmp.c:1:
@@ -37,6 +37,7 @@ In file included from /usr/include/inttypes.h:25,
       |   ^~~~~~~
 CC cistrstr.c
 CC cleanname.c
+CC create.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from cistrstr.c:1:
@@ -49,14 +50,13 @@ In file included from /usr/include/inttypes.h:25,
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC create.c
-CC ctime.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from create.c:2:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
+CC ctime.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from ctime.c:33:
@@ -64,13 +64,13 @@ In file included from /usr/include/inttypes.h:25,
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
 CC dial.c
-CC dirfstat.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from dial.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
+CC dirfstat.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from dirfstat.c:1:
@@ -85,14 +85,7 @@ In file included from /usr/include/inttypes.h:25,
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
 CC dirmodefmt.c
-In file included from /usr/include/inttypes.h:25,
-                 from ./u.h:38,
-                 from dirmodefmt.c:1:
-/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
-  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
-      |   ^~~~~~~
 CC dirread.c
-CC dirstat.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from dirread.c:1:
@@ -101,11 +94,18 @@ In file included from /usr/include/inttypes.h:25,
       |   ^~~~~~~
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
+                 from dirmodefmt.c:1:
+/usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
+  205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
+      |   ^~~~~~~
+CC dirstat.c
+CC dirwstat.c
+In file included from /usr/include/inttypes.h:25,
+                 from ./u.h:38,
                  from dirstat.c:1:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
-CC dirwstat.c
 In file included from /usr/include/inttypes.h:25,
                  from ./u.h:38,
                  from dirwstat.c:1:

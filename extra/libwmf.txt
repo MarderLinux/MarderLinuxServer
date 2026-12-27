@@ -78,8 +78,8 @@ make[1]: Entering directory '/build/work/libwmf/build/fonts'
 make[2]: Entering directory '/build/work/libwmf/build/fonts'
  /usr/bin/mkdir -p '/build/work/libwmf/stage/usr/bin'
  /usr/bin/mkdir -p '/build/work/libwmf/stage/usr/share/fonts/Type1'
- /usr/bin/install -c -m 644 NimbusMonoPS-Bold.afm NimbusMonoPS-Bold.t1 NimbusMonoPS-BoldItalic.afm NimbusMonoPS-BoldItalic.t1 NimbusMonoPS-Italic.afm NimbusMonoPS-Italic.t1 NimbusMonoPS-Regular.afm NimbusMonoPS-Regular.t1 NimbusRoman-Bold.afm NimbusRoman-BoldItalic.t1 NimbusRoman-BoldItalic.afm NimbusRoman-Bold.t1 NimbusRoman-Italic.afm NimbusRoman-Italic.t1 NimbusRoman-Regular.afm NimbusRoman-Reg
  /usr/bin/install -c libwmf-fontmap '/build/work/libwmf/stage/usr/bin'
+ /usr/bin/install -c -m 644 NimbusMonoPS-Bold.afm NimbusMonoPS-Bold.t1 NimbusMonoPS-BoldItalic.afm NimbusMonoPS-BoldItalic.t1 NimbusMonoPS-Italic.afm NimbusMonoPS-Italic.t1 NimbusMonoPS-Regular.afm NimbusMonoPS-Regular.t1 NimbusRoman-Bold.afm NimbusRoman-BoldItalic.t1 NimbusRoman-BoldItalic.afm NimbusRoman-Bold.t1 NimbusRoman-Italic.afm NimbusRoman-Italic.t1 NimbusRoman-Regular.afm NimbusRoman-Reg
 make[2]: Leaving directory '/build/work/libwmf/build/fonts'
 make[1]: Leaving directory '/build/work/libwmf/build/fonts'
 Making install in tests

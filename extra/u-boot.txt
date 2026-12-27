@@ -11,8 +11,10 @@ failed at: build
   gnutls 3.8.14-1
   dtc 1.7.2-3
   python-elftools 0.33-1
+  python-setuptools 84.0.0-3
+  pcre2 10.50-1
   swig 4.5.1-2
-8 packages, 4.5 MB to fetch at most
+10 packages, 6.6 MB to fetch at most
 Fetching brotli 1.2.1-1
 Fetching gmp 6.3.0-1
 Fetching libtasn1 4.21.0-1
@@ -20,6 +22,8 @@ Fetching nettle 4.0-1
 Fetching gnutls 3.8.14-1
 Fetching dtc 1.7.2-3
 Fetching python-elftools 0.33-1
+Fetching python-setuptools 84.0.0-3
+Fetching pcre2 10.50-1
 Fetching swig 4.5.1-2
 Installing brotli 1.2.1-1
 Installing gmp 6.3.0-1
@@ -28,6 +32,8 @@ Installing nettle 4.0-1
 Installing gnutls 3.8.14-1
 Installing dtc 1.7.2-3
 Installing python-elftools 0.33-1
+Installing python-setuptools 84.0.0-3
+Installing pcre2 10.50-1
 Installing swig 4.5.1-2
 == sources
 == build

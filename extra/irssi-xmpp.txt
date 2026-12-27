@@ -1,3 +1,0 @@
-status: ok
-version: 0.54-1
-package: irssi-xmpp-0.54-1-x86_64.emperor.tar.zst, 88124 bytes, 13 files

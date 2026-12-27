@@ -35,12 +35,12 @@ libtool: link: g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -fPIC -o colibr
 libtool: link: g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -fPIC -o colibri-comparemodels comparemodels.o  ./.libs/libcolibricore.a -lbz2
 /bin/sh ../libtool  --tag=CXX   --mode=link g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -static -fPIC  -o colibri-extractngrams extractngrams.o libcolibricore.la -lbz2
 libtool: link: g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -fPIC -o colibri-extractngrams extractngrams.o  ./.libs/libcolibricore.a -lbz2
-mv -f .deps/benchmarks.Tpo .deps/benchmarks.Po
-/bin/sh ../libtool  --tag=CXX   --mode=link g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -static -fPIC  -o colibri-benchmarks benchmarks.o libcolibricore.la -lbz2
-libtool: link: g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -fPIC -o colibri-benchmarks benchmarks.o  ./.libs/libcolibricore.a -lbz2
 mv -f .deps/patternmodeller.Tpo .deps/patternmodeller.Po
 /bin/sh ../libtool  --tag=CXX   --mode=link g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -static -fPIC  -o colibri-patternmodeller patternmodeller.o libcolibricore.la -lbz2
+mv -f .deps/benchmarks.Tpo .deps/benchmarks.Po
+/bin/sh ../libtool  --tag=CXX   --mode=link g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -static -fPIC  -o colibri-benchmarks benchmarks.o libcolibricore.la -lbz2
 libtool: link: g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -fPIC -o colibri-patternmodeller patternmodeller.o  ./.libs/libcolibricore.a -lbz2
+libtool: link: g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -fPIC -o colibri-benchmarks benchmarks.o  ./.libs/libcolibricore.a -lbz2
 mv -f .deps/test.Tpo .deps/test.Po
 /bin/sh ../libtool  --tag=CXX   --mode=link g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -static -fPIC  -o colibri-test test.o libcolibricore.la -lbz2
 libtool: link: g++ -Wall -O3 -std=c++11 -Wno-vla -fPIC -O2 -pipe -fPIC -o colibri-test test.o  ./.libs/libcolibricore.a -lbz2

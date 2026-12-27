@@ -72,8 +72,8 @@ mv -f .deps/pwsafe.Tpo .deps/pwsafe.Po
 g++  -O2 -pipe -Wall -Wextra   -o pwsafe pwsafe.o  -lSM -lICE -lcrypto -lXmu -lX11 
 make[1]: Leaving directory '/build/work/pwsafe/build'
 make[1]: Entering directory '/build/work/pwsafe/build'
- /usr/bin/mkdir -p '/build/work/pwsafe/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/pwsafe/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/pwsafe/stage/usr/share/man/man1'
   /usr/bin/install -c pwsafe '/build/work/pwsafe/stage/usr/bin'
  /usr/bin/install -c -m 644 pwsafe.1 '/build/work/pwsafe/stage/usr/share/man/man1'
 make[1]: Leaving directory '/build/work/pwsafe/build'

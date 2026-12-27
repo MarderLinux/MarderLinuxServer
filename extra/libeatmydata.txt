@@ -1,4 +1,4 @@
 status: ok
 version: 131-1
 package: libeatmydata-131-1-x86_64.emperor.tar.zst, 17056 bytes, 4 files
-program: /usr/bin/eatmydata --version gives 13: /usr/lib/eatmydata.sh: line 21: uname: command not found
+program: /usr/bin/eatmydata --version gives 1: /usr/lib/eatmydata.sh: line 21: uname: command not found

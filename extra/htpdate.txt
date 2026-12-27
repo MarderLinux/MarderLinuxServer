@@ -1,4 +1,4 @@
 status: ok
 version: 2.1.0-1
-package: htpdate-2.1.0-1-x86_64.emperor.tar.zst, 13633 bytes, 3 files
+package: htpdate-2.1.0-1-x86_64.emperor.tar.zst, 13634 bytes, 3 files
 program: /usr/bin/htpdate --version gives 1: /usr/bin/htpdate: invalid option -- '-'

@@ -76,11 +76,11 @@ mkdir -p -- /build/work/gvpe/stage/usr/share/man/man7
 mkdir -p -- /build/work/gvpe/stage/usr/share/man/man8
  /usr/bin/install -c -m 644 ./gvpe.info /build/work/gvpe/stage/usr/share/info/gvpe.info
  /usr/bin/install -c -m 644 ./gvpe.protocol.7 /build/work/gvpe/stage/usr/share/man/man7/gvpe.protocol.7
- /usr/bin/install -c -m 644 ./gvpe.8 /build/work/gvpe/stage/usr/share/man/man8/gvpe.8
  /usr/bin/install -c -m 644 ./gvpe.5 /build/work/gvpe/stage/usr/share/man/man5/gvpe.5
+ /usr/bin/install -c -m 644 ./gvpe.8 /build/work/gvpe/stage/usr/share/man/man8/gvpe.8
  install-info --info-dir=/build/work/gvpe/stage/usr/share/info /build/work/gvpe/stage/usr/share/info/gvpe.info
- /usr/bin/install -c -m 644 ./gvpectrl.8 /build/work/gvpe/stage/usr/share/man/man8/gvpectrl.8
  /usr/bin/install -c -m 644 ./gvpe.conf.5 /build/work/gvpe/stage/usr/share/man/man5/gvpe.conf.5
+ /usr/bin/install -c -m 644 ./gvpectrl.8 /build/work/gvpe/stage/usr/share/man/man8/gvpectrl.8
  /usr/bin/install -c -m 644 ./gvpe.osdep.5 /build/work/gvpe/stage/usr/share/man/man5/gvpe.osdep.5
 make[2]: Leaving directory '/build/work/gvpe/build/doc'
 make[1]: Leaving directory '/build/work/gvpe/build/doc'

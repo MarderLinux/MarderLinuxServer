@@ -1,3 +1,0 @@
-status: ok
-version: 2023.2.0-2
-package: onetbb-2023.2.0-2-x86_64.emperor.tar.zst, 456678 bytes, 171 files

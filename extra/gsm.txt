@@ -1,4 +1,0 @@
-status: ok
-version: 1.0.24-1
-package: gsm-1.0.24-1-x86_64.emperor.tar.zst, 42274 bytes, 9 files
-program: /usr/bin/toast --version gives 1: /usr/bin/toast: invalid option -- '-'

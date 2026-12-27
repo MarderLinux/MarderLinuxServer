@@ -2,19 +2,19 @@ status: failed
 version: 26.08.3-1
 failed at: build
 
-Installing sbc 2.2-1
-Installing pipewire 1.6.12-3
-Installing qt6-quicktimeline 6.12.1-1
-Installing qt6-quick3d 6.12.1-1
-Installing qt6-multimedia 6.12.1-3
-Installing hunspell 1.7.6-1
-Installing sonnet 6.33.0-2
-Installing kirigami-addons 1.16.2-1
+  kstatusnotifieritem 6.33.0-1
+  kpackage 6.33.0-1
+  plasma-activities 6.8.4-1
+  libplasma 6.8.4-1
+4 packages, 3.8 MB to fetch at most
+Fetching kstatusnotifieritem 6.33.0-1
+Fetching kpackage 6.33.0-1
+Fetching plasma-activities 6.8.4-1
+Fetching libplasma 6.8.4-1
 Installing kstatusnotifieritem 6.33.0-1
 Installing kpackage 6.33.0-1
 Installing plasma-activities 6.8.4-1
 Installing libplasma 6.8.4-1
-Creating group 'pipewire' with GID 965.
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0

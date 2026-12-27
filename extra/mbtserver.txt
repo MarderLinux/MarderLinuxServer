@@ -1,4 +1,0 @@
-status: ok
-version: 0.17-1
-package: mbtserver-0.17-1-x86_64.emperor.tar.zst, 352855 bytes, 8 files
-program: /usr/bin/mbtserver --version gives 0: 

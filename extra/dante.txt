@@ -67,9 +67,9 @@ make[2]: Nothing to be done for 'install-exec-am'.
  /usr/bin/mkdir -p '/build/work/dante/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/dante/stage/usr/share/man/man5'
  /usr/bin/mkdir -p '/build/work/dante/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 sockd.conf.5 socks.conf.5 '/build/work/dante/stage/usr/share/man/man5'
  /usr/bin/install -c -m 644 socksify.1 '/build/work/dante/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 sockd.8 '/build/work/dante/stage/usr/share/man/man8'
- /usr/bin/install -c -m 644 sockd.conf.5 socks.conf.5 '/build/work/dante/stage/usr/share/man/man5'
 make[2]: Leaving directory '/build/work/dante/build/doc'
 make[1]: Leaving directory '/build/work/dante/build/doc'
 Making install in bin
@@ -115,10 +115,10 @@ make[1]: Leaving directory '/build/work/dante/build'
 Installing dante 1.4.4-1
 Installed without conflicts.
 missing library: /usr/bin/sockd
-/usr/bin/sockd: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+/usr/bin/sockd: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing program: /usr/bin/socksify needs /bin/sh
 missing library: /usr/lib/libdsocks.so
-/usr/lib/libdsocks.so: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+/usr/lib/libdsocks.so: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libsocks.so.0.1.1
-/usr/lib/libsocks.so.0.1.1: error while loading shared libraries: libpam.so.0: cannot open shared object file: No such file or directory
+/usr/lib/libsocks.so.0.1.1: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

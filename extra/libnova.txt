@@ -98,23 +98,23 @@ libtool: Version mismatch error.  This is libtool 2.4.2 Debian-2.4.2-1ubuntu1, b
 libtool: definition of this LT_INIT comes from libtool 2.2.6b.
 libtool: You should recreate aclocal.m4 with macros from libtool 2.4.2 Debian-2.4.2-1ubuntu1
 libtool: and run autoconf again.
+libtool: Version mismatch error.  This is libtool 2.4.2 Debian-2.4.2-1ubuntu1, but the
+libtool: definition of this LT_INIT comes from libtool 2.2.6b.
+libtool: You should recreate aclocal.m4 with macros from libtool 2.4.2 Debian-2.4.2-1ubuntu1
+libtool: and run autoconf again.
+libtool: Version mismatch error.  This is libtool 2.4.2 Debian-2.4.2-1ubuntu1, but the
+libtool: definition of this LT_INIT comes from libtool 2.2.6b.
+libtool: You should recreate aclocal.m4 with macros from libtool 2.4.2 Debian-2.4.2-1ubuntu1
+libtool: and run autoconf again.
 make[3]: *** [Makefile:427: julian_day.lo] Error 63
 make[3]: *** Waiting for unfinished jobs....
-libtool: Version mismatch error.  This is libtool 2.4.2 Debian-2.4.2-1ubuntu1, but the
-libtool: definition of this LT_INIT comes from libtool 2.2.6b.
-libtool: You should recreate aclocal.m4 with macros from libtool 2.4.2 Debian-2.4.2-1ubuntu1
-libtool: and run autoconf again.
-make[3]: *** [Makefile:427: dynamical_time.lo] Error 63
-libtool: Version mismatch error.  This is libtool 2.4.2 Debian-2.4.2-1ubuntu1, but the
-libtool: definition of this LT_INIT comes from libtool 2.2.6b.
-libtool: You should recreate aclocal.m4 with macros from libtool 2.4.2 Debian-2.4.2-1ubuntu1
-libtool: and run autoconf again.
+make[3]: *** [Makefile:427: sidereal_time.lo] Error 63
 make[3]: *** [Makefile:427: transform.lo] Error 63
 libtool: Version mismatch error.  This is libtool 2.4.2 Debian-2.4.2-1ubuntu1, but the
 libtool: definition of this LT_INIT comes from libtool 2.2.6b.
 libtool: You should recreate aclocal.m4 with macros from libtool 2.4.2 Debian-2.4.2-1ubuntu1
 libtool: and run autoconf again.
-make[3]: *** [Makefile:427: sidereal_time.lo] Error 63
+make[3]: *** [Makefile:427: dynamical_time.lo] Error 63
 make[3]: Leaving directory '/build/work/libnova/build/src'
 make[2]: *** [Makefile:446: all-recursive] Error 1
 make[2]: Leaving directory '/build/work/libnova/build/src'

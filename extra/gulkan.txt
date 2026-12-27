@@ -4,15 +4,15 @@ failed at: build
 
 == check of the recipe
 == packages for building
+  graphene 1.10.8-1
   vulkan-loader 1.4.370.0-1
-  spirv-tools 1.4.370.0-1
   glslang 1.4.370.0-1
-3 packages, 4.4 MB to fetch at most
+3 packages, 2.0 MB to fetch at most
+Fetching graphene 1.10.8-1
 Fetching vulkan-loader 1.4.370.0-1
-Fetching spirv-tools 1.4.370.0-1
 Fetching glslang 1.4.370.0-1
+Installing graphene 1.10.8-1
 Installing vulkan-loader 1.4.370.0-1
-Installing spirv-tools 1.4.370.0-1
 Installing glslang 1.4.370.0-1
 == sources
 == build
@@ -44,17 +44,16 @@ Found CMake: /usr/bin/cmake (4.5.2)
 Run-time dependency glfw3 found: NO  (tried pkg-config and cmake)
 Run-time dependency glew found: NO  (tried pkg-config)
 Run-time dependency egl found: YES 1.5
-Run-time dependency gbm found: NO  (tried pkg-config and cmake)
+Run-time dependency gbm found: YES 26.3.3
 Run-time dependency shaderc found: NO  (tried pkg-config, pkg-config, pkg-config and system)
 Run-time dependency json-glib-1.0 found: NO  (tried pkg-config and cmake)
 Run-time dependency xkbcommon found: YES 1.13.3
 Run-time dependency xcb found: YES 1.17.0
-Run-time dependency xcb-keysyms found: NO  (tried pkg-config and cmake)
+Run-time dependency xcb-keysyms found: YES 0.4.1
 Run-time dependency wayland-client found: YES 1.26.0
-Run-time dependency wayland-protocols found: YES 1.50
+Run-time dependency wayland-protocols found: NO  (tried pkg-config and cmake)
 Run-time dependency wayland-scanner found: YES 1.26.0
 Configuring gulkan-version.h using configuration
-Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
 src/meson.build:148: WARNING: Project targets '>= 0.52.0' but uses feature introduced in '0.54.0': variables arg in declare_dependency.
 Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
 Program glslc found: NO
@@ -64,11 +63,11 @@ Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
 Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
 Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
 Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
-Build targets in project: 23
+Build targets in project: 20
 WARNING: Project specifies a minimum meson_version '>= 0.52.0' but uses features which were added in newer versions:
  * 0.54.0: {'variables arg in declare_dependency'}
 NOTICE: Future-deprecated features used:
- * 0.56.0: {'dependency.get_pkgconfig_variable', 'meson.build_root'}
+ * 0.56.0: {'meson.build_root'}
  * 0.62.0: {'pkgconfig.generate variable for builtin directories'}
 
 gulkan 0.16.0
@@ -86,22 +85,7 @@ gulkan 0.16.0
 
 Found ninja-1.13.2 at /usr/bin/ninja
 ninja: Entering directory `build'
-[1/82] Generating shaders/shader_resources_h with a custom command
-[2/82] Generating src/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml_c with a custom command
-[3/82] Generating src/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml_client_h with a custom command
-[4/82] Generating shaders/shader_resources_c with a custom command
-[5/82] Generating res/test_resources_h with a custom command
-[6/82] Compiling C object src/libwl_protos.a.p/meson-generated_.._xdg-shell-protocol.c.o
-[7/82] Linking static target src/libwl_protos.a
-[8/82] Compiling C object src/libgulkan-0.16.so.0.16.0.p/gulkan-device.c.o
-FAILED: [code=1] src/libgulkan-0.16.so.0.16.0.p/gulkan-device.c.o 
-cc -Isrc/libgulkan-0.16.so.0.16.0.p -Isrc -I../src -I/usr/include/cairo -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/libdrm -I/build/work/gulkan/build/build -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -We
-In file included from ../src/gulkan-device.c:8:
-../src/gulkan-device.h:17:10: fatal error: vulkan/vulkan.h: No such file or directory
-   17 | #include <vulkan/vulkan.h>
-      |          ^~~~~~~~~~~~~~~~~
-compilation terminated.
-[9/82] Compiling C object src/libgulkan-0.16.so.0.16.0.p/gulkan-instance.c.o
+[1/78] Compiling C object src/libgulkan-0.16.so.0.16.0.p/gulkan-instance.c.o
 FAILED: [code=1] src/libgulkan-0.16.so.0.16.0.p/gulkan-instance.c.o 
 cc -Isrc/libgulkan-0.16.so.0.16.0.p -Isrc -I../src -I/usr/include/cairo -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/libdrm -I/build/work/gulkan/build/build -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -We
 In file included from ../src/gulkan-instance.c:8:
@@ -109,8 +93,23 @@ In file included from ../src/gulkan-instance.c:8:
    16 | #include <vulkan/vulkan.h>
       |          ^~~~~~~~~~~~~~~~~
 compilation terminated.
-[10/82] Generating res/test_resources_c with a custom command
-[11/82] Compiling C object src/libgulkan-0.16.so.0.16.0.p/gulkan-texture.c.o
+[2/78] Compiling C object src/libgulkan-0.16.so.0.16.0.p/gulkan-device.c.o
+FAILED: [code=1] src/libgulkan-0.16.so.0.16.0.p/gulkan-device.c.o 
+cc -Isrc/libgulkan-0.16.so.0.16.0.p -Isrc -I../src -I/usr/include/cairo -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/libdrm -I/build/work/gulkan/build/build -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -We
+In file included from ../src/gulkan-device.c:8:
+../src/gulkan-device.h:17:10: fatal error: vulkan/vulkan.h: No such file or directory
+   17 | #include <vulkan/vulkan.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+[3/78] Compiling C object src/libgulkan-0.16.so.0.16.0.p/gulkan-context.c.o
+FAILED: [code=1] src/libgulkan-0.16.so.0.16.0.p/gulkan-context.c.o 
+cc -Isrc/libgulkan-0.16.so.0.16.0.p -Isrc -I../src -I/usr/include/cairo -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/libdrm -I/build/work/gulkan/build/build -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -We
+In file included from ../src/gulkan-context.c:8:
+../src/gulkan-context.h:16:10: fatal error: vulkan/vulkan.h: No such file or directory
+   16 | #include <vulkan/vulkan.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+[4/78] Compiling C object src/libgulkan-0.16.so.0.16.0.p/gulkan-texture.c.o
 FAILED: [code=1] src/libgulkan-0.16.so.0.16.0.p/gulkan-texture.c.o 
 cc -Isrc/libgulkan-0.16.so.0.16.0.p -Isrc -I../src -I/usr/include/cairo -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/libdrm -I/build/work/gulkan/build/build -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -We
 In file included from ../src/gulkan-texture.c:25:

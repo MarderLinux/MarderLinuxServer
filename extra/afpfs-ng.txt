@@ -2,8 +2,6 @@ status: failed
 version: 0.8.1-1
 failed at: build
 
-checking for fork... yes
-checking for vfork... yes
 checking for working fork... yes
 checking for working vfork... (cached) yes
 checking for stdlib.h... (cached) yes
@@ -61,8 +59,10 @@ make[2]: Entering directory '/build/work/afpfs-ng/build/lib'
 /bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-did.lo -MD -MP -MF .deps/libafpclient_la-did.Tpo -c -o libafpclient_la-did.lo `test -f 'did.c' || echo './'`did.c
 /bin/sh ../libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..    -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-dsi.lo -MD -MP -MF .deps/libafpclient_la-dsi.Tpo -c -o libafpclient_la-dsi.lo `test -f 'dsi.c' || echo './'`dsi.c
 mkdir .libs
- gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-afp.lo -MD -MP -MF .deps/libafpclient_la-afp.Tpo -c afp.c  -fPIC -DPIC -o .libs/libafpclient_la-afp.o
+mkdir .libs
+mkdir: cannot create directory '.libs': File exists
  gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-codepage.lo -MD -MP -MF .deps/libafpclient_la-codepage.Tpo -c codepage.c  -fPIC -DPIC -o .libs/libafpclient_la-codepage.o
+ gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-afp.lo -MD -MP -MF .deps/libafpclient_la-afp.Tpo -c afp.c  -fPIC -DPIC -o .libs/libafpclient_la-afp.o
  gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-dsi.lo -MD -MP -MF .deps/libafpclient_la-dsi.Tpo -c dsi.c  -fPIC -DPIC -o .libs/libafpclient_la-dsi.o
  gcc -DHAVE_CONFIG_H -I. -I.. -D_FILE_OFFSET_BITS=64 -I../include -O2 -pipe -O2 -pipe -MT libafpclient_la-did.lo -MD -MP -MF .deps/libafpclient_la-did.Tpo -c did.c  -fPIC -DPIC -o .libs/libafpclient_la-did.o
 codepage.c: In function 'convert_utf8dec_to_utf8pre':
@@ -85,17 +85,17 @@ codepage.c:129:23: error: too many arguments to function 'UCS2toUTF8'; expected 
 unicode.h:175:14: note: declared here
   175 | extern char *UCS2toUTF8(
       |              ^~~~~~~~~~
+did.c: In function 'get_dirid':
+did.c:181:16: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  181 |         if (((p=strrchr(path,'/')))==NULL) return -1;
+      |                ^
 dsi.c: In function 'dsi_opensession':
 dsi.c:92:33: warning: taking address of packed member of 'struct <anonymous>' may result in an unaligned pointer value [-Waddress-of-packed-member]
    92 |         dsi_setup_header(server,&dsi_opensession_header.dsi_header,DSI_DSIOpenSession);
       |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 make[2]: *** [Makefile:337: libafpclient_la-codepage.lo] Error 1
 make[2]: *** Waiting for unfinished jobs....
-did.c: In function 'get_dirid':
 dsi.c: In function 'dsi_getstatus_reply':
-did.c:181:16: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  181 |         if (((p=strrchr(path,'/')))==NULL) return -1;
-      |                ^
 dsi.c:481:20: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
   481 |         p=(void *)((unsigned int) server->incoming_buffer + sizeof(*reply1));
       |                    ^

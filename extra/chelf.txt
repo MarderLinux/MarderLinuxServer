@@ -6,7 +6,6 @@ failed at: sources
 == packages for building
 Already installed.
 == sources
-curl: (28) Connection timed out after 30001 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
@@ -16,6 +15,7 @@ curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 cannot fetch https://distfiles.adelielinux.org/source/chelf-0.2.2.txz

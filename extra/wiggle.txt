@@ -17,6 +17,7 @@ wiggle.c:673:13: error: variable 'verbose' set but not used [-Werror=unused-but-
       |             ^~~~~~~
      CC       O/parse.o
 cc1: all warnings being treated as errors
-make: *** [Makefile:59: O/wiggle.o] Error 1
+make: *** [Makefile:60: O/wiggle.o] Error 1
 make: *** Waiting for unfinished jobs....
+     CC       O/split.o
 emperor-build: wiggle: build failed

@@ -1,6 +1,0 @@
-status: ok
-version: 1.0.6-1
-package: spacefm-1.0.6-1-x86_64.emperor.tar.zst, 1355748 bytes, 87 files
-program: /usr/bin/spacefm --version gives 1: spacefm: Cannot open display: 
-program: /usr/bin/spacefm-auth --version gives 1: spacefm-auth: This script is used internally by spacefm and is not
-program: /usr/bin/spacefm-installer --version gives 1: spacefm-installer: --version option requires valid argument

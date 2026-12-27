@@ -1,4 +1,0 @@
-status: ok
-version: 0.16.12-1
-package: rtorrent-0.16.12-1-x86_64.emperor.tar.zst, 925716 bytes, 3 files
-program: /usr/bin/rtorrent --version gives 255: /usr/bin/rtorrent: invalid option -- '-'

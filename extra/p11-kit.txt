@@ -2,14 +2,14 @@ status: failed
 version: 0.26.2-1
 failed at: test in a clean system
 
-[413/422] Building translation po/ta/LC_MESSAGES/p11-kit-ta.mo
+[413/422] Building translation po/te/LC_MESSAGES/p11-kit-te.mo
 [414/422] Building translation po/th/LC_MESSAGES/p11-kit-th.mo
-[415/422] Building translation po/uk/LC_MESSAGES/p11-kit-uk.mo
-[416/422] Building translation po/vi/LC_MESSAGES/p11-kit-vi.mo
-[417/422] Building translation po/tr/LC_MESSAGES/p11-kit-tr.mo
+[415/422] Building translation po/tr/LC_MESSAGES/p11-kit-tr.mo
+[416/422] Building translation po/uk/LC_MESSAGES/p11-kit-uk.mo
+[417/422] Building translation po/vi/LC_MESSAGES/p11-kit-vi.mo
 [418/422] Building translation po/wa/LC_MESSAGES/p11-kit-wa.mo
-[419/422] Building translation po/zh_HK/LC_MESSAGES/p11-kit-zh_HK.mo
-[420/422] Building translation po/zh_CN/LC_MESSAGES/p11-kit-zh_CN.mo
+[419/422] Building translation po/zh_CN/LC_MESSAGES/p11-kit-zh_CN.mo
+[420/422] Building translation po/zh_HK/LC_MESSAGES/p11-kit-zh_HK.mo
 [421/422] Building translation po/zh_TW/LC_MESSAGES/p11-kit-zh_TW.mo
 [422/422] Linking target trust/frob-token
 ninja: Entering directory `build'

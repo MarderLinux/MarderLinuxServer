@@ -28,8 +28,7 @@ CMake Warning (unused-cli):
 [10/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/handshake.cpp.o
 [11/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/list.cpp.o
 [12/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/logger_default.cpp.o
-[13/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/logger_defs.cpp.o
-[14/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/fec.cpp.o
+[13/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/fec.cpp.o
 /build/work/libsrt/build/srtcore/fec.cpp: In member function 'virtual bool srt::FECFilterBuiltin::receive(const srt::CPacket&, srt::SrtPacketFilterBase::loss_seqs_t&)':
 /build/work/libsrt/build/srtcore/fec.cpp:862:26: warning: 'std::rel_ops' is deprecated: use '<=>' instead [-Wdeprecated-declarations]
   862 |     using namespace std::rel_ops;
@@ -40,31 +39,32 @@ In file included from /usr/include/c++/16.2.0/bits/requires_hosted.h:31,
 /usr/include/c++/16.2.0/bits/stl_relops.h:66:21: note: declared here
    66 |   namespace rel_ops _GLIBCXX20_DEPRECATED_SUGGEST("<=>")
       |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[14/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/logger_defs.cpp.o
 [15/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/md5.cpp.o
 [16/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/logging.cpp.o
 [17/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/packet.cpp.o
 [18/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/core.cpp.o
 [19/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/packetfilter.cpp.o
-[20/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/queue.cpp.o
-[21/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/congctl.cpp.o
-[22/56] Building C object CMakeFiles/srt_virtual.dir/srtcore/srt_compat.c.o
-[23/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/strerror_defs.cpp.o
+[20/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/congctl.cpp.o
+[21/56] Building C object CMakeFiles/srt_virtual.dir/srtcore/srt_compat.c.o
+[22/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/strerror_defs.cpp.o
+[23/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/queue.cpp.o
 [24/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/socketconfig.cpp.o
 [25/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/srt_c_api.cpp.o
 [26/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/tsbpd_time.cpp.o
-[27/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/cryspr.c.o
-[28/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/sync.cpp.o
+[27/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/sync.cpp.o
+[28/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/cryspr.c.o
 [29/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/cryspr-openssl-evp.c.o
 [30/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt.c.o
-[31/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_ctx_rx.c.o
-[32/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_ctx_tx.c.o
+[31/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_ctx_tx.c.o
+[32/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_ctx_rx.c.o
 [33/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/window.cpp.o
 [34/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_rx.c.o
 [35/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_sa.c.o
 [36/56] Building CXX object CMakeFiles/srt_virtual.dir/haicrypt/haicrypt_log.cpp.o
 [37/56] Building C object CMakeFiles/srt_shared.dir/cmake_object_lib_support.c.o
-[38/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_tx.c.o
-[39/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_xpt_srt.c.o
+[38/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_xpt_srt.c.o
+[39/56] Building C object CMakeFiles/srt_virtual.dir/haicrypt/hcrypt_tx.c.o
 [40/56] Building CXX object CMakeFiles/srt_virtual.dir/srtcore/sync_posix.cpp.o
 [41/56] Linking CXX shared library libsrt.so.1.5.5
 [42/56] Creating library symlink libsrt.so.1.5 libsrt.so
@@ -76,10 +76,10 @@ In file included from /usr/include/c++/16.2.0/bits/requires_hosted.h:31,
 [48/56] Building CXX object CMakeFiles/srtsupport_virtual.dir/apps/verbose.cpp.o
 [49/56] Building CXX object CMakeFiles/srtsupport_virtual.dir/apps/uriparser.cpp.o
 [50/56] Building CXX object CMakeFiles/srtsupport_virtual.dir/apps/transmitmedia.cpp.o
-[51/56] Building CXX object CMakeFiles/srt-live-transmit.dir/apps/srt-live-transmit.cpp.o
-[52/56] Linking CXX executable srt-live-transmit
-[53/56] Building CXX object CMakeFiles/srt-file-transmit.dir/apps/srt-file-transmit.cpp.o
-[54/56] Linking CXX executable srt-file-transmit
+[51/56] Building CXX object CMakeFiles/srt-file-transmit.dir/apps/srt-file-transmit.cpp.o
+[52/56] Linking CXX executable srt-file-transmit
+[53/56] Building CXX object CMakeFiles/srt-live-transmit.dir/apps/srt-live-transmit.cpp.o
+[54/56] Linking CXX executable srt-live-transmit
 [55/56] Building CXX object CMakeFiles/srt-tunnel.dir/apps/srt-tunnel.cpp.o
 [56/56] Linking CXX executable srt-tunnel
 -- Install configuration: "Release"

@@ -1,4 +1,0 @@
-status: ok
-version: 4.1.1-1
-package: ada-4.1.1-1-x86_64.emperor.tar.zst, 1040198 bytes, 52 files
-program: /usr/bin/adaparse --version gives 6: terminate called after throwing an instance of 'cxxopts::exceptions::no_such_option'

@@ -1,7 +1,0 @@
-status: failed
-version: 0.8.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-cdrkit is not installed

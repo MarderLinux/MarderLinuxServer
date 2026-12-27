@@ -56,8 +56,8 @@ gcc -DPACKAGE_NAME=\"radsecproxy\" -DPACKAGE_TARNAME=\"radsecproxy\" -DPACKAGE_V
 mv -f .deps/main.Tpo .deps/main.Po
 gcc -DPACKAGE_NAME=\"radsecproxy\" -DPACKAGE_TARNAME=\"radsecproxy\" -DPACKAGE_VERSION=\"1.11.5\" -DPACKAGE_STRING=\"radsecproxy\ 1.11.5\" -DPACKAGE_BUGREPORT=\"https://radsecproxy.github.io\" -DPACKAGE_URL=\"\" -DPACKAGE=\"radsecproxy\" -DVERSION=\"1.11.5\" -DHAVE_MALLOPT=1 -DHAVE_LIBNETTLE=1 -DHAVE_LIBRESOLV=1 -I.  -DSYSCONFDIR=\"/etc\"  -g -Wall -Werror -fno-strict-aliasing  -Wall -pedantic -Wn
 mv -f .deps/hash.Tpo .deps/hash.Po
-gcc -DPACKAGE_NAME=\"radsecproxy\" -DPACKAGE_TARNAME=\"radsecproxy\" -DPACKAGE_VERSION=\"1.11.5\" -DPACKAGE_STRING=\"radsecproxy\ 1.11.5\" -DPACKAGE_BUGREPORT=\"https://radsecproxy.github.io\" -DPACKAGE_URL=\"\" -DPACKAGE=\"radsecproxy\" -DVERSION=\"1.11.5\" -DHAVE_MALLOPT=1 -DHAVE_LIBNETTLE=1 -DHAVE_LIBRESOLV=1 -I.  -DSYSCONFDIR=\"/etc\"  -g -Wall -Werror -fno-strict-aliasing  -Wall -pedantic -Wn
 mv -f .deps/list.Tpo .deps/list.Po
+gcc -DPACKAGE_NAME=\"radsecproxy\" -DPACKAGE_TARNAME=\"radsecproxy\" -DPACKAGE_VERSION=\"1.11.5\" -DPACKAGE_STRING=\"radsecproxy\ 1.11.5\" -DPACKAGE_BUGREPORT=\"https://radsecproxy.github.io\" -DPACKAGE_URL=\"\" -DPACKAGE=\"radsecproxy\" -DVERSION=\"1.11.5\" -DHAVE_MALLOPT=1 -DHAVE_LIBNETTLE=1 -DHAVE_LIBRESOLV=1 -I.  -DSYSCONFDIR=\"/etc\"  -g -Wall -Werror -fno-strict-aliasing  -Wall -pedantic -Wn
 gcc -DPACKAGE_NAME=\"radsecproxy\" -DPACKAGE_TARNAME=\"radsecproxy\" -DPACKAGE_VERSION=\"1.11.5\" -DPACKAGE_STRING=\"radsecproxy\ 1.11.5\" -DPACKAGE_BUGREPORT=\"https://radsecproxy.github.io\" -DPACKAGE_URL=\"\" -DPACKAGE=\"radsecproxy\" -DVERSION=\"1.11.5\" -DHAVE_MALLOPT=1 -DHAVE_LIBNETTLE=1 -DHAVE_LIBRESOLV=1 -I.  -DSYSCONFDIR=\"/etc\"  -g -Wall -Werror -fno-strict-aliasing  -Wall -pedantic -Wn
 mv -f .deps/gconfig.Tpo .deps/gconfig.Po
 gcc -DPACKAGE_NAME=\"radsecproxy\" -DPACKAGE_TARNAME=\"radsecproxy\" -DPACKAGE_VERSION=\"1.11.5\" -DPACKAGE_STRING=\"radsecproxy\ 1.11.5\" -DPACKAGE_BUGREPORT=\"https://radsecproxy.github.io\" -DPACKAGE_URL=\"\" -DPACKAGE=\"radsecproxy\" -DVERSION=\"1.11.5\" -DHAVE_MALLOPT=1 -DHAVE_LIBNETTLE=1 -DHAVE_LIBRESOLV=1 -I.  -DSYSCONFDIR=\"/etc\"  -g -Wall -Werror -fno-strict-aliasing  -Wall -pedantic -Wn
@@ -99,8 +99,8 @@ make[1]: Entering directory '/build/work/radsecproxy/build'
 make[2]: Entering directory '/build/work/radsecproxy/build'
  /usr/bin/mkdir -p '/build/work/radsecproxy/stage/usr/bin'
  /usr/bin/mkdir -p '/build/work/radsecproxy/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/radsecproxy/stage/usr/share/man/man8'
  /usr/bin/mkdir -p '/build/work/radsecproxy/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/radsecproxy/stage/usr/share/man/man8'
   /usr/bin/install -c radsecproxy-conf radsecproxy-hash '/build/work/radsecproxy/stage/usr/bin'
   /usr/bin/install -c radsecproxy '/build/work/radsecproxy/stage/usr/bin'
  /usr/bin/install -c -m 644 radsecproxy.8 radsecproxy-hash.8 '/build/work/radsecproxy/stage/usr/share/man/man8'

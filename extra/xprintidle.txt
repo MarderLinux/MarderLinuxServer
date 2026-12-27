@@ -1,4 +1,0 @@
-status: ok
-version: 0.3.0-1
-package: xprintidle-0.3.0-1-x86_64.emperor.tar.zst, 11260 bytes, 3 files
-program: /usr/bin/xprintidle --version gives 0: xprintidle 0.3.0

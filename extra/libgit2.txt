@@ -1,4 +1,0 @@
-status: ok
-version: 1.9.8-1
-package: libgit2-1.9.8-1-x86_64.emperor.tar.zst, 1076990 bytes, 101 files
-program: /usr/bin/git2 --version gives 0: git2 version 1.9.8

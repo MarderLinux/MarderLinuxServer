@@ -2,6 +2,8 @@ status: failed
 version: 1.4.0-1
 failed at: test in a clean system
 
+checking if gcc supports -Wmissing-declarations... yes
+checking if gcc supports -Wformat=2... yes
 checking if gcc supports -Wstrict-prototypes... yes
 checking if gcc supports -Wmissing-prototypes... yes
 checking if gcc supports -Wnested-externs... yes
@@ -42,10 +44,8 @@ checking for X11/extensions/XShm.h... yes
 checking for DPY_XKB... yes
 checking for X11/extensions/XKB.h... yes
 checking for X11/XKBlib.h... yes
-checking for DPY_XF86VIDMODE... yes
-checking for X11/extensions/xf86vmode.h... yes
-checking for X11/extensions/xf86vmstr.h... yes
-checking for X11/extensions/xf86vmproto.h... yes
+checking for DPY_XF86VIDMODE... no
+not found
 checking for DPY_XF86DGA... no
 not found
 without xf86misc
@@ -120,5 +120,5 @@ Installing libxtst 1.2.6-1
 Installing xdpyinfo 1.4.0-1
 Installed without conflicts.
 missing library: /usr/bin/xdpyinfo
-/usr/bin/xdpyinfo: error while loading shared libraries: libXxf86vm.so.1: cannot open shared object file: No such file or directory
+/usr/bin/xdpyinfo: error while loading shared libraries: libXrender.so.1: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

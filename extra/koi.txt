@@ -1,4 +1,4 @@
 status: ok
 version: 0.6-1
 package: koi-0.6-1-x86_64.emperor.tar.zst, 152074 bytes, 7 files
-program: /usr/bin/koi --version gives 6: 
+program: /usr/bin/koi --version gives 134: 

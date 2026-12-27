@@ -5,9 +5,24 @@ failed at: build
 == check of the recipe
 == packages for building
   libxml2 2.15.4-1
-1 packages, 0.7 MB to fetch at most
+  icu 78.3-1
+  lz4 1.11.1-1
+  pam 1.7.4-2
+  tzdata 2026f-1
+  postgresql 18.7-3
+6 packages, 24.5 MB to fetch at most
 Fetching libxml2 2.15.4-1
+Fetching icu 78.3-1
+Fetching lz4 1.11.1-1
+Fetching pam 1.7.4-2
+Fetching tzdata 2026f-1
+Fetching postgresql 18.7-3
 Installing libxml2 2.15.4-1
+Installing icu 78.3-1
+Installing lz4 1.11.1-1
+Installing pam 1.7.4-2
+Installing tzdata 2026f-1
+Installing postgresql 18.7-3
 == sources
 == build
 gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -Wmissing-variable-declarations -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -O2 -pipe -I/usr/include -I. -I./ -I/usr/i

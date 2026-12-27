@@ -5,8 +5,8 @@ failed at: build
 gcc -c socket/socket_fastopen_connect4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
 gcc -c socket/socket_fastopen_connect6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
 rm -f haven2i.h
-gcc -c socket/socket_ip4loopback.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
 if  gcc -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I. -o t tryn2i.c >/dev/null 2>&1; then echo "#define HAVE_N2I"; fi > haven2i.h
+gcc -c socket/socket_ip4loopback.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
 gcc -c socket/socket_listen.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
 gcc -c socket/socket_local4.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
 gcc -c socket/socket_local6.c -pipe -W -Wall -Wextra  -D_REENTRANT -O2 -I.
@@ -66,6 +66,8 @@ buffer/buffer_0.c:10:20: note: in expansion of macro 'BUFFER_INIT_READ'
 buffer/buffer_0.c:4:16: note: 'b0read' declared here
     4 | static ssize_t b0read(int fd,char* buf, size_t len) {
       |                ^~~~~~
+make: *** [GNUmakefile:1186: buffer_0.o] Error 1
+make: *** Waiting for unfinished jobs....
 In file included from buffer/buffer_0small.c:2:
 ./buffer.h:40:65: error: initialization of 'ssize_t (*)(void)' {aka 'long int (*)(void)'} from incompatible pointer type 'ssize_t (*)(int,  char *, size_t)' {aka 'long int (*)(int,  char *, long unsigned int)'} [-Wincompatible-pointer-types]
    40 | #define BUFFER_INIT(op,fd,buf,len) { (char*)(buf), 0, 0, (len), (op), NULL, NULL, (fd) }
@@ -86,9 +88,6 @@ buffer/buffer_0small.c:10:20: note: in expansion of macro 'BUFFER_INIT_READ'
 buffer/buffer_0small.c:4:16: note: 'b0read' declared here
     4 | static ssize_t b0read(int fd,char* buf, size_t len) {
       |                ^~~~~~
-make: *** [GNUmakefile:1186: buffer_0.o] Error 1
-make: *** Waiting for unfinished jobs....
-make: *** [GNUmakefile:1186: buffer_0small.o] Error 1
 In file included from buffer/buffer_1.c:2:
 ./buffer.h:40:65: error: initialization of 'ssize_t (*)(void)' {aka 'long int (*)(void)'} from incompatible pointer type 'ssize_t (*)(int,  const void *, size_t)' {aka 'long int (*)(int,  const void *, long unsigned int)'} [-Wincompatible-pointer-types]
    40 | #define BUFFER_INIT(op,fd,buf,len) { (char*)(buf), 0, 0, (len), (op), NULL, NULL, (fd) }
@@ -104,6 +103,7 @@ In file included from buffer/buffer_1.c:1:
 /usr/include/unistd.h:378:16: note: 'write' declared here
   378 | extern ssize_t write (int __fd, const void *__buf, size_t __n) __wur
       |                ^~~~~
+make: *** [GNUmakefile:1186: buffer_0small.o] Error 1
 make: *** [GNUmakefile:1186: buffer_1.o] Error 1
 In file included from buffer/buffer_1small.c:2:
 ./buffer.h:40:65: error: initialization of 'ssize_t (*)(void)' {aka 'long int (*)(void)'} from incompatible pointer type 'ssize_t (*)(int,  const void *, size_t)' {aka 'long int (*)(int,  const void *, long unsigned int)'} [-Wincompatible-pointer-types]

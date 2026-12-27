@@ -74,10 +74,10 @@ make[2]: Entering directory '/build/work/freeradius-client/build/lib'
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT clientid.lo -MD -MP -MF .deps/clientid.Tpo -c -o clientid.lo clientid.c
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT env.lo -MD -MP -MF .deps/env.Tpo -c -o env.lo env.c
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT sendserver.lo -MD -MP -MF .deps/sendserver.Tpo -c -o sendserver.lo sendserver.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT clientid.lo -MD -MP -MF .deps/clientid.Tpo -c clientid.c  -fPIC -DPIC -o .libs/clientid.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT env.lo -MD -MP -MF .deps/env.Tpo -c env.c  -fPIC -DPIC -o .libs/env.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT buildreq.lo -MD -MP -MF .deps/buildreq.Tpo -c buildreq.c  -fPIC -DPIC -o .libs/buildreq.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT env.lo -MD -MP -MF .deps/env.Tpo -c env.c  -fPIC -DPIC -o .libs/env.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT sendserver.lo -MD -MP -MF .deps/sendserver.Tpo -c sendserver.c  -fPIC -DPIC -o .libs/sendserver.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT clientid.lo -MD -MP -MF .deps/clientid.Tpo -c clientid.c  -fPIC -DPIC -o .libs/clientid.o
 env.c: In function 'rc_import_env':
 env.c:124:20: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   124 |                 es = strchr(*import, '=');
@@ -107,7 +107,6 @@ libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I.
 mv -f .deps/log.Tpo .deps/log.Plo
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I..  -I. -I../include -I..    -O2 -pipe -MT rc-md5.lo -MD -MP -MF .deps/rc-md5.Tpo -c -o rc-md5.lo rc-md5.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -DRC_LOG_FACILITY=LOG_DAEMON -I. -I.. -I. -I../include -I.. -O2 -pipe -MT rc-md5.lo -MD -MP -MF .deps/rc-md5.Tpo -c rc-md5.c  -fPIC -DPIC -o .libs/rc-md5.o
-mv -f .deps/config.Tpo .deps/config.Plo
 In file included from rc-md5.c:13:
 rc-md5.h:16:10: fatal error: nettle/md5-compat.h: No such file or directory
    16 | #include <nettle/md5-compat.h>
@@ -115,6 +114,7 @@ rc-md5.h:16:10: fatal error: nettle/md5-compat.h: No such file or directory
 compilation terminated.
 make[2]: *** [Makefile:460: rc-md5.lo] Error 1
 make[2]: *** Waiting for unfinished jobs....
+mv -f .deps/config.Tpo .deps/config.Plo
 mv -f .deps/avpair.Tpo .deps/avpair.Plo
 mv -f .deps/util.Tpo .deps/util.Plo
 make[2]: Leaving directory '/build/work/freeradius-client/build/lib'

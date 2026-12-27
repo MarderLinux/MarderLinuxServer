@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: kgraphviewer-26.08.3-1-x86_64.emperor.tar.zst, 1583733 bytes, 145 files
-program: /usr/bin/kgraphviewer --version gives 6: 
+program: /usr/bin/kgraphviewer --version gives 134: 

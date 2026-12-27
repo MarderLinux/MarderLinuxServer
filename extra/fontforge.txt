@@ -1,7 +1,0 @@
-status: ok
-version: 20251009-1
-package: fontforge-20251009-1-x86_64.emperor.tar.zst, 7797220 bytes, 415 files
-program: /usr/bin/fontforge --version gives 0: Copyright (c) 2000-1970. See AUTHORS for Contributors.
-program: /usr/bin/fontimage --version gives 0: Copyright (c) 2000-1970. See AUTHORS for Contributors.
-program: /usr/bin/fontlint --version gives 1: Copyright (c) 2000-1970. See AUTHORS for Contributors.
-program: /usr/bin/sfddiff --version gives 0: Copyright (c) 2000-1970. See AUTHORS for Contributors.

@@ -29,11 +29,11 @@ cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o squeeze_slash.o squeeze_slash.c
 cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o minc.o minc.c
 cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mlist.o mlist.c
 cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mmime.o mmime.c
+cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mpick.o mpick.c
 mmime.c: In function 'basenam':
 mmime.c:150:19: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
   150 |         char *r = strrchr(s, '/');
       |                   ^~~~~~~
-cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mpick.o mpick.c
 cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o pipeto.o pipeto.c
 cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o mscan.o mscan.c
 cc -Wall -Wno-switch -Wextra -O2 -pipe   -c -o msed.o msed.c

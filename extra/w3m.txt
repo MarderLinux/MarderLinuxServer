@@ -2,21 +2,21 @@ status: failed
 version: 0.5.6-1
 failed at: test in a clean system
 
-done
-/bin/sh: line 6: @mkdir_p@: command not found
-for file in w3mdict.cgi dirlist.cgi w3mhelp.cgi w3mmail.cgi;     \
-do      \
-	/usr/bin/install -c $file /build/work/w3m/stage/usr/lib/w3m/cgi-bin;  \
-done
-install: cannot create regular file '/build/work/w3m/stage/usr/share/locale/sv_SE/LC_MESSAGES/w3m.mo': No such file or directory
-installing sv_SE.gmo as /build/work/w3m/stage/usr/share/locale/sv_SE/LC_MESSAGES/w3m.mo
-for file in w3mbookmark w3mhelperpanel; \
+targets="w3mimgdisplay inflate"; for file in $targets; \
 do \
-	/usr/bin/install -c $file /build/work/w3m/stage/usr/lib/w3m/cgi-bin/$file; \
+	case $file in \
+	w3mimgdisplay) /usr/bin/install -c $file \
+		/build/work/w3m/stage/usr/lib/w3m/$file;; \
+	*) /usr/bin/install -c $file /build/work/w3m/stage/usr/lib/w3m/$file;; \
+	esac; \
 done
 /bin/sh: line 6: @mkdir_p@: command not found
 install: cannot create regular file '/build/work/w3m/stage/usr/share/locale/zh_CN/LC_MESSAGES/w3m.mo': No such file or directory
 installing zh_CN.gmo as /build/work/w3m/stage/usr/share/locale/zh_CN/LC_MESSAGES/w3m.mo
+for file in w3mbookmark w3mhelperpanel; \
+do \
+	/usr/bin/install -c $file /build/work/w3m/stage/usr/lib/w3m/cgi-bin/$file; \
+done
 for file in w3mhelp-*.pl; \
 do \
 	/usr/bin/install -c -m 644 $file /build/work/w3m/stage/usr/share/w3m; \
@@ -36,11 +36,11 @@ if test "w3m" = "gettext-tools"; then \
 else \
   : ; \
 fi
+make[1]: Leaving directory '/build/work/w3m/build/po'
 for subdir in multipart w3mman; \
 do \
 	(cd $subdir && make install); \
 done
-make[1]: Leaving directory '/build/work/w3m/build/po'
 make[2]: Entering directory '/build/work/w3m/build/scripts/multipart'
 mkdir -p /build/work/w3m/stage/usr/lib/w3m/cgi-bin
 for file in multipart.cgi;	\
@@ -93,7 +93,7 @@ make[1]: Leaving directory '/build/work/w3m/build/scripts'
   ncurses 6.6-1
   openssl 3.5.10-1
   w3m 0.5.6-1
-18 packages, 11.0 MB to fetch at most
+18 packages, 10.2 MB to fetch at most
 Installing gcc-libs 16.2.0-1
 Installing gc 8.2.12-1
 Installing libxau 1.0.12-1

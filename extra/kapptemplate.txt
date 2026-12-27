@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: kapptemplate-26.08.3-1-x86_64.emperor.tar.zst, 670159 bytes, 101 files
-program: /usr/bin/kapptemplate --version gives 6: 
+program: /usr/bin/kapptemplate --version gives 134: 

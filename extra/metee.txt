@@ -4,10 +4,7 @@ failed at: build
 
 == check of the recipe
 == packages for building
-  cmake 4.5.2-1
-1 packages, 22.2 MB to fetch at most
-Fetching cmake 4.5.2-1
-Installing cmake 4.5.2-1
+Already installed.
 == sources
 == build
 patching file src/linux/mei.c
@@ -43,7 +40,7 @@ Hunk #4 succeeded at 216 (offset -9 lines).
 -- Performing Test WARNING_JUMP_MISSES_INIT - Success
 -- Performing Test WARNING_UNSUFFIXED_FLOAT_CONSTANTS
 -- Performing Test WARNING_UNSUFFIXED_FLOAT_CONSTANTS - Success
--- Configuring done (0.6s)
+-- Configuring done (0.5s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:

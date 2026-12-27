@@ -1,4 +1,0 @@
-status: ok
-version: 1.4.7-2
-package: libebml-1.4.7-2-x86_64.emperor.tar.zst, 30068 bytes, 35 files
-package: libebml-libs-1.4.7-2-x86_64.emperor.tar.zst, 70136 bytes, 2 files

@@ -16,8 +16,8 @@ lua bootstrap/aot.lua src/fennel/match.fnl --macro > bootstrap/match.lua
 /bin/sh: line 1: lua: command not found
 /bin/sh: line 1: lua: command not found
 /bin/sh: line 1: lua: command not found
-make: *** [Makefile:63: bootstrap/macros.lua] Error 127
-make: *** Waiting for unfinished jobs....
 make: *** [Makefile:66: bootstrap/view.lua] Error 127
+make: *** Waiting for unfinished jobs....
+make: *** [Makefile:63: bootstrap/macros.lua] Error 127
 make: *** [Makefile:64: bootstrap/match.lua] Error 127
 emperor-build: fennel: build failed

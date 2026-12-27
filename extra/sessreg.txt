@@ -1,4 +1,21 @@
-status: ok
+status: failed
 version: 1.1.4-1
-package: sessreg-1.1.4-1-x86_64.emperor.tar.zst, 7352 bytes, 3 files
-program: /usr/bin/sessreg --version gives 0: sessreg 1.1.4
+failed at: sources
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30001 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30001 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
+curl: (28) Connection timed out after 30000 milliseconds
+cannot fetch https://www.x.org/releases/individual/app/sessreg-1.1.4.tar.xz

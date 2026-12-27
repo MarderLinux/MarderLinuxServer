@@ -1,3 +1,0 @@
-status: ok
-version: 3.24.52-3
-package: gtk3-introspection-3.24.52-3-x86_64.emperor.tar.zst, 1220446 bytes, 7 files

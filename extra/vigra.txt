@@ -5,7 +5,7 @@ failed at: build
 Installing python-sphinxcontrib-serializinghtml 2.0.0-1
 Installing python-markupsafe 3.0.4-1
 Installing python-jinja 3.1.6-1
-Installing python-pygments 2.21.1-2
+Installing python-pygments 2.21.1-1
 Installing python-docutils 0.23.2-1
 Installing python-snowballstemmer 3.2.1-1
 Installing python-babel 2.19.0-1
@@ -106,7 +106,7 @@ ModuleNotFoundError: No module named 'pytest'
 -- 
 -- Consider setting DEPENDENCY_SEARCH_PREFIX to find missing libraries
 -- ---------------------------------------------------------
--- Configuring done (1.8s)
+-- Configuring done (2.5s)
 CMake Error at CMakeLists.txt:349 (ADD_DEPENDENCIES):
   The dependency target "doc_python" of target "PACKAGE_SRC_TAR" does not
   exist.

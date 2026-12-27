@@ -55,20 +55,20 @@ mv -f $depbase.Tpo $depbase.Po
 /bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o dump-utmp dump-utmp.o common.o dev_hash.o file_rd.o hashtab.o utmp_rd.o lib/libgnu.la 
 libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o ac ac.o common.o file_rd.o hashtab.o utmp_rd.o  lib/.libs/libgnu.a
 libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o last last.o common.o file_rd.o hashtab.o utmp_rd.o  lib/.libs/libgnu.a
-/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o dump-acct dump-acct.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o lib/libgnu.la -lm 
 libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o dump-utmp dump-utmp.o common.o dev_hash.o file_rd.o hashtab.o utmp_rd.o  lib/.libs/libgnu.a
+/bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o dump-acct dump-acct.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o lib/libgnu.la -lm 
 /bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o accton accton.o common.o lib/libgnu.la 
 /bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o lastcomm lastcomm.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o uid_hash.o lib/libgnu.la -lm 
-libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o dump-acct dump-acct.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o  lib/.libs/libgnu.a -lm
 sa.c: In function 'write_usracct_file':
 sa.c:1080:7: warning: 'strncpy' specified bound 32 equals destination size [-Wstringop-truncation]
  1080 |       strncpy (ua.name, name, NAME_LEN);
       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o accton accton.o common.o  lib/.libs/libgnu.a
 sa.c: In function 'update_command_list':
 sa.c:1289:3: warning: 'strncpy' specified bound 16 equals destination size [-Wstringop-truncation]
  1289 |   strncpy (ck.comm, comm, COMM_LEN);
       |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o dump-acct dump-acct.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o  lib/.libs/libgnu.a -lm
+libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o accton accton.o common.o  lib/.libs/libgnu.a
 libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o lastcomm lastcomm.o common.o dev_hash.o file_rd.o hashtab.o pacct_rd.o uid_hash.o  lib/.libs/libgnu.a -lm
 /bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o sa sa.o common.o file_rd.o dev_hash.o hashtab.o pacct_rd.o uid_hash.o lib/libgnu.la -lm 
 libtool: link: gcc -O2 -pipe -Wall -Wmissing-prototypes -o sa sa.o common.o file_rd.o dev_hash.o hashtab.o pacct_rd.o uid_hash.o  lib/.libs/libgnu.a -lm
@@ -93,14 +93,14 @@ make[2]: Entering directory '/build/work/acct/build'
  /usr/bin/mkdir -p '/build/work/acct/stage/usr/share/man/man8'
  /usr/bin/mkdir -p '/build/work/acct/stage/usr/share/info'
   /bin/sh ./libtool   --mode=install /usr/bin/install -c ac last lastcomm '/build/work/acct/stage/usr/bin'
- /usr/bin/install -c -m 644 ac.1 last.1 lastcomm.1 '/build/work/acct/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 dump-utmp.8 dump-acct.8 accton.8 sa.8 '/build/work/acct/stage/usr/share/man/man8'
- /usr/bin/install -c -m 644 ./accounting.info '/build/work/acct/stage/usr/share/info'
+ /usr/bin/install -c -m 644 ac.1 last.1 lastcomm.1 '/build/work/acct/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/acct/stage/usr/bin'
- install-info --info-dir='/build/work/acct/stage/usr/share/info' '/build/work/acct/stage/usr/share/info/accounting.info'
-  /bin/sh ./libtool   --mode=install /usr/bin/install -c dump-utmp dump-acct accton sa '/build/work/acct/stage/usr/bin'
+ /usr/bin/install -c -m 644 ./accounting.info '/build/work/acct/stage/usr/share/info'
 libtool: install: /usr/bin/install -c ac /build/work/acct/stage/usr/bin/ac
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c dump-utmp dump-acct accton sa '/build/work/acct/stage/usr/bin'
 libtool: install: /usr/bin/install -c last /build/work/acct/stage/usr/bin/last
+ install-info --info-dir='/build/work/acct/stage/usr/share/info' '/build/work/acct/stage/usr/share/info/accounting.info'
 libtool: install: /usr/bin/install -c lastcomm /build/work/acct/stage/usr/bin/lastcomm
 libtool: install: /usr/bin/install -c dump-utmp /build/work/acct/stage/usr/bin/dump-utmp
 libtool: install: /usr/bin/install -c dump-acct /build/work/acct/stage/usr/bin/dump-acct

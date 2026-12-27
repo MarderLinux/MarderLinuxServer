@@ -1,4 +1,0 @@
-status: ok
-version: 0.0.0git20260429-1
-package: wlvncc-0.0.0git20260429-1-x86_64.emperor.tar.zst, 108270 bytes, 3 files
-program: /usr/bin/wlvncc --version gives 1: /usr/bin/wlvncc: unrecognized option '--version'

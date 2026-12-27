@@ -102,8 +102,8 @@ include/hstr_curses.h:27:10: fatal error: ncursesw/curses.h: No such file or dir
 compilation terminated.
 make[1]: *** [Makefile:415: hstr_curses.o] Error 1
 make[1]: *** Waiting for unfinished jobs....
-mv -f .deps/hashset.Tpo .deps/hashset.Po
 mv -f .deps/hstr_utils.Tpo .deps/hstr_utils.Po
+mv -f .deps/hashset.Tpo .deps/hashset.Po
 mv -f .deps/hstr_history.Tpo .deps/hstr_history.Po
 make[1]: Leaving directory '/build/work/hstr/build/src'
 make: *** [Makefile:412: all-recursive] Error 1

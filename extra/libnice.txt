@@ -1,5 +1,0 @@
-status: ok
-version: 0.1.22-1
-package: libnice-0.1.22-1-x86_64.emperor.tar.zst, 235373 bytes, 24 files
-program: /usr/bin/stunbdc --version gives 0: stunbcd: STUN Binding Discovery client (libnice v0.1.22)
-program: /usr/bin/stund --version gives 124: Unexpected command line argument '--version'

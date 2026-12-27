@@ -79,13 +79,15 @@ gcc -O2 -fsigned-char -O2 -pipe -c cooked_interface.c
 make[2]: Leaving directory '/build/work/cdparanoia/build/interface'
 make libcdda_interface.so CFLAGS="-O2 -fsigned-char -O2 -pipe -fpic" 
 make[2]: Entering directory '/build/work/cdparanoia/build/interface'
+gcc -O2 -fsigned-char -O2 -pipe -fpic -c scan_devices.c
 gcc -O2 -fsigned-char -O2 -pipe -fpic -c interface.c
 gcc -O2 -fsigned-char -O2 -pipe -fpic -c scsi_interface.c
-gcc -O2 -fsigned-char -O2 -pipe -fpic -c smallft.c
-gcc -O2 -fsigned-char -O2 -pipe -fpic -c toc.c
 gcc -O2 -fsigned-char -O2 -pipe -c interface.c
-gcc -O2 -fsigned-char -O2 -pipe -c test_interface.c
+gcc -O2 -fsigned-char -O2 -pipe -fpic -c smallft.c
+gcc -O2 -fsigned-char -O2 -pipe -c smallft.c
+gcc -O2 -fsigned-char -O2 -pipe -fpic -c toc.c
 gcc -O2 -fsigned-char -O2 -pipe -fpic -c test_interface.c
+gcc -O2 -fsigned-char -O2 -pipe -c toc.c
 ar -r libcdda_interface.a scan_devices.o	common_interface.o cooked_interface.o interface.o scsi_interface.o smallft.o toc.o test_interface.o
 ar: creating libcdda_interface.a
 ranlib libcdda_interface.a

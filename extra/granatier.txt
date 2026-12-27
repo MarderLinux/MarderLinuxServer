@@ -1,4 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: granatier-26.08.3-1-x86_64.emperor.tar.zst, 2344378 bytes, 255 files
-program: /usr/bin/granatier --version gives 6: 

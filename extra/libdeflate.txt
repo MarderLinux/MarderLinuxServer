@@ -1,5 +1,0 @@
-status: ok
-version: 1.26-1
-package: libdeflate-1.26-1-x86_64.emperor.tar.zst, 80222 bytes, 11 files
-program: /usr/bin/libdeflate-gunzip --version gives 1: libdeflate-gunzip: invalid option -- '-'
-program: /usr/bin/libdeflate-gzip --version gives 1: libdeflate-gzip: invalid option -- '-'

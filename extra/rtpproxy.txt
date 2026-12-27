@@ -1,6 +1,6 @@
 status: ok
 version: 3.1.1-1
-package: rtpproxy-3.1.1-1-x86_64.emperor.tar.zst, 413413 bytes, 13 files
+package: rtpproxy-3.1.1-1-x86_64.emperor.tar.zst, 413416 bytes, 13 files
 program: /usr/bin/extractaudio --version gives 1: /usr/bin/extractaudio: unrecognized option '--version'
 program: /usr/bin/makeann --version gives 1: /usr/bin/makeann: invalid option -- '-'
 program: /usr/bin/rtpproxy --version gives 1: /usr/bin/rtpproxy: unrecognized option '--version'

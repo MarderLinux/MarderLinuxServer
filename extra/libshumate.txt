@@ -1,3 +1,0 @@
-status: ok
-version: 1.7.1-1
-package: libshumate-1.7.1-1-x86_64.emperor.tar.zst, 249837 bytes, 96 files

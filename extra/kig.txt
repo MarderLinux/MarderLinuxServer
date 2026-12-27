@@ -1,5 +1,5 @@
 status: ok
 version: 26.08.3-1
 package: kig-26.08.3-1-x86_64.emperor.tar.zst, 3958403 bytes, 462 files
-program: /usr/bin/kig --version gives 6: 
+program: /usr/bin/kig --version gives 134: 
 program: /usr/bin/pykig.py --version gives 127: chroot: failed to run command '/usr/bin/pykig.py': No such file or directory (os error 2)

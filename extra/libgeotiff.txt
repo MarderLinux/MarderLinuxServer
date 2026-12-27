@@ -1,6 +1,0 @@
-status: ok
-version: 1.7.4-1
-package: libgeotiff-1.7.4-1-x86_64.emperor.tar.zst, 110160 bytes, 33 files
-program: /usr/bin/applygeo --version gives 1: usage: applygeo file.geo file.tiff
-program: /usr/bin/geotifcp --version gives 255: /usr/bin/geotifcp: invalid option -- '-'
-program: /usr/bin/listgeo --version gives 1: Usage: listgeo [-d] [-tfw] [-proj4] [-no_norm] [-t tabledir] filename

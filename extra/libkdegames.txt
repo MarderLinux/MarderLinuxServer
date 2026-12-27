@@ -1,3 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: libkdegames-26.08.3-1-x86_64.emperor.tar.zst, 9402488 bytes, 209 files

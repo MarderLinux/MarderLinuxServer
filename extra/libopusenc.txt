@@ -1,3 +1,0 @@
-status: ok
-version: 0.3-1
-package: libopusenc-0.3-1-x86_64.emperor.tar.zst, 35122 bytes, 7 files

@@ -1,3 +1,0 @@
-status: ok
-version: 1.10.4-1
-package: libpanel-1.10.4-1-x86_64.emperor.tar.zst, 231486 bytes, 100 files

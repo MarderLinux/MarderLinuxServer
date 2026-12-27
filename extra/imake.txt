@@ -4,7 +4,13 @@ failed at: sources
 
 == check of the recipe
 == packages for building
-Already installed.
+  util-macros 1.20.2-1
+  xorgproto 2026.1-1
+2 packages, 0.6 MB to fetch at most
+Fetching util-macros 1.20.2-1
+Fetching xorgproto 2026.1-1
+Installing util-macros 1.20.2-1
+Installing xorgproto 2026.1-1
 == sources
 curl: (1) Protocol "http" disabled (in redirect)
 curl: (1) Protocol "http" disabled (in redirect)

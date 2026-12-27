@@ -1,5 +1,0 @@
-status: ok
-version: 10.2.1-1
-package: asciidoc-10.2.1-1-x86_64.emperor.tar.zst, 351422 bytes, 142 files
-program: /usr/bin/a2x --version gives 0: a2x 10.2.1
-program: /usr/bin/asciidoc --version gives 0: asciidoc 10.2.1

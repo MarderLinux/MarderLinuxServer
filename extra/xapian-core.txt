@@ -23,18 +23,18 @@ make[3]: Entering directory '/build/work/xapian-core/build'
  /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/share/xapian-core/stopwords'
  /usr/bin/install -c -m 644 cmake/xapian-config.cmake cmake/xapian-config-version.cmake '/build/work/xapian-core/stage/usr/lib/cmake/xapian'
  /usr/bin/install -c installable/xapian-config '/build/work/xapian-core/stage/usr/bin'
- /usr/bin/install -c -m 644 languages/stopwords/arabic.list languages/stopwords/danish.list languages/stopwords/dutch.list languages/stopwords/english.list languages/stopwords/finnish.list languages/stopwords/french.list languages/stopwords/german.list languages/stopwords/hungarian.list languages/stopwords/indonesian.list languages/stopwords/italian.list languages/stopwords/norwegian.list language
  /usr/bin/install -c -m 644 m4-macros/xapian.m4 '/build/work/xapian-core/stage/usr/share/aclocal'
+ /usr/bin/install -c -m 644 languages/stopwords/arabic.list languages/stopwords/danish.list languages/stopwords/dutch.list languages/stopwords/english.list languages/stopwords/finnish.list languages/stopwords/french.list languages/stopwords/german.list languages/stopwords/hungarian.list languages/stopwords/indonesian.list languages/stopwords/italian.list languages/stopwords/norwegian.list language
  /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/include'
- /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/include/xapian'
  /usr/bin/install -c -m 644 include/xapian.h '/build/work/xapian-core/stage/usr/include'
- /usr/bin/install -c -m 644 include/xapian/version.h '/build/work/xapian-core/stage/usr/include/xapian'
  /usr/bin/install -c -m 644 pkgconfig/xapian-core.pc '/build/work/xapian-core/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 include/xapian/version.h '/build/work/xapian-core/stage/usr/include/xapian'
  /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/include/xapian'
- /usr/bin/install -c -m 644 xapian-config.1 bin/xapian-check.1 bin/xapian-compact.1 bin/xapian-delve.1 bin/xapian-quest.1 bin/xapian-progsrv.1 bin/xapian-replicate.1 bin/xapian-replicate-server.1 bin/xapian-tcpsrv.1 examples/copydatabase.1 examples/xapian-metadata.1 examples/xapian-pos.1 '/build/work/xapian-core/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/xapian-core/stage/usr/lib'
+ /usr/bin/install -c -m 644 xapian-config.1 bin/xapian-check.1 bin/xapian-compact.1 bin/xapian-delve.1 bin/xapian-quest.1 bin/xapian-progsrv.1 bin/xapian-replicate.1 bin/xapian-replicate-server.1 bin/xapian-tcpsrv.1 examples/copydatabase.1 examples/xapian-metadata.1 examples/xapian-pos.1 '/build/work/xapian-core/stage/usr/share/man/man1'
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libxapian.la '/build/work/xapian-core/stage/usr/lib'
  /usr/bin/install -c -m 644 include/xapian/attributes.h include/xapian/cluster.h include/xapian/compactor.h include/xapian/constants.h include/xapian/constinfo.h include/xapian/database.h include/xapian/dbfactory.h include/xapian/deprecated.h include/xapian/derefwrapper.h include/xapian/document.h include/xapian/enquire.h include/xapian/eset.h include/xapian/expanddecider.h include/xapian/intrusiv
 libtool: install: /usr/bin/install -c .libs/libxapian.so.45.0.0 /build/work/xapian-core/stage/usr/lib/libxapian.so.45.0.0

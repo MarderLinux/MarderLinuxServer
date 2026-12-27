@@ -2,10 +2,22 @@ status: failed
 version: 2.00-1
 failed at: test in a clean system
 
-      |             ^~~~~~~~~
-SftpServer/Encode.c:223:13: warning: 'EncodeACLCallBack' defined but not used [-Wunused-function]
-  223 | static void EncodeACLCallBack(void *data, int type, u_int32_t id, u_int32_t mode)
-      |             ^~~~~~~~~~~~~~~~~
+Compile		[Core/string.c]
+Compile		[Core/parsing.c]
+Compile		[Core/hash.c]
+Core/parsing.c: In function 'TagParseVirtualHost':
+Core/parsing.c:171:18: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  171 |         if ((ptr = strchr(str, ':')))
+      |                  ^
+Compile		[Core/conf.c]
+Compile		[Core/convert.c]
+Compile		[Core/user.c]
+Compile		[Core/prog.c]
+Compile		[Core/ip.c]
+Compile		[Core/FileSpec.c]
+Compile		[SftpServer/Buffer.c]
+Compile		[SftpServer/Encode.c]
+Compile		[SftpServer/Handle.c]
 Compile		[SftpServer/Send.c]
 Compile		[SftpServer/Sftp.c]
 Compile		[SftpServer/Util.c]
@@ -22,26 +34,6 @@ Compile		[SftpServer/FileSystem.c]
 Compile		[SftpServer/FileSystemAcl.c]
 Compile		[SftpWho/Main.c]
 Compile		[SftpState/Main.c]
-In file included from SftpServer/Buffer.h:23,
-                 from SftpServer/Global.h:23,
-                 from SftpServer/FileSystem.c:31:
-SftpServer/FileSystem.c: In function 'FSCheckSecurity':
-SftpServer/Sftp.h:184:65: warning: statement with no effect [-Wunused-value]
-  184 | #define SSH2_FX_OK                                              0
-      |                                                                 ^
-SftpServer/FileSystemAcl.h:37:41: note: in expansion of macro 'SSH2_FX_OK'
-   37 | #define FSEnumAcl(_A, _B, _C, _D, _E)   SSH2_FX_OK
-      |                                         ^~~~~~~~~~
-SftpServer/FileSystem.c:247:17: note: in expansion of macro 'FSEnumAcl'
-  247 |                 FSEnumAcl(fullPath, 0, FSCheckSecurityACL, &result, &nbEntries);
-      |                 ^~~~~~~~~
-SftpServer/FileSystem.c:244:27: warning: unused variable 'nbEntries' [-Wunused-variable]
-  244 |                 u_int32_t nbEntries;
-      |                           ^~~~~~~~~
-SftpServer/FileSystem.c: At top level:
-SftpServer/FileSystem.c:209:13: warning: 'FSCheckSecurityACL' defined but not used [-Wunused-function]
-  209 | static void FSCheckSecurityACL(void *data, int type, u_int32_t id, u_int32_t mode)
-      |             ^~~~~~~~~~~~~~~~~~
 Compile		[SftpAdmin/Main.c]
 Compile binary	[utils/sftp-state]
 Compile binary	[utils/sftp-who]
@@ -118,7 +110,15 @@ Installing pam 1.7.4-2
 Installing openssh 10.6p2-3
 Installing mysecureshell 2.00-1
 Installed without conflicts.
+missing library: /usr/bin/mysecureshell
+/usr/bin/mysecureshell: error while loading shared libraries: libacl.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/bin/sftp-admin
+/usr/bin/sftp-admin: error while loading shared libraries: libacl.so.1: cannot open shared object file: No such file or directory
 missing program: /usr/bin/sftp-kill needs /bin/sh
+missing library: /usr/bin/sftp-state
+/usr/bin/sftp-state: error while loading shared libraries: libacl.so.1: cannot open shared object file: No such file or directory
 missing program: /usr/bin/sftp-user needs /bin/sh
 missing program: /usr/bin/sftp-verif needs /usr/bin/perl
+missing library: /usr/bin/sftp-who
+/usr/bin/sftp-who: error while loading shared libraries: libacl.so.1: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

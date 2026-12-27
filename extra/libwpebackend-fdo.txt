@@ -1,3 +1,0 @@
-status: ok
-version: 1.16.1-1
-package: libwpebackend-fdo-1.16.1-1-x86_64.emperor.tar.zst, 42104 bytes, 23 files

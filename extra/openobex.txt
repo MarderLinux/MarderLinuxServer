@@ -4,16 +4,38 @@ failed at: build
 
 == check of the recipe
 == packages for building
+  dbus 1.16.6-2
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
+  icu 78.3-1
+  libical 3.0.20-1
+  bluez 5.88-2
   docbook-xml 4.5-1
   libxslt 1.1.45-1
   docbook-xsl 1.79.2-2
-3 packages, 1.3 MB to fetch at most
+10 packages, 24.4 MB to fetch at most
+Fetching dbus 1.16.6-2
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
+Fetching icu 78.3-1
+Fetching libical 3.0.20-1
+Fetching bluez 5.88-2
 Fetching docbook-xml 4.5-1
 Fetching libxslt 1.1.45-1
 Fetching docbook-xsl 1.79.2-2
+Installing dbus 1.16.6-2
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
+Installing icu 78.3-1
+Installing libical 3.0.20-1
+Installing bluez 5.88-2
 Installing docbook-xml 4.5-1
 Installing libxslt 1.1.45-1
 Installing docbook-xsl 1.79.2-2
+No schema files found: doing nothing.
 == sources
 == build
 CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):

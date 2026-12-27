@@ -68,12 +68,12 @@ CMake Warning (unused-cli):
 
 
 -- Build files have been written to: /build/work/lsyncd/build/build
-[1/10] Generating runner.out
+[1/10] Generating tests
+[2/10] Generating runner.out
 FAILED: [code=1] runner.out /build/work/lsyncd/build/build/runner.out 
 cd /build/work/lsyncd/build/build && /usr/bin/cmake -E echo Compiling\ built-in\ runner && /usr/bin/luac -o runner.out /build/work/lsyncd/build/lsyncd.lua
 Compiling built-in runner
 /usr/bin/luac: /build/work/lsyncd/build/lsyncd.lua:62: attempt to assign to const variable 'k'
-[2/10] Generating tests
 [3/10] Generating defaults.out
 Compiling built-in default configs
 ninja: build stopped: subcommand failed.

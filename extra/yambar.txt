@@ -22,7 +22,7 @@ Run-time dependency libmpdclient found: YES 2.27
 Run-time dependency json-c found: YES 0.19
 Run-time dependency libpipewire-0.3 found: YES 1.6.12
 Dependency json-c for host machine found: YES 0.19 (cached)
-Run-time dependency libpulse found: YES 17.0
+Run-time dependency libpulse found: NO  (tried pkg-config and cmake)
 Dependency libudev for host machine found: YES 263 (cached)
 Dependency json-c for host machine found: YES 0.19 (cached)
 Run-time dependency xcb-xkb found: YES 1.17.0
@@ -30,7 +30,7 @@ Program sh found: YES (/usr/bin/sh)
 Run-time dependency scdoc found: YES 1.11.5
 Program /usr/bin/scdoc found: YES (/usr/bin/scdoc)
 Program env found: YES (/usr/bin/env)
-Build targets in project: 41
+Build targets in project: 40
 NOTICE: Future-deprecated features used:
  * 1.11.0: {'should_fail arg in test'}
 
@@ -56,7 +56,7 @@ yambar 1.11.0
     Label                                         : YES
     Network monitoring                            : YES
     Pipewire                                      : YES
-    PulseAudio                                    : YES
+    PulseAudio                                    : NO
     Removables monitoring                         : YES
     River                                         : YES
     Script                                        : YES
@@ -76,40 +76,40 @@ yambar 1.11.0
 
 Found ninja-1.13.2 at /usr/bin/ninja
 ninja: Entering directory `build'
-[1/98] Generating bar/___external_wlr_layer_shell_unstable_v1_xml-private-code with a custom command
-[2/98] Generating bar/___external_wlr_layer_shell_unstable_v1_xml-client-header with a custom command
-[3/98] Generating bar/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml-client-header with a custom command
-[4/98] Generating bar/_usr_share_wayland_protocols_unstable_xdg_output_xdg_output_unstable_v1_xml-client-header with a custom command
-[5/98] Generating bar/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml-private-code with a custom command
-[6/98] Generating bar/_usr_share_wayland_protocols_unstable_xdg_output_xdg_output_unstable_v1_xml-private-code with a custom command
-[7/98] Generating modules/___external_river_status_unstable_v1_xml-client-header with a custom command
-[8/98] Generating modules/___external_river_status_unstable_v1_xml-private-code with a custom command
-[9/98] Generating modules/___external_wlr_foreign_toplevel_management_unstable_v1_xml-client-header with a custom command
-[10/98] Generating modules/___external_wlr_foreign_toplevel_management_unstable_v1_xml-private-code with a custom command
-[11/98] Generating generate_version with a custom command
-[12/98] Generating 'yambar.p/map.yy.c'
-[13/98] Generating from 'map.y'
-[14/98] Compiling C object particles/libdynlist.a.p/dynlist.c.o
-[15/98] Linking static target particles/libdynlist.a
-[16/98] Compiling C object libxcb-stuff.a.p/xcb.c.o
-[17/98] Compiling C object yambar.p/meson-generated_.._bar_wlr-layer-shell-unstable-v1.c.o
-[18/98] Linking static target libxcb-stuff.a
-[19/98] Generating doc/yambar.1 with a custom command (wrapped by meson to capture output)
-[20/98] Compiling C object yambar.p/meson-generated_.._bar_xdg-shell.c.o
-[21/98] Compiling C object yambar.p/meson-generated_.._bar_xdg-output-unstable-v1.c.o
-[22/98] Compiling C object yambar.p/meson-generated_.._modules_river-status-unstable-v1.c.o
-[23/98] Compiling C object yambar.p/meson-generated_.._modules_wlr-foreign-toplevel-management-unstable-v1.c.o
-[24/98] Compiling C object yambar.p/char32.c.o
-[25/98] Compiling C object yambar.p/meson-generated_map.tab.c.o
-[26/98] Compiling C object yambar.p/meson-generated_map.yy.c.o
-[27/98] Compiling C object yambar.p/log.c.o
-[28/98] Compiling C object yambar.p/config-verify.c.o
-[29/98] Compiling C object yambar.p/module.c.o
-[30/98] Compiling C object yambar.p/config.c.o
-[31/98] Compiling C object yambar.p/main.c.o
-[32/98] Compiling C object yambar.p/particle.c.o
-[33/98] Compiling C object yambar.p/plugin.c.o
-[34/98] Compiling C object yambar.p/tag.c.o
+[1/96] Generating bar/___external_wlr_layer_shell_unstable_v1_xml-client-header with a custom command
+[2/96] Generating bar/___external_wlr_layer_shell_unstable_v1_xml-private-code with a custom command
+[3/96] Generating bar/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml-client-header with a custom command
+[4/96] Generating bar/_usr_share_wayland_protocols_unstable_xdg_output_xdg_output_unstable_v1_xml-client-header with a custom command
+[5/96] Generating bar/_usr_share_wayland_protocols_stable_xdg_shell_xdg_shell_xml-private-code with a custom command
+[6/96] Generating bar/_usr_share_wayland_protocols_unstable_xdg_output_xdg_output_unstable_v1_xml-private-code with a custom command
+[7/96] Generating modules/___external_river_status_unstable_v1_xml-client-header with a custom command
+[8/96] Generating modules/___external_river_status_unstable_v1_xml-private-code with a custom command
+[9/96] Generating modules/___external_wlr_foreign_toplevel_management_unstable_v1_xml-client-header with a custom command
+[10/96] Generating modules/___external_wlr_foreign_toplevel_management_unstable_v1_xml-private-code with a custom command
+[11/96] Generating generate_version with a custom command
+[12/96] Generating 'yambar.p/map.yy.c'
+[13/96] Generating from 'map.y'
+[14/96] Compiling C object particles/libdynlist.a.p/dynlist.c.o
+[15/96] Linking static target particles/libdynlist.a
+[16/96] Compiling C object libxcb-stuff.a.p/xcb.c.o
+[17/96] Compiling C object yambar.p/meson-generated_.._bar_wlr-layer-shell-unstable-v1.c.o
+[18/96] Linking static target libxcb-stuff.a
+[19/96] Generating doc/yambar.1 with a custom command (wrapped by meson to capture output)
+[20/96] Compiling C object yambar.p/meson-generated_.._bar_xdg-shell.c.o
+[21/96] Compiling C object yambar.p/meson-generated_.._bar_xdg-output-unstable-v1.c.o
+[22/96] Compiling C object yambar.p/meson-generated_.._modules_river-status-unstable-v1.c.o
+[23/96] Compiling C object yambar.p/meson-generated_.._modules_wlr-foreign-toplevel-management-unstable-v1.c.o
+[24/96] Compiling C object yambar.p/char32.c.o
+[25/96] Compiling C object yambar.p/meson-generated_map.tab.c.o
+[26/96] Compiling C object yambar.p/meson-generated_map.yy.c.o
+[27/96] Compiling C object yambar.p/log.c.o
+[28/96] Compiling C object yambar.p/config-verify.c.o
+[29/96] Compiling C object yambar.p/config.c.o
+[30/96] Compiling C object yambar.p/module.c.o
+[31/96] Compiling C object yambar.p/main.c.o
+[32/96] Compiling C object yambar.p/particle.c.o
+[33/96] Compiling C object yambar.p/plugin.c.o
+[34/96] Compiling C object yambar.p/tag.c.o
 FAILED: [code=1] yambar.p/tag.c.o 
 cc -Iyambar.p -I. -I.. -Iparticles -I../particles -Ibar -Imodules -I/usr/include/pixman-1 -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/json-c -I/usr/include/pipewire-0.3 -I/usr/include/spa-0.2 -fdiagnostics-color=always -DNDEBUG -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Werror -std=c18 -O3 -DMEMFD_CREA
 ../tag.c: In function 'tags_expand_template':
@@ -117,8 +117,8 @@ cc -Iyambar.p -I. -I.. -Iparticles -I../particles -Ibar -Imodules -I/usr/include
   564 |             else if ((point = strchr(tag_args[i], '.')) != NULL) {
       |                             ^
 cc1: all warnings being treated as errors
-[35/98] Compiling C object yambar.p/yml.c.o
-[36/98] Compiling C object yambar.p/bar_xcb.c.o
-[37/98] Compiling C object yambar.p/bar_bar.c.o
+[35/96] Compiling C object yambar.p/yml.c.o
+[36/96] Compiling C object yambar.p/bar_xcb.c.o
+[37/96] Compiling C object yambar.p/bar_bar.c.o
 ninja: build stopped: subcommand failed.
 emperor-build: yambar: build failed

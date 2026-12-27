@@ -1,4 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: katomic-26.08.3-1-x86_64.emperor.tar.zst, 1561233 bytes, 127 files
-program: /usr/bin/katomic --version gives 6: 

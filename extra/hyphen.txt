@@ -104,9 +104,9 @@ test -z "/usr/lib" || /usr/bin/mkdir -p "/build/work/hyphen/stage/usr/lib"
 test -z "/usr/share/hyphen" || /usr/bin/mkdir -p "/build/work/hyphen/stage/usr/share/hyphen"
 test -z "/usr/include" || /usr/bin/mkdir -p "/build/work/hyphen/stage/usr/include"
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libhyphen.la '/build/work/hyphen/stage/usr/lib'
- /usr/bin/install -c -m 644 hyphen.h '/build/work/hyphen/stage/usr/include'
- /usr/bin/install -c -m 644 hyph_en_US.dic '/build/work/hyphen/stage/usr/share/hyphen'
  /usr/bin/install -c substrings.pl '/build/work/hyphen/stage/usr/bin'
+ /usr/bin/install -c -m 644 hyph_en_US.dic '/build/work/hyphen/stage/usr/share/hyphen'
+ /usr/bin/install -c -m 644 hyphen.h '/build/work/hyphen/stage/usr/include'
 libtool: install: /usr/bin/install -c .libs/libhyphen.so.0.3.0 /build/work/hyphen/stage/usr/lib/libhyphen.so.0.3.0
 libtool: install: (cd /build/work/hyphen/stage/usr/lib && { ln -s -f libhyphen.so.0.3.0 libhyphen.so.0 || { rm -f libhyphen.so.0 && ln -s libhyphen.so.0.3.0 libhyphen.so.0; }; })
 libtool: install: (cd /build/work/hyphen/stage/usr/lib && { ln -s -f libhyphen.so.0.3.0 libhyphen.so || { rm -f libhyphen.so && ln -s libhyphen.so.0.3.0 libhyphen.so; }; })

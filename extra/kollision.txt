@@ -1,4 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: kollision-26.08.3-1-x86_64.emperor.tar.zst, 443248 bytes, 127 files
-program: /usr/bin/kollision --version gives 6: 

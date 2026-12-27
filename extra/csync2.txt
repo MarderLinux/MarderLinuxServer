@@ -23,9 +23,9 @@ mv -f .deps/db.Tpo .deps/db.Po
 gcc -DHAVE_CONFIG_H -I.  -D'DBDIR="/var/lib/csync2"' -D'ETCDIR="/etc"'   -Wall  -O2 -pipe -MT getrealfn.o -MD -MP -MF .deps/getrealfn.Tpo -c -o getrealfn.o getrealfn.c
 mv -f .deps/error.Tpo .deps/error.Po
 gcc -DHAVE_CONFIG_H -I.  -D'DBDIR="/var/lib/csync2"' -D'ETCDIR="/etc"'   -Wall  -O2 -pipe -MT groups.o -MD -MP -MF .deps/groups.Tpo -c -o groups.o groups.c
-mv -f .deps/getrealfn.Tpo .deps/getrealfn.Po
-gcc -DHAVE_CONFIG_H -I.  -D'DBDIR="/var/lib/csync2"' -D'ETCDIR="/etc"'   -Wall  -O2 -pipe -MT rsync.o -MD -MP -MF .deps/rsync.Tpo -c -o rsync.o rsync.c
 mv -f .deps/csync2.Tpo .deps/csync2.Po
+gcc -DHAVE_CONFIG_H -I.  -D'DBDIR="/var/lib/csync2"' -D'ETCDIR="/etc"'   -Wall  -O2 -pipe -MT rsync.o -MD -MP -MF .deps/rsync.Tpo -c -o rsync.o rsync.c
+mv -f .deps/getrealfn.Tpo .deps/getrealfn.Po
 gcc -DHAVE_CONFIG_H -I.  -D'DBDIR="/var/lib/csync2"' -D'ETCDIR="/etc"'   -Wall  -O2 -pipe -MT update.o -MD -MP -MF .deps/update.Tpo -c -o update.o update.c
 rsync.c:52:15: error: static declaration of 'strlcpy' follows non-static declaration
    52 | static size_t strlcpy(char *d, const char *s, size_t bufsize)
@@ -35,6 +35,9 @@ In file included from csync2.h:33,
 /usr/include/string.h:538:15: note: previous declaration of 'strlcpy' with type 'size_t(char * restrict,  const char * restrict,  size_t)' {aka 'long unsigned int(char * restrict,  const char * restrict,  long unsigned int)'}
   538 | extern size_t strlcpy (char *__restrict __dest,
       |               ^~~~~~~
+make[1]: *** [Makefile:584: rsync.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+mv -f .deps/daemon.Tpo .deps/daemon.Po
 In file included from update.c:21:
 update.c: In function 'csync_find_files_recursive':
 csync2.h:206:13: warning: variable 'SQL_COUNT' set but not used [-Wunused-but-set-variable=]
@@ -43,7 +46,6 @@ csync2.h:206:13: warning: variable 'SQL_COUNT' set but not used [-Wunused-but-se
 update.c:600:9: note: in expansion of macro 'SQL_BEGIN'
   600 |         SQL_BEGIN("Query File Table for missing files on the peer",
       |         ^~~~~~~~~
-mv -f .deps/daemon.Tpo .deps/daemon.Po
 update.c: In function 'csync_find_dirty':
 csync2.h:206:13: warning: variable 'SQL_COUNT' set but not used [-Wunused-but-set-variable=]
   206 |         int SQL_COUNT = 0; \
@@ -51,9 +53,7 @@ csync2.h:206:13: warning: variable 'SQL_COUNT' set but not used [-Wunused-but-se
 update.c:718:9: note: in expansion of macro 'SQL_BEGIN'
   718 |         SQL_BEGIN("Get files for host from dirty table",
       |         ^~~~~~~~~
-make[1]: *** [Makefile:585: rsync.o] Error 1
 update.c: In function 'csync_update':
-make[1]: *** Waiting for unfinished jobs....
 csync2.h:206:13: warning: variable 'SQL_COUNT' set but not used [-Wunused-but-set-variable=]
   206 |         int SQL_COUNT = 0; \
       |             ^~~~~~~~~

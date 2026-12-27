@@ -1,3 +1,0 @@
-status: ok
-version: 3.1.1-1
-package: process-cpp-3.1.1-1-x86_64.emperor.tar.zst, 71640 bytes, 19 files

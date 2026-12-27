@@ -1,6 +1,0 @@
-status: ok
-version: 2.4.2-1
-package: cpufreqd-2.4.2-1-x86_64.emperor.tar.zst, 72618 bytes, 18 files
-program: /usr/bin/cpufreqd --version gives 0: /usr/bin/cpufreqd version 2.4.2.
-program: /usr/bin/cpufreqd-get --version gives 1: /usr/bin/cpufreqd-get: Wrong arguments
-program: /usr/bin/cpufreqd-set --version gives 2: No cpufreqd socket found

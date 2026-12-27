@@ -1,4 +1,0 @@
-status: ok
-version: 2.0.20240610-1
-package: tiramisu-2.0.20240610-1-x86_64.emperor.tar.zst, 15840 bytes, 2 files
-program: /usr/bin/tiramisu --version gives 1: Unknown option --version

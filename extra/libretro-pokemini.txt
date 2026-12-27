@@ -7,7 +7,7 @@ failed at: build
 Already installed.
 == sources
 == build
-fatal: not a git repository (or any of the parent directories): .git
+make: git: No such file or directory
 cc -c -ofreebios/freebios.o freebios/freebios.c -I./libretro -I./libretro/libretro-common/include -I./source -I./resource -I./freebios -O2 -pipe -O2 -DNDEBUG -DGIT_VERSION=\"" "\" -D__LIBRETRO__  -fomit-frame-pointer -Wall -W -Wno-unused-parameter -Wno-sign-compare -Wno-uninitialized -fPIC 
 cc -c -osource/CommandLine.o source/CommandLine.c -I./libretro -I./libretro/libretro-common/include -I./source -I./resource -I./freebios -O2 -pipe -O2 -DNDEBUG -DGIT_VERSION=\"" "\" -D__LIBRETRO__  -fomit-frame-pointer -Wall -W -Wno-unused-parameter -Wno-sign-compare -Wno-uninitialized -fPIC 
 cc -c -osource/Hardware.o source/Hardware.c -I./libretro -I./libretro/libretro-common/include -I./source -I./resource -I./freebios -O2 -pipe -O2 -DNDEBUG -DGIT_VERSION=\"" "\" -D__LIBRETRO__  -fomit-frame-pointer -Wall -W -Wno-unused-parameter -Wno-sign-compare -Wno-uninitialized -fPIC 
@@ -84,6 +84,6 @@ cc -c -olibretro/libretro-common/string/stdstring.o libretro/libretro-common/str
 cc -c -olibretro/libretro-common/time/rtime.o libretro/libretro-common/time/rtime.c -I./libretro -I./libretro/libretro-common/include -I./source -I./resource -I./freebios -O2 -pipe -O2 -DNDEBUG -DGIT_VERSION=\"" "\" -D__LIBRETRO__  -fomit-frame-pointer -Wall -W -Wno-unused-parameter -Wno-sign-compare -Wno-uninitialized -fPIC 
 cc -c -olibretro/libretro-common/vfs/vfs_implementation.o libretro/libretro-common/vfs/vfs_implementation.c -I./libretro -I./libretro/libretro-common/include -I./source -I./resource -I./freebios -O2 -pipe -O2 -DNDEBUG -DGIT_VERSION=\"" "\" -D__LIBRETRO__  -fomit-frame-pointer -Wall -W -Wno-unused-parameter -Wno-sign-compare -Wno-uninitialized -fPIC 
 cc -fPIC -shared -Wl,--version-script=libretro/link.T  -o pokemini_libretro.so ./freebios/freebios.o ./source/CommandLine.o ./source/Hardware.o ./source/Joystick.o ./source/MinxAudio.o ./source/MinxColorPRC.o ./source/MinxCPU_CE.o ./source/MinxCPU_CF.o ./source/MinxCPU_SP.o ./source/MinxCPU_XX.o ./source/MinxCPU.o ./source/MinxIO.o ./source/MinxIRQ.o ./source/MinxLCD.o ./source/MinxPRC.o ./source/
-fatal: not a git repository (or any of the parent directories): .git
+make: git: No such file or directory
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: libretro-pokemini: build failed

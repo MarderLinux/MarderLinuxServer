@@ -1,7 +1,0 @@
-status: failed
-version: 20200125-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-libm4ri is not installed

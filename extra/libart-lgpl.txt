@@ -5,24 +5,24 @@ failed at: test in a clean system
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_bitmap_affine.lo -MD -MP -MF .deps/art_rgb_bitmap_affine.Tpo -c art_rgb_bitmap_affine.c  -fPIC -DPIC -o .libs/art_rgb_bitmap_affine.o
 mv -f .deps/art_render_gradient.Tpo .deps/art_render_gradient.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_pixbuf_affine.lo -MD -MP -MF .deps/art_rgb_pixbuf_affine.Tpo -c -o art_rgb_pixbuf_affine.lo art_rgb_pixbuf_affine.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_pixbuf_affine.lo -MD -MP -MF .deps/art_rgb_pixbuf_affine.Tpo -c art_rgb_pixbuf_affine.c  -fPIC -DPIC -o .libs/art_rgb_pixbuf_affine.o
 mv -f .deps/art_rgb_affine_private.Tpo .deps/art_rgb_affine_private.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_rgba_affine.lo -MD -MP -MF .deps/art_rgb_rgba_affine.Tpo -c -o art_rgb_rgba_affine.lo art_rgb_rgba_affine.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_pixbuf_affine.lo -MD -MP -MF .deps/art_rgb_pixbuf_affine.Tpo -c art_rgb_pixbuf_affine.c  -fPIC -DPIC -o .libs/art_rgb_pixbuf_affine.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_rgba_affine.lo -MD -MP -MF .deps/art_rgb_rgba_affine.Tpo -c art_rgb_rgba_affine.c  -fPIC -DPIC -o .libs/art_rgb_rgba_affine.o
-mv -f .deps/art_rgb_bitmap_affine.Tpo .deps/art_rgb_bitmap_affine.Plo
-/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_a_affine.lo -MD -MP -MF .deps/art_rgb_a_affine.Tpo -c -o art_rgb_a_affine.lo art_rgb_a_affine.c
 mv -f .deps/art_rgb_pixbuf_affine.Tpo .deps/art_rgb_pixbuf_affine.Plo
+/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_a_affine.lo -MD -MP -MF .deps/art_rgb_a_affine.Tpo -c -o art_rgb_a_affine.lo art_rgb_a_affine.c
+mv -f .deps/art_rgb_bitmap_affine.Tpo .deps/art_rgb_bitmap_affine.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgba.lo -MD -MP -MF .deps/art_rgba.Tpo -c -o art_rgba.lo art_rgba.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_a_affine.lo -MD -MP -MF .deps/art_rgb_a_affine.Tpo -c art_rgb_a_affine.c  -fPIC -DPIC -o .libs/art_rgb_a_affine.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgba.lo -MD -MP -MF .deps/art_rgba.Tpo -c art_rgba.c  -fPIC -DPIC -o .libs/art_rgba.o
 mv -f .deps/art_rgb_rgba_affine.Tpo .deps/art_rgb_rgba_affine.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_svp.lo -MD -MP -MF .deps/art_rgb_svp.Tpo -c -o art_rgb_svp.lo art_rgb_svp.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_rgb_svp.lo -MD -MP -MF .deps/art_rgb_svp.Tpo -c art_rgb_svp.c  -fPIC -DPIC -o .libs/art_rgb_svp.o
-mv -f .deps/art_rgb_a_affine.Tpo .deps/art_rgb_a_affine.Plo
-/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp.lo -MD -MP -MF .deps/art_svp.Tpo -c -o art_svp.lo art_svp.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp.lo -MD -MP -MF .deps/art_svp.Tpo -c art_svp.c  -fPIC -DPIC -o .libs/art_svp.o
 mv -f .deps/art_rgba.Tpo .deps/art_rgba.Plo
+/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp.lo -MD -MP -MF .deps/art_svp.Tpo -c -o art_svp.lo art_svp.c
+mv -f .deps/art_rgb_a_affine.Tpo .deps/art_rgb_a_affine.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_intersect.lo -MD -MP -MF .deps/art_svp_intersect.Tpo -c -o art_svp_intersect.lo art_svp_intersect.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp.lo -MD -MP -MF .deps/art_svp.Tpo -c art_svp.c  -fPIC -DPIC -o .libs/art_svp.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_intersect.lo -MD -MP -MF .deps/art_svp_intersect.Tpo -c art_svp_intersect.c  -fPIC -DPIC -o .libs/art_svp_intersect.o
 art_svp_intersect.c: In function 'art_svp_intersect_add_seg':
 art_svp_intersect.c:1402:17: warning: variable 'beg_range' set but not used [-Wunused-but-set-variable=]
@@ -32,13 +32,13 @@ mv -f .deps/art_svp.Tpo .deps/art_svp.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_ops.lo -MD -MP -MF .deps/art_svp_ops.Tpo -c -o art_svp_ops.lo art_svp_ops.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_ops.lo -MD -MP -MF .deps/art_svp_ops.Tpo -c art_svp_ops.c  -fPIC -DPIC -o .libs/art_svp_ops.o
 mv -f .deps/art_rgb_svp.Tpo .deps/art_rgb_svp.Plo
-/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_point.lo -MD -MP -MF .deps/art_svp_point.Tpo -c -o art_svp_point.lo art_svp_point.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_point.lo -MD -MP -MF .deps/art_svp_point.Tpo -c art_svp_point.c  -fPIC -DPIC -o .libs/art_svp_point.o
-mv -f .deps/art_svp_ops.Tpo .deps/art_svp_ops.Plo
-/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_render_aa.lo -MD -MP -MF .deps/art_svp_render_aa.Tpo -c -o art_svp_render_aa.lo art_svp_render_aa.c
 mv -f .deps/art_render.Tpo .deps/art_render.Plo
-/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_vpath.lo -MD -MP -MF .deps/art_svp_vpath.Tpo -c -o art_svp_vpath.lo art_svp_vpath.c
+/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_point.lo -MD -MP -MF .deps/art_svp_point.Tpo -c -o art_svp_point.lo art_svp_point.c
+/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_render_aa.lo -MD -MP -MF .deps/art_svp_render_aa.Tpo -c -o art_svp_render_aa.lo art_svp_render_aa.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_point.lo -MD -MP -MF .deps/art_svp_point.Tpo -c art_svp_point.c  -fPIC -DPIC -o .libs/art_svp_point.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_render_aa.lo -MD -MP -MF .deps/art_svp_render_aa.Tpo -c art_svp_render_aa.c  -fPIC -DPIC -o .libs/art_svp_render_aa.o
+mv -f .deps/art_svp_ops.Tpo .deps/art_svp_ops.Plo
+/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_vpath.lo -MD -MP -MF .deps/art_svp_vpath.Tpo -c -o art_svp_vpath.lo art_svp_vpath.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_vpath.lo -MD -MP -MF .deps/art_svp_vpath.Tpo -c art_svp_vpath.c  -fPIC -DPIC -o .libs/art_svp_vpath.o
 mv -f .deps/art_svp_point.Tpo .deps/art_svp_point.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_svp_vpath_stroke.lo -MD -MP -MF .deps/art_svp_vpath_stroke.Tpo -c -o art_svp_vpath_stroke.lo art_svp_vpath_stroke.c
@@ -49,23 +49,23 @@ libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pip
 mv -f .deps/art_svp_intersect.Tpo .deps/art_svp_intersect.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta.lo -MD -MP -MF .deps/art_uta.Tpo -c -o art_uta.lo art_uta.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta.lo -MD -MP -MF .deps/art_uta.Tpo -c art_uta.c  -fPIC -DPIC -o .libs/art_uta.o
-mv -f .deps/art_svp_vpath_stroke.Tpo .deps/art_svp_vpath_stroke.Plo
-/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_ops.lo -MD -MP -MF .deps/art_uta_ops.Tpo -c -o art_uta_ops.lo art_uta_ops.c
 mv -f .deps/art_svp_render_aa.Tpo .deps/art_svp_render_aa.Plo
-/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_rect.lo -MD -MP -MF .deps/art_uta_rect.Tpo -c -o art_uta_rect.lo art_uta_rect.c
+/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_ops.lo -MD -MP -MF .deps/art_uta_ops.Tpo -c -o art_uta_ops.lo art_uta_ops.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_ops.lo -MD -MP -MF .deps/art_uta_ops.Tpo -c art_uta_ops.c  -fPIC -DPIC -o .libs/art_uta_ops.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_rect.lo -MD -MP -MF .deps/art_uta_rect.Tpo -c art_uta_rect.c  -fPIC -DPIC -o .libs/art_uta_rect.o
+mv -f .deps/art_svp_vpath_stroke.Tpo .deps/art_svp_vpath_stroke.Plo
+/bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_rect.lo -MD -MP -MF .deps/art_uta_rect.Tpo -c -o art_uta_rect.lo art_uta_rect.c
 mv -f .deps/art_uta.Tpo .deps/art_uta.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_vpath.lo -MD -MP -MF .deps/art_uta_vpath.Tpo -c -o art_uta_vpath.lo art_uta_vpath.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_rect.lo -MD -MP -MF .deps/art_uta_rect.Tpo -c art_uta_rect.c  -fPIC -DPIC -o .libs/art_uta_rect.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_vpath.lo -MD -MP -MF .deps/art_uta_vpath.Tpo -c art_uta_vpath.c  -fPIC -DPIC -o .libs/art_uta_vpath.o
 mv -f .deps/art_uta_ops.Tpo .deps/art_uta_ops.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_svp.lo -MD -MP -MF .deps/art_uta_svp.Tpo -c -o art_uta_svp.lo art_uta_svp.c
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_uta_svp.lo -MD -MP -MF .deps/art_uta_svp.Tpo -c art_uta_svp.c  -fPIC -DPIC -o .libs/art_uta_svp.o
 mv -f .deps/art_uta_rect.Tpo .deps/art_uta_rect.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_vpath.lo -MD -MP -MF .deps/art_vpath.Tpo -c -o art_vpath.lo art_vpath.c
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_vpath.lo -MD -MP -MF .deps/art_vpath.Tpo -c art_vpath.c  -fPIC -DPIC -o .libs/art_vpath.o
 mv -f .deps/art_uta_svp.Tpo .deps/art_uta_svp.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_vpath_bpath.lo -MD -MP -MF .deps/art_vpath_bpath.Tpo -c -o art_vpath_bpath.lo art_vpath_bpath.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_vpath.lo -MD -MP -MF .deps/art_vpath.Tpo -c art_vpath.c  -fPIC -DPIC -o .libs/art_vpath.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION -O2 -pipe -Wall -Wmissing-prototypes -MT art_vpath_bpath.lo -MD -MP -MF .deps/art_vpath_bpath.Tpo -c art_vpath_bpath.c  -fPIC -DPIC -o .libs/art_vpath_bpath.o
 mv -f .deps/art_uta_vpath.Tpo .deps/art_uta_vpath.Plo
 /bin/sh ./libtool --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I. -I. -DLIBART_COMPILATION    -O2 -pipe -Wall -Wmissing-prototypes -MT art_vpath_dash.lo -MD -MP -MF .deps/art_vpath_dash.Tpo -c -o art_vpath_dash.lo art_vpath_dash.c
@@ -85,9 +85,9 @@ cp -f libart-config libart2-config
 mv -f .deps/art_svp_wind.Tpo .deps/art_svp_wind.Plo
 /bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes -version-info 5:21:3    -o libart_lgpl_2.la -rpath /usr/lib art_affine.lo art_alphagamma.lo art_bpath.lo art_gray_svp.lo art_misc.lo art_pixbuf.lo art_rect.lo art_rect_svp.lo art_rect_uta.lo art_render.lo art_render_gradient.lo art_render_mask.lo art_render_svp.lo art_rgb.lo art_rgb_affine.lo art_rgb_affine_private.
 mv -f .deps/testuta.Tpo .deps/testuta.Po
-mv -f .deps/testart.Tpo .deps/testart.Po
 libtool: link: gcc -shared  .libs/art_affine.o .libs/art_alphagamma.o .libs/art_bpath.o .libs/art_gray_svp.o .libs/art_misc.o .libs/art_pixbuf.o .libs/art_rect.o .libs/art_rect_svp.o .libs/art_rect_uta.o .libs/art_render.o .libs/art_render_gradient.o .libs/art_render_mask.o .libs/art_render_svp.o .libs/art_rgb.o .libs/art_rgb_affine.o .libs/art_rgb_affine_private.o .libs/art_rgb_bitmap_affine.o .l
 libtool: link: (cd ".libs" && rm -f "libart_lgpl_2.so.2" && ln -s "libart_lgpl_2.so.2.3.21" "libart_lgpl_2.so.2")
+mv -f .deps/testart.Tpo .deps/testart.Po
 libtool: link: (cd ".libs" && rm -f "libart_lgpl_2.so" && ln -s "libart_lgpl_2.so.2.3.21" "libart_lgpl_2.so")
 libtool: link: ( cd ".libs" && rm -f "libart_lgpl_2.la" && ln -s "../libart_lgpl_2.la" "libart_lgpl_2.la" )
 /bin/sh ./libtool --tag=CC   --mode=link gcc  -O2 -pipe -Wall -Wmissing-prototypes   -o testart testart.o ./libart_lgpl_2.la -lm 
@@ -104,8 +104,8 @@ test -z "/usr/lib/pkgconfig" || /usr/bin/mkdir -p "/build/work/libart-lgpl/stage
 test -z "/usr/lib" || /usr/bin/mkdir -p "/build/work/libart-lgpl/stage/usr/lib"
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libart_lgpl_2.la '/build/work/libart-lgpl/stage/usr/lib'
  /usr/bin/install -c libart2-config '/build/work/libart-lgpl/stage/usr/bin'
- /usr/bin/install -c -m 644 art_affine.h art_alphagamma.h art_bpath.h art_config.h art_filterlevel.h art_gray_svp.h art_misc.h art_pathcode.h art_pixbuf.h art_point.h art_rect.h art_rect_svp.h art_rect_uta.h art_render.h art_render_gradient.h art_render_mask.h art_render_svp.h art_rgb.h art_rgb_affine.h art_rgb_bitmap_affine.h art_rgb_pixbuf_affine.h art_rgb_rgba_affine.h art_rgb_a_affine.h art_rg
  /usr/bin/install -c -m 644 libart-2.0.pc '/build/work/libart-lgpl/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 art_affine.h art_alphagamma.h art_bpath.h art_config.h art_filterlevel.h art_gray_svp.h art_misc.h art_pathcode.h art_pixbuf.h art_point.h art_rect.h art_rect_svp.h art_rect_uta.h art_render.h art_render_gradient.h art_render_mask.h art_render_svp.h art_rgb.h art_rgb_affine.h art_rgb_bitmap_affine.h art_rgb_pixbuf_affine.h art_rgb_rgba_affine.h art_rgb_a_affine.h art_rg
  /usr/bin/install -c -m 644 art_vpath_dash.h art_vpath_svp.h libart.h libart-features.h '/build/work/libart-lgpl/stage/usr/include/libart-2.0/libart_lgpl'
 libtool: install: /usr/bin/install -c .libs/libart_lgpl_2.so.2.3.21 /build/work/libart-lgpl/stage/usr/lib/libart_lgpl_2.so.2.3.21
 libtool: install: (cd /build/work/libart-lgpl/stage/usr/lib && { ln -s -f libart_lgpl_2.so.2.3.21 libart_lgpl_2.so.2 || { rm -f libart_lgpl_2.so.2 && ln -s libart_lgpl_2.so.2.3.21 libart_lgpl_2.so.2; }; })

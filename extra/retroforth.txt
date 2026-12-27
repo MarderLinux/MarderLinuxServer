@@ -41,8 +41,8 @@ install -m 755 -d -- /build/work/retroforth/stage/usr/share/examples/RETRO12
 install -m 755 -d -- /build/work/retroforth/stage/usr/man/man1
 install -c -m 644 tools/glossary.retro /build/work/retroforth/stage/usr/share/RETRO12/glossary.retro
 install -c -m 644 README.md /build/work/retroforth/stage/usr/share/doc/RETRO12/README.md
-install -c -m 644 man/retro.1 /build/work/retroforth/stage/usr/man/man1/retro.1
 cp -fpR example /build/work/retroforth/stage/usr/share/examples/RETRO12
+install -c -m 644 man/retro.1 /build/work/retroforth/stage/usr/man/man1/retro.1
 install -c -m 644 ngaImage /build/work/retroforth/stage/usr/share/RETRO12/ngaImage
 install -c -m 644 RELEASE-NOTES /build/work/retroforth/stage/usr/share/doc/RETRO12/RELEASE-NOTES
 install -c -m 644 man/retro-embedimage.1 /build/work/retroforth/stage/usr/man/man1/retro-embedimage.1

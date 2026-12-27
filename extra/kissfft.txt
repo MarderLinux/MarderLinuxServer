@@ -1,7 +1,0 @@
-status: ok
-version: 131.2.0git20260422-1
-package: kissfft-131.2.0git20260422-1-x86_64.emperor.tar.zst, 45470 bytes, 18 files
-program: /usr/bin/fastconv-float --version gives 1: /usr/bin/fastconv-float: invalid option -- '-'
-program: /usr/bin/fastconvr-float --version gives 1: /usr/bin/fastconvr-float: invalid option -- '-'
-program: /usr/bin/fft-float --version gives 1: /usr/bin/fft-float: invalid option -- '-'
-program: /usr/bin/psdpng-float --version gives 6: /usr/bin/psdpng-float: invalid option -- '-'

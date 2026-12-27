@@ -4,11 +4,17 @@ failed at: sources
 
 == check of the recipe
 == packages for building
+  libsndfile 1.2.2-1
+  libpulse 17.0-1
   libgudev 238-1
   modemmanager 1.24.2-1
-2 packages, 1.4 MB to fetch at most
+4 packages, 2.5 MB to fetch at most
+Fetching libsndfile 1.2.2-1
+Fetching libpulse 17.0-1
 Fetching libgudev 238-1
 Fetching modemmanager 1.24.2-1
+Installing libsndfile 1.2.2-1
+Installing libpulse 17.0-1
 Installing libgudev 238-1
 Installing modemmanager 1.24.2-1
 == sources

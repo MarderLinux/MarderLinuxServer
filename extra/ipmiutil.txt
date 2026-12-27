@@ -60,10 +60,10 @@ mkdir -p /build/work/ipmiutil/stage/usr/include
 cp -f ipmi_sample.c /build/work/ipmiutil/stage/usr/share/ipmiutil
 cp -f ipmi_sample_evt.c /build/work/ipmiutil/stage/usr/share/ipmiutil
 cp -f ipmicmd.h   /build/work/ipmiutil/stage/usr/include
-  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmi_port iseltime '/build/work/ipmiutil/stage/usr/bin'
 cp -f isensor.c ievents.c /build/work/ipmiutil/stage/usr/share/ipmiutil
-  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmiutil ievents idiscover '/build/work/ipmiutil/stage/usr/bin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmi_port iseltime '/build/work/ipmiutil/stage/usr/bin'
 cp -f isensor.h ievents.h /build/work/ipmiutil/stage/usr/share/ipmiutil
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c ipmiutil ievents idiscover '/build/work/ipmiutil/stage/usr/bin'
 cp -f Makefile.sample /build/work/ipmiutil/stage/usr/share/ipmiutil/Makefile
 cp -f libipmiutil.a      /build/work/ipmiutil/stage/usr/lib
 if [ "xlibipmiutil.so.1" != "x" ]; then \

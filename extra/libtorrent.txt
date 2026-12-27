@@ -1,3 +1,0 @@
-status: ok
-version: 0.16.12-1
-package: libtorrent-0.16.12-1-x86_64.emperor.tar.zst, 706368 bytes, 80 files

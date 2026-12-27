@@ -3,6 +3,6 @@ version: 0.42-1
 package: razercfg-0.42-1-x86_64.emperor.tar.zst, 134907 bytes, 25 files
 program: /usr/bin/qrazercfg --version gives 1: Traceback (most recent call last):
 program: /usr/bin/qrazercfg-applet --version gives 1: Traceback (most recent call last):
-program: /usr/bin/razer-gamewrapper --version gives 13: /usr/bin/razer-gamewrapper: line 49: awk: command not found
+program: /usr/bin/razer-gamewrapper --version gives 141: /usr/bin/razer-gamewrapper: line 49: awk: command not found
 program: /usr/bin/razercfg --version gives 0: /usr/bin/razercfg:279: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string
 program: /usr/bin/razerd --version gives 0: Razer device service daemon

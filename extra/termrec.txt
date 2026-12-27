@@ -11,15 +11,15 @@ make[2]: Entering directory '/build/work/termrec/build'
   CC       sys/unix/ttysize.lo
   POD      doc/libtty.3
   POD      doc/libttyrec.3
+/bin/sh: line 1: git: command not found
+/bin/sh: line 1: git: command not found
   POD      doc/termrec.1
-/bin/sh: line 1: git: command not found
-/bin/sh: line 1: git: command not found
 /bin/sh: line 1: git: command not found
   POD      doc/termplay.1
 /bin/sh: line 1: git: command not found
   POD      doc/termtime.1
-/bin/sh: line 1: git: command not found
   POD      doc/termcat.1
+/bin/sh: line 1: git: command not found
 /bin/sh: line 1: git: command not found
   CC       rec/termrec.o
   CC       rec/pty.o
@@ -70,8 +70,8 @@ Making install in .
 make[1]: Entering directory '/build/work/termrec/build'
 make[2]: Entering directory '/build/work/termrec/build'
  /usr/bin/mkdir -p '/build/work/termrec/stage/usr/include'
- /usr/bin/mkdir -p '/build/work/termrec/stage/usr/lib'
  /usr/bin/mkdir -p '/build/work/termrec/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/termrec/stage/usr/lib'
  /usr/bin/mkdir -p '/build/work/termrec/stage/usr/share/man/man3'
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libtty.la '/build/work/termrec/stage/usr/lib'
  /usr/bin/install -c -m 644 libtty/tty.h libtty/ttyrec.h '/build/work/termrec/stage/usr/include'

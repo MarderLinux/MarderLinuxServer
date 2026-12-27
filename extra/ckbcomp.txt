@@ -2,6 +2,7 @@ status: failed
 version: 1.248-1
 failed at: build
 
+WARNING: Skipping sequence due to collision:
 WARNING:   Skip: dead_tilde o
 WARNING:   Preserve: asciitilde o
 WARNING: Skipping sequence due to collision:
@@ -31,7 +32,6 @@ WARNING:   Preserve: dead_grave o
 WARNING: Skipping sequence due to collision:
 WARNING:   Skip: grave u
 WARNING:   Preserve: dead_grave u
-/build/work/ckbcomp/build/Keyboard/dkey_bsd /build/work/ckbcomp/build/Keyboard/../acm/CP1255.acm /build/work/ckbcomp/build/Keyboard/dkey_sequences >/build/work/ckbcomp/build/Keyboard/dkey.CP1255.inc
 WARNING: Skipping sequence due to collision:
 WARNING:   Skip: quotedbl A
 WARNING:   Preserve: dead_diaeresis A

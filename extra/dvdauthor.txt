@@ -2,18 +2,12 @@ status: failed
 version: 0.7.2-1
 failed at: build
 
-  libxml2 2.15.4-1
-5 packages, 1.7 MB to fetch at most
-Fetching libpng 1.6.59-2
-Fetching freetype 2.15.0-1
-Fetching fribidi 1.0.18-1
+== check of the recipe
+== packages for building
+  libdvdread 6.1.3-1
+1 packages, 0.1 MB to fetch at most
 Fetching libdvdread 6.1.3-1
-Fetching libxml2 2.15.4-1
-Installing libpng 1.6.59-2
-Installing freetype 2.15.0-1
-Installing fribidi 1.0.18-1
 Installing libdvdread 6.1.3-1
-Installing libxml2 2.15.4-1
 == sources
 == build
 patching file configure.ac
@@ -117,7 +111,7 @@ checking pkg-config is at least version 0.9.0... yes
 checking for LIBPNG... yes
 checking for MagickCore-config... no
 checking for MAGICK... no
-checking for FONTCONFIG... no
+checking for FONTCONFIG... yes
 checking for FRIBIDI... yes
 checking for freetype-config... no
 configure: error: freetype not found

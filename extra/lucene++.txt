@@ -59,7 +59,7 @@ suppress it.
   Boost Libraries:  /usr/lib
   Zlib Include:     /usr/include
   Zlib Library:     /usr/lib/libz.so
--- Configuring done (0.8s)
+-- Configuring done (0.7s)
 -- Generating done (0.1s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -81,9 +81,9 @@ CMake Error at /build/work/lucene++/build/cmake/cotire.cmake:40 (cmake_minimum_r
   Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
 
 
-[2/725] Generating CXX prefix source src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx
-FAILED: [code=1] src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx 
-cd /build/work/lucene++/build/build && /usr/bin/cmake -DCOTIRE_BUILD_TYPE:STRING=Release -P /build/work/lucene++/build/cmake/cotire.cmake combine /build/work/lucene++/build/build/src/contrib/lucene++-contrib_CXX_Release_cotire.cmake /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx /build/work/lucene++/build/src/contrib/include/ContribInc.h
+[2/725] Generating C unity source src/contrib/cotire/lucene++-contrib_C_unity.c
+FAILED: [code=1] src/contrib/cotire/lucene++-contrib_C_unity.c /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_C_unity.c 
+cd /build/work/lucene++/build/src/contrib && /usr/bin/cmake -DCOTIRE_BUILD_TYPE:STRING=Release -P /build/work/lucene++/build/cmake/cotire.cmake unity /build/work/lucene++/build/build/src/contrib/lucene++-contrib_C_Release_cotire.cmake /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_C_unity.c
 CMake Error at /build/work/lucene++/build/cmake/cotire.cmake:40 (cmake_minimum_required):
   Compatibility with CMake < 3.5 has been removed from CMake.
 
@@ -94,9 +94,9 @@ CMake Error at /build/work/lucene++/build/cmake/cotire.cmake:40 (cmake_minimum_r
   Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
 
 
-[3/725] Generating C unity source src/contrib/cotire/lucene++-contrib_C_unity.c
-FAILED: [code=1] src/contrib/cotire/lucene++-contrib_C_unity.c /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_C_unity.c 
-cd /build/work/lucene++/build/src/contrib && /usr/bin/cmake -DCOTIRE_BUILD_TYPE:STRING=Release -P /build/work/lucene++/build/cmake/cotire.cmake unity /build/work/lucene++/build/build/src/contrib/lucene++-contrib_C_Release_cotire.cmake /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_C_unity.c
+[3/725] Generating CXX prefix source src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx
+FAILED: [code=1] src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx 
+cd /build/work/lucene++/build/build && /usr/bin/cmake -DCOTIRE_BUILD_TYPE:STRING=Release -P /build/work/lucene++/build/cmake/cotire.cmake combine /build/work/lucene++/build/build/src/contrib/lucene++-contrib_CXX_Release_cotire.cmake /build/work/lucene++/build/build/src/contrib/cotire/lucene++-contrib_CXX_prefix.cxx /build/work/lucene++/build/src/contrib/include/ContribInc.h
 CMake Error at /build/work/lucene++/build/cmake/cotire.cmake:40 (cmake_minimum_required):
   Compatibility with CMake < 3.5 has been removed from CMake.
 

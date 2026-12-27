@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: kalk-26.08.3-1-x86_64.emperor.tar.zst, 315350 bytes, 53 files
-program: /usr/bin/kalk --version gives 6: 
+program: /usr/bin/kalk --version gives 134: 

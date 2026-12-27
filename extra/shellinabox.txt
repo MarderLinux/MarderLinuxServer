@@ -57,13 +57,13 @@ od shellinabox/print-styles.css >shellinabox/print-styles.h
 od shellinabox/root_page.html >shellinabox/root_page.h
 preprocess shellinabox/shell_in_a_box.jspp shellinabox/shell_in_a_box.js
 od shellinabox/styles.css >shellinabox/styles.h
-preprocess shellinabox/vt100.jspp shellinabox/vt100.js
 sed -e "`sed -e 's/^#define *\([^ ]*\) *\(.*\)/\/^[^#]\/s\/\1\/\2 \\\\\/* \1 *\\\\\/\/g/' \
              -e t                                                     \
              -e d "shellinabox/shell_in_a_box.jspp"`"                                              \
      -e "s/^#/\/\/ #/"                                                \
      -e "s/VERSION/\"2.20 \"/g"                    \
      "shellinabox/shell_in_a_box.jspp" >"shellinabox/shell_in_a_box.js"
+preprocess shellinabox/vt100.jspp shellinabox/vt100.js
 sed -e "`sed -e 's/^#define *\([^ ]*\) *\(.*\)/\/^[^#]\/s\/\1\/\2 \\\\\/* \1 *\\\\\/\/g/' \
              -e t                                                     \
              -e d "shellinabox/vt100.jspp"`"                                              \
@@ -74,13 +74,13 @@ od shellinabox/shell_in_a_box.js >shellinabox/shell_in_a_box.h
 od shellinabox/vt100.js >shellinabox/vt100.h
 make  all-am
 make[1]: Entering directory '/build/work/shellinabox/build'
-ln "shellinabox/enabled.gif" "demo/enabled.gif"
 ln "shellinabox/beep.wav" "demo/beep.wav"
+ln "shellinabox/enabled.gif" "demo/enabled.gif"
 ln "shellinabox/favicon.ico" "demo/favicon.ico"
 ln "shellinabox/keyboard.png" "demo/keyboard.png"
+sed -e '/\[if DEFINES_COLORS\]/,/\[endif DEFINES_COLORS\]/d' "shellinabox/styles.css" >"demo/styles.css"
 ln "shellinabox/print-styles.css" "demo/print-styles.css"
 ln "shellinabox/vt100.js" "demo/vt100.js"
-sed -e '/\[if DEFINES_COLORS\]/,/\[endif DEFINES_COLORS\]/d' "shellinabox/styles.css" >"demo/styles.css"
 ln "shellinabox/white-on-black.css" "demo/usercss-0.css"
 depbase=`echo shellinabox/shellinaboxd.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
 gcc -DHAVE_CONFIG_H -I.    -g -std=gnu99 -Wall -O2 -pipe -MT shellinabox/shellinaboxd.o -MD -MP -MF $depbase.Tpo -c -o shellinabox/shellinaboxd.o shellinabox/shellinaboxd.c &&\

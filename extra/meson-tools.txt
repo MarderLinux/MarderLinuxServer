@@ -73,8 +73,8 @@ amlbootsig.c:239:9: warning: 'SHA256_Final' is deprecated: Since OpenSSL 3.0 [-W
 /usr/include/openssl/sha.h:76:27: note: declared here
    76 | OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
       |                           ^~~~~~~~~~~~
-cc -g -o unamlbootsig unamlbootsig.o -lcrypto
 cc -g -o amlinfo amlinfo.o -lcrypto
+cc -g -o unamlbootsig unamlbootsig.o -lcrypto
 cc -g -o amlbootsig amlbootsig.o -lcrypto
 make: *** No rule to make target 'install'.  Stop.
 emperor-build: meson-tools: build failed

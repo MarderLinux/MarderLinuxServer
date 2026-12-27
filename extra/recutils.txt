@@ -30,10 +30,10 @@ depbase=`echo rec-aggregate.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-aggregate.lo -MD -MP -MF $depbase.Tpo -c -o rec-aggregate.lo rec-aggregate.c &&\
 mv -f $depbase.Tpo $depbase.Plo
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-buf.lo -MD -MP -MF .deps/rec-buf.Tpo -c rec-buf.c  -fPIC -DPIC -o .libs/rec-buf.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-aggregate.lo -MD -MP -MF .deps/rec-aggregate.Tpo -c rec-aggregate.c  -fPIC -DPIC -o .libs/rec-aggregate.o
 depbase=`echo rec-crypt.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I.  -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE   -O2 -pipe -MT rec-crypt.lo -MD -MP -MF $depbase.Tpo -c -o rec-crypt.lo rec-crypt.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-aggregate.lo -MD -MP -MF .deps/rec-aggregate.Tpo -c rec-aggregate.c  -fPIC -DPIC -o .libs/rec-aggregate.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../lib -I../lib -DLOCALEDIR=\"/usr/share/locale\" -DREMOTE_DESCRIPTORS -DUUID_TYPE -O2 -pipe -MT rec-crypt.lo -MD -MP -MF .deps/rec-crypt.Tpo -c rec-crypt.c  -fPIC -DPIC -o .libs/rec-crypt.o
 /bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe -version-info 1:0:0  -o librec.la -rpath /usr/lib rec.lo rec-mset.lo rec-utils.lo rec-comment.lo rec-field-name.lo rec-field.lo rec-record.lo rec-rset.lo rec-db.lo rec-parser.lo rec-writer.lo rec-int.lo rec-sex-parser.lo rec-sex-ast.lo rec-sex-tab.lo rec-sex-lex.lo rec-sex.lo rec-fex.lo rec-types.lo rec-buf.lo rec-aggregate.lo rec-crypt.lo 
 libtool: link: gcc -shared  -fPIC -DPIC  .libs/rec.o .libs/rec-mset.o .libs/rec-utils.o .libs/rec-comment.o .libs/rec-field-name.o .libs/rec-field.o .libs/rec-record.o .libs/rec-rset.o .libs/rec-db.o .libs/rec-parser.o .libs/rec-writer.o .libs/rec-int.o .libs/rec-sex-parser.o .libs/rec-sex-ast.o .libs/rec-sex-tab.o .libs/rec-sex-lex.o .libs/rec-sex.o .libs/rec-fex.o .libs/rec-types.o .libs/rec-buf
@@ -101,8 +101,8 @@ mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo testrec.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I../src  -I../lib -I../lib -I../src -DHAVE_CONFIG_H -I/usr/include/bash -I/usr/include/bash/lib -I/usr/include/bash/builtins -I/usr/include/bash/include   -O2 -pipe -MT testrec.lo -MD -MP -MF $depbase.Tpo -c -o testrec.lo testrec.c &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../src -I../lib -I../lib -I../src -DHAVE_CONFIG_H -I/usr/include/bash -I/usr/include/bash/lib -I/usr/include/bash/builtins -I/usr/include/bash/include -O2 -pipe -MT testrec.lo -MD -MP -MF .deps/testrec.Tpo -c testrec.c  -fPIC -DPIC -o .libs/testrec.o
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../src -I../lib -I../lib -I../src -DHAVE_CONFIG_H -I/usr/include/bash -I/usr/include/bash/lib -I/usr/include/bash/builtins -I/usr/include/bash/include -O2 -pipe -MT readrec.lo -MD -MP -MF .deps/readrec.Tpo -c readrec.c  -fPIC -DPIC -o .libs/readrec.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I../src -I../lib -I../lib -I../src -DHAVE_CONFIG_H -I/usr/include/bash -I/usr/include/bash/lib -I/usr/include/bash/builtins -I/usr/include/bash/include -O2 -pipe -MT testrec.lo -MD -MP -MF .deps/testrec.Tpo -c testrec.c  -fPIC -DPIC -o .libs/testrec.o
 testrec.c: In function 'testrec_builtin':
 testrec.c:63:8: error: assignment to 'const char **' from incompatible pointer type 'char **' [-Wincompatible-pointer-types]
    63 |   argv = make_builtin_argv (list, &argc);

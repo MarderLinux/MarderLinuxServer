@@ -1,6 +1,0 @@
-status: ok
-version: 008-1
-package: cpufrequtils-008-1-x86_64.emperor.tar.zst, 39099 bytes, 13 files
-program: /usr/bin/cpufreq-aperf --version gives 124: /usr/bin/cpufreq-aperf: unrecognized option '--version'
-program: /usr/bin/cpufreq-info --version gives 234: /usr/bin/cpufreq-info: unrecognized option '--version'
-program: /usr/bin/cpufreq-set --version gives 234: /usr/bin/cpufreq-set: unrecognized option '--version'

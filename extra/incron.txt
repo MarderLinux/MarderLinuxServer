@@ -49,7 +49,8 @@ In file included from inotify-cxx.h:36:
 /usr/include/sys/inotify.h:34:8: note: 'inotify_event::name' declared here
    34 |   char name __flexarr;  /* Name.  */
       |        ^~~~
-In file included from incrontab.cpp:26:
+In file included from usertable.h:24,
+                 from usertable.cpp:35:
 inotify-cxx.h: In constructor 'InotifyEvent::InotifyEvent(const inotify_event*, InotifyWatch*)':
 inotify-cxx.h:250:22: warning: the address of 'inotify_event::name' will never be NULL [-Waddress]
   250 |       if (pEvt->name != NULL) {
@@ -58,8 +59,7 @@ In file included from inotify-cxx.h:36:
 /usr/include/sys/inotify.h:34:8: note: 'inotify_event::name' declared here
    34 |   char name __flexarr;  /* Name.  */
       |        ^~~~
-In file included from usertable.h:24,
-                 from usertable.cpp:35:
+In file included from incrontab.cpp:26:
 inotify-cxx.h: In constructor 'InotifyEvent::InotifyEvent(const inotify_event*, InotifyWatch*)':
 inotify-cxx.h:250:22: warning: the address of 'inotify_event::name' will never be NULL [-Waddress]
   250 |       if (pEvt->name != NULL) {

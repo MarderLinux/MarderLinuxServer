@@ -2,6 +2,8 @@ status: failed
 version: 4.0.50-1
 failed at: test in a clean system
 
+rm -f mdel && ln -s mtools mdel
+rm -f mdeltree && ln -s mtools mdeltree
 rm -f mdir && ln -s mtools mdir
 rm -f mdoctorfat && ln -s mtools mdoctorfat
 rm -f mdu && ln -s mtools mdu
@@ -24,15 +26,13 @@ rm -f mzip && ln -s mtools mzip
 ./mkinstalldirs /build/work/mtools/stage/usr/bin
 ./mkinstalldirs /build/work/mtools/stage/usr/share/info
 mkdir /build/work/mtools/stage/usr
-mkdir /build/work/mtools/stage/usr
-mkdir /build/work/mtools/stage/usr
 mkdir /build/work/mtools/stage/usr/bin
 mkdir /build/work/mtools/stage/usr/bin
 mkdir /build/work/mtools/stage/usr/share
 mkdir /build/work/mtools/stage/usr/share
+/usr/bin/install -c mkmanifest /build/work/mtools/stage/usr/bin/mkmanifest
 /usr/bin/install -c mtools /build/work/mtools/stage/usr/bin/mtools
 mkdir /build/work/mtools/stage/usr/share/man
-/usr/bin/install -c mkmanifest /build/work/mtools/stage/usr/bin/mkmanifest
 mkdir /build/work/mtools/stage/usr/share/info
 mkdir /build/work/mtools/stage/usr/share/man/man1
 if test -f mtools.info; then \
@@ -47,64 +47,64 @@ fi; \
 if [ -n "/usr/bin/install-info" ] ; then \
 	/usr/bin/install-info --info-dir=/build/work/mtools/stage/usr/share/info /build/work/mtools/stage/usr/share/info/mtools.info; \
 fi
-/build/work/mtools/stage/usr/share/man/man1/floppyd.1
 /build/work/mtools/stage/usr/bin/mattrib
+/build/work/mtools/stage/usr/share/man/man1/floppyd.1
 /build/work/mtools/stage/usr/share/man/man1/floppyd_installtest.1
-/build/work/mtools/stage/usr/share/man/man1/mattrib.1
 /build/work/mtools/stage/usr/bin/mcat
+/build/work/mtools/stage/usr/share/man/man1/mattrib.1
 /build/work/mtools/stage/usr/bin/mcheck
-/build/work/mtools/stage/usr/share/man/man1/mbadblocks.1
-/build/work/mtools/stage/usr/bin/mxtar
 /build/work/mtools/stage/usr/bin/mcd
-/build/work/mtools/stage/usr/share/man/man1/mcat.1
+/build/work/mtools/stage/usr/bin/mxtar
+/build/work/mtools/stage/usr/share/man/man1/mbadblocks.1
 /build/work/mtools/stage/usr/bin/uz
-/build/work/mtools/stage/usr/share/man/man1/mcd.1
-/build/work/mtools/stage/usr/bin/tgz
-/build/work/mtools/stage/usr/share/man/man1/mcopy.1
+/build/work/mtools/stage/usr/share/man/man1/mcat.1
 /build/work/mtools/stage/usr/bin/mcopy
+/build/work/mtools/stage/usr/bin/tgz
+/build/work/mtools/stage/usr/share/man/man1/mcd.1
 /build/work/mtools/stage/usr/bin/mcomp
-/build/work/mtools/stage/usr/share/man/man1/mdel.1
-/build/work/mtools/stage/usr/bin/amuFormat.sh
-rm -f /build/work/mtools/stage/usr/bin/lz
-/build/work/mtools/stage/usr/share/man/man1/mdeltree.1
+/build/work/mtools/stage/usr/share/man/man1/mcopy.1
 /build/work/mtools/stage/usr/bin/mdel
+/build/work/mtools/stage/usr/bin/amuFormat.sh
+/build/work/mtools/stage/usr/share/man/man1/mdel.1
+rm -f /build/work/mtools/stage/usr/bin/lz
 cd /build/work/mtools/stage/usr/bin && ln -s uz lz
-/build/work/mtools/stage/usr/share/man/man1/mdir.1
-/build/work/mtools/stage/usr/share/man/man1/mdoctorfat.1
 /build/work/mtools/stage/usr/bin/mdeltree
-/build/work/mtools/stage/usr/share/man/man1/mdu.1
-/build/work/mtools/stage/usr/share/man/man1/mformat.1
+/build/work/mtools/stage/usr/share/man/man1/mdeltree.1
+/build/work/mtools/stage/usr/share/man/man1/mdir.1
 /build/work/mtools/stage/usr/bin/mdir
-/build/work/mtools/stage/usr/share/man/man1/minfo.1
+/build/work/mtools/stage/usr/share/man/man1/mdoctorfat.1
+/build/work/mtools/stage/usr/share/man/man1/mdu.1
 /build/work/mtools/stage/usr/bin/mdoctorfat
+/build/work/mtools/stage/usr/share/man/man1/mformat.1
+/build/work/mtools/stage/usr/share/man/man1/minfo.1
+/build/work/mtools/stage/usr/bin/mdu
 /build/work/mtools/stage/usr/share/man/man1/mkmanifest.1
 /build/work/mtools/stage/usr/share/man/man1/mlabel.1
-/build/work/mtools/stage/usr/bin/mdu
-/build/work/mtools/stage/usr/share/man/man1/mmd.1
-/build/work/mtools/stage/usr/share/man/man1/mmount.1
 /build/work/mtools/stage/usr/bin/mformat
-/build/work/mtools/stage/usr/share/man/man1/mmove.1
-/build/work/mtools/stage/usr/share/man/man1/mpartition.1
+/build/work/mtools/stage/usr/share/man/man1/mmd.1
 /build/work/mtools/stage/usr/bin/minfo
-/build/work/mtools/stage/usr/share/man/man1/mrd.1
+/build/work/mtools/stage/usr/share/man/man1/mmount.1
+/build/work/mtools/stage/usr/share/man/man1/mmove.1
 /build/work/mtools/stage/usr/bin/mlabel
+/build/work/mtools/stage/usr/share/man/man1/mpartition.1
+/build/work/mtools/stage/usr/share/man/man1/mrd.1
+/build/work/mtools/stage/usr/bin/mmd
 /build/work/mtools/stage/usr/share/man/man1/mren.1
 /build/work/mtools/stage/usr/share/man/man1/mshortname.1
-/build/work/mtools/stage/usr/bin/mmd
+/build/work/mtools/stage/usr/bin/mmount
 /build/work/mtools/stage/usr/share/man/man1/mshowfat.1
 /build/work/mtools/stage/usr/share/man/man1/mtoolstest.1
-/build/work/mtools/stage/usr/bin/mmount
+/build/work/mtools/stage/usr/bin/mmove
 /build/work/mtools/stage/usr/share/man/man1/mtype.1
 /build/work/mtools/stage/usr/share/man/man1/mzip.1
-/build/work/mtools/stage/usr/bin/mmove
-/build/work/mtools/stage/usr/share/man/man1/mtools.1
 /build/work/mtools/stage/usr/bin/mpartition
+/build/work/mtools/stage/usr/share/man/man1/mtools.1
 /build/work/mtools/stage/usr/bin/mrd
-mkdir /build/work/mtools/stage/usr/share/man/man5
 /build/work/mtools/stage/usr/bin/mren
+mkdir /build/work/mtools/stage/usr/share/man/man5
 /build/work/mtools/stage/usr/bin/mtype
-/build/work/mtools/stage/usr/share/man/man5/mtools.5
 /build/work/mtools/stage/usr/bin/mtoolstest
+/build/work/mtools/stage/usr/share/man/man5/mtools.5
 /build/work/mtools/stage/usr/bin/mshortname
 /build/work/mtools/stage/usr/bin/mshowfat
 /build/work/mtools/stage/usr/bin/mbadblocks

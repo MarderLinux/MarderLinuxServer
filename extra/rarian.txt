@@ -4,12 +4,12 @@ package: rarian-0.8.1-1-x86_64.emperor.tar.zst, 145775 bytes, 31 files
 program: /usr/bin/rarian-example --version gives 0: Man page xsltproc
 program: /usr/bin/rarian-sk-config --version gives 0: 0.8.1 (Rarian replacement for scrollkeeper-config)
 program: /usr/bin/rarian-sk-extract --version gives 0: Usage: 
-program: /usr/bin/rarian-sk-gen-uuid --version gives 0: 067b1f4a-0c9c-ab1f-67a7-4037cb21e284a0
+program: /usr/bin/rarian-sk-gen-uuid --version gives 0: 04420fb9-ae2a-a0ad-b321-e21dac9b201740
 program: /usr/bin/rarian-sk-get-cl --version gives 0: Usage: /usr/bin/rarian-sk-get-cl <LOCALE> <CAT TREE NAME>
 program: /usr/bin/rarian-sk-get-content-list --version gives 127: /usr/bin/rarian-sk-get-content-list: line 21: dirname: command not found
 program: /usr/bin/rarian-sk-get-extended-content-list --version gives 127: /usr/bin/rarian-sk-get-extended-content-list: line 21: dirname: command not found
 program: /usr/bin/rarian-sk-get-scripts --version gives 0: 
 program: /usr/bin/rarian-sk-install --version gives 0: 
-program: /usr/bin/rarian-sk-migrate --version gives 11: ERROR: Cannot access directory --version
+program: /usr/bin/rarian-sk-migrate --version gives 139: ERROR: Cannot access directory --version
 program: /usr/bin/rarian-sk-preinstall --version gives 0: Usage: /usr/bin/rarian-sk-preinstall [-n] <INSTALLED_DOC_NAME> <OLD OMF FILE> <NEW OMF FILENAME>
 program: /usr/bin/rarian-sk-rebuild --version gives 0: 

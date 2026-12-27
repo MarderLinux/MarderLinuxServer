@@ -1,3 +1,0 @@
-status: ok
-version: 3.2.3-1
-package: net-cpp-3.2.3-1-x86_64.emperor.tar.zst, 182786 bytes, 17 files

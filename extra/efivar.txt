@@ -1,5 +1,0 @@
-status: ok
-version: 39-3
-package: efivar-39-3-x86_64.emperor.tar.zst, 171879 bytes, 20 files
-program: /usr/bin/efisecdb --version gives 0: Usage: efisecdb [OPTION...]
-program: /usr/bin/efivar --version gives 0: /usr/bin/efivar: unrecognized option '--version'

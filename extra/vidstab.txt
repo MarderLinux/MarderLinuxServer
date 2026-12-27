@@ -4,10 +4,7 @@ failed at: test in a clean system
 
 == check of the recipe
 == packages for building
-  cmake 4.5.2-1
-1 packages, 22.2 MB to fetch at most
-Fetching cmake 4.5.2-1
-Installing cmake 4.5.2-1
+Already installed.
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0

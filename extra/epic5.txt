@@ -66,14 +66,14 @@ for i in /build/work/epic5/stage/usr/share/epic5 \
     if ! test -d $i ; then mkdir -p $i ; fi \
 done
 make[1]: Entering directory '/build/work/epic5/build/source'
-make[1]: 'wserv4' is up to date.
-make[1]: Leaving directory '/build/work/epic5/build/source'
-make[1]: Entering directory '/build/work/epic5/build/source'
 make[1]: 'epic5' is up to date.
 make[1]: 'wserv4' is up to date.
 make[1]: Leaving directory '/build/work/epic5/build/source'
 make[1]: Entering directory '/build/work/epic5/build/source'
 make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/build/work/epic5/build/source'
+make[1]: Entering directory '/build/work/epic5/build/source'
+make[1]: 'wserv4' is up to date.
 make[1]: Leaving directory '/build/work/epic5/build/source'
 install -p -m 755 source/epic5 /build/work/epic5/stage/usr/bin/epic5-2157;	\
 rm -f /build/work/epic5/stage/usr/bin/epic5; \

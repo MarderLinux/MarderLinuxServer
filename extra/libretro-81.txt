@@ -80,17 +80,6 @@ g++ -c -o 81/tzx/tzxEventGeneral.o 81/tzx/tzxEventGeneral.cpp -O2 -pipe -O3 -fno
   229 |         int bits, bytes;
       |                   ^~~~~
 g++ -c -o 81/tzx/tzxEventTurbo.o 81/tzx/tzxEventTurbo.cpp -O2 -pipe -O3 -fno-exceptions -fno-rtti -DHAVE_STDINT_H -fPIC -D__LIBRETRO__  -DSHA1_REMOVE_MAIN -DHAVE_CONFIG_H -DSNDPTCH -Wall  -I. -I./src -I./81/Ace -I./81/ide -I./81/peripherals -I./81/sound -I./81/wavtape -I./81/zx81 -I./81/z80 -I./81/zxprinter -I./81/tzx -I./81
-81/tzx/tzxload.cpp: In member function 'bool TTZXFile::LoadFile(const void*, size_t, bool)':
-81/tzx/tzxload.cpp:925:22: warning: 'head' may be used uninitialized [-Wmaybe-uninitialized]
-  925 |         if ( !strncmp( head.id, TZX_ID, 8 ) )
-      |               ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
-In file included from 81/tzx/tzxload.cpp:24:
-/usr/include/string.h:174:12: note: by argument 1 of type 'const char*' to 'int strncmp(const char*, const char*, size_t)' declared here
-  174 | extern int strncmp (const char *__s1, const char *__s2, size_t __n)
-      |            ^~~~~~~
-81/tzx/tzxload.cpp:921:26: note: 'head' declared here
-  921 |         struct TZXHeader head;
-      |                          ^~~~
 81/tzx/tzxEventGeneral.cpp: In member function 'bool TTZXFile::EventGeneral()':
 81/tzx/tzxEventGeneral.cpp:51:27: warning: unused variable 'i' [-Wunused-variable]
    51 |                 int Syms, i;
@@ -104,6 +93,17 @@ In file included from 81/tzx/tzxload.cpp:24:
 81/tzx/tzxEventGeneral.cpp:42:27: warning: unused variable 'fetchdata' [-Wunused-variable]
    42 |         static int phase, fetchdata;
       |                           ^~~~~~~~~
+81/tzx/tzxload.cpp: In member function 'bool TTZXFile::LoadFile(const void*, size_t, bool)':
+81/tzx/tzxload.cpp:925:22: warning: 'head' may be used uninitialized [-Wmaybe-uninitialized]
+  925 |         if ( !strncmp( head.id, TZX_ID, 8 ) )
+      |               ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+In file included from 81/tzx/tzxload.cpp:24:
+/usr/include/string.h:174:12: note: by argument 1 of type 'const char*' to 'int strncmp(const char*, const char*, size_t)' declared here
+  174 | extern int strncmp (const char *__s1, const char *__s2, size_t __n)
+      |            ^~~~~~~
+81/tzx/tzxload.cpp:921:26: note: 'head' declared here
+  921 |         struct TZXHeader head;
+      |                          ^~~~
 g++ -c -o 81/tzx/tzxEventMisc.o 81/tzx/tzxEventMisc.cpp -O2 -pipe -O3 -fno-exceptions -fno-rtti -DHAVE_STDINT_H -fPIC -D__LIBRETRO__  -DSHA1_REMOVE_MAIN -DHAVE_CONFIG_H -DSNDPTCH -Wall  -I. -I./src -I./81/Ace -I./81/ide -I./81/peripherals -I./81/sound -I./81/wavtape -I./81/zx81 -I./81/z80 -I./81/zxprinter -I./81/tzx -I./81
 g++ -c -o src/libretro.o src/libretro.cpp -O2 -pipe -O3 -fno-exceptions -fno-rtti -DHAVE_STDINT_H -fPIC -D__LIBRETRO__  -DSHA1_REMOVE_MAIN -DHAVE_CONFIG_H -DSNDPTCH -Wall  -I. -I./src -I./81/Ace -I./81/ide -I./81/peripherals -I./81/sound -I./81/wavtape -I./81/zx81 -I./81/z80 -I./81/zxprinter -I./81/tzx -I./81
 g++ -c -o src/compat.o src/compat.cpp -O2 -pipe -O3 -fno-exceptions -fno-rtti -DHAVE_STDINT_H -fPIC -D__LIBRETRO__  -DSHA1_REMOVE_MAIN -DHAVE_CONFIG_H -DSNDPTCH -Wall  -I. -I./src -I./81/Ace -I./81/ide -I./81/peripherals -I./81/sound -I./81/wavtape -I./81/zx81 -I./81/z80 -I./81/zxprinter -I./81/tzx -I./81

@@ -4,7 +4,10 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  libusb 1.0.30-1
+1 packages, 0.1 MB to fetch at most
+Fetching libusb 1.0.30-1
+Installing libusb 1.0.30-1
 == sources
 == build
 gcc -g -O3  -I/usr/include/libusb-1.0 bmd-streamer.c -o bmd-streamer  -lusb-1.0 -lpthread -lm

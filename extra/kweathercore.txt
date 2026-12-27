@@ -2,12 +2,24 @@ status: failed
 version: 0.8.0-1
 failed at: build
 
-== check of the recipe
-== packages for building
-  kholidays 6.33.0-2
-1 packages, 0.4 MB to fetch at most
-Fetching kholidays 6.33.0-2
-Installing kholidays 6.33.0-2
+Creating user 'cups' (Printing) with UID 979 and GID 979.
+Creating group 'messagebus' with GID 978.
+Creating user 'messagebus' (System Message Bus) with UID 978 and GID 978.
+Creating group 'systemd-coredump' with GID 977.
+Creating user 'systemd-coredump' (systemd Core Dumper) with UID 977 and GID 977.
+Creating group 'systemd-imds' with GID 976.
+Creating user 'systemd-imds' (systemd Instance Metadata) with UID 976 and GID 976.
+Creating group 'systemd-network' with GID 975.
+Creating user 'systemd-network' (systemd Network Management) with UID 975 and GID 975.
+Creating group 'systemd-oom' with GID 974.
+Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 974 and GID 974.
+Creating group 'systemd-resolve' with GID 973.
+Creating user 'systemd-resolve' (systemd Resolver) with UID 973 and GID 973.
+Creating group 'systemd-timesync' with GID 972.
+Creating user 'systemd-timesync' (systemd Time Synchronization) with UID 972 and GID 972.
+Creating group 'uuidd' with GID 971.
+Creating user 'uuidd' (UUID generator helper daemon) with UID 971 and GID 971.
+No schema files found: doing nothing.
 == sources
 == build
 patching file src/feedparser.h

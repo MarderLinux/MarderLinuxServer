@@ -50,7 +50,7 @@ to suppress it.
 -- Performing Test HAVE_STRONG_GETAUXVAL - Failed
 -- Performing Test HAVE_WEAK_GETAUXVAL
 -- Performing Test HAVE_WEAK_GETAUXVAL - Success
--- Configuring done (1.0s)
+-- Configuring done (0.8s)
 -- Generating done (0.0s)
 -- Build files have been written to: /build/work/crc32c/build/build
 [1/19] Building CXX object CMakeFiles/crc32c_arm64.dir/src/crc32c_arm64.cc.o

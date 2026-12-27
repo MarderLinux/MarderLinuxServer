@@ -1,3 +1,0 @@
-status: ok
-version: 8.6.3-1
-package: tclx-8.6.3-1-x86_64.emperor.tar.zst, 127835 bytes, 23 files

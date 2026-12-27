@@ -3,41 +3,41 @@ version: 1.3.7-1
 failed at: test in a clean system
 
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/BlueFlux'
- /usr/bin/install -c -m 644 data/styles/BlueFlux/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/BlueFlux'
- /usr/bin/install -c -m 644 data/styles/BlueFlux/pixmaps/button_close_active.xpm data/styles/BlueFlux/pixmaps/button_close_pressed.xpm data/styles/BlueFlux/pixmaps/button_close_unfocus.xpm data/styles/BlueFlux/pixmaps/button_max_active.xpm data/styles/BlueFlux/pixmaps/button_max_pressed.xpm data/styles/BlueFlux/pixmaps/button_max_unfocus.xpm data/styles/BlueFlux/pixmaps/button_min_active.xpm data/
- /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_black'
 
 Warning: I can't find any terminal-emulators in your PATH.  Please fix
 your PATH or specify your favourite terminal-emulator with the -t option
 
+ /usr/bin/install -c -m 644 data/styles/BlueFlux/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/BlueFlux'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_black'
+ /usr/bin/install -c -m 644 data/styles/BlueFlux/pixmaps/button_close_active.xpm data/styles/BlueFlux/pixmaps/button_close_pressed.xpm data/styles/BlueFlux/pixmaps/button_close_unfocus.xpm data/styles/BlueFlux/pixmaps/button_max_active.xpm data/styles/BlueFlux/pixmaps/button_max_pressed.xpm data/styles/BlueFlux/pixmaps/button_max_unfocus.xpm data/styles/BlueFlux/pixmaps/button_min_active.xpm data/
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_blue'
- /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_green'
  /usr/bin/install -c -m 644 data/styles/bora_black/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_black'
- /usr/bin/install -c -m 644 data/styles/bora_blue/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_blue'
- /usr/bin/install -c -m 644 data/styles/bora_green/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_green'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_green'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/carp'
+ /usr/bin/install -c -m 644 data/styles/bora_green/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_green'
+ /usr/bin/install -c -m 644 data/styles/bora_blue/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bora_blue'
+ /usr/bin/install -c -m 644 data/styles/carp/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/carp'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/Emerge/pixmaps'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/Emerge'
- /usr/bin/install -c -m 644 data/styles/Emerge/pixmaps/bullet.xpm data/styles/Emerge/pixmaps/close-pressed.xpm data/styles/Emerge/pixmaps/close-unfocus.xpm data/styles/Emerge/pixmaps/close.xpm data/styles/Emerge/pixmaps/icon-pressed.xpm data/styles/Emerge/pixmaps/icon-unfocus.xpm data/styles/Emerge/pixmaps/icon.xpm data/styles/Emerge/pixmaps/max-pressed.xpm data/styles/Emerge/pixmaps/max-unfocus.x
- /usr/bin/install -c -m 644 data/styles/carp/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/carp'
- /usr/bin/install -c -m 644 data/styles/Emerge/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/Emerge'
- /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/ostrich'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/green_tea'
+ /usr/bin/install -c -m 644 data/styles/Emerge/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/Emerge'
+ /usr/bin/install -c -m 644 data/styles/Emerge/pixmaps/bullet.xpm data/styles/Emerge/pixmaps/close-pressed.xpm data/styles/Emerge/pixmaps/close-unfocus.xpm data/styles/Emerge/pixmaps/close.xpm data/styles/Emerge/pixmaps/icon-pressed.xpm data/styles/Emerge/pixmaps/icon-unfocus.xpm data/styles/Emerge/pixmaps/icon.xpm data/styles/Emerge/pixmaps/max-pressed.xpm data/styles/Emerge/pixmaps/max-unfocus.x
+ /usr/bin/install -c -m 644 data/styles/green_tea/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/green_tea'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/ostrich'
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_bisque'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/bloe/pixmaps'
  /usr/bin/install -c -m 644 data/styles/ostrich/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/ostrich'
- /usr/bin/install -c -m 644 data/styles/green_tea/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/green_tea'
- /usr/bin/install -c -m 644 data/styles/bloe/pixmaps/bullet.xpm data/styles/bloe/pixmaps/closefcs.xpm data/styles/bloe/pixmaps/closepr.xpm data/styles/bloe/pixmaps/closeufcs.xpm data/styles/bloe/pixmaps/frame.xpm data/styles/bloe/pixmaps/maxfcs.xpm data/styles/bloe/pixmaps/maxpr.xpm data/styles/bloe/pixmaps/maxufcs.xpm data/styles/bloe/pixmaps/menuiconfcs.xpm data/styles/bloe/pixmaps/menuiconpr.xp
- /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_bisque'
- /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_darkblue'
  /usr/bin/install -c -m 644 data/styles/zimek_bisque/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_bisque'
- /usr/bin/install -c -m 644 data/styles/zimek_darkblue/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_darkblue'
+ /usr/bin/install -c -m 644 data/styles/bloe/pixmaps/bullet.xpm data/styles/bloe/pixmaps/closefcs.xpm data/styles/bloe/pixmaps/closepr.xpm data/styles/bloe/pixmaps/closeufcs.xpm data/styles/bloe/pixmaps/frame.xpm data/styles/bloe/pixmaps/maxfcs.xpm data/styles/bloe/pixmaps/maxpr.xpm data/styles/bloe/pixmaps/maxufcs.xpm data/styles/bloe/pixmaps/menuiconfcs.xpm data/styles/bloe/pixmaps/menuiconpr.xp
+ /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_darkblue'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_green'
+ /usr/bin/install -c -m 644 data/styles/zimek_darkblue/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_darkblue'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 data/styles/zimek_green/theme.cfg '/build/work/fluxbox/stage/usr/share/fluxbox/styles/zimek_green'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/man/man5'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/share/fluxbox/styles'
- /usr/bin/install -c -m 644 data/styles/Artwiz data/styles/BlueNight data/styles/Flux data/styles/LemonSpace data/styles/Makro data/styles/MerleyKay data/styles/Meta data/styles/Nyz data/styles/Operation data/styles/Outcomes data/styles/Results data/styles/Shade data/styles/Twice data/styles/qnx-photon '/build/work/fluxbox/stage/usr/share/fluxbox/styles'
  /usr/bin/install -c -m 644 doc/fbrun.1 doc/fbsetbg.1 doc/fbsetroot.1 doc/fluxbox-remote.1 doc/fluxbox.1 doc/startfluxbox.1 '/build/work/fluxbox/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 data/styles/Artwiz data/styles/BlueNight data/styles/Flux data/styles/LemonSpace data/styles/Makro data/styles/MerleyKay data/styles/Meta data/styles/Nyz data/styles/Operation data/styles/Outcomes data/styles/Results data/styles/Shade data/styles/Twice data/styles/qnx-photon '/build/work/fluxbox/stage/usr/share/fluxbox/styles'
  /usr/bin/install -c -m 644 doc/fluxbox-apps.5 doc/fluxbox-keys.5 doc/fluxbox-menu.5 doc/fluxbox-style.5 '/build/work/fluxbox/stage/usr/share/man/man5'
  /usr/bin/mkdir -p '/build/work/fluxbox/stage/usr/bin'
   /usr/bin/install -c fluxbox fbsetroot fluxbox-remote fluxbox-update_configs fbrun '/build/work/fluxbox/stage/usr/bin'

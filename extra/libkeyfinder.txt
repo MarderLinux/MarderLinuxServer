@@ -46,9 +46,9 @@ to suppress it.
 [8/17] Building CXX object CMakeFiles/keyfinder.dir/src/lowpassfilterfactory.cpp.o
 [9/17] Building CXX object CMakeFiles/keyfinder.dir/src/lowpassfilter.cpp.o
 [10/17] Building CXX object CMakeFiles/keyfinder.dir/src/spectrumanalyser.cpp.o
-[11/17] Building CXX object CMakeFiles/keyfinder.dir/src/windowfunctions.cpp.o
+[11/17] Building CXX object CMakeFiles/keyfinder.dir/src/temporalwindowfactory.cpp.o
 [12/17] Building CXX object CMakeFiles/keyfinder.dir/src/toneprofiles.cpp.o
-[13/17] Building CXX object CMakeFiles/keyfinder.dir/src/temporalwindowfactory.cpp.o
+[13/17] Building CXX object CMakeFiles/keyfinder.dir/src/windowfunctions.cpp.o
 [14/17] Building CXX object CMakeFiles/keyfinder.dir/src/workspace.cpp.o
 [15/17] Building CXX object CMakeFiles/keyfinder.dir/src/constants.cpp.o
 [16/17] Linking CXX shared library libkeyfinder.so.2.2.8

@@ -1,6 +1,0 @@
-status: ok
-version: 2.1.28-3
-package: cyrus-sasl-2.1.28-3-x86_64.emperor.tar.zst, 209992 bytes, 64 files
-program: /usr/bin/pluginviewer --version gives 1: /usr/bin/pluginviewer: invalid option -- '-'
-program: /usr/bin/saslauthd --version gives 0: /usr/bin/saslauthd: invalid option -- '-'
-program: /usr/bin/testsaslauthd --version gives 1: /usr/bin/testsaslauthd: invalid option -- '-'

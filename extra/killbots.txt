@@ -1,4 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: killbots-26.08.3-1-x86_64.emperor.tar.zst, 1495383 bytes, 131 files
-program: /usr/bin/killbots --version gives 6: 

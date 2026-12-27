@@ -2,29 +2,29 @@ status: failed
 version: 1.7.1-1
 failed at: test in a clean system
 
-[142/189] Building C object tests/CMakeFiles/libxml_output_tests.dir/libxml_output_tests.c.o
-[143/189] Building C object tests/CMakeFiles/ignore_messages_tests.dir/ignore_messages_tests.c.o
-[144/189] Building C object tests/api/CMakeFiles/cgreen_api.dir/core_api.c.o
-[145/189] Building C object tests/api/CMakeFiles/cgreen_api.dir/suites_without_context_api.c.o
+[142/189] Building C object tests/CMakeFiles/assertion_messages_tests.dir/assertion_messages_tests.c.o
+[143/189] Building C object tests/CMakeFiles/libxml_output_tests.dir/libxml_output_tests.c.o
+[144/189] Building C object tests/api/CMakeFiles/cgreen_api.dir/suites_without_context_api.c.o
+[145/189] Building C object tests/api/CMakeFiles/cgreen_api.dir/core_api.c.o
 [146/189] Building C object tests/api/CMakeFiles/cgreen_api.dir/suites_with_context_api.c.o
-[147/189] Building C object tools/CMakeFiles/cgreen-runner.dir/cgreen-runner.c.o
-[148/189] Building C object tools/CMakeFiles/cgreen-runner.dir/gopt-errors.c.o
+[147/189] Building C object tools/CMakeFiles/cgreen-runner.dir/gopt-errors.c.o
+[148/189] Building C object tools/CMakeFiles/cgreen-runner.dir/cgreen-runner.c.o
 [149/189] Building C object tools/CMakeFiles/cgreen-runner.dir/gopt.c.o
 [150/189] Building C object tools/CMakeFiles/cgreen-runner.dir/runner.c.o
-[151/189] Building C object tools/CMakeFiles/cgreen-runner.dir/io.c.o
+[151/189] Building C object tools/CMakeFiles/cgreen-runner.dir/discoverer.c.o
 [152/189] Building C object tools/CMakeFiles/cgreen-runner.dir/test_item.c.o
-[153/189] Building C object tools/CMakeFiles/cgreen-runner.dir/discoverer.c.o
+[153/189] Building C object tools/CMakeFiles/cgreen-runner.dir/io.c.o
 [154/189] Building C object tools/CMakeFiles/cgreen_runner_tests.dir/test_item.c.o
 [155/189] Linking C shared library tests/libcgreen_c_tests.so
-[156/189] Linking C executable tests/test_cgreen_c
-[157/189] Linking CXX shared library tests/libcgreen_cpp_tests.so
+[156/189] Linking CXX shared library tests/libcgreen_cpp_tests.so
+[157/189] Linking C executable tests/test_cgreen_c
 [158/189] Building C object tools/CMakeFiles/cgreen_runner_tests.dir/runner_unit_tests.c.o
 [159/189] Linking CXX executable tests/test_cgreen_cpp
 [160/189] Linking C shared library tests/libassertion_tests.so
 [161/189] Linking C shared library tests/libbreadcrumb_tests.so
 [162/189] Linking C shared library tests/libcdash_reporter_tests.so
-[163/189] Linking C shared library tests/libconstraint_tests.so
-[164/189] Linking C shared library tests/libcgreen_value_tests.so
+[163/189] Linking C shared library tests/libcgreen_value_tests.so
+[164/189] Linking C shared library tests/libconstraint_tests.so
 [165/189] Linking C shared library tests/libcute_reporter_tests.so
 [166/189] Linking C shared library tests/libdouble_tests.so
 [167/189] Linking C shared library tests/libmessage_formatting_tests.so
@@ -43,12 +43,12 @@ failed at: test in a clean system
 [180/189] Linking C shared library tests/libcustom_constraint_messages_tests.so
 [181/189] Linking C shared library tests/libmock_messages_tests.so
 [182/189] Linking C shared library tests/libfailure_messages_tests.so
-[183/189] Linking C shared library tests/libignore_messages_tests.so
-[184/189] Linking C shared library tests/libassertion_messages_tests.so
-[185/189] Linking C shared library tests/liblibxml_output_tests.so
-[186/189] Linking C shared library tests/libxml_output_tests.so
-[187/189] Linking C shared library tests/api/libcgreen_api.so
-[188/189] Linking C executable tools/cgreen-runner
+[183/189] Linking C shared library tests/libassertion_messages_tests.so
+[184/189] Linking C shared library tests/libignore_messages_tests.so
+[185/189] Linking C shared library tests/libxml_output_tests.so
+[186/189] Linking C shared library tests/liblibxml_output_tests.so
+[187/189] Linking C executable tools/cgreen-runner
+[188/189] Linking C shared library tests/api/libcgreen_api.so
 [189/189] Linking C shared library tools/libcgreen_runner_tests.so
 -- Install configuration: "Release"
 -- Installing: /build/work/cgreen/stage/usr/share/bash-completion/completions/cgreen-runner

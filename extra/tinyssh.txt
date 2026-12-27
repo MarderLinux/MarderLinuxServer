@@ -4,8 +4,8 @@ failed at: build
 
 env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
 ./tryfeature.sh hasutmppid.c >hasutmppid.h 2>hasutmppid.log
-cat hasutmploginlogout.h
-#define HASUTMPLOGINLOGOUT 1
+cat hasutmphost.h
+#define HASUTMPHOST 1
 env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
 ./tryfeature.sh hasutmptime.c >hasutmptime.h 2>hasutmptime.log
 cat hasutmplogwtmp.h
@@ -24,33 +24,33 @@ cat hasutmptime.h
 #define HASUTMPTIME 1
 env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
 ./tryfeature.sh hasutmpx.c >hasutmpx.h 2>hasutmpx.log
-cat hasutmptv.h
-#define HASUTMPTV 1
-env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
-./tryfeature.sh hasutmpxaddrv6.c >hasutmpxaddrv6.h 2>hasutmpxaddrv6.log
 cat hasutmptype.h
+cat hasutmptv.h
 #define HASUTMPTYPE 1
 env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
-./tryfeature.sh hasutmpxsyslen.c >hasutmpxsyslen.h 2>hasutmpxsyslen.log
-cat hasutmpxsyslen.h
-cat hasutmpuser.h
-#undef HASUTMPXSYSLEN
+./tryfeature.sh hasutmpxaddrv6.c >hasutmpxaddrv6.h 2>hasutmpxaddrv6.log
+#define HASUTMPTV 1
 env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
-./tryfeature.sh hasutmpxupdwtmpx.c >hasutmpxupdwtmpx.h 2>hasutmpxupdwtmpx.log
+./tryfeature.sh hasutmpxsyslen.c >hasutmpxsyslen.h 2>hasutmpxsyslen.log
+cat hasutmpuser.h
 #define HASUTMPUSER 1
 env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
-./tryfeature.sh hasvalgrind.c >hasvalgrind.h 2>hasvalgrind.log
+./tryfeature.sh hasutmpxupdwtmpx.c >hasutmpxupdwtmpx.h 2>hasutmpxupdwtmpx.log
 cat hasutmpx.h
 #define HASUTMPX 1
+env CC="cc" CFLAGS="-O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint" LDFLAGS=" `cat libs`" \
+./tryfeature.sh hasvalgrind.c >hasvalgrind.h 2>hasvalgrind.log
+cat hasutmpxsyslen.h
+#undef HASUTMPXSYSLEN
 cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c _tinysshd-speed.c
-cat hasutmpxaddrv6.h
-#define HASUTMPXADDRV6 1
+cat hasutmpxupdwtmpx.h
+#undef HASUTMPXUPDWTMPX
 cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c buf.c
 cat hasvalgrind.h
 #undef HASVALGRIND
 cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel.c
-cat hasutmpxupdwtmpx.h
-#undef HASUTMPXUPDWTMPX
+cat hasutmpxaddrv6.h
+#define HASUTMPXADDRV6 1
 cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel_drop.c
 cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel_fork.c
 cc -O2 -pipe -W -Wall -Os -fPIC -fwrapv -Icryptoint  -c channel_forkpty.c

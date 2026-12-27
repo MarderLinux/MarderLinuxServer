@@ -7,12 +7,12 @@ failed at: build
 /build/work/cdrkit/build/genisoimage/sha512.c:266:1: warning: old-style function definition [-Wold-style-definition]
   266 | sha512_process_bytes (buffer, len, ctx)
       | ^~~~~~~~~~~~~~~~~~~~
-[170/243] Building C object genisoimage/CMakeFiles/devdump.dir/scsi.c.o
-[171/243] Building C object genisoimage/CMakeFiles/devdump.dir/diag/dump.c.o
-[172/243] Building C object genisoimage/CMakeFiles/isodebug.dir/diag/isodebug.c.o
-[173/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/checksum.c.o
-[174/243] Building C object genisoimage/CMakeFiles/isodebug.dir/scsi.c.o
-[175/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/sha1.c.o
+[170/243] Building C object genisoimage/CMakeFiles/devdump.dir/diag/dump.c.o
+[171/243] Building C object genisoimage/CMakeFiles/devdump.dir/scsi.c.o
+[172/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/checksum.c.o
+[173/243] Building C object genisoimage/CMakeFiles/isodebug.dir/diag/isodebug.c.o
+[174/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/sha1.c.o
+[175/243] Building C object genisoimage/CMakeFiles/isodebug.dir/scsi.c.o
 [176/243] Building C object genisoimage/CMakeFiles/isodump.dir/scsi.c.o
 [177/243] Building C object genisoimage/CMakeFiles/isoinfo.dir/scsi.c.o
 [178/243] Building C object genisoimage/CMakeFiles/isovfy.dir/scsi.c.o
@@ -22,8 +22,8 @@ failed at: build
 [182/243] Building C object wodim/CMakeFiles/wodim.dir/cdr_drv.c.o
 [183/243] Building C object genisoimage/CMakeFiles/isoinfo.dir/diag/isoinfo.c.o
 [184/243] Building C object wodim/CMakeFiles/wodim.dir/auinfo.c.o
-[185/243] Building C object wodim/CMakeFiles/wodim.dir/crc16.c.o
-[186/243] Building C object wodim/CMakeFiles/wodim.dir/clone.c.o
+[185/243] Building C object wodim/CMakeFiles/wodim.dir/clone.c.o
+[186/243] Building C object wodim/CMakeFiles/wodim.dir/crc16.c.o
 [187/243] Building C object wodim/CMakeFiles/wodim.dir/cdtext.c.o
 [188/243] Building C object wodim/CMakeFiles/wodim.dir/diskid.c.o
 [189/243] Building C object wodim/CMakeFiles/wodim.dir/cue.c.o
@@ -44,12 +44,12 @@ failed at: build
 [204/243] Linking C static library wodim/libwodimstuff.a
 [205/243] Linking C static library libedc/libedc.a
 [206/243] Linking C static library libhfs_iso/libhfs_iso.a
-[207/243] Building C object wodim/CMakeFiles/wodim.dir/wodim.c.o
-[208/243] Linking C static library libparanoia/libparanoia.a
-[209/243] Building C object wodim/CMakeFiles/wodim.dir/subchan.c.o
-[210/243] Building C object icedax/CMakeFiles/icedax.dir/aiff.c.o
-[211/243] Building C object icedax/CMakeFiles/icedax.dir/aifc.c.o
-[212/243] Building C object icedax/CMakeFiles/icedax.dir/base64.c.o
+[207/243] Linking C static library libparanoia/libparanoia.a
+[208/243] Building C object wodim/CMakeFiles/wodim.dir/subchan.c.o
+[209/243] Building C object wodim/CMakeFiles/wodim.dir/wodim.c.o
+[210/243] Building C object icedax/CMakeFiles/icedax.dir/aifc.c.o
+[211/243] Building C object icedax/CMakeFiles/icedax.dir/base64.c.o
+[212/243] Building C object icedax/CMakeFiles/icedax.dir/aiff.c.o
 [213/243] Building C object icedax/CMakeFiles/icedax.dir/interface.c.o
 [214/243] Building C object icedax/CMakeFiles/icedax.dir/ioctl.c.o
 [215/243] Building C object icedax/CMakeFiles/icedax.dir/raw.c.o
@@ -70,9 +70,9 @@ failed at: build
 /build/work/cdrkit/build/icedax/scsi_cmds.c:1512:6: warning: old-style function definition [-Wold-style-definition]
  1512 | void SpeedSelectSCSIYamaha (usalp, speed)
       |      ^~~~~~~~~~~~~~~~~~~~~
-[225/243] Building C object icedax/CMakeFiles/icedax.dir/wav.c.o
+[225/243] Linking C static library libusal/libusal.a
 [226/243] Building C object icedax/CMakeFiles/icedax.dir/sha_func.c.o
-[227/243] Linking C static library libusal/libusal.a
+[227/243] Building C object icedax/CMakeFiles/icedax.dir/wav.c.o
 [228/243] Linking C static library librols/librols.a
 [229/243] Linking C static library libunls/libunls.a
 [230/243] Building C object readom/CMakeFiles/readom.dir/io.c.o

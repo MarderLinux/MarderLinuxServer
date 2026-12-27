@@ -36,7 +36,7 @@ Already installed.
 -- Found Threads: TRUE
 -- Check size of pthread_rwlock_t
 -- Check size of pthread_rwlock_t - done
--- Configuring done (1.0s)
+-- Configuring done (0.9s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -54,13 +54,13 @@ CMake Warning (unused-cli):
 [6/18] Building CXX object CMakeFiles/gflags_nothreads_shared.dir/src/gflags_completions.cc.o
 [7/18] Building CXX object CMakeFiles/gflags_static.dir/src/gflags_reporting.cc.o
 [8/18] Building CXX object CMakeFiles/gflags_static.dir/src/gflags_completions.cc.o
-[9/18] Building CXX object CMakeFiles/gflags_nothreads_static.dir/src/gflags_reporting.cc.o
+[9/18] Building CXX object CMakeFiles/gflags_static.dir/src/gflags.cc.o
 [10/18] Linking CXX shared library lib/libgflags.so.2.3.0
-[11/18] Linking CXX shared library lib/libgflags_nothreads.so.2.3.0
-[12/18] Building CXX object CMakeFiles/gflags_static.dir/src/gflags.cc.o
+[11/18] Building CXX object CMakeFiles/gflags_nothreads_static.dir/src/gflags_reporting.cc.o
+[12/18] Linking CXX static library lib/libgflags.a
 [13/18] Creating library symlink lib/libgflags.so.2.3 lib/libgflags.so
-[14/18] Creating library symlink lib/libgflags_nothreads.so.2.3 lib/libgflags_nothreads.so
-[15/18] Linking CXX static library lib/libgflags.a
+[14/18] Linking CXX shared library lib/libgflags_nothreads.so.2.3.0
+[15/18] Creating library symlink lib/libgflags_nothreads.so.2.3 lib/libgflags_nothreads.so
 [16/18] Building CXX object CMakeFiles/gflags_nothreads_static.dir/src/gflags_completions.cc.o
 [17/18] Building CXX object CMakeFiles/gflags_nothreads_static.dir/src/gflags.cc.o
 [18/18] Linking CXX static library lib/libgflags_nothreads.a

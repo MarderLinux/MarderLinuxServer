@@ -5,11 +5,14 @@ failed at: test in a clean system
 == check of the recipe
 == packages for building
   libusb 1.0.30-1
+  pcre2 10.50-1
   git 2.98.0-1
-2 packages, 5.9 MB to fetch at most
+3 packages, 7.3 MB to fetch at most
 Fetching libusb 1.0.30-1
+Fetching pcre2 10.50-1
 Fetching git 2.98.0-1
 Installing libusb 1.0.30-1
+Installing pcre2 10.50-1
 Installing git 2.98.0-1
 == sources
 == build

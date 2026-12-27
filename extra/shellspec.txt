@@ -2,13 +2,13 @@ status: failed
 version: 0.28.1-1
 failed at: build
 
-   220	    93   2041 examples/spec/16.text_directive_spec.sh
-   221	    13    275 examples/spec/14.include_helper_spec.sh
-   222	    37    750 examples/spec/03.example_spec.sh
-   223	   118   2839 examples/spec/11.matcher_spec.sh
-   224	    42   1099 examples/spec/08.calling_order_of_hook_spec.sh
-   225	    35    692 examples/spec/22.sourcced_spec.sh
-   226	    22    756 examples/count_cpus.sh
+   220	    36   1011 examples/spec/21.intercept_spec.sh
+   221	    28    941 examples/spec/18.const_directive_spec.sh
+   222	     8    131 examples/spec/19.logger_directive_spec.sh
+   223	    14    321 examples/spec/23.custom_matcher_spec.sh
+   224	   118   2839 examples/spec/11.matcher_spec.sh
+   225	    22    756 examples/count_cpus.sh
+   226	     5     50 examples/lib.sh
 
  source: 105 files, 10520 lines, 302 KiB
  helper:  16 files,   456 lines,  10 KiB
@@ -104,7 +104,7 @@ Examples:
 
             # spec/core/matchers/has/stat_spec.sh:41
 
-Finished in 15.74 seconds (user 14.17 seconds, sys 5.61 seconds)
+Finished in 15.23 seconds (user 11.30 seconds, sys 7.99 seconds)
 1619 examples, 0 failures, 40 skips (muted 30 skips)
 
 

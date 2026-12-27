@@ -1,4 +1,0 @@
-status: ok
-version: 51.0-1
-package: tecla-51.0-1-x86_64.emperor.tar.zst, 48995 bytes, 60 files
-program: /usr/bin/tecla --version gives 1: 

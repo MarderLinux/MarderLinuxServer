@@ -1,5 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: kfourinline-26.08.3-1-x86_64.emperor.tar.zst, 1312592 bytes, 141 files
-program: /usr/bin/kfourinline --version gives 6: 
-program: /usr/bin/kfourinlineproc --version gives 13: AI process starts up

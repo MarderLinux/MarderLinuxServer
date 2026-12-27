@@ -1,3 +1,0 @@
-status: ok
-version: 1.10.0-2
-package: libadwaita-1.10.0-2-x86_64.emperor.tar.zst, 968513 bytes, 157 files

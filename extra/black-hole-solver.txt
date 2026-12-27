@@ -1,4 +1,0 @@
-status: ok
-version: 1.14.0-1
-package: black-hole-solver-1.14.0-1-x86_64.emperor.tar.zst, 19608 bytes, 8 files
-program: /usr/bin/black-hole-solve --version gives 0: black-hole-solver version 1.14.0

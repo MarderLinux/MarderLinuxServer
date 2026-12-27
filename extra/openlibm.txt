@@ -111,11 +111,11 @@ ln -sf libopenlibm.so.4.0 libopenlibm.so
 mkdir -p /build/work/openlibm/stage/usr/local/lib
 mkdir -p /build/work/openlibm/stage/usr/local/lib
 echo "version=0.8.0" > openlibm.pc
-mkdir -p /build/work/openlibm/stage/usr/local/include/openlibm
 cp -RpP -f libopenlibm.a /build/work/openlibm/stage/usr/local/lib/
 cp -RpP -f libopenlibm.*so* /build/work/openlibm/stage/usr/local/lib/
-cp -RpP -f include/*.h /build/work/openlibm/stage/usr/local/include/openlibm
+mkdir -p /build/work/openlibm/stage/usr/local/include/openlibm
 echo "libdir=/build/work/openlibm/stage/usr/local/lib" >> openlibm.pc
+cp -RpP -f include/*.h /build/work/openlibm/stage/usr/local/include/openlibm
 echo "includedir=/build/work/openlibm/stage/usr/local/include/openlibm" >> openlibm.pc
 cp -RpP -f src/*.h /build/work/openlibm/stage/usr/local/include/openlibm
 cat openlibm.pc.in >> openlibm.pc

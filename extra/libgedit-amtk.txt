@@ -2,18 +2,43 @@ status: failed
 version: 5.11.0-1
 failed at: build
 
-== check of the recipe
-== packages for building
-This needs newer versions of installed packages, so all packages are upgraded.
-  cairo 1.18.6-4 -> 1.18.6-3
-  docbook-xml 4.5-1
-  docbook-xsl 1.79.2-2
-3 packages, 1.8 MB to fetch at most
-Fetching docbook-xml 4.5-1
-Fetching docbook-xsl 1.79.2-2
+18 packages, 15.8 MB to fetch at most
+Fetching libxfixes 6.0.2-1
+Fetching libxi 1.8.4-1
+Fetching libxtst 1.2.6-1
+Fetching at-spi2-core 2.62.2-1
+Fetching cairo 1.18.6-3
+Fetching dejavu-fonts 2.37-1
+Fetching desktop-file-utils 0.29-1
+Fetching fribidi 1.0.18-1
+Fetching gdk-pixbuf 2.44.8-1
+Fetching hicolor-icon-theme 0.18-1
+Fetching libepoxy 1.5.10-1
+Fetching libxcomposite 0.4.7-1
+Fetching libxcursor 1.2.3-1
+Fetching libxdamage 1.1.7-1
+Fetching libxinerama 1.1.6-1
+Fetching libxrandr 1.5.5-1
+Fetching pango 1.59.0-1
+Fetching gtk3 3.24.52-1
+Installing libxfixes 6.0.2-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+Installing at-spi2-core 2.62.2-1
 Installing cairo 1.18.6-3
-Installing docbook-xml 4.5-1
-Installing docbook-xsl 1.79.2-2
+Installing dejavu-fonts 2.37-1
+Installing desktop-file-utils 0.29-1
+Installing fribidi 1.0.18-1
+Installing gdk-pixbuf 2.44.8-1
+Installing hicolor-icon-theme 0.18-1
+Installing libepoxy 1.5.10-1
+Installing libxcomposite 0.4.7-1
+Installing libxcursor 1.2.3-1
+Installing libxdamage 1.1.7-1
+Installing libxinerama 1.1.6-1
+Installing libxrandr 1.5.5-1
+Installing pango 1.59.0-1
+Installing gtk3 3.24.52-1
 == sources
 == build
 The Meson build system

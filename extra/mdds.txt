@@ -1,3 +1,0 @@
-status: ok
-version: 3.1.0-1
-package: mdds-3.1.0-1-any.emperor.tar.zst, 142157 bytes, 49 files

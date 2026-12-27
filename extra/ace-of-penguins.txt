@@ -1,6 +1,6 @@
 status: ok
 version: 1.4-1
-package: ace-of-penguins-1.4-1-x86_64.emperor.tar.zst, 165377 bytes, 15 files
+package: ace-of-penguins-1.4-1-x86_64.emperor.tar.zst, 165385 bytes, 15 files
 program: /usr/bin/canfield --version gives 1: Unrecognized option `--version'
 program: /usr/bin/freecell --version gives 1: Unrecognized option `--version'
 program: /usr/bin/golf --version gives 1: Unrecognized option `--version'

@@ -12,6 +12,7 @@ vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter li
 vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter list will not be visible outside of this definition or declaration
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
+  CC     vdpau_dump.lo
 In file included from vdpau_decode.c:25:
 vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter list will not be visible outside of this definition or declaration
   278 |     struct v4l2_buffer *v4l2_buf,
@@ -44,7 +45,6 @@ vdpau_decode.c:1111:5: warning: 'VAProfileH264Baseline' is deprecated [-Wdepreca
 /usr/include/va/va.h:510:5: note: declared here
   510 |     VAProfileH264Baseline va_deprecated_enum = 5,
       |     ^~~~~~~~~~~~~~~~~~~~~
-  CC     vdpau_dump.lo
 In file included from vdpau_subpic.h:24,
                  from vdpau_driver.c:27:
 vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter list will not be visible outside of this definition or declaration
@@ -78,8 +78,6 @@ vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter li
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
   CC     vdpau_subpic.lo
-  CC     vdpau_video.lo
-  CC     vdpau_video_x11.lo
 In file included from vdpau_subpic.h:24,
                  from vdpau_subpic.c:22:
 vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter list will not be visible outside of this definition or declaration
@@ -88,6 +86,9 @@ vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter li
 vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter list will not be visible outside of this definition or declaration
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
+  CC     vdpau_video.lo
+  CC     vdpau_video_x11.lo
+  CC     utils_x11.lo
 In file included from vdpau_video.c:22:
 vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter list will not be visible outside of this definition or declaration
   278 |     struct v4l2_buffer *v4l2_buf,
@@ -95,7 +96,6 @@ vdpau_video.h:278:12: warning: 'struct v4l2_buffer' declared inside parameter li
 vdpau_video.h:277:12: warning: 'struct v4l2_format' declared inside parameter list will not be visible outside of this definition or declaration
   277 |     struct v4l2_format *v4l2_fmt,
       |            ^~~~~~~~~~~
-  CC     utils_x11.lo
 vdpau_video.c:931:12: warning: 'struct v4l2_buffer' declared inside parameter list will not be visible outside of this definition or declaration
   931 |     struct v4l2_buffer *v4l2_buf,
       |            ^~~~~~~~~~~

@@ -37,8 +37,8 @@ make[2]: Entering directory '/build/work/source-highlight/build/src'
  /usr/bin/install -c -m 644 bison.lang c.lang cpp.lang javascript.lang perl.lang ruby.lang c_comment.lang flex.lang log.lang php.lang sml.lang caml.lang function.lang lua.lang prolog.lang symbols.lang changelog.lang java.lang number.lang python.lang url.lang pascal.lang fortran.lang fixed-fortran.lang html.lang html_simple.lang latex.lang logtalk.lang diff.lang c_string.lang langdef.lang outlang.l
  /usr/bin/install -c -m 644 script_comment.lang tcl.lang sql.lang bib.lang makefile.lang css.lang m4.lang default.lang nohilite.lang slang.lang key_string.lang properties.lang desktop.lang lsm.lang spec.lang haxe.lang ldap.lang glsl.lang xorg.lang clike_vardeclaration.lang scala.lang ada.lang conf.lang pc.lang oz.lang texinfo.lang haskell.lang haskell_literate.lang manifest.lang asm.lang todo.lang
  /usr/bin/install -c -m 644 proto.lang vala.lang lisp.lang islisp.lang scheme.lang po.lang opa.lang javalog.lang upc.lang tml.lang lilypond.lang coffeescript.lang go.lang r.lang s.lang zsh.lang groovy.lang json.lang feature.lang rust.lang c_preprocessor.lang ipxe.lang vim.lang tml_formatting_all.lang tml_macrolinks.lang tml_macrosdelayed2.lang tml_formatting.lang tml_macros1.lang tml_macrosdelayed
- /usr/bin/install -c -m 644 htmlcss.outlang htmltable.outlang htmltablelinenum.outlang html.outlang html5.outlang html5_common.outlang latex.outlang latexcolor.outlang xhtml_common.outlang xhtmlcss.outlang xhtml.outlang xhtml_notfixed.outlang xhtmltable.outlang texinfo.outlang javadoc.outlang docbook.outlang odf.outlang mediawiki.outlang sexp.outlang groff_man.outlang groff_mm.outlang groff_mm_col
 libtool: install: /usr/bin/install -c check-regexp /build/work/source-highlight/stage/usr/bin/check-regexp
+ /usr/bin/install -c -m 644 htmlcss.outlang htmltable.outlang htmltablelinenum.outlang html.outlang html5.outlang html5_common.outlang latex.outlang latexcolor.outlang xhtml_common.outlang xhtmlcss.outlang xhtml.outlang xhtml_notfixed.outlang xhtmltable.outlang texinfo.outlang javadoc.outlang docbook.outlang odf.outlang mediawiki.outlang sexp.outlang groff_man.outlang groff_mm.outlang groff_mm_col
 libtool: warning: '../lib/srchilite/libsource-highlight.la' has not been installed in '/usr/lib'
 libtool: install: /usr/bin/install -c .libs/source-highlight /build/work/source-highlight/stage/usr/bin/source-highlight
 libtool: warning: '../lib/srchilite/libsource-highlight.la' has not been installed in '/usr/lib'
@@ -57,11 +57,11 @@ make[2]: Nothing to be done for 'install-exec-am'.
  /usr/bin/mkdir -p '/build/work/source-highlight/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/source-highlight/stage/usr/share/doc/source-highlight'
  /usr/bin/mkdir -p '/build/work/source-highlight/stage/usr/share/info'
- /usr/bin/install -c -m 644 default.css Hello.css Hello2.css mono-alt.css mono.css cpp2html.css xhtml.css sh_acid.css sh_golden.css sh_night.css sh_berries-dark.css sh_greenlcd.css sh_pablo.css sh_berries-light.css sh_ide-anjuta.css sh_peachpuff.css sh_bipolar.css sh_ide-codewarrior.css sh_print.css sh_blacknblue.css sh_ide-devcpp.css sh_rand01.css sh_bright.css sh_ide-eclipse.css sh_the.css sh_co
  /usr/bin/install -c -m 644 colors.html source-highlight.html Hello.java Hello1.html Hello2.html Hello3.html Hello4.html Hello5.html Hello.java.html Hello_h_f.html Hello_lines.html Hello_xhtml.html Hello_xhtml2.html Hello_notfixed.html default.css Hello.css Hello2.css mono-alt.css mono.css cpp2html.css xhtml.css sh_acid.css sh_golden.css sh_night.css sh_berries-dark.css sh_greenlcd.css sh_pablo.cs
- /usr/bin/install -c -m 644 sh_easter.css sh_nedit.css sh_whitengrey.css sh_emacs.css sh_neon.css sh_zellner.css '/build/work/source-highlight/stage/usr/share/source-highlight'
+ /usr/bin/install -c -m 644 default.css Hello.css Hello2.css mono-alt.css mono.css cpp2html.css xhtml.css sh_acid.css sh_golden.css sh_night.css sh_berries-dark.css sh_greenlcd.css sh_pablo.css sh_berries-light.css sh_ide-anjuta.css sh_peachpuff.css sh_bipolar.css sh_ide-codewarrior.css sh_print.css sh_blacknblue.css sh_ide-devcpp.css sh_rand01.css sh_bright.css sh_ide-eclipse.css sh_the.css sh_co
  /usr/bin/install -c -m 644 source-highlight.1 source-highlight-settings.1 check-regexp.1 '/build/work/source-highlight/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 sh_ide-kdev.css sh_typical.css sh_darkblue.css sh_ide-msvcpp.css sh_vampire.css sh_darkness.css sh_kwrite.css sh_vim-dark.css sh_desert.css sh_matlab.css sh_vim.css sh_dull.css sh_navy.css sh_whatis.css sh_easter.css sh_nedit.css sh_whitengrey.css sh_emacs.css sh_neon.css sh_zellner.css source-highlight.cc.html cmdline.h.html flex_scanner.ll.html header.html footer.html
+ /usr/bin/install -c -m 644 sh_easter.css sh_nedit.css sh_whitengrey.css sh_emacs.css sh_neon.css sh_zellner.css '/build/work/source-highlight/stage/usr/share/source-highlight'
  /usr/bin/install -c -m 644 ./source-highlight.info ./source-highlight-lib.info '/build/work/source-highlight/stage/usr/share/info'
  install-info --info-dir='/build/work/source-highlight/stage/usr/share/info' '/build/work/source-highlight/stage/usr/share/info/source-highlight.info'
  install-info --info-dir='/build/work/source-highlight/stage/usr/share/info' '/build/work/source-highlight/stage/usr/share/info/source-highlight-lib.info'
@@ -90,8 +90,8 @@ make[2]: Nothing to be done for 'install-exec-am'.
  /usr/bin/mkdir -p '/build/work/source-highlight/stage/usr/share/bash-completion/completions'
  /usr/bin/mkdir -p '/build/work/source-highlight/stage/usr/lib/pkgconfig'
  /usr/bin/mkdir -p '/build/work/source-highlight/stage/usr/share/doc/source-highlight'
- /usr/bin/install -c -m 644 completion/source-highlight '/build/work/source-highlight/stage/usr/share/bash-completion/completions'
  /usr/bin/install -c -m 644 source-highlight.pc '/build/work/source-highlight/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 completion/source-highlight '/build/work/source-highlight/stage/usr/share/bash-completion/completions'
  /usr/bin/install -c -m 644 ChangeLog COPYING NEWS THANKS INSTALL README TODO.txt CREDITS '/build/work/source-highlight/stage/usr/share/doc/source-highlight'
 make[2]: Leaving directory '/build/work/source-highlight/build'
 make[1]: Leaving directory '/build/work/source-highlight/build'

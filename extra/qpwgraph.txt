@@ -1,4 +1,4 @@
 status: ok
 version: 1.0.5-1
 package: qpwgraph-1.0.5-1-x86_64.emperor.tar.zst, 380340 bytes, 10 files
-program: /usr/bin/qpwgraph --version gives 6: 
+program: /usr/bin/qpwgraph --version gives 134: 

@@ -12,4 +12,7 @@ gcc -Wall -Wstrict-prototypes -O2 -c bchunk.c
 gcc  -o bchunk bchunk.o
 install -m 755 -s -o root -g root bchunk		/usr/bin
 install -m 644 -o root -g root bchunk.1	 	/usr/man/man1
-emperor-build: bchunk: the package is empty
+install: cannot create regular file '/usr/man/man1': No such file or directory
+make: *** [Makefile:31: installman] Error 1
+make: *** Waiting for unfinished jobs....
+emperor-build: bchunk: build failed

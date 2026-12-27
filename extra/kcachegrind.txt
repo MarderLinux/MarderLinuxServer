@@ -3,7 +3,7 @@ version: 26.08.3-1
 package: kcachegrind-26.08.3-1-x86_64.emperor.tar.zst, 1530236 bytes, 171 files
 program: /usr/bin/dprof2calltree --version gives 255: dprof2calltree -f <tmon.out> [-o outfile]
 program: /usr/bin/hotshot2calltree --version gives 127: chroot: failed to run command '/usr/bin/hotshot2calltree': No such file or directory (os error 2)
-program: /usr/bin/kcachegrind --version gives 6: 
+program: /usr/bin/kcachegrind --version gives 134: 
 program: /usr/bin/memprof2calltree --version gives 0: Can't open --version: No such file or directory at /usr/bin/memprof2calltree line 10.
 program: /usr/bin/op2calltree --version gives 2: Can't open --version: No such file or directory at /usr/bin/op2calltree line 80.
 program: /usr/bin/pprof2calltree --version gives 127: chroot: failed to run command '/usr/bin/pprof2calltree': No such file or directory (os error 2)

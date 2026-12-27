@@ -2,9 +2,17 @@ status: failed
 version: 3.4-1
 failed at: test in a clean system
 
+mkdir /build/work/distcc/stage/usr/share/doc/distcc/example
+for p in doc/example/README doc/example/default doc/example/hosts.allow doc/example/services doc/example/init doc/example/init-suse doc/example/logrotate doc/example/xinetd ; do \
+  /usr/bin/install -c -m 644 "./$p" "/build/work/distcc/stage/usr/share/doc/distcc/example" || exit 1; \
+done
+/bin/sh ./mkinstalldirs "/build/work/distcc/stage/etc/distcc"
+mkdir /build/work/distcc/stage/etc
+mkdir /build/work/distcc/stage/etc/distcc
+/bin/sh ./mkinstalldirs "/build/work/distcc/stage/etc/default"
 mkdir /build/work/distcc/stage/etc/default
-config.status: creating Makefile
 /usr/bin/install -c -m 644 ./packaging/RedHat/conf/hosts /build/work/distcc/stage/etc/distcc/hosts
+config.status: creating Makefile
 /usr/bin/install -c -m 644 ./packaging/RedHat/conf/clients.allow /build/work/distcc/stage/etc/distcc/clients.allow
 /usr/bin/install -c -m 644 ./packaging/RedHat/conf/commands.allow.sh /build/work/distcc/stage/etc/distcc/commands.allow.sh
 /usr/bin/install -c -m 644 ./packaging/RedHat/default/distcc /build/work/distcc/stage/etc/default/distcc
@@ -30,7 +38,7 @@ else						\
   DESTDIR=`cd "/build/work/distcc/stage/" && pwd` &&            \
   DISTCC_VERSION="3.4"			\
   SRCDIR="."                            \
-  CFLAGS="-O2 -pipe -MD -W -Wall -Wimplicit -Wshadow -Wpointer-arith -Wcast-align -Wwrite-strings -Waggregate-return -Wstrict-prototypes -Wmissing-prototypes -Wnested-externs -Wmissing-declarations -Wuninitialized -D_REENTRANT -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -pthread -Wno-missing-prototypes -Wno-missing-declarations -Wno-write-strings"           \
+  CFLAGS="-O2 -pipe -MD -W -Wall -Wimplicit -Wshadow -Wpointer-arith -Wcast-align -Wwrite-strings -Waggregate-return -Wstrict-prototypes -Wmissing-prototypes -Wnested-externs -Wmissing-declarations -Wuninitialized -pthread -Wno-missing-prototypes -Wno-missing-declarations -Wno-write-strings"           \
   CPPFLAGS="-DMINILZO_HAVE_CONFIG_H -DHAVE_CONFIG_H -D_GNU_SOURCE -DLIBDIR="\"/usr/lib\"" -DSYSCONFDIR="\"/etc\"" -DICONDIR="\"/usr/share/pixmaps\"" -Isrc -I"./src" -I"./lzo" "                        \
   /usr/bin/python "./include_server/setup.py" \
       build 					\
@@ -112,13 +120,5 @@ Installing zstd 1.6.0-1
 Installing python 3.14.11-2
 Installing distcc 3.4-1
 Installed without conflicts.
-missing library: /usr/bin/distcc
-/usr/bin/distcc: error while loading shared libraries: libavahi-common.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/distccd
-/usr/bin/distccd: error while loading shared libraries: libavahi-common.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/distccmon-text
-/usr/bin/distccmon-text: error while loading shared libraries: libavahi-common.so.3: cannot open shared object file: No such file or directory
-missing library: /usr/bin/lsdistcc
-/usr/bin/lsdistcc: error while loading shared libraries: libavahi-common.so.3: cannot open shared object file: No such file or directory
 missing program: /usr/bin/pump needs /bin/sh
 Add the packages with these files to depends.

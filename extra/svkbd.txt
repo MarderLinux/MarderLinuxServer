@@ -27,7 +27,7 @@ c99 -O2 -pipe -I. -I./layouts -I/usr/X11R6/include  `pkg-config --cflags fontcon
 /bin/sh: line 1: c99: command not found
 make: *** [Makefile:31: drw.o] Error 127
 make: *** Waiting for unfinished jobs....
-/bin/sh: line 1: c99: command not found
 make: *** [Makefile:28: svkbd-mobile-intl.o] Error 127
+/bin/sh: line 1: c99: command not found
 make: *** [Makefile:31: util.o] Error 127
 emperor-build: svkbd: build failed

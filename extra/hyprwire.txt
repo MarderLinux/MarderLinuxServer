@@ -1,4 +1,0 @@
-status: ok
-version: 0.3.1-1
-package: hyprwire-0.3.1-1-x86_64.emperor.tar.zst, 237389 bytes, 16 files
-program: /usr/bin/hyprwire-scanner --version gives 0: 0.3.1

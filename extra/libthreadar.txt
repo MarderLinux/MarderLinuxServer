@@ -3,13 +3,6 @@ version: 1.6.0-1
 failed at: build
 
 checking whether the g++ -std=gnu++11 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
-/usr/bin/grep: warning: stray \ before -
-checking for g++ -std=gnu++11 option to produce PIC... -fPIC -DPIC
-checking if g++ -std=gnu++11 PIC flag -fPIC -DPIC works... yes
-checking if g++ -std=gnu++11 static flag -static works... yes
-checking if g++ -std=gnu++11 supports -c -o file.o... yes
-checking if g++ -std=gnu++11 supports -c -o file.o... (cached) yes
-checking whether the g++ -std=gnu++11 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
 checking dynamic linker characteristics... (cached) GNU/Linux ld.so
 checking how to hardcode library paths into programs... immediate
 checking whether make sets $(MAKE)... (cached) yes
@@ -65,10 +58,10 @@ mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo semaphore.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT semaphore.lo -MD -MP -MF $depbase.Tpo -c -o semaphore.lo semaphore.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT mutex.lo -MD -MP -MF .deps/mutex.Tpo -c mutex.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/mutex.o
 libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT libthreadar.lo -MD -MP -MF .deps/libthreadar.Tpo -c libthreadar.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/libthreadar.o
 libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT exceptions.lo -MD -MP -MF .deps/exceptions.Tpo -c exceptions.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/exceptions.o
 libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT semaphore.lo -MD -MP -MF .deps/semaphore.Tpo -c semaphore.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/semaphore.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT mutex.lo -MD -MP -MF .deps/mutex.Tpo -c mutex.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/mutex.o
 depbase=`echo thread.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT thread.lo -MD -MP -MF $depbase.Tpo -c -o thread.lo thread.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
@@ -80,10 +73,10 @@ depbase=`echo freezer.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT freezer.lo -MD -MP -MF $depbase.Tpo -c -o freezer.lo freezer.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
 libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT barrier.lo -MD -MP -MF .deps/barrier.Tpo -c barrier.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/barrier.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT freezer.lo -MD -MP -MF .deps/freezer.Tpo -c freezer.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/freezer.o
 depbase=`echo condition.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT condition.lo -MD -MP -MF $depbase.Tpo -c -o condition.lo condition.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT freezer.lo -MD -MP -MF .deps/freezer.Tpo -c freezer.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/freezer.o
 libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT condition.lo -MD -MP -MF .deps/condition.Tpo -c condition.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/condition.o
 depbase=`echo thread_signal.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT thread_signal.lo -MD -MP -MF $depbase.Tpo -c -o thread_signal.lo thread_signal.cpp &&\
@@ -110,11 +103,18 @@ depbase=`echo stack_sizer.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
 g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT stack_sizer.o -MD -MP -MF $depbase.Tpo -c -o stack_sizer.o stack_sizer.cpp &&\
 mv -f $depbase.Tpo $depbase.Po
 /bin/sh ../../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -O2 -pipe -all-static  -o stack_sizer stack_sizer.o -L../../src -lthreadar -lpthread 
+/bin/sh ../../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -O2 -pipe   -o hello_world hello_world.o -L../../src -lthreadar -lpthread 
+/bin/sh ../../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -O2 -pipe -all-static  -o test_barrier test_barrier.o -L../../src -lthreadar -lpthread 
 libtool: link: g++ -std=gnu++11 -O2 -pipe -static -o stack_sizer stack_sizer.o  -L../../src /build/work/libthreadar/build/src/.libs/libthreadar.so -lpthread -Wl,-rpath -Wl,/build/work/libthreadar/build/src/.libs
 /usr/bin/ld: attempted static link of dynamic object `/build/work/libthreadar/build/src/.libs/libthreadar.so'
 collect2: error: ld returned 1 exit status
 make[3]: *** [Makefile:384: stack_sizer] Error 1
 make[3]: *** Waiting for unfinished jobs....
+libtool: link: g++ -std=gnu++11 -O2 -pipe -o .libs/hello_world hello_world.o  -L../../src /build/work/libthreadar/build/src/.libs/libthreadar.so -lpthread
+libtool: link: g++ -std=gnu++11 -O2 -pipe -static -o test_barrier test_barrier.o  -L../../src /build/work/libthreadar/build/src/.libs/libthreadar.so -lpthread -Wl,-rpath -Wl,/build/work/libthreadar/build/src/.libs
+/usr/bin/ld: attempted static link of dynamic object `/build/work/libthreadar/build/src/.libs/libthreadar.so'
+collect2: error: ld returned 1 exit status
+make[3]: *** [Makefile:388: test_barrier] Error 1
 make[3]: Leaving directory '/build/work/libthreadar/build/doc/examples'
 make[2]: *** [Makefile:421: all-recursive] Error 1
 make[2]: Leaving directory '/build/work/libthreadar/build/doc'

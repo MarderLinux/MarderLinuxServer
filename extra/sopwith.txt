@@ -113,8 +113,8 @@ In file included from ./../sw.h:19,
 make[3]: *** [Makefile:356: timer.o] Error 1
 make[3]: *** Waiting for unfinished jobs....
 make[3]: *** [Makefile:356: main.o] Error 1
-make[3]: *** [Makefile:356: pcsound.o] Error 1
 make[3]: *** [Makefile:356: video.o] Error 1
+make[3]: *** [Makefile:356: pcsound.o] Error 1
 make[3]: Leaving directory '/build/work/sopwith/build/src/sdl'
 make[2]: *** [Makefile:600: all-recursive] Error 1
 make[2]: Leaving directory '/build/work/sopwith/build/src'

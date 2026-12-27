@@ -85,7 +85,7 @@ Configuration:
  - File time precision: nanoseconds
  - Charset conversion: iconv, builtin
 
--- Configuring done (6.8s)
+-- Configuring done (6.2s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -94,9 +94,9 @@ CMake Warning (unused-cli):
 
 
 -- Build files have been written to: /build/work/innoextract/build/build
-[1/49] cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/src/release.cpp.in -DOUTPUT=/build/work/innoextract/build/build/release.cpp "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;LICENSE;/build/work/innoextract/build/LICENSE" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E touc
-FAILED: [code=1] release.cpp /build/work/innoextract/build/build/release.cpp 
-cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/src/release.cpp.in -DOUTPUT=/build/work/innoextract/build/build/release.cpp "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;LICENSE;/build/work/innoextract/build/LICENSE" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E touch /buil
+[1/49] cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/doc/innoextract.1.in -DOUTPUT=/build/work/innoextract/build/build/innoextract.1 "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;CHANGELOG;/build/work/innoextract/build/CHANGELOG" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake
+FAILED: [code=1] innoextract.1 /build/work/innoextract/build/build/innoextract.1 
+cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/doc/innoextract.1.in -DOUTPUT=/build/work/innoextract/build/build/innoextract.1 "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;CHANGELOG;/build/work/innoextract/build/CHANGELOG" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E tou
 CMake Error at /build/work/innoextract/build/cmake/VersionScript.cmake:20 (cmake_minimum_required):
   Compatibility with CMake < 3.5 has been removed from CMake.
 
@@ -107,9 +107,9 @@ CMake Error at /build/work/innoextract/build/cmake/VersionScript.cmake:20 (cmake
   Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
 
 
-[2/49] cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/doc/innoextract.1.in -DOUTPUT=/build/work/innoextract/build/build/innoextract.1 "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;CHANGELOG;/build/work/innoextract/build/CHANGELOG" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake
-FAILED: [code=1] innoextract.1 /build/work/innoextract/build/build/innoextract.1 
-cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/doc/innoextract.1.in -DOUTPUT=/build/work/innoextract/build/build/innoextract.1 "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;CHANGELOG;/build/work/innoextract/build/CHANGELOG" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E tou
+[2/49] cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/src/release.cpp.in -DOUTPUT=/build/work/innoextract/build/build/release.cpp "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;LICENSE;/build/work/innoextract/build/LICENSE" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E touc
+FAILED: [code=1] release.cpp /build/work/innoextract/build/build/release.cpp 
+cd /build/work/innoextract/build/build && /usr/bin/cmake -DINPUT=/build/work/innoextract/build/src/release.cpp.in -DOUTPUT=/build/work/innoextract/build/build/release.cpp "-DVERSION_SOURCES=VERSION;/build/work/innoextract/build/VERSION;LICENSE;/build/work/innoextract/build/LICENSE" -DGIT_DIR= -DGIT_COMMAND= -P /build/work/innoextract/build/cmake/VersionScript.cmake && /usr/bin/cmake -E touch /buil
 CMake Error at /build/work/innoextract/build/cmake/VersionScript.cmake:20 (cmake_minimum_required):
   Compatibility with CMake < 3.5 has been removed from CMake.
 

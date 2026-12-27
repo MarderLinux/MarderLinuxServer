@@ -4,7 +4,58 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  libxi 1.8.4-1
+  libxtst 1.2.6-1
+  at-spi2-core 2.62.2-1
+  lzo 2.10-1
+  pixman 0.46.4-1
+  cairo 1.18.6-3
+  dejavu-fonts 2.37-1
+  desktop-file-utils 0.29-1
+  gdk-pixbuf 2.44.8-1
+  hicolor-icon-theme 0.18-1
+  libepoxy 1.5.10-1
+  libxcomposite 0.4.7-1
+  libxcursor 1.2.3-1
+  libxdamage 1.1.7-1
+  libxinerama 1.1.6-1
+  pango 1.59.0-1
+  gtk3 3.24.52-1
+17 packages, 16.2 MB to fetch at most
+Fetching libxi 1.8.4-1
+Fetching libxtst 1.2.6-1
+Fetching at-spi2-core 2.62.2-1
+Fetching lzo 2.10-1
+Fetching pixman 0.46.4-1
+Fetching cairo 1.18.6-3
+Fetching dejavu-fonts 2.37-1
+Fetching desktop-file-utils 0.29-1
+Fetching gdk-pixbuf 2.44.8-1
+Fetching hicolor-icon-theme 0.18-1
+Fetching libepoxy 1.5.10-1
+Fetching libxcomposite 0.4.7-1
+Fetching libxcursor 1.2.3-1
+Fetching libxdamage 1.1.7-1
+Fetching libxinerama 1.1.6-1
+Fetching pango 1.59.0-1
+Fetching gtk3 3.24.52-1
+Installing libxi 1.8.4-1
+Installing libxtst 1.2.6-1
+Installing at-spi2-core 2.62.2-1
+Installing lzo 2.10-1
+Installing pixman 0.46.4-1
+Installing cairo 1.18.6-3
+Installing dejavu-fonts 2.37-1
+Installing desktop-file-utils 0.29-1
+Installing gdk-pixbuf 2.44.8-1
+Installing hicolor-icon-theme 0.18-1
+Installing libepoxy 1.5.10-1
+Installing libxcomposite 0.4.7-1
+Installing libxcursor 1.2.3-1
+Installing libxdamage 1.1.7-1
+Installing libxinerama 1.1.6-1
+Installing pango 1.59.0-1
+Installing gtk3 3.24.52-1
 == sources
 == build
 -- The C compiler identification is GNU 16.2.0
@@ -24,7 +75,7 @@ Already installed.
 --   Found glib-2.0, version 2.90.3
 --   Found gtk+-3.0, version 3.24.52
 -- Checking for module 'gobject-introspection-1.0'
---   Found gobject-introspection-1.0, version 1.86.0
+--   Package 'gobject-introspection-1.0' not found
 CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
   Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR
   GTEST_MAIN_LIBRARY)

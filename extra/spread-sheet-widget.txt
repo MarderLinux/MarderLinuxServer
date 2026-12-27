@@ -1,3 +1,0 @@
-status: ok
-version: 0.10-1
-package: spread-sheet-widget-0.10-1-x86_64.emperor.tar.zst, 73557 bytes, 8 files

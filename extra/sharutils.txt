@@ -86,7 +86,7 @@ checking whether with-libregex-cflags was specified... no
 checking whether with-libregex-libs was specified... no
 checking whether libregex functions properly... yes
 checking whether pathfind(3) works... no
-checking whether /dev/zero is readable device... crw-rw-rw- 1 root root 1, 5 Dec 27 03:52 /dev/zero
+checking whether /dev/zero is readable device... crw-rw-rw- 1 root root 1, 5 Dec 27 01:22 /dev/zero
 checking whether we have a functional realpath(3C)... yes
 checking whether strftime() works... yes
 checking whether fopen accepts "b" mode... yes

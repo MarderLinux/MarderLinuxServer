@@ -37,7 +37,7 @@ to suppress it.
 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
 -- Found Threads: TRUE
 -- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.5.10")
--- Configuring done (0.4s)
+-- Configuring done (0.5s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -51,12 +51,12 @@ CMake Warning (unused-cli):
 [1/10] Building C object CMakeFiles/mkdata.dir/tools/mkdata.c.o
 [2/10] Linking C executable mkdata
 [3/10] Generating assets.c
-[4/10] Building C object CMakeFiles/ympd.dir/src/json_encode.c.o
-[5/10] Building C object CMakeFiles/ympd.dir/src/ympd.c.o
+[4/10] Building C object CMakeFiles/ympd.dir/src/ympd.c.o
 /build/work/ympd/build/src/ympd.c: In function 'main':
 /build/work/ympd/build/src/ympd.c:97:17: warning: 'strncpy' specified bound 128 equals destination size [-Wstringop-truncation]
    97 |                 strncpy(mpd.host, optarg, sizeof(mpd.host));
       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[5/10] Building C object CMakeFiles/ympd.dir/src/json_encode.c.o
 [6/10] Building C object CMakeFiles/ympd.dir/src/http_server.c.o
 [7/10] Building C object CMakeFiles/ympd.dir/src/mpd_client.c.o
 /build/work/ympd/build/src/mpd_client.c: In function 'callback_mpd':

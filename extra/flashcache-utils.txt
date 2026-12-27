@@ -8,12 +8,12 @@ Already installed.
 == sources
 == build
 make: git: No such file or directory
-make -C src KERNEL_TREE=/lib/modules/7.0.0-1024-azure/build PWD=/build/work/flashcache-utils/build/src all
+make -C src KERNEL_TREE=/lib/modules/7.0.0-1021-aws/build PWD=/build/work/flashcache-utils/build/src all
 make[1]: Entering directory '/build/work/flashcache-utils/build/src'
-make -C /lib/modules/7.0.0-1024-azure/build M=/build/work/flashcache-utils/build/src modules V=0
+make -C /lib/modules/7.0.0-1021-aws/build M=/build/work/flashcache-utils/build/src modules V=0
 make -C utils all
 make[2]: Entering directory '/build/work/flashcache-utils/build/src'
-make[2]: *** /lib/modules/7.0.0-1024-azure/build: No such file or directory.  Stop.
+make[2]: *** /lib/modules/7.0.0-1021-aws/build: No such file or directory.  Stop.
 make[2]: Leaving directory '/build/work/flashcache-utils/build/src'
 make[1]: *** [Makefile:35: modules] Error 2
 make[1]: *** Waiting for unfinished jobs....
@@ -24,8 +24,8 @@ cc -c -O2 -pipe -I.. -I. -DCOMMIT_REV="\"\"" -g flashcache_load.c -o flashcache_
 cc -c -O2 -pipe -I.. -I. -DCOMMIT_REV="\"\"" -g flashcache_setioctl.c -o flashcache_setioctl.o
 cc -c -O2 -pipe -I.. -I. -DCOMMIT_REV="\"\"" -g get_agsize.c -o get_agsize.o
 cc flashcache_setioctl.o -o flashcache_setioctl
-cc flashcache_destroy.o -o flashcache_destroy
 cc flashcache_load.o -o flashcache_load
+cc flashcache_destroy.o -o flashcache_destroy
 cc flashcache_create.o -o flashcache_create
 cc get_agsize.o -o get_agsize
 make[2]: Leaving directory '/build/work/flashcache-utils/build/src/utils'

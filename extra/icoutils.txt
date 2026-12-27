@@ -1,7 +1,0 @@
-status: ok
-version: 0.32.3-1
-package: icoutils-0.32.3-1-x86_64.emperor.tar.zst, 71463 bytes, 11 files
-program: /usr/bin/extresso --version gives 13: Can't exec "which": No such file or directory at /usr/bin/extresso line 333.
-program: /usr/bin/genresscript --version gives 0: Can't exec "which": No such file or directory at /usr/bin/genresscript line 126.
-program: /usr/bin/icotool --version gives 0: icotool (icoutils) 0.32.3
-program: /usr/bin/wrestool --version gives 0: wrestool (icoutils) 0.32.3

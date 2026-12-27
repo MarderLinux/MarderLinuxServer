@@ -1,4 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: kgoldrunner-26.08.3-1-x86_64.emperor.tar.zst, 5874283 bytes, 201 files
-program: /usr/bin/kgoldrunner --version gives 6: 

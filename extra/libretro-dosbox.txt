@@ -119,6 +119,6 @@ In file included from libretro/dosbox.cpp:38:
       |                                      ^~~~~
 make: *** [Makefile.libretro:249: libretro/libretro.o] Error 1
 make: *** Waiting for unfinished jobs....
-make: *** [Makefile.libretro:249: libretro/dosbox.o] Error 1
 make: *** [Makefile.libretro:249: libretro/mixer-retro.o] Error 1
+make: *** [Makefile.libretro:249: libretro/dosbox.o] Error 1
 emperor-build: libretro-dosbox: build failed

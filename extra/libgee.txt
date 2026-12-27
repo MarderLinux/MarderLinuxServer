@@ -1,3 +1,0 @@
-status: ok
-version: 0.20.8-2
-package: libgee-0.20.8-2-x86_64.emperor.tar.zst, 360028 bytes, 7 files

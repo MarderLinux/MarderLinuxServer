@@ -1,6 +1,0 @@
-status: ok
-version: 1.8.1-1
-package: kommit-1.8.1-1-x86_64.emperor.tar.zst, 974871 bytes, 183 files
-program: /usr/bin/kommit --version gives 6: 
-program: /usr/bin/kommitdiff --version gives 134: /usr/bin/kommitdiff: line 2:     3 Aborted                    (core dumped) kommit diff "$@"
-program: /usr/bin/kommitmerge --version gives 134: /usr/bin/kommitmerge: line 2:     3 Aborted                    (core dumped) kommit merge "$@"

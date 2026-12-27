@@ -1,7 +1,0 @@
-status: failed
-version: 0.1.3-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-hyprland-qt-support is not installed

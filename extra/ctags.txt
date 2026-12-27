@@ -2,67 +2,67 @@ status: failed
 version: 6.2.1-1
 failed at: test in a clean system
 
- 1543 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_comment':
-peg/toml.c:1773:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 1773 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_basicString':
-peg/toml.c:2222:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 2222 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_mlBasicBody':
-peg/toml.c:2529:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 2529 |         int i;
-      |             ^
-peg/toml.c:2543:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 2543 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_mlbEscapedNl':
-peg/toml.c:2776:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 2776 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_literalString':
-peg/toml.c:2823:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 2823 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_mlLiteralBody':
-peg/toml.c:2984:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 2984 |         int i;
-      |             ^
-peg/toml.c:2998:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 2998 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_hexInt':
-peg/toml.c:3554:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 3554 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_octInt':
-peg/toml.c:3603:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 3603 |         int i;
-      |             ^
-peg/toml.c: In function 'pcc_evaluate_rule_binInt':
-peg/toml.c:3652:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
- 3652 |         int i;
-      |             ^
 peg/toml.c: In function 'pcc_evaluate_rule_zeroPrefixableInt':
 peg/toml.c:3816:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
  3816 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_ignoreRestOfStatement':
+peg/elm.c:5166:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 5166 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_multilineString':
+peg/elm.c:5203:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 5203 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_naiveIdentifier':
+peg/elm.c:5269:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 5269 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_upperStartIdentifier':
+peg/elm.c:5307:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 5307 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_lowerStartIdentifier':
+peg/elm.c:5354:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 5354 |         int i;
       |             ^
 peg/toml.c: In function 'pcc_evaluate_rule_arrayValues':
 peg/toml.c:4728:17: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
  4728 |             int i;
       |                 ^
+peg/elm.c: In function 'pcc_evaluate_rule_dottedIdentifier':
+peg/elm.c:5738:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 5738 |         int i;
+      |             ^
 peg/toml.c: In function 'pcc_evaluate_rule_wsCommentNewline':
 peg/toml.c:4784:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
  4784 |         int i;
       |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_oneLineString':
+peg/elm.c:6040:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 6040 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_delimitedComment':
+peg/elm.c:6538:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 6538 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_lineComment':
+peg/elm.c:6614:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 6614 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule__1_short':
+peg/elm.c:6643:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 6643 |         int i;
+      |             ^
+peg/elm.c: In function 'pcc_evaluate_rule_TLSS_short':
+peg/elm.c:6765:13: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 6765 |         int i;
+      |             ^
   CCLD     readtags
   CCLD     utiltest
   AR       libctags.a
-  CCLD     optscript
   CCLD     ctags
+  CCLD     optscript
   CCLD     mini-geany
 make[2]: Leaving directory '/build/work/ctags/build'
 Making all in man

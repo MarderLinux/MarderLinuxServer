@@ -8,9 +8,9 @@ make[3]: Entering directory '/build/work/ffcall/build/gnulib-lib'
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-lock.lo -MD -MP -MF glthread/.deps/libg
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-once.lo -MD -MP -MF glthread/.deps/libg
 /bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-threadlib.lo -MD -MP -MF glthread/.deps
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-threadlib.lo -MD -MP -MF glthread/.deps/libgnu_la-threadlib.Tpo -c glt
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-lock.lo -MD -MP -MF glthread/.deps/libgnu_la-lock.Tpo -c glthread/lock
 libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-once.lo -MD -MP -MF glthread/.deps/libgnu_la-once.Tpo -c glthread/once
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-threadlib.lo -MD -MP -MF glthread/.deps/libgnu_la-threadlib.Tpo -c glt
 mv -f glthread/.deps/libgnu_la-threadlib.Tpo glthread/.deps/libgnu_la-threadlib.Plo
 mv -f glthread/.deps/libgnu_la-once.Tpo glthread/.deps/libgnu_la-once.Plo
 mv -f glthread/.deps/libgnu_la-lock.Tpo glthread/.deps/libgnu_la-lock.Plo
@@ -32,8 +32,8 @@ gcc -E `if test false = true; then echo '-DASM_UNDERSCORE'; fi` -I./../common - 
 /bin/sh ../libtool --mode=compile gcc -I./../common  -O2 -pipe -c ./avcall-structcpy.c
 /bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./..  -O2 -pipe -c ./avcall-compat.c
 /bin/sh ../libtool --mode=compile gcc -x none -c avcall-x86_64.s
-libtool: compile:  gcc -I./../common -O2 -pipe -c ./avcall-structcpy.c  -fPIC -DPIC -o .libs/avcall-structcpy.o
 libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -c ./avcall-compat.c  -fPIC -DPIC -o .libs/avcall-compat.o
+libtool: compile:  gcc -I./../common -O2 -pipe -c ./avcall-structcpy.c  -fPIC -DPIC -o .libs/avcall-structcpy.o
 libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -fno-strict-aliasing -c ./avcall-libapi.c  -fPIC -DPIC -o .libs/avcall-libapi.o
 libtool: compile:  gcc -x none -c avcall-x86_64.s  -fPIC -DPIC -o .libs/avcall-x86_64.o
 rm -f avcall.lo avcall.o

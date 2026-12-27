@@ -24,8 +24,8 @@ make[3]: Entering directory '/build/work/isl26/build'
  /usr/bin/mkdir -p '/build/work/isl26/stage/usr/include/isl'
  /usr/bin/install -c -m 644 include/isl/stdint.h '/build/work/isl26/stage/usr/include/isl'
  /usr/bin/install -c -m 644 isl.pc '/build/work/isl26/stage/usr/lib/pkgconfig'
- /usr/bin/mkdir -p '/build/work/isl26/stage/usr/lib'
  /usr/bin/install -c -m 644 include/isl/cpp.h include/isl/typed_cpp.h include/isl/val_gmp.h include/isl/aff.h include/isl/aff_type.h include/isl/arg.h include/isl/ast.h include/isl/ast_type.h include/isl/ast_build.h include/isl/constraint.h include/isl/ctx.h include/isl/fixed_box.h include/isl/flow.h include/isl/id.h include/isl/id_type.h include/isl/id_to_ast_expr.h include/isl/id_to_id.h include
+ /usr/bin/mkdir -p '/build/work/isl26/stage/usr/lib'
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libisl.la '/build/work/isl26/stage/usr/lib'
  /usr/bin/install -c -m 644 include/isl/polynomial_type.h include/isl/printer.h include/isl/printer_type.h include/isl/schedule.h include/isl/schedule_node.h include/isl/schedule_type.h include/isl/set.h include/isl/set_type.h include/isl/space.h include/isl/space_type.h include/isl/stream.h include/isl/stride_info.h include/isl/union_map.h include/isl/union_map_type.h include/isl/union_set.h incl
 libtool: install: /usr/bin/install -c .libs/libisl.so.23.3.0 /build/work/isl26/stage/usr/lib/libisl.so.23.3.0

@@ -4,7 +4,10 @@ failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  libxml2 2.15.4-1
+1 packages, 0.7 MB to fetch at most
+Fetching libxml2 2.15.4-1
+Installing libxml2 2.15.4-1
 == sources
 == build
 The Meson build system

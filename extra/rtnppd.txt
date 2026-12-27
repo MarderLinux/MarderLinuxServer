@@ -4,13 +4,19 @@ failed at: build
 
 == check of the recipe
 == packages for building
+  icu 78.3-1
+  lz4 1.11.1-1
   pam 1.7.4-2
   tzdata 2026f-1
   postgresql 18.7-3
-3 packages, 9.3 MB to fetch at most
+5 packages, 23.8 MB to fetch at most
+Fetching icu 78.3-1
+Fetching lz4 1.11.1-1
 Fetching pam 1.7.4-2
 Fetching tzdata 2026f-1
 Fetching postgresql 18.7-3
+Installing icu 78.3-1
+Installing lz4 1.11.1-1
 Installing pam 1.7.4-2
 Installing tzdata 2026f-1
 Installing postgresql 18.7-3

@@ -1,4 +1,0 @@
-status: ok
-version: 2.0.0-1
-package: tilda-2.0.0-1-x86_64.emperor.tar.zst, 152380 bytes, 32 files
-program: /usr/bin/tilda --version gives 0: Tilda 2.0.0

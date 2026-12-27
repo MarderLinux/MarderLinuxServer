@@ -60,10 +60,10 @@ Options:
   python:		no
   swig:			no
   go:			no
-  pam:			no
+  pam:			Yes
   internal trace:	no
   link ssl with main:	no
-  alsa:			Yes
+  alsa:			no
   win32 sound:		no
   portaudio:		no
 
@@ -122,4 +122,3 @@ make[1]: *** [Makefile:551: all-recursive] Error 1
 make[1]: Leaving directory '/build/work/gensio/build'
 make: *** [Makefile:483: all] Error 2
 emperor-build: gensio: build failed
-

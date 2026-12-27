@@ -1,6 +1,0 @@
-status: ok
-version: 1.3.0-2
-package: yasm-1.3.0-2-x86_64.emperor.tar.zst, 775331 bytes, 39 files
-program: /usr/bin/vsyasm --version gives 0: yasm 1.3.0
-program: /usr/bin/yasm --version gives 0: yasm 1.3.0
-program: /usr/bin/ytasm --version gives 1: **Fatal**: Could not open input file

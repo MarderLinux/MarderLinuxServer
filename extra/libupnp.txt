@@ -1,3 +1,0 @@
-status: ok
-version: 1.18.5-1
-package: libupnp-1.18.5-1-x86_64.emperor.tar.zst, 262760 bytes, 37 files

@@ -57,13 +57,13 @@ In function 'xstrncpy',
 src/common.c:113:9: warning: 'strncpy' specified bound 9 equals destination size [-Wstringop-truncation]
   113 |         strncpy(dest, src, n);
       |         ^~~~~~~~~~~~~~~~~~~~~
+  CC       src/libstoken_la-sdtid.lo
 src/library.c: In function 'stoken_import_rcfile':
 src/library.c:358:33: warning: 'strncpy' specified bound 9 equals destination size [-Wstringop-truncation]
   358 |                                 strncpy(tmp.pin, ctx->cfg.rc_pin,
       |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
   359 |                                         MAX_PIN + 1);
       |                                         ~~~~~~~~~~~~
-  CC       src/libstoken_la-sdtid.lo
 src/securid.c: In function 'v3_derive_key':
 src/securid.c:487:17: warning: 'strncpy' output truncated before terminating nul copying as many bytes from a string as its length [-Wstringop-truncation]
   487 |                 strncpy(buf0, pass, pass_len);
@@ -71,11 +71,11 @@ src/securid.c:487:17: warning: 'strncpy' output truncated before terminating nul
 src/securid.c:473:31: note: length computed here
   473 |         int pass_len = pass ? strlen(pass) : 0;
       |                               ^~~~~~~~~~~~
+  CC       src/libstoken_la-compat.lo
 src/library.c: In function 'stoken_compute_tokencode':
 src/library.c:477:25: warning: 'strncpy' specified bound 9 equals destination size [-Wstringop-truncation]
   477 |                         strncpy(ctx->t->pin, pin, MAX_PIN + 1);
       |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-  CC       src/libstoken_la-compat.lo
   CC       src/libstoken_la-stc-nettle.lo
 In function 'v3_compute_hash',
     inlined from 'v3_decrypt_seed' at src/securid.c:624:2:

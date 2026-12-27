@@ -2,5 +2,5 @@ status: ok
 version: 3.1.1-1
 package: n2n-3.1.1-1-x86_64.emperor.tar.zst, 190226 bytes, 8 files
 program: /usr/bin/edge --version gives 0: /usr/bin/edge: unrecognized option '--version'
-program: /usr/bin/n2n-benchmark --version gives 13: Welcome to n2n v.3.1.1 for Linux
+program: /usr/bin/n2n-benchmark --version gives 141: Welcome to n2n v.3.1.1 for Linux
 program: /usr/bin/supernode --version gives 0: /usr/bin/supernode: unrecognized option '--version'

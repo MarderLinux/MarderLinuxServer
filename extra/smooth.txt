@@ -2,58 +2,58 @@ status: failed
 version: 0.9.10-1
 failed at: build
 
-make[5]: Leaving directory '/build/work/smooth/build/classes/gui/widgets/multi/menu'
-cd tree && make  && cd ..
-cd backends && make  && cd ..
-make[5]: Entering directory '/build/work/smooth/build/classes/gui/widgets/multi/tree'
 make[3]: Entering directory '/build/work/smooth/build/classes/threads/backends'
+cd backends && make  && cd ..
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/build/work/smooth/build/classes/gui/widgets/multi/menu'
+make[3]: Entering directory '/build/work/smooth/build/classes/system/backends'
+cd tree && make  && cd ..
+make[5]: Entering directory '/build/work/smooth/build/classes/gui/widgets/multi/tree'
+cd cocoa && make  && cd ..
 make[5]: Nothing to be done for 'all'.
 make[5]: Leaving directory '/build/work/smooth/build/classes/gui/window/backends/xlib'
 make[4]: Leaving directory '/build/work/smooth/build/classes/gui/window/backends'
 make[3]: Leaving directory '/build/work/smooth/build/classes/gui/window'
+make[4]: Entering directory '/build/work/smooth/build/classes/threads/backends/cocoa'
 cd xml && make  && cd ..
-cd backends && make  && cd ..
+cd cocoa && make  && cd .. && cd haiku && make  && cd ..
 make[2]: Entering directory '/build/work/smooth/build/classes/xml'
-make[3]: Entering directory '/build/work/smooth/build/classes/system/backends'
 make[5]: Nothing to be done for 'all'.
 make[5]: Leaving directory '/build/work/smooth/build/classes/gui/widgets/multi/tree'
-make[4]: Leaving directory '/build/work/smooth/build/classes/gui/widgets/multi'
-cd cocoa && make  && cd ..
-cd special && make  && cd ..
-make[4]: Entering directory '/build/work/smooth/build/classes/threads/backends/cocoa'
-make[4]: Entering directory '/build/work/smooth/build/classes/gui/widgets/special'
-cd cocoa && make  && cd .. && cd haiku && make  && cd ..
 make[4]: Entering directory '/build/work/smooth/build/classes/system/backends/cocoa'
-cd xul && make  && cd ..
-make[3]: Entering directory '/build/work/smooth/build/classes/xml/xul'
-make[4]: Nothing to be done for 'all'.
-make[4]: Leaving directory '/build/work/smooth/build/classes/gui/widgets/special'
+make[4]: Leaving directory '/build/work/smooth/build/classes/gui/widgets/multi'
+cd special && make  && cd ..
+make[4]: Entering directory '/build/work/smooth/build/classes/gui/widgets/special'
 make[4]: Nothing to be done for 'all'.
 make[4]: Leaving directory '/build/work/smooth/build/classes/threads/backends/cocoa'
-make[3]: Leaving directory '/build/work/smooth/build/classes/gui/widgets'
+cd xul && make  && cd ..
 cd posix && make  && cd ..
-make[2]: Leaving directory '/build/work/smooth/build/classes/gui'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/build/work/smooth/build/classes/system/backends/cocoa'
 make[4]: Entering directory '/build/work/smooth/build/classes/threads/backends/posix'
+make[3]: Entering directory '/build/work/smooth/build/classes/xml/xul'
+make[4]: Entering directory '/build/work/smooth/build/classes/system/backends/haiku'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/build/work/smooth/build/classes/gui/widgets/special'
+make[3]: Leaving directory '/build/work/smooth/build/classes/gui/widgets'
+make[2]: Leaving directory '/build/work/smooth/build/classes/gui'
 make[3]: Nothing to be done for 'all'.
 make[3]: Leaving directory '/build/work/smooth/build/classes/xml/xul'
 make[2]: Leaving directory '/build/work/smooth/build/classes/xml'
 make[4]: Nothing to be done for 'all'.
-make[4]: Leaving directory '/build/work/smooth/build/classes/system/backends/cocoa'
-make[4]: Entering directory '/build/work/smooth/build/classes/system/backends/haiku'
-make[4]: Nothing to be done for 'all'.
 make[4]: Leaving directory '/build/work/smooth/build/classes/threads/backends/posix'
 cd win32 && make  && cd ..
-make[4]: Entering directory '/build/work/smooth/build/classes/threads/backends/win32'
 make[4]: Nothing to be done for 'all'.
 make[4]: Leaving directory '/build/work/smooth/build/classes/system/backends/haiku'
 cd posix && make  && cd .. && cd threads && make  && cd ..
+make[4]: Entering directory '/build/work/smooth/build/classes/threads/backends/win32'
 make[4]: Entering directory '/build/work/smooth/build/classes/system/backends/posix'
 make[4]: Nothing to be done for 'all'.
 make[4]: Leaving directory '/build/work/smooth/build/classes/threads/backends/win32'
 make[3]: Leaving directory '/build/work/smooth/build/classes/threads/backends'
-make[2]: Leaving directory '/build/work/smooth/build/classes/threads'
 make[4]: Nothing to be done for 'all'.
 make[4]: Leaving directory '/build/work/smooth/build/classes/system/backends/posix'
+make[2]: Leaving directory '/build/work/smooth/build/classes/threads'
 make[4]: Entering directory '/build/work/smooth/build/classes/system/backends/threads'
 make[4]: Nothing to be done for 'all'.
 make[4]: Leaving directory '/build/work/smooth/build/classes/system/backends/threads'
@@ -84,9 +84,9 @@ make[2]: Entering directory '/build/work/smooth/build/tools/designer'
 make[2]: Entering directory '/build/work/smooth/build/tools/pciffmanager'
 make[2]: Entering directory '/build/work/smooth/build/tools/translator'
 make[2]: Nothing to be done for 'all'.
-make[2]: Leaving directory '/build/work/smooth/build/tools/designer'
-make[2]: Nothing to be done for 'all'.
 make[2]: Leaving directory '/build/work/smooth/build/tools/pciffmanager'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/smooth/build/tools/designer'
 make[2]: Nothing to be done for 'all'.
 make[2]: Leaving directory '/build/work/smooth/build/tools/translator'
 make[1]: Leaving directory '/build/work/smooth/build/tools'
@@ -97,16 +97,16 @@ cd test && make  && cd ..
 cd testkey && make  && cd ..
 cd xul && make  && cd ..
 make[2]: Entering directory '/build/work/smooth/build/samples/beatclock'
-make[2]: Entering directory '/build/work/smooth/build/samples/testkey'
 make[2]: Entering directory '/build/work/smooth/build/samples/test'
+make[2]: Entering directory '/build/work/smooth/build/samples/testkey'
 make[2]: Entering directory '/build/work/smooth/build/samples/xul'
+cd xul+cxx && make  && cd ..
 make[2]: Nothing to be done for 'all'.
 make[2]: Leaving directory '/build/work/smooth/build/samples/testkey'
 make[2]: Nothing to be done for 'all'.
 make[2]: Leaving directory '/build/work/smooth/build/samples/test'
 make[2]: Nothing to be done for 'all'.
 make[2]: Leaving directory '/build/work/smooth/build/samples/beatclock'
-cd xul+cxx && make  && cd ..
 make[3]: Entering directory '/build/work/smooth/build/samples/xul/xul+cxx'
 make[3]: Nothing to be done for 'all'.
 make[3]: Leaving directory '/build/work/smooth/build/samples/xul/xul+cxx'

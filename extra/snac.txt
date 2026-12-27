@@ -54,11 +54,11 @@ cc -O2 -pipe  -I/usr/include -c utils.c -o utils.o
 cc -O2 -pipe  -I/usr/include -c format.c -o format.o
 cc -O2 -pipe  -I/usr/include -c upgrade.c -o upgrade.o
 cc -O2 -pipe  -I/usr/include -c mastoapi.c -o mastoapi.o
-cc -O2 -pipe  -I/usr/include -c rss.c -o rss.o
 mastoapi.c: In function 'mastoapi_post_handler':
 mastoapi.c:3795:33: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
  3795 |                     char *ext = strrchr(fn, '.');
       |                                 ^~~~~~~
+cc -O2 -pipe  -I/usr/include -c rss.c -o rss.o
 cc -O2 -pipe -L/usr/lib *.o -lcurl -lcrypto  -pthread -o snac
 mkdir -p -m 755 /usr/bin
 install -m 755 snac /usr/bin/snac

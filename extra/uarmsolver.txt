@@ -34,7 +34,7 @@ to suppress it.
 -- Check for working CXX compiler: /usr/bin/c++ - skipped
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
--- Configuring done (0.5s)
+-- Configuring done (0.3s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -55,8 +55,8 @@ CMake Warning (unused-cli):
 [8/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Archive.cpp.o
 [9/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/stat.cpp.o
 [10/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Problem.cpp.o
-[11/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Setup.cpp.o
-[12/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Squash.cpp.o
+[11/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Squash.cpp.o
+[12/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/Setup.cpp.o
 [13/14] Building CXX object CMakeFiles/uARMSolver.dir/sources/uARMSolver.cpp.o
 [14/14] Linking CXX executable uARMSolver
 -- Install configuration: "Release"

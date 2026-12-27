@@ -25,27 +25,27 @@ In file included from /usr/include/openssl/x509.h:43,
 [60/89] Building C object tests/CMakeFiles/testhttp.dir/tap.c.o
 [61/89] Building C object tests/CMakeFiles/testtls.dir/tap.c.o
 [62/89] Building C object tests/CMakeFiles/testtls.dir/testtls.c.o
-[63/89] Building C object tests/CMakeFiles/teststring.dir/teststring.c.o
-[64/89] Building C object tests/CMakeFiles/testhttp.dir/testhttp.c.o
-[65/89] Building C object tests/CMakeFiles/testlog.dir/testlog.c.o
-[66/89] Building C object tests/CMakeFiles/teststring.dir/tap.c.o
-[67/89] Building C object tests/CMakeFiles/testjson.dir/testjson.c.o
-[68/89] Building C object tests/CMakeFiles/testlog.dir/tap.c.o
-[69/89] Building C object tests/CMakeFiles/testjsonschema.dir/testjsonschema.c.o
-[70/89] Building C object tests/CMakeFiles/testjson.dir/tap.c.o
-[71/89] Linking C executable tests/testpools
+[63/89] Building C object tests/CMakeFiles/testhttp.dir/testhttp.c.o
+[64/89] Building C object tests/CMakeFiles/teststring.dir/teststring.c.o
+[65/89] Building C object tests/CMakeFiles/teststring.dir/tap.c.o
+[66/89] Building C object tests/CMakeFiles/testlog.dir/testlog.c.o
+[67/89] Building C object tests/CMakeFiles/testlog.dir/tap.c.o
+[68/89] Building C object tests/CMakeFiles/testjson.dir/testjson.c.o
+[69/89] Building C object tests/CMakeFiles/testjson.dir/tap.c.o
+[70/89] Linking C executable tests/testpools
+[71/89] Building C object tests/CMakeFiles/testjsonschema.dir/testjsonschema.c.o
 [72/89] Linking C executable tests/testrealloc
 [73/89] Linking C executable tests/testacl
-[74/89] Linking C executable tests/testthreadpools
-[75/89] Building C object tests/CMakeFiles/testjsonschema.dir/tap.c.o
+[74/89] Building C object tests/CMakeFiles/testjsonschema.dir/tap.c.o
+[75/89] Linking C executable tests/testthreadpools
 [76/89] Linking C executable tests/testthreadmutex
-[77/89] Linking C executable tests/testtime
-[78/89] Linking C executable tests/testq
-[79/89] Linking C executable tests/testhash
+[77/89] Linking C executable tests/testhash
+[78/89] Linking C executable tests/testtime
+[79/89] Linking C executable tests/testq
 [80/89] Linking C executable tests/testsock
-[81/89] Linking C executable tests/testsock2
-[82/89] Linking C executable tests/testwebsock
-[83/89] Linking C executable tests/testwebsock2
+[81/89] Linking C executable tests/testwebsock2
+[82/89] Linking C executable tests/testsock2
+[83/89] Linking C executable tests/testwebsock
 [84/89] Linking C executable tests/testhttp
 [85/89] Linking C executable tests/testtls
 [86/89] Linking C executable tests/teststring
@@ -57,39 +57,39 @@ In file included from /usr/include/openssl/x509.h:43,
 -- Set non-toolchain portion of runtime path of "/build/work/libks/stage/usr/lib/libks2.so.2" to "/usr/lib"
 -- Installing: /build/work/libks/stage/usr/lib/libks2.so
 -- Installing: /build/work/libks/stage/usr/include/libks2/libks
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_tls.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_socket.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_pool.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_printf.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_config.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_uuid.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_log.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_ssl.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_hep.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_q.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_sb.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_base64.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_time.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_json_schema.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_threadmutex.h
 -- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_string.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_buffer.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_types.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_acl.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_atomic.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/kws.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_platform.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_json_check.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_printf.h
 -- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_json.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_metrics.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_dso.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_thread_pool.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_debug.h
--- Installing: /build/work/libks/stage/usr/include/libks2/libks/simclist.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_atomic.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_hep.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_json_check.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_json_schema.h
 -- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_utf8.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_dso.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/simclist.h
 -- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_hash.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_acl.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_platform.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_base64.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_metrics.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_buffer.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_pool.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_tls.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_threadmutex.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/kws.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_log.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_socket.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_thread_pool.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_q.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_config.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_types.h
 -- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_env.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_debug.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_ssl.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_sb.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_time.h
+-- Installing: /build/work/libks/stage/usr/include/libks2/libks/ks_uuid.h
 -- Installing: /build/work/libks/stage/usr/lib/pkgconfig/libks2.pc
 -- Installing: /build/work/libks/stage/usr/include/libks2/libks/cmake/ksutil.cmake
 -- Installing: /build/work/libks/stage/usr/include/libks2/libks/cmake/FindPCRE.cmake

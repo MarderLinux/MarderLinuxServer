@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 0.10.0-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-rpcbind is not installed
+package: unfs3-0.10.0-1-x86_64.emperor.tar.zst, 69207 bytes, 4 files
+program: /usr/bin/unfsd --version gives 1: /usr/bin/unfsd: invalid option -- '-'

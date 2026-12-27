@@ -2,4 +2,4 @@ status: ok
 version: 4.3.0-1
 package: mapplauncherd-4.3.0-1-x86_64.emperor.tar.zst, 102776 bytes, 17 files
 program: /usr/bin/invoker --version gives 1: /usr/bin/invoker: unrecognized option '--version'
-program: /usr/bin/single-instance --version gives 6: terminate called after throwing an instance of 'std::logic_error'
+program: /usr/bin/single-instance --version gives 134: terminate called after throwing an instance of 'std::logic_error'

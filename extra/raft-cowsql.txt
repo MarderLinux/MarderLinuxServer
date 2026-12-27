@@ -95,9 +95,9 @@ make[1]: Entering directory '/build/work/raft-cowsql/build'
  /usr/bin/mkdir -p '/build/work/raft-cowsql/stage/usr/lib/pkgconfig'
  /usr/bin/mkdir -p '/build/work/raft-cowsql/stage/usr/include/raft'
  /bin/sh ./libtool   --mode=install /usr/bin/install -c   libraft.la '/build/work/raft-cowsql/stage/usr/lib'
+ /usr/bin/install -c -m 644 include/raft.h '/build/work/raft-cowsql/stage/usr/include'
  /usr/bin/install -c -m 644 include/raft/fixture.h include/raft/uv.h '/build/work/raft-cowsql/stage/usr/include/raft'
  /usr/bin/install -c -m 644 raft.pc '/build/work/raft-cowsql/stage/usr/lib/pkgconfig'
- /usr/bin/install -c -m 644 include/raft.h '/build/work/raft-cowsql/stage/usr/include'
 libtool: install: /usr/bin/install -c .libs/libraft.so.0.0.0 /build/work/raft-cowsql/stage/usr/lib/libraft.so.0.0.0
 libtool: install: (cd /build/work/raft-cowsql/stage/usr/lib && { ln -s -f libraft.so.0.0.0 libraft.so.0 || { rm -f libraft.so.0 && ln -s libraft.so.0.0.0 libraft.so.0; }; })
 libtool: install: (cd /build/work/raft-cowsql/stage/usr/lib && { ln -s -f libraft.so.0.0.0 libraft.so || { rm -f libraft.so && ln -s libraft.so.0.0.0 libraft.so; }; })

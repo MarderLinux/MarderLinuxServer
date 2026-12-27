@@ -1,4 +1,4 @@
 status: ok
 version: 0.11-1
 package: qt6ct-0.11-1-x86_64.emperor.tar.zst, 202839 bytes, 18 files
-program: /usr/bin/qt6ct --version gives 6: 
+program: /usr/bin/qt6ct --version gives 134: 

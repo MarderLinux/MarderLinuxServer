@@ -1,7 +1,0 @@
-status: failed
-version: 0.20.2-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-libixion is not installed

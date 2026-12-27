@@ -1,4 +1,0 @@
-status: ok
-version: 0.8.0-1
-package: massif-visualizer-0.8.0-1-x86_64.emperor.tar.zst, 216805 bytes, 50 files
-program: /usr/bin/massif-visualizer --version gives 6: 

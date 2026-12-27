@@ -1,3 +1,124 @@
-status: ok
+status: failed
 version: 0.2.7-1
-package: yaml-0.2.7-1-x86_64.emperor.tar.zst, 69661 bytes, 4 files
+failed at: installation for the next recipes
+
+emitter.c:28:6: warning: value computed is not used [-Wunused-value]
+   28 |      && ((emitter->line_break == YAML_CR_BREAK ?                                \
+      |      ^~
+emitter.c:56:11: note: in expansion of macro 'PUT_BREAK'
+   56 |          (PUT_BREAK(emitter),                                                   \
+      |           ^~~~~~~~~
+emitter.c:2334:18: note: in expansion of macro 'WRITE_BREAK'
+ 2334 |             if (!WRITE_BREAK(emitter, string)) return 0;
+      |                  ^~~~~~~~~~~
+mv -f .deps/dumper.Tpo .deps/dumper.Plo
+mv -f .deps/scanner.Tpo .deps/scanner.Plo
+mv -f .deps/emitter.Tpo .deps/emitter.Plo
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe -no-undefined -release 0 -version-info 2:11:0  -o libyaml.la -rpath /usr/lib api.lo reader.lo scanner.lo parser.lo loader.lo writer.lo emitter.lo dumper.lo  
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/api.o .libs/reader.o .libs/scanner.o .libs/parser.o .libs/loader.o .libs/writer.o .libs/emitter.o .libs/dumper.o    -O2   -Wl,-soname -Wl,libyaml-0.so.2 -o .libs/libyaml-0.so.2.0.11
+libtool: link: (cd ".libs" && rm -f "libyaml-0.so.2" && ln -s "libyaml-0.so.2.0.11" "libyaml-0.so.2")
+libtool: link: (cd ".libs" && rm -f "libyaml.so" && ln -s "libyaml-0.so.2.0.11" "libyaml.so")
+libtool: link: ( cd ".libs" && rm -f "libyaml.la" && ln -s "../libyaml.la" "libyaml.la" )
+make[1]: Leaving directory '/build/work/yaml/build/src'
+Making all in .
+make[1]: Entering directory '/build/work/yaml/build'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/build/work/yaml/build'
+Making all in tests
+make[1]: Entering directory '/build/work/yaml/build/tests'
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT run-scanner.o -MD -MP -MF .deps/run-scanner.Tpo -c -o run-scanner.o run-scanner.c
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT run-parser.o -MD -MP -MF .deps/run-parser.Tpo -c -o run-parser.o run-parser.c
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT run-loader.o -MD -MP -MF .deps/run-loader.Tpo -c -o run-loader.o run-loader.c
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT run-emitter.o -MD -MP -MF .deps/run-emitter.Tpo -c -o run-emitter.o run-emitter.c
+mv -f .deps/run-scanner.Tpo .deps/run-scanner.Po
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT run-dumper.o -MD -MP -MF .deps/run-dumper.Tpo -c -o run-dumper.o run-dumper.c
+mv -f .deps/run-parser.Tpo .deps/run-parser.Po
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT example-reformatter.o -MD -MP -MF .deps/example-reformatter.Tpo -c -o example-reformatter.o example-reformatter.c
+mv -f .deps/example-reformatter.Tpo .deps/example-reformatter.Po
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT example-reformatter-alt.o -MD -MP -MF .deps/example-reformatter-alt.Tpo -c -o example-reformatter-alt.o example-reformatter-alt.c
+mv -f .deps/run-loader.Tpo .deps/run-loader.Po
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT example-deconstructor.o -MD -MP -MF .deps/example-deconstructor.Tpo -c -o example-deconstructor.o example-deconstructor.c
+mv -f .deps/run-emitter.Tpo .deps/run-emitter.Po
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT example-deconstructor-alt.o -MD -MP -MF .deps/example-deconstructor-alt.Tpo -c -o example-deconstructor-alt.o example-deconstructor-alt.c
+mv -f .deps/example-reformatter-alt.Tpo .deps/example-reformatter-alt.Po
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT run-parser-test-suite.o -MD -MP -MF .deps/run-parser-test-suite.Tpo -c -o run-parser-test-suite.o run-parser-test-suite.c
+mv -f .deps/run-dumper.Tpo .deps/run-dumper.Po
+gcc -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -O2 -pipe -MT run-emitter-test-suite.o -MD -MP -MF .deps/run-emitter-test-suite.Tpo -c -o run-emitter-test-suite.o run-emitter-test-suite.c
+mv -f .deps/run-parser-test-suite.Tpo .deps/run-parser-test-suite.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o run-scanner run-scanner.o ../src/libyaml.la 
+mv -f .deps/example-deconstructor-alt.Tpo .deps/example-deconstructor-alt.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o run-parser run-parser.o ../src/libyaml.la 
+mv -f .deps/run-emitter-test-suite.Tpo .deps/run-emitter-test-suite.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o run-loader run-loader.o ../src/libyaml.la 
+libtool: link: gcc -O2 -pipe -o .libs/run-scanner run-scanner.o  ../src/.libs/libyaml.so
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o run-emitter run-emitter.o ../src/libyaml.la 
+mv -f .deps/example-deconstructor.Tpo .deps/example-deconstructor.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o run-dumper run-dumper.o ../src/libyaml.la 
+libtool: link: gcc -O2 -pipe -o .libs/run-parser run-parser.o  ../src/.libs/libyaml.so
+libtool: link: gcc -O2 -pipe -o .libs/run-loader run-loader.o  ../src/.libs/libyaml.so
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o example-reformatter example-reformatter.o ../src/libyaml.la 
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o example-reformatter-alt example-reformatter-alt.o ../src/libyaml.la 
+libtool: link: gcc -O2 -pipe -o .libs/run-emitter run-emitter.o  ../src/.libs/libyaml.so
+libtool: link: gcc -O2 -pipe -o .libs/run-dumper run-dumper.o  ../src/.libs/libyaml.so
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o example-deconstructor example-deconstructor.o ../src/libyaml.la 
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o example-deconstructor-alt example-deconstructor-alt.o ../src/libyaml.la 
+libtool: link: gcc -O2 -pipe -o .libs/example-reformatter example-reformatter.o  ../src/.libs/libyaml.so
+libtool: link: gcc -O2 -pipe -o .libs/example-reformatter-alt example-reformatter-alt.o  ../src/.libs/libyaml.so
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o run-parser-test-suite run-parser-test-suite.o ../src/libyaml.la 
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -O2 -pipe   -o run-emitter-test-suite run-emitter-test-suite.o ../src/libyaml.la 
+libtool: link: gcc -O2 -pipe -o .libs/example-deconstructor example-deconstructor.o  ../src/.libs/libyaml.so
+libtool: link: gcc -O2 -pipe -o .libs/example-deconstructor-alt example-deconstructor-alt.o  ../src/.libs/libyaml.so
+libtool: link: gcc -O2 -pipe -o .libs/run-emitter-test-suite run-emitter-test-suite.o  ../src/.libs/libyaml.so
+libtool: link: gcc -O2 -pipe -o .libs/run-parser-test-suite run-parser-test-suite.o  ../src/.libs/libyaml.so
+make[1]: Leaving directory '/build/work/yaml/build/tests'
+Making install in include
+make[1]: Entering directory '/build/work/yaml/build/include'
+make[2]: Entering directory '/build/work/yaml/build/include'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/yaml/stage/usr/include'
+ /usr/bin/install -c -m 644  yaml.h '/build/work/yaml/stage/usr/include/.'
+make[2]: Leaving directory '/build/work/yaml/build/include'
+make[1]: Leaving directory '/build/work/yaml/build/include'
+Making install in src
+make[1]: Entering directory '/build/work/yaml/build/src'
+make[2]: Entering directory '/build/work/yaml/build/src'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/yaml/stage/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libyaml.la '/build/work/yaml/stage/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libyaml-0.so.2.0.11 /build/work/yaml/stage/usr/lib/libyaml-0.so.2.0.11
+libtool: install: (cd /build/work/yaml/stage/usr/lib && { ln -s -f libyaml-0.so.2.0.11 libyaml-0.so.2 || { rm -f libyaml-0.so.2 && ln -s libyaml-0.so.2.0.11 libyaml-0.so.2; }; })
+libtool: install: (cd /build/work/yaml/stage/usr/lib && { ln -s -f libyaml-0.so.2.0.11 libyaml.so || { rm -f libyaml.so && ln -s libyaml-0.so.2.0.11 libyaml.so; }; })
+libtool: install: /usr/bin/install -c .libs/libyaml.lai /build/work/yaml/stage/usr/lib/libyaml.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[2]: Leaving directory '/build/work/yaml/build/src'
+make[1]: Leaving directory '/build/work/yaml/build/src'
+Making install in .
+make[1]: Entering directory '/build/work/yaml/build'
+make[2]: Entering directory '/build/work/yaml/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/yaml/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 yaml-0.1.pc '/build/work/yaml/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/yaml/build'
+make[1]: Leaving directory '/build/work/yaml/build'
+Making install in tests
+make[1]: Entering directory '/build/work/yaml/build/tests'
+make[2]: Entering directory '/build/work/yaml/build/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/yaml/build/tests'
+make[1]: Leaving directory '/build/work/yaml/build/tests'
+/build/output/yaml-0.2.7-1-x86_64.emperor.tar.zst
+== test in a clean system
+  yaml 0.2.7-1
+1 packages, 0.0 MB to fetch at most
+Installing yaml 0.2.7-1
+Installed without conflicts.
+== installation for the next recipes
+  yaml 0.2.7-1
+1 packages, 0.0 MB to fetch at most
+emperor: /usr/include/yaml.h belongs to libyaml and yaml
+emperor: /usr/lib/libyaml-0.so.2 belongs to libyaml and yaml
+emperor: /usr/lib/libyaml-0.so.2.0.11 belongs to libyaml and yaml
+emperor: /usr/lib/libyaml.so belongs to libyaml and yaml
+emperor: /usr/lib/pkgconfig/yaml-0.1.pc belongs to libyaml and yaml
+emperor: nothing was changed

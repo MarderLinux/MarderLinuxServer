@@ -1,21 +1,5 @@
-status: failed
+status: ok
 version: 0.3.6-1
-failed at: sources
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30001 milliseconds
-curl: (28) Connection timed out after 30002 milliseconds
-cannot fetch https://audiofile.68k.org/audiofile-0.3.6.tar.gz
+package: audiofile-0.3.6-1-x86_64.emperor.tar.zst, 150029 bytes, 42 files
+program: /usr/bin/sfconvert --version gives 0: sfconvert: Audio File Library version 0.3.6
+program: /usr/bin/sfinfo --version gives 0: sfinfo: Audio File Library version 0.3.6

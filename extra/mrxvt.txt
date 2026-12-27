@@ -28,13 +28,6 @@ screen.c:3258:29: error: assignment to 'int (*)(void)' from incompatible pointer
 /usr/include/X11/Xlib.h:2342:12: note: 'XDrawImageString16' declared here
  2342 | extern int XDrawImageString16(
       |            ^~~~~~~~~~~~~~~~~~
-screen.c: In function 'rxvt_selection_request_by_sel':
-screen.c:4948:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
- 4948 |     if (x < 0 || x >= VT_WIDTH(r) || y < 0 || y >= VT_HEIGHT(r))
-      |     ^~
-screen.c:4951:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
- 4951 |         r->h->selection_request_time = tm;
-      |         ^
 tabbar.c: In function 'draw_string':
 tabbar.c:378:41: error: passing argument 13 of 'rxvt_draw_string_xft' from incompatible pointer type [-Wincompatible-pointer-types]
   378 |                         x, y, buf, len, XftDrawStringUtf8);
@@ -110,6 +103,13 @@ tabbar.c: In function 'rxvt_tabbar_draw_buttons':
 tabbar.c:1024:21: warning: variable 'frame' set but not used [-Wunused-but-set-variable=]
  1024 |     unsigned long   frame;
       |                     ^~~~~
+screen.c: In function 'rxvt_selection_request_by_sel':
+screen.c:4948:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 4948 |     if (x < 0 || x >= VT_WIDTH(r) || y < 0 || y >= VT_HEIGHT(r))
+      |     ^~
+screen.c:4951:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 4951 |         r->h->selection_request_time = tm;
+      |         ^
 tabbar.c: In function 'rxvt_tabbar_dispatcher':
 tabbar.c:1719:24: warning: variable 'y' set but not used [-Wunused-but-set-variable=]
  1719 |     register int    x, y, z, but;

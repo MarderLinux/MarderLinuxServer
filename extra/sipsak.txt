@@ -2,13 +2,6 @@ status: failed
 version: 0.9.8.1-1
 failed at: test in a clean system
 
-      |                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-src/header_f.c: In function 'increase_cseq':
-src/header_f.c:456:17: warning: 'strncpy' specified bound depends on the length of the source argument [-Wstringop-truncation]
-  456 |                 strncpy(backup, eol, (size_t)(strlen(eol)));
-      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-src/header_f.c:456:17: note: length computed here
-  456 |                 strncpy(backup, eol, (size_t)(strlen(eol)));
       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 src/header_f.c:457:40: warning: 'snprintf' output may be truncated before the last format character [-Wformat-truncation=]
   457 |                 snprintf(cs_s, 11, "%i ", cs);
@@ -40,6 +33,13 @@ src/header_f.c:474:25: warning: 'strncpy' output truncated before terminating nu
 src/header_f.c:474:25: note: length computed here
   474 |                         strncpy(cs_s, backup, strlen(backup));
       |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/helper.c: In function 'get_fqdn':
+src/helper.c:482:25: warning: 'strncpy' output may be truncated copying 64 bytes from a string of length 99 [-Wstringop-truncation]
+  482 |                         strncpy(buf, hname, FQDN_SIZE-1);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/helper.c:499:41: warning: 'strncpy' output may be truncated copying 64 bytes from a string of length 99 [-Wstringop-truncation]
+  499 |                                         strncpy(buf, hname, FQDN_SIZE-1);
+      |                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 depbase=`echo src/request.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
  gcc -DHAVE_CONFIG_H -I.     -O2 -pipe -Wall -fstack-protector  -MT src/request.o -MD -MP -MF $depbase.Tpo -c -o src/request.o src/request.c &&\
 mv -f $depbase.Tpo $depbase.Po

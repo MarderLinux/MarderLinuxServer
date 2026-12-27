@@ -1,4 +1,4 @@
 status: ok
 version: 26.08.3-1
 package: kmplot-26.08.3-1-x86_64.emperor.tar.zst, 3588245 bytes, 312 files
-program: /usr/bin/kmplot --version gives 6: 
+program: /usr/bin/kmplot --version gives 134: 

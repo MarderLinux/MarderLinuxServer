@@ -2,16 +2,12 @@ status: failed
 version: 1.0.2-1
 failed at: build
 
+stdio.c: In function 'sm_stdfdopen':
 stdio.c:404:1: warning: old-style function definition [-Wold-style-definition]
   404 | sm_stdfdopen(fp, info, flags, rpool)
       | ^~~~~~~~~~~~
-cc -O2 -I. -I../../include       -c -o strio.o strio.c
 cc -O2 -I. -I../../include       -c -o ungetc.o ungetc.c
 cc -O2 -I. -I../../include       -c -o vasprintf.o vasprintf.c
-vasprintf.c: In function 'sm_vasprintf':
-vasprintf.c:56:1: warning: old-style function definition [-Wold-style-definition]
-   56 | sm_vasprintf(str, fmt, ap)
-      | ^~~~~~~~~~~~
 strio.c: In function 'sm_strgrow':
 strio.c:61:1: warning: old-style function definition [-Wold-style-definition]
    61 | sm_strgrow(s, size)
@@ -64,6 +60,10 @@ ungetc.c: In function 'sm_io_ungetc':
 ungetc.c:96:1: warning: old-style function definition [-Wold-style-definition]
    96 | sm_io_ungetc(fp, timeout, c)
       | ^~~~~~~~~~~~
+vasprintf.c: In function 'sm_vasprintf':
+vasprintf.c:56:1: warning: old-style function definition [-Wold-style-definition]
+   56 | sm_vasprintf(str, fmt, ap)
+      | ^~~~~~~~~~~~
 cc -O2 -I. -I../../include       -c -o vfprintf.o vfprintf.c
 cc -O2 -I. -I../../include       -c -o vfscanf.o vfscanf.c
 cc -O2 -I. -I../../include       -c -o vprintf.o vprintf.c
@@ -75,7 +75,6 @@ vfprintf.c: In function 'sm_bprintf':
 vfprintf.c:98:1: warning: old-style function definition [-Wold-style-definition]
    98 | sm_bprintf(fp, fmt, ap)
       | ^~~~~~~~~~
-cc -O2 -I. -I../../include       -c -o vsnprintf.o vsnprintf.c
 vfprintf.c: In function 'sm_io_vfprintf':
 vfprintf.c:173:1: warning: old-style function definition [-Wold-style-definition]
   173 | sm_io_vfprintf(fp, timeout, fmt0, ap)
@@ -84,6 +83,7 @@ vfprintf.c: In function 'sm_find_arguments':
 vfprintf.c:828:1: warning: old-style function definition [-Wold-style-definition]
   828 | sm_find_arguments(fmt0, ap, argtable)
       | ^~~~~~~~~~~~~~~~~
+cc -O2 -I. -I../../include       -c -o vsnprintf.o vsnprintf.c
 vfprintf.c: In function 'sm_grow_type_table_x':
 vfprintf.c:1098:1: warning: old-style function definition [-Wold-style-definition]
  1098 | sm_grow_type_table_x(typetable, tablesize)

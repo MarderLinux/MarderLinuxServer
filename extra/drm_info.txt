@@ -1,21 +1,4 @@
-status: failed
+status: ok
 version: 2.11.0-1
-failed at: sources
-
-== check of the recipe
-== packages for building
-  json-c 0.19-1
-  hwdata 0.414-1
-  pciutils 3.15.0-1
-  scdoc 1.11.5-1
-4 packages, 2.2 MB to fetch at most
-Fetching json-c 0.19-1
-Fetching hwdata 0.414-1
-Fetching pciutils 3.15.0-1
-Fetching scdoc 1.11.5-1
-Installing json-c 0.19-1
-Installing hwdata 0.414-1
-Installing pciutils 3.15.0-1
-Installing scdoc 1.11.5-1
-== sources
-wrong checksum: https://gitlab.freedesktop.org/emersion/drm_info/-/archive/v2.11.0/drm_info-v2.11.0.tar.gz has 2c2ffe2711ea1e930e53222c0814c4536eeb6b2d33124e4bcccd67f5d2a83090
+package: drm_info-2.11.0-1-x86_64.emperor.tar.zst, 32140 bytes, 3 files
+program: /usr/bin/drm_info --version gives 0: /usr/bin/drm_info: invalid option -- '-'

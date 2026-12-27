@@ -41,7 +41,7 @@ configure: WARNING: unrecognized options: --disable-static
   Prefix.........: /usr
   Debug Build....: 
   C Compiler.....: gcc -O2 -pipe -std=c99  -D_DEFAULT_SOURCE=1
-  Linker.........:   -lpcap -lnet -lrt -lseccomp -lcap -lm 
+  Linker.........:   -lpcap -lnet -lrt -lcap -lm 
 
 make  all-recursive
 make[1]: Entering directory '/build/work/arping/build'
@@ -53,27 +53,27 @@ gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT unix
 gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT mock_libpcap.o -MD -MP -MF .deps/mock_libpcap.Tpo -c -o mock_libpcap.o mock_libpcap.c
 mv -f .deps/mock_libpcap.Tpo .deps/mock_libpcap.Po
 gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT mock_libnet.o -MD -MP -MF .deps/mock_libnet.Tpo -c -o mock_libnet.o mock_libnet.c
-mv -f .deps/fuzz_pingip.Tpo .deps/fuzz_pingip.Po
 mv -f .deps/unix.Tpo .deps/unix.Po
+mv -f .deps/fuzz_pingip.Tpo .deps/fuzz_pingip.Po
 gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT cast.o -MD -MP -MF .deps/cast.Tpo -c -o cast.o cast.c
 gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT seccomp.o -MD -MP -MF .deps/seccomp.Tpo -c -o seccomp.o seccomp.c
-mv -f .deps/mock_libnet.Tpo .deps/mock_libnet.Po
-gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT landlock.o -MD -MP -MF .deps/landlock.Tpo -c -o landlock.o landlock.c
 mv -f .deps/seccomp.Tpo .deps/seccomp.Po
+gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT landlock.o -MD -MP -MF .deps/landlock.Tpo -c -o landlock.o landlock.c
+mv -f .deps/mock_libnet.Tpo .deps/mock_libnet.Po
 gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT no_new_privs.o -MD -MP -MF .deps/no_new_privs.Tpo -c -o no_new_privs.o no_new_privs.c
-mv -f .deps/landlock.Tpo .deps/landlock.Po
-gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT findif_getifaddrs.o -MD -MP -MF .deps/findif_getifaddrs.Tpo -c -o findif_getifaddrs.o findif_getifaddrs.c
 mv -f .deps/no_new_privs.Tpo .deps/no_new_privs.Po
+gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT findif_getifaddrs.o -MD -MP -MF .deps/findif_getifaddrs.Tpo -c -o findif_getifaddrs.o findif_getifaddrs.c
+mv -f .deps/landlock.Tpo .deps/landlock.Po
 gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT fuzz_pingmac.o -MD -MP -MF .deps/fuzz_pingmac.Tpo -c -o fuzz_pingmac.o fuzz_pingmac.c
 mv -f .deps/fuzz_pingmac.Tpo .deps/fuzz_pingmac.Po
 gcc -DHAVE_CONFIG_H -I. -I..   -D_DEFAULT_SOURCE=1  -O2 -pipe -std=c99  -MT arping_main.o -MD -MP -MF .deps/arping_main.Tpo -c -o arping_main.o arping_main.c
 mv -f .deps/findif_getifaddrs.Tpo .deps/findif_getifaddrs.Po
-mv -f .deps/cast.Tpo .deps/cast.Po
 mv -f .deps/arping_main.Tpo .deps/arping_main.Po
+mv -f .deps/cast.Tpo .deps/cast.Po
 mv -f .deps/arping.Tpo .deps/arping.Po
-gcc  -O2 -pipe -std=c99    -o fuzz_pingip arping.o fuzz_pingip.o unix.o mock_libpcap.o mock_libnet.o cast.o seccomp.o landlock.o no_new_privs.o findif_getifaddrs.o -lpcap -lnet -lrt -lseccomp -lcap -lm 
-gcc  -O2 -pipe -std=c99    -o fuzz_pingmac arping.o fuzz_pingmac.o unix.o mock_libpcap.o mock_libnet.o cast.o seccomp.o landlock.o no_new_privs.o findif_getifaddrs.o -lpcap -lnet -lrt -lseccomp -lcap -lm 
-gcc  -O2 -pipe -std=c99    -o arping arping.o arping_main.o unix.o cast.o seccomp.o landlock.o no_new_privs.o findif_getifaddrs.o -lpcap -lnet -lrt -lseccomp -lcap -lm 
+gcc  -O2 -pipe -std=c99    -o fuzz_pingip arping.o fuzz_pingip.o unix.o mock_libpcap.o mock_libnet.o cast.o seccomp.o landlock.o no_new_privs.o findif_getifaddrs.o -lpcap -lnet -lrt -lcap -lm 
+gcc  -O2 -pipe -std=c99    -o fuzz_pingmac arping.o fuzz_pingmac.o unix.o mock_libpcap.o mock_libnet.o cast.o seccomp.o landlock.o no_new_privs.o findif_getifaddrs.o -lpcap -lnet -lrt -lcap -lm 
+gcc  -O2 -pipe -std=c99    -o arping arping.o arping_main.o unix.o cast.o seccomp.o landlock.o no_new_privs.o findif_getifaddrs.o -lpcap -lnet -lrt -lcap -lm 
 make[2]: Leaving directory '/build/work/arping/build/src'
 Making all in doc
 make[2]: Entering directory '/build/work/arping/build/doc'
@@ -120,5 +120,5 @@ Installing libpcap 1.11.1-1
 Installing arping 2.29-1
 Installed without conflicts.
 missing library: /usr/bin/arping
-/usr/bin/arping: error while loading shared libraries: libseccomp.so.2: cannot open shared object file: No such file or directory
+/usr/bin/arping: error while loading shared libraries: libcap.so.2: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

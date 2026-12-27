@@ -27,8 +27,8 @@ mon_gio.c: In function 'gio_wait_now':
 mon_gio.c:252:13: warning: variable 'result' set but not used [-Wunused-but-set-variable=]
   252 |         int result;
       |             ^~~~~~
-mv -f .deps/clsync-sync.Tpo .deps/clsync-sync.Po
 mv -f .deps/clsync-mon_gio.Tpo .deps/clsync-mon_gio.Po
+mv -f .deps/clsync-sync.Tpo .deps/clsync-sync.Po
 /bin/sh ./libtool  --tag=CC   --mode=link gcc -DREVISION=\"-release\" -DTHREADING_SUPPORT  -DINOTIFY_SUPPORT    -DGIO_SUPPORT -pthread -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid  -DBACKTRACE_SUPPORT -DCAPABILITIES_SUPPORT -DSECCOMP_SUPPORT -DGETMNTENT_SUPPORT -DUNSHARE_SUPPORT -DPIVOTROOT_OPT_SUPPORT   -DHL_LOCKS -flto=jobserver -O2 -pipe  -fst
 libtool: link: gcc -DREVISION=\"-release\" -DTHREADING_SUPPORT -DINOTIFY_SUPPORT -DGIO_SUPPORT -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -DBACKTRACE_SUPPORT -DCAPABILITIES_SUPPORT -DSECCOMP_SUPPORT -DGETMNTENT_SUPPORT -DUNSHARE_SUPPORT -DPIVOTROOT_OPT_SUPPORT -DHL_LOCKS -flto=jobserver -O2 -pipe -fstack-protector-all -Wall --param ssp-buffer-s
 make[2]: Leaving directory '/build/work/clsync/build'
@@ -62,8 +62,8 @@ make[2]: Entering directory '/build/work/clsync/build'
  /usr/bin/mkdir -p '/build/work/clsync/stage/usr/include/clsync'
  /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/doc/clsync'
  /usr/bin/mkdir -p '/build/work/clsync/stage/usr/share/man/man1'
- /usr/bin/install -c -m 644 clsync.h port-hacks.h configuration.h ctx.h error.h indexes.h malloc.h compilerflags.h '/build/work/clsync/stage/usr/include/clsync'
  /usr/bin/install -c -m 644 CONTRIB DEVELOPING LICENSE PROTOCOL README.md TODO '/build/work/clsync/stage/usr/share/doc/clsync'
+ /usr/bin/install -c -m 644 clsync.h port-hacks.h configuration.h ctx.h error.h indexes.h malloc.h compilerflags.h '/build/work/clsync/stage/usr/include/clsync'
  /usr/bin/mkdir -p '/build/work/clsync/stage/usr/bin'
  /usr/bin/install -c -m 644 man/man1/clsync.1 '/build/work/clsync/stage/usr/share/man/man1'
   /bin/sh ./libtool   --mode=install /usr/bin/install -c clsync '/build/work/clsync/stage/usr/bin'

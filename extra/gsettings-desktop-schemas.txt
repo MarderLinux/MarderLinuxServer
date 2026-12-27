@@ -1,3 +1,0 @@
-status: ok
-version: 51.0-1
-package: gsettings-desktop-schemas-51.0-1-x86_64.emperor.tar.zst, 1019692 bytes, 102 files

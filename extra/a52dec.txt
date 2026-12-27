@@ -13,7 +13,7 @@ curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
-curl: (28) Connection timed out after 30003 milliseconds
+curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds
 curl: (28) Connection timed out after 30002 milliseconds

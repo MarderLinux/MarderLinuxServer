@@ -1,3 +1,0 @@
-status: ok
-version: 49.0-1
-package: yelp-xsl-49.0-1-x86_64.emperor.tar.zst, 226505 bytes, 74 files

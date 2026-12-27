@@ -14,16 +14,16 @@ cc -std=c99 -pedantic -c -o .build/main.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -W
 cc -std=c99 -pedantic -c -o .build/linkify.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/linkify.c
 cc -std=c99 -pedantic -c -o .build/string.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/string.c
 cc -std=c99 -pedantic -c -o .build/utf8_chsize.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/utf8_chsize.c
+cc -std=c99 -pedantic -c -o .build/utf8_decode.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/utf8_decode.c
 src/main.c: In function 'parse_text':
 src/main.c:255:13: error: variable 'i' set but not used [-Werror=unused-but-set-variable=]
   255 |         int i = 0;
       |             ^
-cc -std=c99 -pedantic -c -o .build/utf8_decode.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/utf8_decode.c
 cc -std=c99 -pedantic -c -o .build/utf8_encode.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/utf8_encode.c
 cc -std=c99 -pedantic -c -o .build/utf8_fgetch.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/utf8_fgetch.c
 cc -std=c99 -pedantic -c -o .build/utf8_fputch.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/utf8_fputch.c
-cc -std=c99 -pedantic -c -o .build/util.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/util.c
 cc -std=c99 -pedantic -c -o .build/utf8_size.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/utf8_size.c
+cc -std=c99 -pedantic -c -o .build/util.o -O2 -pipe -DVERSION='"1.0.0"' -Wall -Wextra -Werror -Wno-unused-parameter -Iinclude src/util.c
 scdoc < scd2html.1.scd > scd2html.1
 sed -e 's:@prefix@:/usr:g' -e 's:@version@:1.0.0:g' < scd2html.pc.in > scd2html.pc
 cc1: all warnings being treated as errors

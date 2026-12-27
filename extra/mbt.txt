@@ -1,5 +1,0 @@
-status: ok
-version: 3.13-1
-package: mbt-3.13-1-x86_64.emperor.tar.zst, 384625 bytes, 16 files
-program: /usr/bin/mbt --version gives 0: mbt 3.13 (c) CLST, ILK and CLiPS 1998 - 2026.
-program: /usr/bin/mbtg --version gives 0: mbtg 3.13 (c) CLST, ILK and CLiPS 1998 - 2026.

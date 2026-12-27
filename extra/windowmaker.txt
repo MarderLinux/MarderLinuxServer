@@ -2,6 +2,20 @@ status: failed
 version: 0.96.0-1
 failed at: test in a clean system
 
+		l=`basename $n .mo`; \
+		/bin/sh /build/work/windowmaker/build/install-sh -d /build/work/windowmaker/stage/usr/share/locale/$l/LC_MESSAGES; \
+		/usr/bin/install -c -m 644 -m 644 $n /build/work/windowmaker/stage/usr/share/locale/$l/LC_MESSAGES/WPrefs.mo; \
+	fi; \
+done
+make[4]: Leaving directory '/build/work/windowmaker/build/WPrefs.app/po'
+make[3]: Leaving directory '/build/work/windowmaker/build/WPrefs.app/po'
+make[3]: Entering directory '/build/work/windowmaker/build/WPrefs.app'
+make[4]: Entering directory '/build/work/windowmaker/build/WPrefs.app'
+ /usr/bin/mkdir -p '/build/work/windowmaker/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/windowmaker/stage/usr/share/applications'
+ /usr/bin/mkdir -p '/build/work/windowmaker/stage/usr/share/WPrefs'
+ /usr/bin/install -c -m 644 WPrefs.desktop '/build/work/windowmaker/stage/usr/share/applications'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c WPrefs '/build/work/windowmaker/stage/usr/bin'
  /usr/bin/install -c -m 644 WPrefs.tiff WPrefs.xpm '/build/work/windowmaker/stage/usr/share/WPrefs'
 libtool: warning: '../WINGs/libWINGs.la' has not been installed in '/usr/lib'
 libtool: warning: '../WINGs/libWUtil.la' has not been installed in '/usr/lib'
@@ -104,21 +118,7 @@ Installing libxmu 1.3.1-1
 Installing libxrandr 1.5.5-1
 Installing windowmaker 0.96.0-1
 Installed without conflicts.
-missing library: /usr/bin/WPrefs
-/usr/bin/WPrefs: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
 missing program: /usr/bin/wkdemenu.pl needs /usr/bin/perl
 missing program: /usr/bin/wm-oldmenu2new needs /bin/sh
-missing library: /usr/bin/wmagnify
-/usr/bin/wmagnify: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/wmaker
-/usr/bin/wmaker: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
 missing program: /usr/bin/wmaker.inst needs /bin/sh
-missing library: /usr/bin/wmiv
-/usr/bin/wmiv: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/bin/wmsetbg
-/usr/bin/wmsetbg: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/lib/libWINGs.so.3.2.0
-/usr/lib/libWINGs.so.3.2.0: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
-missing library: /usr/lib/libwraster.so.6.1.0
-/usr/lib/libwraster.so.6.1.0: error while loading shared libraries: libXpm.so.4: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

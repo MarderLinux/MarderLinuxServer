@@ -1,6 +1,6 @@
 status: ok
 version: 1.8-1
-package: nmh-1.8-1-x86_64.emperor.tar.zst, 1336452 bytes, 189 files
+package: nmh-1.8-1-x86_64.emperor.tar.zst, 1336444 bytes, 189 files
 program: /usr/bin/ali --version gives 1: ali: Doesn't look like nmh is installed.  Run install-mh to do so.
 program: /usr/bin/anno --version gives 1: anno: Doesn't look like nmh is installed.  Run install-mh to do so.
 program: /usr/bin/burst --version gives 1: burst: Doesn't look like nmh is installed.  Run install-mh to do so.

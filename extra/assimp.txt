@@ -1,3 +1,0 @@
-status: ok
-version: 6.0.4-1
-package: assimp-6.0.4-1-x86_64.emperor.tar.zst, 4003642 bytes, 96 files

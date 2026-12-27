@@ -1,5 +1,0 @@
-status: ok
-version: 26.08.3-1
-package: kalgebra-26.08.3-1-x86_64.emperor.tar.zst, 1134950 bytes, 179 files
-program: /usr/bin/calgebra --version gives 1: 
-program: /usr/bin/kalgebramobile --version gives 6: 
