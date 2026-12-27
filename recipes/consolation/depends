@@ -1,0 +1,4 @@
+glibc
+libevdev
+libinput
+systemd-libs
