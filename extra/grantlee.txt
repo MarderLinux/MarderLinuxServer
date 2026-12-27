@@ -1,0 +1,124 @@
+status: failed
+version: 5.3.1-1
+failed at: build
+
+      |                    ^~~~~~~~
+[28/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/textprocessingmachine.cpp.o
+[29/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/template.cpp.o
+[30/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/templateloader.cpp.o
+[31/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/typeaccessors.cpp.o
+[32/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/variable.cpp.o
+[33/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/util.cpp.o
+[34/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablecontext.cpp.o
+[35/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablefilterexpression.cpp.o
+[36/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablenode.cpp.o
+[37/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablesafestring.cpp.o
+[38/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptableparser.cpp.o
+/build/work/grantlee/build/templates/scriptabletags/scriptableparser.cpp: In member function 'QList<QObject*> ScriptableParser::parse(QObject*, const QStringList&)':
+/build/work/grantlee/build/templates/scriptabletags/scriptableparser.cpp:62:25: warning: 'constexpr typename std::add_const<_Tp>::type& qAsConst(T&) [with T = Grantlee::NodeList; typename std::add_const<_Tp>::type = const Grantlee::NodeList]' is deprecated: Use std::as_const() instead. [-Wdeprecated-declarations]
+   62 |   for (auto n : qAsConst(nodeList)) {
+      |                 ~~~~~~~~^~~~~~~~~~
+In file included from /usr/include/qt6/QtCore/qforeach.h:12,
+                 from /usr/include/qt6/QtCore/qglobal.h:56,
+                 from /usr/include/qt6/QtCore/qnamespace.h:13,
+                 from /usr/include/qt6/QtCore/qobjectdefs.h:13,
+                 from /usr/include/qt6/QtCore/qobject.h:11,
+                 from /usr/include/qt6/QtCore/QObject:1,
+                 from /build/work/grantlee/build/templates/scriptabletags/scriptableparser.h:24,
+                 from /build/work/grantlee/build/templates/scriptabletags/scriptableparser.cpp:21:
+/usr/include/qt6/QtCore/qttypetraits.h:41:45: note: declared here
+   41 | constexpr typename std::add_const<T>::type &qAsConst(T &t) noexcept { return t; }
+      |                                             ^~~~~~~~
+[39/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptabletemplate.cpp.o
+/build/work/grantlee/build/templates/scriptabletags/scriptabletemplate.cpp: In member function 'QList<QObject*> ScriptableTemplate::nodeList() const':
+/build/work/grantlee/build/templates/scriptabletags/scriptabletemplate.cpp:42:25: warning: 'constexpr typename std::add_const<_Tp>::type& qAsConst(T&) [with T = Grantlee::NodeList; typename std::add_const<_Tp>::type = const Grantlee::NodeList]' is deprecated: Use std::as_const() instead. [-Wdeprecated-declarations]
+   42 |   for (auto n : qAsConst(nodeList)) {
+      |                 ~~~~~~~~^~~~~~~~~~
+In file included from /usr/include/qt6/QtCore/qforeach.h:12,
+                 from /usr/include/qt6/QtCore/qglobal.h:56,
+                 from /usr/include/qt6/QtCore/qnamespace.h:13,
+                 from /usr/include/qt6/QtCore/qobjectdefs.h:13,
+                 from /usr/include/qt6/QtCore/qobject.h:11,
+                 from /usr/include/qt6/QtCore/QObject:1,
+                 from /build/work/grantlee/build/templates/scriptabletags/scriptabletemplate.h:24,
+                 from /build/work/grantlee/build/templates/scriptabletags/scriptabletemplate.cpp:21:
+/usr/include/qt6/QtCore/qttypetraits.h:41:45: note: declared here
+   41 | constexpr typename std::add_const<T>::type &qAsConst(T &t) noexcept { return t; }
+      |                                             ^~~~~~~~
+[40/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablevariable.cpp.o
+[41/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptabletags.cpp.o
+[42/151] Building CXX object templates/lib/CMakeFiles/Grantlee_Templates.dir/__/scriptabletags/scriptablefilter.cpp.o
+/build/work/grantlee/build/templates/scriptabletags/scriptablefilter.cpp: In member function 'virtual QVariant ScriptableFilter::doFilter(const QVariant&, const QVariant&, bool) const':
+/build/work/grantlee/build/templates/scriptabletags/scriptablefilter.cpp:96:35: warning: 'bool QJSValue::isVariant() const' is deprecated: This might return unexpected results; consult documentation for more information [-Wdeprecated-declarations]
+   96 |   } else if (returnValue.isVariant()) {
+      |              ~~~~~~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/qt6/QtQml/QJSValue:1,
+                 from /build/work/grantlee/build/templates/scriptabletags/scriptablefilter.h:24,
+                 from /build/work/grantlee/build/templates/scriptabletags/scriptablefilter.cpp:21:
+/usr/include/qt6/QtQml/qjsvalue.h:86:10: note: declared here
+   86 |     bool isVariant() const;
+      |          ^~~~~~~~~
+[43/151] Linking CXX shared library templates/lib/libGrantlee_Templates.so.5.3.0
+[44/151] Building CXX object templates/tests/CMakeFiles/template_test_builtins.dir/template_test_builtins_autogen/mocs_compilation.cpp.o
+[45/151] Building CXX object templates/tests/CMakeFiles/template_test_builtins.dir/qrc_testresource.cpp.o
+[46/151] Building CXX object textdocument/lib/CMakeFiles/Grantlee_TextDocument.dir/mediawikimarkupbuilder.cpp.o
+[47/151] Building CXX object textdocument/lib/CMakeFiles/Grantlee_TextDocument.dir/texthtmlbuilder.cpp.o
+[48/151] Linking CXX shared library textdocument/lib/libGrantlee_TextDocument.so.5.3.0
+[49/151] Creating library symlink templates/lib/libGrantlee_Templates.so.5 templates/lib/libGrantlee_Templates.so
+[50/151] Creating library symlink textdocument/lib/libGrantlee_TextDocument.so.5 textdocument/lib/libGrantlee_TextDocument.so
+[51/151] Building CXX object templates/tests/CMakeFiles/template_test_builtins.dir/coverageobject.cpp.o
+[52/151] Linking CXX static library templates/tests/libtemplate_test_builtins.a
+[53/151] Automatic MOC for target grantlee_loadertags
+[54/151] Building CXX object textdocument/tests/CMakeFiles/textdocument_test_builtins.dir/textdocument_test_builtins_autogen/mocs_compilation.cpp.o
+[55/151] Automatic MOC for target grantlee_defaultfilters
+[56/151] Automatic MOC for target testsafestring_exec
+[57/151] Automatic MOC for target testbuiltins_exec
+[58/151] Building CXX object textdocument/tests/CMakeFiles/textdocument_test_builtins.dir/coverageobject.cpp.o
+[59/151] Linking CXX static library textdocument/tests/libtextdocument_test_builtins.a
+[60/151] Automatic MOC for target grantlee_i18ntags
+[61/151] Automatic MOC for target testloadertags_exec
+[62/151] Automatic MOC for target testdefaulttags_exec
+[63/151] Automatic MOC for target testcachingloader_exec
+[64/151] Automatic MOC for target testfilters_exec
+[65/151] Automatic MOC for target testgenerictypes_exec
+[66/151] Automatic MOC for target grantlee_defaulttags
+[67/151] Automatic MOC for target testgenericcontainers_exec
+[68/151] Automatic MOC for target testscriptabletags_exec
+[69/151] Automatic MOC for target htmlbuildertest_exec
+[70/151] Automatic MOC for target plainmarkupbuildertest_exec
+[71/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/loadertags.cpp.o
+[72/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/grantlee_loadertags_autogen/mocs_compilation.cpp.o
+[73/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/blockcontext.cpp.o
+[74/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/block.cpp.o
+[75/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/include.cpp.o
+[76/151] Building CXX object templates/loadertags/CMakeFiles/grantlee_loadertags.dir/extends.cpp.o
+[77/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/defaulttags.cpp.o
+FAILED: [code=1] templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/defaulttags.cpp.o 
+/usr/bin/c++ -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x050d00 -DQT_NO_CAST_FROM_ASCII -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_CAST_TO_ASCII -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_NO_URL_CAST_FROM_STRING -DQT_STRICT_ITERATORS -DQT_USE_QSTRINGBUILDER -Dgrantlee_defaulttags_EXPORTS -I/build/work/grantlee/build/build/templates/defaulttags -I/build/work/grantlee/build/templates/defaulttags -I/build/work/
+In file included from /build/work/grantlee/build/templates/defaulttags/defaulttags.h:26,
+                 from /build/work/grantlee/build/templates/defaulttags/defaulttags.cpp:21:
+/build/work/grantlee/build/templates/defaulttags/cycle.h:43:18: error: template-id not allowed for constructor in C++20 [-Wtemplate-id-cdtor]
+   43 |   RingIterator<T>() {}
+      |                  ^
+/build/work/grantlee/build/templates/defaulttags/cycle.h:43:18: note: remove the '< >'
+/build/work/grantlee/build/templates/defaulttags/cycle.h:45:18: error: template-id not allowed for constructor in C++20 [-Wtemplate-id-cdtor]
+   45 |   RingIterator<T>(const QList<T> &list)
+      |                  ^
+/build/work/grantlee/build/templates/defaulttags/cycle.h:45:18: note: remove the '< >'
+[78/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/grantlee_defaulttags_autogen/mocs_compilation.cpp.o
+FAILED: [code=1] templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/grantlee_defaulttags_autogen/mocs_compilation.cpp.o 
+/usr/bin/c++ -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x050d00 -DQT_NO_CAST_FROM_ASCII -DQT_NO_CAST_FROM_BYTEARRAY -DQT_NO_CAST_TO_ASCII -DQT_NO_DEBUG -DQT_NO_KEYWORDS -DQT_NO_URL_CAST_FROM_STRING -DQT_STRICT_ITERATORS -DQT_USE_QSTRINGBUILDER -Dgrantlee_defaulttags_EXPORTS -I/build/work/grantlee/build/build/templates/defaulttags -I/build/work/grantlee/build/templates/defaulttags -I/build/work/
+In file included from /build/work/grantlee/build/build/templates/defaulttags/grantlee_defaulttags_autogen/EWIEGA46WW/moc_cycle.cpp:9,
+                 from /build/work/grantlee/build/build/templates/defaulttags/grantlee_defaulttags_autogen/mocs_compilation.cpp:4:
+/build/work/grantlee/build/build/templates/defaulttags/grantlee_defaulttags_autogen/EWIEGA46WW/../../../../../templates/defaulttags/cycle.h:43:18: error: template-id not allowed for constructor in C++20 [-Wtemplate-id-cdtor]
+   43 |   RingIterator<T>() {}
+      |                  ^
+/build/work/grantlee/build/build/templates/defaulttags/grantlee_defaulttags_autogen/EWIEGA46WW/../../../../../templates/defaulttags/cycle.h:43:18: note: remove the '< >'
+/build/work/grantlee/build/build/templates/defaulttags/grantlee_defaulttags_autogen/EWIEGA46WW/../../../../../templates/defaulttags/cycle.h:45:18: error: template-id not allowed for constructor in C++20 [-Wtemplate-id-cdtor]
+   45 |   RingIterator<T>(const QList<T> &list)
+      |                  ^
+/build/work/grantlee/build/build/templates/defaulttags/grantlee_defaulttags_autogen/EWIEGA46WW/../../../../../templates/defaulttags/cycle.h:45:18: note: remove the '< >'
+[79/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/comment.cpp.o
+[80/151] Building CXX object templates/defaulttags/CMakeFiles/grantlee_defaulttags.dir/autoescape.cpp.o
+ninja: build stopped: subcommand failed.
+emperor-build: grantlee: build failed

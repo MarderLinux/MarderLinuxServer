@@ -1,0 +1,4 @@
+status: ok
+version: 3.8.9-1
+package: sakura-3.8.9-1-x86_64.emperor.tar.zst, 77265 bytes, 26 files
+program: /usr/bin/sakura --version gives 1: Cannot open display: 

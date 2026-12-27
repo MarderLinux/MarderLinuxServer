@@ -1,0 +1,12 @@
+status: failed
+version: 1.0.11-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+curl: (1) Protocol "http" disabled (in redirect)
+curl: (1) Protocol "http" disabled (in redirect)
+curl: (1) Protocol "http" disabled (in redirect)
+cannot fetch https://ftp.x.org/pub/individual/util/imake-1.0.11.tar.xz

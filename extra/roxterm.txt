@@ -1,0 +1,62 @@
+status: failed
+version: 3.18.3-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file version.sh
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Found Intl: built in to C library
+-- Internationalization (i18n) found:
+--  INTL_INCLUDE_DIRS: 
+--  INTL_LIBRARIES: 
+--  Version: 
+-- ROXTERM_VERSION: 3.18.3
+-- ROXTERM_DATE: 2026-12-27
+
+-- Found Gettext: /usr/bin/msgmerge (found version "1.0")
+-- Gettext found:
+--  Version: 1.0
+--  Languages for main translation: ca;de;es;fr;fr_BE;hu;pt;pt_BR;ru;uk
+-- Checking for modules 'gtk+-3.0>=3.22.0;dbus-1>=1.0;dbus-glib-1>=0.22'
+--   Found gtk+-3.0, version 3.24.52
+--   Found dbus-1, version 1.16.6
+--   Found dbus-glib-1, version 0.116
+-- Checking for module 'gmodule-export-2.0'
+--   Found gmodule-export-2.0, version 2.90.3
+-- Checking for modules 'vte-2.91>=0.52;libpcre2-8'
+--   Found vte-2.91, version 0.84.3
+--   Found libpcre2-8, version 10.50
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /build/work/roxterm/build/build
+[1/41] Generating hu/roxterm-config.1
+FAILED: [code=4] man/hu/roxterm-config.1 /build/work/roxterm/build/build/man/hu/roxterm-config.1 
+cd /build/work/roxterm/build/build/man && /usr/bin/xsltproc -o hu/roxterm-config.1 --novalid --param man.charmap.use.subset 0 http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl /build/work/roxterm/build/build/man/hu/roxterm-config.1.xml
+warning: failed to load external entity "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl"
+cannot parse http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl
+[2/41] Generating hu/roxterm.1
+FAILED: [code=4] man/hu/roxterm.1 /build/work/roxterm/build/build/man/hu/roxterm.1 
+cd /build/work/roxterm/build/build/man && /usr/bin/xsltproc -o hu/roxterm.1 --novalid --param man.charmap.use.subset 0 http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl /build/work/roxterm/build/build/man/hu/roxterm.1.xml
+warning: failed to load external entity "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl"
+cannot parse http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl
+[3/41] Generating gresources.c
+[4/41] Running utility command for po-compile
+Compiling ca.po de.po es.po fr.po fr_BE.po hu.po pt.po pt_BR.po ru.po uk.po
+ninja: build stopped: subcommand failed.
+emperor-build: roxterm: build failed

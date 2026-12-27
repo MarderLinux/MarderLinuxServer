@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kblackbox-26.08.3-1-x86_64.emperor.tar.zst, 728523 bytes, 124 files
+program: /usr/bin/kblackbox --version gives 134: 

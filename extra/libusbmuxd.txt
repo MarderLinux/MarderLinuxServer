@@ -1,0 +1,5 @@
+status: ok
+version: 2.1.1-1
+package: libusbmuxd-2.1.1-1-x86_64.emperor.tar.zst, 39890 bytes, 9 files
+program: /usr/bin/inetcat --version gives 0: inetcat 2.1.1
+program: /usr/bin/iproxy --version gives 0: iproxy 2.1.1

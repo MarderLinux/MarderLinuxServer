@@ -1,0 +1,4 @@
+status: ok
+version: 1.6.2-3
+package: chromaprint-1.6.2-3-x86_64.emperor.tar.zst, 78466 bytes, 9 files
+program: /usr/bin/fpcalc --version gives 2: ERROR: Unknown option --version

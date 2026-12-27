@@ -1,0 +1,4 @@
+status: ok
+version: 2.5.4-1
+package: ptex-2.5.4-1-x86_64.emperor.tar.zst, 433724 bytes, 16 files
+program: /usr/bin/ptxinfo --version gives 1: Usage: ptxinfo [options] file

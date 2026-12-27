@@ -1,0 +1,4 @@
+status: ok
+version: 2.7.0-2
+package: libplist-2.7.0-2-x86_64.emperor.tar.zst, 108931 bytes, 22 files
+program: /usr/bin/plistutil --version gives 0: plistutil 2.7.0

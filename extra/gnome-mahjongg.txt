@@ -1,0 +1,124 @@
+status: failed
+version: 51.2-1
+failed at: build
+
+tests/test-game.p/game.c:1448:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 1448 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_restart':
+tests/test-game.p/game.c:1527:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 1527 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_tile':
+tests/test-game.p/game.c:1562:14: warning: variable '_tmp3__length1' set but not used [-Wunused-but-set-variable=]
+ 1562 |         gint _tmp3__length1;
+      |              ^~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_remove_pair':
+tests/test-game.p/game.c:1648:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 1648 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_shuffle_remaining':
+tests/test-game.p/game.c:1814:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 1814 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c:1854:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 1854 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c:1909:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 1909 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_undo':
+tests/test-game.p/game.c:1956:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 1956 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_redo':
+tests/test-game.p/game.c:2001:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 2001 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_next_hint':
+tests/test-game.p/game.c:2063:25: warning: variable '_tmp12_' set but not used [-Wunused-but-set-variable=]
+ 2063 |                 Match** _tmp12_;
+      |                         ^~~~~~~
+tests/test-game.p/game.c:2060:25: warning: variable '_tmp10_' set but not used [-Wunused-but-set-variable=]
+ 2060 |                 Match** _tmp10_;
+      |                         ^~~~~~~
+tests/test-game.p/game.c:2058:25: warning: variable '_tmp7_' set but not used [-Wunused-but-set-variable=]
+ 2058 |                 Match** _tmp7_;
+      |                         ^~~~~~
+tests/test-game.p/game.c:2043:14: warning: variable '_tmp15__length1' set but not used [-Wunused-but-set-variable=]
+ 2043 |         gint _tmp15__length1;
+      |              ^~~~~~~~~~~~~~~
+tests/test-game.p/game.c:2039:17: warning: variable '_tmp14_' set but not used [-Wunused-but-set-variable=]
+ 2039 |         Match** _tmp14_;
+      |                 ^~~~~~~
+tests/test-game.p/game.c:2036:17: warning: variable '_tmp0_' set but not used [-Wunused-but-set-variable=]
+ 2036 |         Match** _tmp0_;
+      |                 ^~~~~~
+tests/test-game.p/game.c: In function 'game_create_tiles':
+tests/test-game.p/game.c:2249:46: warning: unused variable '_t_collection_size_' [-Wunused-variable]
+ 2249 |                                         gint _t_collection_size_ = 0;
+      |                                              ^~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c:2212:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 2212 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_choose_tile_pairs':
+tests/test-game.p/game.c:2433:38: warning: variable '_tmp7__length1' set but not used [-Wunused-but-set-variable=]
+ 2433 |                                 gint _tmp7__length1;
+      |                                      ^~~~~~~~~~~~~~
+tests/test-game.p/game.c:2398:17: warning: variable '_tmp2_' set but not used [-Wunused-but-set-variable=]
+ 2398 |         Match** _tmp2_;
+      |                 ^~~~~~
+tests/test-game.p/game.c:2396:14: warning: variable '_matches_size_' set but not used [-Wunused-but-set-variable=]
+ 2396 |         gint _matches_size_;
+      |              ^~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_find_matches':
+tests/test-game.p/game.c:2603:46: warning: unused variable '_match_collection_size_' [-Wunused-variable]
+ 2603 |                                         gint _match_collection_size_ = 0;
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c:2589:41: warning: variable '_tmp10_' set but not used [-Wunused-but-set-variable=]
+ 2589 |                                 Match** _tmp10_;
+      |                                         ^~~~~~~
+tests/test-game.p/game.c:2586:38: warning: variable '_submatches_size_' set but not used [-Wunused-but-set-variable=]
+ 2586 |                                 gint _submatches_size_;
+      |                                      ^~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c:2571:22: warning: unused variable '_t_collection_size_' [-Wunused-variable]
+ 2571 |                 gint _t_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_find_matches_for_tile':
+tests/test-game.p/game.c:2735:22: warning: unused variable '_t_collection_size_' [-Wunused-variable]
+ 2735 |                 gint _t_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_redraw_all_tiles':
+tests/test-game.p/game.c:2814:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 2814 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_complete':
+tests/test-game.p/game.c:3308:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 3308 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_can_shuffle':
+tests/test-game.p/game.c:3356:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 3356 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_can_redo':
+tests/test-game.p/game.c:3407:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 3407 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_all_tiles_unblocked':
+tests/test-game.p/game.c:3473:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 3473 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_n_tiles':
+tests/test-game.p/game.c:3510:16: warning: variable '_tmp0_' set but not used [-Wunused-but-set-variable=]
+ 3510 |         Tile** _tmp0_;
+      |                ^~~~~~
+tests/test-game.p/game.c: In function 'game_iterator_next':
+tests/test-game.p/game.c:3610:16: warning: variable '_tmp1_' set but not used [-Wunused-but-set-variable=]
+ 3610 |         Tile** _tmp1_;
+      |                ^~~~~~
+tests/test-game.p/game.c: In function 'game_iterator_get':
+tests/test-game.p/game.c:3626:14: warning: variable '_tmp1__length1' set but not used [-Wunused-but-set-variable=]
+ 3626 |         gint _tmp1__length1;
+      |              ^~~~~~~~~~~~~~
+ninja: build stopped: subcommand failed.
+emperor-build: gnome-mahjongg: build failed

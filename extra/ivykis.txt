@@ -1,0 +1,3 @@
+status: ok
+version: 0.43.2-1
+package: ivykis-0.43.2-1-x86_64.emperor.tar.zst, 62168 bytes, 92 files

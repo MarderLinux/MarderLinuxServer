@@ -1,0 +1,4 @@
+status: ok
+version: 50.0-1
+package: lightsoff-50.0-1-x86_64.emperor.tar.zst, 615567 bytes, 281 files
+program: /usr/bin/lightsoff --version gives 0: Lights Off 50.0

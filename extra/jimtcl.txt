@@ -1,0 +1,19 @@
+status: failed
+version: 0.83-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+patching file jim-readline.c
+Host System...x86_64-pc-linux-gnu
+Build System...x86_64-pc-linux-gnu
+C compiler... cc -O2 -pipe 
+C++ compiler... c++ -O2 -pipe 
+Build C compiler...cc
+Checking for stdlib.h...ok
+Error: Unknown option --static
+Try: 'configure --help' for options
+emperor-build: jimtcl: build failed

@@ -1,0 +1,110 @@
+status: failed
+version: 1.3.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+This needs newer versions of installed packages, so all packages are upgraded.
+  graphene 1.10.8-1
+  cairo 1.18.6-4 -> 1.18.6-3
+  fribidi 1.0.18-1
+  harfbuzz 15.2.0-1
+  pango 1.59.0-1
+  libjpeg-turbo 3.2.2-1
+  libtiff 4.7.2-1
+  shared-mime-info 2.5.1-1
+  gdk-pixbuf 2.44.8-1
+  libglvnd 1.7.1-1
+  libepoxy 1.5.10-1
+  libxfixes 6.0.2-1
+  libxi 1.8.4-1
+  libxinerama 1.1.6-1
+  xkeyboard-config 2.49-1
+  libxkbcommon 1.13.3-2
+  wayland 1.26.0-1
+  dbus 1.16.6-2
+  libxtst 1.2.6-1
+  at-spi2-core 2.62.2-1
+  libxcomposite 0.4.7-1
+  libxcursor 1.2.3-1
+  libxdamage 1.1.7-1
+  libxrandr 1.5.5-1
+  gtk4 4.24.2-2
+25 packages, 20.9 MB to fetch at most
+Fetching graphene 1.10.8-1
+Fetching cairo 1.18.6-3
+Fetching fribidi 1.0.18-1
+Fetching harfbuzz 15.2.0-1
+Fetching pango 1.59.0-1
+Fetching libjpeg-turbo 3.2.2-1
+Fetching libtiff 4.7.2-1
+Fetching shared-mime-info 2.5.1-1
+Fetching gdk-pixbuf 2.44.8-1
+Fetching libglvnd 1.7.1-1
+Fetching libepoxy 1.5.10-1
+Fetching libxfixes 6.0.2-1
+Fetching libxi 1.8.4-1
+Fetching libxinerama 1.1.6-1
+Fetching xkeyboard-config 2.49-1
+Fetching libxkbcommon 1.13.3-2
+Fetching wayland 1.26.0-1
+Fetching dbus 1.16.6-2
+Fetching libxtst 1.2.6-1
+Fetching at-spi2-core 2.62.2-1
+Fetching libxcomposite 0.4.7-1
+Fetching libxcursor 1.2.3-1
+Fetching libxdamage 1.1.7-1
+Fetching libxrandr 1.5.5-1
+Fetching gtk4 4.24.2-2
+Installing graphene 1.10.8-1
+Installing cairo 1.18.6-3
+Installing fribidi 1.0.18-1
+Installing harfbuzz 15.2.0-1
+Installing pango 1.59.0-1
+Installing libjpeg-turbo 3.2.2-1
+Installing libtiff 4.7.2-1
+Installing shared-mime-info 2.5.1-1
+Installing gdk-pixbuf 2.44.8-1
+Installing libglvnd 1.7.1-1
+Installing libepoxy 1.5.10-1
+Installing libxfixes 6.0.2-1
+Installing libxi 1.8.4-1
+Installing libxinerama 1.1.6-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing wayland 1.26.0-1
+Installing dbus 1.16.6-2
+Installing libxtst 1.2.6-1
+Installing at-spi2-core 2.62.2-1
+Installing libxcomposite 0.4.7-1
+Installing libxcursor 1.2.3-1
+Installing libxdamage 1.1.7-1
+Installing libxrandr 1.5.5-1
+Installing gtk4 4.24.2-2
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/gtk4-layer-shell/build
+Build dir: /build/work/gtk4-layer-shell/build/build
+Build type: native build
+Project name: gtk4-layer-shell
+Project version: 1.3.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gtk4 found: YES 4.24.2
+Run-time dependency wayland-client found: YES 1.26.0
+Run-time dependency wayland-server found: YES 1.26.0
+Run-time dependency wayland-scanner found: YES 1.26.0
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency wayland-protocols found: NO  (tried pkg-config)
+
+meson.build:34:20: ERROR: Dependency "wayland-protocols" not found (tried pkg-config)
+
+A full log can be found at /build/work/gtk4-layer-shell/build/build/meson-logs/meson-log.txt
+emperor-build: gtk4-layer-shell: build failed

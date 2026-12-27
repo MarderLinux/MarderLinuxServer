@@ -1,0 +1,59 @@
+status: failed
+version: 2.6.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libxfixes 6.0.2-1
+  libxcursor 1.2.3-1
+  libxft 2.3.9-1
+  libice 1.1.2-1
+  libsm 1.2.6-1
+  libxt 1.3.1-1
+  libxmu 1.3.1-1
+  libxpm 3.5.20-1
+  libxrandr 1.5.5-1
+9 packages, 0.7 MB to fetch at most
+Fetching libxfixes 6.0.2-1
+Fetching libxcursor 1.2.3-1
+Fetching libxft 2.3.9-1
+Fetching libice 1.1.2-1
+Fetching libsm 1.2.6-1
+Fetching libxt 1.3.1-1
+Fetching libxmu 1.3.1-1
+Fetching libxpm 3.5.20-1
+Fetching libxrandr 1.5.5-1
+Installing libxfixes 6.0.2-1
+Installing libxcursor 1.2.3-1
+Installing libxft 2.3.9-1
+Installing libice 1.1.2-1
+Installing libsm 1.2.6-1
+Installing libxt 1.3.1-1
+Installing libxmu 1.3.1-1
+Installing libxpm 3.5.20-1
+Installing libxrandr 1.5.5-1
+== sources
+== build
+libtoolize: putting auxiliary files in AC_CONFIG_AUX_DIR, '.'.
+libtoolize: copying file './ltmain.sh'
+libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
+libtoolize: copying file 'm4/libtool.m4'
+libtoolize: copying file 'm4/ltoptions.m4'
+libtoolize: copying file 'm4/ltsugar.m4'
+libtoolize: copying file 'm4/ltversion.m4'
+libtoolize: copying file 'm4/lt~obsolete.m4'
+configure.ac:36: warning: The macro 'AC_PROG_LIBTOOL' is obsolete.
+configure.ac:36: You should run autoupdate.
+m4/libtool.m4:100: AC_PROG_LIBTOOL is expanded from...
+configure.ac:36: the top level
+configure.ac:26: installing './compile'
+configure.ac:26: installing './config.guess'
+configure.ac:26: installing './config.sub'
+configure.ac:25: installing './install-sh'
+configure.ac:25: installing './missing'
+configure.ac:202: installing './tap-driver.sh'
+clients/mwm/Makefile.am: installing './depcomp'
+parallel-tests: installing './test-driver'
+configure.ac: installing './ylwrap'
+configure: error: invalid feature name: '/--without-'
+emperor-build: motif: build failed

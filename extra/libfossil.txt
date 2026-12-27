@@ -1,0 +1,124 @@
+status: failed
+version: 0.20260419.1145-1
+failed at: build
+
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_encode.o -MMD -MF bld/src_encode.d ./src/encode.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_event.o -MMD -MF bld/src_event.d ./src/event.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_foci.o -MMD -MF bld/src_foci.d ./src/foci.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_fs.o -MMD -MF bld/src_fs.d ./src/fs.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_forum.o -MMD -MF bld/src_forum.d ./src/forum.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_glob.o -MMD -MF bld/src_glob.d ./src/glob.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_io.o -MMD -MF bld/src_io.d ./src/io.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_leaf.o -MMD -MF bld/src_leaf.d ./src/leaf.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_list.o -MMD -MF bld/src_list.d ./src/list.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_lookslike.o -MMD -MF bld/src_lookslike.d ./src/lookslike.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_md5.o -MMD -MF bld/src_md5.d ./src/md5.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_merge.o -MMD -MF bld/src_merge.d ./src/merge.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_merge3.o -MMD -MF bld/src_merge3.d ./src/merge3.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_msg.o -MMD -MF bld/src_msg.d ./src/msg.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_popen.o -MMD -MF bld/src_popen.d ./src/popen.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_pq.o -MMD -MF bld/src_pq.d ./src/pq.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_repo.o -MMD -MF bld/src_repo.d ./src/repo.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_schema.o -MMD -MF bld/src_schema.d ./src/schema.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_search.o -MMD -MF bld/src_search.d ./src/search.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_sha1.o -MMD -MF bld/src_sha1.d ./src/sha1.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_sha3.o -MMD -MF bld/src_sha3.d ./src/sha3.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_sc.o -MMD -MF bld/src_sc.d ./src/sc.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_strftime.o -MMD -MF bld/src_strftime.d ./src/strftime.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_tag.o -MMD -MF bld/src_tag.d ./src/tag.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_ticket.o -MMD -MF bld/src_ticket.d ./src/ticket.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_udf.o -MMD -MF bld/src_udf.d ./src/udf.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_url.o -MMD -MF bld/src_url.d ./src/url.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_utf8.o -MMD -MF bld/src_utf8.d ./src/utf8.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_vfile.o -MMD -MF bld/src_vfile.d ./src/vfile.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_vpath.o -MMD -MF bld/src_vpath.d ./src/vpath.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_wiki.o -MMD -MF bld/src_wiki.d ./src/wiki.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_xfer.o -MMD -MF bld/src_xfer.d ./src/xfer.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_zip.o -MMD -MF bld/src_zip.d ./src/zip.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_ext_regexp.o -MMD -MF bld/src_ext_regexp.d ./src/ext_regexp.c
+Creating src/difftk_cstr.c from ./src/difftk.tcl...
+Creating src/schema_ckout_cstr.c from ./sql/checkout.sql...
+Creating src/schema_config_cstr.c from ./sql/config.sql...
+Creating src/schema_forum_cstr.c from ./sql/forum.sql...
+Creating src/schema_repo1_cstr.c from ./sql/repo-static.sql...
+Creating src/schema_repo2_cstr.c from ./sql/repo-transient.sql...
+Creating src/schema_ticket_cstr.c from ./sql/ticket.sql...
+Creating src/schema_ticket_reports_cstr.c from ./sql/ticket-reports.sql...
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -UDEBUG -DNDEBUG -DSQLITE_DQS=0 -DSQLITE_THREADSAFE=1 -DSQLITE_DEFAULT_MEMSTATUS=0 -DSQLITE_DEFAULT_WAL_SYNCHRONOUS=1 -DSQLITE_LIKE_DOESNT_MATCH_BLOBS -DSQLITE_OMIT_DECLTYPE -DSQLITE_OMIT_PROGRESS_CALLBACK -DSQLITE_OMIT_SHARED_CACHE -DSQLITE_OMIT_DEPRECATED -DSQLITE_OMIT_LOAD_EXTENSION -DSQLITE_MAX_EXPR_DEPTH=0 -DSQLITE_ENABLE_LOCKING_STYLE=0 -DS
+cc -c -o bld/f-apps_f-acat.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-acat.d ./f-apps/f-acat.c
+cc -c -o bld/f-apps_f-add.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-add.d ./f-apps/f-add.c
+cc -c -o bld/f-apps_f-adiff.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-adiff.d ./f-apps/f-adiff.c
+cc -c -o bld/f-apps_f-annotate.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-annotate.d ./f-apps/f-annotate.c
+cc -c -o bld/f-apps_f-aparse.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-aparse.d ./f-apps/f-aparse.c
+cc -c -o bld/f-apps_f-ci.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-ci.d ./f-apps/f-ci.c
+cc -c -o bld/f-apps_f-ciwoco.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-ciwoco.d ./f-apps/f-ciwoco.c
+cc -c -o bld/f-apps_f-clone.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-clone.d ./f-apps/f-clone.c
+cc -c -o bld/f-apps_f-co.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-co.d ./f-apps/f-co.c
+cc -c -o bld/f-apps_f-config.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-config.d ./f-apps/f-config.c
+extsrc/sqlite3.c: In function 'sqlite3Pragma':
+extsrc/sqlite3.c:145465:13: error: variable 'nIdx' set but not used [-Werror=unused-but-set-variable=]
+145465 |         int nIdx;                         /* Number of indexes on pTab */
+       |             ^~~~
+cc -c -o bld/f-apps_f-delta.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-delta.d ./f-apps/f-delta.c
+cc -c -o bld/f-apps_f-extract.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-extract.d ./f-apps/f-extract.c
+cc -c -o bld/f-apps_f-hash.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-hash.d ./f-apps/f-hash.c
+cc -c -o bld/f-apps_f-ls.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-ls.d ./f-apps/f-ls.c
+cc -c -o bld/f-apps_f-merge.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-merge.d ./f-apps/f-merge.c
+cc -c -o bld/f-apps_f-new.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-new.d ./f-apps/f-new.c
+cc -c -o bld/f-apps_f-open.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-open.d ./f-apps/f-open.c
+cc -c -o bld/f-apps_f-query.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-query.d ./f-apps/f-query.c
+cc -c -o bld/f-apps_f-rebuild.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-rebuild.d ./f-apps/f-rebuild.c
+cc -c -o bld/f-apps_f-rename.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-rename.d ./f-apps/f-rename.c
+cc -c -o bld/f-apps_f-repostat.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-repostat.d ./f-apps/f-repostat.c
+cc -c -o bld/f-apps_f-resolve.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-resolve.d ./f-apps/f-resolve.c
+cc -c -o bld/f-apps_f-revert.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-revert.d ./f-apps/f-revert.c
+cc -c -o bld/f-apps_f-rm.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-rm.d ./f-apps/f-rm.c
+cc -c -o bld/f-apps_f-status.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-status.d ./f-apps/f-status.c
+cc -c -o bld/f-apps_f-tag.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-tag.d ./f-apps/f-tag.c
+cc -c -o bld/f-apps_f-timeline.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-timeline.d ./f-apps/f-timeline.c
+cc -c -o bld/f-apps_f-update.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-update.d ./f-apps/f-update.c
+cc -c -o bld/f-apps_f-wiki.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-wiki.d ./f-apps/f-wiki.c
+cc -c -o bld/f-apps_f-zip.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-zip.d ./f-apps/f-zip.c
+cc -c -o bld/f-apps_f-event.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-event.d ./f-apps/f-event.c
+cc -c -o bld/f-apps_f-parseparty.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-parseparty.d ./f-apps/f-parseparty.c
+cc -c -o bld/f-apps_f-sanity.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-sanity.d ./f-apps/f-sanity.c
+cc -c -o bld/f-apps_f-sizeof.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-sizeof.d ./f-apps/f-sizeof.c
+cc -c -o bld/f-apps_f-_scratchpad.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-_scratchpad.d ./f-apps/f-_scratchpad.c
+cc -c -o bld/f-apps_f-import-blob.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-import-blob.d ./f-apps/f-import-blob.c
+cc -c -o bld/f-apps_f-_template.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-_template.d ./f-apps/f-_template.c
+cc -c -o bld/f-apps_f-test-canonical-name.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-canonical-name.d ./f-apps/f-test-canonical-name.c
+cc -c -o bld/f-apps_f-test-ckout-db-search.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-ckout-db-search.d ./f-apps/f-test-ckout-db-search.c
+cc -c -o bld/f-apps_f-test-ckout-has-changes.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-ckout-has-changes.d ./f-apps/f-test-ckout-has-changes.c
+cc -c -o bld/f-apps_f-test-cidiff.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-cidiff.d ./f-apps/f-test-cidiff.c
+cc -c -o bld/f-apps_f-test-ciwoco.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-ciwoco.d ./f-apps/f-test-ciwoco.c
+cc -c -o bld/f-apps_f-test-diff-builder.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-diff-builder.d ./f-apps/f-test-diff-builder.c
+cc -c -o bld/f-apps_f-test-filename-preferred-case.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-filename-preferred-case.d ./f-apps/f-test-filename-preferred-case.c
+cc -c -o bld/f-apps_f-test-line-diff.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-line-diff.d ./f-apps/f-test-line-diff.c
+cc -c -o bld/f-apps_f-test-merge3.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-merge3.d ./f-apps/f-test-merge3.c
+cc -c -o bld/f-apps_f-test-reserved-name-check.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-reserved-name-check.d ./f-apps/f-test-reserved-name-check.c
+cc -c -o bld/f-apps_f-test-url.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-url.d ./f-apps/f-test-url.c
+cc -c -o bld/f-apps_f-vdiff.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-vdiff.d -DHAS_NCURSES -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 ./f-apps/f-vdiff.c
+cc -c -o bld/f-apps_fsl-ncurses.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_fsl-ncurses.d -DHAS_NCURSES -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 ./f-apps/fsl-ncurses.c
+cc -c -o bld/f-apps_f-test-custom-builder.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -MMD -MF bld/f-apps_f-test-custom-builder.d -DHAS_NCURSES -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 ./f-apps/f-test-custom-builder.c
+TOPDIR="." /usr/bin/bash ./tools/make-amalgamation.bash --quiet -nc
+WARNING: this script Will Cause Grief when run multiple times in parallel (e.g. via make -j4).
+Generating libfossil-config.h...
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_difftk_cstr.o -MMD -MF bld/src_difftk_cstr.d ./src/difftk_cstr.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_schema_ckout_cstr.o -MMD -MF bld/src_schema_ckout_cstr.d ./src/schema_ckout_cstr.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_schema_config_cstr.o -MMD -MF bld/src_schema_config_cstr.d ./src/schema_config_cstr.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_schema_forum_cstr.o -MMD -MF bld/src_schema_forum_cstr.d ./src/schema_forum_cstr.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_schema_repo1_cstr.o -MMD -MF bld/src_schema_repo1_cstr.d ./src/schema_repo1_cstr.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_schema_repo2_cstr.o -MMD -MF bld/src_schema_repo2_cstr.d ./src/schema_repo2_cstr.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_schema_ticket_cstr.o -MMD -MF bld/src_schema_ticket_cstr.d ./src/schema_ticket_cstr.c
+cc -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include   -Iextsrc -c -o bld/src_schema_ticket_reports_cstr.o -MMD -MF bld/src_schema_ticket_reports_cstr.d ./src/schema_ticket_reports_cstr.c
+Generating libfossil.h...
+Generating libfossil.c...
+Generating libfossil++.hpp...
+Generating libfossil++.cpp...
+cc -c -o bld/fnc_error.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -I -I./extsrc  -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4   '-DFNC_VERSION=0.19'  '-DFNC_HASH=e773233e8a8387f57238243ab22378a31e0f7be02046ba96eb969b9980b00745'  '-DFNC_DATE=2025-07-12 10:35:21.947' -MMD -MF bld/fnc_error.d /build/work/libfossil/build/client/fnc
+cc -c -o bld/fnc_diff.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -I -I./extsrc  -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4   '-DFNC_VERSION=0.19'  '-DFNC_HASH=e773233e8a8387f57238243ab22378a31e0f7be02046ba96eb969b9980b00745'  '-DFNC_DATE=2025-07-12 10:35:21.947' -MMD -MF bld/fnc_diff.d /build/work/libfossil/build/client/fnc/d
+cc -c -o bld/fnc_reallocarray.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -I -I./extsrc  -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4   '-DFNC_VERSION=0.19'  '-DFNC_HASH=e773233e8a8387f57238243ab22378a31e0f7be02046ba96eb969b9980b00745'  '-DFNC_DATE=2025-07-12 10:35:21.947' -MMD -MF bld/fnc_reallocarray.d /build/work/libfossil/bu
+cc -c -o bld/fnc_fnc.o -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4  -I./include -Iextsrc  -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -I -I./extsrc  -Wall -Werror -fPIE -fPIC -DDEBUG -O0 -gdwarf-4   '-DFNC_VERSION=0.19'  '-DFNC_HASH=e773233e8a8387f57238243ab22378a31e0f7be02046ba96eb969b9980b00745'  '-DFNC_DATE=2025-07-12 10:35:21.947' -MMD -MF bld/fnc_fnc.d /build/work/libfossil/build/client/fnc/fnc
+cc1: all warnings being treated as errors
+make: *** [Makefile:323: bld/sqlite3-1.o] Error 1
+emperor-build: libfossil: build failed

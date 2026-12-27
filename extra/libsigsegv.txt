@@ -1,0 +1,3 @@
+status: ok
+version: 2.16-1
+package: libsigsegv-2.16-1-x86_64.emperor.tar.zst, 18057 bytes, 3 files

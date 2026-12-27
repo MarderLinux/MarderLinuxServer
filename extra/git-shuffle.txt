@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.0-1
+package: git-shuffle-1.0.0-1-x86_64.emperor.tar.zst, 18731 bytes, 4 files
+program: /usr/bin/git-shuffle --version gives 1: /usr/bin/git-shuffle: invalid option -- '-'

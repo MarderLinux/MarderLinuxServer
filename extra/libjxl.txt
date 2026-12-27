@@ -1,0 +1,8 @@
+status: ok
+version: 0.12.0-1
+package: libjxl-0.12.0-1-x86_64.emperor.tar.zst, 2288211 bytes, 35 files
+program: /usr/bin/cjxl --version gives 0: cjxl v0.12.0 [AVX3_DL,AVX2,SSE4,SSE2,unsupported but chosen: AVX3_SPR] {GNU 16.2.0}
+program: /usr/bin/djxl --version gives 0: djxl v0.12.0 [AVX3_DL,AVX2,SSE4,SSE2,unsupported but chosen: AVX3_SPR] {GNU 16.2.0}
+program: /usr/bin/jxlinfo --version gives 1: Failed to read file: --version
+program: /usr/bin/jxltran --version gives 1: Unknown argument: --version
+n

@@ -1,0 +1,86 @@
+status: failed
+version: 0.2.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  wayland-protocols 1.50-1
+1 packages, 0.2 MB to fetch at most
+Fetching wayland-protocols 1.50-1
+Installing wayland-protocols 1.50-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/gtk-session-lock/build
+Build dir: /build/work/gtk-session-lock/build/build
+Build type: native build
+Project name: gtk-session-lock
+Project version: 0.2.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gtk+-3.0 found: YES 3.24.52
+Run-time dependency wayland-client found: YES 1.26.0
+Run-time dependency wayland-server found: YES 1.26.0
+Run-time dependency wayland-scanner found: YES 1.26.0
+Run-time dependency wayland-protocols found: YES 1.50
+Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program vapigen found: YES (/usr/bin/vapigen)
+Program python3 found: YES (/usr/bin/python3)
+Build targets in project: 5
+NOTICE: Future-deprecated features used:
+ * 0.56.0: {'dependency.get_pkgconfig_variable'}
+
+gtk-session-lock 0.2.0
+
+  User defined options
+    buildtype    : release
+    libdir       : lib
+    libexecdir   : lib
+    localstatedir: /var
+    prefix       : /usr
+    sbindir      : bin
+    sysconfdir   : /etc
+    wrap_mode    : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `build'
+[1/13] Generating 'src/libgtk-session-lock.so.0.2.0.p/ext-session-lock-v1.c'
+Using "code" is deprecated - use private-code or public-code.
+See the help page for details.
+[2/13] Generating 'src/libgtk-session-lock.so.0.2.0.p/ext-session-lock-v1-client.h'
+[3/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/meson-generated_ext-session-lock-v1.c.o
+[4/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/api.c.o
+[5/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/custom-shell-surface.c.o
+[6/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/gtk-wayland.c.o
+[7/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/lock-surface.c.o
+../src/lock-surface.c: In function 'lock_surface_finalize':
+../src/lock-surface.c:107:18: warning: unused variable 'self' [-Wunused-variable]
+  107 |     LockSurface *self = (LockSurface *)super;
+      |                  ^~~~
+[8/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/session-lock.c.o
+../src/session-lock.c: In function 'session_lock_lock_handle_locked':
+../src/session-lock.c:150:74: warning: unused parameter 'lock_obj' [-Wunused-parameter]
+  150 | session_lock_lock_handle_locked (void *data, struct ext_session_lock_v1 *lock_obj)
+      |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+../src/session-lock.c: In function 'session_lock_lock_handle_finished':
+../src/session-lock.c:157:76: warning: unused parameter 'lock_obj' [-Wunused-parameter]
+  157 | session_lock_lock_handle_finished (void *data, struct ext_session_lock_v1 *lock_obj)
+      |                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+[9/13] Compiling C object src/libgtk-session-lock.so.0.2.0.p/gtk-priv-access.c.o
+[10/13] Linking target src/libgtk-session-lock.so.0.2.0
+[11/13] Generating src/GtkSessionLock-0.1.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] src/GtkSessionLock-0.1.gir 
+env PKG_CONFIG_PATH=/build/work/gtk-session-lock/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=GtkSessionLock --nsversion=0.1 --warn-all --output src/GtkSessionLock-0.1.gir --c-include=gtk-session-lock/gtk-session-lock.h -I/build/work/gtk-session-lock/build/src -I/build/work/gtk-session-lock/build/build/
+Couldn't find include 'Gtk-3.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+ninja: build stopped: subcommand failed.
+emperor-build: gtk-session-lock: build failed

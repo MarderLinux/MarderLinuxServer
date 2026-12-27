@@ -1,0 +1,5 @@
+status: ok
+version: 5.16.6-1
+package: telepathy-mission-control-5.16.6-1-x86_64.emperor.tar.zst, 229116 bytes, 47 files
+program: /usr/bin/mc-tool --version gives 255: Error: Unknown command.
+program: /usr/bin/mc-wait-for-name --version gives 64: ** Message: 02:45:05.873: Unknown option --version

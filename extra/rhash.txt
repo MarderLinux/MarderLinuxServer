@@ -1,0 +1,6 @@
+status: ok
+version: 1.4.7-2
+package: rhash-1.4.7-2-x86_64.emperor.tar.zst, 62252 bytes, 6 files
+package: rhash-doc-1.4.7-2-x86_64.emperor.tar.zst, 6186 bytes, 2 files
+package: rhash-libs-1.4.7-2-x86_64.emperor.tar.zst, 152583 bytes, 2 files
+program: /usr/bin/rhash --version gives 0: RHash v1.4.7

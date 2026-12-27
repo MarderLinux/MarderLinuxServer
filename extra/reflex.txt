@@ -1,0 +1,5 @@
+status: ok
+version: 20260131-1
+package: reflex-20260131-1-x86_64.emperor.tar.zst, 122091 bytes, 5 files
+program: /usr/bin/reflex --version gives 0: /usr/bin/reflex version 2.5.4 (20260131)
+flex/reflex-20260131.tgz has 812b74f925ec89e1b6b49f4528cb3438da65067223e07464f5d67c82fead9111

@@ -1,0 +1,15 @@
+status: ok
+version: 0.15.0-1
+package: pilot-link-0.15.0-1-x86_64.emperor.tar.zst, 388186 bytes, 99 files
+program: /usr/bin/pilot-addresses --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-clip --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-contacts --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-csd --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-debugsh --version gives 255: Unable to connect
+program: /usr/bin/pilot-dedupe --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-dlpsh --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-file --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-foto --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-foto-treo600 --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-foto-treo650 --version gives 0:    DEPRECATED: The application is calling print_splash()
+program: /usr/bin/pilot-getram --version gives 0:    DEPRECATED: The application is calling print_splash()

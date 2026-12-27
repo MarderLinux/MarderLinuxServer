@@ -1,0 +1,10 @@
+status: ok
+version: 2.3.0-1
+package: libcdio-2.3.0-1-x86_64.emperor.tar.zst, 296472 bytes, 67 files
+program: /usr/bin/cd-drive --version gives 100: cd-drive version 2.3.0 x86_64-pc-linux-gnu
+program: /usr/bin/cd-info --version gives 100: cd-info version 2.3.0 x86_64-pc-linux-gnu
+program: /usr/bin/cd-read --version gives 100: cd-read version 2.3.0
+program: /usr/bin/cdda-player --version gives 1: /usr/bin/cdda-player: invalid option -- '-'
+program: /usr/bin/iso-info --version gives 100: iso-info version 2.3.0 x86_64-pc-linux-gnu
+program: /usr/bin/iso-read --version gives 100: iso-read version 2.3.0 x86_64-pc-linux-gnu
+program: /usr/bin/mmc-tool --version gives 100: mmc-tool version 2.3.0

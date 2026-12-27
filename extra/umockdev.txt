@@ -1,0 +1,73 @@
+status: failed
+version: 0.20.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libpcap 1.11.1-1
+1 packages, 0.2 MB to fetch at most
+Fetching libpcap 1.11.1-1
+Installing libpcap 1.11.1-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/umockdev/build
+Build dir: /build/work/umockdev/build/build
+Build type: native build
+Project name: umockdev
+Project version: 0.20.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Vala compiler for the host machine: valac (valac 0.56.19)
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+meson.build:9: WARNING: Consider using the built-in option for language standard version instead of using "-std=gnu11".
+Program g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Compiler for C supports arguments -Wno-error=discarded-qualifiers: YES 
+Compiler for C supports arguments -Wno-error=pointer-to-int-cast: YES 
+Compiler for C supports arguments -Wno-error=incompatible-pointer-types: YES 
+Compiler for C supports arguments -Wno-error=pointer-sign: YES 
+Compiler for C supports arguments -Wno-unused-but-set-variable: YES 
+Compiler for C supports arguments -Wno-unused-function: YES 
+Compiler for C supports arguments -Wno-unused-label: YES 
+Compiler for C supports arguments -Wno-unused-value: YES 
+Compiler for C supports arguments -Wno-unused-variable: YES 
+Checking for function "__fxstatat" : NO 
+Checking for function "openat64" : NO 
+Checking for function "open_tree" : YES 
+Library dl found: YES
+Library libselinux found: NO
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gobject-2.0 found: YES 2.90.3
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency gio-unix-2.0 found: YES 2.90.3
+Run-time dependency libudev found: YES 263
+Run-time dependency libpcap found: YES 1.11.1
+Library pthread found: YES
+Found CMake: /usr/bin/cmake (4.5.2)
+Run-time dependency gudev-1.0 found: NO  (tried pkg-config and cmake)
+Program python3 found: YES (/usr/bin/python3)
+Library posix found: YES
+Library linux found: YES
+Library linux_fixes found: YES
+Library glibc found: YES
+Library udev found: YES
+Library util found: YES
+Library config found: YES
+Library ioctl found: YES
+Library selinux found: YES
+Library assertions found: YES
+Checking if "ioctl request parameter type is int" compiles: NO 
+meson.build:165: WARNING: Project does not target a minimum version but uses feature deprecated since '1.11.0': passing more than one argument to install_dir. use the install_vala_* arguments instead
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Configuring config.h using configuration
+Configuring version.xml using configuration
+docs/reference/meson.build:9: WARNING: Project does not target a minimum version but uses feature deprecated since '0.56.0': meson.build_root. use meson.project_build_root() or meson.global_build_root() instead.
+Program gtkdoc-scan found: NO
+
+docs/reference/meson.build:7:6: ERROR: Program 'gtkdoc-scan' not found or not executable
+
+A full log can be found at /build/work/umockdev/build/build/meson-logs/meson-log.txt
+emperor-build: umockdev: build failed

@@ -1,0 +1,124 @@
+status: failed
+version: 0.2.9-1
+failed at: build
+
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for shl_load... no
+checking for shl_load in -ldld... no
+checking for dlopen... yes
+checking whether a program can dlopen itself... yes
+checking whether a statically linked program can dlopen itself... no
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for VALGRIND... no
+configure: Using Farstream source release as package name
+configure: Using Unknown package origin as package origin
+configure: Using /usr/lib/gst-install-plugins-helper as plugin install helper
+checking for NICE... yes
+checking whether byte ordering is bigendian... no
+checking for gcc... (cached) gcc
+checking whether we are using the GNU C compiler... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to accept ISO C89... (cached) none needed
+checking whether gcc understands -c and -o together... (cached) yes
+checking dependency style of gcc... (cached) gcc3
+checking for valgrind... no
+checking for gobject-introspection... yes
+checking for gtkdoc-check... no
+checking for gtkdoc-rebase... no
+checking for gtkdoc-mkpdf... no
+checking whether to build gtk-doc documentation... no
+checking for python... /usr/bin/python
+checking for python version... 3.1
+checking for python platform... linux
+checking for python script directory... ${prefix}/lib/python3.14/site-packages
+checking for python extension module directory... ${exec_prefix}/lib/python3.14/site-packages
+checking whether to build plugin documentation... no (gtk-doc disabled or not available)
+checking for library containing strerror... none required
+checking for ANSI C header files... (cached) yes
+checking malloc.h usability... yes
+checking malloc.h presence... yes
+checking for malloc.h... yes
+checking for struct ip_mreqn.imr_ifindex... yes
+checking for GLIB... yes
+checking for glib-genmarshal... /usr/bin/glib-genmarshal (from pkg-config path)
+checking for glib-mkenums... /usr/bin/glib-mkenums
+checking for GIO... yes
+checking for GIO_UNIX... yes
+checking for GST... yes
+configure: using GStreamer tools in /usr/bin
+configure: using GStreamer plug-ins in /usr/lib/gstreamer-1.0
+checking for GST_BASE... yes
+checking for GST_CHECK... yes
+checking for GST_PLUGINS_BASE... yes
+configure: using GStreamer Base Plugins in /usr/lib/gstreamer-1.0
+configure: Using /usr/lib/gstreamer-1.0 as the plugin install location
+checking to see if compiler understands -Wall... yes
+checking to see if compiler understands -Wdeclaration-after-statement... yes
+checking to see if compiler understands -Wvla... yes
+checking to see if compiler understands -Wpointer-arith... yes
+configure: set WARNING_CFLAGS to  -Wall -Wdeclaration-after-statement -Wvla -Wpointer-arith
+configure: set ERROR_CFLAGS to 
+checking for getifaddrs... yes
+checking for GUPNP... no
+checking whether to build static plugins or not... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating farstream.pc
+config.status: creating farstream-uninstalled.pc
+config.status: creating common/Makefile
+config.status: creating common/m4/Makefile
+config.status: creating common-modified/Makefile
+config.status: creating gst/Makefile
+config.status: creating gst/fsrawconference/Makefile
+config.status: creating gst/fsrtpconference/Makefile
+config.status: creating gst/fsvideoanyrate/Makefile
+config.status: creating gst/fsrtpxdata/Makefile
+config.status: creating farstream/Makefile
+config.status: creating transmitters/Makefile
+config.status: creating transmitters/rawudp/Makefile
+config.status: creating transmitters/multicast/Makefile
+config.status: creating transmitters/nice/Makefile
+config.status: creating transmitters/shm/Makefile
+config.status: creating tests/Makefile
+config.status: creating tests/check/Makefile
+config.status: creating tests/rtp/Makefile
+config.status: creating examples/Makefile
+config.status: creating examples/gui/Makefile
+config.status: creating examples/commandline/Makefile
+config.status: creating docs/Makefile
+config.status: creating docs/libs/Makefile
+config.status: creating docs/plugins/Makefile
+config.status: creating docs/version.entities
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-recursive
+make[1]: Entering directory '/build/work/farstream/build'
+Making all in farstream
+make[2]: Entering directory '/build/work/farstream/build/farstream'
+ cd .. && /bin/sh /build/work/farstream/build/missing automake-1.16 --gnu farstream/Makefile
+/build/work/farstream/build/missing: line 81: automake-1.16: command not found
+WARNING: 'automake-1.16' is missing on your system.
+         You should only need it if you modified 'Makefile.am' or
+         'configure.ac' or m4 files included by 'configure.ac'.
+         The 'automake' program is part of the GNU Automake package:
+         <https://www.gnu.org/software/automake>
+         It also requires GNU Autoconf, GNU m4 and Perl in order to run:
+         <https://www.gnu.org/software/autoconf>
+         <https://www.gnu.org/software/m4/>
+         <https://www.perl.org/>
+make[2]: *** [Makefile:598: Makefile.in] Error 127
+make[2]: Leaving directory '/build/work/farstream/build/farstream'
+make[1]: *** [Makefile:610: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/farstream/build'
+make: *** [Makefile:516: all] Error 2
+emperor-build: farstream: build failed

@@ -1,0 +1,3 @@
+status: ok
+version: 0git20261005-1
+package: rapidcheck-0git20261005-1-x86_64.emperor.tar.zst, 208597 bytes, 132 files

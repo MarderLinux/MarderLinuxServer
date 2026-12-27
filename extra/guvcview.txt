@@ -1,0 +1,4 @@
+status: ok
+version: 2.2.2-1
+package: guvcview-2.2.2-1-x86_64.emperor.tar.zst, 284654 bytes, 62 files
+program: /usr/bin/guvcview --version gives 0: ENCODER: no video codec detected for Theora (ogg theora)

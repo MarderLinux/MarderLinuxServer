@@ -1,0 +1,124 @@
+status: failed
+version: 0.23.93-1
+failed at: test in a clean system
+
+       fi; \
+     } | grep -v 'libtool:' >/dev/null; then \
+     package_gnu=yes; \
+   else \
+     package_gnu=no; \
+   fi; \
+}; \
+if test "$package_gnu" = "yes"; then \
+  package_prefix='GNU '; \
+else \
+  package_prefix=''; \
+fi; \
+if test -n 'https://github.com/mchehab/zbar/issues' || test 'mchehab+huawei@kernel.org' = '@'PACKAGE_BUGREPORT'@'; then \
+  msgid_bugs_address='https://github.com/mchehab/zbar/issues'; \
+else \
+  msgid_bugs_address='mchehab+huawei@kernel.org'; \
+fi; \
+case `/usr/bin/xgettext --version | sed 1q | sed -e 's,^[^0-9]*,,'` in \
+  '' | 0.[0-9] | 0.[0-9].* | 0.1[0-5] | 0.1[0-5].* | 0.16 | 0.16.[0-1]*) \
+    /usr/bin/xgettext --default-domain=zbar --directory=.. \
+      --add-comments=TRANSLATORS: \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Mauro Carvalho Chehab' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=N_ --keyword=P_:1,2  \
+    ;; \
+  *) \
+    /usr/bin/xgettext --default-domain=zbar --directory=.. \
+      --add-comments=TRANSLATORS: \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Mauro Carvalho Chehab' \
+      --package-name="${package_prefix}zbar" \
+      --package-version='0.23.93' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=N_ --keyword=P_:1,2  \
+    ;; \
+esac
+test ! -f zbar.po || { \
+  if test -f ./zbar.pot-header; then \
+    sed -e '1,/^#$/d' < zbar.po > zbar.1po && \
+    cat ./zbar.pot-header zbar.1po > zbar.po && \
+    rm -f zbar.1po \
+    || exit 1; \
+  fi; \
+  if test -f ./zbar.pot; then \
+    sed -f ./remove-potcdate.sed < ./zbar.pot > zbar.1po && \
+    sed -f ./remove-potcdate.sed < zbar.po > zbar.2po && \
+    if cmp zbar.1po zbar.2po >/dev/null 2>&1; then \
+      rm -f zbar.1po zbar.2po zbar.po; \
+    else \
+      rm -f zbar.1po zbar.2po ./zbar.pot && \
+      mv zbar.po ./zbar.pot; \
+    fi; \
+  else \
+    mv zbar.po ./zbar.pot; \
+  fi; \
+}
+make[3]: Leaving directory '/build/work/zbar/build/po'
+test ! -f ./zbar.pot || \
+  test -z "./pt_BR.gmo" || make ./pt_BR.gmo
+make[3]: Entering directory '/build/work/zbar/build/po'
+rm -f pt_BR.gmo && /usr/bin/msgmerge --for-msgfmt -o pt_BR.gpo pt_BR.po zbar.pot && /usr/bin/msgfmt -c --statistics --verbose -o pt_BR.gmo pt_BR.gpo && rm -f pt_BR.gpo
+pt_BR.gpo: 14 translated messages.
+make[3]: Leaving directory '/build/work/zbar/build/po'
+touch ./stamp-po
+make[2]: Leaving directory '/build/work/zbar/build/po'
+Making all in .
+make[2]: Entering directory '/build/work/zbar/build'
+make[2]: Nothing to be done for 'all-am'.
+make[2]: Leaving directory '/build/work/zbar/build'
+make[1]: Leaving directory '/build/work/zbar/build'
+make  install-recursive
+make[1]: Entering directory '/build/work/zbar/build'
+Making install in zbar
+make[2]: Entering directory '/build/work/zbar/build/zbar'
+make[3]: Entering directory '/build/work/zbar/build/zbar'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/zbar/stage/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libzbar.la '/build/work/zbar/stage/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libzbar.so.0.3.0 /build/work/zbar/stage/usr/lib/libzbar.so.0.3.0
+libtool: install: (cd /build/work/zbar/stage/usr/lib && { ln -s -f libzbar.so.0.3.0 libzbar.so.0 || { rm -f libzbar.so.0 && ln -s libzbar.so.0.3.0 libzbar.so.0; }; })
+libtool: install: (cd /build/work/zbar/stage/usr/lib && { ln -s -f libzbar.so.0.3.0 libzbar.so || { rm -f libzbar.so && ln -s libzbar.so.0.3.0 libzbar.so; }; })
+libtool: install: /usr/bin/install -c .libs/libzbar.lai /build/work/zbar/stage/usr/lib/libzbar.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+make[3]: Leaving directory '/build/work/zbar/build/zbar'
+make[2]: Leaving directory '/build/work/zbar/build/zbar'
+Making install in po
+make[2]: Entering directory '/build/work/zbar/build/po'
+installing pt_BR.gmo as /build/work/zbar/stage/usr/share/locale/pt_BR/LC_MESSAGES/zbar.mo
+make[2]: Leaving directory '/build/work/zbar/build/po'
+Making install in .
+make[2]: Entering directory '/build/work/zbar/build'
+make[3]: Entering directory '/build/work/zbar/build'
+ /usr/bin/mkdir -p '/build/work/zbar/stage/etc/dbus-1/system.d'
+ /usr/bin/mkdir -p '/build/work/zbar/stage/usr/share/doc/zbar'
+ /usr/bin/mkdir -p '/build/work/zbar/stage/usr/include'
+ /usr/bin/install -c -m 644 ./dbus/org.linuxtv.Zbar.conf '/build/work/zbar/stage/etc/dbus-1/system.d'
+ /usr/bin/install -c -m 644 include/zbar.h '/build/work/zbar/stage/usr/include'
+ /usr/bin/mkdir -p '/build/work/zbar/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 COPYING HACKING.md INSTALL.md LICENSE.md NEWS.md README.md TODO.md ABOUT-NLS '/build/work/zbar/stage/usr/share/doc/zbar'
+ /usr/bin/mkdir -p '/build/work/zbar/stage/usr/include/zbar'
+ /usr/bin/install -c -m 644 zbar.pc '/build/work/zbar/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/zbar/stage/usr/bin'
+ /usr/bin/install -c -m 644 include/zbar/Scanner.h include/zbar/Decoder.h include/zbar/Exception.h include/zbar/Symbol.h include/zbar/Image.h include/zbar/ImageScanner.h include/zbar/Video.h include/zbar/Window.h include/zbar/Processor.h '/build/work/zbar/stage/usr/include/zbar'
+make[3]: Leaving directory '/build/work/zbar/build'
+make[2]: Leaving directory '/build/work/zbar/build'
+make[1]: Leaving directory '/build/work/zbar/build'
+/build/output/zbar-0.23.93-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  libjpeg-turbo 3.2.2-1
+  zbar 0.23.93-1
+3 packages, 2.0 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing libjpeg-turbo 3.2.2-1
+Installing zbar 0.23.93-1
+Installed without conflicts.
+missing library: /usr/lib/libzbar.so.0.3.0
+/usr/lib/libzbar.so.0.3.0: error while loading shared libraries: libdbus-1.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

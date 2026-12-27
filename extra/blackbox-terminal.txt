@@ -1,0 +1,46 @@
+status: failed
+version: 0.15.2-1
+failed at: build
+
+== check of the recipe
+== packages for building
+This needs newer versions of installed packages, so all packages are upgraded.
+  cairo 1.18.6-4 -> 1.18.6-3
+  json-glib 1.10.8-1
+  librsvg 2.63.5-1
+3 packages, 3.2 MB to fetch at most
+Fetching json-glib 1.10.8-1
+Fetching librsvg 2.63.5-1
+Installing cairo 1.18.6-3
+Installing json-glib 1.10.8-1
+Installing librsvg 2.63.5-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/blackbox-terminal/build
+Build dir: /build/work/blackbox-terminal/build/build
+Build type: native build
+Project name: blackbox
+Project version: 0.15.2
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Vala compiler for the host machine: valac (valac 0.56.19)
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program desktop-file-validate found: YES (/usr/bin/desktop-file-validate)
+Program appstreamcli found: NO
+Program glib-compile-schemas found: YES (/usr/bin/glib-compile-schemas)
+Configuring config.vala using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency gtk4 found: YES 4.24.2
+Run-time dependency libadwaita-1 found: YES 1.10.0
+Found CMake: /usr/bin/cmake (4.5.2)
+Run-time dependency vte-2.91-gtk4 found: NO  (tried pkg-config and cmake)
+
+src/meson.build:29:2: ERROR: Dependency "vte-2.91-gtk4" not found (tried pkg-config and cmake)
+
+A full log can be found at /build/work/blackbox-terminal/build/build/meson-logs/meson-log.txt
+emperor-build: blackbox-terminal: build failed

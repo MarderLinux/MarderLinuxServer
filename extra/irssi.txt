@@ -1,0 +1,4 @@
+status: ok
+version: 1.4.5-2
+package: irssi-1.4.5-2-x86_64.emperor.tar.zst, 677539 bytes, 280 files
+program: /usr/bin/irssi --version gives 0: irssi 1.4.5 (20231003 1405)

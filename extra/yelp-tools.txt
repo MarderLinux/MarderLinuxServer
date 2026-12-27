@@ -1,0 +1,6 @@
+status: ok
+version: 42.1-1
+package: yelp-tools-42.1-1-x86_64.emperor.tar.zst, 30937 bytes, 19 files
+program: /usr/bin/yelp-build --version gives 1: Unrecognized command: --version
+program: /usr/bin/yelp-check --version gives 1: Unrecognized command: --version
+program: /usr/bin/yelp-new --version gives 1: Usage: yelp-new [OPTIONS] <TEMPLATE> <ID> [TITLE]

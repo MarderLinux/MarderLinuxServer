@@ -1,0 +1,4 @@
+status: ok
+version: 2.1.2-1
+package: babeltrace-2.1.2-1-x86_64.emperor.tar.zst, 1707603 bytes, 151 files
+program: /usr/bin/babeltrace2 --version gives 0: Babeltrace 2.1.2 "Brossard"

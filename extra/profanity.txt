@@ -1,0 +1,4 @@
+status: ok
+version: 0.18.2-1
+package: profanity-0.18.2-1-x86_64.emperor.tar.zst, 510289 bytes, 142 files
+program: /usr/bin/profanity --version gives 0: Profanity, version 0.18.2

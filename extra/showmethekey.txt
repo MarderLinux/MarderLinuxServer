@@ -1,0 +1,5 @@
+status: ok
+version: 1.18.4-1
+package: showmethekey-1.18.4-1-x86_64.emperor.tar.zst, 69013 bytes, 13 files
+program: /usr/bin/showmethekey-cli --version gives 0: 1.18.4
+program: /usr/bin/showmethekey-gtk --version gives 0: 1.18.4

@@ -1,0 +1,13 @@
+status: ok
+version: 2.6.16-3
+package: openldap-2.6.16-3-x86_64.emperor.tar.zst, 1156901 bytes, 64 files
+program: /usr/bin/ldapcompare --version gives 1: /usr/bin/ldapcompare: invalid option -- '-'
+program: /usr/bin/ldapdelete --version gives 1: /usr/bin/ldapdelete: invalid option -- '-'
+program: /usr/bin/ldapexop --version gives 1: /usr/bin/ldapexop: invalid option -- '-'
+program: /usr/bin/ldapmodify --version gives 1: /usr/bin/ldapmodify: invalid option -- '-'
+program: /usr/bin/ldapmodrdn --version gives 1: /usr/bin/ldapmodrdn: invalid option -- '-'
+program: /usr/bin/ldappasswd --version gives 1: /usr/bin/ldappasswd: invalid option -- '-'
+program: /usr/bin/ldapsearch --version gives 1: /usr/bin/ldapsearch: invalid option -- '-'
+program: /usr/bin/ldapurl --version gives 1: /usr/bin/ldapurl: invalid option -- '-'
+program: /usr/bin/ldapvc --version gives 1: /usr/bin/ldapvc: invalid option -- '-'
+program: /usr/bin/ldapwhoami --version gives 1: /usr/bin/ldapwhoami: invalid option -- '-'

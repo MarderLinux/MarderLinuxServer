@@ -1,0 +1,3 @@
+status: ok
+version: 2.26.1-1
+package: isa-l_crypto-2.26.1-1-x86_64.emperor.tar.zst, 288342 bytes, 20 files

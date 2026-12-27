@@ -1,0 +1,15 @@
+status: ok
+version: 5.9.5.2-3
+package: net-snmp-5.9.5.2-3-x86_64.emperor.tar.zst, 1826983 bytes, 534 files
+program: /usr/bin/agentxtrap --version gives 1: Unrecognized option: --
+program: /usr/bin/checkbandwidth --version gives 2: Can't locate JSON.pm in @INC (you may need to install the JSON module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/vendor_perl /usr
+program: /usr/bin/encode_keychange --version gives 1: Usage: /usr/bin/encode_keychange [-fhPvV] -t (md5|sha1) [-O "<old_passphrase>"][-N "<new_passphrase>"][-E [0x]<engineID>]
+program: /usr/bin/fixproc --version gives 10: /usr/bin/fixproc: unknown switch --version
+program: /usr/bin/ipf-mod.pl --version gives 0: 
+program: /usr/bin/mib2c --version gives 0: 
+program: /usr/bin/mib2c-update --version gives 141: creating example .mib2c-udpaterc. edit as needed and re-run 
+program: /usr/bin/net-snmp-cert --version gives 0: net-snmp-cert: 0.2.9
+program: /usr/bin/net-snmp-config --version gives 0: 5.9.5.2
+program: /usr/bin/net-snmp-create-v3-user --version gives 0: /usr/bin/net-snmp-create-v3-user: line 6: -acx: command not found
+program: /usr/bin/snmp-bridge-mib --version gives 2: Can't locate NetSNMP/OID.pm in @INC (you may need to install the NetSNMP::OID module) (@INC entries checked: /usr/lib/perl5/site_perl /usr/lib/perl5/v
+program: /usr/bin/snmpbulkget --version gives 0: NET-SNMP version: 5.9.5.2

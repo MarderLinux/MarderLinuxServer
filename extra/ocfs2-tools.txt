@@ -1,0 +1,124 @@
+status: failed
+version: 1.8.7-1
+failed at: build
+
+/bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/bin
+for man in mount.ocfs2.8; do \
+  dir=`echo $man | sed -e 's/^.*\\./man/'`; \
+  /bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man/$dir; \
+  /usr/bin/install -c -m 644 $man /build/work/ocfs2-tools/stage/usr/share/man/$dir/$man; \
+done
+mkdir -p -- /build/work/ocfs2-tools/stage/usr/bin
+for prog in o2info; do \
+  /usr/bin/install -c $prog /build/work/ocfs2-tools/stage/usr/bin/$prog; \
+done
+/bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man
+for man in o2image.8; do \
+  dir=`echo $man | sed -e 's/^.*\\./man/'`; \
+  /bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man/$dir; \
+  /usr/bin/install -c -m 644 $man /build/work/ocfs2-tools/stage/usr/share/man/$dir/$man; \
+done
+/bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man
+mkdir -p -- /build/work/ocfs2-tools/stage/usr/share/man/man5
+for man in o2info.1; do \
+  dir=`echo $man | sed -e 's/^.*\\./man/'`; \
+  /bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man/$dir; \
+  /usr/bin/install -c -m 644 $man /build/work/ocfs2-tools/stage/usr/share/man/$dir/$man; \
+done
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/o2cb_ctl'
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/mount.ocfs2'
+make -C o2monitor install
+make -C extras install
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/o2image'
+make -C fswreck install
+mkdir -p -- /build/work/ocfs2-tools/stage/usr/share/man/man1
+make[1]: Entering directory '/build/work/ocfs2-tools/build/o2monitor'
+/bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/bin
+make[1]: Entering directory '/build/work/ocfs2-tools/build/extras'
+make[1]: Nothing to be done for 'install'.
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/extras'
+/bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man
+for prog in o2hbmonitor; do \
+  /usr/bin/install -c $prog /build/work/ocfs2-tools/stage/usr/bin/$prog; \
+done
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/o2info'
+for man in o2hbmonitor.8; do \
+  dir=`echo $man | sed -e 's/^.*\\./man/'`; \
+  /bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man/$dir; \
+  /usr/bin/install -c -m 644 $man /build/work/ocfs2-tools/stage/usr/share/man/$dir/$man; \
+done
+make -C patches install
+make[1]: Entering directory '/build/work/ocfs2-tools/build/patches'
+make[1]: Nothing to be done for 'install'.
+make -C defragfs.ocfs2 install
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/patches'
+make -C vendor install
+make[1]: Entering directory '/build/work/ocfs2-tools/build/vendor'
+make -C common install
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/o2monitor'
+make[1]: Entering directory '/build/work/ocfs2-tools/build/fswreck'
+make[1]: Nothing to be done for 'install'.
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/fswreck'
+/bin/sh ./mkinstalldirs /build/work/ocfs2-tools/stage/usr/lib/pkgconfig
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/common'
+/bin/sh ../../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man
+make -C rhel7 install
+for man in o2cb.sysconfig.5; do \
+  dir=`echo $man | sed -e 's/^.*\\./man/'`; \
+  /bin/sh ../../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man/$dir; \
+  /usr/bin/install -c -m 644 $man /build/work/ocfs2-tools/stage/usr/share/man/$dir/$man; \
+done
+mkdir -p -- /build/work/ocfs2-tools/stage/usr/lib/pkgconfig
+make[1]: Entering directory '/build/work/ocfs2-tools/build/defragfs.ocfs2'
+/bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/sbin
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/rhel7'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/rhel7'
+/bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man
+for p in o2cb.pc o2dlm.pc ocfs2.pc; do \
+  /usr/bin/install -c -m 644 $p /build/work/ocfs2-tools/stage/usr/lib/pkgconfig/$p; \
+        done
+for prog in defragfs.ocfs2; do \
+  /usr/bin/install -c $prog /build/work/ocfs2-tools/stage/sbin/$prog; \
+done
+for man in defragfs.ocfs2.8; do \
+  dir=`echo $man | sed -e 's/^.*\\./man/'`; \
+  /bin/sh ../mkinstalldirs /build/work/ocfs2-tools/stage/usr/share/man/$dir; \
+  /usr/bin/install -c -m 644 $man /build/work/ocfs2-tools/stage/usr/share/man/$dir/$man; \
+done
+make -C rhel6 install
+make -C rhel5 install
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/common'
+make -C sles10 install
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/rhel6'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/rhel6'
+make -C rhel4 install
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/defragfs.ocfs2'
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/rhel5'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/rhel5'
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/sles10'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/sles10'
+make -C sles9 install
+make -C fc7 install
+make -C fc8 install
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/rhel4'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/rhel4'
+make -C fc9 install
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/sles9'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/sles9'
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/fc7'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/fc7'
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/fc8'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/fc8'
+make[2]: Entering directory '/build/work/ocfs2-tools/build/vendor/fc9'
+make[2]: Nothing to be done for 'install'.
+make[2]: Leaving directory '/build/work/ocfs2-tools/build/vendor/fc9'
+make[1]: Leaving directory '/build/work/ocfs2-tools/build/vendor'
+emperor-build: ocfs2-tools: files in /sbin are not allowed

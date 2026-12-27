@@ -37,7 +37,7 @@ checking for pthread_barrier_t availability... yes
 checking for sed -r/-E option... GNU sed, using -r option for regex
 checking for doxygen... no
 checking for doxygen version... checking for man... no
-./configure: line 17789: groff: command not found
+troff: fatal error: cannot open '=': No such file or directory
 checking that generated files are newer than configure... done
 configure: creating ./config.status
 config.status: creating Makefile
@@ -65,10 +65,10 @@ mv -f $depbase.Tpo $depbase.Plo
 depbase=`echo semaphore.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT semaphore.lo -MD -MP -MF $depbase.Tpo -c -o semaphore.lo semaphore.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT semaphore.lo -MD -MP -MF .deps/semaphore.Tpo -c semaphore.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/semaphore.o
 libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT exceptions.lo -MD -MP -MF .deps/exceptions.Tpo -c exceptions.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/exceptions.o
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT libthreadar.lo -MD -MP -MF .deps/libthreadar.Tpo -c libthreadar.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/libthreadar.o
 libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT mutex.lo -MD -MP -MF .deps/mutex.Tpo -c mutex.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/mutex.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT semaphore.lo -MD -MP -MF .deps/semaphore.Tpo -c semaphore.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/semaphore.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT libthreadar.lo -MD -MP -MF .deps/libthreadar.Tpo -c libthreadar.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/libthreadar.o
 depbase=`echo thread.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT thread.lo -MD -MP -MF $depbase.Tpo -c -o thread.lo thread.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
@@ -76,14 +76,14 @@ libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT threa
 depbase=`echo barrier.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT barrier.lo -MD -MP -MF $depbase.Tpo -c -o barrier.lo barrier.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT barrier.lo -MD -MP -MF .deps/barrier.Tpo -c barrier.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/barrier.o
 depbase=`echo freezer.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT freezer.lo -MD -MP -MF $depbase.Tpo -c -o freezer.lo freezer.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT freezer.lo -MD -MP -MF .deps/freezer.Tpo -c freezer.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/freezer.o
 depbase=`echo condition.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT condition.lo -MD -MP -MF $depbase.Tpo -c -o condition.lo condition.cpp &&\
 mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT barrier.lo -MD -MP -MF .deps/barrier.Tpo -c barrier.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/barrier.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT freezer.lo -MD -MP -MF .deps/freezer.Tpo -c freezer.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/freezer.o
 libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -O2 -pipe -MT condition.lo -MD -MP -MF .deps/condition.Tpo -c condition.cpp  -D__DYNAMIC__  -fPIC -DPIC -o .libs/condition.o
 depbase=`echo thread_signal.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
 /bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..     -O2 -pipe -MT thread_signal.lo -MD -MP -MF $depbase.Tpo -c -o thread_signal.lo thread_signal.cpp &&\

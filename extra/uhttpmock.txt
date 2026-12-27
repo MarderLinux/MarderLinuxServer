@@ -1,0 +1,82 @@
+status: failed
+version: 0.11.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libpsl 0.21.5-4
+  libgpg-error 1.62-1
+  libgcrypt 1.12.5-1
+  glib-networking 2.90.1-3
+  libsoup3 3.6.6-1
+5 packages, 1.6 MB to fetch at most
+Fetching libpsl 0.21.5-4
+Fetching libgpg-error 1.62-1
+Fetching libgcrypt 1.12.5-1
+Fetching glib-networking 2.90.1-3
+Fetching libsoup3 3.6.6-1
+Installing libpsl 0.21.5-4
+Installing libgpg-error 1.62-1
+Installing libgcrypt 1.12.5-1
+Installing glib-networking 2.90.1-3
+Installing libsoup3 3.6.6-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/uhttpmock/build
+Build dir: /build/work/uhttpmock/build/build
+Build type: native build
+Project name: uhttpmock
+Project version: 0.11.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Configuring uhm-version.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency libsoup-3.0 found: YES 3.6.6
+Compiler for C supports link arguments -Wl,--version-script,/build/work/uhttpmock/build/libuhttpmock/libuhttpmock.map: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Program vapigen found: YES (/usr/bin/vapigen)
+Program vapigen found: YES (/usr/bin/vapigen)
+Build targets in project: 6
+
+uhttpmock 0.11.0
+
+  User defined options
+    b_lto        : true
+    buildtype    : release
+    gtk_doc      : false
+    libdir       : lib
+    libexecdir   : lib
+    localstatedir: /var
+    prefix       : /usr
+    sbindir      : bin
+    sysconfdir   : /etc
+    wrap_mode    : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `build'
+[1/12] Compiling C object libuhttpmock/libuhttpmock-1.0.so.1.2.3.p/uhm-message.c.o
+[2/12] Compiling C object libuhttpmock/libuhttpmock-1.0.so.1.2.3.p/uhm-resolver.c.o
+[3/12] Compiling C object libuhttpmock/tests/server.p/server.c.o
+[4/12] Compiling C object libuhttpmock/libuhttpmock-1.0.so.1.2.3.p/uhm-server.c.o
+[5/12] Compiling C object libuhttpmock/tests/resolver.p/resolver.c.o
+[6/12] Linking target libuhttpmock/libuhttpmock-1.0.so.1.2.3
+[7/12] Generating symbol file libuhttpmock/libuhttpmock-1.0.so.1.2.3.p/libuhttpmock-1.0.so.1.2.3.symbols
+[8/12] Generating libuhttpmock/Uhm-1.0.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] libuhttpmock/Uhm-1.0.gir 
+env PKG_CONFIG_PATH=/build/work/uhttpmock/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=Uhm --nsversion=1.0 --warn-all --output libuhttpmock/Uhm-1.0.gir --c-include=uhttpmock/uhm.h -I/build/work/uhttpmock/build/libuhttpmock -I/build/work/uhttpmock/build/build/libuhttpmock --filelist=/build/work/uhttpmock
+Couldn't find include 'GObject-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+[9/12] Linking target libuhttpmock/tests/resolver
+[10/12] Linking target libuhttpmock/tests/server
+ninja: build stopped: subcommand failed.
+emperor-build: uhttpmock: build failed

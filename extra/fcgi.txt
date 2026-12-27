@@ -1,0 +1,4 @@
+status: ok
+version: 2.4.11-1
+package: fcgi-2.4.11-1-x86_64.emperor.tar.zst, 53740 bytes, 19 files
+program: /usr/bin/cgi-fcgi --version gives 1: Unknown option --version

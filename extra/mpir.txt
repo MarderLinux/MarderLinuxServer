@@ -1,0 +1,3 @@
+status: ok
+version: 3.0.0-1
+package: mpir-3.0.0-1-x86_64.emperor.tar.zst, 428840 bytes, 9 files

@@ -1,0 +1,94 @@
+status: failed
+version: 0.7.15-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+PERL5LIB=. pod2man --section 8 --center="backup-manager-purge" backup-manager-purge > man/backup-manager-purge.8
+touch manpages-stamp
+
+*** Installing libraries ***
+
+install -d /build/work/backup-manager/stage//usr/lib/backup-manager
+install -o root -g 0 -m 0644 lib/externals.sh lib/dialog.sh lib/files.sh lib/actions.sh lib/dbus.sh lib/backup-methods.sh lib/upload-methods.sh lib/burning-methods.sh lib/logger.sh lib/gettext.sh lib/gettext-real.sh lib/gettext-dummy.sh lib/sanitize.sh lib/md5sum.sh  /build/work/backup-manager/stage//usr/lib/backup-manager
+make -C po install DESTDIR=/build/work/backup-manager/stage PREFIX=/usr
+
+*** Installing scripts ***
+
+mkdir -p /build/work/backup-manager/stage//usr/sbin
+*** Contrib files ***
+
+
+*** Installing man pages ***
+
+install -d /build/work/backup-manager/stage//usr/lib/backup-manager/contrib
+make[1]: Entering directory '/build/work/backup-manager/build/po'
+install -d /build/work/backup-manager/stage//usr/share/man/man8/
+mkdir -p /build/work/backup-manager/stage//usr/bin
+install -m0755 contrib/*.sh /build/work/backup-manager/stage//usr/lib/backup-manager/contrib
+mkdir -p /build/work/backup-manager/stage//usr/share/backup-manager
+Makefile:52: warning: ignoring prerequisites on suffix rule definition
+install -o root -g 0 -m 0644 man/*.8 /build/work/backup-manager/stage//usr/share/man/man8/
+find ../lib -type f -name \*.sh | sort > backup-manager.files
+install -o root -g 0 -m 0755 backup-manager /build/work/backup-manager/stage//usr/sbin
+install -o root -g 0 -m 0755 backup-manager-purge /build/work/backup-manager/stage//usr/bin
+echo ../backup-manager >> backup-manager.files
+install -o root -g 0 -m 0755 backup-manager-upload /build/work/backup-manager/stage//usr/bin
+Merging backup-manager.pot and cs.po
+Merging backup-manager.pot and de.po
+install -o root -g 0 -m 0644 backup-manager.conf.tpl /build/work/backup-manager/stage//usr/share/backup-manager
+# Set PREFIX to backup-manager binary
+Merging backup-manager.pot and es.po
+sed "s#^BIN_PREFIX=.*#BIN_PREFIX=/build/work/backup-manager/stage//usr/bin#" -i /build/work/backup-manager/stage//usr/sbin/backup-manager
+sed "s#^LIB_PREFIX=.*#LIB_PREFIX=/build/work/backup-manager/stage//usr/lib#" -i /build/work/backup-manager/stage//usr/sbin/backup-manager
+sed "s#^VAR_PREFIX=.*#VAR_PREFIX=/usr/var#" -i /build/work/backup-manager/stage//usr/sbin/backup-manager
+mkdir -p "/build/work/backup-manager/stage/usr/lib/perl5/site_perl"
+mkdir -p "/build/work/backup-manager/stage/usr/lib/perl5/site_perl"/BackupManager
+install -o root -g 0 -m 0644 BackupManager/*.pm "/build/work/backup-manager/stage/usr/lib/perl5/site_perl"/BackupManager
+...Merging backup-manager.pot and fr.po
+.............................................................. done.
+........... done.
+......................... done.
+148 translated messages, 14 fuzzy translations, 18 untranslated messages.
+msgfmt --no-hash -o cs.mo cs.po
+........ done.
+164 translated messages, 11 fuzzy translations, 5 untranslated messages.
+msgfmt --no-hash -o de.mo de.po
+Merging backup-manager.pot and it.po
+Merging backup-manager.pot and nl.po
+170 translated messages, 6 fuzzy translations, 4 untranslated messages.
+msgfmt --no-hash -o fr.mo fr.po
+..148 translated messages, 14 fuzzy translations, 18 untranslated messages.
+msgfmt --no-hash -o es.mo es.po
+......Merging backup-manager.pot and ru.po
+...................................... done.
+Merging backup-manager.pot and vi.po
+.......................... done.
+......................... done.
+148 translated messages, 14 fuzzy translations, 18 untranslated messages.
+msgfmt --no-hash -o nl.mo nl.po
+....... done.
+xgettext --keyword=info \
+		 --keyword=warning \
+		 --keyword=error \
+		 --keyword=echo_translated \
+		 --language=Shell \
+		 -o backup-manager.pot \
+		 --files-from=backup-manager.files
+148 translated messages, 14 fuzzy translations, 18 untranslated messages.
+msgfmt --no-hash -o it.mo it.po
+167 translated messages, 13 fuzzy translations.
+msgfmt --no-hash -o ru.mo ru.po
+148 translated messages, 14 fuzzy translations, 18 untranslated messages.
+msgfmt --no-hash -o vi.mo vi.po
+Installing mo files
+for file in cs.mo de.mo es.mo fr.mo it.mo nl.mo ru.mo vi.mo; do \
+	lang=`echo $file | sed 's/\.mo//'`; \
+	install -d /build/work/backup-manager/stage//usr/share/locale/$lang/LC_MESSAGES/; \
+	install -m 0644 $file /build/work/backup-manager/stage//usr/share/locale/$lang/LC_MESSAGES/backup-manager.mo; \
+done
+make[1]: Leaving directory '/build/work/backup-manager/build/po'
+emperor-build: backup-manager: files in /usr/sbin are not allowed

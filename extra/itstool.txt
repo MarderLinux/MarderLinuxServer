@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.7-2
+package: itstool-2.0.7-2-any.emperor.tar.zst, 30774 bytes, 10 files
+program: /usr/bin/itstool --version gives 120: /usr/bin/itstool:223: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string 

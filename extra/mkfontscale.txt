@@ -60,7 +60,7 @@ In file included from /usr/include/bits/libc-header-start.h:33,
       |   ^~~~~~~
 In file included from /usr/include/bits/libc-header-start.h:33,
                  from /usr/include/stdlib.h:26,
-                 from list.c:25:
+                 from constlist.c:24:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~
@@ -72,7 +72,7 @@ In file included from /usr/include/bits/libc-header-start.h:33,
       |   ^~~~~~~
 In file included from /usr/include/bits/libc-header-start.h:33,
                  from /usr/include/stdlib.h:26,
-                 from constlist.c:24:
+                 from list.c:25:
 /usr/include/features.h:205:3: warning: #warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE" [-Wcpp]
   205 | # warning "_BSD_SOURCE and _SVID_SOURCE are deprecated, use _DEFAULT_SOURCE"
       |   ^~~~~~~

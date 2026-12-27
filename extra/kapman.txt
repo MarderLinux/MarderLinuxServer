@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kapman-26.08.3-1-x86_64.emperor.tar.zst, 2589913 bytes, 142 files
+program: /usr/bin/kapman --version gives 134: 

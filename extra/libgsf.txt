@@ -1,0 +1,6 @@
+status: ok
+version: 1.14.61-1
+package: libgsf-1.14.61-1-x86_64.emperor.tar.zst, 357540 bytes, 145 files
+program: /usr/bin/gsf --version gives 0: gsf version 1.14.61
+program: /usr/bin/gsf-office-thumbnailer --version gives 1: Invalid usage; type "/usr/bin/gsf-office-thumbnailer --help" for instructions.  All the options must be used.
+program: /usr/bin/gsf-vba-dump --version gives 0: 

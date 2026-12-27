@@ -1,0 +1,15 @@
+status: ok
+version: 10.7.0-1
+package: frr-10.7.0-1-x86_64.emperor.tar.zst, 10399273 bytes, 488 files
+program: /usr/bin/babeld --version gives 0: babeld version 10.7.0
+program: /usr/bin/bfdd --version gives 0: bfdd version 10.7.0
+program: /usr/bin/bgpd --version gives 0: bgpd version 10.7.0
+program: /usr/bin/eigrpd --version gives 0: eigrpd version 10.7.0
+program: /usr/bin/fabricd --version gives 0: fabricd version 10.7.0
+program: /usr/bin/fpm_listener --version gives 124: /usr/bin/fpm_listener: invalid option -- '-'
+program: /usr/bin/frr --version gives 0: 
+program: /usr/bin/frr-reload --version gives 1: Please install frr-pythontools package. Required for reload
+program: /usr/bin/frr-reload.py --version gives 127: chroot: failed to run command '/usr/bin/frr-reload.py': No such file or directory (os error 2)
+program: /usr/bin/frr_babeltrace.py --version gives 127: chroot: failed to run command '/usr/bin/frr_babeltrace.py': No such file or directory (os error 2)
+program: /usr/bin/frrcommon.sh --version gives 1: /usr/bin/frrcommon.sh: line 334: log_failure_msg: command not found
+program: /usr/bin/frrinit.sh --version gives 1: /usr/bin/frrinit.sh: line 36: dirname: command not found

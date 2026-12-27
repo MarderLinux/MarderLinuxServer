@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.0-1
+package: wbg-1.3.0-1-x86_64.emperor.tar.zst, 54176 bytes, 2 files
+program: /usr/bin/wbg --version gives 0: wbg version: version: 1.3.0 +png +svg +jpg +jxl -webp

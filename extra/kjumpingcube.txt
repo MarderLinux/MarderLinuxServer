@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kjumpingcube-26.08.3-1-x86_64.emperor.tar.zst, 558206 bytes, 126 files
+program: /usr/bin/kjumpingcube --version gives 134: 

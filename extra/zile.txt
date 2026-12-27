@@ -1,0 +1,124 @@
+status: failed
+version: 2.6.2-1
+failed at: build
+
+ar cr libgnu.a hard-locale.o localcharset.o glthread/lock.o malloca.o stat-time.o glthread/threadlib.o unistd.o wctype-h.o mbrtowc.o regex.o
+ranlib libgnu.a
+make[4]: Leaving directory '/build/work/zile/build/lib'
+make[3]: Leaving directory '/build/work/zile/build/lib'
+make[2]: Leaving directory '/build/work/zile/build/lib'
+Making all in .
+make[2]: Entering directory '/build/work/zile/build'
+depbase=`echo src/basic.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./src -I./src -I./lib -I./lib -DPATH_DOCDIR="\"/usr/share/doc/zile\""  --include config.h  -pthread -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gee-0.8 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -MT src/basic.o -MD -MP -MF $depbase.Tpo -c -o src/basic.o src/basic.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/bind.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./src -I./src -I./lib -I./lib -DPATH_DOCDIR="\"/usr/share/doc/zile\""  --include config.h  -pthread -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gee-0.8 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -MT src/bind.o -MD -MP -MF $depbase.Tpo -c -o src/bind.o src/bind.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/buffer.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./src -I./src -I./lib -I./lib -DPATH_DOCDIR="\"/usr/share/doc/zile\""  --include config.h  -pthread -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gee-0.8 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -MT src/buffer.o -MD -MP -MF $depbase.Tpo -c -o src/buffer.o src/buffer.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/completion.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./src -I./src -I./lib -I./lib -DPATH_DOCDIR="\"/usr/share/doc/zile\""  --include config.h  -pthread -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gee-0.8 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -MT src/completion.o -MD -MP -MF $depbase.Tpo -c -o src/completion.o src/completion.c &&\
+mv -f $depbase.Tpo $depbase.Po
+In file included from /usr/include/glib-2.0/glib/gthread.h:34,
+                 from /usr/include/glib-2.0/glib/gasyncqueue.h:34,
+                 from /usr/include/glib-2.0/glib.h:34,
+                 from /usr/include/glib-2.0/gobject/gbinding.h:30,
+                 from /usr/include/glib-2.0/glib-object.h:24,
+                 from src/completion.c:23:
+src/completion.c: In function 'completion_code_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+src/completion.c:268:13: note: in expansion of macro 'g_once_init_enter'
+  268 |         if (g_once_init_enter (&completion_code_type_id__volatile)) {
+      |             ^~~~~~~~~~~~~~~~~
+In file included from /usr/include/glib-2.0/glib/gthread.h:34,
+                 from /usr/include/glib-2.0/glib/gasyncqueue.h:34,
+                 from /usr/include/glib-2.0/glib.h:34,
+                 from src/bind.c:23:
+bind.c: In function 'binding_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+bind.c:940:6: note: in expansion of macro 'g_once_init_enter'
+src/completion.c: In function 'completion_flags_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+src/completion.c:289:13: note: in expansion of macro 'g_once_init_enter'
+  289 |         if (g_once_init_enter (&completion_flags_type_id__volatile)) {
+      |             ^~~~~~~~~~~~~~~~~
+completion.c: In function 'completion_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+completion.c:1767:6: note: in expansion of macro 'g_once_init_enter'
+In file included from /usr/include/glib-2.0/glib/gthread.h:34,
+                 from /usr/include/glib-2.0/glib/gasyncqueue.h:34,
+                 from /usr/include/glib-2.0/glib.h:34,
+                 from /usr/include/glib-2.0/gobject/gbinding.h:30,
+                 from /usr/include/glib-2.0/glib-object.h:24,
+                 from src/buffer.c:23:
+buffer.c: In function 'buffer_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+buffer.c:4759:6: note: in expansion of macro 'g_once_init_enter'
+depbase=`echo src/eval.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./src -I./src -I./lib -I./lib -DPATH_DOCDIR="\"/usr/share/doc/zile\""  --include config.h  -pthread -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gee-0.8 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -MT src/eval.o -MD -MP -MF $depbase.Tpo -c -o src/eval.o src/eval.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/file.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I.  -I./src -I./src -I./lib -I./lib -DPATH_DOCDIR="\"/usr/share/doc/zile\""  --include config.h  -pthread -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/gee-0.8 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -O2 -pipe -MT src/file.o -MD -MP -MF $depbase.Tpo -c -o src/file.o src/file.c &&\
+mv -f $depbase.Tpo $depbase.Po
+In file included from /usr/include/glib-2.0/glib/gthread.h:34,
+                 from /usr/include/glib-2.0/glib/gasyncqueue.h:34,
+                 from /usr/include/glib-2.0/glib.h:34,
+                 from src/eval.c:23:
+eval.c: In function 'lisp_func_get_type':
+/usr/include/glib-2.0/glib/gatomic.h:131:5: warning: argument 2 of '__atomic_load' discards 'volatile' qualifier [-Wdiscarded-qualifiers]
+  131 |     __atomic_load (gapg_temp_atomic, &gapg_temp_newval, __ATOMIC_SEQ_CST); \
+      |     ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gthread.h:274:7: note: in expansion of macro 'g_atomic_pointer_get'
+  274 |     (!g_atomic_pointer_get (location) &&                             \
+      |       ^~~~~~~~~~~~~~~~~~~~
+eval.c:639:6: note: in expansion of macro 'g_once_init_enter'
+src/eval.vala: In function 'minibuf_read_function_name':
+src/eval.vala:87:39: error: passing argument 2 of 'g_hash_table_foreach' from incompatible pointer type [-Wincompatible-pointer-types]
+   87 |         LispFunc.table.@foreach ((name, f) => {
+      |                                       ^~~~~~~~~           
+      |                                       |
+      |                                       void (*)(const void *, const void *, void *)
+In file included from /usr/include/glib-2.0/glib.h:52:
+/usr/include/glib-2.0/glib/ghash.h:114:61: note: expected 'GHFunc' {aka 'void (*)(void *, void *, void *)'} but argument is of type 'void (*)(const void *, const void *, void *)'
+  114 |                                             GHFunc          func,
+      |                                             ~~~~~~~~~~~~~~~~^~~~
+eval.c:944:1: note: '___lambda25__gh_func' declared here
+In file included from /usr/include/glib-2.0/glib/galloca.h:34,
+                 from /usr/include/glib-2.0/glib.h:32:
+/usr/include/glib-2.0/glib/gtypes.h:144:27: note: 'GHFunc' declared here
+  144 | typedef void            (*GHFunc)               (gpointer       key,
+      |                           ^~~~~~
+make[2]: *** [Makefile:1904: src/eval.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: Leaving directory '/build/work/zile/build'
+make[1]: *** [Makefile:2182: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/zile/build'
+make: *** [Makefile:1661: all] Error 2
+emperor-build: zile: build failed

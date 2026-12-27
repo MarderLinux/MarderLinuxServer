@@ -1,0 +1,4 @@
+status: ok
+version: 4.6.2-1
+package: g4music-4.6.2-1-x86_64.emperor.tar.zst, 356527 bytes, 44 files
+program: /usr/bin/g4music --version gives 1: Use playbin3

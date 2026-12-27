@@ -1,0 +1,6 @@
+status: ok
+version: 0.2-1
+package: opus-tools-0.2-1-x86_64.emperor.tar.zst, 70900 bytes, 7 files
+program: /usr/bin/opusdec --version gives 0: opusdec opus-tools 0.2 (using libopus 1.6.1)
+program: /usr/bin/opusenc --version gives 0: opusenc opus-tools 0.2 (using libopus 1.6.1)
+program: /usr/bin/opusinfo --version gives 1: /usr/bin/opusinfo: invalid option -- '-'

@@ -1,0 +1,5 @@
+status: ok
+version: 0.8.0-1
+package: rtrlib-0.8.0-1-x86_64.emperor.tar.zst, 77781 bytes, 20 files
+program: /usr/bin/rpki-rov --version gives 1: Usage: /usr/bin/rpki-rov [host] [port]
+program: /usr/bin/rtrclient --version gives 1: /usr/bin/rtrclient: invalid option -- '-'

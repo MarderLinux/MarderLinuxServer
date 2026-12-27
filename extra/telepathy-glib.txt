@@ -1,0 +1,3 @@
+status: ok
+version: 0.24.2-1
+package: telepathy-glib-0.24.2-1-x86_64.emperor.tar.zst, 1877158 bytes, 356 files

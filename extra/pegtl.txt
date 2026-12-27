@@ -1,0 +1,3 @@
+status: ok
+version: 3.2.8-1
+package: pegtl-3.2.8-1-x86_64.emperor.tar.zst, 66743 bytes, 194 files

@@ -1,0 +1,4 @@
+status: ok
+version: 3.8-1
+package: rsgain-3.8-1-x86_64.emperor.tar.zst, 125991 bytes, 7 files
+program: /usr/bin/rsgain --version gives 0: [1;32mrsgain[0m 3.8 - using:

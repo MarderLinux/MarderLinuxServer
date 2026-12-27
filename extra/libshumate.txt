@@ -1,0 +1,124 @@
+status: failed
+version: 1.7.1-1
+failed at: build
+
+[81/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-map.c.o
+[82/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-map-layer.c.o
+[83/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-map-source-registry.c.o
+[84/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-map-source.c.o
+[85/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-memory-cache.c.o
+[86/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-marker-layer.c.o
+[87/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-marker.c.o
+[88/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-path-layer.c.o
+[89/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-symbol-event.c.o
+[90/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-point.c.o
+[91/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-scale.c.o
+[92/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-raster-renderer.c.o
+../shumate/shumate-raster-renderer.c: In function 'on_request_notify':
+../shumate/shumate-raster-renderer.c:297:7: warning: 'gdk_texture_new_for_pixbuf' is deprecated [-Wdeprecated-declarations]
+  297 |       texture = gdk_texture_new_for_pixbuf (pixbuf);
+      |       ^~~~~~~
+In file included from /usr/include/gtk-4.0/gdk/gdkdmabuftexture.h:26,
+                 from /usr/include/gtk-4.0/gdk/gdk.h:48,
+                 from ../shumate/shumate-tile.h:26,
+                 from ../shumate/shumate-map-source.h:27,
+                 from ../shumate/shumate-raster-renderer.h:22,
+                 from ../shumate/shumate-raster-renderer.c:20:
+/usr/include/gtk-4.0/gdk/gdktexture.h:61:25: note: declared here
+   61 | GdkTexture *            gdk_texture_new_for_pixbuf             (GdkPixbuf       *pixbuf);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+[93/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-simple-map.c.o
+[94/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-tile.c.o
+[95/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-user-agent.c.o
+[96/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-utils.c.o
+[97/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-vector-reader.c.o
+[98/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-tile-downloader.c.o
+[99/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-vector-reader-iter.c.o
+[100/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-vector-sprite-sheet.c.o
+[101/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-vector-sprite.c.o
+[102/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-vector-renderer.c.o
+../shumate/shumate-vector-renderer.c: In function 'shumate_vector_renderer_set_sprite_sheet_data':
+../shumate/shumate-vector-renderer.c:582:3: warning: 'gdk_texture_new_for_pixbuf' is deprecated [-Wdeprecated-declarations]
+  582 |   texture = gdk_texture_new_for_pixbuf (sprites_pixbuf);
+      |   ^~~~~~~
+In file included from /usr/include/gtk-4.0/gdk/gdkdmabuftexture.h:26,
+                 from /usr/include/gtk-4.0/gdk/gdk.h:48,
+                 from ../shumate/shumate-tile.h:26,
+                 from ../shumate/shumate-map-source.h:27,
+                 from ../shumate/shumate-vector-renderer.h:22,
+                 from ../shumate/shumate-vector-renderer-private.h:21,
+                 from ../shumate/shumate-vector-renderer.c:18:
+/usr/include/gtk-4.0/gdk/gdktexture.h:61:25: note: declared here
+   61 | GdkTexture *            gdk_texture_new_for_pixbuf             (GdkPixbuf       *pixbuf);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+[103/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-vector-value.c.o
+[104/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/shumate-viewport.c.o
+[105/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-background-layer.c.o
+[106/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-collision.c.o
+[107/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-expression.c.o
+[108/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-expression-interpolate.c.o
+[109/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-fill-layer.c.o
+[110/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-expression-filter.c.o
+[111/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-index.c.o
+[112/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-layer.c.o
+[113/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-line-layer.c.o
+[114/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-render-scope.c.o
+[115/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-symbol.c.o
+[116/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-symbol-container.c.o
+[117/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_vector_tile.pb-c.c.o
+[118/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-utils.c.o
+[119/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-symbol-info.c.o
+[120/189] Compiling C object tests/coordinate.p/meson-generated_.._data_shumate-test-resources.c.o
+[121/189] Compiling C object shumate/libshumate-1.0.so.1.0.p/vector_shumate-vector-symbol-layer.c.o
+[122/189] Compiling C object tests/coordinate.p/meson-generated_.._.._data_shumate-resources.c.o
+[123/189] Compiling C object tests/data-source-request.p/meson-generated_.._data_shumate-test-resources.c.o
+[124/189] Compiling C object tests/data-source-request.p/meson-generated_.._.._data_shumate-resources.c.o
+[125/189] Compiling C object tests/coordinate.p/coordinate.c.o
+[126/189] Compiling C object tests/file-cache.p/meson-generated_.._data_shumate-test-resources.c.o
+[127/189] Compiling C object tests/file-cache.p/meson-generated_.._.._data_shumate-resources.c.o
+[128/189] Compiling C object tests/data-source-request.p/data-source-request.c.o
+[129/189] Compiling C object tests/location.p/meson-generated_.._data_shumate-test-resources.c.o
+[130/189] Compiling C object tests/location.p/meson-generated_.._.._data_shumate-resources.c.o
+[131/189] Compiling C object tests/file-cache.p/file-cache.c.o
+[132/189] Compiling C object tests/map.p/meson-generated_.._data_shumate-test-resources.c.o
+[133/189] Compiling C object tests/map.p/meson-generated_.._.._data_shumate-resources.c.o
+[134/189] Compiling C object tests/location.p/location.c.o
+[135/189] Compiling C object tests/marker.p/meson-generated_.._data_shumate-test-resources.c.o
+[136/189] Compiling C object tests/marker.p/meson-generated_.._.._data_shumate-resources.c.o
+[137/189] Compiling C object tests/map.p/map.c.o
+[138/189] Compiling C object tests/marker-layer.p/meson-generated_.._data_shumate-test-resources.c.o
+[139/189] Compiling C object tests/marker.p/marker.c.o
+[140/189] Compiling C object tests/marker-layer.p/meson-generated_.._.._data_shumate-resources.c.o
+[141/189] Compiling C object tests/memory-cache.p/meson-generated_.._data_shumate-test-resources.c.o
+[142/189] Compiling C object tests/memory-cache.p/meson-generated_.._.._data_shumate-resources.c.o
+[143/189] Compiling C object tests/vector-expression.p/meson-generated_.._data_shumate-test-resources.c.o
+[144/189] Compiling C object tests/marker-layer.p/marker-layer.c.o
+[145/189] Compiling C object tests/vector-expression.p/meson-generated_.._.._data_shumate-resources.c.o
+[146/189] Linking target shumate/libshumate-1.0.so.1.0
+[147/189] Compiling C object tests/memory-cache.p/memory-cache.c.o
+../tests/memory-cache.c: In function 'create_paintable':
+../tests/memory-cache.c:10:3: warning: 'gdk_texture_new_for_pixbuf' is deprecated [-Wdeprecated-declarations]
+   10 |   return GDK_PAINTABLE (gdk_texture_new_for_pixbuf (pixbuf));
+      |   ^~~~~~
+In file included from /usr/include/gtk-4.0/gdk/gdkdmabuftexture.h:26,
+                 from /usr/include/gtk-4.0/gdk/gdk.h:48,
+                 from ../shumate/shumate-tile.h:26,
+                 from ../shumate/shumate-map-source.h:27,
+                 from ../shumate/shumate-license.h:27,
+                 from ../shumate/shumate.h:33,
+                 from ../tests/memory-cache.c:3:
+/usr/include/gtk-4.0/gdk/gdktexture.h:61:25: note: declared here
+   61 | GdkTexture *            gdk_texture_new_for_pixbuf             (GdkPixbuf       *pixbuf);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+[148/189] Compiling C object tests/vector-index.p/meson-generated_.._data_shumate-test-resources.c.o
+[149/189] Generating symbol file shumate/libshumate-1.0.so.1.0.p/libshumate-1.0.so.1.0.symbols
+[150/189] Compiling C object tests/vector-index.p/meson-generated_.._.._data_shumate-resources.c.o
+[151/189] Generating shumate/Shumate-1.0.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] shumate/Shumate-1.0.gir 
+env PKG_CONFIG_PATH=/build/work/libshumate/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=Shumate --nsversion=1.0 --warn-all --output shumate/Shumate-1.0.gir --c-include=shumate/shumate.h -DSHUMATE_COMPILATION --doc-format=gi-docgen -I/build/work/libshumate/build/shumate -I/build/work/libshumate/build/bui
+Couldn't find include 'GObject-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+[152/189] Compiling C object tests/vector-expression.p/vector-expression.c.o
+[153/189] Compiling C object tests/vector-reader.p/meson-generated_.._data_shumate-test-resources.c.o
+[154/189] Compiling C object tests/vector-index.p/vector-index.c.o
+ninja: build stopped: subcommand failed.
+emperor-build: libshumate: build failed

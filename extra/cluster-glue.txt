@@ -1,0 +1,124 @@
+status: failed
+version: 1.0.12-1
+failed at: build
+
+/usr/include/glib-2.0/glib/deprecated/gmain.h:62:63: note: in expansion of macro 'GLIB_DEPRECATED_MACRO_IN_2_26_FOR'
+   62 | #define         g_main_run(loop)        g_main_loop_run(loop) GLIB_DEPRECATED_MACRO_IN_2_26_FOR(g_main_loop_run)
+      |                                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ha_logd.c:790:9: note: in expansion of macro 'g_main_run'
+  790 |         g_main_run(mainloop);
+      |         ^~~~~~~~~~
+ha_logd.c: In function 'direct_log':
+/usr/include/glib-2.0/glib/gmacros.h:1337:33: warning: Deprecated pre-processor symbol: replace with "g_main_loop_quit"
+ 1337 | #define _GLIB_GNUC_DO_PRAGMA(x) _Pragma(G_STRINGIFY (x))
+      |                                 ^~~~~~~
+/usr/include/glib-2.0/glib/gmacros.h:1340:3: note: in expansion of macro '_GLIB_GNUC_DO_PRAGMA'
+ 1340 |   _GLIB_GNUC_DO_PRAGMA(GCC warning G_STRINGIFY (Deprecated pre-processor symbol: replace with #f))
+      |   ^~~~~~~~~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/glib-visibility.h:40:46: note: in expansion of macro 'GLIB_DEPRECATED_MACRO_FOR'
+   40 | #define GLIB_DEPRECATED_MACRO_IN_2_26_FOR(f) GLIB_DEPRECATED_MACRO_FOR (f)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/deprecated/gmain.h:73:56: note: in expansion of macro 'GLIB_DEPRECATED_MACRO_IN_2_26_FOR'
+   73 | #define g_main_quit(loop)       g_main_loop_quit(loop) GLIB_DEPRECATED_MACRO_IN_2_26_FOR(g_main_loop_quit)
+      |                                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ha_logd.c:865:17: note: in expansion of macro 'g_main_quit'
+  865 |                 g_main_quit(loop);
+      |                 ^~~~~~~~~~~
+ha_logd.c: In function 'write_msg_process':
+/usr/include/glib-2.0/glib/gmacros.h:1337:33: warning: Deprecated pre-processor symbol: replace with "g_main_loop_new"
+ 1337 | #define _GLIB_GNUC_DO_PRAGMA(x) _Pragma(G_STRINGIFY (x))
+      |                                 ^~~~~~~
+/usr/include/glib-2.0/glib/gmacros.h:1340:3: note: in expansion of macro '_GLIB_GNUC_DO_PRAGMA'
+ 1340 |   _GLIB_GNUC_DO_PRAGMA(GCC warning G_STRINGIFY (Deprecated pre-processor symbol: replace with #f))
+      |   ^~~~~~~~~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/glib-visibility.h:40:46: note: in expansion of macro 'GLIB_DEPRECATED_MACRO_FOR'
+   40 | #define GLIB_DEPRECATED_MACRO_IN_2_26_FOR(f) GLIB_DEPRECATED_MACRO_FOR (f)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/deprecated/gmain.h:52:76: note: in expansion of macro 'GLIB_DEPRECATED_MACRO_IN_2_26_FOR'
+   52 | #define         g_main_new(is_running)  g_main_loop_new (NULL, is_running) GLIB_DEPRECATED_MACRO_IN_2_26_FOR(g_main_loop_new)
+      |                                                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ha_logd.c:895:20: note: in expansion of macro 'g_main_new'
+  895 |         mainloop = g_main_new(FALSE);
+      |                    ^~~~~~~~~~
+/usr/include/glib-2.0/glib/gmacros.h:1337:33: warning: Deprecated pre-processor symbol: replace with "g_main_loop_run"
+ 1337 | #define _GLIB_GNUC_DO_PRAGMA(x) _Pragma(G_STRINGIFY (x))
+      |                                 ^~~~~~~
+/usr/include/glib-2.0/glib/gmacros.h:1340:3: note: in expansion of macro '_GLIB_GNUC_DO_PRAGMA'
+ 1340 |   _GLIB_GNUC_DO_PRAGMA(GCC warning G_STRINGIFY (Deprecated pre-processor symbol: replace with #f))
+      |   ^~~~~~~~~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/glib-visibility.h:40:46: note: in expansion of macro 'GLIB_DEPRECATED_MACRO_FOR'
+   40 | #define GLIB_DEPRECATED_MACRO_IN_2_26_FOR(f) GLIB_DEPRECATED_MACRO_FOR (f)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/deprecated/gmain.h:62:63: note: in expansion of macro 'GLIB_DEPRECATED_MACRO_IN_2_26_FOR'
+   62 | #define         g_main_run(loop)        g_main_loop_run(loop) GLIB_DEPRECATED_MACRO_IN_2_26_FOR(g_main_loop_run)
+      |                                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ha_logd.c:907:9: note: in expansion of macro 'g_main_run'
+  907 |         g_main_run(mainloop);
+      |         ^~~~~~~~~~
+ha_logd.c: At top level:
+ha_logd.c:80:18: warning: 'logd_deadtime_ms' defined but not used [-Wunused-const-variable=]
+   80 | static const int logd_deadtime_ms = 10000;
+      |                  ^~~~~~~~~~~~~~~~
+ha_logd.c:79:18: warning: 'logd_warntime_ms' defined but not used [-Wunused-const-variable=]
+   79 | static const int logd_warntime_ms = 5000;
+      |                  ^~~~~~~~~~~~~~~~
+ha_logd.c:78:18: warning: 'logd_keepalive_ms' defined but not used [-Wunused-const-variable=]
+   78 | static const int logd_keepalive_ms = 1000;
+      |                  ^~~~~~~~~~~~~~~~~
+mv -f .deps/ha_logger.Tpo .deps/ha_logger.Po
+/bin/sh ../libtool --tag=CC   --tag=CC   --mode=link gcc -O2 -pipe -ggdb  -fgnu89-inline -fstack-protector-all -Wall -Waggregate-return -Wbad-function-cast -Wcast-qual -Wcast-align -Wdeclaration-after-statement -Wendif-labels -Wfloat-equal -Wformat=2 -Wformat-security -Wformat-nonliteral -Winline -Wmissing-prototypes -Wmissing-declarations -Wmissing-format-attribute -Wnested-externs -Wno-long-long
+libtool: link: gcc -O2 -pipe -ggdb -fgnu89-inline -fstack-protector-all -Wall -Waggregate-return -Wbad-function-cast -Wcast-qual -Wcast-align -Wdeclaration-after-statement -Wendif-labels -Wfloat-equal -Wformat=2 -Wformat-security -Wformat-nonliteral -Winline -Wmissing-prototypes -Wmissing-declarations -Wmissing-format-attribute -Wnested-externs -Wno-long-long -Wno-strict-aliasing -Wpointer-arith -
+libtool: link: gcc -O2 -pipe -ggdb -fgnu89-inline -fstack-protector-all -Wall -Waggregate-return -Wbad-function-cast -Wcast-qual -Wcast-align -Wdeclaration-after-statement -Wendif-labels -Wfloat-equal -Wformat=2 -Wformat-security -Wformat-nonliteral -Winline -Wmissing-prototypes -Wmissing-declarations -Wmissing-format-attribute -Wnested-externs -Wno-long-long -Wno-strict-aliasing -Wpointer-arith -
+In function 'set_logfile',
+    inlined from 'set_logfile' at ha_logd.c:165:1:
+ha_logd.c:172:9: warning: 'strncpy' specified bound 5120 equals destination size [-Wstringop-truncation]
+  172 |         strncpy(logd_config.logfile, option, MAXLINE);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'set_debugfile',
+    inlined from 'set_debugfile' at ha_logd.c:153:1:
+ha_logd.c:161:9: warning: 'strncpy' specified bound 5120 equals destination size [-Wstringop-truncation]
+  161 |         strncpy(logd_config.debugfile, option, MAXLINE);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mv -f .deps/ha_logd.Tpo .deps/ha_logd.Po
+/bin/sh ../libtool --tag=CC   --tag=CC   --mode=link gcc -O2 -pipe -ggdb  -fgnu89-inline -fstack-protector-all -Wall -Waggregate-return -Wbad-function-cast -Wcast-qual -Wcast-align -Wdeclaration-after-statement -Wendif-labels -Wfloat-equal -Wformat=2 -Wformat-security -Wformat-nonliteral -Winline -Wmissing-prototypes -Wmissing-declarations -Wmissing-format-attribute -Wnested-externs -Wno-long-long
+libtool: link: gcc -O2 -pipe -ggdb -fgnu89-inline -fstack-protector-all -Wall -Waggregate-return -Wbad-function-cast -Wcast-qual -Wcast-align -Wdeclaration-after-statement -Wendif-labels -Wfloat-equal -Wformat=2 -Wformat-security -Wformat-nonliteral -Winline -Wmissing-prototypes -Wmissing-declarations -Wmissing-format-attribute -Wnested-externs -Wno-long-long -Wno-strict-aliasing -Wpointer-arith -
+make[1]: Leaving directory '/build/work/cluster-glue/build/logd'
+Making all in hb_report
+make[1]: Entering directory '/build/work/cluster-glue/build/hb_report'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/build/work/cluster-glue/build/hb_report'
+Making all in doc
+make[1]: Entering directory '/build/work/cluster-glue/build/doc'
+Making all in stonith
+make[2]: Entering directory '/build/work/cluster-glue/build/doc/stonith'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/cluster-glue/build/doc/stonith'
+make[2]: Entering directory '/build/work/cluster-glue/build/doc'
+a2x -f manpage hb_report.8.txt
+/usr/bin/xsltproc \
+--xinclude \
+http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl ha_logd.xml
+/usr/bin/xsltproc \
+--xinclude \
+http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl ha_logger.xml
+/usr/bin/xsltproc \
+--xinclude \
+http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl stonith.xml
+warning: failed to load external entity "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl"
+cannot parse http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl
+warning: failed to load external entity "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl"
+cannot parse http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl
+warning: failed to load external entity "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl"
+cannot parse http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl
+make[2]: *** [Makefile:881: ha_logd.8] Error 4
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [Makefile:881: ha_logger.1] Error 4
+make[2]: *** [Makefile:881: stonith.8] Error 4
+a2x: ERROR: "xsltproc"  --stringparam callout.graphics 0 --stringparam navig.graphics 0 --stringparam admon.textlabel 1 --stringparam admon.graphics 0  "/usr/lib/python3.14/site-packages/asciidoc/resources/docbook-xsl/manpage.xsl" "/build/work/cluster-glue/build/doc/hb_report.8.xml" returned non-zero exit status 5
+
+make[2]: *** [Makefile:886: hb_report.8] Error 1
+make[2]: Leaving directory '/build/work/cluster-glue/build/doc'
+make[1]: *** [Makefile:593: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/cluster-glue/build/doc'
+make: *** [Makefile:497: all-recursive] Error 1
+emperor-build: cluster-glue: build failed

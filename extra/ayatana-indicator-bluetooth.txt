@@ -1,0 +1,7 @@
+status: failed
+version: 26.6.1-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libayatana-common is not installed

@@ -1,0 +1,124 @@
+status: failed
+version: 2.4.7-1
+failed at: test in a clean system
+
+make[2]: Entering directory '/build/work/swish-e/build/src/replace'
+make[3]: Entering directory '/build/work/swish-e/build/src/replace'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/swish-e/build/src/replace'
+make[2]: Leaving directory '/build/work/swish-e/build/src/replace'
+Making install in snowball
+make[2]: Entering directory '/build/work/swish-e/build/src/snowball'
+make[3]: Entering directory '/build/work/swish-e/build/src/snowball'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/swish-e/build/src/snowball'
+make[2]: Leaving directory '/build/work/swish-e/build/src/snowball'
+make[2]: Entering directory '/build/work/swish-e/build/src'
+make[3]: Entering directory '/build/work/swish-e/build/src'
+test -z "/usr/lib/swish-e" || mkdir -p -- "/build/work/swish-e/stage/usr/lib/swish-e"
+test -z "/usr/include" || mkdir -p -- "/build/work/swish-e/stage/usr/include"
+test -z "/usr/lib" || mkdir -p -- "/build/work/swish-e/stage/usr/lib"
+ /usr/bin/install -c 'swishspider' '/build/work/swish-e/stage/usr/lib/swish-e/swishspider'
+ /usr/bin/install -c -m 644 'swish-e.h' '/build/work/swish-e/stage/usr/include/swish-e.h'
+ /bin/sh ../libtool --mode=install /usr/bin/install -c  'libswish-e.la' '/build/work/swish-e/stage/usr/lib/libswish-e.la'
+/usr/bin/install -c .libs/libswish-e.so.2.0.0 /build/work/swish-e/stage/usr/lib/libswish-e.so.2.0.0
+(cd /build/work/swish-e/stage/usr/lib && { ln -s -f libswish-e.so.2.0.0 libswish-e.so.2 || { rm -f libswish-e.so.2 && ln -s libswish-e.so.2.0.0 libswish-e.so.2; }; })
+(cd /build/work/swish-e/stage/usr/lib && { ln -s -f libswish-e.so.2.0.0 libswish-e.so || { rm -f libswish-e.so && ln -s libswish-e.so.2.0.0 libswish-e.so; }; })
+/usr/bin/install -c .libs/libswish-e.lai /build/work/swish-e/stage/usr/lib/libswish-e.la
+libtool: install: warning: remember to run `libtool --finish /usr/lib'
+test -z "/usr/bin" || mkdir -p -- "/build/work/swish-e/stage/usr/bin"
+  /bin/sh ../libtool --mode=install /usr/bin/install -c 'swish-e' '/build/work/swish-e/stage/usr/bin/swish-e'
+libtool: install: warning: `libswish-e.la' has not been installed in `/usr/lib'
+/usr/bin/install -c .libs/swish-e /build/work/swish-e/stage/usr/bin/swish-e
+make[3]: Leaving directory '/build/work/swish-e/build/src'
+make[2]: Leaving directory '/build/work/swish-e/build/src'
+make[1]: Leaving directory '/build/work/swish-e/build/src'
+Making install in tests
+make[1]: Entering directory '/build/work/swish-e/build/tests'
+make[2]: Entering directory '/build/work/swish-e/build/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/swish-e/build/tests'
+make[1]: Leaving directory '/build/work/swish-e/build/tests'
+Making install in pod
+make[1]: Entering directory '/build/work/swish-e/build/pod'
+make[2]: Entering directory '/build/work/swish-e/build/pod'
+make[2]: Nothing to be done for 'install-exec-am'.
+test -z "/usr/share/doc/swish-e/pod" || mkdir -p -- "/build/work/swish-e/stage/usr/share/doc/swish-e/pod"
+ /usr/bin/install -c -m 644 'CHANGES.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/CHANGES.pod'
+ /usr/bin/install -c -m 644 'INSTALL.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/INSTALL.pod'
+ /usr/bin/install -c -m 644 'README.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/README.pod'
+ /usr/bin/install -c -m 644 'SWISH-3.0.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/SWISH-3.0.pod'
+ /usr/bin/install -c -m 644 'SWISH-BUGS.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/SWISH-BUGS.pod'
+ /usr/bin/install -c -m 644 'SWISH-CONFIG.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/SWISH-CONFIG.pod'
+ /usr/bin/install -c -m 644 'swish-e.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/swish-e.pod'
+ /usr/bin/install -c -m 644 'SWISH-FAQ.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/SWISH-FAQ.pod'
+ /usr/bin/install -c -m 644 'SWISH-LIBRARY.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/SWISH-LIBRARY.pod'
+ /usr/bin/install -c -m 644 'SWISH-RUN.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/SWISH-RUN.pod'
+ /usr/bin/install -c -m 644 'SWISH-SEARCH.pod' '/build/work/swish-e/stage/usr/share/doc/swish-e/pod/SWISH-SEARCH.pod'
+make[2]: Leaving directory '/build/work/swish-e/build/pod'
+make[1]: Leaving directory '/build/work/swish-e/build/pod'
+make[1]: Entering directory '/build/work/swish-e/build'
+make[2]: Entering directory '/build/work/swish-e/build'
+test -z "/usr/bin" || mkdir -p -- "/build/work/swish-e/stage/usr/bin"
+test -z "/usr/share/doc/swish-e" || mkdir -p -- "/build/work/swish-e/stage/usr/share/doc/swish-e"
+test -z "/usr/lib/pkgconfig" || mkdir -p -- "/build/work/swish-e/stage/usr/lib/pkgconfig"
+ /usr/bin/install -c -m 644 './INSTALL' '/build/work/swish-e/stage/usr/share/doc/swish-e/INSTALL'
+ /usr/bin/install -c -m 644 'swish-e.pc' '/build/work/swish-e/stage/usr/lib/pkgconfig/swish-e.pc'
+ /usr/bin/install -c 'swish-config' '/build/work/swish-e/stage/usr/bin/swish-config'
+ /usr/bin/install -c -m 644 './README' '/build/work/swish-e/stage/usr/share/doc/swish-e/README'
+ /usr/bin/install -c -m 644 'README.cvs' '/build/work/swish-e/stage/usr/share/doc/swish-e/README.cvs'
+make[2]: Leaving directory '/build/work/swish-e/build'
+make[1]: Leaving directory '/build/work/swish-e/build'
+/build/output/swish-e-2.4.7-1-x86_64.emperor.tar.zst
+== test in a clean system
+  perl 5.44.0-1
+  perl-clone 0.53-1
+  perl-encode-locale 1.05-1
+  perl-timedate 2.40-1
+  perl-http-date 6.08-1
+  perl-file-listing 6.16-1
+  perl-html-tagset 3.24-1
+  perl-io-html 1.004-1
+  perl-lwp-mediatypes 6.05-1
+  perl-mime-base32 1.303-1
+  perl-uri 5.40-1
+  perl-http-message 7.04-1
+  perl-html-parser 3.87-1
+  perl-http-cookies 6.12-1
+  perl-http-negotiate 6.01-1
+  perl-net-http 6.24-1
+  perl-try-tiny 0.32-1
+  perl-www-robotrules 6.02-1
+  perl-libwww 6.83-1
+  swish-e 2.4.7-1
+20 packages, 16.1 MB to fetch at most
+Installing perl 5.44.0-1
+Installing perl-clone 0.53-1
+Installing perl-encode-locale 1.05-1
+Installing perl-timedate 2.40-1
+Installing perl-http-date 6.08-1
+Installing perl-file-listing 6.16-1
+Installing perl-html-tagset 3.24-1
+Installing perl-io-html 1.004-1
+Installing perl-lwp-mediatypes 6.05-1
+Installing perl-mime-base32 1.303-1
+Installing perl-uri 5.40-1
+Installing perl-http-message 7.04-1
+Installing perl-html-parser 3.87-1
+Installing perl-http-cookies 6.12-1
+Installing perl-http-negotiate 6.01-1
+Installing perl-net-http 6.24-1
+Installing perl-try-tiny 0.32-1
+Installing perl-www-robotrules 6.02-1
+Installing perl-libwww 6.83-1
+Installing swish-e 2.4.7-1
+Installed without conflicts.
+missing program: /usr/bin/swish-config needs /bin/sh
+missing library: /usr/bin/swish-e
+/usr/bin/swish-e: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libswish-e.so.2.0.0
+/usr/lib/libswish-e.so.2.0.0: error while loading shared libraries: libz.so.1: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

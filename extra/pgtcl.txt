@@ -1,0 +1,124 @@
+status: failed
+version: 3.1.1-1
+failed at: test in a clean system
+
+checking for 64-bit integer type... using long
+checking for build with symbols... no
+checking for tclsh... /usr/bin/tclsh8.6
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating pkgIndex.tcl
+configure: WARNING: unrecognized options: --disable-static
+gcc -DPACKAGE_NAME=\"pgtcl\" -DPACKAGE_TARNAME=\"pgtcl\" -DPACKAGE_VERSION=\"3.1.1\" -DPACKAGE_STRING=\"pgtcl\ 3.1.1\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DBUILD_pgtcl=/\*\*/ -DHAVE_STDIO_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_STRINGS_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_UNISTD_H=1 -DSTDC_HEADERS=1 -DHAVE_LIMITS_H=1 -DHAVE_SYS_P
+gcc -DPACKAGE_NAME=\"pgtcl\" -DPACKAGE_TARNAME=\"pgtcl\" -DPACKAGE_VERSION=\"3.1.1\" -DPACKAGE_STRING=\"pgtcl\ 3.1.1\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DBUILD_pgtcl=/\*\*/ -DHAVE_STDIO_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_STRINGS_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_UNISTD_H=1 -DSTDC_HEADERS=1 -DHAVE_LIMITS_H=1 -DHAVE_SYS_P
+gcc -DPACKAGE_NAME=\"pgtcl\" -DPACKAGE_TARNAME=\"pgtcl\" -DPACKAGE_VERSION=\"3.1.1\" -DPACKAGE_STRING=\"pgtcl\ 3.1.1\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DBUILD_pgtcl=/\*\*/ -DHAVE_STDIO_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_STRINGS_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_UNISTD_H=1 -DSTDC_HEADERS=1 -DHAVE_LIMITS_H=1 -DHAVE_SYS_P
+gcc -DPACKAGE_NAME=\"pgtcl\" -DPACKAGE_TARNAME=\"pgtcl\" -DPACKAGE_VERSION=\"3.1.1\" -DPACKAGE_STRING=\"pgtcl\ 3.1.1\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DBUILD_pgtcl=/\*\*/ -DHAVE_STDIO_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_STRINGS_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_UNISTD_H=1 -DSTDC_HEADERS=1 -DHAVE_LIMITS_H=1 -DHAVE_SYS_P
+./generic/pgtclId.c: In function 'getresid':
+./generic/pgtclId.c:975:20: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  975 |         if (!(mark = strrchr(id, '.')))
+      |                    ^
+./generic/pgtclId.c: In function 'PgGetConnByResultId':
+./generic/pgtclId.c:1069:20: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1069 |         if (!(mark = strrchr(resid_c, '.')))
+      |                    ^
+./generic/pgtclCmds.c: In function 'Pg_select':
+./generic/pgtclCmds.c:3015:22: warning: variable 'tuplesProcessed' set but not used [-Wunused-but-set-variable=]
+ 3015 |         int          tuplesProcessed = 0;
+      |                      ^~~~~~~~~~~~~~~
+gcc -DPACKAGE_NAME=\"pgtcl\" -DPACKAGE_TARNAME=\"pgtcl\" -DPACKAGE_VERSION=\"3.1.1\" -DPACKAGE_STRING=\"pgtcl\ 3.1.1\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DBUILD_pgtcl=/\*\*/ -DHAVE_STDIO_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_STRINGS_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_UNISTD_H=1 -DSTDC_HEADERS=1 -DHAVE_LIMITS_H=1 -DHAVE_SYS_P
+If you really want to rebuild the documentation, do the following:
+        cd doc ; make all
+rm -f libpgtcl3.1.1.so
+gcc -shared -O2 -pipe -pipe -O2 -fomit-frame-pointer -DNDEBUG -Wall -fPIC  -Wl,--export-dynamic  -o libpgtcl3.1.1.so pgtcl.o pgtclCmds.o pgtclId.o tokenize.o pgtclSqlite.o -L/usr/lib -lpq -lsqlite3  -L/usr/lib -ltclstub8.6 
+: libpgtcl3.1.1.so
+If you really want to rebuild the documentation, do the following:
+        cd doc ; make all
+ /bin/sh ./tclconfig/install-sh -c libpgtcl3.1.1.so /build/work/pgtcl/stage/usr/lib/pgtcl3.1/libpgtcl3.1.1.so
+Installing header files in /build/work/pgtcl/stage/usr/include
+Installing ./generic/pgtclId.h
+Installing documentation in /build/work/pgtcl/stage/usr/share/man
+Installing ./doc/man/PgGetConnectionId.n
+ : /build/work/pgtcl/stage/usr/lib/pgtcl3.1/libpgtcl3.1.1.so
+ln -sf pgtcl3.1/libpgtcl3.1.1.so /build/work/pgtcl/stage/usr/lib/`echo libpgtcl3.1.1.so | sed 's/3.1.1//'`
+Installing ./doc/man/pg_blocking.n
+ Install postgres-helpers.tcl /build/work/pgtcl/stage/usr/lib/pgtcl3.1/postgres-helpers.tcl
+Installing ./doc/man/pg_cancelrequest.n
+ Install pkgIndex.tcl /build/work/pgtcl/stage/usr/lib/pgtcl3.1
+Installing ./doc/man/pg_conndefaults.n
+Installing ./doc/man/pg_connect.n
+Installing ./doc/man/pg_copy_complete.n
+Installing ./doc/man/pg_dbinfo.n
+Installing ./doc/man/pg_disconnect.n
+Installing ./doc/man/pg_escape_bytea.n
+Installing ./doc/man/pg_escape_string.n
+Installing ./doc/man/pg_exec.n
+Installing ./doc/man/pg_exec_prepared.n
+Installing ./doc/man/pg_execute.n
+Installing ./doc/man/pg_getresult.n
+Installing ./doc/man/pg_isbusy.n
+Installing ./doc/man/pg_listen.n
+Installing ./doc/man/pg_lo_close.n
+Installing ./doc/man/pg_lo_creat.n
+Installing ./doc/man/pg_lo_export.n
+Installing ./doc/man/pg_lo_import.n
+Installing ./doc/man/pg_lo_lseek.n
+Installing ./doc/man/pg_lo_open.n
+Installing ./doc/man/pg_lo_read.n
+Installing ./doc/man/pg_lo_tell.n
+Installing ./doc/man/pg_lo_truncate.n
+Installing ./doc/man/pg_lo_unlink.n
+Installing ./doc/man/pg_lo_write.n
+Installing ./doc/man/pg_null_value_string.n
+Installing ./doc/man/pg_on_connection_loss.n
+Installing ./doc/man/pg_quote.n
+Installing ./doc/man/pg_result.n
+Installing ./doc/man/pg_select.n
+Installing ./doc/man/pg_sendquery.n
+Installing ./doc/man/pg_sendquery_prepared.n
+Installing ./doc/man/pg_sqlite.n
+Installing ./doc/man/pg_unescape_bytea.n
+/build/output/pgtcl-3.1.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  icu 78.3-1
+  lz4 1.11.1-1
+  openssl 3.5.10-1
+  libxcrypt 4.5.2-1
+  pam 1.7.4-2
+  ncurses 6.6-1
+  readline 8.3-2
+  systemd-libs 263-6
+  tzdata 2026f-1
+  zlib 1.4-1
+  file 5.48-1
+  util-linux 2.42.4-3
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  postgresql 18.7-3
+  bash 5.3-3
+  tcl 8.6.18-2
+  pgtcl 3.1.1-1
+19 packages, 38.9 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing icu 78.3-1
+Installing lz4 1.11.1-1
+Installing openssl 3.5.10-1
+Installing libxcrypt 4.5.2-1
+Installing pam 1.7.4-2
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing systemd-libs 263-6
+Installing tzdata 2026f-1
+Installing zlib 1.4-1
+Installing file 5.48-1
+Installing util-linux 2.42.4-3
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing postgresql 18.7-3
+Installing bash 5.3-3
+Installing tcl 8.6.18-2
+Installing pgtcl 3.1.1-1
+Installed without conflicts.
+missing library: /usr/lib/pgtcl3.1/libpgtcl3.1.1.so
+/usr/lib/pgtcl3.1/libpgtcl3.1.1.so: error while loading shared libraries: libsqlite3.so.0: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

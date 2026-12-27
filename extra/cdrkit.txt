@@ -2,21 +2,21 @@ status: failed
 version: 1.1.11-1
 failed at: build
 
+      | ^~~~~~~~~~~~~~~~~
 /build/work/cdrkit/build/genisoimage/sha512.c: In function 'sha512_process_bytes':
 /build/work/cdrkit/build/genisoimage/sha512.c:266:1: warning: old-style function definition [-Wold-style-definition]
   266 | sha512_process_bytes (buffer, len, ctx)
       | ^~~~~~~~~~~~~~~~~~~~
-[169/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/write.c.o
 [170/243] Building C object genisoimage/CMakeFiles/devdump.dir/scsi.c.o
 [171/243] Building C object genisoimage/CMakeFiles/devdump.dir/diag/dump.c.o
-[172/243] Building C object genisoimage/CMakeFiles/isodebug.dir/diag/isodebug.c.o
-[173/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/checksum.c.o
+[172/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/checksum.c.o
+[173/243] Building C object genisoimage/CMakeFiles/isodebug.dir/diag/isodebug.c.o
 [174/243] Building C object genisoimage/CMakeFiles/genisoimage.dir/sha1.c.o
 [175/243] Building C object genisoimage/CMakeFiles/isodebug.dir/scsi.c.o
 [176/243] Building C object genisoimage/CMakeFiles/isodump.dir/scsi.c.o
 [177/243] Building C object genisoimage/CMakeFiles/isoinfo.dir/scsi.c.o
-[178/243] Building C object genisoimage/CMakeFiles/isovfy.dir/scsi.c.o
-[179/243] Building C object genisoimage/CMakeFiles/isodump.dir/diag/isodump.c.o
+[178/243] Building C object genisoimage/CMakeFiles/isodump.dir/diag/isodump.c.o
+[179/243] Building C object genisoimage/CMakeFiles/isovfy.dir/scsi.c.o
 [180/243] Building C object wodim/CMakeFiles/wodim.dir/audiosize.c.o
 [181/243] Building C object genisoimage/CMakeFiles/isovfy.dir/diag/isovfy.c.o
 [182/243] Building C object wodim/CMakeFiles/wodim.dir/cdr_drv.c.o
@@ -43,28 +43,24 @@ failed at: build
 [203/243] Building C object wodim/CMakeFiles/wodim.dir/xio.c.o
 [204/243] Linking C static library wodim/libwodimstuff.a
 [205/243] Linking C static library libedc/libedc.a
-[206/243] Building C object wodim/CMakeFiles/wodim.dir/wodim.c.o
-[207/243] Linking C static library libhfs_iso/libhfs_iso.a
+[206/243] Linking C static library libhfs_iso/libhfs_iso.a
+[207/243] Building C object wodim/CMakeFiles/wodim.dir/wodim.c.o
 [208/243] Linking C static library libparanoia/libparanoia.a
 [209/243] Building C object wodim/CMakeFiles/wodim.dir/subchan.c.o
-[210/243] Building C object icedax/CMakeFiles/icedax.dir/aifc.c.o
-[211/243] Building C object icedax/CMakeFiles/icedax.dir/aiff.c.o
+[210/243] Building C object icedax/CMakeFiles/icedax.dir/aiff.c.o
+[211/243] Building C object icedax/CMakeFiles/icedax.dir/aifc.c.o
 [212/243] Building C object icedax/CMakeFiles/icedax.dir/base64.c.o
-[213/243] Building C object icedax/CMakeFiles/icedax.dir/ioctl.c.o
-[214/243] Building C object icedax/CMakeFiles/icedax.dir/interface.c.o
-[215/243] Building C object icedax/CMakeFiles/icedax.dir/raw.c.o
-[216/243] Building C object wodim/CMakeFiles/wodim.dir/drv_mmc.c.o
+[213/243] Building C object icedax/CMakeFiles/icedax.dir/interface.c.o
+[214/243] Building C object icedax/CMakeFiles/icedax.dir/ioctl.c.o
+[215/243] Building C object wodim/CMakeFiles/wodim.dir/drv_mmc.c.o
+[216/243] Building C object icedax/CMakeFiles/icedax.dir/raw.c.o
 [217/243] Building C object icedax/CMakeFiles/icedax.dir/ringbuff.c.o
 [218/243] Building C object icedax/CMakeFiles/icedax.dir/semshm.c.o
 [219/243] Building C object icedax/CMakeFiles/icedax.dir/setuid.c.o
 [220/243] Building C object icedax/CMakeFiles/icedax.dir/resample.c.o
 [221/243] Building C object icedax/CMakeFiles/icedax.dir/sndconfig.c.o
 [222/243] Building C object icedax/CMakeFiles/icedax.dir/sun.c.o
-[223/243] Building C object icedax/CMakeFiles/icedax.dir/icedax.c.o
-[224/243] Building C object icedax/CMakeFiles/icedax.dir/sha_func.c.o
-[225/243] Linking C static library libusal/libusal.a
-[226/243] Building C object icedax/CMakeFiles/icedax.dir/wav.c.o
-[227/243] Building C object icedax/CMakeFiles/icedax.dir/scsi_cmds.c.o
+[223/243] Building C object icedax/CMakeFiles/icedax.dir/scsi_cmds.c.o
 /build/work/cdrkit/build/icedax/scsi_cmds.c: In function 'ReadStandardSub':
 /build/work/cdrkit/build/icedax/scsi_cmds.c:1392:12: warning: old-style function definition [-Wold-style-definition]
  1392 | subq_chnl *ReadStandardSub(usalp, lSector)
@@ -73,8 +69,12 @@ failed at: build
 /build/work/cdrkit/build/icedax/scsi_cmds.c:1512:6: warning: old-style function definition [-Wold-style-definition]
  1512 | void SpeedSelectSCSIYamaha (usalp, speed)
       |      ^~~~~~~~~~~~~~~~~~~~~
+[224/243] Building C object icedax/CMakeFiles/icedax.dir/icedax.c.o
+[225/243] Linking C static library libusal/libusal.a
+[226/243] Linking C static library librols/librols.a
+[227/243] Building C object icedax/CMakeFiles/icedax.dir/wav.c.o
 [228/243] Linking C static library libunls/libunls.a
-[229/243] Linking C static library librols/librols.a
+[229/243] Building C object icedax/CMakeFiles/icedax.dir/sha_func.c.o
 [230/243] Building C object readom/CMakeFiles/readom.dir/io.c.o
 [231/243] Linking C executable genisoimage/genisoimage
 [232/243] Linking C executable genisoimage/devdump
@@ -82,8 +82,8 @@ failed at: build
 [234/243] Linking C executable genisoimage/isodump
 [235/243] Linking C executable genisoimage/isoinfo
 [236/243] Linking C executable genisoimage/isovfy
-[237/243] Building C object netscsid/CMakeFiles/netscsid.dir/netscsid.c.o
-[238/243] Linking C executable wodim/wodim
+[237/243] Linking C executable wodim/wodim
+[238/243] Building C object netscsid/CMakeFiles/netscsid.dir/netscsid.c.o
 [239/243] Linking C executable netscsid/netscsid
 [240/243] Building C object readom/CMakeFiles/readom.dir/readom.c.o
 [241/243] Linking C executable readom/readom

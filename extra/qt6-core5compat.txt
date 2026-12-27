@@ -1,0 +1,4 @@
+status: ok
+version: 6.12.1-2
+package: qt6-core5compat-6.12.1-2-x86_64.emperor.tar.zst, 252531 bytes, 103 files
+package: qt6-core5compat-qml-6.12.1-2-x86_64.emperor.tar.zst, 486509 bytes, 46 files

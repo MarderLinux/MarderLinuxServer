@@ -1,0 +1,15 @@
+status: ok
+version: 4.7.2-1
+package: hamlib-4.7.2-1-x86_64.emperor.tar.zst, 2581106 bytes, 76 files
+program: /usr/bin/ampctl --version gives 0: ampctl(d), Hamlib 4.7.2 2026-06-21T13:07:37Z SHA=40f63488f 64-bit
+program: /usr/bin/ampctld --version gives 0: ampctl(d), Hamlib 4.7.2 2026-06-21T13:07:37Z SHA=40f63488f 64-bit
+program: /usr/bin/rigctl --version gives 0: rigctl Hamlib 4.7.2 2026-06-21T13:07:37Z SHA=40f63488f 64-bit
+program: /usr/bin/rigctlcom --version gives 0: rigctlcom Version 1.6
+program: /usr/bin/rigctld --version gives 0: rigctld Hamlib 4.7.2 2026-06-21T13:07:37Z SHA=40f63488f 64-bit
+program: /usr/bin/rigctlsync --version gives 0: rigctlsync Version 1.0
+program: /usr/bin/rigctltcp --version gives 0: rigctltcp Hamlib 4.7.2 2026-06-21T13:07:37Z SHA=40f63488f 64-bit
+program: /usr/bin/rigmem --version gives 0: rigmem, Hamlib 4.7.2 2026-06-21T13:07:37Z SHA=40f63488f 64-bit
+program: /usr/bin/rigsmtr --version gives 0: rigsmtr, Hamlib 4.7.2 2026-06-21T13:07:37Z SHA=40f63488f 64-bit
+program: /usr/bin/rigswr --version gives 0: rigswr, Hamlib 4.7.2 2026-06-21T13:07:37Z SHA=40f63488f 64-bit
+program: /usr/bin/rigtestlibusb --version gives 1: Usage /usr/bin/rigtestlibusb [-v] [-d </dev/bus/usb/...>]
+program: /usr/bin/rigtestmcast --version gives 1: Error in rig_init

@@ -2,8 +2,6 @@ status: failed
 version: 2.5.33-1
 failed at: test in a clean system
 
-libtool: warning: '../../libgphoto2_port/libgphoto2_port/libgphoto2_port.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/print-camera-list /build/work/libgphoto2/stage/usr/lib/libgphoto2/print-camera-list
 make[3]: Leaving directory '/build/work/libgphoto2/build/packaging/generic'
 make[2]: Leaving directory '/build/work/libgphoto2/build/packaging/generic'
 make[2]: Entering directory '/build/work/libgphoto2/build/packaging'
@@ -39,9 +37,9 @@ make[2]: Entering directory '/build/work/libgphoto2/build'
  /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/share/doc/libgphoto2'
  /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/include'
  /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/lib/pkgconfig'
- /usr/bin/install -c -m 644 libgphoto2.pc '/build/work/libgphoto2/stage/usr/lib/pkgconfig'
  /usr/bin/install -c -m 644 AUTHORS COPYING NEWS ABOUT-NLS ChangeLog README.md RELEASE-HOWTO.md README.packaging '/build/work/libgphoto2/stage/usr/share/doc/libgphoto2'
  /usr/bin/install -c gphoto2-config '/build/work/libgphoto2/stage/usr/bin'
+ /usr/bin/install -c -m 644 libgphoto2.pc '/build/work/libgphoto2/stage/usr/lib/pkgconfig'
  /usr/bin/mkdir -p '/build/work/libgphoto2/stage/usr/include/gphoto2'
  /usr/bin/install -c -m 644  gphoto2/gphoto2.h gphoto2/gphoto2-abilities-list.h gphoto2/gphoto2-camera.h gphoto2/gphoto2-context.h gphoto2/gphoto2-file.h gphoto2/gphoto2-filesys.h gphoto2/gphoto2-library.h gphoto2/gphoto2-list.h gphoto2/gphoto2-result.h gphoto2/gphoto2-setting.h gphoto2/gphoto2-version.h gphoto2/gphoto2-widget.h '/build/work/libgphoto2/stage/usr/include/gphoto2'
 make[2]: Leaving directory '/build/work/libgphoto2/build'
@@ -82,6 +80,8 @@ missing library: /usr/lib/libgphoto2/2.5.33/jl2005c.so
 /usr/lib/libgphoto2/2.5.33/jl2005c.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libgphoto2/2.5.33/kodak_dc240.so
 /usr/lib/libgphoto2/2.5.33/kodak_dc240.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libgphoto2/2.5.33/lumix.so
+/usr/lib/libgphoto2/2.5.33/lumix.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libgphoto2/2.5.33/mars.so
 /usr/lib/libgphoto2/2.5.33/mars.so: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libgphoto2/2.5.33/pentax.so

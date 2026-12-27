@@ -1,0 +1,4 @@
+status: ok
+version: 5.8.0-1
+package: xpad-5.8.0-1-x86_64.emperor.tar.zst, 120673 bytes, 35 files
+program: /usr/bin/xpad --version gives 0: Xpad 5.8

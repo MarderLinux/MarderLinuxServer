@@ -1,0 +1,5 @@
+status: ok
+version: 1.16-1
+package: potrace-1.16-1-x86_64.emperor.tar.zst, 110688 bytes, 8 files
+program: /usr/bin/mkbitmap --version gives 0: mkbitmap 1.16. Copyright (C) 2001-2019 Peter Selinger.
+program: /usr/bin/potrace --version gives 0: potrace 1.16. Copyright (C) 2001-2019 Peter Selinger.

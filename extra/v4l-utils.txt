@@ -1,0 +1,16 @@
+status: ok
+version: 1.32.0-3
+package: v4l-utils-1.32.0-3-x86_64.emperor.tar.zst, 1264291 bytes, 203 files
+package: libv4l-1.32.0-3-x86_64.emperor.tar.zst, 325864 bytes, 71 files
+program: /usr/bin/cec-compliance --version gives 0: cec-compliance 1.32.0
+program: /usr/bin/cec-ctl --version gives 0: cec-ctl 1.32.0
+program: /usr/bin/cec-follower --version gives 0: cec-follower 1.32.0
+program: /usr/bin/cx18-ctl --version gives 1: Failed to open /dev/video0: No such file or directory
+program: /usr/bin/decode_tm6000 --version gives 0: decode_tm6000 version 0.0.1
+program: /usr/bin/dvb-fe-tool --version gives 0: dvb-fe-tool version 1.32.0
+program: /usr/bin/dvb-format-convert --version gives 0: dvb-format-convert version 1.32.0
+program: /usr/bin/dvbv5-daemon --version gives 0: dvbv5-daemon version 1.32.0
+program: /usr/bin/dvbv5-scan --version gives 0: dvbv5-scan version 1.32.0
+program: /usr/bin/dvbv5-zap --version gives 0: dvbv5-zap version 1.32.0
+program: /usr/bin/edid-decode --version gives 0: edid-decode 1.32.0
+program: /usr/bin/ir-ctl --version gives 0: IR ctl version 1.32.0

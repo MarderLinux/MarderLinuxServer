@@ -1,0 +1,57 @@
+status: failed
+version: 2.7.3-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  cmake 4.5.2-1
+1 packages, 22.2 MB to fetch at most
+Fetching cmake 4.5.2-1
+Installing cmake 4.5.2-1
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Performing Test HAVE_SHORTEN_64_TO_32
+-- Performing Test HAVE_SHORTEN_64_TO_32 - Failed
+-- Checking for module 'libcrypto'
+--   Found libcrypto, version 3.5.10
+        OpenSSL version:   3.5.10
+-- Looking for explicit_bzero
+-- Looking for explicit_bzero - found
+lib/CMakeList.txt
+Detected neither Mac nor Windows: selecting pcsc backend
+-- Checking for module 'libpcsclite'
+--   Found libpcsclite, version 2.5.2
+PCSC_LIBRARIES: -L/usr/lib;-lpcsclite
+PCSC_CFLAGS: -I/usr/include/PCSC -pthread
+BACKEND_PCSC: ON
+HAVE_PCSC_WINSCARD_H: 
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+lib/tests/CMakeList.txt
+-- Checking for module 'check'
+--   Package 'check' not found
+CMake Error at /usr/share/cmake/Modules/FindPkgConfig.cmake:1283 (message):
+  The following required packages were not found:
+
+   - check
+
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPkgConfig.cmake:1339 (_pkg_check_modules_internal)
+  cmake/check.cmake:56 (pkg_check_modules)
+  lib/tests/CMakeLists.txt:37 (find_check)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: yubico-piv-tool: build failed

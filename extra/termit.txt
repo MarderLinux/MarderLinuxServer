@@ -1,0 +1,4 @@
+status: ok
+version: 3.2-1
+package: termit-3.2-1-x86_64.emperor.tar.zst, 200414 bytes, 25 files
+program: /usr/bin/termit --version gives 0: 3.1.0

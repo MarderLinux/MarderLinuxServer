@@ -1,0 +1,4 @@
+status: ok
+version: 0.4.0-1
+package: lxterminal-0.4.0-1-x86_64.emperor.tar.zst, 119316 bytes, 69 files
+program: /usr/bin/lxterminal --version gives 1: 

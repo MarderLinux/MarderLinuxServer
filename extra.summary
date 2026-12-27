@@ -1,19 +1,28 @@
-commit 3437e4152ccdf66995c88b37e926338998297725
-ok 1025, failed 268
+commit 3099165c6bb3c7c17914804217da273a9b174d8f
+ok 1214, failed 423
 
 failed abc 0git20260802-1 failed at: build
 failed abi-compliance-checker 2.3-1 failed at: build
+failed accel-ppp 1.15.0-1 failed at: build
 failed airwindows-lv2 40.0-1 failed at: packages for building
+failed aisleriot 3.22.35-1 failed at: packages for building
+failed akonadi 26.08.3-1 failed at: build
 failed alsa-scarlett-gui 0.5.1-1 failed at: build
 failed aoetools 37-1 failed at: test in a clean system
+failed appstream-glib 0.8.3-1 failed at: build
 failed apulse 0.1.14-1 failed at: build
+failed avizo 1.3-1 failed at: build
 failed ayatana-ido 0.10.4-1 failed at: build
+failed ayatana-indicator-bluetooth 26.6.1-1 failed at: packages for building
+failed ayatana-indicator-notifications 23.10.1-1 failed at: packages for building
+failed backup-manager 0.7.15-1 failed at: build
 failed batctl 2026.3-1 failed at: build
 failed bcache-tools 1.1-1 failed at: build
 failed bfs 4.1.5-1 failed at: build
 failed bim 3.1.0-1 failed at: packages for building
 failed bitlbee 3.6-1 failed at: build
 failed blackbox 1.20220610-1 failed at: build
+failed blackbox-terminal 0.15.2-1 failed at: build
 failed blktrace 1.3.0-1 failed at: build
 failed bmake 20261212-1 failed at: build
 failed bogofilter 1.2.5-1 failed at: test in a clean system
@@ -23,27 +32,49 @@ failed btrfs-compsize 1.5-1 failed at: build
 failed captagent 6.4.6-1 failed at: packages for building
 failed cdparanoia 10.2-1 failed at: build
 failed cdrkit 1.1.11-1 failed at: build
+failed cdw 0.8.1-1 failed at: packages for building
+failed chawan 0.5.5-1 failed at: packages for building
 failed cinnamon-desktop 6.8.4-1 failed at: build
 failed cinnamon-menus 6.8.0-1 failed at: build
+failed ckb-next 0.6.2-1 failed at: packages for building
+failed clisp 2.49.95git250727-1 failed at: packages for building
+failed cluster-glue 1.0.12-1 failed at: build
 failed cntlm 0.92.3-1 failed at: build
 failed coin 4.0.10-1 failed at: test in a clean system
+failed coova-chilli 1.7-1 failed at: test in a clean system
 failed coventry 0.9.3-1 failed at: test in a clean system
 failed cpd 0.5.5-1 failed at: packages for building
 failed cpprestsdk 2.10.19-1 failed at: build
 failed cuetools 1.4.1-1 failed at: test in a clean system
+failed czmq 4.2.1-1 failed at: test in a clean system
+failed d-spy 50.0-1 failed at: build
 failed dansguardian 2.12.0.3-1 failed at: packages for building
+failed dar 2.8.6-1 failed at: packages for building
 failed dbus-cpp 5.0.6-1 failed at: build
+failed dejagnu 1.6.3-1 failed at: packages for building
+failed deutex 5.2.3-1 failed at: build
+failed diff-pdf 0.5.3-1 failed at: build
 failed directfb 1.7.7-1 failed at: build
+failed dnsperf 2.14.0-1 failed at: packages for building
 failed dnstap-ldns 0.2.1-1 failed at: packages for building
+failed dpdk 24.11.6-1 failed at: packages for building
+failed drawterm 0git20261114-1 failed at: build
 failed drm_info 2.11.0-1 failed at: test in a clean system
 failed dvd+rw-tools 7.1-1 failed at: packages for building
 failed e2guardian 5.5.10r-1 failed at: packages for building
 failed easyrpg-player 0.8.1.1-1 failed at: packages for building
+failed efibootmgr 18-1 failed at: build
 failed eggdbus 0.6-1 failed at: build
+failed eggdrop 1.10.1-1 failed at: build
 failed encodings 1.1.0-1 failed at: packages for building
+failed expect 5.45.4-1 failed at: build
 failed farbfeld 4-1 failed at: test in a clean system
+failed farstream 0.2.9-1 failed at: build
 failed fatrace 0.18.0-1 failed at: build
+failed fbida 2.15-1 failed at: packages for building
+failed ffcall 2.5-1 failed at: build
 failed fgt 0.4.11-1 failed at: build
+failed filezilla 3.68.1-1 failed at: packages for building
 failed flickcurl 1.26-1 failed at: test in a clean system
 failed font-cursor-misc 1.0.4-1 failed at: packages for building
 failed font-misc-misc 1.1.3-1 failed at: packages for building
@@ -56,19 +87,49 @@ failed fs-uae 3.1.66-1 failed at: build
 failed fscrypt 0.3.6-1 failed at: build
 failed ftgl 2.4.0-1 failed at: packages for building
 failed fyi 1.0.4-1 failed at: build
+failed gammastep 2.0.11-1 failed at: packages for building
 failed gammu 1.42.0-1 failed at: build
 failed gccmakedep 1.0.5-1 failed at: test in a clean system
 failed gd 2.3.3-1 failed at: test in a clean system
+failed gdnsd 3.8.3-1 failed at: build
 failed gensio 2.8.14-1 failed at: build
+failed geoclue 2.8.2-1 failed at: packages for building
 failed geos 3.15.0-1 failed at: test in a clean system
+failed gerbera 2.6.1-1 failed at: build
 failed gfan 0.7-1 failed at: build
 failed gflags 2.3.1-1 failed at: test in a clean system
 failed ginac 1.8.10-1 failed at: test in a clean system
 failed glog 0.7.1-1 failed at: packages for building
+failed gnome-console 51.0-1 failed at: build
+failed gnome-desktop 51.0-1 failed at: build
+failed gnome-font-viewer 50.0-1 failed at: packages for building
+failed gnome-mahjongg 51.2-1 failed at: build
+failed gnome-system-monitor 51.1-1 failed at: packages for building
+failed gnote 51.0-1 failed at: packages for building
+failed goxel 0.15.1-1 failed at: build
 failed gphoto2 2.5.32-1 failed at: packages for building
+failed granite 6.2.0-1 failed at: build
+failed grantlee 5.3.1-1 failed at: build
 failed grip 4.2.4-1 failed at: packages for building
-failed gtkmm3 3.24.11-1 failed at: packages for building
+failed gtk-frdp 3.37.1git20240313-1 failed at: build
+failed gtk-session-lock 0.2.0-1 failed at: build
+failed gtk4-layer-shell 1.3.0-1 failed at: build
+failed gtklock 4.0.0-1 failed at: packages for building
 failed gtkwave 3.3.120-1 failed at: build
+failed guile 3.0.9-1 failed at: build
+failed guile-bytestructures 2.0.2-1 failed at: packages for building
+failed guile-gcrypt 0.5.0-1 failed at: packages for building
+failed guile-git 0.11.1-1 failed at: packages for building
+failed guile-json 4.7.3-1 failed at: packages for building
+failed guile-lzlib 0.4.1-1 failed at: packages for building
+failed guile-reader 0.6.3-1 failed at: packages for building
+failed guile-semver 0.1.1-1 failed at: packages for building
+failed guile-sqlite3 0.2.0-1 failed at: packages for building
+failed guile-zlib 0.2.2-1 failed at: packages for building
+failed guile-zstd 0.1.2-1 failed at: packages for building
+failed hivex 1.3.26-1 failed at: sources
+failed hping3 20051105-1 failed at: sources
+failed hplip 3.26.10-1 failed at: packages for building
 failed html-xml-utils 8.8-1 failed at: test in a clean system
 failed htmlcxx 0.87-1 failed at: build
 failed htpdate 2.1.0-1 failed at: build
@@ -79,12 +140,17 @@ failed hyprlang 0.6.8-1 failed at: test in a clean system
 failed hyprpolkitagent 0.1.3-1 failed at: packages for building
 failed i3 4.24-1 failed at: build
 failed id3lib 3.8.3-1 failed at: build
+failed ifuse 1.2.1-1 failed at: packages for building
 failed igsc 1.3.2-1 failed at: packages for building
+failed imake 1.0.11-1 failed at: sources
 failed imapfilter 2.8.2-1 failed at: test in a clean system
 failed immer 0.9.1-1 failed at: build
 failed innoextract 1.9-1 failed at: build
 failed iodine 0.9.1-1 failed at: test in a clean system
 failed isomd5sum 1.2.5-1 failed at: build
+failed jimtcl 0.83-1 failed at: build
+failed jose 15-1 failed at: build
+failed judy 1.0.5-1 failed at: build
 failed kamera 26.08.3-1 failed at: packages for building
 failed kbdd ${pkgver}git20210426-1 failed at: build
 failed kcachegrind 26.08.3-1 failed at: test in a clean system
@@ -93,33 +159,56 @@ failed kdebugsettings 26.08.3-1 failed at: test in a clean system
 failed kdenetwork-filesharing 26.08.3-1 failed at: build
 failed keyfinder-cli 1.2.0-1 failed at: packages for building
 failed kfind 26.08.3-1 failed at: test in a clean system
+failed kid3 3.10.2-1 failed at: packages for building
+failed kidentitymanagement 26.08.3-1 failed at: packages for building
 failed kig 26.08.3-1 failed at: test in a clean system
+failed kldap 26.08.3-1 failed at: packages for building
+failed klickety 26.08.3-1 failed at: test in a clean system
 failed kmplot 26.08.3-1 failed at: build
+failed kolourpaint 26.08.3-1 failed at: packages for building
 failed kopeninghours 26.08.3-1 failed at: build
 failed kosmindoormap 26.08.3-1 failed at: packages for building
+failed kpimtextedit 26.08.3-1 failed at: packages for building
 failed kruler 26.08.3-1 failed at: build
+failed ksanecore 26.08.3-1 failed at: packages for building
 failed ksmbd-tools 3.5.7-1 failed at: build
+failed ksmtp 26.08.3-1 failed at: packages for building
+failed ktextaddons 2.2.0-1 failed at: build
 failed ktimer 26.08.3-1 failed at: test in a clean system
 failed kuroko 1.4.0-1 failed at: build
+failed kweather 26.08.3-1 failed at: packages for building
+failed kweathercore 0.8.0-1 failed at: build
 failed lager 0.1.3-1 failed at: packages for building
 failed ldns 1.9.2-1 failed at: test in a clean system
+failed libayatana-common 0.9.13-1 failed at: build
 failed libayatana-indicator 0.9.5-1 failed at: packages for building
 failed libcerf 3.9-1 failed at: test in a clean system
 failed libcork 0.15.0-1 failed at: build
 failed libcorkipset 1.1.1-1 failed at: packages for building
+failed libdbusmenu-glib 16.04.0-1 failed at: build
 failed libdbusmenu-lxqt 0.4.0-1 failed at: build
 failed libeatmydata 131-1 failed at: test in a clean system
 failed libfilezilla 0.49.0-1 failed at: build
 failed libfishsound 1.0.0-1 failed at: test in a clean system
+failed libfm 1.4.0-1 failed at: build
+failed libfossil 0.20260419.1145-1 failed at: build
+failed libfprint 1.94.9-1 failed at: build
 failed libfreeaptx 0.2.2-1 failed at: build
 failed libgbinder 1.1.56-1 failed at: build
 failed libgedit-amtk 5.11.0-1 failed at: packages for building
 failed libgedit-gfls 0.5.1-1 failed at: packages for building
 failed libgedit-gtksourceview 299.8.0-1 failed at: packages for building
 failed libgphoto2 2.5.33-1 failed at: test in a clean system
+failed libhdhomerun 20250815-1 failed at: build
+failed libido3 13.10.0-1 failed at: build
+failed libieee1284 0.2.11-1 failed at: build
+failed libixion 0.20.0-1 failed at: build
 failed libkeyfinder 2.2.8-1 failed at: build
+failed libkleo 26.08.3-1 failed at: packages for building
 failed libkml 1.3.0-1 failed at: packages for building
+failed libksane 26.08.3-1 failed at: packages for building
 failed liblcf 0.8.1-1 failed at: installation for the next recipes
+failed liblogging 1.0.8-1 failed at: build
 failed libm4ri 20240729-1 failed at: test in a clean system
 failed libm4rie 20200125-1 failed at: packages for building
 failed libmilter 1.0.2-1 failed at: build
@@ -128,6 +217,8 @@ failed libngf 0.28-1 failed at: build
 failed libnymphcast 0.2.1-1 failed at: packages for building
 failed libomemo 0.8.1-1 failed at: packages for building
 failed libopensmtpd 1.0-1 failed at: build
+failed liborcus 0.20.2-1 failed at: packages for building
+failed libpanel 1.10.4-1 failed at: packages for building
 failed libptytty 2.0-1 failed at: test in a clean system
 failed libretro-bsnes 0git20250117-1 failed at: build
 failed libretro-gambatte 0git20250124-1 failed at: build
@@ -135,31 +226,44 @@ failed libretro-mupen64plus 0git20250820-1 failed at: build
 failed librttopo 1.1.0-1 failed at: packages for building
 failed libselinux 3.11-1 failed at: build
 failed libsemanage 3.11-1 failed at: packages for building
+failed libshumate 1.7.1-1 failed at: build
 failed libspatialite 5.1.0-1 failed at: packages for building
 failed libspf2 1.2.11-1 failed at: build
+failed libstatgrab 0.92.1-1 failed at: test in a clean system
 failed libthreadar 1.6.0-1 failed at: build
 failed libtorrent-rasterbar 2.1.3-1 failed at: build
+failed libu2f-server 1.1.0-1 failed at: build
 failed libxspf 1.2.1-1 failed at: packages for building
 failed lirc 0.10.2-1 failed at: build
 failed lite-xl 2.1.8-1 failed at: build
 failed live-media 2026.06.24-1 failed at: build
 failed lksctp-tools 1.0.19-1 failed at: test in a clean system
+failed lldpd 1.0.23-1 failed at: test in a clean system
 failed logstalgia 1.1.5-1 failed at: packages for building
 failed lottieconverter 0.2git20231219-1 failed at: build
+failed lowdown 3.2.1-1 failed at: packages for building
+failed lttng-tools 2.14.0-1 failed at: packages for building
+failed lttng-ust 2.14.2-1 failed at: test in a clean system
 failed lua-filesystem 1.9.0-1 failed at: build
 failed lua-lunix 20190403-1 failed at: build
 failed lua-optarg 0.4-1 failed at: build
+failed lua5.1 5.1.5-1 failed at: build
 failed luarocks 3.13.0-1 failed at: build
+failed luksmeta 10-1 failed at: build
+failed lxsession 0.5.6-1 failed at: build
+failed mailutils 3.21-1 failed at: test in a clean system
 failed mblaze 1.4-1 failed at: test in a clean system
 failed mdns-scan 0.5-1 failed at: build
 failed metee 6.2.5-1 failed at: build
 failed minizip 1.4-1 failed at: sources
 failed minizip-ng 4.2.2-1 failed at: build
 failed mkfontscale 1.2.4-1 failed at: test in a clean system
+failed motif 2.6.0-1 failed at: build
 failed mp3splt 2.6.2-1 failed at: packages for building
 failed mp3splt-gtk 0.9.2-1 failed at: packages for building
 failed mpv-mpris 1.2-1 failed at: build
 failed mrtg 2.17.10-1 failed at: packages for building
+failed msitools 0.106-1 failed at: build
 failed mstflint ${pkgver/-/.}-1 failed at: build
 failed mt-st 1.7-1 failed at: build
 failed muffin 6.8.6-1 failed at: packages for building
@@ -168,27 +272,37 @@ failed mxml 3.3.1-1 failed at: build
 failed mythes 1.2.4-1 failed at: test in a clean system
 failed n2n 3.1.1-1 failed at: build
 failed ncmpc 0.56-1 failed at: packages for building
+failed nedit 5.7-1 failed at: packages for building
 failed ngircd 29-1 failed at: test in a clean system
+failed nim 2.2.0-1 failed at: build
+failed nlopt 2.11.0-1 failed at: packages for building
 failed nmh 1.8-1 failed at: test in a clean system
 failed noson 2.12.33-1 failed at: test in a clean system
 failed noson-app 5.7.2-1 failed at: packages for building
 failed nq 1.0-1 failed at: test in a clean system
+failed nsf 2.4.0-1 failed at: build
+failed nx-libs 3.5.99.27-1 failed at: packages for building
 failed nymphrpc 0.1.1-1 failed at: build
+failed ocfs2-tools 1.8.7-1 failed at: build
 failed ofono 2.19-1 failed at: test in a clean system
 failed opencolorio 2.6.0-1 failed at: packages for building
 failed opencsg 1.4.2-1 failed at: build
 failed opendmarc 1.4.2-1 failed at: packages for building
+failed openipmi 2.0.37-1 failed at: test in a clean system
 failed openresty 1.31.9.1-1 failed at: packages for building
 failed opensmtpd-filter-dkimsign 0.6-1 failed at: packages for building
 failed orage 4.21.0-1 failed at: packages for building
 failed osmctools 0.9-1 failed at: build
 failed ossp-uuid 1.6.6-1 failed at: test in a clean system
+failed otpclient 5.2.2-1 failed at: packages for building
 failed p11-kit 0.26.2-1 failed at: test in a clean system
-failed pangomm1 2.46.5-1 failed at: packages for building
+failed pahole 1.32git20261003-1 failed at: test in a clean system
 failed paprefs 1.2-1 failed at: packages for building
 failed pasystray 0.8.2-1 failed at: build
+failed pcmanfm 1.4.0-1 failed at: packages for building
 failed pcmciautils 018-1 failed at: build
 failed pcre 8.45-1 failed at: test in a clean system
+failed pdns 5.1.8-1 failed at: build
 failed pekwm 0.3.2-1 failed at: test in a clean system
 failed perdition 2.2-1 failed at: build
 failed perl-convert-uulib 1.8-1 failed at: build
@@ -199,63 +313,100 @@ failed perl-number-format 1.79-1 failed at: packages for building
 failed perl-params-validationcompiler 0.31-1 failed at: packages for building
 failed perl-test2-plugin-nowarnings 0.10-1 failed at: packages for building
 failed pgbouncer 1.26.2-1 failed at: packages for building
+failed pgtcl 3.1.1-1 failed at: test in a clean system
 failed pianobar 2024.12.21-1 failed at: build
 failed pick 4.0.0-1 failed at: build
 failed pmccabe 2.8-1 failed at: test in a clean system
+failed poke 5.0-1 failed at: packages for building
 failed policycoreutils 3.11-1 failed at: packages for building
 failed policyd-spf-fs 23-1 failed at: packages for building
+failed postgresql-rum 1.3.15git20261118-1 failed at: build
 failed pps-tools 1.0.3-1 failed at: test in a clean system
 failed pure-ftpd 1.0.54-1 failed at: test in a clean system
 failed qalculate-gtk 5.11.0-1 failed at: test in a clean system
 failed qbittorrent 5.3.1-1 failed at: packages for building
+failed quickjs 0.${pkgver//-}-1 failed at: build
 failed rasqal 0.9.33-1 failed at: test in a clean system
 failed razercfg 0.42-1 failed at: test in a clean system
+failed rdma-core 64.0-1 failed at: build
 failed redland 1.0.17-1 failed at: packages for building
 failed remind 06.03.09-1 failed at: test in a clean system
 failed rocksdb 11.0.4-1 failed at: packages for building
 failed rocksdb7 7.9.2-1 failed at: packages for building
+failed roxterm 3.18.3-1 failed at: build
+failed rsyslog 8.2610.0-1 failed at: packages for building
 failed rtapd 1.7-1 failed at: packages for building
 failed rtl_433 25.12-1 failed at: test in a clean system
 failed rtnppd 1.7b-1 failed at: build
 failed s-nail 14.9.25-1 failed at: build
+failed sane 1.4.0-1 failed at: packages for building
 failed sent 1-1 failed at: packages for building
 failed ser2net 4.6.4-1 failed at: packages for building
 failed sfic 0.1.7-1 failed at: packages for building
 failed sipp 3.7.7-1 failed at: packages for building
+failed skanlite 26.08.3-1 failed at: packages for building
+failed skribilo 0.10.0-1 failed at: packages for building
 failed sngrep 1.10.1-1 failed at: test in a clean system
 failed sniproxy 0.7.0-1 failed at: packages for building
+failed snort 3.13.3.0-1 failed at: build
+failed snort-extra 3.9.2.0-1 failed at: packages for building
 failed sofia-sip 1.13.20-1 failed at: packages for building
 failed sofia-sip-linphone 1.13.45-1 failed at: packages for building
 failed softhsm 2.7.0-1 failed at: packages for building
 failed soqt 1.6.4-1 failed at: packages for building
+failed sox 14.4.2-1 failed at: build
 failed spacenavd 1.3.1-1 failed at: test in a clean system
 failed sparse 0.6.4-1 failed at: test in a clean system
+failed spdk 25.05-1 failed at: packages for building
 failed spice-vdagent 0.23.0-1 failed at: test in a clean system
+failed sqlcipher 4.6.1-1 failed at: test in a clean system
+failed stagit 1.3-1 failed at: build
 failed surfraw 2.3.0-1 failed at: test in a clean system
+failed swish-e 2.4.7-1 failed at: test in a clean system
 failed sxhkd 0.6.3-1 failed at: test in a clean system
 failed symlinks 1.4.3-1 failed at: build
+failed syslog-ng 4.13.0-1 failed at: build
+failed sysprof 51.0-1 failed at: packages for building
+failed tang 15-1 failed at: packages for building
 failed tayga 0.9.6-1 failed at: build
+failed tcl-readline 2.3.8-1 failed at: build
+failed tcl.gd 1.3.1-1 failed at: packages for building
 failed tcsh 6.24.16-1 failed at: test in a clean system
 failed tdb 1.4.15-1 failed at: build
+failed telepathy-farstream 0.6.2git20190919-1 failed at: packages for building
 failed the_silver_searcher 2.2.0-1 failed at: packages for building
 failed tinc 1.0.36-1 failed at: test in a clean system
 failed tint2 17.1.3-1 failed at: packages for building
 failed tty-clock ${pkgbase}git$pkgsnap-1 failed at: build
 failed udftools 2.3-1 failed at: test in a clean system
 failed udns 0.6-1 failed at: build
+failed uhttpmock 0.11.0-1 failed at: build
 failed uhubctl 2.5.0-1 failed at: build
+failed umockdev 0.20.0-1 failed at: build
+failed unrealircd 6.2.8-1 failed at: build
 failed uriparser 1.0.3-1 failed at: build
 failed urlview 20131023-1 failed at: build
+failed usbguard 1.1.4-1 failed at: build
+failed usbguard-notifier 0.1.1-1 failed at: packages for building
+failed usbmuxd 1.1.1_git20261123-1 failed at: test in a clean system
 failed usbtop 1.0-1 failed at: build
+failed vala-lint 0git20260904-1 failed at: build
 failed vblade 25-1 failed at: build
 failed vcsh 2.0.5-1 failed at: test in a clean system
+failed vile 9.8zp2-1 failed at: test in a clean system
 failed virt-what 1.27-1 failed at: test in a clean system
+failed vkmark 2025.01-1 failed at: build
 failed vpcs 0.8.6-1 failed at: build
 failed wdisplays 1.3.0-1 failed at: build
 failed webalizer 2.23.08-1 failed at: packages for building
+failed wolfssl 5.9.4-1 failed at: build
+failed wt 4.15.1-1 failed at: build
+failed wv 1.2.9-1 failed at: test in a clean system
 failed xapian-core 2.0.0-1 failed at: test in a clean system
 failed xapian-omega 2.0.0-1 failed at: packages for building
 failed xbacklight 1.2.4-1 failed at: build
+failed xbindkeys 1.8.7-1 failed at: packages for building
+failed xdg-desktop-portal-gtk 1.15.3-1 failed at: packages for building
 failed xdg-terminal-exec 0.14.2-1 failed at: build
 failed xdm 1.1.17-1 failed at: test in a clean system
 failed xmlindent 0.2.17-1 failed at: build
@@ -266,32 +417,47 @@ failed xva-img 1.5-1 failed at: test in a clean system
 failed ytfzf 2.6.2-1 failed at: test in a clean system
 failed yubico-c-client 2.15-1 failed at: build
 failed yubico-pam 2.27-1 failed at: packages for building
+failed yubico-piv-tool 2.7.3-1 failed at: build
 failed z 1.12-1 failed at: build
+failed zbar 0.23.93-1 failed at: test in a clean system
 failed zeromq-gsl 4.1.5-1 failed at: packages for building
+failed zile 2.6.2-1 failed at: build
+failed zmap 4.4.0-1 failed at: packages for building
 failed zug 0.1.2-1 failed at: build
 ok 6tunnel 0.14-1 
 ok a2ps 4.15.7-1 
 ok acpid 2.0.34-1 
+ok ada 4.1.1-1 
 ok aha 0.5.1-1 
 ok aide 0.19.6-1 
+ok airspyhf 1.6.8-1 
+ok alligator 26.08.3-1 
 ok analitza 26.08.3-1 
 ok android-file-transfer 4.5-1 
 ok anthy 9100h-1 
 ok apg 2.2.3-1 
 ok apt-mirror 0.5.4-1 
+ok argon2 20190702-1 
 ok arp-scan 1.10.0-1 
+ok asciidoc 10.2.1-1 
+ok assimp 6.0.4-1 
+ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
 ok atomicparsley 20240608-1 
 ok autocutsel 0.10.1-1 
 ok avra 1.4.2-1 
+ok babeltrace 2.1.2-1 
 ok basu 0.2.1-1 
 ok bctoolbox 5.4.126-1 
 ok bdftopcf 1.1.2-1 
 ok bgpq4 1.16-1 
 ok bindfs 1.18.4-1 
+ok black-hole-solver 1.14.0-1 
+ok blend2d 0.21.2-1 
 ok bluez-tools 0git20201025-1 
 ok bolt 0.9.11-1 
 ok bombadillo 2.4.0-1 
+ok bovo 26.08.3-1 
 ok bridge-utils 1.7.1-1 
 ok bvi 1.5.0-1 
 ok byacc 20260126-1 
@@ -307,6 +473,7 @@ ok cc65 2.19-1
 ok ccid 1.8.4-1 
 ok cd-discid 1.4-1 
 ok cddlib 0.94m-1 
+ok chromaprint 1.6.2-3 
 ok clamav 1.5.5-1 
 ok cln 1.3.8-1 
 ok cmake-extras 1.10-1 
@@ -322,6 +489,8 @@ ok cpufreqd 2.4.2-1
 ok cpufrequtils 008-1 
 ok cracklib 2.10.3-1 
 ok cups-pk-helper 0.2.7-1 
+ok cyrus-sasl 2.1.28-3 
+ok daq 3.0.29-1 
 ok datamash 1.9-1 
 ok dateutils 0.4.12-1 
 ok dbus-glib 0.116-1 
@@ -338,18 +507,25 @@ ok dqlite 1.18.8-1
 ok dropbear 2026.95-1 
 ok dropwatch 1.5.5-1 
 ok duc 1.4.5-1 
+ok dustracing2d 2.2.0-1 
 ok dvtm 0.15_git20210309-1 
 ok dwm 6.8-1 
 ok e2tools 0.1.2-1 
 ok earlyoom 1.9.0-1 
 ok ecl 24.5.10-1 
+ok efivar 39-3 
 ok enca 1.19-1 
+ok enchant2 2.8.15-3 
 ok endlessh 1.1-1 
 ok erofs-utils 1.9.4-1 
 ok espeakup 0.90-1 
+ok eventlog 0.2.13-1 
 ok evtest 1.36-1 
 ok f2fs-tools 1.17.0-1 
+ok faad2 2.11.2-1 
+ok fast-float 9.0.1-1 
 ok fatresize 1.1.0-1 
+ok fcgi 2.4.11-1 
 ok fdm-materials 5.13.0-1 
 ok featherpad 1.6.3-1 
 ok feedbackd-device-themes 0.8.10-1 
@@ -357,42 +533,70 @@ ok ffmpegthumbnailer 2.2.4-1
 ok flatpak-xdg-utils 1.0.6-1 
 ok fluidsynth 2.6.3-2 
 ok font-alias 1.0.6-1 
+ok fontforge 20251009-1 
 ok fping 5.5-1 
+ok frr 10.7.0-1 
 ok fsarchiver 0.8.9-1 
 ok fstrm 0.6.1-1 
 ok fswatch 1.22.0-1 
 ok fuseiso 20260614-1 
 ok futuresql 0.1.1-1 
+ok g4music 4.6.2-1 
 ok gc 8.2.12-1 
 ok gcem 1.18.0-1 
+ok gdk-pixbuf-introspection 2.44.8-2 
 ok genext2fs 1.6.3-1 
+ok gengetopt 2.23.1-3 
 ok genimage 20-1 
 ok geoip 1.6.12-1 
 ok giflib 6.1.3-1 
 ok gifsicle 1.100-1 
 ok git-quick-stats 2.11.0-1 
 ok git-secret 0.5.0-1 
+ok git-shuffle 1.0.0-1 
+ok glib-introspection 2.90.3-2 
 ok glibmm2 2.66.10-1 
 ok glm 1.0.3-1 
 ok glu 9.0.3-3 
+ok gmobile 0.7.5-1 
 ok gnome-power-manager 50.0-1 
+ok gnu-efi 4.0.4-1 
 ok gobject-introspection 1.86.0-2 
 ok gpgmepp 2.0.0-1 
 ok gpicview 0.3.1-1 
+ok granatier 26.08.3-1 
+ok granite7 7.8.1-1 
+ok graphene-introspection 1.10.8-1 
 ok graphviz 16.1.3-4 
+ok gsettings-desktop-schemas 51.0-1 
 ok gsimplecal 2.5.4-1 
+ok gsm 1.0.24-1 
+ok gspell 1.14.6-3 
+ok gtk3-introspection 3.24.52-3 
+ok gtk4-introspection 4.24.2-1 
+ok gtkmm3 3.24.11-1 
+ok gtksourceview4 4.8.4-3 
+ok guvcview 2.2.2-1 
+ok hamlib 4.7.2-1 
+ok harfbuzz-introspection 15.2.0-2 
 ok hd-idle 1.22-1 
 ok herbstluftwm 0.9.6-1 
 ok hfsfuse 0.469-1 
 ok hsetroot 1.1.0-1 
 ok html2text 2.4.0-1 
 ok htmldoc 1.9.23-1 
+ok http-parser 2.9.4-1 
+ok hwloc 2.16.0-3 
 ok hydra 9.6-1 
+ok hyprgraphics 0.5.1-1 
 ok hyprutils 0.13.1-1 
 ok hyprwire 0.3.1-1 
 ok i2pd 3.0.0.1-1 
 ok i3lock 2.16-1 
 ok i3status 2.15-1 
+ok icon-naming-utils 0.8.90-1 
+ok icoutils 0.32.3-1 
+ok ideviceinstaller 1.2.0-1 
 ok imlib2 1.12.6-2 
 ok inadyn 2.13.0-1 
 ok intel-gmmlib 22.10.2-1 
@@ -400,17 +604,30 @@ ok intel-media-driver 26.3.5-1
 ok interception-tools 0.6.8-1 
 ok ipcalc 1.2.0-1 
 ok ipset 7.24-1 
+ok irssi 1.4.5-2 
+ok irssi-xmpp 0.54-1 
+ok isa-l 2.31.0-1 
+ok isa-l_crypto 2.26.1-1 
 ok isoimagewriter 26.08.3-1 
+ok itstool 2.0.7-2 
 ok iucode-tool 2.3.1-1 
+ok ivykis 0.43.2-1 
 ok iwgtk 0.9-1 
 ok jgmenu 4.7.1-1 
 ok jitterentropy-library 3.6.3-1 
 ok jool-tools 4.1.15-1 
 ok jpeginfo 1.7.1-1 
 ok jpegoptim 1.5.7-1 
+ok json-glib-introspection 1.10.8-1 
+ok jsoncpp 1.9.8-1 
 ok kalgebra 26.08.3-1 
 ok kanagram 26.08.3-1 
+ok kapman 26.08.3-1 
+ok katomic 26.08.3-1 
 ok kbackup 26.08.3-1 
+ok kblackbox 26.08.3-1 
+ok kbounce 26.08.3-1 
+ok kbreakout 26.08.3-1 
 ok kbruch 26.08.3-1 
 ok kcharselect 26.08.3-1 
 ok kcolorchooser 26.08.3-1 
@@ -420,64 +637,106 @@ ok kdesdk-thumbnailers 26.08.3-1
 ok kdf 26.08.3-1 
 ok kdiagram 3.0.1-1 
 ok kdialog 26.08.3-1 
+ok kdiamond 26.08.3-1 
 ok kdiff3 1.12.6-1 
 ok kdiskmark 3.2.0-1 
 ok keditbookmarks 26.08.3-1 
 ok keepsecret 26.08.3-1 
 ok kexec-tools 2.0.32-1 
+ok kfourinline 26.08.3-1 
 ok kgeography 26.08.3-1 
 ok kget 26.08.3-1 
+ok kgoldrunner 26.08.3-1 
 ok khangman 26.08.3-1 
+ok kigo 26.08.3-1 
+ok killbots 26.08.3-1 
 ok kio-admin 26.08.3-1 
 ok kirigami-app-components 1.1.1-1 
+ok kiriki 26.08.3-1 
+ok kissfft 131.2.0git20260422-1 
 ok kiten 26.08.3-1 
+ok kjumpingcube 26.08.3-1 
+ok klines 26.08.3-1 
 ok kmag 26.08.3-1 
 ok kmix 26.08.3-1 
 ok kmscube 0git20220902-1 
+ok knavalbattle 26.08.3-1 
+ok knetwalk 26.08.3-1 
+ok kolf 26.08.3-1 
+ok kollision 26.08.3-1 
+ok kommit 1.8.1-1 
+ok kontactinterface 26.08.3-1 
 ok kontrast 26.08.3-1 
 ok kpublictransport 26.08.3-1 
+ok krb5 1.22.5-2 
 ok krdc 26.08.3-1 
 ok krename 5.0.2git20260206-1 
+ok ksirk 26.08.3-1 
 ok ksystemlog 26.08.3-1 
 ok kteatime 26.08.3-1 
 ok ktouch 26.08.3-1 
 ok kturtle 26.08.3-1 
 ok kwalletmanager 26.08.3-1 
 ok kyotocabinet 1.2.80-1 
+ok lastpass-cli 1.6.2-1 
+ok laz-perf 3.4.0-1 
 ok lemonbar 1.5-1 
+ok lib3mf 2.5.0-1 
 ok libaacs 0.11.1-1 
+ok libadwaita 1.10.0-2 
 ok libao 1.2.2-1 
 ok libasyncns 0.8-1 
 ok libatomic_ops 7.10.0-1 
+ok libcdio 2.3.0-1 
 ok libconfig 1.8.3-1 
 ok libcotp 4.2.2-1 
 ok libcpuid 0.8.2-1 
 ok libdbi 0.9.0-1 
 ok libdbi-drivers 0.9.0-1 
+ok libdecor 0.2.5-4 
+ok libdeflate 1.26-1 
 ok libdnet 1.18.2-1 
 ok libdvbcsa 1.1.0-1 
+ok libdwarf 2.1.0-1 
+ok libebml 1.4.7-2 
+ok libebur128 1.2.6-2 
 ok libecap 1.0.1-1 
 ok liberasurecode 1.6.3-1 
+ok libestr 0.1.11-1 
 ok libexif 0.6.26-1 
 ok libexosip2 5.3.0-1 
+ok libfastjson 1.2304.0-1 
 ok libfm-extra 1.3.2-1 
 ok libfolia 2.22-1 
+ok libgcab 1.6-3 
 ok libgdiplus 6.2-1 
+ok libgee 0.20.8-2 
 ok libgeotiff 1.7.4-1 
+ok libgit2 1.9.8-1 
 ok libglibutil 1.0.83-1 
+ok libgsf 1.14.61-1 
 ok libgss 1.0.4-1 
+ok libgusb 0.4.9-5 
+ok libharu 2.4.6-1 
 ok libhomfly 1.02p6-1 
 ok libid3tag 0.16.4-1 
 ok libidn 1.44-1 
+ok libimobiledevice 1.4.0-1 
+ok libimobiledevice-glue 1.3.2-1 
 ok libiptcdata 1.0.5-1 
+ok libirecovery 1.3.1-1 
 ok libjwt2 2.1.3-1 
+ok libjxl 0.12.0-1 
 ok libkdcraw 26.08.3-1 
+ok libkdegames 26.08.3-1 
 ok libkeduvocdocument 26.08.3-1 
 ok libkomparediff2 26.08.3-1 
 ok libktorrent 26.08.3-1 
 ok liblockfile 1.17-1 
+ok liblognorm 2.1.1-1 
 ok libltc 1.3.2-1 
 ok libmad 0.15.1b-1 
+ok libmatroska 1.7.2-2 
 ok libmms 0.6.4-1 
 ok libmpack 1.0.5-1 
 ok libmpeg2 0.5.1-1 
@@ -489,16 +748,22 @@ ok libnetfilter-queue 1.0.5-1
 ok libnetfilter_acct 1.0.3-1 
 ok libnetfilter_log 1.0.2-1 
 ok libnfnetlink 1.0.2-1 
+ok libnice 0.1.22-1 
+ok libnsl 2.0.1-1 
 ok libomemo-c 0.5.0-1 
+ok libopusenc 0.3-1 
 ok libosip2 5.3.1-1 
 ok libotr 4.1.1-1 
 ok libpinyin 2.11.92-1 
+ok libplist 2.7.0-2 
 ok libpwquality 1.4.5-1 
 ok libqb 2.0.10-1 
 ok libqrencode 4.1.1-1 
 ok libraw 0.22.2-1 
 ok libraw1394 2.1.2-1 
+ok librdkafka 2.16.0-1 
 ok libre 4.14.0-1 
+ok librelp 1.15.0-1 
 ok libretro-beetle-vb 0git20241021-1 
 ok libretro-beetle-wswan 0git20241021-1 
 ok librtlsdr 2.0.3-1 
@@ -509,39 +774,54 @@ ok libsfdo 0.1.4-1
 ok libsigc++2 2.12.2-1 
 ok libsigc++3 3.8.1-1 
 ok libsignal-protocol-c 2.3.3-1 
+ok libsigsegv 2.16-1 
+ok libspecbleach 0.5.0-1 
 ok libspiro 20240903-1 
 ok libspnav 1.2-1 
+ok libstrophe 0.14.0-1 
+ok libtatsu 1.0.5-1 
 ok libtins 4.6-1 
 ok libtorrent 0.16.12-1 
 ok libucl 0.9.0-1 
 ok libuecc 7-1 
 ok libuninameslist 20260107-1 
+ok libupnp 1.18.5-1 
+ok libusbmuxd 2.1.1-1 
 ok libvdpau-va-gl 0.4.2-1 
 ok libvirt 12.10.0-6 
+ok libwpe 1.16.3-1 
+ok libwpebackend-fdo 1.16.1-1 
 ok libxaw3dxft 1.6.4-1 
 ok libxdg-basedir 1.2.3-1 
 ok libxisf 0.2.13-1 
 ok libxscrnsaver 1.2.5-1 
 ok libxxf86dga 1.1.7-1 
+ok libyang 3.13.6-1 
+ok lightsoff 50.0-1 
 ok links 2.30-1 
 ok lnav 0.14.1-1 
 ok lokalize 26.08.3-1 
+ok loudmouth 1.5.4-1 
 ok love 11.5-1 
 ok lrdf 0.6.1-1 
 ok lsdvd 0.17-1 
 ok lv2 1.18.10-2 
 ok lxappearance 0.6.3-1 
+ok lxterminal 0.4.0-1 
 ok lynis 3.1.7-1 
 ok lzfse 1.0-1 
 ok lzlib 1.16-2 
 ok maim 5.8.1-1 
+ok maitreya 8.2-1 
 ok masscan 1.3.2-1 
 ok massif-visualizer 0.8.0-1 
 ok mbt 3.13-1 
 ok mbtserver 0.17-1 
 ok mda-lv2 1.2.12-1 
+ok mdds 3.1.0-1 
 ok mdp 1.0.19-1 
 ok mednafen 1.32.1-1 
+ok melonds 1.1-1 
 ok menu-cache 1.1.0-1 
 ok minimodem 0.24-1 
 ok minisign 2.0.1-1 
@@ -551,11 +831,15 @@ ok mobile-broadband-provider-info 20261111-1
 ok moderncli 1.4.1-1 
 ok mold 2.39.1-1 
 ok most 5.2.0-1 
+ok motion 4.7.1-1 
 ok mpc 0.36-1 
 ok mpdscribble 0.26-1 
+ok mpir 3.0.0-1 
 ok mpop 1.4.23-1 
 ok nauty 2.9.3-1 
 ok ndisc6 1.0.9-1 
+ok net-cpp 3.2.3-1 
+ok net-snmp 5.9.5.2-3 
 ok net-tools 2.10-1 
 ok netdiscover 0.21-1 
 ok ngrep 1.49.0-1 
@@ -564,17 +848,25 @@ ok nsxiv 34-1
 ok numactl 2.0.19-2 
 ok nvtop 3.4.0-1 
 ok nwipe 0.43.2-1 
+ok onetbb 2023.2.0-2 
 ok opendoas 6.8.2-1 
+ok openldap 2.6.16-3 
+ok openpgl 0.7.1-1 
 ok opensc 0.27.1-1 
+ok openxr 1.1.65-1 
 ok optipng 7.9.1-1 
+ok opus-tools 0.2-1 
 ok opustags 1.10.1-1 
 ok os-prober 1.85-1 
 ok pam-u2f 1.4.0-1 
 ok pamixer 1.6-1 
+ok pango-introspection 1.59.0-2 
+ok pangomm1 2.46.5-1 
 ok paperkey 1.6-1 
 ok pcsc-lite 2.5.2-1 
 ok pdf2svg 0.2.4-1 
 ok pdfgrep 2.2.0-1 
+ok pegtl 3.2.8-1 
 ok perl-algorithm-c3 0.11-1 
 ok perl-aliased 0.34-1 
 ok perl-anyevent 7.17-1 
@@ -1174,6 +1466,7 @@ ok perl-yaml-tiny 1.78-1
 ok pg_top 4.1.3-1 
 ok physlock 13git20200116-1 
 ok picom 13-1 
+ok pilot-link 0.15.0-1 
 ok pipectl 0.5.1-1 
 ok pipexec 2.6.2-1 
 ok pixiewps 1.4.2-1 
@@ -1181,41 +1474,65 @@ ok planarity 5.0.0.0-1
 ok plib 1.8.5-1 
 ok pm-utils 1.4.1-1 
 ok poco 1.15.3-1 
+ok potrace 1.16-1 
 ok poweralertd 0.3.0-1 
 ok powerstat 0.04.01-1 
 ok poxml 26.08.3-1 
 ok ppp 2.5.5-1 
+ok pqmarble 42.0alphagit20230311-1 
 ok primesieve 12.15-1 
 ok privoxy 4.2.0-1 
 ok process-cpp 3.1.1-1 
+ok profanity 0.18.2-1 
 ok proj 9.8.1-1 
 ok properties-cpp 0.0.4-1 
 ok pspg 5.9.2-1 
+ok ptex 2.5.4-1 
 ok putty 0.85-1 
 ok pystring 1.2.0-1 
+ok python-libxml2 2.15.4-3 
 ok qgpgme 2.0.0-1 
+ok qperf 0.4.11-1 
 ok qsynth 1.0.6-1 
+ok qt6-charts 6.12.1-1 
+ok qt6-core5compat 6.12.1-2 
+ok quazip 1.7.2-2 
+ok rabbitmq-c 0.15.0-1 
 ok raft 0.18.1-1 
 ok raft-cowsql 0.22.1-1 
+ok ragel 6.10-1 
+ok rapidcheck 0git20261005-1 
+ok rapidjson 1.1.0-1 
 ok raptor2 2.0.16-1 
 ok recastnavigation 1.6.0-1 
 ok recordmydesktop 0.4.0-1 
 ok redshift 1.12-1 
+ok reflex 20260131-1 
 ok reproc 14.2.7-1 
 ok rgxg 0.1.2-1 
+ok rhash 1.4.7-2 
 ok rinetd 0.73-1 
+ok rinutils 0.10.3-1 
 ok rlottie 0.2git20261001-1 
 ok rng-tools 6.17-1 
 ok robin-map 1.4.1-1 
 ok rpcbind 1.2.9-1 
+ok rsgain 3.8-1 
 ok rtorrent 0.16.12-1 
+ok rtrlib 0.8.0-1 
+ok sakura 3.8.9-1 
 ok sassc 3.6.2-1 
 ok sblim-wbemcli 1.6.3-1 
 ok scanssh 2.1.4-1 
+ok scons 4.11.1-1 
 ok scrot 2.0.0-1 
 ok sdl2_gfx 1.0.4-1 
 ok sdparm 1.12-1 
 ok sessreg 1.1.4-1 
+ok shapelib 1.6.2-1 
+ok showmethekey 1.18.4-1 
+ok simdutf 9.4.0-1 
+ok skladnik 26.08.3-1 
 ok slang 2.3.3-1 
 ok sloccount 2.26-1 
 ok slock 1.7-1 
@@ -1238,10 +1555,23 @@ ok swaykbdd 1.4-1
 ok sweeper 26.08.3-1 
 ok sysfsutils 2.1.1-1 
 ok t1utils 1.42-1 
+ok tcc 0.9.27git20260714-1 
+ok tcl 8.6.18-2 
+ok tcl-lib 1.21-1 
+ok tcl-tls 1.7.22-1 
+ok tclx 8.6.3-1 
 ok tcpreplay 4.6.4-1 
+ok tecla 51.0-1 
+ok telepathy-glib 0.24.2-1 
+ok telepathy-idle 0.2.2-1 
+ok telepathy-logger 0.8.2-1 
+ok telepathy-mission-control 5.16.6-1 
+ok termit 3.2-1 
 ok ticcutils 0.38-1 
+ok tilda 2.0.0-1 
 ok timbl 7.0-1 
 ok timblserver 1.20-1 
+ok tiramisu 2.0.20240610-1 
 ok tnef 1.5.0-1 
 ok tpm2-tools 5.8-1 
 ok tpm2-tss 4.1.2-1 
@@ -1252,7 +1582,10 @@ ok twm 1.0.13.1-1
 ok ugrep 7.8.5-1 
 ok umbrello 26.08.3-1 
 ok unclutter-xfixes 1.6-1 
+ok userspace-rcu 0.15.3-1 
 ok uthash 2.3.0-1 
+ok v4l-utils 1.32.0-3 
+ok vala 0.56.19-3 
 ok vanessa_adt 0.0.9-1 
 ok vanessa_logger 0.0.10-1 
 ok vanessa_socket 0.0.13-1 
@@ -1262,15 +1595,22 @@ ok vmtouch 1.3.1-1
 ok volumeicon 0.5.1-1 
 ok vorbis-tools 1.4.3-1 
 ok vtable-dumper 1.2-1 
+ok vte3 0.84.3-1 
+ok wbg 1.3.0-1 
 ok websocket++ 0.8.2-1 
 ok wf-config 0.11.0-1 
 ok wget2 2.3.0-1 
 ok when 1.1.45-1 
 ok wl-mirror 0.18.5-1 
+ok wlvncc 0.0.0git20260429-1 
 ok wmenu 0.2.0-1 
 ok wob 0.16-1 
+ok woff2 1.0.2-2 
 ok wpan-tools 0.10-1 
+ok wxwidgets 3.2.9-3 
 ok xbanish 1.8-1 
+ok xbitmaps 1.1.4-1 
+ok xca 2.9.0-1 
 ok xcalib 0.12-1 
 ok xcompmgr 1.1.10-1 
 ok xdg-desktop-portal-xapp 1.2.4-1 
@@ -1284,6 +1624,7 @@ ok xfce4-windowck-plugin 0.6.1-1
 ok xgalaga 2.1.1.0git20220103-1 
 ok xmp 4.2.0-1 
 ok xosview 1.25-1 
+ok xpad 5.8.0-1 
 ok xprintidle 0.3.0-1 
 ok xsct 2.3-1 
 ok xsettingsd 1.0.2-1 
@@ -1291,6 +1632,9 @@ ok xwaylandvideobridge 0.5.0-1
 ok xwiimote 2git20131227-1 
 ok yabasic 2.92.1-1 
 ok yaml 0.2.7-1 
+ok yasm 1.3.0-2 
+ok yelp-tools 42.1-1 
+ok yelp-xsl 49.0-1 
 ok ykpers 1.20.0-1 
 ok yubico-c 1.13-1 
 ok zlib-ng 2.3.3-1 

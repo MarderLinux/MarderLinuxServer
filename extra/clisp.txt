@@ -1,0 +1,7 @@
+status: failed
+version: 2.49.95git250727-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+ffcall is not installed

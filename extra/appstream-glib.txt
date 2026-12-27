@@ -1,0 +1,124 @@
+status: failed
+version: 0.8.3-1
+failed at: build
+
+[6/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-app-builder.c.o
+[7/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-context.c.o
+[8/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-app-inf.c.o
+[9/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-app-desktop.c.o
+[10/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-app-validate.c.o
+[11/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-bundle.c.o
+[12/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-checksum.c.o
+[13/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-app.c.o
+[14/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-format.c.o
+[15/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-enums.c.o
+[16/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-content-rating.c.o
+[17/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-icon.c.o
+[18/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-image.c.o
+[19/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-inf.c.o
+[20/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-launchable.c.o
+[21/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-monitor.c.o
+[22/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-markup.c.o
+[23/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-agreement.c.o
+[24/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-problem.c.o
+[25/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-node.c.o
+../libappstream-glib/as-node.c: In function 'as_node_insert':
+../libappstream-glib/as-node.c:1605:15: warning: variable 'i' set but not used [-Wunused-but-set-variable=]
+ 1605 |         guint i;
+      |               ^
+../libappstream-glib/as-node.c: In function 'as_node_get_localized':
+../libappstream-glib/as-node.c:1778:22: warning: variable 'data_unlocalized' set but not used [-Wunused-but-set-variable=]
+ 1778 |         AsRefString *data_unlocalized;
+      |                      ^~~~~~~~~~~~~~~~
+[26/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-profile.c.o
+[27/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-agreement-section.c.o
+[28/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-ref-string.c.o
+[29/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-provide.c.o
+[30/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-require.c.o
+[31/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-release.c.o
+[32/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-review.c.o
+[33/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-stemmer.c.o
+[34/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-screenshot.c.o
+[35/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-tag.c.o
+[36/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-store-cab.c.o
+[37/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-suggest.c.o
+[38/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-version.c.o
+[39/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-translation.c.o
+[40/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-store.c.o
+[41/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-utils.c.o
+../libappstream-glib/as-utils.c: In function 'as_utils_iso8601_to_datetime':
+../libappstream-glib/as-utils.c:1829:9: warning: 'GTimeVal' is deprecated: Use 'GDateTime' instead [-Wdeprecated-declarations]
+ 1829 |         GTimeVal tv;
+      |         ^~~~~~~~
+In file included from /usr/include/glib-2.0/glib/galloca.h:34,
+                 from /usr/include/glib-2.0/glib.h:32,
+                 from /usr/include/glib-2.0/gobject/gbinding.h:30,
+                 from /usr/include/glib-2.0/glib-object.h:24,
+                 from ../libappstream-glib/as-app-private.h:14,
+                 from ../libappstream-glib/as-utils.c:37:
+/usr/include/glib-2.0/glib/gtypes.h:622:8: note: declared here
+  622 | struct _GTimeVal
+      |        ^~~~~~~~~
+../libappstream-glib/as-utils.c:1838:17: warning: 'g_time_val_from_iso8601' is deprecated: Use 'g_date_time_new_from_iso8601' instead [-Wdeprecated-declarations]
+ 1838 |                 if (g_time_val_from_iso8601 (iso_date, &tv) && tv.tv_sec != 0)
+      |                 ^~
+In file included from /usr/include/glib-2.0/glib.h:92:
+/usr/include/glib-2.0/glib/gtimer.h:73:10: note: declared here
+   73 | gboolean g_time_val_from_iso8601 (const gchar *iso_date,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~
+../libappstream-glib/as-utils.c:1839:25: warning: 'g_date_time_new_from_timeval_utc' is deprecated: Use 'g_date_time_new_from_unix_utc' instead [-Wdeprecated-declarations]
+ 1839 |                         return g_date_time_new_from_timeval_utc (&tv);
+      |                         ^~~~~~
+In file included from /usr/include/glib-2.0/glib/gbookmarkfile.h:28,
+                 from /usr/include/glib-2.0/glib.h:39:
+/usr/include/glib-2.0/glib/gdatetime.h:150:25: note: declared here
+  150 | GDateTime *             g_date_time_new_from_timeval_utc                (const GTimeVal *tv);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[42/113] Compiling C object libappstream-glib/libappstream-glib.so.8.0.10.p/as-yaml.c.o
+[43/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-package.c.o
+[44/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-package-cab.c.o
+[45/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-package-deb.c.o
+[46/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-task.c.o
+../libappstream-builder/asb-task.c: In function 'asb_task_process':
+../libappstream-builder/asb-task.c:309:15: warning: variable 'nr_added' set but not used [-Wunused-but-set-variable=]
+  309 |         guint nr_added = 0;
+      |               ^~~~~~~~
+[47/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-utils.c.o
+[48/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-plugin.c.o
+[49/113] Compiling C object libappstream-builder/libappstream-builder.a.p/asb-plugin-loader.c.o
+[50/113] Linking static target libappstream-builder/libappstream-builder.a
+[51/113] Compiling C object libappstream-builder/plugins/libasb_plugin_icon.so.p/asb-plugin-icon.c.o
+[52/113] Compiling C object libappstream-builder/plugins/libasb_plugin_gettext.so.p/asb-plugin-gettext.c.o
+[53/113] Compiling C object libappstream-builder/plugins/libasb_plugin_desktop.so.p/asb-plugin-desktop.c.o
+[54/113] Compiling C object libappstream-builder/plugins/libasb_plugin_hardcoded.so.p/asb-plugin-hardcoded.c.o
+[55/113] Compiling C object libappstream-builder/plugins/libasb_plugin_appdata.so.p/asb-plugin-appdata.c.o
+[56/113] Compiling C object libappstream-builder/plugins/libasb_plugin_shell_extension.so.p/asb-plugin-shell-extension.c.o
+[57/113] Compiling C object libappstream-glib/as-self-test.p/as-self-test.c.o
+[58/113] Compiling C object client/appstream-builder.p/as-builder.c.o
+[59/113] Compiling C object libappstream-builder/plugins/libasb_plugin_font.so.p/asb-plugin-font.c.o
+[60/113] Compiling C object libappstream-builder/asb-self-test.p/asb-self-test.c.o
+../libappstream-builder/asb-self-test.c:45:1: warning: 'asb_test_compare_lines' defined but not used [-Wunused-function]
+   45 | asb_test_compare_lines (const gchar *txt1, const gchar *txt2, GError **error)
+      | ^~~~~~~~~~~~~~~~~~~~~~
+../libappstream-builder/asb-self-test.c:28:1: warning: 'asb_test_get_filename' defined but not used [-Wunused-function]
+   28 | asb_test_get_filename (const gchar *filename)
+      | ^~~~~~~~~~~~~~~~~~~~~
+[61/113] Generating data/appstream-util-man with a custom command
+FAILED: [code=4] data/appstream-util.1 
+/usr/bin/xsltproc --nonet --stringparam man.output.quietly 1 --stringparam funcsynopsis.style ansi --stringparam man.th.extra1.suppress 1 --stringparam man.authors.section.enabled 0 --stringparam man.copyright.section.enabled 0 -o data/appstream-util.1 http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl ../data/appstream-util.xml
+I/O error : failed to load "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl": Attempt to load network entity
+warning: failed to load external entity "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl"
+cannot parse http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl
+[62/113] Compiling C object client/appstream-compose.p/as-compose.c.o
+[63/113] Compiling C object client/appstream-util.p/as-util.c.o
+[64/113] Linking target libappstream-glib/libappstream-glib.so.8.0.10
+In function 'ai_app_validate_image_check',
+    inlined from 'as_app_validate_image' at ../libappstream-glib/as-app-validate.c:632:8,
+    inlined from 'as_app_validate_screenshot' at ../libappstream-glib/as-app-validate.c:664:3,
+    inlined from 'as_app_validate_screenshots' at ../libappstream-glib/as-app-validate.c:823:3,
+    inlined from 'as_app_validate' at ../libappstream-glib/as-app-validate.c:1630:2:
+../libappstream-glib/as-app-validate.c:468:15: warning: call to 'Wcurl_easy_setopt_err_long' declared with attribute warning: curl_easy_setopt expects a long argument [-Wattribute-warning]
+  468 |         (void)curl_easy_setopt(helper->curl, CURLOPT_FOLLOWLOCATION, 1);
+      |               ^
+ninja: build stopped: subcommand failed.
+emperor-build: appstream-glib: build failed

@@ -1,0 +1,3 @@
+status: ok
+version: 1.14.6-3
+package: gspell-1.14.6-3-x86_64.emperor.tar.zst, 111032 bytes, 85 files

@@ -1,0 +1,124 @@
+status: failed
+version: 64.0-1
+failed at: build
+
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/mlx5dv_wr_set_dc_addr.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/mlx5dv_wr_set_dc_addr_stream.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/mlx5dv_qp_ex_from_ibv_qp_ex.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/mlx5dv_wr_memcpy.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/mlx5dv_wr_mr_interleaved.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/mlx5dv_wr_mr_list.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/mlx5dv_wr_raw_wqe.3
+-- Installing: /build/work/rdma-core/stage/etc/libibverbs.d/mthca.driver
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibverbs/libmthca-rdmav64.so
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibverbs/libmthca-rdmav64.so" to ""
+-- Installing: /build/work/rdma-core/stage/etc/libibverbs.d/ocrdma.driver
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibverbs/libocrdma-rdmav64.so
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibverbs/libocrdma-rdmav64.so" to ""
+-- Installing: /build/work/rdma-core/stage/etc/libibverbs.d/qedr.driver
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibverbs/libqedr-rdmav64.so
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibverbs/libqedr-rdmav64.so" to ""
+-- Installing: /build/work/rdma-core/stage/etc/libibverbs.d/vmw_pvrdma.driver
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibverbs/libvmw_pvrdma-rdmav64.so
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibverbs/libvmw_pvrdma-rdmav64.so" to ""
+-- Installing: /build/work/rdma-core/stage/etc/libibverbs.d/hfi1verbs.driver
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibverbs/libhfi1verbs-rdmav64.so
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibverbs/libhfi1verbs-rdmav64.so" to ""
+-- Installing: /build/work/rdma-core/stage/etc/libibverbs.d/ipathverbs.driver
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibverbs/libipathverbs-rdmav64.so
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibverbs/libipathverbs-rdmav64.so" to ""
+-- Installing: /build/work/rdma-core/stage/usr/etc/modprobe.d/truescale.conf
+-- Installing: /build/work/rdma-core/stage/usr/libexec/truescale-serdes.cmds
+-- Installing: /build/work/rdma-core/stage/etc/libibverbs.d/rxe.driver
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibverbs/librxe-rdmav64.so
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibverbs/librxe-rdmav64.so" to ""
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man7/rxe.7
+-- Installing: /build/work/rdma-core/stage/etc/libibverbs.d/siw.driver
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibverbs/libsiw-rdmav64.so
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibverbs/libsiw-rdmav64.so" to ""
+-- Installing: /build/work/rdma-core/stage/usr/include/infiniband/mad.h
+-- Installing: /build/work/rdma-core/stage/usr/include/infiniband/mad_osd.h
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibmad.so.5.5.64.0
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibmad.so.5
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibmad.so.5.5.64.0" to ""
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibmad.so
+-- Installing: /build/work/rdma-core/stage/usr/lib/pkgconfig/libibmad.pc
+-- Installing: /build/work/rdma-core/stage/usr/include/infiniband/ibnetdisc.h
+-- Installing: /build/work/rdma-core/stage/usr/include/infiniband/ibnetdisc_osd.h
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibnetdisc.so.5.1.64.0
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibnetdisc.so.5
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/lib/libibnetdisc.so.5.1.64.0" to ""
+-- Installing: /build/work/rdma-core/stage/usr/lib/libibnetdisc.so
+-- Installing: /build/work/rdma-core/stage/usr/lib/pkgconfig/libibnetdisc.pc
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_discover_fabric.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_find_node_guid.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_iter_nodes.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_debug.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_destroy_fabric.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_set_max_smps_on_wire.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_show_progress.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_find_node_dr.3
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man3/ibnd_iter_nodes_type.3
+-- Installing: /build/work/rdma-core/stage/etc/infiniband-diags/error_thresholds
+-- Installing: /build/work/rdma-core/stage/etc/infiniband-diags/ibdiag.conf
+-- Installing: /build/work/rdma-core/stage/usr/bin/dump_fts
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/dump_fts" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibaddr
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibaddr" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibcacheedit
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibcacheedit" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibccconfig
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibccconfig" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibccquery
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibccquery" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/iblinkinfo
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/iblinkinfo" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibnetdiscover
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibnetdiscover" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibping
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibping" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibportstate
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibportstate" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibqueryerrors
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibqueryerrors" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibroute
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibroute" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibstat
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibstat" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibsysstat
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibsysstat" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibtracert
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/ibtracert" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/perfquery
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/perfquery" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/saquery
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/saquery" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/sminfo
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/sminfo" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/smpdump
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/smpdump" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/smpquery
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/smpquery" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/vendstat
+-- Set non-toolchain portion of runtime path of "/build/work/rdma-core/stage/usr/bin/vendstat" to ""
+-- Installing: /build/work/rdma-core/stage/usr/bin/dump_lfts.sh
+-- Installing: /build/work/rdma-core/stage/usr/bin/dump_mfts.sh
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibhosts
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibnodes
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibrouters
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibstatus
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibswitches
+-- Installing: /build/work/rdma-core/stage/usr/bin/check_lft_balance.pl
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibfindnodesusing.pl
+-- Installing: /build/work/rdma-core/stage/usr/bin/ibidsverify.pl
+-- Installing: /build/work/rdma-core/stage/usr/share/perl5/IBswcountlimits.pm
+-- Installing: /build/work/rdma-core/stage/usr/share/man/man8/check_lft_balance.8
+CMake Error at build/infiniband-diags/man/cmake_install.cmake:50 (file):
+  file INSTALL cannot find
+  "/build/work/rdma-core/build/buildlib/pandoc-prebuilt/0802b4921a556e4aefb59ccb485666021802fdb7":
+  No such file or directory.
+Call Stack (most recent call first):
+  build/cmake_install.cmake:269 (include)
+
+
+emperor-build: rdma-core: build failed

@@ -1,0 +1,5 @@
+status: ok
+version: 3.0.29-1
+package: daq-3.0.29-1-x86_64.emperor.tar.zst, 158353 bytes, 38 files
+program: /usr/bin/daqtest --version gives 255: Invalid argument specified (--)!
+program: /usr/bin/daqtest-static --version gives 255: Invalid argument specified (--)!

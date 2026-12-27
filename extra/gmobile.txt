@@ -1,0 +1,6 @@
+status: ok
+version: 0.7.5-1
+package: gmobile-0.7.5-1-x86_64.emperor.tar.zst, 75237 bytes, 28 files
+program: /usr/bin/gm-display-panel-preview --version gives 0: gm-display-panel-preview 0.7.5
+program: /usr/bin/gm-display-panel-run-phosh --version gives 0: gm-emu-device--panel 0.7.5
+program: /usr/bin/gm-timeout --version gives 0: gm-timeout 0.7.5 - Wait a bit

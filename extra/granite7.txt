@@ -1,0 +1,4 @@
+status: ok
+version: 7.8.1-1
+package: granite7-7.8.1-1-x86_64.emperor.tar.zst, 277331 bytes, 221 files
+program: /usr/bin/granite-7-demo --version gives 1: Unknown option --version

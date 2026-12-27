@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.27git20260714-1
+package: tcc-0.9.27git20260714-1-x86_64.emperor.tar.zst, 283818 bytes, 23 files
+program: /usr/bin/tcc --version gives 0: tcc version 0.9.28rc (x86_64 Linux)

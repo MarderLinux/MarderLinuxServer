@@ -1,0 +1,124 @@
+status: failed
+version: 4.6.1-1
+failed at: test in a clean system
+
+checking for library containing log... none required
+checking whether to support LIMIT on UPDATE and DELETE statements... no
+checking whether to support GEOPOLY... no
+checking whether to support RTREE... no
+checking whether to support SESSION... no
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating sqlcipher.pc
+config.status: creating sqlite_cfg.h
+config.status: executing libtool commands
+gcc  -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -o mksourceid /build/work/sqlcipher/build/tool/mksourceid.c
+sh /build/work/sqlcipher/build/tool/cktclsh.sh 8.4 tclsh8.6
+gcc  -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -o mkkeywordhash -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_FTS5  /build/work/sqlcipher/build/tool/mkkeywordhash.c
+gcc  -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -o lemon /build/work/sqlcipher/build/tool/lemon.c
+touch has_tclsh84
+gcc  -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -o src-verify /build/work/sqlcipher/build/tool/src-verify.c
+./mkkeywordhash >keywordhash.h
+tclsh8.6 /build/work/sqlcipher/build/tool/mkshellc.tcl >shell.c
+tclsh8.6 /build/work/sqlcipher/build/tool/mksqlite3h.tcl /build/work/sqlcipher/build >sqlite3.h
+cp /build/work/sqlcipher/build/tool/lempar.c .
+cp /build/work/sqlcipher/build/src/parse.y .
+cp /build/work/sqlcipher/build/ext/fts5/fts5parse.y .
+./lemon -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_FTS5  -S parse.y
+rm -f fts5parse.h
+./lemon  -S fts5parse.y
+tclsh8.6 /build/work/sqlcipher/build/ext/fts5/tool/mkfts5c.tcl
+cat parse.h /build/work/sqlcipher/build/src/vdbe.c | tclsh8.6 /build/work/sqlcipher/build/tool/mkopcodeh.tcl >opcodes.h
+tclsh8.6 /build/work/sqlcipher/build/tool/mkopcodec.tcl opcodes.h >opcodes.c
+./libtool --mode=compile --tag=CC gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext/session -I/build/work/sqlcipher/build/ext/userauth -D_HAVE_SQLITE_CONFIG_H -D
+cp /build/work/sqlcipher/build/ext/fts5/fts5.h .
+rm -rf tsrc
+mkdir tsrc
+cp -f /build/work/sqlcipher/build/src/sqlcipher.h /build/work/sqlcipher/build/src/sqlcipher.c /build/work/sqlcipher/build/src/crypto_libtomcrypt.c /build/work/sqlcipher/build/src/crypto_nss.c /build/work/sqlcipher/build/src/crypto_openssl.c /build/work/sqlcipher/build/src/crypto_cc.c /build/work/sqlcipher/build/src/alter.c /build/work/sqlcipher/build/src/analyze.c /build/work/sqlcipher/build/src/a
+rm tsrc/sqlite.h.in tsrc/parse.y
+tclsh8.6 /build/work/sqlcipher/build/tool/vdbe-compress.tcl  <tsrc/vdbe.c >vdbe.new
+libtool: compile:  gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext/session -I/build/work/sqlcipher/build/ext/userauth -D_HAVE_SQLITE_CONFIG_H -DBUILD_sqlite -D
+mv vdbe.new tsrc/vdbe.c
+cp fts5.c fts5.h tsrc
+touch .target_source
+tclsh8.6 /build/work/sqlcipher/build/tool/mksqlite3c.tcl --linemacros=0 
+cp tsrc/sqlite3ext.h .
+cp /build/work/sqlcipher/build/ext/session/sqlite3session.h .
+./libtool --mode=compile --tag=CC gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext/session -I/build/work/sqlcipher/build/ext/userauth -D_HAVE_SQLITE_CONFIG_H -D
+./libtool --mode=link gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext/session -I/build/work/sqlcipher/build/ext/userauth -D_HAVE_SQLITE_CONFIG_H -DBUILD_sqlite
+	shell.c sqlite3.c \
+	-lreadline -lncurses  -lm -lz -lcrypto   -rpath "/usr/lib"
+libtool: compile:  gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext/session -I/build/work/sqlcipher/build/ext/userauth -D_HAVE_SQLITE_CONFIG_H -DBUILD_sqlite -D
+libtool: link: gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext/session -I/build/work/sqlcipher/build/ext/userauth -D_HAVE_SQLITE_CONFIG_H -DBUILD_sqlite -DNDEB
+sqlite3.c: In function 'sqlite3ShadowTableName':
+sqlite3.c:129048:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+129048 |   zTail = strrchr(zName, '_');
+       |         ^
+sqlite3.c: In function 'sqlite3ShadowTableName':
+sqlite3.c:129048:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+129048 |   zTail = strrchr(zName, '_');
+       |         ^
+./libtool --mode=link gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext/session -I/build/work/sqlcipher/build/ext/userauth -D_HAVE_SQLITE_CONFIG_H -DBUILD_sqlite
+	 -rpath "/usr/lib" -version-info "8:6:8"
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/sqlite3.o   -lm -lz -lcrypto  -O2   -Wl,-soname -Wl,libsqlcipher.so.0 -o .libs/libsqlcipher.so.0.8.6
+libtool: link: (cd ".libs" && rm -f "libsqlcipher.so.0" && ln -s "libsqlcipher.so.0.8.6" "libsqlcipher.so.0")
+libtool: link: (cd ".libs" && rm -f "libsqlcipher.so" && ln -s "libsqlcipher.so.0.8.6" "libsqlcipher.so")
+libtool: link: ( cd ".libs" && rm -f "libsqlcipher.la" && ln -s "../libsqlcipher.la" "libsqlcipher.la" )
+./libtool --mode=link gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext/session -I/build/work/sqlcipher/build/ext/userauth -D_HAVE_SQLITE_CONFIG_H -DBUILD_sqlite
+	libsqlcipher.la -L/usr/lib -ltclstub8.6 -lm -lz -lcrypto   \
+	-rpath "/usr/lib/tcl8.6/sqlite3" \
+	-version-info "8:6:8" \
+	-avoid-version
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/tclsqlite.o   -Wl,-rpath -Wl,/build/work/sqlcipher/build/.libs ./.libs/libsqlcipher.so -L/usr/lib -ltclstub8.6 -lm -lz -lcrypto  -O2   -Wl,-soname -Wl,libtclsqlite3.so -o .libs/libtclsqlite3.so
+libtool: link: ( cd ".libs" && rm -f "libtclsqlite3.la" && ln -s "../libtclsqlite3.la" "libtclsqlite3.la" )
+/usr/bin/install -c -d /build/work/sqlcipher/stage/usr/lib
+echo 'package ifneeded sqlite3 3.46.1 [list load [file join $dir libtclsqlite3[info sharedlibextension]] sqlite3]' > pkgIndex.tcl
+./libtool --mode=install /usr/bin/install -c libsqlcipher.la /build/work/sqlcipher/stage/usr/lib
+libtool: install: /usr/bin/install -c .libs/libsqlcipher.so.0.8.6 /build/work/sqlcipher/stage/usr/lib/libsqlcipher.so.0.8.6
+libtool: install: (cd /build/work/sqlcipher/stage/usr/lib && { ln -s -f libsqlcipher.so.0.8.6 libsqlcipher.so.0 || { rm -f libsqlcipher.so.0 && ln -s libsqlcipher.so.0.8.6 libsqlcipher.so.0; }; })
+libtool: install: (cd /build/work/sqlcipher/stage/usr/lib && { ln -s -f libsqlcipher.so.0.8.6 libsqlcipher.so || { rm -f libsqlcipher.so && ln -s libsqlcipher.so.0.8.6 libsqlcipher.so; }; })
+libtool: install: /usr/bin/install -c .libs/libsqlcipher.lai /build/work/sqlcipher/stage/usr/lib/libsqlcipher.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+/usr/bin/install -c -d /build/work/sqlcipher/stage/usr/lib/tcl8.6/sqlite3
+./libtool --mode=install /usr/bin/install -c libtclsqlite3.la /build/work/sqlcipher/stage/usr/lib/tcl8.6/sqlite3
+libtool: warning: relinking 'libtclsqlite3.la'
+libtool: install: (cd /build/work/sqlcipher/build; /bin/sh "/build/work/sqlcipher/build/libtool"  --mode=relink gcc -O2 -pipe -DSQLCIPHER_CRYPTO_OPENSSL -DSQLITE_OS_UNIX=1 -I. -I/build/work/sqlcipher/build/src -I/build/work/sqlcipher/build/ext/rtree -I/build/work/sqlcipher/build/ext/icu -I/build/work/sqlcipher/build/ext/fts3 -I/build/work/sqlcipher/build/ext/async -I/build/work/sqlcipher/build/ext
+libtool: relink: gcc -shared  -fPIC -DPIC  .libs/tclsqlite.o   -L/build/work/sqlcipher/stage/usr/lib -L/usr/lib -lsqlcipher -ltclstub8.6 -lm -lz -lcrypto  -O2   -Wl,-soname -Wl,libtclsqlite3.so -o .libs/libtclsqlite3.so
+libtool: install: /usr/bin/install -c .libs/libtclsqlite3.soT /build/work/sqlcipher/stage/usr/lib/tcl8.6/sqlite3/libtclsqlite3.so
+libtool: install: /usr/bin/install -c .libs/libtclsqlite3.lai /build/work/sqlcipher/stage/usr/lib/tcl8.6/sqlite3/libtclsqlite3.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/tcl8.6/sqlite3'
+rm -f /build/work/sqlcipher/stage/usr/lib/tcl8.6/sqlite3/libtclsqlite3.la /build/work/sqlcipher/stage/usr/lib/tcl8.6/sqlite3/libtclsqlite3.a
+/usr/bin/install -c -m 0644 pkgIndex.tcl /build/work/sqlcipher/stage/usr/lib/tcl8.6/sqlite3
+/usr/bin/install -c -d /build/work/sqlcipher/stage/usr/bin
+./libtool --mode=install /usr/bin/install -c sqlcipher /build/work/sqlcipher/stage/usr/bin
+libtool: install: /usr/bin/install -c sqlcipher /build/work/sqlcipher/stage/usr/bin/sqlcipher
+/usr/bin/install -c -d /build/work/sqlcipher/stage/usr/include/sqlcipher
+/usr/bin/install -c -m 0644 sqlite3.h /build/work/sqlcipher/stage/usr/include/sqlcipher
+/usr/bin/install -c -m 0644 /build/work/sqlcipher/build/src/sqlite3ext.h /build/work/sqlcipher/stage/usr/include/sqlcipher
+/usr/bin/install -c -d /build/work/sqlcipher/stage/usr/lib/pkgconfig
+/usr/bin/install -c -m 0644 sqlcipher.pc /build/work/sqlcipher/stage/usr/lib/pkgconfig
+/build/output/sqlcipher-4.6.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  ncurses 6.6-1
+  readline 8.3-2
+  zlib 1.4-1
+  bash 5.3-3
+  tcl 8.6.18-2
+  sqlcipher 4.6.1-1
+7 packages, 5.0 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing zlib 1.4-1
+Installing bash 5.3-3
+Installing tcl 8.6.18-2
+Installing sqlcipher 4.6.1-1
+Installed without conflicts.
+missing library: /usr/bin/sqlcipher
+/usr/bin/sqlcipher: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/lib/libsqlcipher.so.0.8.6
+/usr/lib/libsqlcipher.so.0.8.6: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/lib/tcl8.6/sqlite3/libtclsqlite3.so
+/usr/lib/tcl8.6/sqlite3/libtclsqlite3.so: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

@@ -1,0 +1,3 @@
+status: ok
+version: 42.0alphagit20230311-1
+package: pqmarble-42.0alphagit20230311-1-x86_64.emperor.tar.zst, 26035 bytes, 8 files

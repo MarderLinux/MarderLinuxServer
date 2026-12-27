@@ -1,0 +1,3 @@
+status: ok
+version: 1.5.4-1
+package: loudmouth-1.5.4-1-x86_64.emperor.tar.zst, 72348 bytes, 12 files

@@ -1,0 +1,117 @@
+status: failed
+version: 0git20260904-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  json-glib 1.10.8-1
+1 packages, 0.2 MB to fetch at most
+Fetching json-glib 1.10.8-1
+Installing json-glib 1.10.8-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/vala-lint/build
+Build dir: /build/work/vala-lint/build/build
+Build type: native build
+Project name: io.elementary.vala-lint
+Project version: 0.1.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Vala compiler for the host machine: valac (valac 0.56.19)
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gio-2.0 found: YES 2.90.3
+Library posix found: YES
+Run-time dependency libvala-0.56 found: YES 0.56.19
+Run-time dependency json-glib-1.0 found: YES 1.10.8
+Program g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Configuring config.vapi using configuration
+test/meson.build:2: WARNING: Got an empty configuration_data() object and found no substitutions in the input file 'config.vapi.in'. If you want to copy a file to the build dir, use the 'copy:' keyword argument added in 0.47.0
+Configuring config.h using configuration
+Configuring vala-linter-1.pc using configuration
+Configuring vlint-1.pc using configuration
+Build targets in project: 11
+NOTICE: Future-deprecated features used:
+ * 1.1.0: {'"boolean option" keyword argument "value" of type "str"'}
+ * 1.11.0: {'passing more than one argument to install_dir'}
+
+io.elementary.vala-lint 0.1.0
+
+  User defined options
+    buildtype    : release
+    libdir       : lib
+    libexecdir   : lib
+    localstatedir: /var
+    prefix       : /usr
+    sbindir      : bin
+    sysconfdir   : /etc
+    wrap_mode    : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `build'
+[1/60] Compiling Vala source ../lib/Check.vala ../lib/CodeFix.vala ../lib/Config.vala ../lib/Disabler.vala ../lib/Fixer.vala ../lib/FormatMistake.vala ../lib/Linter.vala ../lib/Parser.vala ../lib/ParseResult.vala ../lib/Utils.vala ../lib/ValaReporter.vala ../lib/ValaVisitor.vala ../lib/Checks/BlockOpeningBraceSpaceBeforeCheck.vala ../lib/Checks/DoubleSemicolonCheck.vala ../lib/Checks/DoubleSpacesC
+[2/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_CodeFix.c.o
+[3/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Disabler.c.o
+[4/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Check.c.o
+[5/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Config.c.o
+[6/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Fixer.c.o
+[7/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_FormatMistake.c.o
+[8/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Linter.c.o
+[9/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_ParseResult.c.o
+[10/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Parser.c.o
+[11/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Utils.c.o
+[12/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_ValaReporter.c.o
+[13/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_BlockOpeningBraceSpaceBeforeCheck.c.o
+[14/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_DoubleSemicolonCheck.c.o
+[15/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_ValaVisitor.c.o
+[16/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_DoubleSpacesCheck.c.o
+[17/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_EllipsisCheck.c.o
+[18/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_NoSpaceCheck.c.o
+[19/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_LineLengthCheck.c.o
+[20/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_NamingConventionCheck.c.o
+[21/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_NoteCheck.c.o
+[22/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_TabCheck.c.o
+[23/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_SpaceBeforeParenCheck.c.o
+[24/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_TrailingNewlinesCheck.c.o
+[25/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_TrailingWhitespaceCheck.c.o
+[26/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_UnnecessaryStringTemplateCheck.c.o
+[27/60] Compiling C object lib/libvala-linter-1.0.so.1.p/meson-generated_Checks_UsingDirectiveCheck.c.o
+[28/60] Compiling Vala source ../lib/vlint-linter.vala lib/vala-linter-1.vapi
+[29/60] Linking target lib/libvala-linter-1.0.so.1
+[30/60] Generating symbol file lib/libvala-linter-1.0.so.1.p/libvala-linter-1.0.so.1.symbols
+[31/60] Compiling Vala source ../src/IgnoreMatcher.vala lib/vala-linter-1.vapi
+[32/60] Compiling Vala source ../test/checks.vala ../test/FileTest.vala lib/vala-linter-1.vapi
+[33/60] Compiling Vala source ../test/checks.vala ../test/ContentTest.vala lib/vala-linter-1.vapi
+[34/60] Compiling C object lib/libvlint-1.so.1.p/meson-generated_vlint-linter.c.o
+[35/60] Compiling C object src/libignore-matcher.a.p/meson-generated_IgnoreMatcher.c.o
+[36/60] Compiling Vala source ../src/Application.vala ../src/FileData.vala lib/vala-linter-1.vapi src/ignore-matcher.vapi
+../src/Application.vala:235.9-235.54: warning: unreachable code detected
+  235 |         foreach (FileData file_data in file_data_list) {
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  
+Compilation succeeded - 1 warning(s)
+[37/60] Compiling Vala source ../test/IgnoreMatcherTest.vala lib/vala-linter-1.vapi src/ignore-matcher.vapi
+[38/60] Compiling Vala source ../test/UtilsTest.vala lib/vala-linter-1.vapi
+[39/60] Linking static target src/libignore-matcher.a
+[40/60] Compiling Vala source ../test/AutoFixTest.vala lib/vala-linter-1.vapi
+[41/60] Linking target lib/libvlint-1.so.1
+[42/60] Compiling Vala source ../test/StdinTest.vala lib/vala-linter-1.vapi
+[43/60] Compiling C object src/io.elementary.vala-lint.p/meson-generated_FileData.c.o
+[44/60] Compiling C object test/file-test.p/meson-generated_checks.c.o
+[45/60] Compiling C object test/file-test.p/meson-generated_FileTest.c.o
+[46/60] Compiling C object test/content-test.p/meson-generated_checks.c.o
+[47/60] Compiling C object test/content-test.p/meson-generated_ContentTest.c.o
+[48/60] Compiling C object src/io.elementary.vala-lint.p/meson-generated_Application.c.o
+[49/60] Compiling C object test/ignore-matcher-test.p/meson-generated_IgnoreMatcherTest.c.o
+[50/60] Generating lib/typelib-vlint with a custom command
+FAILED: [code=1] lib/Vlint-1.typelib 
+/usr/bin/g-ir-compiler --shared-library libvlint-1.so --includedir /build/work/vala-lint/build/build/lib --output lib/Vlint-1.typelib /build/work/vala-lint/build/build/lib/Vlint-1.gir
+Could not find GIR file 'GObject-2.0.gir'; check XDG_DATA_DIRS or use --includedir
+error parsing file /build/work/vala-lint/build/build/lib/Vlint-1.gir: Failed to parse included gir GObject-2.0
+[51/60] Compiling C object test/auto-fix-test.p/meson-generated_AutoFixTest.c.o
+[52/60] Compiling C object test/utils-test.p/meson-generated_UtilsTest.c.o
+[53/60] Compiling C object test/stdin-test.p/meson-generated_StdinTest.c.o
+ninja: build stopped: subcommand failed.
+emperor-build: vala-lint: build failed

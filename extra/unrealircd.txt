@@ -1,0 +1,124 @@
+status: failed
+version: 6.2.8-1
+failed at: build
+
+	-o account.so account.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o operclass.so operclass.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o certfp.so certfp.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o textban.so textban.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o msgbypass.so msgbypass.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o timedban.so timedban.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o partmsg.so partmsg.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o securitygroup.so securitygroup.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o country.so country.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o asn.so asn.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o flood.so flood.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o inherit.so inherit.c
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/extbans'
+cd rpc; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/rpc'
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o rpc.so rpc.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o stats.so stats.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o user.so user.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o server.so server.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o channel.so channel.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o server_ban.so server_ban.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o server_ban_exception.so server_ban_exception.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o name_ban.so name_ban.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o spamfilter.so spamfilter.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o log.so log.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o whowas.so whowas.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o message.so message.c
+gcc -I/build/work/unrealircd/build/include -I/build/work/unrealircd/build/extras/argon2/include    -O2 -pipe -fno-strict-aliasing -fno-common -funsigned-char -Wall -Wextra -Waggregate-return -Wformat-nonliteral -Wduplicated-cond -Wduplicated-branches -Wparentheses -Wno-pointer-sign -Wno-format-zero-length -Wno-format-truncation -Wno-format-overflow -Wno-unused -Wno-unused-parameter -Wno-unused-but
+	-o security_group.so security_group.c
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/rpc'
+cd third; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/third'
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/third'
+make[3]: Leaving directory '/build/work/unrealircd/build/src/modules'
+make[2]: Leaving directory '/build/work/unrealircd/build/src'
+make[1]: Leaving directory '/build/work/unrealircd/build/src'
+
+* UnrealIRCd compiled successfully
+* YOU ARE NOT DONE YET! Run "make install" to install UnrealIRCd !
+
+Building src
+make[1]: Entering directory '/build/work/unrealircd/build/src'
+# Force build of 'ircd', before we start building any modules:
+make ircd unrealircdctl
+make[2]: Entering directory '/build/work/unrealircd/build/src'
+make[2]: 'ircd' is up to date.
+make[2]: 'unrealircdctl' is up to date.
+make[2]: Leaving directory '/build/work/unrealircd/build/src'
+make mods
+make[2]: Entering directory '/build/work/unrealircd/build/src'
+cd modules; make all
+make[3]: Entering directory '/build/work/unrealircd/build/src/modules'
+cd chanmodes; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/chanmodes'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/chanmodes'
+cd usermodes; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/usermodes'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/usermodes'
+cd extbans; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/extbans'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/extbans'
+cd rpc; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/rpc'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/rpc'
+cd third; make all
+make[4]: Entering directory '/build/work/unrealircd/build/src/modules/third'
+make[4]: Leaving directory '/build/work/unrealircd/build/src/modules/third'
+make[3]: Leaving directory '/build/work/unrealircd/build/src/modules'
+make[2]: Leaving directory '/build/work/unrealircd/build/src'
+make[1]: Leaving directory '/build/work/unrealircd/build/src'
+
+* UnrealIRCd compiled successfully
+* YOU ARE NOT DONE YET! Run "make install" to install UnrealIRCd !
+
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/bin
+/usr/bin/install -m 0700 src/ircd /build/work/unrealircd/stage/usr/bin/unrealircd
+/usr/bin/install -m 0700 src/unrealircdctl /build/work/unrealircd/stage/usr/bin/unrealircdctl
+/usr/bin/install -m 0700 extras/unrealircd-upgrade-script /build/work/unrealircd/stage/usr/bin/unrealircd-upgrade-script
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/usr/share/doc/unrealircd
+/usr/bin/install -m 0600 doc/Authors doc/coding-guidelines doc/tao.of.irc doc/KEYS doc/RELEASE-NOTES.md /build/work/unrealircd/stage/usr/share/doc/unrealircd
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd
+/usr/bin/install -m 0600 doc/conf/*.default.conf /build/work/unrealircd/stage/etc/unrealircd
+/usr/bin/install -m 0600 doc/conf/*.optional.conf /build/work/unrealircd/stage/etc/unrealircd
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd/aliases
+/usr/bin/install -m 0600 doc/conf/aliases/*.conf /build/work/unrealircd/stage/etc/unrealircd/aliases
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd/help
+/usr/bin/install -m 0600 doc/conf/help/*.conf /build/work/unrealircd/stage/etc/unrealircd/help
+/usr/bin/install -m 0700 -d /build/work/unrealircd/stage/etc/unrealircd/examples
+/usr/bin/install -m 0600 doc/conf/examples/*.conf /build/work/unrealircd/stage/etc/unrealircd/examples
+/usr/bin/install -m 0700 unrealircd /build/work/unrealircd/stage/usr/lib/unrealircd/scripts
+install: cannot create regular file '/build/work/unrealircd/stage/usr/lib/unrealircd/scripts': No such file or directory
+make: *** [Makefile:204: install] Error 1
+emperor-build: unrealircd: build failed

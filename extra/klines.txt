@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: klines-26.08.3-1-x86_64.emperor.tar.zst, 1850269 bytes, 140 files
+program: /usr/bin/klines --version gives 134: 

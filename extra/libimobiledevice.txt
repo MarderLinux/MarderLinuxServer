@@ -1,0 +1,15 @@
+status: ok
+version: 1.4.0-1
+package: libimobiledevice-1.4.0-1-x86_64.emperor.tar.zst, 306664 bytes, 74 files
+program: /usr/bin/afcclient --version gives 0: afcclient 1.4.0
+program: /usr/bin/idevice_id --version gives 0: idevice_id 1.4.0
+program: /usr/bin/idevicebackup --version gives 0: idevicebackup 1.4.0
+program: /usr/bin/idevicebackup2 --version gives 0: idevicebackup2 1.4.0
+program: /usr/bin/idevicebtlogger --version gives 0: idevicebtlogger 1.4.0
+program: /usr/bin/idevicecrashreport --version gives 0: idevicecrashreport 1.4.0
+program: /usr/bin/idevicedate --version gives 0: idevicedate 1.4.0
+program: /usr/bin/idevicedebug --version gives 0: idevicedebug 1.4.0
+program: /usr/bin/idevicedebugserverproxy --version gives 0: idevicedebugserverproxy 1.4.0
+program: /usr/bin/idevicedevmodectl --version gives 0: idevicedevmodectl 1.4.0
+program: /usr/bin/idevicediagnostics --version gives 0: idevicediagnostics 1.4.0
+program: /usr/bin/ideviceenterrecovery --version gives 0: ideviceenterrecovery 1.4.0

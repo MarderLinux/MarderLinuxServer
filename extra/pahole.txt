@@ -1,0 +1,124 @@
+status: failed
+version: 1.32git20261003-1
+failed at: test in a clean system
+
+[6/40] Building C object CMakeFiles/dwarves.dir/dwarves.c.o
+[7/40] Building C object CMakeFiles/dwarves.dir/dutil.c.o
+[8/40] Building C object CMakeFiles/dwarves.dir/elf_symtab.c.o
+[9/40] Building C object CMakeFiles/dwarves.dir/rbtree.c.o
+[10/40] Building C object CMakeFiles/dwarves_emit.dir/dwarves_emit.c.o
+[11/40] Building C object CMakeFiles/dwarves_reorganize.dir/dwarves_reorganize.c.o
+[12/40] Building C object CMakeFiles/dwarves.dir/btf_encoder.c.o
+[13/40] Building C object CMakeFiles/dtagnames.dir/dtagnames.c.o
+[14/40] Building C object CMakeFiles/codiff.dir/codiff.c.o
+[15/40] Building C object CMakeFiles/ctracer.dir/ctracer.c.o
+[16/40] Building C object CMakeFiles/pdwtags.dir/pdwtags.c.o
+[17/40] Building C object CMakeFiles/pglobal.dir/pglobal.c.o
+[18/40] Building C object CMakeFiles/prefcnt.dir/prefcnt.c.o
+[19/40] Building C object CMakeFiles/scncopy.dir/scncopy.c.o
+[20/40] Building C object CMakeFiles/dwarves.dir/dwarf_loader.c.o
+[21/40] Linking C shared library libdwarves.so.1.0.0
+[22/40] Creating library symlink libdwarves.so.1 libdwarves.so
+[23/40] Linking C shared library libdwarves_emit.so.1.0.0
+[24/40] Linking C shared library libdwarves_reorganize.so.1.0.0
+[25/40] Creating library symlink libdwarves_emit.so.1 libdwarves_emit.so
+[26/40] Creating library symlink libdwarves_reorganize.so.1 libdwarves_reorganize.so
+[27/40] Building C object CMakeFiles/scncopy.dir/elfcreator.c.o
+[28/40] Linking C executable codiff
+[29/40] Linking C executable ctracer
+[30/40] Building C object CMakeFiles/syscse.dir/syscse.c.o
+[31/40] Linking C executable dtagnames
+[32/40] Linking C executable pdwtags
+[33/40] Linking C executable pglobal
+[34/40] Linking C executable prefcnt
+[35/40] Linking C executable scncopy
+[36/40] Building C object CMakeFiles/pfunct.dir/pfunct.c.o
+[37/40] Linking C executable syscse
+[38/40] Linking C executable pfunct
+[39/40] Building C object CMakeFiles/pahole.dir/pahole.c.o
+[40/40] Linking C executable pahole
+-- Install configuration: "Release"
+-- Installing: /build/work/pahole/stage/usr/bin/codiff
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/codiff" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/ctracer
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/ctracer" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/dtagnames
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/dtagnames" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/pahole
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/pahole" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/pdwtags
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/pdwtags" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/pfunct
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/pfunct" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/pglobal
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/pglobal" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/prefcnt
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/prefcnt" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/scncopy
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/scncopy" to ""
+-- Installing: /build/work/pahole/stage/usr/bin/syscse
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/bin/syscse" to ""
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves.so.1.0.0
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves.so.1
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves.so
+-- Up-to-date: /build/work/pahole/stage/usr/lib/libdwarves.so.1.0.0
+-- Up-to-date: /build/work/pahole/stage/usr/lib/libdwarves.so.1
+-- Up-to-date: /build/work/pahole/stage/usr/lib/libdwarves.so
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves_emit.so.1.0.0
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves_emit.so.1
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/lib/libdwarves_emit.so.1.0.0" to ""
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves_emit.so
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves_reorganize.so.1.0.0
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves_reorganize.so.1
+-- Set non-toolchain portion of runtime path of "/build/work/pahole/stage/usr/lib/libdwarves_reorganize.so.1.0.0" to ""
+-- Installing: /build/work/pahole/stage/usr/lib/libdwarves_reorganize.so
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/dwarves.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/dwarves_emit.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/dwarves_reorganize.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/dutil.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/gobuffer.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/list.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/rbtree.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/btf_encoder.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/config.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/ctf.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/elfcreator.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/elf_symtab.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/hash.h
+-- Installing: /build/work/pahole/stage/usr/include/dwarves/libctf.h
+-- Installing: /build/work/pahole/stage/usr/share/man/man1/pahole.1
+-- Installing: /build/work/pahole/stage/usr/share/man/man1/pfunct.1
+-- Installing: /build/work/pahole/stage/usr/bin/ostra-cg
+-- Installing: /build/work/pahole/stage/usr/share/dwarves/runtime/python/ostra.py
+-- Installing: /build/work/pahole/stage/usr/bin/btfdiff
+-- Installing: /build/work/pahole/stage/usr/bin/fullcircle
+-- Installing: /build/work/pahole/stage/usr/share/dwarves/runtime/Makefile
+-- Installing: /build/work/pahole/stage/usr/share/dwarves/runtime/ctracer_relay.c
+-- Installing: /build/work/pahole/stage/usr/share/dwarves/runtime/ctracer_relay.h
+-- Installing: /build/work/pahole/stage/usr/share/dwarves/runtime/linux.blacklist.cu
+/build/output/pahole-1.32git20261003-1-x86_64.emperor.tar.zst
+== test in a clean system
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  gcc-libs 16.2.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libdwarf 2.1.0-1
+  libbpf 1.8.0-1
+  pahole 1.32git20261003-1
+9 packages, 3.9 MB to fetch at most
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing gcc-libs 16.2.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libdwarf 2.1.0-1
+Installing libbpf 1.8.0-1
+Installing pahole 1.32git20261003-1
+Installed without conflicts.
+missing program: /usr/bin/btfdiff needs /bin/bash
+missing program: /usr/bin/fullcircle needs /bin/bash
+missing program: /usr/bin/ostra-cg needs /usr/bin/python3
+Add the packages with these files to depends.

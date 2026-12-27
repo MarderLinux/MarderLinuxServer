@@ -1,0 +1,8 @@
+status: ok
+version: 1.6.8-1
+package: airspyhf-1.6.8-1-x86_64.emperor.tar.zst, 33262 bytes, 12 files
+program: /usr/bin/airspyhf_calibrate --version gives 1: /usr/bin/airspyhf_calibrate: invalid option -- '-'
+program: /usr/bin/airspyhf_gpio --version gives 1: /usr/bin/airspyhf_gpio: invalid option -- '-'
+program: /usr/bin/airspyhf_info --version gives 1: /usr/bin/airspyhf_info: invalid option -- '-'
+program: /usr/bin/airspyhf_lib_version --version gives 0: AirSpy HF library version: 1.6.8
+program: /usr/bin/airspyhf_rx --version gives 1: /usr/bin/airspyhf_rx: invalid option -- '-'
