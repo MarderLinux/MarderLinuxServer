@@ -1,0 +1,7 @@
+status: failed
+version: 3.2.1-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+mingw64-toolchain is not installed

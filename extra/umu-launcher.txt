@@ -1,0 +1,4 @@
+status: ok
+version: 1.4.4-1
+package: umu-launcher-1.4.4-1-x86_64.emperor.tar.zst, 66141 bytes, 25 files
+program: /usr/bin/umu-run --version gives 0: umu-launcher version 1.4.4 (3.14.11 (main, Jan  1 1970, 00:00:01) [GCC 16.2.0])
