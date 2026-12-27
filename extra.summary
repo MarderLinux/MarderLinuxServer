@@ -1,5 +1,5 @@
-commit 12e3f47c5465eeab3aee0f42872a4246d3ffe113
-ok 1669, failed 290
+commit 7f4174457eded06d5a4ee10f2d147e46bb77efca
+ok 1670, failed 289
 
 failed abook 0.6.2-1 failed at: build
 failed airwindows-lv2 40.0-1 failed at: packages for building
@@ -195,7 +195,6 @@ failed nvim-lspconfig 2.5.0-1 failed at: build
 failed nx-libs 3.5.99.27-1 failed at: packages for building
 failed nymphrpc 0.1.1-1 failed at: build
 failed oils-for-unix 0.37.0-1 failed at: build
-failed ollama 0.40.24-2 failed at: test in a clean system
 failed opencolorio 2.6.0-1 failed at: check of the recipe
 failed opendmarc 1.4.2-1 failed at: packages for building
 failed opensmtpd-filter-dkimsign 0.6-1 failed at: packages for building
@@ -954,6 +953,7 @@ ok odbc-cpp-wrapper 1.6-1
 ok ode 0.16.6-1 
 ok ofono 2.19-1 
 ok oidentd 3.1.0-1 
+ok ollama 0.40.24-2 
 ok onevpl-intel-gpu 26.2.4-1 
 ok open-lldp 1.1-1 
 ok open-plc-utils 0git20250712-1 
