@@ -1,5 +1,0 @@
-meson
-ninja
-glib
-gtk3
-gobject-introspection

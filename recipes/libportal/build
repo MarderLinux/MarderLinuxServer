@@ -1,3 +1,0 @@
-meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dbackend-gtk3=enabled -Dbackend-gtk4=disabled -Dbackend-qt5=disabled -Dbackend-qt6=disabled -Ddocs=false -Dvapi=false -Dtests=false
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install
