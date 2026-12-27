@@ -1,0 +1,6 @@
+status: failed
+version: 1.38.1-1
+failed at: check of the recipe
+
+== check of the recipe
+libpeas: there is no recipe glib2 in depends
