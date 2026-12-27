@@ -1,0 +1,5 @@
+autoconf
+automake
+libtool
+libxml2
+pkgconf
