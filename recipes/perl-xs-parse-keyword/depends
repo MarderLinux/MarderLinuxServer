@@ -1,0 +1,5 @@
+glibc
+perl
+perl-extutils-cchecker
+perl-file-sharedir
+perl-module-build

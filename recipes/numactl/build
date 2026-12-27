@@ -1,0 +1,5 @@
+./configure $options --disable-static
+make
+make DESTDIR="$1" install
+rm "$1/usr/share/man/man2/move_pages.2"
+rmdir "$1/usr/share/man/man2"

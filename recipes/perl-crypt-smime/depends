@@ -1,0 +1,6 @@
+glibc
+openssl
+perl
+perl-extutils-cchecker
+perl-extutils-pkgconfig
+perl-test-exception

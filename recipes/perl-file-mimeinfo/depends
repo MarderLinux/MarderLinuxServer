@@ -1,0 +1,5 @@
+perl
+perl-encode-locale
+perl-file-basedir
+perl-file-desktopentry
+shared-mime-info

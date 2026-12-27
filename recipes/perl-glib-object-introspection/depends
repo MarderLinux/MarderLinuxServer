@@ -1,0 +1,6 @@
+glibc
+gobject-introspection
+perl
+perl-extutils-depends
+perl-extutils-pkgconfig
+perl-glib

@@ -1,0 +1,7 @@
+glibc
+perl
+perl-file-sharedir
+perl-future
+perl-module-build
+perl-xs-parse-keyword
+perl-xs-parse-sublike

@@ -1,0 +1,15 @@
+glibc
+glib
+gnutls
+libxml2
+libtirpc
+libcap-ng
+libnl
+libpciaccess
+numactl
+libiscsi
+libssh
+json-c
+systemd-libs
+bash
+python
