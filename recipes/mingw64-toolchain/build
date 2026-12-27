@@ -10,6 +10,7 @@ tar -xf "$SOURCES/gcc-16.2.0.tar.xz" --no-same-owner -C gcc --strip-components=1
 export PATH="$sysroot/bin:$PATH" glibcxx_cv_sys_sdt_h=no
 host=$(sh gcc/config.guess)
 
+# The first two compilers only build the libraries, so they are built quickly
 # step FOLDER SOURCE OPTIONS...
 step() {
 	dir=$top/$1 source=$top/$2; shift 2
@@ -34,10 +35,10 @@ mkdir -p "$sysroot/lib/bfd-plugins"
 ln -s "../../libexec/gcc/$target/16/liblto_plugin.so" "$sysroot/lib/bfd-plugins/"
 runtime_step build-headers --without-crt --with-headers --enable-idl --with-default-msvcrt=msvcrt-os
 ln -s "$target" "$sysroot/mingw"
-gcc_step build-gcc1 --enable-languages=c --disable-libatomic --with-sysroot="$sysroot"
+gcc_step build-gcc1 --enable-languages=c --disable-libatomic --with-sysroot="$sysroot" CFLAGS=-O0 CXXFLAGS=-O0
 mkdir -p build-runtime/mingw-w64-crt/lib32 build-runtime/mingw-w64-crt/lib64
 runtime_step build-runtime --without-headers --with-crt --with-default-msvcrt=msvcrt-os
-gcc_step build-gcc2 --enable-languages=c --disable-libatomic --with-sysroot="$sysroot"
+gcc_step build-gcc2 --enable-languages=c --disable-libatomic --with-sysroot="$sysroot" CFLAGS=-O0 CXXFLAGS=-O0
 runtime_step build-libraries32 --without-headers --without-crt --with-libraries --libdir="$prefix/$target/lib32" \
 	CC="$target-gcc -m32" RCFLAGS=--target=pe-i386
 runtime_step build-libraries --without-headers --without-crt --with-libraries

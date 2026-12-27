@@ -117,7 +117,7 @@ install_needs() {
 build_package() {
 	rm -rf "$root/build/work" "$root/build/output"
 	mkdir -p "$root/build/work" "$root/build/output"
-	unshare --net timeout 3000 chroot "$root" /usr/bin/env -i HOME=/root TERM=dumb PATH=/usr/bin LC_ALL=C \
+	unshare --net timeout 9000 chroot "$root" /usr/bin/env -i HOME=/root TERM=dumb PATH=/usr/bin LC_ALL=C \
 		JOBS="$(nproc)" SOURCES=/build/sources WORK=/build/work \
 		/usr/bin/bash /build/repo/emperor/emperor-build "/build/repo/recipes/$1" /build/output < /dev/null || return 1
 	mv "$root/build/output/"* "$root/build/packages/"
