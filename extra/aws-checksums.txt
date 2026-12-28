@@ -1,0 +1,3 @@
+status: ok
+version: 1.0.1-1
+package: aws-checksums-1.0.1-1-x86_64.emperor.tar.zst, 102286 bytes, 9 files

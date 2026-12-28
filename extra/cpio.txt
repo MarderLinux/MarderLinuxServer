@@ -1,0 +1,4 @@
+status: ok
+version: 2.15-2
+package: cpio-2.15-2-x86_64.emperor.tar.zst, 103627 bytes, 4 files
+program: /usr/bin/cpio --version gives 0: cpio (GNU cpio) 2.15

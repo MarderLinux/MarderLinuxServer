@@ -1,0 +1,7 @@
+status: ok
+version: 4.3.0-2
+package: supervisor-4.3.0-2-any.emperor.tar.zst, 168521 bytes, 66 files
+program: /usr/bin/echo_supervisord_conf --version gives 0: ; Sample supervisor config file.
+program: /usr/bin/pidproxy --version gives 1: pidproxy -- run command and proxy signals to it via its pidfile.
+program: /usr/bin/supervisorctl --version gives 2: Error: option --version not recognized
+program: /usr/bin/supervisord --version gives 0: 4.3.0

@@ -1,0 +1,6 @@
+status: ok
+version: 1.5.0-1
+package: capnproto-1.5.0-1-x86_64.emperor.tar.zst, 2631827 bytes, 123 files
+program: /usr/bin/capnp --version gives 0: Cap'n Proto version 1.5.0
+program: /usr/bin/capnpc-c++ --version gives 0: Cap'n Proto C++ plugin version (unknown)
+program: /usr/bin/capnpc-capnp --version gives 0: Cap'n Proto loopback plugin version (unknown)

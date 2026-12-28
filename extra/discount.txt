@@ -1,0 +1,7 @@
+status: ok
+version: 3.0.2.0-1
+package: discount-3.0.2.0-1-x86_64.emperor.tar.zst, 87320 bytes, 30 files
+program: /usr/bin/discount-makepage --version gives 0: makepage: discount 3.0.2.0 GHC=INPUT
+program: /usr/bin/discount-mkd2html --version gives 1: /usr/bin/discount-mkd2html: illegal option -- -
+program: /usr/bin/discount-theme --version gives 1: /usr/bin/discount-theme: illegal option -- -
+program: /usr/bin/markdown --version gives 0: markdown: discount 3.0.2.0 GHC=INPUT

@@ -1,0 +1,3 @@
+status: ok
+version: 0.44.2-1
+package: aws-crt-cpp-0.44.2-1-x86_64.emperor.tar.zst, 399063 bytes, 67 files

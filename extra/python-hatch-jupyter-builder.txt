@@ -1,0 +1,4 @@
+status: ok
+version: 0.10.0-1
+package: python-hatch-jupyter-builder-0.10.0-1-any.emperor.tar.zst, 14974 bytes, 24 files
+program: /usr/bin/hatch-jupyter-builder --version gives 2: usage: hatch-jupyter-builder [-h] {migrate,compare-migrated} ...

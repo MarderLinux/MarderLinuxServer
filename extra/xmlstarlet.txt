@@ -1,0 +1,4 @@
+status: ok
+version: 1.7.0-1
+package: xmlstarlet-1.7.0-1-x86_64.emperor.tar.zst, 57428 bytes, 7 files
+program: /usr/bin/xml --version gives 0: 1.7.0

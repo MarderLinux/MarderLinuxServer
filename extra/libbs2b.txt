@@ -1,0 +1,5 @@
+status: ok
+version: 3.1.0-2
+package: libbs2b-3.1.0-2-x86_64.emperor.tar.zst, 18198 bytes, 9 files
+program: /usr/bin/bs2bconvert --version gives 1: 
+program: /usr/bin/bs2bstream --version gives 1: 

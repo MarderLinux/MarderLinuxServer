@@ -1,0 +1,5 @@
+status: ok
+version: 1.0.1-3
+package: rasdaemon-1.0.1-3-x86_64.emperor.tar.zst, 241740 bytes, 34 files
+program: /usr/bin/ras-mc-ctl --version gives 127: chroot: failed to run command '/usr/bin/ras-mc-ctl': No such file or directory (os error 2)
+program: /usr/bin/rasdaemon --version gives 0: rasdaemon 1.0.1

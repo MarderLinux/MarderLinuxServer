@@ -1,0 +1,4 @@
+status: ok
+version: 2.21.3-5
+package: python-jupyter-server-2.21.3-5-x86_64.emperor.tar.zst, 287024 bytes, 132 files
+program: /usr/bin/jupyter-server --version gives 0: 2.21.3

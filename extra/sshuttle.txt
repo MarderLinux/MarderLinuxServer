@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.2-1
+package: sshuttle-1.3.2-1-any.emperor.tar.zst, 67385 bytes, 33 files
+program: /usr/bin/sshuttle --version gives 0: 1.3.2

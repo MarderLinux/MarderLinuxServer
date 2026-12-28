@@ -1,0 +1,4 @@
+status: ok
+version: 2.47.0-1
+package: git-filter-repo-2.47.0-1-any.emperor.tar.zst, 84109 bytes, 5 files
+program: /usr/bin/git-filter-repo --version gives 127: chroot: failed to run command '/usr/bin/git-filter-repo': No such file or directory (os error 2)

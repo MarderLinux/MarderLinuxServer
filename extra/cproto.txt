@@ -1,0 +1,4 @@
+status: ok
+version: 4.8a-1
+package: cproto-4.8a-1-x86_64.emperor.tar.zst, 51129 bytes, 3 files
+program: /usr/bin/cproto --version gives 1: cproto: invalid option -- '-'

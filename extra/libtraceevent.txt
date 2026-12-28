@@ -1,0 +1,4 @@
+status: ok
+version: 1.9.1-2
+package: libtraceevent-1.9.1-2-x86_64.emperor.tar.zst, 97151 bytes, 8 files
+package: libtraceevent-plugins-1.9.1-2-x86_64.emperor.tar.zst, 35919 bytes, 16 files

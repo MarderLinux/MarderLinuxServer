@@ -1,0 +1,3 @@
+status: ok
+version: 0.7.0-1
+package: libdiscid-0.7.0-1-x86_64.emperor.tar.zst, 29488 bytes, 4 files

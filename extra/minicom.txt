@@ -1,0 +1,7 @@
+status: ok
+version: 2.11.1-2
+package: minicom-2.11.1-2-x86_64.emperor.tar.zst, 135695 bytes, 9 files
+program: /usr/bin/ascii-xfr --version gives 1: /usr/bin/ascii-xfr: invalid option -- '-'
+program: /usr/bin/minicom --version gives 0: minicom version 2.11.1 (compiled Jan  1 1970)
+program: /usr/bin/runscript --version gives 0: runscript, part of minicom version 2.11.1
+program: /usr/bin/xminicom --version gives 1: xminicom: rxvt, color_xterm or xterm NOT found!

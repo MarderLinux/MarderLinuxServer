@@ -1,0 +1,4 @@
+status: ok
+version: 0.1.9-2
+package: libusb-compat-0.1.9-2-x86_64.emperor.tar.zst, 24325 bytes, 6 files
+program: /usr/bin/libusb-config --version gives 0: 0.1.12

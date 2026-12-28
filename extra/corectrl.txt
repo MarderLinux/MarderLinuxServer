@@ -1,0 +1,7 @@
+status: ok
+version: 1.5.2-3
+package: corectrl-1.5.2-3-x86_64.emperor.tar.zst, 1102480 bytes, 4 files
+package: corectrl-desktop-1.5.2-3-x86_64.emperor.tar.zst, 13985 bytes, 4 files
+package: corectrl-helper-1.5.2-3-x86_64.emperor.tar.zst, 145191 bytes, 10 files
+package: corectrl-icons-1.5.2-3-x86_64.emperor.tar.zst, 21949 bytes, 13 files
+program: /usr/bin/corectrl --version gives 6: 

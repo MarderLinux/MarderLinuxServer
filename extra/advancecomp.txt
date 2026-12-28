@@ -1,0 +1,11 @@
+status: ok
+version: 2.6-1
+package: advancecomp-2.6-1-x86_64.emperor.tar.zst, 12483 bytes, 1 files
+package: advdef-2.6-1-x86_64.emperor.tar.zst, 173533 bytes, 3 files
+package: advmng-2.6-1-x86_64.emperor.tar.zst, 190930 bytes, 3 files
+package: advpng-2.6-1-x86_64.emperor.tar.zst, 166372 bytes, 3 files
+package: advzip-2.6-1-x86_64.emperor.tar.zst, 176418 bytes, 3 files
+program: /usr/bin/advdef --version gives 0: advancecomp v2.6 by Andrea Mazzoleni, http://www.advancemame.it
+program: /usr/bin/advmng --version gives 0: advancecomp v2.6 by Andrea Mazzoleni, http://www.advancemame.it
+program: /usr/bin/advpng --version gives 0: advancecomp v2.6 by Andrea Mazzoleni, http://www.advancemame.it
+program: /usr/bin/advzip --version gives 0: advancecomp v2.6 by Andrea Mazzoleni, http://www.advancemame.it

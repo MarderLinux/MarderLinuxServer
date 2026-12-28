@@ -1,0 +1,6 @@
+status: ok
+version: 0.102-2
+package: open-isns-0.102-2-x86_64.emperor.tar.zst, 153836 bytes, 16 files
+program: /usr/bin/isnsadm --version gives 0: Open-iSNS version 0.101
+program: /usr/bin/isnsd --version gives 0: Open-iSNS version 0.101
+program: /usr/bin/isnsdd --version gives 0: Open-iSNS version 0.101

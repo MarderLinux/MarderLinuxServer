@@ -1,0 +1,11 @@
+status: ok
+version: 0.99.beta20-3
+package: libcaca-0.99.beta20-3-x86_64.emperor.tar.zst, 300889 bytes, 28 files
+program: /usr/bin/caca-config --version gives 0: 0.99.beta20
+program: /usr/bin/cacaclock --version gives 0: cacaclock Copyright 2011-2012 Jean-Yves Lamoureux
+program: /usr/bin/cacademo --version gives 124: ]0;caca for ncurses                                                                                                                                 
+program: /usr/bin/cacafire --version gives 124: ]0;caca for ncurses                                                                                                                                 
+program: /usr/bin/cacaplay --version gives 1: /usr/bin/cacaplay: could not open `--version'.
+program: /usr/bin/cacaserver --version gives 124: listening on ::
+program: /usr/bin/cacaview --version gives 124: ]0;caca for ncurses]0;cacaview                                                                                                                    
+program: /usr/bin/img2txt --version gives 0: img2txt Copyright 2006-2007 Sam Hocevar and Jean-Yves Lamoureux

@@ -1,0 +1,4 @@
+status: ok
+version: 2.12-1
+package: cloc-2.12-1-any.emperor.tar.zst, 186035 bytes, 3 files
+program: /usr/bin/cloc --version gives 0: 2.12

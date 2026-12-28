@@ -1,0 +1,15 @@
+status: ok
+version: 9.0.0-5
+package: mesa-demos-9.0.0-5-x86_64.emperor.tar.zst, 1385599 bytes, 50 files
+program: /usr/bin/eglgears_x11 --version gives 1: EGLUT: failed to initialize native display
+program: /usr/bin/eglinfo --version gives 1: Unknown option: --version
+program: /usr/bin/eglkms --version gives 255: couldn't open /dev/dri/card0, skipping
+program: /usr/bin/egltri_x11 --version gives 1: EGLUT: failed to initialize native display
+program: /usr/bin/es2_info --version gives 255: Usage:
+program: /usr/bin/es2gears_x11 --version gives 1: EGLUT: failed to initialize native display
+program: /usr/bin/es2tri --version gives 255: Usage:
+program: /usr/bin/glsync --version gives 255: usage: /usr/bin/glsync [-w <width>] [-h <height>] [-s<sync method>] [-v]
+program: /usr/bin/glthreads --version gives 1: glthreads: test of GL thread safety (any key = exit)
+program: /usr/bin/glxcontexts --version gives 255: Error: couldn't open display 
+program: /usr/bin/glxdemo --version gives 11: 
+program: /usr/bin/glxgears --version gives 255: Usage:

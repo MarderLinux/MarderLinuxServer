@@ -1,0 +1,3 @@
+status: ok
+version: 0.6.2.4-1
+package: cjose-0.6.2.4-1-x86_64.emperor.tar.zst, 52790 bytes, 12 files

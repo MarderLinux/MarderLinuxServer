@@ -1,0 +1,9 @@
+status: ok
+version: 1.6.6-2
+package: enscript-1.6.6-2-x86_64.emperor.tar.zst, 361799 bytes, 153 files
+program: /usr/bin/diffpp --version gives 0: diffpp 1.0
+program: /usr/bin/enscript --version gives 0: GNU Enscript 1.6.6
+program: /usr/bin/mkafmmap --version gives 0: mkafmmap for GNU enscript 1.6.6
+program: /usr/bin/over --version gives 127: /usr/bin/over: line 5: less: command not found
+program: /usr/bin/sliceprint --version gives 0: sliceprint 1.0
+program: /usr/bin/states --version gives 0: states for GNU Enscript 1.6.6

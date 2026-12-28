@@ -1,0 +1,5 @@
+status: ok
+version: 9.21-2
+package: openconnect-9.21-2-x86_64.emperor.tar.zst, 65249 bytes, 9 files
+package: libopenconnect-9.21-2-x86_64.emperor.tar.zst, 230632 bytes, 4 files
+program: /usr/bin/openconnect --version gives 0: OpenConnect version v9.21

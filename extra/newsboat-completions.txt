@@ -1,0 +1,3 @@
+status: ok
+version: 2.45.1-2
+package: newsboat-completions-2.45.1-2-any.emperor.tar.zst, 2522 bytes, 3 files

@@ -1,0 +1,4 @@
+status: ok
+version: 0.2.3-5
+package: libjcat-0.2.3-5-x86_64.emperor.tar.zst, 76691 bytes, 18 files
+program: /usr/bin/jcat-tool --version gives 0: libjcat 0.2.3

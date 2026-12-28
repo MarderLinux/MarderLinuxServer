@@ -1,0 +1,124 @@
+status: failed
+version: 0.30-1
+failed at: build
+
+Installing libxtst 1.2.6-1
+Installing at-spi2-core 2.62.2-1
+Installing libxcomposite 0.4.7-1
+Installing libxcursor 1.2.3-1
+Installing libxdamage 1.1.7-1
+Installing libxrandr 1.5.5-1
+Installing gtk4 4.24.2-2
+Installing libadwaita 1.10.0-2
+Installing alsa-topology-conf 1.2.5.1-1
+Installing alsa-ucm-conf 1.2.16.1-1
+Installing alsa-lib 1.2.16.1-1
+Installing dav1d 1.5.5-1
+Installing libunibreak 7.0-1
+Installing libass 0.17.5-1
+Installing libpciaccess 0.19.1-1
+Installing libdrm 2.4.134-2
+Installing libsndfile 1.2.2-1
+Installing libpulse 17.0-1
+Installing libva 2.24.1-1
+Installing libvpx 1.17.0-2
+Installing libwebp 1.6.0-2
+Installing openh264 2.6.0-1
+Installing opus 1.6.1-1
+Installing ffmpeg 9.1-3
+Installing hicolor-icon-theme 0.18-1
+Installing lcms2 2.20-1
+Installing attr 2.6.0-1
+Installing acl 2.4.0-1
+Installing lz4 1.11.1-1
+Installing libarchive 3.8.12-1
+Installing libdisplay-info 0.4.0-1
+Installing spirv-tools 1.4.370.0-1
+Installing glslang 1.4.370.0-1
+Installing vulkan-loader 1.4.370.0-1
+Installing libplacebo 7.387.0-1
+Installing lua52 5.2.4-1
+Installing libxshmfence 1.3.3-1
+Installing libxxf86vm 1.1.7-1
+Installing llvm-libs 23.1.7-2
+Installing xcb-util-keysyms 0.4.1-1
+Installing mesa 26.3.3-2
+Installing icu 78.3-1
+Installing libical 3.0.20-1
+Installing bluez 5.88-2
+Installing libusb 1.0.30-1
+Installing sbc 2.2-1
+Installing pipewire 1.6.12-3
+Installing mpv 0.42.0-2
+Installing python-setuptools 84.0.0-4
+Installing gobject-introspection 1.86.0-3
+Installing gsettings-desktop-schemas 51.0-1
+Warning: Schema “org.gnome.system.locale” has path “/system/locale/”.  Paths starting with “/apps/”, “/desktop/” or “/system/” are deprecated.
+Warning: Schema “org.gnome.system.proxy” has path “/system/proxy/”.  Paths starting with “/apps/”, “/desktop/” or “/system/” are deprecated.
+Warning: Schema “org.gnome.system.proxy.http” has path “/system/proxy/http/”.  Paths starting with “/apps/”, “/desktop/” or “/system/” are deprecated.
+Warning: Schema “org.gnome.system.proxy.https” has path “/system/proxy/https/”.  Paths starting with “/apps/”, “/desktop/” or “/system/” are deprecated.
+Warning: Schema “org.gnome.system.proxy.ftp” has path “/system/proxy/ftp/”.  Paths starting with “/apps/”, “/desktop/” or “/system/” are deprecated.
+Warning: Schema “org.gnome.system.proxy.socks” has path “/system/proxy/socks/”.  Paths starting with “/apps/”, “/desktop/” or “/system/” are deprecated.
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/celluloid/build
+Build dir: /build/work/celluloid/build/build
+Build type: native build
+Project name: celluloid
+Project version: 0.30
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -funsigned-char: YES 
+Compiler for C supports arguments -fstack-protector-strong: YES 
+Compiler for C supports arguments -fPIE: YES 
+Compiler for C supports arguments -fPIC: YES 
+Compiler for C supports arguments -Wconversion: YES 
+Compiler for C supports arguments -Winline: YES 
+Compiler for C supports arguments -Wno-padded: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Werror=implicit-function-declaration: YES 
+Compiler for C supports arguments -Werror=pointer-arith: YES 
+Compiler for C supports arguments -Werror=init-self: YES 
+Compiler for C supports arguments -Werror=format-security -Werror=format=2: YES 
+Compiler for C supports arguments -Werror=missing-include-dirs: YES 
+Compiler for C supports arguments -Werror=date-time: YES 
+Has header "execinfo.h" : YES 
+Compiler for C supports link arguments -pie: YES 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Checking for function "setlocale" : YES 
+Program generate-authors.py found: YES (/build/work/celluloid/build/src/generate-authors.py)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gtk4 found: YES 4.24.2
+Run-time dependency gio-unix-2.0 found: YES 2.90.3
+Run-time dependency gio-2.0 found: YES 2.90.3
+Program /usr/bin/gdbus-codegen found: YES (/usr/bin/gdbus-codegen)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.90.3
+Program /usr/bin/glib-genmarshal found: YES (/usr/bin/glib-genmarshal)
+src/meson.build:108: WARNING: Conditional on version '== 0.46.0' always evaluates to false
+Library m found: YES
+WARNING: Pkg-config error with 'mpv': Could not generate cflags for mpv:
+Package wayland-protocols was not found in the pkg-config search path.
+Perhaps you should add the directory containing `wayland-protocols.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'wayland-protocols', required by 'mpv', not found
+
+Found CMake: /usr/bin/cmake (4.5.2)
+Run-time dependency mpv found: NO  (tried cmake)
+
+src/meson.build:133:4: ERROR: Dependency lookup for mpv with method 'pkg-config' failed: Could not generate cflags for mpv:
+Package wayland-protocols was not found in the pkg-config search path.
+Perhaps you should add the directory containing `wayland-protocols.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'wayland-protocols', required by 'mpv', not found
+
+
+A full log can be found at /build/work/celluloid/build/build/meson-logs/meson-log.txt
+emperor-build: celluloid: build failed

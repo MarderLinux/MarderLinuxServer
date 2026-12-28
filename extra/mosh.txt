@@ -1,0 +1,6 @@
+status: ok
+version: 1.4.0-2
+package: mosh-1.4.0-2-x86_64.emperor.tar.zst, 260049 bytes, 8 files
+program: /usr/bin/mosh --version gives 127: chroot: failed to run command '/usr/bin/mosh': No such file or directory (os error 2)
+program: /usr/bin/mosh-client --version gives 0: mosh-client (mosh 1.4.0) [build mosh 1.4.0]
+program: /usr/bin/mosh-server --version gives 0: mosh-server (mosh 1.4.0) [build mosh 1.4.0]

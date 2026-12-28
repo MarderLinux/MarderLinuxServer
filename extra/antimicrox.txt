@@ -1,0 +1,8 @@
+status: ok
+version: 3.5.1-2
+package: antimicrox-3.5.1-2-x86_64.emperor.tar.zst, 1300277 bytes, 5 files
+package: antimicrox-desktop-3.5.1-2-x86_64.emperor.tar.zst, 35563 bytes, 12 files
+package: antimicrox-doc-3.5.1-2-x86_64.emperor.tar.zst, 34102 bytes, 3 files
+package: antimicrox-translations-3.5.1-2-x86_64.emperor.tar.zst, 324857 bytes, 29 files
+package: antimicrox-udev-3.5.1-2-x86_64.emperor.tar.zst, 12651 bytes, 2 files
+program: /usr/bin/antimicrox --version gives 6: 

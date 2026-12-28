@@ -1,0 +1,3 @@
+status: ok
+version: 1.3.0-1
+package: libtommath-1.3.0-1-x86_64.emperor.tar.zst, 78975 bytes, 3 files

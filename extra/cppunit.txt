@@ -1,0 +1,4 @@
+status: ok
+version: 1.15.1-1
+package: cppunit-1.15.1-1-x86_64.emperor.tar.zst, 201608 bytes, 81 files
+program: /usr/bin/DllPlugInTester --version gives 2: Error while parsing command line: while parsing option --version,

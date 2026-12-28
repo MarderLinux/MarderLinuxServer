@@ -1,0 +1,4 @@
+status: ok
+version: 1.18.2-2
+package: chafa-1.18.2-2-x86_64.emperor.tar.zst, 360551 bytes, 58 files
+program: /usr/bin/chafa --version gives 0: Chafa version 1.18.2

@@ -1,0 +1,3 @@
+status: ok
+version: 3.002000-1
+package: perl-config-inifiles-3.002000-1-any.emperor.tar.zst, 35792 bytes, 3 files

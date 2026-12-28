@@ -1,0 +1,4 @@
+status: ok
+version: 7.0.0-2
+package: unpaper-7.0.0-2-x86_64.emperor.tar.zst, 48127 bytes, 5 files
+program: /usr/bin/unpaper --version gives 0: 7.0.0

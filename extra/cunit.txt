@@ -1,0 +1,3 @@
+status: ok
+version: 2.1.3-2
+package: cunit-2.1.3-2-x86_64.emperor.tar.zst, 85788 bytes, 41 files

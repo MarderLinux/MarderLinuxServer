@@ -1,0 +1,5 @@
+status: ok
+version: 1.10.3-3
+package: znc-1.10.3-3-x86_64.emperor.tar.zst, 2428759 bytes, 194 files
+program: /usr/bin/znc --version gives 0: ZNC 1.10.3 - https://znc.in
+program: /usr/bin/znc-buildmod --version gives 127: Error: znc-buildmod requires python

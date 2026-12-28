@@ -1,0 +1,4 @@
+status: ok
+version: 2.6.1-1
+package: gocryptfs-2.6.1-1-x86_64.emperor.tar.zst, 2218896 bytes, 2 files
+program: /usr/bin/gocryptfs --version gives 0: gocryptfs v2.6.1; go-fuse v2.8.0; 0000-00-00 go1.27.5 linux/amd64

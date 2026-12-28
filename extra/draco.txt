@@ -1,0 +1,5 @@
+status: ok
+version: 1.5.7-1
+package: draco-1.5.7-1-x86_64.emperor.tar.zst, 1104762 bytes, 211 files
+program: /usr/bin/draco_decoder-1.5.7 --version gives 255: Usage: draco_decoder [options] -i input
+program: /usr/bin/draco_encoder-1.5.7 --version gives 255: Usage: draco_encoder [options] -i input

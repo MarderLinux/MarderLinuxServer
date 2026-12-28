@@ -1,0 +1,3 @@
+status: ok
+version: 0.2.4-1
+package: python-notebook-shim-0.2.4-1-any.emperor.tar.zst, 11224 bytes, 19 files

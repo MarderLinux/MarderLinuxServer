@@ -1,0 +1,3 @@
+status: ok
+version: 1.2.0-1
+package: codec2-1.2.0-1-x86_64.emperor.tar.zst, 773751 bytes, 18 files

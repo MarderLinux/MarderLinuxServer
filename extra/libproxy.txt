@@ -1,0 +1,4 @@
+status: ok
+version: 0.5.12-1
+package: libproxy-0.5.12-1-x86_64.emperor.tar.zst, 33404 bytes, 8 files
+program: /usr/bin/proxy --version gives 0: direct://

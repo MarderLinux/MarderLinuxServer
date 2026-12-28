@@ -1,0 +1,3 @@
+status: ok
+version: 0.1.1-2
+package: libepubgen-0.1.1-2-x86_64.emperor.tar.zst, 185767 bytes, 10 files

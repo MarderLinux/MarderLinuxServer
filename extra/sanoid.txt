@@ -1,0 +1,7 @@
+status: ok
+version: 2.3.0-2
+package: sanoid-2.3.0-2-any.emperor.tar.zst, 49318 bytes, 7 files
+program: /usr/bin/findoid --version gives 0: /usr/bin/findoid version 2.3.0
+program: /usr/bin/sanoid --version gives 0: /usr/bin/sanoid version 2.3.0
+program: /usr/bin/sleepymutex --version gives 127: /usr/bin/sleepymutex: line 9: sleep: command not found
+program: /usr/bin/syncoid --version gives 0: /usr/bin/syncoid version 2.3.0

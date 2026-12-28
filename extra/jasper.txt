@@ -1,0 +1,6 @@
+status: ok
+version: 4.2.9-3
+package: jasper-4.2.9-3-x86_64.emperor.tar.zst, 494733 bytes, 35 files
+program: /usr/bin/imgcmp --version gives 0: 4.2.9
+program: /usr/bin/imginfo --version gives 0: 4.2.9
+program: /usr/bin/jasper --version gives 0: libjasper 4.2.9

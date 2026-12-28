@@ -1,0 +1,4 @@
+status: ok
+version: 1.8.4-2
+package: ttfautohint-1.8.4-2-x86_64.emperor.tar.zst, 165489 bytes, 8 files
+program: /usr/bin/ttfautohint --version gives 0: ttfautohint 1.8.4

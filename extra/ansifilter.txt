@@ -1,0 +1,5 @@
+status: ok
+version: 2.22-2
+package: ansifilter-2.22-2-x86_64.emperor.tar.zst, 129177 bytes, 11 files
+package: ansifilter-doc-2.22-2-x86_64.emperor.tar.zst, 14142 bytes, 2 files
+program: /usr/bin/ansifilter --version gives 0: 

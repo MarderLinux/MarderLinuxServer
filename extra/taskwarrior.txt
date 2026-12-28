@@ -1,0 +1,4 @@
+status: ok
+version: 2.6.2-3
+package: taskwarrior-2.6.2-3-x86_64.emperor.tar.zst, 1259278 bytes, 80 files
+program: /usr/bin/task --version gives 0: 2.6.2

@@ -1,0 +1,4 @@
+status: ok
+version: 2.06-1
+package: convmv-2.06-1-any.emperor.tar.zst, 21880 bytes, 2 files
+program: /usr/bin/convmv --version gives 1: Unknown option: version

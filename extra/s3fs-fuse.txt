@@ -1,0 +1,4 @@
+status: ok
+version: 1.98-1
+package: s3fs-fuse-1.98-1-x86_64.emperor.tar.zst, 465355 bytes, 3 files
+program: /usr/bin/s3fs --version gives 0: Amazon Simple Storage Service File System V1.98 with OpenSSL

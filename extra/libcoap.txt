@@ -1,0 +1,6 @@
+status: ok
+version: 4.3.5b-2
+package: libcoap-4.3.5b-2-x86_64.emperor.tar.zst, 330694 bytes, 44 files
+program: /usr/bin/coap-client-openssl --version gives 1: /usr/bin/coap-client-openssl: invalid option -- '-'
+program: /usr/bin/coap-rd-openssl --version gives 1: /usr/bin/coap-rd-openssl: invalid option -- '-'
+program: /usr/bin/coap-server-openssl --version gives 1: /usr/bin/coap-server-openssl: invalid option -- '-'

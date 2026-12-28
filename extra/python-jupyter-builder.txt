@@ -1,0 +1,5 @@
+status: ok
+version: 1.4.0-1
+package: python-jupyter-builder-1.4.0-1-any.emperor.tar.zst, 876504 bytes, 33 files
+program: /usr/bin/jlpm --version gives 1: Traceback (most recent call last):
+program: /usr/bin/jupyter-builder --version gives 0: 1.4.0

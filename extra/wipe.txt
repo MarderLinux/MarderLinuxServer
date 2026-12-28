@@ -1,0 +1,4 @@
+status: ok
+version: 2.3.1-1
+package: wipe-2.3.1-1-x86_64.emperor.tar.zst, 33291 bytes, 11 files
+program: /usr/bin/wipe --version gives 2: error: bad option: -

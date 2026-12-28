@@ -1,0 +1,4 @@
+status: ok
+version: 8.7.1-1
+package: dtrx-8.7.1-1-any.emperor.tar.zst, 30205 bytes, 12 files
+program: /usr/bin/dtrx --version gives 0: dtrx version 8.7.1

@@ -1,0 +1,4 @@
+status: ok
+version: 2.5.0-2
+package: icecast-2.5.0-2-x86_64.emperor.tar.zst, 727996 bytes, 76 files
+program: /usr/bin/icecast --version gives 0: Icecast 2.5.0

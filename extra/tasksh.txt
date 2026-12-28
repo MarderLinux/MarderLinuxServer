@@ -1,0 +1,4 @@
+status: ok
+version: 1.2.0-1
+package: tasksh-1.2.0-1-x86_64.emperor.tar.zst, 149415 bytes, 9 files
+program: /usr/bin/tasksh --version gives 0: 1.2.0

@@ -1,0 +1,10 @@
+status: ok
+version: 0.3.22-1
+package: libmwaw-0.3.22-1-x86_64.emperor.tar.zst, 3949256 bytes, 13 files
+program: /usr/bin/mwaw2csv --version gives 0: /usr/bin/mwaw2csv: invalid option -- '-'
+program: /usr/bin/mwaw2html --version gives 0: /usr/bin/mwaw2html: invalid option -- '-'
+program: /usr/bin/mwaw2raw --version gives 0: mwaw2raw 0.3.22
+program: /usr/bin/mwaw2svg --version gives 0: /usr/bin/mwaw2svg: invalid option -- '-'
+program: /usr/bin/mwaw2text --version gives 0: /usr/bin/mwaw2text: invalid option -- '-'
+program: /usr/bin/mwawFile --version gives 0: /usr/bin/mwawFile: invalid option -- '-'
+program: /usr/bin/mwawZip --version gives 0: /usr/bin/mwawZip: invalid option -- '-'

@@ -1,0 +1,4 @@
+status: ok
+version: 3.0.0-1
+package: libvmaf-3.0.0-1-x86_64.emperor.tar.zst, 295929 bytes, 10 files
+program: /usr/bin/vmaf --version gives 0: 3.0.0

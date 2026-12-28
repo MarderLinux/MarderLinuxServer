@@ -1,0 +1,12 @@
+status: ok
+version: 0.1.12-3
+package: libetonyek-0.1.12-3-x86_64.emperor.tar.zst, 975805 bytes, 14 files
+program: /usr/bin/key2raw --version gives 0: key2raw 0.1.12
+program: /usr/bin/key2text --version gives 0: key2text 0.1.12
+program: /usr/bin/key2xhtml --version gives 0: key2xhtml 0.1.12
+program: /usr/bin/numbers2csv --version gives 0: numbers2csv 0.1.12
+program: /usr/bin/numbers2raw --version gives 0: numbers2raw 0.1.12
+program: /usr/bin/numbers2text --version gives 0: numbers2text 0.1.12
+program: /usr/bin/pages2html --version gives 0: pages2html 0.1.12
+program: /usr/bin/pages2raw --version gives 0: pages2raw 0.1.12
+program: /usr/bin/pages2text --version gives 0: pages2text 0.1.12

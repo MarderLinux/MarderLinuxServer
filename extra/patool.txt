@@ -1,0 +1,4 @@
+status: ok
+version: 4.1.0-1
+package: patool-4.1.0-1-any.emperor.tar.zst, 51876 bytes, 88 files
+program: /usr/bin/patool --version gives 2: usage: patool [-h] [--verbose | --quiet] [--non-interactive]

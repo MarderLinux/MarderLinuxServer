@@ -1,0 +1,5 @@
+status: ok
+version: 2.21.0-2
+package: cppcheck-2.21.0-2-x86_64.emperor.tar.zst, 2980234 bytes, 83 files
+program: /usr/bin/cppcheck --version gives 0: Cppcheck 2.21.0
+program: /usr/bin/cppcheck-htmlreport --version gives 127: chroot: failed to run command '/usr/bin/cppcheck-htmlreport': No such file or directory (os error 2)

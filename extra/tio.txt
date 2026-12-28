@@ -1,0 +1,4 @@
+status: ok
+version: 3.9-1
+package: tio-3.9-1-x86_64.emperor.tar.zst, 219076 bytes, 3 files
+program: /usr/bin/tio --version gives 0: tio 3.9

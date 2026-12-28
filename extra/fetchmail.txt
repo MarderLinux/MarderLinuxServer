@@ -1,0 +1,5 @@
+status: ok
+version: 6.6.6-2
+package: fetchmail-6.6.6-2-x86_64.emperor.tar.zst, 452779 bytes, 20 files
+program: /usr/bin/fetchmail --version gives 13: Dec 28 01:13:59 fetchmail: WARNING: Running as root is discouraged.
+program: /usr/bin/fetchmailconf --version gives 127: /usr/bin/fetchmailconf: line 2: /usr/bin/python: No such file or directory

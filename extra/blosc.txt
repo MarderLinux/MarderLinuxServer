@@ -1,0 +1,3 @@
+status: ok
+version: 1.21.7-1
+package: blosc-1.21.7-1-x86_64.emperor.tar.zst, 67624 bytes, 13 files

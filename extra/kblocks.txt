@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kblocks-26.08.3-1-x86_64.emperor.tar.zst, 2377653 bytes, 125 files
+program: /usr/bin/kblocks --version gives 6: 

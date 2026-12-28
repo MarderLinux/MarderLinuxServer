@@ -1,0 +1,7 @@
+status: ok
+version: 3.14.14-3
+package: apcupsd-3.14.14-3-x86_64.emperor.tar.zst, 192420 bytes, 18 files
+program: /usr/bin/apcaccess --version gives 1: /usr/bin/apcaccess: invalid option -- '-'
+program: /usr/bin/apctest --version gives 1: 
+program: /usr/bin/apcupsd --version gives 0: apcupsd 3.14.14 (31 May 2016) unknown
+program: /usr/bin/smtp --version gives 1: /usr/bin/smtp: invalid option -- '-'

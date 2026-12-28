@@ -1,0 +1,4 @@
+status: ok
+version: 3.0.12-2
+package: keychain-3.0.12-2-any.emperor.tar.zst, 153453 bytes, 3 files
+program: /usr/bin/keychain --version gives 0: 

@@ -1,0 +1,10 @@
+status: ok
+version: 4.7.0-1
+package: cfitsio-4.7.0-1-x86_64.emperor.tar.zst, 841842 bytes, 17 files
+program: /usr/bin/fitscopy --version gives 0: Usage:  fitscopy inputfile outputfile
+program: /usr/bin/fitsverify --version gives 0: 
+program: /usr/bin/fpack --version gives 255: Error: invalid input file name
+program: /usr/bin/funpack --version gives 255: Error: invalid input file name
+program: /usr/bin/imcopy --version gives 0: 
+program: /usr/bin/smem --version gives 0: usage :
+program: /usr/bin/speed --version gives 0:                                                  SIZE / ELAPSE(%CPU) = RATE

@@ -1,0 +1,11 @@
+status: ok
+version: 2.2-2
+package: nullmailer-2.2-2-x86_64.emperor.tar.zst, 97729 bytes, 19 files
+package: nullmailer-queue-2.2-2-x86_64.emperor.tar.zst, 21979 bytes, 2 files
+program: /usr/bin/mailq --version gives 1: Cannot change directory to queue.
+program: /usr/bin/nullmailer-dsn --version gives 1: /usr/bin/nullmailer-dsn: unknown option string: '--version'
+program: /usr/bin/nullmailer-inject --version gives 1: /usr/bin/nullmailer-inject: unknown option string: '--version'
+program: /usr/bin/nullmailer-send --version gives 1: Could not open trigger file: No such file or directory
+program: /usr/bin/nullmailer-smtpd --version gives 0: 220 nullmailer-smtpd ready
+program: /usr/bin/sendmail --version gives 1: /usr/bin/sendmail: unknown option string: '--version'
+program: /usr/bin/nullmailer-queue --version gives 1: nullmailer-queue: Installation error: queue directory is invalid.

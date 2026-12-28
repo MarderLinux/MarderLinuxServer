@@ -1,0 +1,4 @@
+status: ok
+version: 1.9.4-4
+package: drogon-1.9.4-4-x86_64.emperor.tar.zst, 1332496 bytes, 95 files
+program: /usr/bin/drogon_ctl --version gives 0:      _

@@ -1,0 +1,4 @@
+status: ok
+version: 0.39.0-1
+package: atool-0.39.0-1-any.emperor.tar.zst, 35184 bytes, 3 files
+program: /usr/bin/atool --version gives 0: atool 0.39.0

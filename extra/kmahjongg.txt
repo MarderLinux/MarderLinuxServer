@@ -1,0 +1,4 @@
+status: ok
+version: 26.08.3-1
+package: kmahjongg-26.08.3-1-x86_64.emperor.tar.zst, 3954669 bytes, 333 files
+program: /usr/bin/kmahjongg --version gives 6: 

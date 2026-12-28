@@ -1,0 +1,7 @@
+status: ok
+version: 35.0.4-1
+package: nextcloud-35.0.4-1-any.emperor.tar.zst, 30961267 bytes, 12569 files
+package: nextcloud-dav-35.0.4-1-any.emperor.tar.zst, 421410 bytes, 524 files
+package: nextcloud-files-35.0.4-1-any.emperor.tar.zst, 139025 bytes, 147 files
+package: nextcloud-settings-35.0.4-1-any.emperor.tar.zst, 145457 bytes, 206 files
+package: nextcloud-updatenotification-35.0.4-1-any.emperor.tar.zst, 80937 bytes, 60 files

@@ -1,0 +1,4 @@
+status: ok
+version: 2024.07-3
+package: picocom-2024.07-3-x86_64.emperor.tar.zst, 53218 bytes, 4 files
+program: /usr/bin/picocom --version gives 0: picocom v2024-07

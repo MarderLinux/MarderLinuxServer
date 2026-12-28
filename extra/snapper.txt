@@ -1,0 +1,9 @@
+status: ok
+version: 0.13.1-3
+package: snapper-0.13.1-3-x86_64.emperor.tar.zst, 868514 bytes, 119 files
+package: libsnapper-0.13.1-3-x86_64.emperor.tar.zst, 412487 bytes, 12 files
+package: snapper-pam-0.13.1-3-x86_64.emperor.tar.zst, 14039 bytes, 2 files
+program: /usr/bin/mksubvolume --version gives 1: Unknown global option '--version'.
+program: /usr/bin/snapper --version gives 0: snapper 0.13.1
+program: /usr/bin/snapperd --version gives 1: /usr/bin/snapperd: unrecognized option '--version'
+program: /usr/bin/snbk --version gives 0: snbk 0.13.1

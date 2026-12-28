@@ -1,0 +1,4 @@
+status: ok
+version: 2.21.1-1
+package: python-pygments-2.21.1-1-any.emperor.tar.zst, 950097 bytes, 346 files
+program: /usr/bin/pygmentize --version gives 2: usage: pygmentize [-l LEXER | -g] [-F FILTER[:options]] [-f FORMATTER]

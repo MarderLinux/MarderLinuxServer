@@ -1,0 +1,3 @@
+status: ok
+version: 1.0.0-1
+package: aws-c-compression-1.0.0-1-x86_64.emperor.tar.zst, 13860 bytes, 9 files

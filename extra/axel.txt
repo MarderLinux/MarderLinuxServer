@@ -1,0 +1,4 @@
+status: ok
+version: 2.17.14-1
+package: axel-2.17.14-1-x86_64.emperor.tar.zst, 42611 bytes, 3 files
+program: /usr/bin/axel --version gives 0: Axel 2.17.14 (linux-gnu)

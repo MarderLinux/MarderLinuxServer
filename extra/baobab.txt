@@ -1,0 +1,4 @@
+status: ok
+version: 50.0-1
+package: baobab-50.0-1-x86_64.emperor.tar.zst, 401112 bytes, 453 files
+program: /usr/bin/baobab --version gives 0: baobab 50.0

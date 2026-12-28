@@ -1,0 +1,7 @@
+status: ok
+version: 1.31-2
+package: ipvsadm-1.31-2-x86_64.emperor.tar.zst, 37206 bytes, 2 files
+package: ipvsadm-scripts-1.31-2-x86_64.emperor.tar.zst, 1512 bytes, 4 files
+program: /usr/bin/ipvsadm --version gives 0: ipvsadm v1.31 2019/12/24 (compiled with popt and IPVS v1.2.1)
+program: /usr/bin/ipvsadm-restore --version gives 0: 
+program: /usr/bin/ipvsadm-save --version gives 1: ipvsadm-save: Script to save the IPVS table to stdout.

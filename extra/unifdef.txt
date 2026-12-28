@@ -1,0 +1,5 @@
+status: ok
+version: 2.12-2
+package: unifdef-2.12-2-x86_64.emperor.tar.zst, 23332 bytes, 4 files
+program: /usr/bin/unifdef --version gives 2: /usr/bin/unifdef: invalid option -- '-'
+program: /usr/bin/unifdefall --version gives 127: /usr/bin/unifdefall: line 31: dirname: command not found

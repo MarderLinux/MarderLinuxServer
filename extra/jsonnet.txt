@@ -1,0 +1,5 @@
+status: ok
+version: 0.22.0-1
+package: jsonnet-0.22.0-1-x86_64.emperor.tar.zst, 1846016 bytes, 10 files
+program: /usr/bin/jsonnet --version gives 0: Jsonnet commandline interpreter v0.22.0
+program: /usr/bin/jsonnetfmt --version gives 0: Jsonnet reformatter v0.22.0

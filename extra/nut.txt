@@ -1,0 +1,14 @@
+status: ok
+version: 2.8.5-2
+package: nut-2.8.5-2-x86_64.emperor.tar.zst, 2274928 bytes, 94 files
+program: /usr/bin/nut-scanner --version gives 0: Network UPS Tools nut-scanner 2.8.5 release
+program: /usr/bin/nutconf --version gives 0: Network UPS Tools nutconf 2.8.5 release
+program: /usr/bin/upsc --version gives 0: /usr/bin/upsc: invalid option -- '-'
+program: /usr/bin/upscmd --version gives 0: /usr/bin/upscmd: invalid option -- '-'
+program: /usr/bin/upsd --version gives 0: Network UPS Tools upsd 2.8.5 release
+program: /usr/bin/upsdrvctl --version gives 0: Network UPS Tools upsdrvctl - UPS driver controller 2.8.5 release
+program: /usr/bin/upslog --version gives 1: Network UPS Tools upslog 2.8.5 release
+program: /usr/bin/upsmon --version gives 0: Network UPS Tools upsmon 2.8.5 release
+program: /usr/bin/upsrw --version gives 0: /usr/bin/upsrw: invalid option -- '-'
+program: /usr/bin/upssched --version gives 1: /usr/bin/upssched: invalid option -- '-'
+program: /usr/bin/upssched-cmd --version gives 0: /usr/bin/upssched-cmd: line 17: date: command not found

@@ -1,0 +1,9 @@
+status: ok
+version: 2.3.2-1
+package: libgpiod-2.3.2-1-x86_64.emperor.tar.zst, 217254 bytes, 41 files
+program: /usr/bin/gpiodetect --version gives 0: gpiodetect v2.3.2 (libgpiod v2.2.1)
+program: /usr/bin/gpioget --version gives 0: gpioget v2.3.2 (libgpiod v2.2.1)
+program: /usr/bin/gpioinfo --version gives 0: gpioinfo v2.3.2 (libgpiod v2.2.1)
+program: /usr/bin/gpiomon --version gives 0: gpiomon v2.3.2 (libgpiod v2.2.1)
+program: /usr/bin/gpionotify --version gives 0: gpionotify v2.3.2 (libgpiod v2.2.1)
+program: /usr/bin/gpioset --version gives 0: gpioset v2.3.2 (libgpiod v2.2.1)

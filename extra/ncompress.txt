@@ -1,0 +1,5 @@
+status: ok
+version: 5.0-3
+package: ncompress-5.0-3-x86_64.emperor.tar.zst, 12800 bytes, 3 files
+package: ncompress-doc-5.0-3-x86_64.emperor.tar.zst, 4135 bytes, 3 files
+program: /usr/bin/compress --version gives 1: Unknown flag: '-'; Usage: compress [-dfhvcVr] [-b maxbits] [--] [path ...]

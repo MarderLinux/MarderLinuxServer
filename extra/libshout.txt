@@ -1,0 +1,4 @@
+status: ok
+version: 2.4.6-2
+package: libshout-2.4.6-2-x86_64.emperor.tar.zst, 105815 bytes, 14 files
+program: /usr/bin/shout --version gives 1: /usr/bin/shout: unrecognized option '--version'

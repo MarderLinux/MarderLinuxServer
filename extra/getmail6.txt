@@ -1,0 +1,9 @@
+status: ok
+version: 6.21.04-2
+package: getmail6-6.21.04-2-any.emperor.tar.zst, 167836 bytes, 44 files
+program: /usr/bin/getmail --version gives 0: getmail 6.21.04
+program: /usr/bin/getmail-gmail-xoauth-tokens --version gives 2: usage: getmail-gmail-xoauth-tokens [-h] [-i] [-p PORT] <token data file path>
+program: /usr/bin/getmail_fetch --version gives 0: getmail_fetch 6.21.04
+program: /usr/bin/getmail_maildir --version gives 1: Error: do not run this program as user root
+program: /usr/bin/getmail_mbox --version gives 1: Error: do not run this program as user root
+program: /usr/bin/getmails --version gives 127: /usr/bin/getmails: line 40: id: command not found

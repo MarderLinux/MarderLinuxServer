@@ -1,0 +1,3 @@
+status: ok
+version: 0.19.1-1
+package: python-ruamel-yaml-0.19.1-1-x86_64.emperor.tar.zst, 96579 bytes, 40 files

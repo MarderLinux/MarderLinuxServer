@@ -1,0 +1,4 @@
+status: ok
+version: 1.2.3-1
+package: wdiff-1.2.3-1-x86_64.emperor.tar.zst, 32026 bytes, 4 files
+program: /usr/bin/wdiff --version gives 0: wdiff (GNU wdiff) 1.2.3

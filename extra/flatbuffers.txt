@@ -1,0 +1,4 @@
+status: ok
+version: 25.12.19-1
+package: flatbuffers-25.12.19-1-x86_64.emperor.tar.zst, 1852508 bytes, 43 files
+program: /usr/bin/flatc --version gives 0: flatc version 25.12.19

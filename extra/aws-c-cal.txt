@@ -1,0 +1,3 @@
+status: ok
+version: 1.0.0-1
+package: aws-c-cal-1.0.0-1-x86_64.emperor.tar.zst, 54136 bytes, 16 files

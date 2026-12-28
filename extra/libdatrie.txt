@@ -1,0 +1,4 @@
+status: ok
+version: 0.2.14-1
+package: libdatrie-0.2.14-1-x86_64.emperor.tar.zst, 38689 bytes, 9 files
+program: /usr/bin/trietool --version gives 1: 0.2.14

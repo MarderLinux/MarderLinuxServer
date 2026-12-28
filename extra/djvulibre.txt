@@ -1,0 +1,15 @@
+status: ok
+version: 3.5.30-2
+package: djvulibre-3.5.30-2-x86_64.emperor.tar.zst, 1260517 bytes, 74 files
+program: /usr/bin/any2djvu --version gives 2: /usr/bin/any2djvu: illegal option -- -
+program: /usr/bin/bzz --version gives 1: BZZ --- DjVuLibre-3.5.29
+program: /usr/bin/c44 --version gives 1: C44 --- DjVuLibre-3.5.29
+program: /usr/bin/cjb2 --version gives 10: CJB2 --- DjVuLibre-3.5.29
+program: /usr/bin/cpaldjvu --version gives 10: CPALDJVU --- DjVuLibre-3.5.29
+program: /usr/bin/csepdjvu --version gives 10: CSEPDJVU --- DjVuLibre-3.5.29
+program: /usr/bin/ddjvu --version gives 10: ddjvu: Invalid option '--version'. Try 'ddjvu --help'.
+program: /usr/bin/djvm --version gives 1: DJVM --- DjVuLibre-3.5.29
+program: /usr/bin/djvmcvt --version gives 1: DJVMCVT --- DjVuLibre-3.5.29
+program: /usr/bin/djvudigital --version gives 124: /usr/bin/djvudigital: line 62: awk: command not found
+program: /usr/bin/djvudump --version gives 1: *** [1-11711] Failed to open '--version': No such file or directory.
+program: /usr/bin/djvuextract --version gives 1: DJVUEXTRACT --- DjVuLibre-3.5.29

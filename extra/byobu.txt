@@ -1,0 +1,15 @@
+status: ok
+version: 7.25-2
+package: byobu-7.25-2-any.emperor.tar.zst, 823509 bytes, 228 files
+program: /usr/bin/byobu --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-agent-state --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-config --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-ctrl-a --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-disable --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-disable-agent-hooks --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-disable-prompt --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-disable-shell-integration --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-enable --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-enable-agent-hooks --version gives 0: byobu version 7.25
+program: /usr/bin/byobu-enable-prompt --version gives 1: 
+program: /usr/bin/byobu-enable-shell-integration --version gives 0: byobu version 7.25
