@@ -4,3 +4,4 @@ libtool
 nasm
 openssl
 pkgconf
+check

@@ -1,5 +1,5 @@
 patch -Np1 -i "$recipe/prefer-curl-to-wget.patch"
 patch -Np1 -i "$recipe/make-no-install-compat53.patch"
-./configure $options
+./configure --prefix=/usr --sysconfdir=/etc
 make -j "$JOBS"
 make DESTDIR="$1" install

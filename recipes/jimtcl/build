@@ -1,4 +1,4 @@
 patch -Np1 -i "$recipe/include-stdio-h.patch"
-./configure $options --with-mod=sqlite3,readline,rlprompt
+./configure --prefix=/usr --shared --with-mod=sqlite3,readline,rlprompt
 make -j "$JOBS"
 make DESTDIR="$1" install

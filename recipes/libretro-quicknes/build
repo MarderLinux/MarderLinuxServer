@@ -1,2 +1,2 @@
 make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install
+install -Dm755 quicknes_libretro.so "$1/usr/lib/libretro/quicknes_libretro.so"

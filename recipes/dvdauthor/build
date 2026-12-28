@@ -1,5 +1,6 @@
 patch -Np1 -i "$recipe/libxml-pc.patch"
 patch -Np1 -i "$recipe/pkgconfig-1.patch"
+autoreconf -fi
 ./configure $options --disable-rpath
 make -j "$JOBS"
 make DESTDIR="$1" install

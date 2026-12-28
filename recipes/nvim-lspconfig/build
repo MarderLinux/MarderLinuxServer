@@ -1,2 +1,3 @@
-make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install
+d="$1/usr/share/nvim/site/pack/dist/start/nvim-lspconfig"
+mkdir -p "$d"
+for x in after doc lsp lua plugin; do [ ! -d "$x" ] || cp -r "$x" "$d/"; done

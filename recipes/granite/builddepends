@@ -3,3 +3,8 @@ ninja
 pkgconf
 sassc
 vala
+glib-introspection
+gtk3-introspection
+gdk-pixbuf-introspection
+pango-introspection
+gobject-introspection

@@ -3,3 +3,6 @@ autoconf
 automake
 libtool
 pkgconf
+docbook-xml
+docbook-xsl
+libxslt

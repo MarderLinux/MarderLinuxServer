@@ -1,2 +1,2 @@
-make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install
+make -j "$JOBS" USE_PGXS=1
+make USE_PGXS=1 DESTDIR="$1" install

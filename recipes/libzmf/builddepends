@@ -2,3 +2,4 @@ autoconf
 automake
 libtool
 pkgconf
+cppunit

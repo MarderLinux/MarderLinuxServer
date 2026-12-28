@@ -1,5 +1,5 @@
 export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion"
 meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload -Db_lto=true -Dgobject_introspection=true -Dgtk_doc=true
+	--buildtype=release --wrap-mode=nodownload -Db_lto=true -Dgobject_introspection=true -Dgtk_doc=false
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install

@@ -1,5 +1,6 @@
 patch -Np1 -i "$recipe/gcc14.patch"
 patch -Np1 -i "$recipe/gcc15.patch"
+export CFLAGS="$CFLAGS -std=gnu17"
 ./configure $options --disable-error-on-warning
 make -j "$JOBS"
 make DESTDIR="$1" install

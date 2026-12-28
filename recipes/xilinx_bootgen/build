@@ -3,4 +3,4 @@ patch -Np1 -i "$recipe/fix-missing-stdio-include.patch"
 patch -Np1 -i "$recipe/fix-double-free-authkeys.patch"
 patch -Np1 -i "$recipe/fix-openssl-3.6-struct-layout.patch"
 make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install
+install -Dm755 "$(find . -type f -name bootgen -perm -100 | head -n 1)" "$1/usr/bin/bootgen"

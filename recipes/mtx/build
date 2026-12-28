@@ -1,4 +1,4 @@
 patch -Np1 -i "$recipe/gcc15.patch"
 ./configure $options
 make -j "$JOBS"
-make DESTDIR="$1" install
+make prefix="$1/usr" exec_prefix="$1/usr" sbindir="$1/usr/bin" mandir="$1/usr/share/man" install

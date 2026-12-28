@@ -1,2 +1,2 @@
 make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install
+install -Dm755 build/jattach "$1/usr/bin/jattach"

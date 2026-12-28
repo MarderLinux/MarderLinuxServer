@@ -1,4 +1,2 @@
-gcc-libs
 glibc
-guile
-python
+gcc-libs

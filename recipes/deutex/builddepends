@@ -4,3 +4,5 @@ automake
 docbook-xsl
 libtool
 pkgconf
+docbook-xml
+libxslt

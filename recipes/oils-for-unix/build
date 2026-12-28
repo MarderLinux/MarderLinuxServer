@@ -1,3 +1,4 @@
-./configure $options --with-readline
-make -j "$JOBS"
-make DESTDIR="$1" install
+./configure --prefix=/usr --datarootdir=/usr/share --with-readline
+_build/oils.sh
+mkdir -p "$1/usr/bin"
+DESTDIR="$1" ./install

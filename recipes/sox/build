@@ -24,6 +24,7 @@ patch -Np1 -i "$recipe/fix-resource-leak-hcom.patch"
 patch -Np1 -i "$recipe/fix-regression-in-CVE-2017-11358.patch"
 patch -Np1 -i "$recipe/fix-resource-leak-comments.patch"
 patch -Np1 -i "$recipe/implicit.patch"
+autoreconf -fi
 ./configure $options --with-dyn-default
 make -j "$JOBS"
 make DESTDIR="$1" install

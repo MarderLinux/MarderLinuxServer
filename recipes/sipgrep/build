@@ -1,4 +1,5 @@
 patch -Np1 -i "$recipe/aclocal.patch"
+autoreconf -fi
 ./configure $options --enable-ncurses --enable-ssl --enable-ipv6 --enable-redis --enable-shared --with-gnu-ld
 make -j "$JOBS"
 make DESTDIR="$1" install

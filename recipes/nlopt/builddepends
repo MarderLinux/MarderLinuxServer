@@ -1,4 +1,2 @@
 cmake
 ninja
-pkgconf
-swig

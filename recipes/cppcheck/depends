@@ -1,3 +1,4 @@
 glibc
 gcc-libs
 python
+python-pygments

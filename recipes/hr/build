@@ -1,2 +1,1 @@
-make -j "$JOBS" PREFIX=/usr
-make PREFIX=/usr DESTDIR="$1" install
+install -Dm755 hr "$1/usr/bin/hr"

@@ -2,3 +2,5 @@ meson
 ninja
 pkgconf
 vala
+glib-introspection
+gobject-introspection
