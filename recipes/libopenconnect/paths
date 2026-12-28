@@ -1,0 +1,3 @@
+usr/lib/libopenconnect.so*
+usr/include/openconnect.h
+usr/lib/pkgconfig/openconnect.pc
