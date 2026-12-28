@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-kcapi-hasher --enable-kcapi-speed --enable-kcapi-rngapp --enable-kcapi-encapp --enable-kcapi-dgstapp --enable-kcapi-test --disable-werror
+make -j "$JOBS"
+make DESTDIR="$1" install
