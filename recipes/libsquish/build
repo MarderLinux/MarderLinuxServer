@@ -1,0 +1,6 @@
+tar -xzf "$SOURCES/libsquish-1.15.tgz" -C .
+cmake -S . -B build -G Ninja -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_SQUISH_WITH_SSE2=OFF -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j "$JOBS"
+DESTDIR="$1" cmake --install build
+
+install -Dm644 LICENSE.txt "$1/usr/share/licenses/libsquish/LICENSE.txt"
