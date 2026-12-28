@@ -1,0 +1,3 @@
+./configure $options --disable-implicit-initialization --enable-lto --with-working-c-locale
+make -j "$JOBS"
+make DESTDIR="$1" install

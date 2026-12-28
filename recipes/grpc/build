@@ -1,0 +1,5 @@
+mkdir -p third_party/grpc-proto
+tar -xzf "$SOURCES/dd549fc4ed04b60b0fdd3866b82ef0a7c87c6e4f.tar.gz" --strip-components=1 -C third_party/grpc-proto
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF -DgRPC_BUILD_TESTS=OFF -DgRPC_INSTALL=ON -DgRPC_ABSL_PROVIDER=package -DgRPC_CARES_PROVIDER=package -DgRPC_PROTOBUF_PROVIDER=package -DgRPC_SSL_PROVIDER=package -DgRPC_ZLIB_PROVIDER=package -DgRPC_RE2_PROVIDER=package
+cmake --build build --parallel "${JOBS:-2}"
+DESTDIR="$1" cmake --install build

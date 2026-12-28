@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-freeaddrinfo.patch"
+./configure $options --with-asyncns=yes --with-compile-warnings=no
+make -j "$JOBS"
+make DESTDIR="$1" install

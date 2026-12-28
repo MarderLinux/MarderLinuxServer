@@ -1,0 +1,3 @@
+./configure $options --enable-shared --disable-sse
+make -j "$JOBS"
+make DESTDIR="$1" install

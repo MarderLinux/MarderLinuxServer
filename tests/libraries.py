@@ -28,11 +28,8 @@ def elf(path):
 packages = sorted(os.listdir(db)); depends = {}; files = {}
 for p in packages:
     info = open(f"{db}/{p}/info", encoding="utf-8").read().splitlines()
-    depends[p] = [x for l in info if l.startswith("depends:") for x in l[8:].split()] + [l[7:].strip() for l in info if l.startswith("depend:")]
-    files[p] = []
-    for l in open(f"{db}/{p}/files", encoding="utf-8"):
-        at = l.find("/usr/"); at = at if at >= 0 else l.find("usr/")
-        if at >= 0: files[p].append("/" + l[at:].split("\t")[0].rstrip("\n").lstrip("/"))
+    depends[p] = [x for l in info if l.startswith("depends:") for x in l[8:].split()]
+    files[p] = [l.rstrip("\n").split("\t")[2] for l in open(f"{db}/{p}/files", encoding="utf-8")]
 def closure(p):
     seen = set(); todo = [p]
     while todo:

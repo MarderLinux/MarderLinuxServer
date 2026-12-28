@@ -12,7 +12,7 @@ top=$(cd "$(dirname "$0")/.." && pwd)
 [ -f "$1/index" ] || stop "no index in $1"
 [ -f "$2" ] || stop "cannot read $2"
 repo=$(cd "$1" && pwd)
-for tool in bash blkid chroot cryptsetup curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl perl \
+for tool in bash blkid chroot cryptsetup curl e2fsck flock losetup lsblk mke2fs mkfs.fat mountpoint openssl python3 \
 	sfdisk sha256sum truncate wipefs zstd; do
 	command -v "$tool" >/dev/null || stop "$tool is missing"
 done
@@ -358,6 +358,17 @@ refused "a wrong confirmation" "Nothing was changed" confirm=/dev/null
 refused "a missing confirmation" "Nothing was changed" confirm=
 refused "a missing disk" "answer for disk" disk= confirm=
 refused "a short password" "at least 8 characters" password=1234567
+refused "a password that is too long" "longer than 512 characters" "password=$(printf %0513d 0)"
+# A device below a driver that is a module, and one below a driver of the kernel
+eval "$(sed -n '/^built_in() {/,/^}/p' "$top/installer/marder-install")"
+if [ -s /proc/modules ]; then
+	read -r module _ < /proc/modules
+	mkdir -p "$dir/device/reader/card" "$dir/module/$module" "$dir/module/not_a_module" "$dir/device/reader/driver"
+	ln -s "$dir/module/$module" "$dir/device/reader/driver/module"
+	no "a driver that is a module is found" built_in "$dir/device/reader/card"
+	ln -sfn "$dir/module/not_a_module" "$dir/device/reader/driver/module"
+	ok "a driver of the kernel is good" built_in "$dir/device/reader/card"
+fi
 refused "a bad host name" "answer for hostname" hostname=Bad_Name
 refused "a host name with a hyphen at the end" "answer for hostname" hostname=marder-
 refused "the user name root" "answer for user" user=root
@@ -393,7 +404,7 @@ sed -n '/^is_user()/,/^}/p' "$top/installer/marder-install" > "$dir/check"
 name_ok() { bash -c 'bad() { return 1; }; . "$1"; is_user "$2"' - "$dir/check" "$1" > "$dir/out" 2>&1; }
 ok "an ordinary name is free" name_ok tester
 names=$({ sed -n 's/^[ug]!* *\([^ ]*\) .*/\1/p' /usr/lib/sysusers.d/*.conf
-	sed -n "s/^\(echo\|printf\) 'u!* \([^ ]*\) .*/\2/p" "$top"/recipes/*/build; } | sort -u)
+	sed -n "s/^\(echo\|printf\) '[ug]!* \([^ ]*\) .*/\2/p" "$top"/recipes/*/build; } | sort -u)
 ok "there are names to check" [ -n "$names" ]
 for name in $names; do
 	case $name in systemd*) continue ;; esac

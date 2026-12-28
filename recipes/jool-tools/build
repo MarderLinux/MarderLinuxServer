@@ -1,0 +1,3 @@
+./configure $options --disable-shared --disable-shared --with-xtables=yes
+make -j "$JOBS"
+make DESTDIR="$1" install

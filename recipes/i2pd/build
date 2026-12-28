@@ -1,0 +1,21 @@
+make -j "$JOBS" USE_UPNP=yes PREFIX=/usr
+make USE_UPNP=yes PREFIX=/usr DESTDIR="$1" install
+rm -rf "$1/usr/src" "$1/usr/var" "$1/var" "$1/usr/include" "$1"/usr/lib/*.a
+install -D -m 644 contrib/i2pd.conf "$1/etc/i2pd/i2pd.conf"
+install -D -m 644 contrib/tunnels.conf "$1/etc/i2pd/tunnels.conf"
+mkdir -p "$1/usr/lib/systemd/system"
+cat > "$1/usr/lib/systemd/system/i2pd.service" <<'EOF'
+[Unit]
+Description=Access to the anonymous network I2P
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/i2pd --conf=/etc/i2pd/i2pd.conf --tunconf=/etc/i2pd/tunnels.conf --datadir=/var/lib/i2pd
+DynamicUser=yes
+StateDirectory=i2pd
+LimitNOFILE=8192
+
+[Install]
+WantedBy=multi-user.target
+EOF

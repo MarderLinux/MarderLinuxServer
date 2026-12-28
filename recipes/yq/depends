@@ -1,0 +1,6 @@
+python
+jq
+python-argcomplete
+python-yaml
+python-tomlkit
+python-xmltodict

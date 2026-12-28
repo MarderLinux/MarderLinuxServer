@@ -1,0 +1,8 @@
+expat
+flex
+glibc
+json-c
+libgcrypt
+libpcap
+libuv
+pcre

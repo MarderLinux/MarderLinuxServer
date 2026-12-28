@@ -1,0 +1,3 @@
+./configure $options --disable-libxml2 --disable-pci --disable-opencl --disable-cuda --disable-nvml --disable-rsmi --disable-levelzero --disable-gl --disable-cairo
+make
+make DESTDIR="$1" install

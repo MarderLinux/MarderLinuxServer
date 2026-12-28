@@ -6,8 +6,6 @@ Copy and paste in the terminal.
 sudo emperor install wl-clipboard
 ```
 
-Copy and paste in the terminal of a desktop:
-
 ```sh
 echo hello | wl-copy
 wl-paste

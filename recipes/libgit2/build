@@ -1,0 +1,3 @@
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DBUILD_TESTS=OFF -DBUILD_SHARED_LIBS=ON -DUSE_HTTPS=OpenSSL -DUSE_SSH=libssh2 -DUSE_HTTP_PARSER=builtin -DREGEX_BACKEND=pcre2 -DUSE_BUNDLED_ZLIB=OFF
+cmake --build build -j "$JOBS"
+DESTDIR="$1" cmake --install build

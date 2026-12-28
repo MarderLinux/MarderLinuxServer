@@ -1,0 +1,6 @@
+glibc
+openssl
+perl
+perl-crypt-openssl-bignum
+perl-crypt-openssl-guess
+perl-crypt-openssl-random

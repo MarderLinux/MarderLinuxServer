@@ -1,0 +1,3 @@
+./configure $options --with-th1-docs --with-th1-hooks --with-tcl=1 --with-tcl-private-stubs
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -57,13 +57,16 @@ for url in $(list "$recipe/sources"); do
 	number=$((number + 1))
 	file=$SOURCES/${url##*/}
 	sum=$(sed -n "${number}p" "$work/checksums")
-	if [ ! -f "$file" ]; then
+	# Another recipe can have a file with the same name
+	if [ ! -f "$file" ] || ! echo "$sum  $file" | sha256sum -c --status - 2>/dev/null; then
 		result=0
 		fetch "$url" "$file.part" "$sum" || result=$?
 		if [ "$result" != 0 ] && [ -n "${MIRROR:-}" ]; then
 			# The names there begin with a part of the checksum
 			copy=$(printf '%s' "$sum" | cut -c 1-12)-$(printf '%s' "${url##*/}" | tr -c 'A-Za-z0-9._-' _)
-			! fetch "$MIRROR/$copy" "$file.part" "$sum" || result=0
+			for place in "$MIRROR" "$MIRROR-2" "$MIRROR-3" "$MIRROR-4"; do
+				! fetch "$place/$copy" "$file.part" "$sum" || { result=0; break; }
+			done
 		fi
 		case $result in
 			0) mv "$file.part" "$file" ;;
@@ -87,6 +90,7 @@ esac
 	[ -n "$first" ] || [ ! -f "${recipe%/*}/../LICENSE" ] || echo "${recipe%/*}/../LICENSE"
 } | while IFS= read -r file; do install -m 644 "$file" "$work/licenses/"; done
 
+export CMAKE_BUILD_PARALLEL_LEVEL="$JOBS" CARGO_BUILD_JOBS="$JOBS" GOMAXPROCS="$JOBS"
 export MAKEFLAGS="-j$JOBS" CFLAGS="${CFLAGS--O2 -pipe}" CXXFLAGS="${CXXFLAGS--O2 -pipe}"
 export SOURCE_DATE_EPOCH=1
 options="--prefix=/usr --sbindir=/usr/bin --libdir=/usr/lib --libexecdir=/usr/lib \

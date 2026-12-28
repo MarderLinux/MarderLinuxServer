@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/0002-added-pkgconfig-suport.patch"
+patch -Np1 -i "$recipe/0003-no-longer-statically-build-against-libsignal-protoco.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

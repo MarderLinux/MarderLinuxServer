@@ -1,0 +1,3 @@
+./configure $options --with-ssh=/usr/bin/ssh
+make
+make DESTDIR="$1" install

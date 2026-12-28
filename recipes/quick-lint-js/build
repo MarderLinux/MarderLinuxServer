@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/fix-bad-ref-to-environ-global.patch"
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TESTING=OFF -DQUICK_LINT_JS_ENABLE_VSCODE=NO -DQUICK_LINT_JS_ENABLE_CLI=YES
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build

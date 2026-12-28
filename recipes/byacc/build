@@ -1,0 +1,3 @@
+./configure $options --program-transform-name=s,^,b,
+make -j "$JOBS"
+make DESTDIR="$1" install

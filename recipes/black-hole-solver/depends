@@ -1,0 +1,6 @@
+gcc-libs
+glibc
+perl
+perl-env-path
+perl-path-tiny
+rinutils

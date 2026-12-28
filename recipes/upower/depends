@@ -1,6 +1,0 @@
-dbus
-glib
-glibc
-libgudev
-polkit
-systemd

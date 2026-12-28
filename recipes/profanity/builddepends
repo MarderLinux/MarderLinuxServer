@@ -1,0 +1,4 @@
+libtool
+meson
+ninja
+pkgconf

@@ -1,0 +1,3 @@
+./configure $options --with-owner=root --with-group=root
+make -j "$JOBS"
+make DESTDIR="$1" install

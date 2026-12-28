@@ -1,0 +1,7 @@
+dir=.
+[ ! -d lynis ] || [ ! -f lynis/default.prf ] || dir=lynis
+mkdir -p "$1/usr/bin" "$1/usr/share/lynis" "$1/usr/share/man/man8" "$1/etc/lynis"
+cp -r "$dir/include" "$dir/plugins" "$dir/db" "$1/usr/share/lynis/"
+install -m 755 "$dir/lynis" "$1/usr/bin/lynis"
+install -m 644 "$dir/default.prf" "$1/etc/lynis/default.prf"
+install -m 644 "$dir/lynis.8" "$1/usr/share/man/man8/lynis.8"

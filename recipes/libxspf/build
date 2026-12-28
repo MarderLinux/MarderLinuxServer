@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/uriparser-1.0.0.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

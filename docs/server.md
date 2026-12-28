@@ -1,7 +1,5 @@
 # Running a server
 
-> **Status: early development.** Do not use it for data you cannot lose.
-
 This page covers the daily work on an installed system. See [install.md](install.md) for the installation.
 
 Commands that begin with `sudo` change the system. `sudo` asks for your own password. To edit a file, use nano: save with Ctrl+O and Enter, leave with Ctrl+X.
@@ -38,7 +36,7 @@ sudo emperor upgrade
 
 After an upgrade:
 
-- **Restart the computer after a kernel update** (package `linux`). The drivers of the running kernel are replaced by the update.
+- **Restart the computer after a kernel update** (package `linux`). The new kernel only runs after that.
 - emperor does not restart services. Restart them yourself, for example `sudo systemctl restart nginx`, or restart the computer with `sudo reboot`.
 - If you changed a file in `/etc`, it stays as it is. The new version is next to it and ends with `.new`. Find such files with:
 
@@ -82,7 +80,7 @@ Turn it off again with `sudo systemctl disable --now emperor-upgrade.timer`.
 | `sudo emperor clean` | Delete downloaded packages, which otherwise stay on the disk |
 | `sudo emperor channel stable` | Follow another channel, `rolling` or `stable` |
 
-Options come before the command: `sudo emperor -y upgrade` does not ask.
+`sudo emperor -y upgrade` does not ask.
 
 After a change of the channel, run `update` and `upgrade`. emperor follows the channel exactly. If the other channel has an older version, it installs the older one.
 
@@ -296,6 +294,7 @@ ignoreip = 127.0.0.1/8 ::1 192.168.1.0/24
 ```
 
 Use them with `sudo systemctl reload fail2ban`. A key instead of a password is still the better protection.
+
 ## Firewall
 
 The firewall blocks every new connection from outside, except ping and the ports in two lists:

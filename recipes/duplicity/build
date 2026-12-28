@@ -1,0 +1,5 @@
+python3 setup.py build
+python3 setup.py install --root="$1" --prefix=/usr --skip-build --optimize=0
+mkdir -p "$1/usr/bin"
+printf '#!/usr/bin/sh\nexec /usr/bin/python3 -m duplicity "$@"\n' > "$1/usr/bin/duplicity"
+chmod 755 "$1/usr/bin/duplicity"

@@ -1,0 +1,9 @@
+expat
+gmp
+mpfr
+ncurses
+readline
+zlib
+zstd
+xz
+texinfo

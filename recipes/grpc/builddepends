@@ -1,0 +1,8 @@
+cmake
+pkgconf
+abseil-cpp
+c-ares
+protobuf
+re2
+openssl
+zlib

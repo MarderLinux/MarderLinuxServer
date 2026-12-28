@@ -1,0 +1,4 @@
+sed -i '/HAVE_HOSTNAME_/s/ y$/ n/' config.in
+printf '\n%.0s' $(seq 200) | ./configure.sh config.in > /dev/null
+make -j1
+make DESTDIR="$1" BINDIR=/usr/bin SBINDIR=/usr/bin install

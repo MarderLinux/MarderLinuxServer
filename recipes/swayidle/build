@@ -1,5 +1,0 @@
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload \
-	-Dlogind=enabled -Dlogind-provider=systemd -Dman-pages=disabled -Dfish-completions=false -Dzsh-completions=false
-ninja -C build
-DESTDIR="$1" ninja -C build install

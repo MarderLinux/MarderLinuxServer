@@ -2,6 +2,5 @@
 make
 make DESTDIR="$1" install
 mkdir -p "$1/usr/bin"
-if [ -f "$1/usr/games/angband" ]; then
-    mv "$1/usr/games/angband" "$1/usr/bin/angband"
-fi
+mv "$1/usr/games/angband" "$1/usr/bin/"
+rmdir "$1/usr/games"

@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/no-werror.patch"
+patch -Np1 -i "$recipe/sqlite-3.55.patch"
+autoreconf -fi
+./configure $options --disable-backtrace
+make -j "$JOBS"
+make DESTDIR="$1" install

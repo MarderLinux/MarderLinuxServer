@@ -19,7 +19,7 @@ options {
 
 controls { };
 
-// An own domain, with its records in /var/lib/named/example.org.zone:
+// A domain of your own, with its records in /var/lib/named/example.org.zone:
 //zone "example.org" { type primary; file "example.org.zone"; };
 EOF
 echo 'u named - "Name server" /var/lib/named' > "$1/usr/lib/sysusers.d/bind.conf"

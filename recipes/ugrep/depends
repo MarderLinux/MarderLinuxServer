@@ -1,0 +1,10 @@
+brotli
+bzip2
+bzip3
+gcc-libs
+glibc
+lz4
+pcre2
+xz
+zlib
+zstd

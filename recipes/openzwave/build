@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/fix-nullptr-check.patch"
+patch -Np1 -i "$recipe/0002-fix-format.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/usr/lib64" "$1/usr/lib"

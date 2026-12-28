@@ -1,0 +1,7 @@
+bash
+elfutils
+glibc
+libbpf
+libdwarf
+python
+zlib

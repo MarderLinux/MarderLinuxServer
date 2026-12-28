@@ -1,0 +1,1 @@
+Tells whether asyncio or trio is running

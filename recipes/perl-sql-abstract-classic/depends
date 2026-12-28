@@ -1,0 +1,6 @@
+perl
+perl-mro-compat
+perl-sql-abstract
+perl-test-deep
+perl-test-exception
+perl-test-warn

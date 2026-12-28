@@ -1,0 +1,2 @@
+make -C src TOPDIR="$PWD" LIBDIR=/usr/lib BINDIR=/usr/bin INCLUDEDIR=/usr/include PCDIR=/usr/lib/pkgconfig HOST_MARCH=
+make -C src TOPDIR="$PWD" LIBDIR=/usr/lib BINDIR=/usr/bin INCLUDEDIR=/usr/include PCDIR=/usr/lib/pkgconfig HOST_MARCH= DESTDIR="$1" install

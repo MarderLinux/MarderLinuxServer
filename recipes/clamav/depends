@@ -1,0 +1,12 @@
+bash
+bzip2
+curl
+gcc-libs
+glibc
+json-c
+libxml2
+ncurses
+openssl
+pcre2
+systemd-libs
+zlib

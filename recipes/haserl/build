@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/lua-5.5-for-loop-const.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

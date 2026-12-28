@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/cflags.patch"
+./configure $options --enable-lzo --enable-lzma
+make -j "$JOBS"
+make DESTDIR="$1" install

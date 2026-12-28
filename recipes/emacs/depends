@@ -1,0 +1,9 @@
+glibc
+gcc-libs
+ncurses
+gnutls
+gmp
+libxml2
+sqlite
+bash
+systemd-libs

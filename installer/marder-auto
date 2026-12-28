@@ -1,0 +1,79 @@
+#!/usr/bin/bash
+# marder-auto: installs without questions when the stick has the file marder-auto/answers
+#
+# The file has the answers for marder-install and can also have these lines:
+#   until=2026-12-28      not after this day
+#   never=SHA256          not in the computer with this network address, mainboard or disk
+#   several=ssd           with several disks take the largest SSD, otherwise nothing happens
+# It works once. A computer that has a MarderLinux already is never touched.
+set -u
+export LC_ALL=C
+dir=/run/marder-auto stick=
+say() { echo "marder-auto: $*"; }
+beep() { for _ in $(seq "$1"); do printf '\a' > /dev/tty0; sleep 0.4; done 2>/dev/null; }
+
+mkdir -p "$dir/stick"
+for _ in 1 2 3 4 5 6; do
+	for part in $(lsblk -lnpo NAME,TYPE -e 7,11 | awk '$2 == "part" || $2 == "disk" { print $1 }'); do
+		[ "$(lsblk -lnso TRAN "$part" | grep . | head -n 1)" = usb ] || continue
+		mount -o ro "$part" "$dir/stick" 2>/dev/null || continue
+		[ ! -f "$dir/stick/marder-auto/answers" ] || { stick=$part; break 2; }
+		umount "$dir/stick"
+	done
+	sleep 2
+done
+[ -n "$stick" ] || exit 0
+own=$dir/stick/marder-auto
+result() {
+	say "$*"
+	mount -o remount,rw "$dir/stick" 2>/dev/null || return 0
+	{ date '+%F %T'; echo "$*"; lsblk -dpo NAME,SIZE,TRAN,MODEL -e 7,11; [ ! -f "$dir/log" ] || cat "$dir/log"; } > "$own/result.txt"
+	sync
+}
+refuse() { result "Nothing was changed: $*"; umount "$dir/stick"; beep 3; exit 0; }
+
+tr -d '\r' < "$own/answers" > "$dir/given"
+chmod 600 "$dir/given"
+given() { sed -n "s/^$1=//p" "$dir/given"; }
+[ ! -e "$own/used" ] || refuse "this stick has installed its computer already"
+until=$(given until | tail -n 1)
+[ -z "$until" ] || [ "$(date +%Y%m%d)" -le "$(echo "$until" | tr -d -)" ] || refuse "the answers were only for the time until $until"
+
+while read -r id; do
+	[ -n "$id" ] || continue
+	! given never | grep -qx "$(printf %s "$id" | tr A-Z a-z | sha256sum | cut -d ' ' -f 1)" || refuse "this computer is not the one that was meant"
+done < <(cat /sys/class/net/*/address /sys/class/dmi/id/product_uuid 2>/dev/null; lsblk -dnro SERIAL -e 7,11)
+! lsblk -lnro PARTLABEL,LABEL | grep -qE '(^| )marder-(root|crypt)( |$)' || refuse "this computer has a MarderLinux already"
+
+# Disks inside of the computer with 16 GB or more
+disks=$(lsblk -bdnpro NAME,TYPE,RM,SIZE,ROTA,TRAN | awk '$2 == "disk" && $3 == 0 && $4 >= 16000000000 && $6 != "usb" && $1 !~ /(boot|rpmb)/ { print $5, $4, $1 }')
+case $(echo "$disks" | grep -c .) in
+0) refuse "there is no disk with 16 GB or more" ;;
+1) disk=${disks##* } ;;
+*) [ "$(given several)" = ssd ] || refuse "there are several disks"
+	disk=$(echo "$disks" | awk '$1 == 0' | sort -k 2 -rn | awk 'NR == 1 { print $3 }')
+	[ -n "$disk" ] || refuse "there are several disks and none of them is an SSD" ;;
+esac
+
+say "Everything on $disk will be deleted in 60 seconds. Pull out the stick to stop this."
+for ((i = 60; i > 0; i--)); do
+	[ -b "$stick" ] || { say "Stopped, nothing was changed."; exit 0; }
+	[ $((i % 10)) != 0 ] || { say "$i"; beep 1; }
+	sleep 1
+done
+
+grep -vE '^(until|never|several|disk|confirm|authorized_keys)=' "$dir/given" > "$dir/answers"
+printf 'disk=%s\nconfirm=%s\n' "$disk" "$disk" >> "$dir/answers"
+[ ! -s "$own/authorized_keys" ] || { cp "$own/authorized_keys" "$dir/"; echo "authorized_keys=$dir/authorized_keys" >> "$dir/answers"; }
+if marder-install --answers "$dir/answers" > "$dir/log" 2>&1; then
+	result "Finished. Take out the stick and turn the computer on."
+	touch "$own/used" 2>/dev/null
+	sync
+	umount "$dir/stick"
+	beep 2
+	systemctl poweroff
+else
+	result "The installation failed, the reason is below."
+	beep 6
+	exit 1
+fi

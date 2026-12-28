@@ -1,0 +1,5 @@
+glib
+glibc
+perl
+perl-extutils-depends
+perl-extutils-pkgconfig
