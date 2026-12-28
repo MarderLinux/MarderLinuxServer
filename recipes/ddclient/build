@@ -1,0 +1,10 @@
+sed -i 's/ -Werror//g' configure.ac
+autoreconf -fi
+./configure $options --runstatedir=/run/ddclient
+make
+make DESTDIR="$1" install
+rm -rf "$1/var"
+install -Dm644 "$recipe/ddclient.service" "$1/usr/lib/systemd/system/ddclient.service"
+install -Dm644 "$recipe/sysusers" "$1/usr/lib/sysusers.d/ddclient.conf"
+install -Dm644 "$recipe/tmpfiles" "$1/usr/lib/tmpfiles.d/ddclient.conf"
+install -Dm644 "$recipe/preset" "$1/usr/lib/systemd/system-preset/80-ddclient.preset"

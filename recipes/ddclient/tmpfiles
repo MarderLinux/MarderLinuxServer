@@ -1,0 +1,2 @@
+d /var/cache/ddclient 0750 ddclient ddclient -
+d /run/ddclient 0750 ddclient ddclient -
