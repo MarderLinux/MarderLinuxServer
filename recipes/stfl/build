@@ -1,0 +1,9 @@
+sed -i 's|<ncursesw/ncurses.h>|<ncurses.h>|' stfl_internals.h
+sed -i 's/-D_GNU_SOURCE /-D_GNU_SOURCE -D_XOPEN_SOURCE_EXTENDED /' Makefile
+make -j "$JOBS" prefix=/usr FOUND_SWIG=0 FOUND_SPL=0 libstfl.so.0.24 libstfl.a stfl.pc
+install -Dm755 libstfl.so.0.24 "$1/usr/lib/libstfl.so.0.24"
+ln -s libstfl.so.0.24 "$1/usr/lib/libstfl.so.0"
+ln -s libstfl.so.0 "$1/usr/lib/libstfl.so"
+install -Dm644 libstfl.a "$1/usr/lib/libstfl.a"
+install -Dm644 stfl.h "$1/usr/include/stfl.h"
+install -Dm644 stfl.pc "$1/usr/lib/pkgconfig/stfl.pc"
