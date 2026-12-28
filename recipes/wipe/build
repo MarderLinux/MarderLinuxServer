@@ -1,0 +1,6 @@
+patch -p1 < "$SOURCES/stdint.patch"
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+mkdir -p "$1/usr/bin"
+make prefix="$1/usr" mandir="$1/usr/share/man" install
