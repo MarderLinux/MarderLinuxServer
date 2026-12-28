@@ -1,3 +1,4 @@
+export CFLAGS="${CFLAGS:--O2} -std=gnu17"
 ./configure $options
 make
 make DESTDIR="$1" install
