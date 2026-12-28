@@ -1,7 +1,6 @@
-commit 22708ff59cb176dea87f485b31cd82f3fa27f2eb
-ok 210, failed 3
+commit 172cbe607c91ffbe830dcc5d288412dcdd04b96c
+ok 211, failed 2
 
-failed ledger 3.4.1-2 failed at: test in a clean system
 failed libbsd 0.12.2-1 failed at: packages for building
 failed python-pygments 2.21.1-2 failed at: packages for building
 ok 64tass 1.60.3243-1 
@@ -91,6 +90,7 @@ ok jsoncpp 1.9.8-1
 ok kakoune 2026.05.21-2 
 ok keychain 3.0.12-2 
 ok lazygit 0.67.0-1 
+ok ledger 3.4.1-3 
 ok lf 42-1 
 ok libmd 1.3.0-1 
 ok libtermkey 0.22-1 
