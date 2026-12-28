@@ -1,0 +1,124 @@
+status: failed
+version: 2.5-1
+failed at: build
+
+make  all-recursive
+make[2]: Entering directory '/build/work/ffcall/build/gnulib-lib'
+make[3]: Entering directory '/build/work/ffcall/build/gnulib-lib'
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-lock.lo -MD -MP -MF glthread/.deps/libg
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-once.lo -MD -MP -MF glthread/.deps/libg
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-threadlib.lo -MD -MP -MF glthread/.deps
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-lock.lo -MD -MP -MF glthread/.deps/libgnu_la-lock.Tpo -c glthread/lock
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-threadlib.lo -MD -MP -MF glthread/.deps/libgnu_la-threadlib.Tpo -c glt
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe -MT glthread/libgnu_la-once.lo -MD -MP -MF glthread/.deps/libgnu_la-once.Tpo -c glthread/once
+mv -f glthread/.deps/libgnu_la-threadlib.Tpo glthread/.deps/libgnu_la-threadlib.Plo
+mv -f glthread/.deps/libgnu_la-lock.Tpo glthread/.deps/libgnu_la-lock.Plo
+mv -f glthread/.deps/libgnu_la-once.Tpo glthread/.deps/libgnu_la-once.Plo
+/bin/sh ../libtool  --tag=CC   --mode=link gcc  -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -pipe  -no-undefined      -o libgnu.la                     glthread/libgnu_la-lock.lo    glthread/l
+libtool: link: ar cr .libs/libgnu.a glthread/.libs/libgnu_la-lock.o glthread/.libs/libgnu_la-once.o glthread/.libs/libgnu_la-threadlib.o 
+libtool: link: ranlib .libs/libgnu.a
+libtool: link: ( cd ".libs" && rm -f "libgnu.la" && ln -s "../libgnu.la" "libgnu.la" )
+make[3]: Leaving directory '/build/work/ffcall/build/gnulib-lib'
+make[2]: Leaving directory '/build/work/ffcall/build/gnulib-lib'
+make[1]: Leaving directory '/build/work/ffcall/build/gnulib-lib'
+cd avcall && make all
+make[1]: Entering directory '/build/work/ffcall/build/avcall'
+case "linux-gnu" in \
+  cygwin* | mingw*) variant='-windows';; \
+  *) variant='';; \
+esac; \
+gcc -E `if test false = true; then echo '-DASM_UNDERSCORE'; fi` -I./../common - < ./avcall-x86_64${variant}-macro.S | grep -v '^ *#line' | grep -v '^#' | sed -e 's,% ,%,g' -e 's,\. ,.,g' -e 's,@ ,@,g' -e 's,//.*$,,' -e 's/##//g' > avcall-x86_64.s
+/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./..  -O2 -pipe -fno-strict-aliasing -c ./avcall-libapi.c
+/bin/sh ../libtool --mode=compile gcc -I./../common  -O2 -pipe -c ./avcall-structcpy.c
+/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./..  -O2 -pipe -c ./avcall-compat.c
+/bin/sh ../libtool --mode=compile gcc -x none -c avcall-x86_64.s
+libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -fno-strict-aliasing -c ./avcall-libapi.c  -fPIC -DPIC -o .libs/avcall-libapi.o
+libtool: compile:  gcc -I./../common -O2 -pipe -c ./avcall-structcpy.c  -fPIC -DPIC -o .libs/avcall-structcpy.o
+libtool: compile:  gcc -I. -I. -I.. -I./.. -O2 -pipe -c ./avcall-compat.c  -fPIC -DPIC -o .libs/avcall-compat.o
+libtool: compile:  gcc -x none -c avcall-x86_64.s  -fPIC -DPIC -o .libs/avcall-x86_64.o
+rm -f avcall.lo avcall.o
+ln avcall-x86_64.lo avcall.lo
+if test -f avcall-x86_64.o; then ln avcall-x86_64.o avcall.o; fi
+/bin/sh ../libtool --mode=link gcc -o libavcall.la -rpath /usr/lib -no-undefined -export-symbols-regex '^avcall_|^__builtin_avcall$' -version-info 2:1:1 avcall.lo avcall-libapi.lo avcall-structcpy.lo avcall-compat.lo 
+libtool: link: /usr/bin/nm -B  .libs/avcall-x86_64.o .libs/avcall-libapi.o .libs/avcall-structcpy.o .libs/avcall-compat.o   | /usr/bin/sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | /usr/bin/sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > .libs/libavcall.exp
+libtool: link: /usr/bin/grep -E -e "^avcall_|^__builtin_avcall$" ".libs/libavcall.exp" > ".libs/libavcall.expT"
+libtool: link: mv -f ".libs/libavcall.expT" ".libs/libavcall.exp"
+libtool: link: echo "{ global:" > .libs/libavcall.ver
+libtool: link:  cat .libs/libavcall.exp | /usr/bin/sed -e "s/\(.*\)/\1;/" >> .libs/libavcall.ver
+libtool: link:  echo "local: *; };" >> .libs/libavcall.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  .libs/avcall-x86_64.o .libs/avcall-libapi.o .libs/avcall-structcpy.o .libs/avcall-compat.o      -Wl,-soname -Wl,libavcall.so.1 -Wl,-version-script -Wl,.libs/libavcall.ver -o .libs/libavcall.so.1.1.1
+libtool: link: (cd ".libs" && rm -f "libavcall.so.1" && ln -s "libavcall.so.1.1.1" "libavcall.so.1")
+libtool: link: (cd ".libs" && rm -f "libavcall.so" && ln -s "libavcall.so.1.1.1" "libavcall.so")
+libtool: link: ( cd ".libs" && rm -f "libavcall.la" && ln -s "../libavcall.la" "libavcall.la" )
+make[1]: Leaving directory '/build/work/ffcall/build/avcall'
+cd vacall && make all
+make[1]: Entering directory '/build/work/ffcall/build/vacall'
+case "linux-gnu" in \
+  cygwin* | mingw*) variant='-windows';; \
+  *) variant='';; \
+esac; \
+gcc -E `if test false = true; then echo '-DASM_UNDERSCORE'; fi` -I./../common - < ./vacall-x86_64${variant}-macro.S | grep -v '^ *#line' | grep -v '^#' | sed -e 's,% ,%,g' -e 's,\. ,.,g' -e 's,@ ,@,g' -e 's,//.*$,,' -e 's/##//g' > vacall-x86_64.s
+gcc -I. -I. -I.. -I./.. -I../gnulib-lib -I./../gnulib-lib  -O2 -pipe -fno-strict-aliasing -c ./vacall-libapi.c
+gcc -I./../common  -O2 -pipe -c ./vacall-structcpy.c
+gcc -x none -c vacall-x86_64.s
+rm -f vacall.o
+ln vacall-x86_64.o vacall.o
+rm -f libvacall.a
+ar rc libvacall.a vacall.o vacall-libapi.o vacall-structcpy.o
+ranlib libvacall.a
+make[1]: Leaving directory '/build/work/ffcall/build/vacall'
+cd trampoline && make all
+make[1]: Entering directory '/build/work/ffcall/build/trampoline'
+/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I../gnulib-lib -I./../gnulib-lib  -O2 -pipe -c ./trampoline.c
+libtool: compile:  gcc -I. -I. -I.. -I../gnulib-lib -I./../gnulib-lib -O2 -pipe -c ./trampoline.c  -fPIC -DPIC -o .libs/trampoline.o
+/bin/sh ../libtool --mode=link gcc -o libtrampoline.la -rpath /usr/lib -no-undefined -export-symbols-regex 'trampoline' -version-info 1:4:0 trampoline.lo  ../gnulib-lib/libgnu.la  
+libtool: link: /usr/bin/nm -B  .libs/trampoline.o   ../gnulib-lib/.libs/libgnu.a | /usr/bin/sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | /usr/bin/sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > .libs/libtrampoline.exp
+libtool: link: /usr/bin/grep -E -e "trampoline" ".libs/libtrampoline.exp" > ".libs/libtrampoline.expT"
+libtool: link: mv -f ".libs/libtrampoline.expT" ".libs/libtrampoline.exp"
+libtool: link: echo "{ global:" > .libs/libtrampoline.ver
+libtool: link:  cat .libs/libtrampoline.exp | /usr/bin/sed -e "s/\(.*\)/\1;/" >> .libs/libtrampoline.ver
+libtool: link:  echo "local: *; };" >> .libs/libtrampoline.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  .libs/trampoline.o  -Wl,--whole-archive ../gnulib-lib/.libs/libgnu.a -Wl,--no-whole-archive     -Wl,-soname -Wl,libtrampoline.so.1 -Wl,-version-script -Wl,.libs/libtrampoline.ver -o .libs/libtrampoline.so.1.0.4
+libtool: link: (cd ".libs" && rm -f "libtrampoline.so.1" && ln -s "libtrampoline.so.1.0.4" "libtrampoline.so.1")
+libtool: link: (cd ".libs" && rm -f "libtrampoline.so" && ln -s "libtrampoline.so.1.0.4" "libtrampoline.so")
+libtool: link: ( cd ".libs" && rm -f "libtrampoline.la" && ln -s "../libtrampoline.la" "libtrampoline.la" )
+make[1]: Leaving directory '/build/work/ffcall/build/trampoline'
+cd callback && make all
+make[1]: Entering directory '/build/work/ffcall/build/callback'
+cd vacall_r && make all
+make[1]: *** No rule to make target 'vacall_r/libvacall.la', needed by 'libcallback.la'.  Stop.
+make[1]: *** Waiting for unfinished jobs....
+make[2]: Entering directory '/build/work/ffcall/build/callback/vacall_r'
+case "linux-gnu" in \
+  cygwin* | mingw*) variant='-windows';; \
+  *) variant='';; \
+esac; \
+gcc -E `if test false = true; then echo '-DASM_UNDERSCORE'; fi` -I. -I./../../common - < ./vacall-x86_64${variant}-macro.S | grep -v '^ *#line' | grep -v '^#' | sed -e 's,% ,%,g' -e 's,\. ,.,g' -e 's,@ ,@,g' -e 's,//.*$,,' -e 's/##//g' > vacall-x86_64.s
+/bin/sh ../../libtool --mode=compile gcc -I. -I. -I./../../vacall -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib  -O2 -pipe -fno-strict-aliasing -DREENTRANT -c ./vacall-libapi.c
+/bin/sh ../../libtool --mode=compile gcc -I./../../common  -O2 -pipe -c ./vacall-structcpy.c
+/bin/sh ../../libtool --mode=compile gcc -x none -c vacall-x86_64.s
+libtool: compile:  gcc -I. -I. -I./../../vacall -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib -O2 -pipe -fno-strict-aliasing -DREENTRANT -c ./vacall-libapi.c  -fPIC -DPIC -o .libs/vacall-libapi.o
+libtool: compile:  gcc -I./../../common -O2 -pipe -c ./vacall-structcpy.c  -fPIC -DPIC -o .libs/vacall-structcpy.o
+libtool: compile:  gcc -x none -c vacall-x86_64.s  -fPIC -DPIC -o .libs/vacall-x86_64.o
+rm -f vacall.lo vacall.o
+ln vacall-x86_64.lo vacall.lo
+if test -f vacall-x86_64.o; then ln vacall-x86_64.o vacall.o; fi
+/bin/sh ../../libtool --mode=link gcc -o libvacall.la -rpath /usr/lib -no-undefined vacall.lo vacall-libapi.lo vacall-structcpy.lo 
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/vacall-x86_64.o .libs/vacall-libapi.o .libs/vacall-structcpy.o      -Wl,-soname -Wl,libvacall.so.0 -o .libs/libvacall.so.0.0.0
+libtool: link: (cd ".libs" && rm -f "libvacall.so.0" && ln -s "libvacall.so.0.0.0" "libvacall.so.0")
+libtool: link: (cd ".libs" && rm -f "libvacall.so" && ln -s "libvacall.so.0.0.0" "libvacall.so")
+libtool: link: ( cd ".libs" && rm -f "libvacall.la" && ln -s "../libvacall.la" "libvacall.la" )
+make[2]: Leaving directory '/build/work/ffcall/build/callback/vacall_r'
+cd trampoline_r && make all
+make[2]: Entering directory '/build/work/ffcall/build/callback/trampoline_r'
+/bin/sh ../../libtool --mode=compile gcc -I. -I. -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib  -O2 -pipe -c ./trampoline.c
+libtool: compile:  gcc -I. -I. -I../.. -I./../.. -I../../gnulib-lib -I./../../gnulib-lib -O2 -pipe -c ./trampoline.c  -fPIC -DPIC -o .libs/trampoline.o
+/bin/sh ../../libtool --mode=link gcc -o libtrampoline.la -rpath /usr/lib -no-undefined trampoline.lo  ../../gnulib-lib/libgnu.la  
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/trampoline.o  -Wl,--whole-archive ../../gnulib-lib/.libs/libgnu.a -Wl,--no-whole-archive     -Wl,-soname -Wl,libtrampoline.so.0 -o .libs/libtrampoline.so.0.0.0
+libtool: link: (cd ".libs" && rm -f "libtrampoline.so.0" && ln -s "libtrampoline.so.0.0.0" "libtrampoline.so.0")
+libtool: link: (cd ".libs" && rm -f "libtrampoline.so" && ln -s "libtrampoline.so.0.0.0" "libtrampoline.so")
+libtool: link: ( cd ".libs" && rm -f "libtrampoline.la" && ln -s "../libtrampoline.la" "libtrampoline.la" )
+make[2]: Leaving directory '/build/work/ffcall/build/callback/trampoline_r'
+make[1]: Leaving directory '/build/work/ffcall/build/callback'
+make: *** [Makefile:68: all-subdirs] Error 2
+emperor-build: ffcall: build failed

@@ -1,6 +1,6 @@
 status: failed
-version: 1.5-1
-failed at: build
+version: 1.5-2
+failed at: test in a clean system
 
 == check of the recipe
 == packages for building
@@ -61,7 +61,7 @@ This warning is for project developers.  Use -Wno-author to suppress it.
   Build tests: OFF
   Build API documentation: OFF
 
--- Configuring done (0.2s)
+-- Configuring done (0.1s)
 -- Generating done (0.0s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -70,8 +70,8 @@ CMake Warning (unused-cli):
 
 
 -- Build files have been written to: /build/work/libftdi1/build/build
-[1/7] Building C object src/CMakeFiles/ftdi1-static.dir/ftdi_stream.c.o
-[2/7] Building C object src/CMakeFiles/ftdi1.dir/ftdi_stream.c.o
+[1/7] Building C object src/CMakeFiles/ftdi1.dir/ftdi_stream.c.o
+[2/7] Building C object src/CMakeFiles/ftdi1-static.dir/ftdi_stream.c.o
 [3/7] Building C object src/CMakeFiles/ftdi1.dir/ftdi.c.o
 [4/7] Linking C shared library src/libftdi1.so.2.5.0
 [5/7] Creating library symlink src/libftdi1.so.2 src/libftdi1.so
@@ -85,15 +85,26 @@ CMake Warning (unused-cli):
       |                      ^~~~
 [7/7] Linking C static library src/libftdi1.a
 -- Install configuration: "Release"
--- Installing: /build/work/libftdi1/stage/usr/lib64/pkgconfig/libftdi1.pc
--- Installing: /build/work/libftdi1/stage/usr/lib64/pkgconfig/libftdipp1.pc
+-- Installing: /build/work/libftdi1/stage/usr/lib/pkgconfig/libftdi1.pc
+-- Installing: /build/work/libftdi1/stage/usr/lib/pkgconfig/libftdipp1.pc
 -- Installing: /build/work/libftdi1/stage/usr/bin/libftdi1-config
--- Installing: /build/work/libftdi1/stage/usr/lib64/cmake/libftdi1/LibFTDI1Config.cmake
--- Installing: /build/work/libftdi1/stage/usr/lib64/cmake/libftdi1/LibFTDI1ConfigVersion.cmake
--- Installing: /build/work/libftdi1/stage/usr/lib64/cmake/libftdi1/UseLibFTDI1.cmake
--- Installing: /build/work/libftdi1/stage/usr/lib64/libftdi1.so.2.5.0
--- Installing: /build/work/libftdi1/stage/usr/lib64/libftdi1.so.2
--- Installing: /build/work/libftdi1/stage/usr/lib64/libftdi1.so
--- Installing: /build/work/libftdi1/stage/usr/lib64/libftdi1.a
+-- Installing: /build/work/libftdi1/stage/usr/lib/cmake/libftdi1/LibFTDI1Config.cmake
+-- Installing: /build/work/libftdi1/stage/usr/lib/cmake/libftdi1/LibFTDI1ConfigVersion.cmake
+-- Installing: /build/work/libftdi1/stage/usr/lib/cmake/libftdi1/UseLibFTDI1.cmake
+-- Installing: /build/work/libftdi1/stage/usr/lib/libftdi1.so.2.5.0
+-- Installing: /build/work/libftdi1/stage/usr/lib/libftdi1.so.2
+-- Installing: /build/work/libftdi1/stage/usr/lib/libftdi1.so
+-- Installing: /build/work/libftdi1/stage/usr/lib/libftdi1.a
 -- Installing: /build/work/libftdi1/stage/usr/include/libftdi1/ftdi.h
-emperor-build: libftdi1: files in /usr/lib64 are not allowed
+/build/output/libftdi1-1.5-2-x86_64.emperor.tar.zst
+== test in a clean system
+  systemd-libs 263-6
+  libusb 1.0.30-1
+  libftdi1 1.5-2
+3 packages, 0.9 MB to fetch at most
+Installing systemd-libs 263-6
+Installing libusb 1.0.30-1
+Installing libftdi1 1.5-2
+Installed without conflicts.
+missing program: /usr/bin/libftdi1-config needs /bin/sh
+Add the packages with these files to depends.

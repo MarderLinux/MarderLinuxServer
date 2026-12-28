@@ -1,5 +1,5 @@
 status: failed
-version: 0.25-1
+version: 0.25-2
 failed at: build
 
 == check of the recipe
@@ -44,39 +44,48 @@ Installing cmake 4.5.2-1
 --   Found libusb-1.0, version 1.0.30
 -- Looking for libusb_get_version
 -- Looking for libusb_get_version - found
-CMake Error at CMakeLists.txt:212 (message):
-  IIOD can only be enabled if the local backend is enabled
-
-
 -- Could NOT find Git (missing: GIT_EXECUTABLE) 
 -- Performing Test WITH_NETWORK_EVENTFD
 -- Performing Test WITH_NETWORK_EVENTFD - Success
-CMake Error at CMakeLists.txt:382 (message):
-  Unable to find libavahi-common / libavahi-client dependencies.
-
-  If you want to disable DNS-SD (ZeroConf) support, set HAVE_DNS_SD=OFF.
-
-
--- Found BISON: /usr/bin/bison (found version "3.8.2")
--- Found FLEX: /usr/bin/flex (found version "2.6.4")
--- Looking for pthread_setname_np
--- Looking for pthread_setname_np - found
-CMake Error at iiod/CMakeLists.txt:39 (message):
-  Unable to find libaio dependency.
-
-  If you want to disable async.  I/O support, set WITH_AIO=OFF.
-
-
--- Looking for sys/types.h
--- Looking for sys/types.h - found
--- Looking for stdint.h
--- Looking for stdint.h - found
--- Looking for stddef.h
--- Looking for stddef.h - found
--- Check size of struct usb_functionfs_descs_head_v2
--- Check size of struct usb_functionfs_descs_head_v2 - done
--- Features enabled : xml network dns-sd avahi ipv6 usb iiod udev-rule iiod-serial iiod-aio iiod-usb
--- Features disabled: zstd bonjour serial local local-mmap hwmon utils examples c++-bindings iiod-systemd iiod-sysvinit iiod-upstart doc man man-utils python-bindings c#-bindings
+-- Building without DNS-SD (ZeroConf) support
+-- Features enabled : xml network ipv6 usb udev-rule
+-- Features disabled: zstd dns-sd avahi bonjour serial local local-mmap hwmon utils examples iiod c++-bindings doc man man-utils python-bindings c#-bindings
 -- LOG_LEVEL set to "Info"
--- Configuring incomplete, errors occurred!
-emperor-build: libiio: build failed
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/libiio/build/build
+[1/16] Building C object CMakeFiles/iio.dir/backend.c.o
+[2/16] Building C object CMakeFiles/iio.dir/buffer.c.o
+[3/16] Building C object CMakeFiles/iio.dir/context.c.o
+[4/16] Building C object CMakeFiles/iio.dir/utilities.c.o
+[5/16] Building C object CMakeFiles/iio.dir/scan.c.o
+[6/16] Building C object CMakeFiles/iio.dir/sort.c.o
+[7/16] Building C object CMakeFiles/iio.dir/channel.c.o
+[8/16] Building C object CMakeFiles/iio.dir/device.c.o
+[9/16] Building C object CMakeFiles/iio.dir/network-unix.c.o
+[10/16] Building C object CMakeFiles/iio.dir/lock.c.o
+[11/16] Building C object CMakeFiles/iio.dir/network.c.o
+[12/16] Building C object CMakeFiles/iio.dir/xml.c.o
+/build/work/libiio/build/xml.c: In function 'cleanup_libxml2_stuff':
+/build/work/libiio/build/xml.c:523:9: warning: 'xmlMemoryDump' is deprecated: See https://gnome.pages.gitlab.gnome.org/libxml2/html/deprecated.html [-Wdeprecated-declarations]
+  523 |         xmlMemoryDump();
+      |         ^~~~~~~~~~~~~
+In file included from /usr/include/libxml2/libxml/tree.h:33,
+                 from /usr/include/libxml2/libxml/parser.h:20,
+                 from /usr/include/libxml2/libxml/tree.h:20,
+                 from /build/work/libiio/build/xml.c:13:
+/usr/include/libxml2/libxml/xmlmemory.h:176:9: note: declared here
+  176 |         xmlMemoryDump   (void);
+      |         ^~~~~~~~~~~~~
+[13/16] Building C object CMakeFiles/iio.dir/usb.c.o
+[14/16] Building C object CMakeFiles/iio.dir/iiod-client.c.o
+[15/16] Linking C shared library libiio.so.0.25
+[16/16] Creating library symlink libiio.so.0 libiio.so
+-- Install configuration: "Release"
+-- Installing: /build/work/libiio/stage/usr/lib/pkgconfig/libiio.pc
+-- Installing: /build/work/libiio/stage/usr/lib/libiio.so.0.25
+-- Installing: /build/work/libiio/stage/usr/lib/libiio.so.0
+-- Installing: /build/work/libiio/stage/usr/lib/libiio.so
+-- Installing: /build/work/libiio/stage/usr/include/iio.h
+-- Installing: /build/work/libiio/stage/lib/udev/rules.d/90-libiio.rules
+emperor-build: libiio: files in /lib are not allowed

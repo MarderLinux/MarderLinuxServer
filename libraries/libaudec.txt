@@ -1,0 +1,6 @@
+status: failed
+version: 0.3.4-1
+failed at: check of the recipe
+
+== check of the recipe
+libaudec: there is no recipe libsndfile in depends

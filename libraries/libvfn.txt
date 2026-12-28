@@ -1,0 +1,6 @@
+status: failed
+version: 5.1.0-1
+failed at: check of the recipe
+
+== check of the recipe
+libvfn: there is no recipe libnvme in depends

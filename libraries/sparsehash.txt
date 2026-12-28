@@ -1,0 +1,124 @@
+status: failed
+version: 2.0.4-1
+failed at: build
+
+      |                                                 ^
+src/sparsetable_unittest.cc:647:53: error: no match for 'operator[]' (operand types are 'google::sparsetable<int, 48, std::allocator<int> >' and 'int')
+  647 |   out += snprintf(out, LEFT, "v[39999]: %d\n", int(v[39999]));
+      |                                                     ^
+./src/sparsehash/sparsetable: In member function 'constexpr google::sparsetable<std::__cxx11::basic_string<char> >& google::sparsetable<std::__cxx11::basic_string<char> >::operator=(const google::sparsetable<std::__cxx11::basic_string<char> >&)':
+./src/sparsehash/sparsetable:1363:7: warning: implicitly-declared 'constexpr google::sparsetable<std::__cxx11::basic_string<char> >::Settings& google::sparsetable<std::__cxx11::basic_string<char> >::Settings::operator=(const google::sparsetable<std::__cxx11::basic_string<char> >::Settings&)' is deprecated [-Wdeprecated-copy]
+ 1363 | class sparsetable {
+      |       ^~~~~~~~~~~
+./src/sparsehash/sparsetable:1803:5: note: because 'google::sparsetable<std::__cxx11::basic_string<char> >::Settings' has user-provided 'google::sparsetable<T, GROUP_SIZE, Alloc>::Settings::Settings(const google::sparsetable<T, GROUP_SIZE, Alloc>::Settings&) [with T = std::__cxx11::basic_string<char>; short unsigned int GROUP_SIZE = 48; Alloc = google::libc_allocator_with_realloc<std::__cxx11::bas
+ 1803 |     Settings(const Settings& s)
+      |     ^~~~~~~~
+src/sparsetable_unittest.cc: In function 'void TestAllocator()':
+src/sparsetable_unittest.cc:657:9: note: synthesized method 'constexpr google::sparsetable<std::__cxx11::basic_string<char> >& google::sparsetable<std::__cxx11::basic_string<char> >::operator=(const google::sparsetable<std::__cxx11::basic_string<char> >&)' first required here
+  657 |     b = a;
+      |         ^
+make[1]: *** [Makefile:969: sparsetable_unittest.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+src/hashtable_test.cc: In member function 'void {anonymous}::TEST_HashtableTest_SimpleDataTypeOptimizations::Run()':
+src/hashtable_test.cc:1777:27: warning: implicitly-declared 'constexpr {anonymous}::Memmove& {anonymous}::Memmove::operator=(const {anonymous}::Memmove&)' is deprecated [-Wdeprecated-copy]
+ 1777 |     memmove[i] = Memmove(i);
+      |                           ^
+src/hashtable_test.cc:1742:3: note: because '{anonymous}::Memmove' has user-provided '{anonymous}::Memmove::Memmove(const {anonymous}::Memmove&)'
+ 1742 |   Memmove(const Memmove& that) { this->i = that.i; num_copies++; }
+      |   ^~~~~~~
+src/hashtable_test.cc:1783:31: warning: implicitly-declared 'constexpr {anonymous}::NoMemmove& {anonymous}::NoMemmove::operator=(const {anonymous}::NoMemmove&)' is deprecated [-Wdeprecated-copy]
+ 1783 |     nomemmove[i] = NoMemmove(i);
+      |                               ^
+src/hashtable_test.cc:1752:3: note: because '{anonymous}::NoMemmove' has user-provided '{anonymous}::NoMemmove::NoMemmove(const {anonymous}::NoMemmove&)'
+ 1752 |   NoMemmove(const NoMemmove& that) { this->i = that.i; num_copies++; }
+      |   ^~~~~~~~~
+src/hashtable_test.cc:1789:45: warning: implicitly-declared 'constexpr {anonymous}::Memmove& {anonymous}::Memmove::operator=(const {anonymous}::Memmove&)' is deprecated [-Wdeprecated-copy]
+ 1789 |     memmove_nonstandard_alloc[i] = Memmove(i);
+      |                                             ^
+src/hashtable_test.cc:1742:3: note: because '{anonymous}::Memmove' has user-provided '{anonymous}::Memmove::Memmove(const {anonymous}::Memmove&)'
+ 1742 |   Memmove(const Memmove& that) { this->i = that.i; num_copies++; }
+      |   ^~~~~~~
+src/hashtable_test.cc: In instantiation of 'void {anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::Run() [with TypeParam = google::HashtableInterface_SparseHashMap<int, int, {anonymous}::Hasher, {anonymous}::Hasher, {anonymous}::Alloc<int> >]':
+src/hashtable_test.cc:571:1:   required from '{anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::TEST_onetype_HashtableIntTest_Typedefs() [with TypeParam = google::HashtableInterface_SparseHashMap<int, int, {anonymous}::Hasher, {anonymous}::Hasher, {anonymous}::Alloc<int> >]'
+  171 |       Run();                                                            \
+      |       ^~~
+src/hashtable_test.cc:571:1:   required from here
+  181 |         TEST_onetype_##superclass##_##testname<superclass##_type1> t;   \
+      |                                                                    ^
+src/hashtable_test.cc:577:32: warning: variable 'kt' set but not used [-Wunused-but-set-variable=]
+  577 |   typename TypeParam::key_type kt;
+      |                                ^~
+src/hashtable_test.cc:583:33: warning: variable 'st' set but not used [-Wunused-but-set-variable=]
+  583 |   typename TypeParam::size_type st;
+      |                                 ^~
+src/hashtable_test.cc: In instantiation of 'void {anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::Run() [with TypeParam = google::HashtableInterface_SparseHashSet<int, {anonymous}::Hasher, {anonymous}::Hasher, {anonymous}::Alloc<int> >]':
+src/hashtable_test.cc:571:1:   required from '{anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::TEST_onetype_HashtableIntTest_Typedefs() [with TypeParam = google::HashtableInterface_SparseHashSet<int, {anonymous}::Hasher, {anonymous}::Hasher, {anonymous}::Alloc<int> >]'
+  171 |       Run();                                                            \
+      |       ^~~
+src/hashtable_test.cc:571:1:   required from here
+  185 |         TEST_onetype_##superclass##_##testname<superclass##_type2> t;   \
+      |                                                                    ^
+src/hashtable_test.cc:577:32: warning: variable 'kt' set but not used [-Wunused-but-set-variable=]
+  577 |   typename TypeParam::key_type kt;
+      |                                ^~
+src/hashtable_test.cc:583:33: warning: variable 'st' set but not used [-Wunused-but-set-variable=]
+  583 |   typename TypeParam::size_type st;
+      |                                 ^~
+src/hashtable_test.cc: In instantiation of 'void {anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::Run() [with TypeParam = google::HashtableInterface_SparseHashtable<int, int, {anonymous}::Hasher, {anonymous}::Negation<int>, {anonymous}::SetKey<int, {anonymous}::Negation<int> >, {anonymous}::Hasher, {anonymous}::Alloc<int> >]':
+src/hashtable_test.cc:571:1:   required from '{anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::TEST_onetype_HashtableIntTest_Typedefs() [with TypeParam = google::HashtableInterface_SparseHashtable<int, int, {anonymous}::Hasher, {anonymous}::Negation<int>, {anonymous}::SetKey<int, {anonymous}::Negation<int> >, {anonymous}::Hasher, {anonymous}::Alloc<int> >]'
+  171 |       Run();                                                            \
+      |       ^~~
+src/hashtable_test.cc:571:1:   required from here
+  189 |         TEST_onetype_##superclass##_##testname<superclass##_type3> t;   \
+      |                                                                    ^
+src/hashtable_test.cc:577:32: warning: variable 'kt' set but not used [-Wunused-but-set-variable=]
+  577 |   typename TypeParam::key_type kt;
+      |                                ^~
+src/hashtable_test.cc:583:33: warning: variable 'st' set but not used [-Wunused-but-set-variable=]
+  583 |   typename TypeParam::size_type st;
+      |                                 ^~
+src/hashtable_test.cc: In instantiation of 'void {anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::Run() [with TypeParam = google::HashtableInterface_DenseHashMap<int, int, kEmptyInt, {anonymous}::Hasher, {anonymous}::Hasher, {anonymous}::Alloc<int> >]':
+src/hashtable_test.cc:571:1:   required from '{anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::TEST_onetype_HashtableIntTest_Typedefs() [with TypeParam = google::HashtableInterface_DenseHashMap<int, int, kEmptyInt, {anonymous}::Hasher, {anonymous}::Hasher, {anonymous}::Alloc<int> >]'
+  171 |       Run();                                                            \
+      |       ^~~
+src/hashtable_test.cc:571:1:   required from here
+  193 |         TEST_onetype_##superclass##_##testname<superclass##_type4> t;   \
+      |                                                                    ^
+src/hashtable_test.cc:577:32: warning: variable 'kt' set but not used [-Wunused-but-set-variable=]
+  577 |   typename TypeParam::key_type kt;
+      |                                ^~
+src/hashtable_test.cc:583:33: warning: variable 'st' set but not used [-Wunused-but-set-variable=]
+  583 |   typename TypeParam::size_type st;
+      |                                 ^~
+src/hashtable_test.cc: In instantiation of 'void {anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::Run() [with TypeParam = google::HashtableInterface_DenseHashSet<int, kEmptyInt, {anonymous}::Hasher, {anonymous}::Hasher, {anonymous}::Alloc<int> >]':
+src/hashtable_test.cc:571:1:   required from '{anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::TEST_onetype_HashtableIntTest_Typedefs() [with TypeParam = google::HashtableInterface_DenseHashSet<int, kEmptyInt, {anonymous}::Hasher, {anonymous}::Hasher, {anonymous}::Alloc<int> >]'
+  171 |       Run();                                                            \
+      |       ^~~
+src/hashtable_test.cc:571:1:   required from here
+  197 |         TEST_onetype_##superclass##_##testname<superclass##_type5> t;   \
+      |                                                                    ^
+src/hashtable_test.cc:577:32: warning: variable 'kt' set but not used [-Wunused-but-set-variable=]
+  577 |   typename TypeParam::key_type kt;
+      |                                ^~
+src/hashtable_test.cc:583:33: warning: variable 'st' set but not used [-Wunused-but-set-variable=]
+  583 |   typename TypeParam::size_type st;
+      |                                 ^~
+src/hashtable_test.cc: In instantiation of 'void {anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::Run() [with TypeParam = google::HashtableInterface_DenseHashtable<int, int, kEmptyInt, {anonymous}::Hasher, {anonymous}::Negation<int>, {anonymous}::SetKey<int, {anonymous}::Negation<int> >, {anonymous}::Hasher, {anonymous}::Alloc<int> >]':
+src/hashtable_test.cc:571:1:   required from '{anonymous}::TEST_onetype_HashtableIntTest_Typedefs<TypeParam>::TEST_onetype_HashtableIntTest_Typedefs() [with TypeParam = google::HashtableInterface_DenseHashtable<int, int, kEmptyInt, {anonymous}::Hasher, {anonymous}::Negation<int>, {anonymous}::SetKey<int, {anonymous}::Negation<int> >, {anonymous}::Hasher, {anonymous}::Alloc<int> >]'
+  171 |       Run();                                                            \
+      |       ^~~
+src/hashtable_test.cc:571:1:   required from here
+  201 |         TEST_onetype_##superclass##_##testname<superclass##_type6> t;   \
+      |                                                                    ^
+src/hashtable_test.cc:577:32: warning: variable 'kt' set but not used [-Wunused-but-set-variable=]
+  577 |   typename TypeParam::key_type kt;
+      |                                ^~
+src/hashtable_test.cc:583:33: warning: variable 'st' set but not used [-Wunused-but-set-variable=]
+  583 |   typename TypeParam::size_type st;
+      |                                 ^~
+mv -f .deps/simple_test.Tpo .deps/simple_test.Po
+mv -f .deps/simple_compat_test.Tpo .deps/simple_compat_test.Po
+mv -f .deps/hashtable_test.Tpo .deps/hashtable_test.Po
+make[1]: Leaving directory '/build/work/sparsehash/build'
+make: *** [Makefile:756: all] Error 2
+emperor-build: sparsehash: build failed

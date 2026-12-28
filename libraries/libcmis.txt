@@ -1,0 +1,124 @@
+status: failed
+version: 0.6.3-1
+failed at: build
+
+checking for boost/uuid/uuid.hpp... yes
+checking for boost/program_options.hpp... yes
+checking for the Boost program_options library... (cached) yes
+checking for stdlib.h... (cached) yes
+checking for unistd.h... (cached) yes
+checking for _Bool... no
+checking for stdbool.h that conforms to C99 or later... yes
+checking for inline... inline
+checking for mode_t... yes
+checking for size_t... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating doc/cmis-client.xml
+config.status: creating inc/Makefile
+config.status: creating inc/libcmis-c/Makefile
+config.status: creating inc/libcmis/Makefile
+config.status: creating libcmis-c-0.6.pc
+config.status: creating libcmis-0.6.pc
+config.status: creating qa/Makefile
+config.status: creating qa/libcmis-c/Makefile
+config.status: creating qa/libcmis/Makefile
+config.status: creating qa/mockup/Makefile
+config.status: creating src/Makefile
+config.status: creating src/libcmis-c/Makefile
+config.status: creating src/libcmis/Makefile
+config.status: executing depfiles commands
+config.status: executing libtool commands
+configure:
+
+libcmis 0.6.3:
+              Prefix: /usr
+            Compiler: g++
+      Compiler flags: -O2 -pipe -std=gnu++14 -Wall -pedantic -Weffc++ -Wshadow -Wendif-labels -Wextra -Wsign-promo -Woverloaded-virtual -Wnon-virtual-dtor -Wsign-promo
+              client: yes
+              werror: no
+               tests: yes
+       test coverage: no
+                mans: no
+
+Making all in inc
+make[1]: Entering directory '/build/work/libcmis/build/inc'
+Making all in libcmis
+make[2]: Entering directory '/build/work/libcmis/build/inc/libcmis'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/libcmis/build/inc/libcmis'
+Making all in libcmis-c
+make[2]: Entering directory '/build/work/libcmis/build/inc/libcmis-c'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/libcmis/build/inc/libcmis-c'
+make[2]: Entering directory '/build/work/libcmis/build/inc'
+make[2]: Nothing to be done for 'all-am'.
+make[2]: Leaving directory '/build/work/libcmis/build/inc'
+make[1]: Leaving directory '/build/work/libcmis/build/inc'
+Making all in src
+make[1]: Entering directory '/build/work/libcmis/build/src'
+Making all in libcmis
+make[2]: Entering directory '/build/work/libcmis/build/src/libcmis'
+  CXX      dummy.lo
+  CXX      libcmis_la-allowable-actions.lo
+  CXX      libcmis_la-atom-document.lo
+  CXX      libcmis_la-atom-folder.lo
+  CXX      libcmis_la-atom-object-type.lo
+In file included from /usr/include/c++/16.2.0/ext/string_conversions.h:45,
+                 from /usr/include/c++/16.2.0/bits/basic_string.h:4499,
+                 from /usr/include/c++/16.2.0/string:58,
+                 from atom-folder.hxx:31,
+                 from atom-folder.cxx:29:
+/usr/include/c++/16.2.0/cstdlib:83:15: fatal error: stdlib.h: No such file or directory
+   83 | #include_next <stdlib.h>
+      |               ^~~~~~~~~~
+compilation terminated.
+In file included from /usr/include/c++/16.2.0/ext/string_conversions.h:45,
+                 from /usr/include/c++/16.2.0/bits/basic_string.h:4499,
+                 from /usr/include/c++/16.2.0/string:58,
+                 from /usr/include/c++/16.2.0/bits/locale_classes.h:43,
+                 from /usr/include/c++/16.2.0/bits/ios_base.h:43,
+                 from /usr/include/c++/16.2.0/ios:46,
+                 from /usr/include/c++/16.2.0/bits/ostream.h:43,
+                 from /usr/include/c++/16.2.0/ostream:42,
+                 from /usr/include/c++/16.2.0/iostream:43,
+                 from ../../inc/libcmis/document.hxx:31,
+                 from atom-document.hxx:31,
+                 from atom-document.cxx:29:
+/usr/include/c++/16.2.0/cstdlib:83:15: fatal error: stdlib.h: No such file or directory
+   83 | #include_next <stdlib.h>
+      |               ^~~~~~~~~~
+compilation terminated.
+make[2]: *** [Makefile:812: libcmis_la-atom-folder.lo] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [Makefile:805: libcmis_la-atom-document.lo] Error 1
+In file included from /usr/include/c++/16.2.0/ext/string_conversions.h:45,
+                 from /usr/include/c++/16.2.0/bits/basic_string.h:4499,
+                 from /usr/include/c++/16.2.0/string:58,
+                 from ../../inc/libcmis/allowable-actions.hxx:32,
+                 from allowable-actions.cxx:29:
+/usr/include/c++/16.2.0/cstdlib:83:15: fatal error: stdlib.h: No such file or directory
+   83 | #include_next <stdlib.h>
+      |               ^~~~~~~~~~
+compilation terminated.
+make[2]: *** [Makefile:798: libcmis_la-allowable-actions.lo] Error 1
+In file included from /usr/include/boost/config/platform/linux.hpp:15,
+                 from /usr/include/boost/config.hpp:57,
+                 from /usr/include/boost/smart_ptr/bad_weak_ptr.hpp:20,
+                 from /usr/include/boost/smart_ptr/detail/shared_count.hpp:21,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:17,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from ../../inc/libcmis/object-type.hxx:31,
+                 from atom-object-type.hxx:31,
+                 from atom-object-type.cxx:29:
+/usr/include/c++/16.2.0/cstdlib:83:15: fatal error: stdlib.h: No such file or directory
+   83 | #include_next <stdlib.h>
+      |               ^~~~~~~~~~
+compilation terminated.
+make[2]: *** [Makefile:819: libcmis_la-atom-object-type.lo] Error 1
+make[2]: Leaving directory '/build/work/libcmis/build/src/libcmis'
+make[1]: *** [Makefile:526: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/libcmis/build/src'
+make: *** [Makefile:546: all-recursive] Error 1
+emperor-build: libcmis: build failed
