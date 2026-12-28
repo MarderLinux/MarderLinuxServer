@@ -1,0 +1,5 @@
+patch -p1 < "$SOURCES/gcc15.patch"
+./configure $options --disable-nls --disable-rpath --disable-mt
+make -j "$JOBS"
+make DESTDIR="$1" install
+rm -f "$1/usr/lib/charset.alias" "$1/usr/libexec/rmt" "$1/usr/lib/rmt" "$1/usr/share/man/man8/rmt.8"
