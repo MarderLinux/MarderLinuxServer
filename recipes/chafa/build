@@ -1,0 +1,6 @@
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install
+install -Dm644 tools/completions/bash-completion.sh "$1/usr/share/bash-completion/completions/chafa"
+install -Dm644 tools/completions/zsh-completion.zsh "$1/usr/share/zsh/site-functions/_chafa"
+install -Dm644 tools/completions/fish-completion.fish "$1/usr/share/fish/vendor_completions.d/chafa.fish"
