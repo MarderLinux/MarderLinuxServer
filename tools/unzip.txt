@@ -1,0 +1,124 @@
+status: failed
+version: 6.0-1
+failed at: build
+
+      |               ^~~~~~
+In file included from unzpriv.h:561,
+                 from unzip.h:718,
+                 from zip.h:18,
+                 from crc32.c:24:
+unix/unxcfg.h:120:15: error: conflicting types for 'gmtime'; have 'struct tm *(void)'
+  120 |    struct tm *gmtime(), *localtime();
+      |               ^~~~~~
+In file included from unzpriv.h:561,
+                 from unzip.h:718,
+                 from unzip.c:68:
+unix/unxcfg.h:120:15: error: conflicting types for 'gmtime'; have 'struct tm *(void)'
+  120 |    struct tm *gmtime(), *localtime();
+      |               ^~~~~~
+In file included from unzpriv.h:561,
+                 from unzip.h:718,
+                 from zip.h:18,
+                 from crypt.c:33:
+unix/unxcfg.h:120:15: error: conflicting types for 'gmtime'; have 'struct tm *(void)'
+  120 |    struct tm *gmtime(), *localtime();
+      |               ^~~~~~
+In file included from unix/unxcfg.h:119:
+/usr/include/time.h:141:19: note: previous declaration of 'gmtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
+  141 | extern struct tm *gmtime (const time_t *__timer) __THROW;
+      |                   ^~~~~~
+In file included from unix/unxcfg.h:119:
+/usr/include/time.h:141:19: note: previous declaration of 'gmtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
+  141 | extern struct tm *gmtime (const time_t *__timer) __THROW;
+      |                   ^~~~~~
+In file included from unix/unxcfg.h:119:
+/usr/include/time.h:141:19: note: previous declaration of 'gmtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
+  141 | extern struct tm *gmtime (const time_t *__timer) __THROW;
+      |                   ^~~~~~
+In file included from unix/unxcfg.h:119:
+/usr/include/time.h:141:19: note: previous declaration of 'gmtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
+  141 | extern struct tm *gmtime (const time_t *__timer) __THROW;
+      |                   ^~~~~~
+unix/unxcfg.h:120:26: error: conflicting types for 'localtime'; have 'struct tm *(void)'
+  120 |    struct tm *gmtime(), *localtime();
+      |                          ^~~~~~~~~
+/usr/include/time.h:145:19: note: previous declaration of 'localtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
+  145 | extern struct tm *localtime (const time_t *__timer) __THROW;
+      |                   ^~~~~~~~~
+unix/unxcfg.h:120:26: error: conflicting types for 'localtime'; have 'struct tm *(void)'
+  120 |    struct tm *gmtime(), *localtime();
+      |                          ^~~~~~~~~
+unix/unxcfg.h:120:26: error: conflicting types for 'localtime'; have 'struct tm *(void)'
+  120 |    struct tm *gmtime(), *localtime();
+      |                          ^~~~~~~~~
+unix/unxcfg.h:120:26: error: conflicting types for 'localtime'; have 'struct tm *(void)'
+  120 |    struct tm *gmtime(), *localtime();
+      |                          ^~~~~~~~~
+/usr/include/time.h:145:19: note: previous declaration of 'localtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
+  145 | extern struct tm *localtime (const time_t *__timer) __THROW;
+      |                   ^~~~~~~~~
+/usr/include/time.h:145:19: note: previous declaration of 'localtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
+  145 | extern struct tm *localtime (const time_t *__timer) __THROW;
+      |                   ^~~~~~~~~
+/usr/include/time.h:145:19: note: previous declaration of 'localtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
+  145 | extern struct tm *localtime (const time_t *__timer) __THROW;
+      |                   ^~~~~~~~~
+envargs.c: In function 'envargs':
+envargs.c:49:5: warning: old-style function definition [-Wold-style-definition]
+   49 | int envargs(Pargc, Pargv, envstr, envstr2)
+      |     ^~~~~~~
+crypt.c: In function 'update_keys':
+crypt.c:163:5: warning: old-style function definition [-Wold-style-definition]
+  163 | int update_keys(__G__ c)
+      |     ^~~~~~~~~~~
+crc32.c: In function 'crc32':
+crypt.c: In function 'init_keys':
+crypt.c:183:6: warning: old-style function definition [-Wold-style-definition]
+  183 | void init_keys(__G__ passwd)
+      |      ^~~~~~~~~
+crc32.c:680:5: warning: old-style function definition [-Wold-style-definition]
+  680 | ulg crc32(crc, buf, len)
+      |     ^~~~~
+envargs.c: In function 'count_args':
+envargs.c:179:12: warning: old-style function definition [-Wold-style-definition]
+  179 | static int count_args(s)
+      |            ^~~~~~~~~~
+crypt.c: In function 'decrypt':
+crypt.c:453:5: warning: old-style function definition [-Wold-style-definition]
+  453 | int decrypt(__G__ passwrd)
+      |     ^~~~~~~
+unzip.c: In function 'main':
+unzpriv.h:1038:17: warning: old-style function definition [-Wold-style-definition]
+ 1038 | #  define MAIN  main
+      |                 ^~~~
+unzip.c:714:5: note: in expansion of macro 'MAIN'
+  714 | int MAIN(argc, argv)   /* return PK-type error code (except under VMS) */
+      |     ^~~~
+crypt.c: In function 'testp':
+unzip.c: In function 'unzip':
+crypt.c:529:11: warning: old-style function definition [-Wold-style-definition]
+  529 | local int testp(__G__ h)
+      |           ^~~~~
+unzip.c:733:5: warning: old-style function definition [-Wold-style-definition]
+  733 | int unzip(__G__ argc, argv)
+      |     ^~~~~
+crypt.c: In function 'testkey':
+crypt.c:584:11: warning: old-style function definition [-Wold-style-definition]
+  584 | local int testkey(__G__ h, key)
+      |           ^~~~~~~
+unzip.c: In function 'uz_opts':
+unzip.c:1327:5: warning: old-style function definition [-Wold-style-definition]
+ 1327 | int uz_opts(__G__ pargc, pargv)
+      |     ^~~~~~~
+unzip.c: In function 'usage':
+make[1]: *** [unix/Makefile:234: crc32.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+unzip.c:2009:5: warning: old-style function definition [-Wold-style-definition]
+ 2009 | int usage(__G__ error)   /* return PK-type error code */
+      |     ^~~~~
+make[1]: *** [unix/Makefile:234: envargs.o] Error 1
+make[1]: *** [unix/Makefile:234: crypt.o] Error 1
+make[1]: *** [unix/Makefile:234: unzip.o] Error 1
+make[1]: Leaving directory '/build/work/unzip/build'
+make: *** [unix/Makefile:544: generic] Error 2
+emperor-build: unzip: build failed

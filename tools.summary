@@ -1,8 +1,13 @@
-commit 172cbe607c91ffbe830dcc5d288412dcdd04b96c
-ok 211, failed 2
+commit 1d29a90a89caf3234a1391afe07731ba9d108ed3
+ok 211, failed 7
 
+failed gcal 4.1-1 failed at: build
+failed hello 2.12.2-1 failed at: build
 failed libbsd 0.12.2-1 failed at: packages for building
 failed python-pygments 2.21.1-2 failed at: packages for building
+failed renameutils 0.12.0-1 failed at: build
+failed unzip 6.0-1 failed at: build
+failed zip 3.0-1 failed at: packages for building
 ok 64tass 1.60.3243-1 
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
