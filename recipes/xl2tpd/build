@@ -1,0 +1,6 @@
+make PREFIX=/usr xl2tpd xl2tpd-control
+install -Dm755 xl2tpd "$1/usr/bin/xl2tpd"
+install -Dm755 xl2tpd-control "$1/usr/bin/xl2tpd-control"
+install -Dm644 doc/xl2tpd.8 "$1/usr/share/man/man8/xl2tpd.8"
+install -Dm644 "$recipe/service" "$1/usr/lib/systemd/system/xl2tpd.service"
+install -Dm644 "$recipe/preset" "$1/usr/lib/systemd/system-preset/80-xl2tpd.preset"
