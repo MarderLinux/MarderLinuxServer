@@ -1,0 +1,6 @@
+meson
+ninja
+glib
+curl
+duktape
+pkgconf
