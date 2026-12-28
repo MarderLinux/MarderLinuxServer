@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 1.10.8-1
-package: json-glib-introspection-1.10.8-1-x86_64.emperor.tar.zst, 52583 bytes, 5 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+gobject-introspection is not installed

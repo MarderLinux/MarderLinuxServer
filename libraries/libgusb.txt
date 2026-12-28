@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 0.4.9-5
-package: libgusb-0.4.9-5-x86_64.emperor.tar.zst, 80733 bytes, 22 files
-program: /usr/bin/gusbcmd --version gives 2: Failed to parse arguments: Unknown option --version
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+gobject-introspection is not installed
