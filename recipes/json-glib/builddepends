@@ -1,0 +1,4 @@
+meson
+ninja
+glib
+gobject-introspection

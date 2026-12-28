@@ -1,0 +1,5 @@
+meson
+ninja
+glib
+json-glib
+gobject-introspection
