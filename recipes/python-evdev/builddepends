@@ -1,0 +1,5 @@
+linux-headers
+python
+python-pip
+python-setuptools
+python-wheel
