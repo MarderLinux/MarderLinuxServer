@@ -1,0 +1,3 @@
+./configure $options --disable-md5
+make
+make DESTDIR="$1" install
