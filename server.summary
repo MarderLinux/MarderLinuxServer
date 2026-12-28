@@ -1,9 +1,7 @@
-commit 349d761d64d69e8c83f68fc5f682d8cf147919fa
-ok 184, failed 4
+commit f4455361000e75b014c53f2c1a9de9285230d0e5
+ok 186, failed 2
 
 failed libisoburn 1.5.8-3 failed at: packages for building
-failed python-hatchling 1.33.0-1 failed at: packages for building
-failed sshuttle 1.3.2-1 failed at: packages for building
 failed sslh 2.3.2-2 failed at: packages for building
 ok 3proxy 0.9.6-1 
 ok abseil-cpp 20260817.0-2 
@@ -65,7 +63,7 @@ ok libbsd 0.12.2-2
 ok libburn 1.5.8-1 
 ok libcoap 4.3.5b-2 
 ok libconfig 1.8.3-1 
-ok libedit 20260512.3.1-1 
+ok libedit 20260512.3.1-2 
 ok libestr 0.1.11-1 
 ok libetpan 1.10-1 
 ok libev 4.33-2 
@@ -134,6 +132,7 @@ ok python-cython 3.3.1-1
 ok python-distro 1.9.0-1 
 ok python-fasteners 0.19-1 
 ok python-flit-core 3.12.0-1 
+ok python-hatchling 1.33.0-1 
 ok python-idna 3.22-1 
 ok python-josepy 2.4.0-1 
 ok python-libapparmor 4.1.8-1 
@@ -171,6 +170,7 @@ ok seabios 1.17.0-1
 ok skopeo 1.25.2-1 
 ok snapraid 14.6-2 
 ok sshfs 3.7.7-2 
+ok sshuttle 1.3.2-1 
 ok stunnel 5.82-1 
 ok supervisor 4.3.0-2 
 ok swig 4.5.1-2 
