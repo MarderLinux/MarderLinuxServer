@@ -1,11 +1,13 @@
-commit f54f931a595949f8a1a7d83d1701084f35dc3dc4
-ok 219, failed 19
+commit b757851463fb84e7a7756662ce5131adc69f0f2c
+ok 220, failed 23
 
 failed ffcall 2.5-1 failed at: build
 failed gobject-introspection 1.86.0-2 failed at: check of the recipe
+failed gtksourceview5 5.22.1-1 failed at: check of the recipe
 failed libaudec 0.3.4-1 failed at: check of the recipe
 failed libcmis 0.6.3-1 failed at: build
 failed libdazzle 3.44.0-1 failed at: check of the recipe
+failed libdex 1.2.1-1 failed at: check of the recipe
 failed libftdi1 1.5-2 failed at: test in a clean system
 failed libiio 0.25-2 failed at: build
 failed libixion 0.20.0-1 failed at: build
@@ -13,12 +15,14 @@ failed liboggz 1.1.1-2 failed at: check of the recipe
 failed libraqm 0.10.2-1 failed at: check of the recipe
 failed libshout 2.4.6-2 failed at: check of the recipe
 failed libspectre 0.2.12-1 failed at: check of the recipe
+failed libspelling 0.4.11-1 failed at: check of the recipe
 failed libsquish 1.15-1 failed at: build
 failed libvfn 5.1.0-1 failed at: check of the recipe
 failed libwpe 1.16.3-1 failed at: check of the recipe
 failed libxaw3d 1.6.6-1 failed at: check of the recipe
 failed libxscrnsaver 1.2.5-1 failed at: check of the recipe
 failed libzen 0.4.41-1 failed at: build
+failed mm-common 1.0.8-1 failed at: check of the recipe
 failed sparsehash 2.0.4-1 failed at: build
 ok abseil-cpp 20260817.0-1 
 ok aom 3.15.3-2 
@@ -112,6 +116,7 @@ ok libetonyek 0.1.12-3
 ok libev 4.33-2 
 ok libgcab 1.6-3 
 ok libgit2 1.9.8-1 
+ok libgme 0.6.5-1 
 ok libgpiod 2.3.2-1 
 ok libgsf 1.14.61-1 
 ok libgusb 0.4.9-5 
