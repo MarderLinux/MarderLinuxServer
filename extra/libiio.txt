@@ -1,0 +1,3 @@
+status: ok
+version: 0.25-3
+package: libiio-0.25-3-x86_64.emperor.tar.zst, 70639 bytes, 6 files

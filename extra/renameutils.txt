@@ -1,0 +1,6 @@
+status: ok
+version: 0.12.0-3
+package: renameutils-0.12.0-3-x86_64.emperor.tar.zst, 113785 bytes, 45 files
+program: /usr/bin/deurlname --version gives 0: deurlname (renameutils) 0.12.0
+program: /usr/bin/icmd --version gives 0: icmd (renameutils) 0.12.0
+program: /usr/bin/qcmd --version gives 0: qcmd (renameutils) 0.12.0

@@ -1,0 +1,7 @@
+status: ok
+version: 4.1-2
+package: gcal-4.1-2-x86_64.emperor.tar.zst, 719784 bytes, 75 files
+program: /usr/bin/gcal --version gives 0: gcal (GNU cal) 4.1
+program: /usr/bin/gcal2txt --version gives 0: gcal2txt (GNU cal 4.1)
+program: /usr/bin/tcal --version gives 0: tcal (GNU cal 4.1)
+program: /usr/bin/txt2gcal --version gives 0: txt2gcal (GNU cal 4.1)

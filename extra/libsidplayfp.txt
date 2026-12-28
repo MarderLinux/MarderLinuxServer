@@ -1,0 +1,3 @@
+status: ok
+version: 3.0.2-1
+package: libsidplayfp-3.0.2-1-x86_64.emperor.tar.zst, 155579 bytes, 18 files

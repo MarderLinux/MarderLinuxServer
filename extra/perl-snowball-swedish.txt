@@ -1,4 +1,4 @@
 status: ok
-version: 1.2-1
-package: perl-snowball-swedish-1.2-1-x86_64.emperor.tar.zst, 11953 bytes, 4 files
-program: /usr/bin/stemmer-se.pl --version gives 126: chroot: failed to run command '/usr/bin/stemmer-se.pl': Permission denied (os error 13)
+version: 1.2-2
+package: perl-snowball-swedish-1.2-2-x86_64.emperor.tar.zst, 11953 bytes, 4 files
+program: /usr/bin/stemmer-se.pl --version gives 0: Can't open --version: No such file or directory at /usr/bin/stemmer-se.pl line 15.

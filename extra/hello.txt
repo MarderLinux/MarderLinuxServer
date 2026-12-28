@@ -1,0 +1,4 @@
+status: ok
+version: 2.12.2-2
+package: hello-2.12.2-2-x86_64.emperor.tar.zst, 84016 bytes, 49 files
+program: /usr/bin/hello --version gives 0: hello (GNU Hello) 2.12.2

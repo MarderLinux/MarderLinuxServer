@@ -1,7 +1,15 @@
 status: failed
 version: 2.49.95git250727-1
-failed at: packages for building
+failed at: build
 
 == check of the recipe
 == packages for building
-ffcall is not installed
+  libsigsegv 2.16-1
+1 packages, 0.0 MB to fetch at most
+Fetching libsigsegv 2.16-1
+Installing libsigsegv 2.16-1
+== sources
+== build
+./configure: invalid argument --sbindir=/usr/bin
+./configure: Try `./configure --help'
+emperor-build: clisp: build failed

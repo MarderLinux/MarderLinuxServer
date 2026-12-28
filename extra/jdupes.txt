@@ -1,0 +1,4 @@
+status: ok
+version: 1.31.3-1
+package: jdupes-1.31.3-1-x86_64.emperor.tar.zst, 47359 bytes, 3 files
+program: /usr/bin/jdupes --version gives 0: jdupes 1.31.3 (2026-10-20) 64-bit, linked to libjodycode 4.3.1 (2026-11-23)

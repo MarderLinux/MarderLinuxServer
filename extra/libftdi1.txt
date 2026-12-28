@@ -1,0 +1,4 @@
+status: ok
+version: 1.5-3
+package: libftdi1-1.5-3-x86_64.emperor.tar.zst, 68019 bytes, 13 files
+program: /usr/bin/libftdi1-config --version gives 0: 1.5

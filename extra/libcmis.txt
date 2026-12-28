@@ -1,0 +1,4 @@
+status: ok
+version: 0.6.3-2
+package: libcmis-0.6.3-2-x86_64.emperor.tar.zst, 660223 bytes, 42 files
+program: /usr/bin/cmis-client --version gives 6: terminate called after throwing an instance of 'boost::wrapexcept<boost::program_options::unknown_option>'

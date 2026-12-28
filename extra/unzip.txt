@@ -1,0 +1,8 @@
+status: ok
+version: 6.0-4
+package: unzip-6.0-4-x86_64.emperor.tar.zst, 133032 bytes, 12 files
+program: /usr/bin/funzip --version gives 3: funzip error: input not a zip or gzip file
+program: /usr/bin/unzip --version gives 10: caution:  both -n and -o specified; ignoring -o
+program: /usr/bin/unzipsfx --version gives 10: UnZipSFX 6.00 of 20 April 2009, by Info-ZIP (http://www.info-zip.org).
+program: /usr/bin/zipgrep --version gives 1: /usr/bin/zipgrep: line 28: basename: command not found
+program: /usr/bin/zipinfo --version gives 10: ZipInfo 3.00 of 20 April 2009, by Greg Roelofs and the Info-ZIP group.

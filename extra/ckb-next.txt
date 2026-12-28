@@ -1,124 +1,124 @@
 status: failed
 version: 0.6.2-1
-failed at: packages for building
+failed at: test in a clean system
 
-emperor: /usr/include/qt6/QtCore5Compat/QLinkedListData belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QLinkedListIterator belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QLinkedListNode belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QMutableLinkedListIterator belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QRegExp belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QStringRef belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QTextCodec belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QTextDecoder belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QTextEncoder belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlAttributes belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlContentHandler belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlDTDHandler belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlDeclHandler belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlDefaultHandler belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlEntityResolver belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlErrorHandler belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlInputSource belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlLexicalHandler belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlLocator belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlNamespaceSupport belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlParseException belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlReader belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QXmlSimpleReader belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QtCore5Compat belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QtCore5CompatDepends belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/QtCore5CompatVersion belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qbinaryjson.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qcore5global.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qlinkedlist.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qregexp.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qstringref.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qtcore5compat-config.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qtcore5compatexports.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qtcore5compatversion.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qtextcodec.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/include/qt6/QtCore5Compat/qxml.h belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6/FindWrapIconv.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6BuildInternals/StandaloneTests/Qt5CompatTestsConfig.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatAdditionalTargetInfo.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatConfig.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatConfigVersion.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatConfigVersionImpl.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatDependencies.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatTargets-release.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatTargets.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatTargetsPrecheck.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatVersionlessAliasTargets.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatVersionlessTargets.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateAdditionalTargetInfo.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateConfig.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateConfigVersion.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateConfigVersionImpl.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateDependencies.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateTargets.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateTargetsPrecheck.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateVersionlessAliasTargets.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateVersionlessTargets.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginAdditionalTargetInfo.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginConfig.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginConfigVersion.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginConfigVersionImpl.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginTargets-release.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginTargets.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginTargetsPrecheck.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateAdditionalTargetInfo.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateConfig.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateConfigVersion.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateConfigVersionImpl.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateTargets-release.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateTargets.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateTargetsPrecheck.cmake belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/libQt6Core5Compat.prl belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/libQt6Core5Compat.so belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/libQt6Core5Compat.so.6 belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/libQt6Core5Compat.so.6.12.1 belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/pkgconfig/Qt6Core5Compat.pc belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/qt6/metatypes/qt6core5compat_metatypes.json belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/qt6/mkspecs/modules/qt_lib_core5compat.pri belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/qt6/mkspecs/modules/qt_lib_core5compat_private.pri belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/qt6/modules/Core5Compat.json belongs to qt6-core5compat and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/Blend.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/BrightnessContrast.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/ColorOverlay.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/Colorize.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/ConicalGradient.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/Desaturate.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/DirectionalBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/Displace.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/DropShadow.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/FastBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/GammaAdjust.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/GaussianBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/Glow.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/HueSaturation.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/InnerShadow.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/LevelAdjust.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/LinearGradient.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/MaskedBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/OpacityMask.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/RadialBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/RadialGradient.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/RectangularGlow.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/RecursiveBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/ThresholdMask.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/ZoomBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/libqtgraphicaleffectsplugin.so belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/DropShadowBase.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/FastGlow.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/FastInnerShadow.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/GaussianDirectionalBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/GaussianGlow.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/GaussianInnerShadow.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/GaussianMaskedBlur.qml belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/libqtgraphicaleffectsprivateplugin.so belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/plugins.qmltypes belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/private/qmldir belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/qmldir belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/qml/Qt5Compat/GraphicalEffects/qtgraphicaleffectsplugin.qmltypes belongs to qt6-core5compat-qml and qt6-5compat
-emperor: /usr/lib/qt6/sbom/qt5compat-6.12.1.spdx belongs to qt6-core5compat and qt6-5compat
-emperor: nothing was changed
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libsndfile 1.2.2-1
+Installing libpulse 17.0-1
+Installing icu 78.3-1
+Installing brotli 1.2.1-1
+Installing attr 2.6.0-1
+Installing acl 2.4.0-1
+Installing gdbm 1.26-1
+Installing libcap 2.78-1
+Installing libdaemon 0.14-1
+Installing openssl 3.5.10-1
+Installing kmod 34.4-1
+Installing libseccomp 2.6.2-1
+Installing pam 1.7.4-2
+Installing systemd 263-6
+Installing avahi 0.9rc5-2
+Installing libusb 1.0.30-1
+Installing cups 2.4.21-1
+Installing double-conversion 3.4.0-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing fontconfig 2.18.4-1
+Installing harfbuzz 15.2.0-1
+Installing libpciaccess 0.19.1-1
+Installing libdrm 2.4.134-2
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libglvnd 1.7.1-1
+Installing libice 1.1.2-1
+Installing libevdev 1.14.0-1
+Installing mtdev 1.1.7-1
+Installing libinput 1.33.1-1
+Installing libjpeg-turbo 3.2.2-1
+Installing libsm 1.2.6-1
+Installing liburing 2.15-1
+Installing libxml2 2.15.4-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing md4c 0.6.0-1
+Installing libdisplay-info 0.4.0-1
+Installing libxshmfence 1.3.3-1
+Installing libxxf86vm 1.1.7-1
+Installing llvm-libs 23.1.7-2
+Installing spirv-tools 1.4.370.0-1
+Installing wayland 1.26.0-1
+Installing xcb-util-keysyms 0.4.1-1
+Installing mesa 26.3.3-2
+Installing shared-mime-info 2.5.1-1
+Installing sqlite 3.55.0-1
+Installing xcb-util 0.4.1-1
+Installing xcb-util-image 0.4.1-1
+Installing xcb-util-renderutil 0.3.10-1
+Installing xcb-util-cursor 0.1.6-1
+Installing xcb-util-wm 0.4.2-1
+Installing qt6-base 6.12.1-3
+Installing qt6-svg 6.12.1-1
+Installing qt6-declarative 6.12.1-2
+Installing qt6-shadertools 6.12.1-1
+Installing qt6-5compat 6.12.1-2
+Installing qt6-tools 6.12.1-2
+Installing quazip 1.7.2-3
+Installing ckb-next 0.6.2-1
+Creating group 'adm' with GID 999.
+Creating group 'wheel' with GID 998.
+Creating group 'empower' with GID 997.
+Creating group 'utmp' with GID 996.
+Creating group 'audio' with GID 995.
+Creating group 'cdrom' with GID 994.
+Creating group 'clock' with GID 993.
+Creating group 'dialout' with GID 992.
+Creating group 'disk' with GID 991.
+Creating group 'input' with GID 990.
+Creating group 'kmem' with GID 989.
+Creating group 'kvm' with GID 988.
+Creating group 'lp' with GID 987.
+Creating group 'render' with GID 986.
+Creating group 'sgx' with GID 985.
+Creating group 'tape' with GID 984.
+Creating group 'video' with GID 983.
+Creating group 'users' with GID 982.
+Creating group 'systemd-journal' with GID 981.
+Creating group 'avahi' with GID 980.
+Creating user 'avahi' (Finds devices in the local network) with UID 980 and GID 980.
+Creating group 'cups' with GID 979.
+Creating user 'cups' (Printing) with UID 979 and GID 979.
+Creating group 'messagebus' with GID 978.
+Creating user 'messagebus' (System Message Bus) with UID 978 and GID 978.
+Creating group 'systemd-coredump' with GID 977.
+Creating user 'systemd-coredump' (systemd Core Dumper) with UID 977 and GID 977.
+Creating group 'systemd-imds' with GID 976.
+Creating user 'systemd-imds' (systemd Instance Metadata) with UID 976 and GID 976.
+Creating group 'systemd-network' with GID 975.
+Creating user 'systemd-network' (systemd Network Management) with UID 975 and GID 975.
+Creating group 'systemd-oom' with GID 974.
+Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 974 and GID 974.
+Creating group 'systemd-resolve' with GID 973.
+Creating user 'systemd-resolve' (systemd Resolver) with UID 973 and GID 973.
+Creating group 'systemd-timesync' with GID 972.
+Creating user 'systemd-timesync' (systemd Time Synchronization) with UID 972 and GID 972.
+Creating group 'uuidd' with GID 971.
+Creating user 'uuidd' (UUID generator helper daemon) with UID 971 and GID 971.
+No schema files found: doing nothing.
+Installed without conflicts.
+missing program: /etc/init.d/ckb-next-daemon needs /sbin/openrc-run
+missing program: /usr/bin/ckb-next-dev-detect needs /usr/bin/bash
+Add the packages with these files to depends.
