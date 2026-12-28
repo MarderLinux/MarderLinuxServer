@@ -1,3 +1,0 @@
-sed -i 's/-DZMEM//g' unix/configure
-make -f unix/Makefile generic CC="gcc -std=gnu17"
-make -f unix/Makefile install prefix="$1/usr" MANDIR="$1/usr/share/man/man1"
