@@ -1,0 +1,5 @@
+cc -O2 -fPIC -shared -Wl,-soname,libqrcodegen.so.1 -o libqrcodegen.so.1 c/qrcodegen.c
+mkdir -p "$1/usr/lib" "$1/usr/include"
+cp libqrcodegen.so.1 "$1/usr/lib/"
+ln -s libqrcodegen.so.1 "$1/usr/lib/libqrcodegen.so"
+cp c/qrcodegen.h "$1/usr/include/"
