@@ -1,0 +1,6 @@
+patch -p1 < "$SOURCES/gcc14-implicit-function-declaration.patch"
+patch -p1 < "$SOURCES/gcc15-getopt.patch"
+patch -p1 < "$SOURCES/gcc15-regex.patch"
+./configure $options --disable-nls
+make -j "$JOBS"
+make DESTDIR="$1" install
