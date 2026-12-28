@@ -1,0 +1,4 @@
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install
+chmod 755 "$1/usr/bin/contain"
+chmod 755 "$1/usr/bin/pseudo"

@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/unsigned.patch"
+patch -Np1 -i "$recipe/disable_yywrap.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/sbin" "$1/usr/bin"
+move "$1/lib" "$1/usr/lib"

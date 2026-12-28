@@ -1,0 +1,3 @@
+./configure $options --with-perl=no --disable-otr
+make -j "$JOBS"
+make DESTDIR="$1" install

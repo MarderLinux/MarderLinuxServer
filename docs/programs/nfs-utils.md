@@ -6,7 +6,7 @@ Shares directories in the network with NFS 4.
 sudo emperor install nfs-utils
 ```
 
-NFS shares directories between Linux computers. What is shared is in `/etc/exports`:
+What is shared is in `/etc/exports`:
 
 ```
 /srv/data 192.168.1.0/24(rw)

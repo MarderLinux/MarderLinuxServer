@@ -1,0 +1,8 @@
+bash
+flex
+gcc-libs
+glibc
+gmp
+libmpc
+mpfr
+zlib

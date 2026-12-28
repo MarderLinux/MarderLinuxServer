@@ -1,0 +1,8 @@
+patch -Np1 -i "$recipe/11-shared-liburing.patch"
+patch -Np1 -i "$recipe/30-toku_time.patch"
+patch -Np1 -i "$recipe/40-no-powerpc-mcpu.patch"
+patch -Np1 -i "$recipe/50-include-cstdint.patch"
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TESTING=OFF -DFAIL_ON_WARNINGS=OFF -DWITH_BZ2=ON -DWITH_SNAPPY=ON -DWITH_LZ4=ON -DWITH_ZSTD=ON -DPORTABLE=ON -DWITH_TESTS=OFF
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build

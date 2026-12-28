@@ -26,6 +26,7 @@ emperor=$here/../emperor/emperor
 . "$here/../installer/setup.sh"
 
 cleanup() {
+	! mountpoint -q "$work/mnt" || umount "$work/mnt"
 	unmount_system
 	rm -rf --one-file-system "$work"
 }
@@ -48,6 +49,7 @@ if [ "${INSTALLER:-0}" = 1 ]; then
 	# Volumes of an old system on the disk must not be opened, or the disk is in use
 	mkdir -p "$root/etc/lvm"
 	printf 'activation {\n\tauto_activation_volume_list = []\n}\n' > "$root/etc/lvm/lvmlocal.conf"
+	[ ! -f "$root/usr/lib/systemd/system/marder-auto.service" ] || inside systemctl enable marder-auto
 fi
 case $image in *.iso) inside marder-initramfs --live /boot/live.img ;; esac
 unmount_system

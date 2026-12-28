@@ -1,0 +1,5 @@
+glibc
+openssl
+perl
+perl-convert-asn1
+perl-crypt-openssl-guess

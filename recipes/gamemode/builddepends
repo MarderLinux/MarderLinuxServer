@@ -1,0 +1,6 @@
+meson
+ninja
+pkgconf
+dbus
+systemd-libs
+inih

@@ -1,0 +1,4 @@
+glibc
+openssl
+perl
+perl-crypt-openssl-guess

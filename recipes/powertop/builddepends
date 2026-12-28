@@ -1,0 +1,6 @@
+autoconf
+automake
+libtool
+pkgconf
+autoconf-archive
+gettext

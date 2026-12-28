@@ -1,0 +1,10 @@
+bzip2
+curl
+gcc-libs
+glibc
+libarchive
+libunistring
+ncurses
+pcre2
+sqlite
+zlib

@@ -1,0 +1,5 @@
+perl
+perl-file-remove
+perl-module-build
+perl-module-scandeps
+perl-yaml-tiny

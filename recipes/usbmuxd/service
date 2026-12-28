@@ -1,0 +1,10 @@
+[Unit]
+Description=USB multiplexing daemon
+After=systemd-udevd.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/usbmuxd -f -U usbmuxd
+
+[Install]
+WantedBy=multi-user.target

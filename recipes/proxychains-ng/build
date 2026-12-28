@@ -1,0 +1,4 @@
+./configure --prefix=/usr --sysconfdir=/etc
+make
+make DESTDIR="$1" install
+make DESTDIR="$1" install-config

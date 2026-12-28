@@ -1,0 +1,5 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --with-piddir=/run --with-proxyuser=e2guard --with-proxygroup=e2guard --enable-clamd=yes --enable-icap=yes --enable-commandline=yes --enable-email=yes --enable-ntlm=yes --enable-pcre=yes --enable-sslmitm=yes
+make -j "$JOBS"
+make DESTDIR="$1" install
+rm -r "$1/run"

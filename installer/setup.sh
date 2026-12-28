@@ -75,13 +75,13 @@ configure_system() {
 	inside systemctl enable systemd-networkd systemd-resolved systemd-timesyncd nftables getty@tty1
 }
 
-# add_user NAME, reads the password from the standard input
+# add_user NAME [-e], reads the password from the standard input, with -e as a hash
 add_user() {
 	inside getent group wheel >/dev/null || inside groupadd -r wheel
 	inside useradd -m -G wheel -s /usr/bin/bash "$1"
 	# Members of pipewire may use real-time priority for sound
 	! inside getent group pipewire >/dev/null || inside usermod -aG pipewire "$1"
-	{ printf '%s:' "$1"; cat; } | inside chpasswd
+	{ printf '%s:' "$1"; cat; } | inside chpasswd ${2:+"$2"}
 }
 
 # write_fstab ROOT EFI_PARTUUID, ROOT is PARTUUID=... or a device

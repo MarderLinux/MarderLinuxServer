@@ -1,0 +1,13 @@
+patch -Np1 -i "$recipe/new-linux.patch"
+patch -Np1 -i "$recipe/fix-operations-include-ioctl.patch"
+patch -Np1 -i "$recipe/fix-o2monitor-undeclared-PATH_MAX.patch"
+patch -Np1 -i "$recipe/tunefs-remove-op_query.patch"
+patch -Np1 -i "$recipe/fix-sysmacros.patch"
+patch -Np1 -i "$recipe/enable-format-warnings.patch"
+patch -Np1 -i "$recipe/fix-implicit-basename.patch"
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --disable-glibtest
+make -j "$JOBS"
+make DESTDIR="$1" install
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/sbin" "$1/usr/bin"

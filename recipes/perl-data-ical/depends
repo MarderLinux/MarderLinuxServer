@@ -1,0 +1,9 @@
+perl
+perl-class-accessor
+perl-class-returnvalue
+perl-file-slurp
+perl-module-install
+perl-test-longstring
+perl-test-nowarnings
+perl-test-warn
+perl-text-vfile-asdata

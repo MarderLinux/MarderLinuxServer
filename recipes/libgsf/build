@@ -1,0 +1,3 @@
+./configure $options --without-gnome-vfs --without-bonobo --disable-introspection
+make -j "$JOBS"
+make DESTDIR="$1" install

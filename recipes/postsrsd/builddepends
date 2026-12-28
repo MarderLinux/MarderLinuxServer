@@ -1,0 +1,5 @@
+autoconf
+automake
+cmake
+ninja
+pkgconf

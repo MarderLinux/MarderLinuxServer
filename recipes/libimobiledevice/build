@@ -1,0 +1,3 @@
+./configure $options --without-cython --without-readline --with-openssl
+make
+make DESTDIR="$1" install

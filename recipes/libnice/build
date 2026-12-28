@@ -1,0 +1,4 @@
+patch -p1 < "$SOURCES/libnice-meson-0.58.patch"
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dgtk_doc=disabled -Dtests=disabled -Dexamples=disabled -Dintrospection=disabled -Dcrypto-library=gnutls -Dgstreamer=disabled -Dgupnp=disabled
+meson compile -C build -j "$JOBS"
+DESTDIR="$1" meson install -C build --no-rebuild

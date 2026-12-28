@@ -1,0 +1,6 @@
+boost
+gcc-libs
+glibc
+libevdev
+systemd-libs
+yaml-cpp

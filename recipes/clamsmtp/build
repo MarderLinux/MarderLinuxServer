@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/socklen_t.patch"
+patch -Np1 -i "$recipe/linux-headers.patch"
+patch -Np1 -i "$recipe/gcc15.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

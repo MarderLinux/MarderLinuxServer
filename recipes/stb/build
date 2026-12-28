@@ -1,0 +1,4 @@
+mkdir -p "$1/usr/include/stb/deprecated" "$1/usr/share/pkgconfig"
+install -m 644 ./*.h ./*.c "$1/usr/include/stb/"
+install -m 644 deprecated/*.h "$1/usr/include/stb/deprecated/"
+printf 'prefix=/usr\nincludedir=${prefix}/include/stb\n\nName: stb\nDescription: Single-file C libraries\nVersion: %s\nCflags: -I${includedir}\n' "$version" > "$1/usr/share/pkgconfig/stb.pc"

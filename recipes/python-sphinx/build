@@ -10,6 +10,7 @@ fi
 mkdir -p "$1/usr/bin"
 for cmd in build quickstart apidoc autogen; do
     case "$cmd" in build) name=sphinx-build ;; quickstart) name=sphinx-quickstart ;; apidoc) name=sphinx-apidoc ;; autogen) name=sphinx-autogen ;; esac
-    printf '#!/usr/bin/python3\nfrom sphinx.cmd.%s import main\nraise SystemExit(main())\n' "$cmd" > "$1/usr/bin/$name"
+    case "$cmd" in apidoc) module=sphinx.ext.apidoc ;; autogen) module=sphinx.ext.autosummary.generate ;; *) module=sphinx.cmd.$cmd ;; esac
+    printf '#!/usr/bin/python3\nfrom %s import main\nraise SystemExit(main())\n' "$module" > "$1/usr/bin/$name"
     chmod 755 "$1/usr/bin/$name"
 done

@@ -1,0 +1,16 @@
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install
+mkdir -p "$1/etc/acpi/events"
+mkdir -p "$1/usr/lib/systemd/system"
+cat > "$1/usr/lib/systemd/system/acpid.service" <<'EOF'
+[Unit]
+Description=ACPI events
+
+[Service]
+ExecStart=/usr/bin/acpid -f
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+EOF

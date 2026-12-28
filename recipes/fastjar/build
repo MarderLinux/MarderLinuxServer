@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/0001-Properly-zero-terminate-filename.patch"
+patch -Np1 -i "$recipe/0002-Fix-write-return-value-check.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

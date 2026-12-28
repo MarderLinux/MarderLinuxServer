@@ -1,0 +1,6 @@
+cmake
+ninja
+zlib
+openssl
+libssh2
+pcre2

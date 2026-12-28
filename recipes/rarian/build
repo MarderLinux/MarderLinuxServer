@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/user-segfault.patch"
+patch -Np1 -i "$recipe/gcc-14-implicit-int.patch"
+./configure $options --enable-scrollkeeper-compat
+make -j "$JOBS"
+make DESTDIR="$1" install

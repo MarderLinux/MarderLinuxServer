@@ -5,3 +5,4 @@ diffutils
 bash
 python
 coreutils
+pcre2

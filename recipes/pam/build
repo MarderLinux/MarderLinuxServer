@@ -1,7 +1,7 @@
 meson setup build --prefix=/usr --sbindir=bin --libdir=lib --sysconfdir=/etc --buildtype=release \
 	-Ddocs=disabled -Dnis=disabled -Dselinux=disabled -Daudit=disabled -Deconf=disabled -Dlogind=disabled \
 	-Delogind=disabled -Dexamples=false -Dxtests=false -Dpam_userdb=disabled
-ninja -C build
+ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install
 chmod 4755 "$1/usr/bin/unix_chkpwd"
 mkdir -p "$1/etc/pam.d"

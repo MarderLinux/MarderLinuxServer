@@ -1,8 +1,0 @@
-bzip2
-gcc-libs
-glibc
-openssl
-qt6-base
-xz
-zlib
-zstd

@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc-14.patch"
+patch -Np1 -i "$recipe/gcc-15.patch"
+./configure $options --with-mibdir=/usr/share/libsmi/mibs --with-pibdir=/usr/share/libsmi/pibs --with-yangdir=/usr/share/libsmi/yang
+make -j "$JOBS"
+make DESTDIR="$1" install

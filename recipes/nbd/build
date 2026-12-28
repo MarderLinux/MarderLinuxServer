@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc14-nbd-client-fix-build.patch"
+patch -Np1 -i "$recipe/skip-manpages-systemd.patch"
+./configure $options --enable-lfs --enable-syslog
+make -j "$JOBS"
+make DESTDIR="$1" install

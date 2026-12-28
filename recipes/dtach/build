@@ -1,0 +1,5 @@
+sed -i 's/^win_change()$/win_change(int)/' attach.c
+./configure $options
+make
+install -D -m 755 dtach "$1/usr/bin/dtach"
+install -D -m 644 dtach.1 "$1/usr/share/man/man1/dtach.1"

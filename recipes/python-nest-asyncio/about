@@ -1,1 +1,1 @@
-nest-asyncio Python package
+Lets asyncio loops run inside of each other

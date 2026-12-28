@@ -1,0 +1,6 @@
+patch
+meson
+ninja
+glib
+gnutls
+pkgconf

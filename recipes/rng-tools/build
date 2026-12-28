@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --disable-silent-rules --with-nistbeacon --without-pkcs11 --with-qrypt --with-rtlsdr --disable-silent-rules --without-nistbeacon --without-pkcs11 --without-qrypt --without-rtlsdr
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,5 @@
+asciidoc
+cmake
+ninja
+openssl
+pkgconf

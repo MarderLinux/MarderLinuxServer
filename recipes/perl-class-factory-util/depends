@@ -1,0 +1,4 @@
+perl
+perl-module-build
+perl-test-pod
+perl-test-pod-coverage

@@ -1,0 +1,6 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R certbot-nginx/src/certbot_nginx "$1$site/"
+mkdir -p "$1$site/certbot_nginx-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: certbot-nginx\nVersion: %s\n' "$version" > "$1$site/certbot_nginx-$version.dist-info/METADATA"
+printf '[certbot.plugins]\nnginx = certbot_nginx._internal.entrypoint:ENTRYPOINT\n' > "$1$site/certbot_nginx-$version.dist-info/entry_points.txt"

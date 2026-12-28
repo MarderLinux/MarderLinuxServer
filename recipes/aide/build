@@ -1,0 +1,3 @@
+./configure $options --with-config-file=/etc/aide.conf
+make -j "$JOBS"
+make DESTDIR="$1" install

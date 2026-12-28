@@ -1,0 +1,8 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install
+if [ -d "$1/usr/share/pkgconfig" ]; then
+    mkdir -p "$1/usr/lib/pkgconfig"
+    mv "$1/usr/share/pkgconfig/"*.pc "$1/usr/lib/pkgconfig/"
+fi

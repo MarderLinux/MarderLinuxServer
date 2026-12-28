@@ -1,0 +1,9 @@
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DAPP_CONFIG_DIRECTORY=/etc/clamav -DDATABASE_DIRECTORY=/var/lib/clamav -DENABLE_SYSTEMD=ON -DSYSTEMD_UNIT_DIR=/usr/lib/systemd/system -DENABLE_TESTS=OFF -DENABLE_MILTER=OFF -DENABLE_EXAMPLES=OFF -DENABLE_DOXYGEN=OFF -DENABLE_JSON_SHARED=ON
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build
+for name in clamd freshclam; do
+	sed 's/^Example/#Example/; s|^#LocalSocket /.*|LocalSocket /run/clamav/clamd.ctl|; s/^#User .*/User clamav/' "$1/etc/clamav/$name.conf.sample" > "$1/etc/clamav/$name.conf"
+done
+mkdir -p "$1/usr/lib/sysusers.d" "$1/usr/lib/tmpfiles.d"
+echo 'u clamav - "Virus scanner" /var/lib/clamav' > "$1/usr/lib/sysusers.d/clamav.conf"
+printf 'd /var/lib/clamav 0755 clamav clamav\nd /run/clamav 0755 clamav clamav\n' > "$1/usr/lib/tmpfiles.d/clamav.conf"

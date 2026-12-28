@@ -1,0 +1,3 @@
+./configure $options --disable-dependency-tracking --enable-silent-rules
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,6 @@
+bzip2
+glibc
+libevent
+openssl
+zlib
+zstd
