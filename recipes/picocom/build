@@ -1,0 +1,4 @@
+make CFLAGS="$CFLAGS -DNO_CUSTOM_BAUD" picocom
+install -Dm755 picocom "$1/usr/bin/picocom"
+ install -Dm644 picocom.1.md "$1/usr/share/doc/picocom/picocom.1.md"
+install -Dm644 bash_completion/picocom "$1/usr/share/bash-completion/completions/picocom"
