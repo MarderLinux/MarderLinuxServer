@@ -1,3 +1,11 @@
+cat > catalog.xml << 'END'
+<?xml version="1.0"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+<rewriteURI uriStartString="http://docbook.sourceforge.net/release/xsl/current/" rewritePrefix="file:///usr/share/xml/docbook/xsl-stylesheets-1.79.2/"/>
+<rewriteSystem systemIdStartString="http://docbook.sourceforge.net/release/xsl/current/" rewritePrefix="file:///usr/share/xml/docbook/xsl-stylesheets-1.79.2/"/>
+</catalog>
+END
+export XML_CATALOG_FILES="$PWD/catalog.xml"
 patch -Np1 -i "$recipe/version.patch"
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
 	-DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TESTING=OFF

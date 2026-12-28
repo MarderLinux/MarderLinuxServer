@@ -1,0 +1,5 @@
+glibc
+gcc-libs
+glib
+json-glib
+libsoup3

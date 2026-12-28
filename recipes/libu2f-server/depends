@@ -1,3 +1,4 @@
 gengetopt
 glibc
 json-c
+openssl

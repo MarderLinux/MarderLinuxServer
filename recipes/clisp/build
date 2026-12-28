@@ -1,3 +1,4 @@
-./configure $options --with-ffcall --with-dynamic-ffi --without-dynamic-modules --disable-mmap
-make -j "$JOBS"
+./configure --prefix=/usr --libdir=/usr/lib --mandir=/usr/share/man --with-ffcall --with-dynamic-ffi --without-dynamic-modules --disable-mmap
+cd src
+make
 make DESTDIR="$1" install

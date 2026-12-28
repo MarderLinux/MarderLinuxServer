@@ -1,0 +1,7 @@
+meson
+ninja
+glib
+gobject-introspection
+bison
+flex
+glib-introspection

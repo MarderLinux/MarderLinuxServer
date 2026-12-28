@@ -5,3 +5,4 @@ nasm
 openssl
 pkgconf
 check
+cmocka

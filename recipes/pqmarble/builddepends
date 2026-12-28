@@ -4,3 +4,8 @@ pkgconf
 vala
 glib-introspection
 gobject-introspection
+gtk4-introspection
+graphene-introspection
+harfbuzz-introspection
+gdk-pixbuf-introspection
+pango-introspection

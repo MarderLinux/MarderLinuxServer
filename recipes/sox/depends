@@ -13,3 +13,6 @@ libsamplerate
 libsndfile
 libvorbis
 opusfile
+libtool
+libpulse
+gcc-libs

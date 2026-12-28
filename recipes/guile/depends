@@ -5,3 +5,5 @@ libffi
 libunistring
 ncurses
 readline
+bash
+libxcrypt

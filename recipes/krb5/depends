@@ -3,3 +3,4 @@ openssl
 libedit
 keyutils
 bash
+e2fsprogs

@@ -1,5 +1,5 @@
 glibc
 jansson
-libevdev
 libmnl
 nftables
+libev

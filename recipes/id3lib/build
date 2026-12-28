@@ -5,6 +5,7 @@ patch -Np1 -i "$recipe/60-id3lib-missing-nullpointer-check.patch"
 patch -Np1 -i "$recipe/61-fix_vbr_stack_smash.patch"
 patch -Np1 -i "$recipe/CVE-2007-4460.patch"
 patch -Np1 -i "$recipe/bool-typedef.patch"
+autoreconf -fi
 ./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install

@@ -1,4 +1,5 @@
 patch -Np1 -i "$recipe/install-all-files-generated-by-doxygen.patch"
+autoreconf -fi
 ./configure $options --disable-werror
 make -j "$JOBS"
 make DESTDIR="$1" install

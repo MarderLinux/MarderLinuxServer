@@ -1,5 +1,5 @@
 cd src
-./configure $options --without-ldap --disable-rpath
+./configure $options --without-ldap --with-system-et --with-system-ss --disable-rpath
 make -j "$JOBS"
 make DESTDIR="$1" install
 if [ -d "$1/usr/sbin" ]; then

@@ -5,3 +5,5 @@ glibc
 libdvdread
 libpng
 libxml2
+bash
+fontconfig

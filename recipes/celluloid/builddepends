@@ -5,3 +5,4 @@ gettext
 gtk4
 libadwaita
 mpv
+wayland-protocols
