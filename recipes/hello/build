@@ -1,0 +1,4 @@
+sed -i -E '/_GL_EXTERN_C/ s/\b(bsearch|memchr|strchr|strrchr|strpbrk|strstr|wmemchr|wcschr|wcsrchr|wcspbrk|wcsstr)\s*\(/(\1) (/g' lib/string.in.h lib/wchar.in.h lib/stdlib.in.h
+./configure $options
+make
+make DESTDIR="$1" install
