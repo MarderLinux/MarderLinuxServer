@@ -4,4 +4,4 @@ failed at: packages for building
 
 == check of the recipe
 == packages for building
-python-jsonschema is not installed
+python-jupyter-server is not installed

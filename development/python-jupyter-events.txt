@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 0.12.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-jsonschema is not installed
+package: python-jupyter-events-0.12.1-1-x86_64.emperor.tar.zst, 16091 bytes, 24 files
+program: /usr/bin/jupyter-events --version gives 1: Traceback (most recent call last):

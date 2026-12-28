@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 0.11.0-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-jupyter-client is not installed
+package: python-nbclient-0.11.0-1-any.emperor.tar.zst, 22518 bytes, 18 files
+program: /usr/bin/jupyter-execute --version gives 0: 0.11.0

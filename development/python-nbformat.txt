@@ -1,7 +1,4 @@
-status: failed
+status: ok
 version: 5.11.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-jsonschema is not installed
+package: python-nbformat-5.11.1-1-any.emperor.tar.zst, 44010 bytes, 58 files
+program: /usr/bin/jupyter-trust --version gives 0: 5.11.1

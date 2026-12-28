@@ -1,3 +1,74 @@
-status: ok
+status: failed
 version: 3.10.9-1
-package: python-matplotlib-3.10.9-1-x86_64.emperor.tar.zst, 31135594 bytes, 3211 files
+failed at: build
+
+== check of the recipe
+== packages for building
+  python-numpy 2.5.5-3
+  python-contourpy 1.4.0-2
+  python-cycler 0.12.1-1
+  python-fonttools 4.69.1-1
+  python-kiwisolver 1.5.1-1
+  libjpeg-turbo 3.2.2-1
+  libpng 1.6.59-2
+  freetype 2.15.0-1
+  libtiff 4.7.2-1
+  libwebp 1.6.0-2
+  python-pillow 13.0.0-3
+  python-pyparsing 3.3.4-1
+  python-six 1.17.0-2
+  python-tzdata 2026.6-1
+  python-dateutil 4.0.0-1
+  qhull 2020.2-1
+  python-setuptools 84.0.0-4
+  python-pybind11 3.0.4-3
+18 packages, 17.3 MB to fetch at most
+Fetching python-numpy 2.5.5-3
+Fetching python-contourpy 1.4.0-2
+Fetching python-cycler 0.12.1-1
+Fetching python-fonttools 4.69.1-1
+Fetching python-kiwisolver 1.5.1-1
+Fetching libjpeg-turbo 3.2.2-1
+Fetching libpng 1.6.59-2
+Fetching freetype 2.15.0-1
+Fetching libtiff 4.7.2-1
+Fetching libwebp 1.6.0-2
+Fetching python-pillow 13.0.0-3
+Fetching python-pyparsing 3.3.4-1
+Fetching python-six 1.17.0-2
+Fetching python-tzdata 2026.6-1
+Fetching python-dateutil 4.0.0-1
+Fetching qhull 2020.2-1
+Fetching python-setuptools 84.0.0-4
+Fetching python-pybind11 3.0.4-3
+Installing python-numpy 2.5.5-3
+Installing python-contourpy 1.4.0-2
+Installing python-cycler 0.12.1-1
+Installing python-fonttools 4.69.1-1
+Installing python-kiwisolver 1.5.1-1
+Installing libjpeg-turbo 3.2.2-1
+Installing libpng 1.6.59-2
+Installing freetype 2.15.0-1
+Installing libtiff 4.7.2-1
+Installing libwebp 1.6.0-2
+Installing python-pillow 13.0.0-3
+Installing python-pyparsing 3.3.4-1
+Installing python-six 1.17.0-2
+Installing python-tzdata 2026.6-1
+Installing python-dateutil 4.0.0-1
+Installing qhull 2020.2-1
+Installing python-setuptools 84.0.0-4
+Installing python-pybind11 3.0.4-3
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/python-matplotlib/build
+Build dir: /build/work/python-matplotlib/build/build
+Build type: native build
+Program python3 found: YES 3.14.11 (/usr/bin/python3) 3.14.11
+
+meson.build:4:11: ERROR: Command `/usr/bin/python3 -m setuptools_scm` failed with status 1.
+
+A full log can be found at /build/work/python-matplotlib/build/build/meson-logs/meson-log.txt
+emperor-build: python-matplotlib: build failed

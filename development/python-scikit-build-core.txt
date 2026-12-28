@@ -1,7 +1,5 @@
-status: failed
+status: ok
 version: 1.2.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-hatchling is not installed
+package: python-scikit-build-core-1.2.1-1-x86_64.emperor.tar.zst, 215849 bytes, 145 files
+program: /usr/bin/scikit-build --version gives 2: usage: scikit-build [-h] {build,builder,file-api,init,settings} ...
+program: /usr/bin/scikit-build-core --version gives 2: usage: scikit-build [-h] {build,builder,file-api,init,settings} ...

@@ -1,7 +1,6 @@
-status: failed
+status: ok
 version: 8.10.0-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-jupyter-core is not installed
+package: python-jupyter-client-8.10.0-2-any.emperor.tar.zst, 84651 bytes, 50 files
+program: /usr/bin/jupyter-kernel --version gives 0: 8.10.0
+program: /usr/bin/jupyter-kernelspec --version gives 0: 8.10.0
+program: /usr/bin/jupyter-run --version gives 0: 8.10.0
