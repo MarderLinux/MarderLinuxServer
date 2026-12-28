@@ -1,0 +1,4 @@
+status: ok
+version: 1.3.4.20260302-1
+package: mawk-1.3.4.20260302-1-x86_64.emperor.tar.zst, 123191 bytes, 5 files
+program: /usr/bin/mawk --version gives 0: mawk 1.3.4 20260302

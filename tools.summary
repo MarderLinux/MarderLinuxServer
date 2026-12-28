@@ -1,9 +1,10 @@
-commit b8d2151335ce63a58b2f92b27e892c15b2164e11
-ok 215, failed 3
+commit 0aeefd57645d0aa369c4a3100594ca900eab4b65
+ok 218, failed 4
 
+failed jdupes 1.31.3-1 failed at: packages for building
 failed libbsd 0.12.2-1 failed at: packages for building
+failed libjodycode 4.3.1-1 failed at: build
 failed python-pygments 2.21.1-2 failed at: packages for building
-failed zip 3.0-4 failed at: build
 ok 64tass 1.60.3243-1 
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
@@ -59,6 +60,7 @@ ok eza 0.23.5-2
 ok fdupes 2.4.0-1 
 ok fio 3.43-3 
 ok fortune 0.1-3 
+ok fortune-mod 3.24.0-1 
 ok fzf 0.76.0-1 
 ok fzy 1.1-1 
 ok gc 8.2.12-1 
@@ -99,6 +101,7 @@ ok libmd 1.3.0-1
 ok libtermkey 0.22-1 
 ok libvterm 0.3.3-1 
 ok libx86emu 3.7-2 
+ok lndir 1.0.6-1 
 ok lrzip 0.660-2 
 ok lshw 02.20-2 
 ok ltrace 0.7.3-1 
@@ -110,6 +113,7 @@ ok lzip 1.26-1
 ok lziprecover 1.26-1 
 ok lzlib 1.16-2 
 ok lzop 1.04-1 
+ok mawk 1.3.4.20260302-1 
 ok mbuffer 20251025-1 
 ok mc 4.8.33-2 
 ok minicom 2.11.1-2 

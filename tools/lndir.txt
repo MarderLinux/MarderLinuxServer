@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.6-1
+package: lndir-1.0.6-1-x86_64.emperor.tar.zst, 7918 bytes, 3 files
+program: /usr/bin/lndir --version gives 0: lndir 1.0.6
