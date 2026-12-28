@@ -1,0 +1,5 @@
+for p in sanoid syncoid findoid sleepymutex; do
+    install -Dm755 "$p" "$1/usr/bin/$p"
+done
+install -Dm644 sanoid.conf "$1/etc/sanoid/sanoid.conf"
+install -Dm644 sanoid.defaults.conf "$1/etc/sanoid/sanoid.defaults.conf"
