@@ -1,124 +1,124 @@
 status: failed
-version: 0.12.0-1
+version: 0.12.0-2
 failed at: build
 
-      -e 's/@''GNULIB_WCTYPE''@/0/g' \
-      -e 's/@''GNULIB_ISWCTYPE''@/0/g' \
-      -e 's/@''GNULIB_WCTRANS''@/0/g' \
-      -e 's/@''GNULIB_TOWCTRANS''@/0/g' \
-      -e 's/@''HAVE_ISWBLANK''@/1/g' \
-      -e 's/@''HAVE_ISWCNTRL''@/1/g' \
-      -e 's/@''HAVE_WCTYPE_T''@/1/g' \
-      -e 's/@''HAVE_WCTRANS_T''@/1/g' \
-      -e 's/@''HAVE_WINT_T''@/1/g' \
-      -e 's/@''REPLACE_ISWBLANK''@/0/g' \
-      -e 's/@''REPLACE_ISWCNTRL''@/0/g' \
-      -e 's/@''REPLACE_TOWLOWER''@/0/g' \
-      -e '/definitions of _GL_FUNCDECL_RPL/r c++defs.h' \
-      -e '/definition of _GL_WARN_ON_USE/r warn-on-use.h' \
-      < ./wctype.in.h; \
-} > wctype.h-t && \
-mv wctype.h-t wctype.h
-make  all-recursive
+installing da.gmo as /build/work/renameutils/stage/usr/share/locale/da/LC_MESSAGES/renameutils-gnulib.mo
+installing de.gmo as /build/work/renameutils/stage/usr/share/locale/de/LC_MESSAGES/renameutils-gnulib.mo
+installing el.gmo as /build/work/renameutils/stage/usr/share/locale/el/LC_MESSAGES/renameutils-gnulib.mo
+installing es.gmo as /build/work/renameutils/stage/usr/share/locale/es/LC_MESSAGES/renameutils-gnulib.mo
+installing et.gmo as /build/work/renameutils/stage/usr/share/locale/et/LC_MESSAGES/renameutils-gnulib.mo
+installing eu.gmo as /build/work/renameutils/stage/usr/share/locale/eu/LC_MESSAGES/renameutils-gnulib.mo
+installing fi.gmo as /build/work/renameutils/stage/usr/share/locale/fi/LC_MESSAGES/renameutils-gnulib.mo
+installing fr.gmo as /build/work/renameutils/stage/usr/share/locale/fr/LC_MESSAGES/renameutils-gnulib.mo
+installing ga.gmo as /build/work/renameutils/stage/usr/share/locale/ga/LC_MESSAGES/renameutils-gnulib.mo
+installing gl.gmo as /build/work/renameutils/stage/usr/share/locale/gl/LC_MESSAGES/renameutils-gnulib.mo
+installing hu.gmo as /build/work/renameutils/stage/usr/share/locale/hu/LC_MESSAGES/renameutils-gnulib.mo
+installing it.gmo as /build/work/renameutils/stage/usr/share/locale/it/LC_MESSAGES/renameutils-gnulib.mo
+installing ja.gmo as /build/work/renameutils/stage/usr/share/locale/ja/LC_MESSAGES/renameutils-gnulib.mo
+installing ko.gmo as /build/work/renameutils/stage/usr/share/locale/ko/LC_MESSAGES/renameutils-gnulib.mo
+installing ms.gmo as /build/work/renameutils/stage/usr/share/locale/ms/LC_MESSAGES/renameutils-gnulib.mo
+installing nb.gmo as /build/work/renameutils/stage/usr/share/locale/nb/LC_MESSAGES/renameutils-gnulib.mo
+installing nl.gmo as /build/work/renameutils/stage/usr/share/locale/nl/LC_MESSAGES/renameutils-gnulib.mo
+installing pl.gmo as /build/work/renameutils/stage/usr/share/locale/pl/LC_MESSAGES/renameutils-gnulib.mo
+installing pt.gmo as /build/work/renameutils/stage/usr/share/locale/pt/LC_MESSAGES/renameutils-gnulib.mo
+installing pt_BR.gmo as /build/work/renameutils/stage/usr/share/locale/pt_BR/LC_MESSAGES/renameutils-gnulib.mo
+installing ro.gmo as /build/work/renameutils/stage/usr/share/locale/ro/LC_MESSAGES/renameutils-gnulib.mo
+installing ru.gmo as /build/work/renameutils/stage/usr/share/locale/ru/LC_MESSAGES/renameutils-gnulib.mo
+installing rw.gmo as /build/work/renameutils/stage/usr/share/locale/rw/LC_MESSAGES/renameutils-gnulib.mo
+installing sk.gmo as /build/work/renameutils/stage/usr/share/locale/sk/LC_MESSAGES/renameutils-gnulib.mo
+installing sl.gmo as /build/work/renameutils/stage/usr/share/locale/sl/LC_MESSAGES/renameutils-gnulib.mo
+installing sv.gmo as /build/work/renameutils/stage/usr/share/locale/sv/LC_MESSAGES/renameutils-gnulib.mo
+installing tr.gmo as /build/work/renameutils/stage/usr/share/locale/tr/LC_MESSAGES/renameutils-gnulib.mo
+installing uk.gmo as /build/work/renameutils/stage/usr/share/locale/uk/LC_MESSAGES/renameutils-gnulib.mo
+installing vi.gmo as /build/work/renameutils/stage/usr/share/locale/vi/LC_MESSAGES/renameutils-gnulib.mo
+installing zh_CN.gmo as /build/work/renameutils/stage/usr/share/locale/zh_CN/LC_MESSAGES/renameutils-gnulib.mo
+installing zh_TW.gmo as /build/work/renameutils/stage/usr/share/locale/zh_TW/LC_MESSAGES/renameutils-gnulib.mo
+if test "renameutils" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/renameutils/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin    Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/renameutils/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/renameutils/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/build/work/renameutils/build/gnulib-po'
+Making install in gnulib-lib
+make[1]: Entering directory '/build/work/renameutils/build/gnulib-lib'
+make  install-recursive
+make[2]: Entering directory '/build/work/renameutils/build/gnulib-lib'
 make[3]: Entering directory '/build/work/renameutils/build/gnulib-lib'
 make[4]: Entering directory '/build/work/renameutils/build/gnulib-lib'
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT c-ctype.o -MD -MP -MF .deps/c-ctype.Tpo -c -o c-ctype.o c-ctype.c
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT c-strcasecmp.o -MD -MP -MF .deps/c-strcasecmp.Tpo -c -o c-strcasecmp.o c-strcasecmp.c
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT c-strncasecmp.o -MD -MP -MF .deps/c-strncasecmp.Tpo -c -o c-strncasecmp.o c-strncasecmp.c
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT dirname.o -MD -MP -MF .deps/dirname.Tpo -c -o dirname.o dirname.c
-mv -f .deps/c-strcasecmp.Tpo .deps/c-strcasecmp.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT basename.o -MD -MP -MF .deps/basename.Tpo -c -o basename.o basename.c
-mv -f .deps/dirname.Tpo .deps/dirname.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT dirname-lgpl.o -MD -MP -MF .deps/dirname-lgpl.Tpo -c -o dirname-lgpl.o dirname-lgpl.c
-mv -f .deps/c-strncasecmp.Tpo .deps/c-strncasecmp.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT basename-lgpl.o -MD -MP -MF .deps/basename-lgpl.Tpo -c -o basename-lgpl.o basename-lgpl.c
-mv -f .deps/c-ctype.Tpo .deps/c-ctype.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT stripslash.o -MD -MP -MF .deps/stripslash.Tpo -c -o stripslash.o stripslash.c
-mv -f .deps/basename.Tpo .deps/basename.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT exitfail.o -MD -MP -MF .deps/exitfail.Tpo -c -o exitfail.o exitfail.c
-mv -f .deps/basename-lgpl.Tpo .deps/basename-lgpl.Po
-mv -f .deps/stripslash.Tpo .deps/stripslash.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT fd-hook.o -MD -MP -MF .deps/fd-hook.Tpo -c -o fd-hook.o fd-hook.c
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT localcharset.o -MD -MP -MF .deps/localcharset.Tpo -c -o localcharset.o localcharset.c
-mv -f .deps/dirname-lgpl.Tpo .deps/dirname-lgpl.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT progname.o -MD -MP -MF .deps/progname.Tpo -c -o progname.o progname.c
-mv -f .deps/exitfail.Tpo .deps/exitfail.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT quotearg.o -MD -MP -MF .deps/quotearg.Tpo -c -o quotearg.o quotearg.c
-mv -f .deps/fd-hook.Tpo .deps/fd-hook.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT version-etc.o -MD -MP -MF .deps/version-etc.Tpo -c -o version-etc.o version-etc.c
-mv -f .deps/progname.Tpo .deps/progname.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT xmalloc.o -MD -MP -MF .deps/xmalloc.Tpo -c -o xmalloc.o xmalloc.c
-mv -f .deps/localcharset.Tpo .deps/localcharset.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT xalloc-die.o -MD -MP -MF .deps/xalloc-die.Tpo -c -o xalloc-die.o xalloc-die.c
-mv -f .deps/version-etc.Tpo .deps/version-etc.Po
-mv -f .deps/xmalloc.Tpo .deps/xmalloc.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT xstrndup.o -MD -MP -MF .deps/xstrndup.Tpo -c -o xstrndup.o xstrndup.c
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT xvasprintf.o -MD -MP -MF .deps/xvasprintf.Tpo -c -o xvasprintf.o xvasprintf.c
-mv -f .deps/xstrndup.Tpo .deps/xstrndup.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT xasprintf.o -MD -MP -MF .deps/xasprintf.Tpo -c -o xasprintf.o xasprintf.c
-mv -f .deps/xalloc-die.Tpo .deps/xalloc-die.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT yesno.o -MD -MP -MF .deps/yesno.Tpo -c -o yesno.o yesno.c
-mv -f .deps/xasprintf.Tpo .deps/xasprintf.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT asnprintf.o -MD -MP -MF .deps/asnprintf.Tpo -c -o asnprintf.o asnprintf.c
-mv -f .deps/xvasprintf.Tpo .deps/xvasprintf.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT fcntl.o -MD -MP -MF .deps/fcntl.Tpo -c -o fcntl.o fcntl.c
-mv -f .deps/yesno.Tpo .deps/yesno.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT printf-args.o -MD -MP -MF .deps/printf-args.Tpo -c -o printf-args.o printf-args.c
-mv -f .deps/asnprintf.Tpo .deps/asnprintf.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT printf-parse.o -MD -MP -MF .deps/printf-parse.Tpo -c -o printf-parse.o printf-parse.c
-mv -f .deps/fcntl.Tpo .deps/fcntl.Po
-gcc -DHAVE_CONFIG_H -I. -I..  -DDEFAULT_TEXT_DOMAIN=\"renameutils-gnulib\" -I../intl   -O2 -pipe -MT vasnprintf.o -MD -MP -MF .deps/vasnprintf.Tpo -c -o vasnprintf.o vasnprintf.c
-mv -f .deps/printf-args.Tpo .deps/printf-args.Po
-rm -f t-charset.alias charset.alias && \
-/bin/sh ./config.charset 'x86_64-unknown-linux-gnu' > t-charset.alias && \
-mv t-charset.alias charset.alias
-rm -f t-ref-add.sed ref-add.sed && \
-sed -e '/^#/d' -e 's/@''PACKAGE''@/renameutils/g' ref-add.sin > t-ref-add.sed && \
-mv t-ref-add.sed ref-add.sed
-rm -f t-ref-del.sed ref-del.sed && \
-sed -e '/^#/d' -e 's/@''PACKAGE''@/renameutils/g' ref-del.sin > t-ref-del.sed && \
-mv t-ref-del.sed ref-del.sed
-mv -f .deps/printf-parse.Tpo .deps/printf-parse.Po
-mv -f .deps/quotearg.Tpo .deps/quotearg.Po
-mv -f .deps/vasnprintf.Tpo .deps/vasnprintf.Po
-rm -f libgnu.a
-ar cru libgnu.a c-ctype.o c-strcasecmp.o c-strncasecmp.o dirname.o basename.o dirname-lgpl.o basename-lgpl.o stripslash.o exitfail.o fd-hook.o localcharset.o progname.o quotearg.o version-etc.o xmalloc.o xalloc-die.o xstrndup.o xvasprintf.o xasprintf.o yesno.o asnprintf.o fcntl.o printf-args.o printf-parse.o vasnprintf.o
-ranlib libgnu.a
+if test yes = no; then \
+  case 'linux-gnu' in \
+    darwin[56]*) \
+      need_charset_alias=true ;; \
+    darwin* | cygwin* | mingw* | pw32* | cegcc*) \
+      need_charset_alias=false ;; \
+    *) \
+      need_charset_alias=true ;; \
+  esac ; \
+else \
+  need_charset_alias=false ; \
+fi ; \
+if $need_charset_alias; then \
+  /bin/sh /build/work/renameutils/build/build-aux/install-sh -d /build/work/renameutils/stage/usr/lib ; \
+fi ; \
+if test -f /build/work/renameutils/stage/usr/lib/charset.alias; then \
+  sed -f ref-add.sed /build/work/renameutils/stage/usr/lib/charset.alias > /build/work/renameutils/stage/usr/lib/charset.tmp ; \
+  /usr/bin/install -c -m 644 /build/work/renameutils/stage/usr/lib/charset.tmp /build/work/renameutils/stage/usr/lib/charset.alias ; \
+  rm -f /build/work/renameutils/stage/usr/lib/charset.tmp ; \
+else \
+  if $need_charset_alias; then \
+    sed -f ref-add.sed charset.alias > /build/work/renameutils/stage/usr/lib/charset.tmp ; \
+    /usr/bin/install -c -m 644 /build/work/renameutils/stage/usr/lib/charset.tmp /build/work/renameutils/stage/usr/lib/charset.alias ; \
+    rm -f /build/work/renameutils/stage/usr/lib/charset.tmp ; \
+  fi ; \
+fi
+make[4]: Nothing to be done for 'install-data-am'.
 make[4]: Leaving directory '/build/work/renameutils/build/gnulib-lib'
 make[3]: Leaving directory '/build/work/renameutils/build/gnulib-lib'
 make[2]: Leaving directory '/build/work/renameutils/build/gnulib-lib'
-Making all in src
-make[2]: Entering directory '/build/work/renameutils/build/src'
-Making all in common
+make[1]: Leaving directory '/build/work/renameutils/build/gnulib-lib'
+Making install in src
+make[1]: Entering directory '/build/work/renameutils/build/src'
+Making install in common
+make[2]: Entering directory '/build/work/renameutils/build/src/common'
 make[3]: Entering directory '/build/work/renameutils/build/src/common'
-gcc -DHAVE_CONFIG_H -I. -I../..  -I../../gnulib-lib -I../../gnulib-lib  -Wall -O2 -pipe -MT error.o -MD -MP -MF .deps/error.Tpo -c -o error.o error.c
-gcc -DHAVE_CONFIG_H -I. -I../..  -I../../gnulib-lib -I../../gnulib-lib  -Wall -O2 -pipe -MT hmap.o -MD -MP -MF .deps/hmap.Tpo -c -o hmap.o hmap.c
-gcc -DHAVE_CONFIG_H -I. -I../..  -I../../gnulib-lib -I../../gnulib-lib  -Wall -O2 -pipe -MT io-utils.o -MD -MP -MF .deps/io-utils.Tpo -c -o io-utils.o io-utils.c
-gcc -DHAVE_CONFIG_H -I. -I../..  -I../../gnulib-lib -I../../gnulib-lib  -Wall -O2 -pipe -MT intutil.o -MD -MP -MF .deps/intutil.Tpo -c -o intutil.o intutil.c
-hmap.c: In function 'hmap_foreach_value':
-hmap.c:374:13: error: too many arguments to function 'iterator'; expected 0, have 1
-  374 |             iterator(entry->value);
-      |             ^~~~~~~~ ~~~~~~~~~~~~
-hmap.c: In function 'hmap_foreach_key':
-hmap.c:389:13: error: too many arguments to function 'iterator'; expected 0, have 1
-  389 |             iterator(entry->key);
-      |             ^~~~~~~~ ~~~~~~~~~~
-error.c: In function 'free_error':
-error.c:80:53: warning: pointer 'hdr' used after 'free' [-Wuse-after-free=]
-   80 |         for (hdr = message_header; hdr != NULL; hdr = hdr->old) {
-      |                                                 ~~~~^~~~~~~~~~
-error.c:82:17: note: call to 'free' here
-   82 |                 free(hdr);
-      |                 ^~~~~~~~~
-make[3]: *** [Makefile:1061: hmap.o] Error 1
-make[3]: *** Waiting for unfinished jobs....
-mv -f .deps/intutil.Tpo .deps/intutil.Po
-mv -f .deps/error.Tpo .deps/error.Po
-mv -f .deps/io-utils.Tpo .deps/io-utils.Po
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
 make[3]: Leaving directory '/build/work/renameutils/build/src/common'
-make[2]: *** [Makefile:1249: all-recursive] Error 1
+make[2]: Leaving directory '/build/work/renameutils/build/src/common'
+Making install in editformats
+make[2]: Entering directory '/build/work/renameutils/build/src/editformats'
+make[3]: Entering directory '/build/work/renameutils/build/src/editformats'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/renameutils/build/src/editformats'
+make[2]: Leaving directory '/build/work/renameutils/build/src/editformats'
+make[2]: Entering directory '/build/work/renameutils/build/src'
+make[3]: Entering directory '/build/work/renameutils/build/src'
+test -z "/usr/bin" || /usr/bin/mkdir -p "/build/work/renameutils/stage/usr/bin"
+/usr/bin/mkdir -p /build/work/renameutils/stage(indir)
+/usr/bin/mkdir -p /build/work/renameutils/stage/usr/share/man/man1
+test -z "/usr/share/man/man1" || /usr/bin/mkdir -p "/build/work/renameutils/stage/usr/share/man/man1"
+/bin/sh: -c: line 1: syntax error near unexpected token `('
+/bin/sh: -c: line 1: `/usr/bin/mkdir -p /build/work/renameutils/stage(indir)'
+make[3]: *** [Makefile:1580: install-exec-local] Error 2
+make[3]: *** Waiting for unfinished jobs....
+ln -s qcmd.1 /build/work/renameutils/stage/usr/share/man/man1/qmv.1
+ln -s qcmd.1 /build/work/renameutils/stage/usr/share/man/man1/qcp.1
+  /usr/bin/install -c qcmd icmd deurlname '/build/work/renameutils/stage/usr/bin'
+ln -s icmd.1 /build/work/renameutils/stage/usr/share/man/man1/imv.1
+ /usr/bin/install -c -m 644 qcmd.1 icmd.1 deurlname.1 '/build/work/renameutils/stage/usr/share/man/man1'
+ln -s icmd.1 /build/work/renameutils/stage/usr/share/man/man1/icp.1
+make[3]: Leaving directory '/build/work/renameutils/build/src'
+make[2]: *** [Makefile:1462: install-am] Error 2
 make[2]: Leaving directory '/build/work/renameutils/build/src'
-make[1]: *** [Makefile:1088: all-recursive] Error 1
-make[1]: Leaving directory '/build/work/renameutils/build'
-make: *** [Makefile:1024: all] Error 2
+make[1]: *** [Makefile:1249: install-recursive] Error 1
+make[1]: Leaving directory '/build/work/renameutils/build/src'
+make: *** [Makefile:1088: install-recursive] Error 1
 emperor-build: renameutils: build failed

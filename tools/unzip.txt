@@ -1,124 +1,124 @@
 status: failed
-version: 6.0-1
+version: 6.0-2
 failed at: build
 
-      |               ^~~~~~
-In file included from unzpriv.h:561,
-                 from unzip.h:718,
-                 from zip.h:18,
-                 from crc32.c:24:
-unix/unxcfg.h:120:15: error: conflicting types for 'gmtime'; have 'struct tm *(void)'
-  120 |    struct tm *gmtime(), *localtime();
-      |               ^~~~~~
-In file included from unzpriv.h:561,
-                 from unzip.h:718,
-                 from unzip.c:68:
-unix/unxcfg.h:120:15: error: conflicting types for 'gmtime'; have 'struct tm *(void)'
-  120 |    struct tm *gmtime(), *localtime();
-      |               ^~~~~~
-In file included from unzpriv.h:561,
-                 from unzip.h:718,
-                 from zip.h:18,
-                 from crypt.c:33:
-unix/unxcfg.h:120:15: error: conflicting types for 'gmtime'; have 'struct tm *(void)'
-  120 |    struct tm *gmtime(), *localtime();
-      |               ^~~~~~
-In file included from unix/unxcfg.h:119:
-/usr/include/time.h:141:19: note: previous declaration of 'gmtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
-  141 | extern struct tm *gmtime (const time_t *__timer) __THROW;
-      |                   ^~~~~~
-In file included from unix/unxcfg.h:119:
-/usr/include/time.h:141:19: note: previous declaration of 'gmtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
-  141 | extern struct tm *gmtime (const time_t *__timer) __THROW;
-      |                   ^~~~~~
-In file included from unix/unxcfg.h:119:
-/usr/include/time.h:141:19: note: previous declaration of 'gmtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
-  141 | extern struct tm *gmtime (const time_t *__timer) __THROW;
-      |                   ^~~~~~
-In file included from unix/unxcfg.h:119:
-/usr/include/time.h:141:19: note: previous declaration of 'gmtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
-  141 | extern struct tm *gmtime (const time_t *__timer) __THROW;
-      |                   ^~~~~~
-unix/unxcfg.h:120:26: error: conflicting types for 'localtime'; have 'struct tm *(void)'
-  120 |    struct tm *gmtime(), *localtime();
-      |                          ^~~~~~~~~
-/usr/include/time.h:145:19: note: previous declaration of 'localtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
-  145 | extern struct tm *localtime (const time_t *__timer) __THROW;
-      |                   ^~~~~~~~~
-unix/unxcfg.h:120:26: error: conflicting types for 'localtime'; have 'struct tm *(void)'
-  120 |    struct tm *gmtime(), *localtime();
-      |                          ^~~~~~~~~
-unix/unxcfg.h:120:26: error: conflicting types for 'localtime'; have 'struct tm *(void)'
-  120 |    struct tm *gmtime(), *localtime();
-      |                          ^~~~~~~~~
-unix/unxcfg.h:120:26: error: conflicting types for 'localtime'; have 'struct tm *(void)'
-  120 |    struct tm *gmtime(), *localtime();
-      |                          ^~~~~~~~~
-/usr/include/time.h:145:19: note: previous declaration of 'localtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
-  145 | extern struct tm *localtime (const time_t *__timer) __THROW;
-      |                   ^~~~~~~~~
-/usr/include/time.h:145:19: note: previous declaration of 'localtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
-  145 | extern struct tm *localtime (const time_t *__timer) __THROW;
-      |                   ^~~~~~~~~
-/usr/include/time.h:145:19: note: previous declaration of 'localtime' with type 'struct tm *(const time_t *)' {aka 'struct tm *(const long int *)'}
-  145 | extern struct tm *localtime (const time_t *__timer) __THROW;
-      |                   ^~~~~~~~~
-envargs.c: In function 'envargs':
-envargs.c:49:5: warning: old-style function definition [-Wold-style-definition]
-   49 | int envargs(Pargc, Pargv, envstr, envstr2)
-      |     ^~~~~~~
-crypt.c: In function 'update_keys':
-crypt.c:163:5: warning: old-style function definition [-Wold-style-definition]
-  163 | int update_keys(__G__ c)
-      |     ^~~~~~~~~~~
-crc32.c: In function 'crc32':
-crypt.c: In function 'init_keys':
-crypt.c:183:6: warning: old-style function definition [-Wold-style-definition]
-  183 | void init_keys(__G__ passwd)
-      |      ^~~~~~~~~
-crc32.c:680:5: warning: old-style function definition [-Wold-style-definition]
-  680 | ulg crc32(crc, buf, len)
-      |     ^~~~~
-envargs.c: In function 'count_args':
-envargs.c:179:12: warning: old-style function definition [-Wold-style-definition]
-  179 | static int count_args(s)
-      |            ^~~~~~~~~~
-crypt.c: In function 'decrypt':
-crypt.c:453:5: warning: old-style function definition [-Wold-style-definition]
-  453 | int decrypt(__G__ passwrd)
-      |     ^~~~~~~
-unzip.c: In function 'main':
-unzpriv.h:1038:17: warning: old-style function definition [-Wold-style-definition]
- 1038 | #  define MAIN  main
-      |                 ^~~~
-unzip.c:714:5: note: in expansion of macro 'MAIN'
-  714 | int MAIN(argc, argv)   /* return PK-type error code (except under VMS) */
-      |     ^~~~
-crypt.c: In function 'testp':
-unzip.c: In function 'unzip':
-crypt.c:529:11: warning: old-style function definition [-Wold-style-definition]
-  529 | local int testp(__G__ h)
-      |           ^~~~~
-unzip.c:733:5: warning: old-style function definition [-Wold-style-definition]
-  733 | int unzip(__G__ argc, argv)
-      |     ^~~~~
-crypt.c: In function 'testkey':
-crypt.c:584:11: warning: old-style function definition [-Wold-style-definition]
-  584 | local int testkey(__G__ h, key)
-      |           ^~~~~~~
-unzip.c: In function 'uz_opts':
-unzip.c:1327:5: warning: old-style function definition [-Wold-style-definition]
- 1327 | int uz_opts(__G__ pargc, pargv)
-      |     ^~~~~~~
-unzip.c: In function 'usage':
-make[1]: *** [unix/Makefile:234: crc32.o] Error 1
+Check for MBCS mbschr
+Check for MBCS mbsrchr
+Check for valloc
+Check for /usr/local/bin and /usr/local/man
+Checking for OS specialties
+Check for symbolic links
+Check bzip2 support
+  Check for bzip2 sources in unzip's bzip2 subdirectory
+-- bzip2 sources not found - no bzip2 support
+eval make -f unix/Makefile unzips ACONF_DEP=flags `cat flags`
+make[1]: Entering directory '/build/work/unzip/build'
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  unzip.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  crc32.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  crypt.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  envargs.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  explode.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  extract.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  fileio.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  globals.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  inflate.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  list.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  match.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  process.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  ttyio.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  ubz2err.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  unreduce.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  unshrink.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  zipinfo.c
+gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  unix/unix.c
+unix/unix.c:132:14: error: conflicting types for 'DIR'; have 'FILE'
+  132 | typedef FILE DIR;
+      |              ^~~
+In file included from unix/unix.c:56:
+/usr/include/dirent.h:127:28: note: previous declaration of 'DIR' with type 'DIR'
+  127 | typedef struct __dirstream DIR;
+      |                            ^~~
+unix/unix.c:136:6: error: expected ';' before 'DIR'
+  136 | } DIR
+      |      ^
+      |      ;
+  137 | DIR *opendir OF((ZCONST char *dirspec));
+      | ~~~   
+unix/unix.c:137:6: error: conflicting types for 'opendir'; have 'DIR *(const char *)' {aka 'FILE *(const char *)'}
+  137 | DIR *opendir OF((ZCONST char *dirspec));
+      |      ^~~~~~~
+/usr/include/dirent.h:141:13: note: previous declaration of 'opendir' with type 'DIR *(const char *)'
+  141 | extern DIR *opendir (const char *__name) __nonnull ((1))
+      |             ^~~~~~~
+unix/unix.c:138:6: error: conflicting types for 'closedir'; have 'void(DIR *)' {aka 'void(FILE *)'}
+  138 | void closedir OF((DIR *dirp));
+      |      ^~~~~~~~
+/usr/include/dirent.h:134:12: note: previous declaration of 'closedir' with type 'int(DIR *)'
+  134 | extern int closedir (DIR *__dirp) __nonnull ((1));
+      |            ^~~~~~~~
+unix/unix.c:139:16: error: conflicting types for 'readdir'; have 'struct dirent *(DIR *)' {aka 'struct dirent *(FILE *)'}
+  139 | struct dirent *readdir OF((DIR *dirp));
+      |                ^~~~~~~
+In file included from /usr/include/features.h:540,
+                 from /usr/include/sys/types.h:25,
+                 from ./unix/unxcfg.h:53,
+                 from ./unzpriv.h:561,
+                 from ./unzip.h:718,
+                 from unix/unix.c:31:
+/usr/include/dirent.h:167:23: note: previous declaration of 'readdir' with type 'struct dirent *(DIR *)'
+  167 | extern struct dirent *__REDIRECT (readdir, (DIR *__dirp), readdir64)
+      |                       ^~~~~~~~~~
+unix/unix.c:130:34: error: expected ')' before string constant
+  130 | #define opendir(path) fopen(path,"r")
+      |                                  ^~~
+unix/unix.c:141:6: note: in expansion of macro 'opendir'
+  141 | DIR *opendir(dirspec)
+      |      ^~~~~~~
+unix/unix.c:143:1: error: expected identifier or '(' before '{' token
+  143 | {
+      | ^
+unix/unix.c:131:23: error: conflicting types for 'fclose'; have 'void()'
+  131 | #define closedir(dir) fclose(dir)
+      |                       ^~~~~~
+unix/unix.c:155:6: note: in expansion of macro 'closedir'
+  155 | void closedir(dirp)
+      |      ^~~~~~~~
+In file included from ./unzpriv.h:634:
+/usr/include/stdio.h:191:12: note: previous declaration of 'fclose' with type 'int(FILE *)'
+  191 | extern int fclose (FILE *__stream) __nonnull ((1));
+      |            ^~~~~~
+unix/unix.c: In function 'fclose':
+unix/unix.c:158:16: error: 'DIR' {aka 'FILE'} has no member named 'dirhandle'
+  158 |     fclose(dirp->dirhandle);
+      |                ^~
+unix/unix.c: At top level:
+unix/unix.c:166:16: error: conflicting types for 'readdir'; have 'struct dirent *(DIR *)' {aka 'struct dirent *(FILE *)'}
+  166 | struct dirent *readdir(dirp)
+      |                ^~~~~~~
+/usr/include/dirent.h:167:23: note: previous declaration of 'readdir' with type 'struct dirent *(DIR *)'
+  167 | extern struct dirent *__REDIRECT (readdir, (DIR *__dirp), readdir64)
+      |                       ^~~~~~~~~~
+unix/unix.c: In function 'readdir':
+unix/unix.c:167:10: error: argument 'dirp' doesn't match prototype
+  167 |     DIR *dirp;
+      |          ^~~~
+/usr/include/dirent.h:167:23: error: prototype declaration
+  167 | extern struct dirent *__REDIRECT (readdir, (DIR *__dirp), readdir64)
+      |                       ^~~~~~~~~~
+unix/unix.c:174:25: error: 'DIR' {aka 'FILE'} has no member named 'entry'
+  174 |         if (fread(&(dirp->entry), sizeof (struct dirent), 1,
+      |                         ^~
+unix/unix.c:175:23: error: 'DIR' {aka 'FILE'} has no member named 'dirhandle'
+  175 |                   dirp->dirhandle) == 0)
+      |                       ^~
+unix/unix.c:177:23: error: 'DIR' {aka 'FILE'} has no member named 'entry'
+  177 |         else if ((dirp->entry).d_ino)
+      |                       ^~
+unix/unix.c:178:26: error: 'DIR' {aka 'FILE'} has no member named 'entry'
+  178 |             return &(dirp->entry);
+      |                          ^~
+make[1]: *** [unix/Makefile:403: unix.o] Error 1
 make[1]: *** Waiting for unfinished jobs....
-unzip.c:2009:5: warning: old-style function definition [-Wold-style-definition]
- 2009 | int usage(__G__ error)   /* return PK-type error code */
-      |     ^~~~~
-make[1]: *** [unix/Makefile:234: envargs.o] Error 1
-make[1]: *** [unix/Makefile:234: crypt.o] Error 1
-make[1]: *** [unix/Makefile:234: unzip.o] Error 1
 make[1]: Leaving directory '/build/work/unzip/build'
 make: *** [unix/Makefile:544: generic] Error 2
 emperor-build: unzip: build failed
