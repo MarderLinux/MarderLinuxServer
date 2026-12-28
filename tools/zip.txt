@@ -1,7 +1,124 @@
 status: failed
-version: 3.0-2
-failed at: packages for building
+version: 3.0-3
+failed at: build
 
-== check of the recipe
-== packages for building
-unzip is not installed
+zip.h:727:10: error: conflicting types for 'memcpy'; have 'char *(char *, char *, unsigned int)'
+  727 |    char *memcpy OF((char *, char *, unsigned int));
+      |          ^~~~~~
+/usr/include/string.h:47:14: note: previous declaration of 'memcpy' with type 'void *(void *, const void *, long unsigned int)'
+   47 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |              ^~~~~~
+zip.h:728:8: error: conflicting types for 'memcmp'; have 'int(char *, char *, unsigned int)'
+  728 |    int memcmp OF((char *, char *, unsigned int));
+      |        ^~~~~~
+/usr/include/string.h:75:12: note: previous declaration of 'memcmp' with type 'int(const void *, const void *, long unsigned int)'
+   75 | extern int memcmp (const void *__s1, const void *__s2, size_t __n)
+      |            ^~~~~~
+In file included from zip.c:16:
+zip.h:726:10: error: conflicting types for 'memset'; have 'char *(char *, int,  unsigned int)'
+  726 |    char *memset OF((char *, int, unsigned int));
+      |          ^~~~~~
+In file included from tailor.h:238,
+                 from zip.h:88:
+/usr/include/string.h:65:14: note: previous declaration of 'memset' with type 'void *(void *, int,  long unsigned int)'
+   65 | extern void *memset (void *__s, int __c, size_t __n) __THROW __nonnull ((1));
+      |              ^~~~~~
+zip.h:727:10: error: conflicting types for 'memcpy'; have 'char *(char *, char *, unsigned int)'
+  727 |    char *memcpy OF((char *, char *, unsigned int));
+      |          ^~~~~~
+/usr/include/string.h:47:14: note: previous declaration of 'memcpy' with type 'void *(void *, const void *, long unsigned int)'
+   47 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |              ^~~~~~
+In file included from fileio.c:16:
+zip.h:726:10: error: conflicting types for 'memset'; have 'char *(char *, int,  unsigned int)'
+  726 |    char *memset OF((char *, int, unsigned int));
+      |          ^~~~~~
+zip.h:728:8: error: conflicting types for 'memcmp'; have 'int(char *, char *, unsigned int)'
+  728 |    int memcmp OF((char *, char *, unsigned int));
+      |        ^~~~~~
+/usr/include/string.h:75:12: note: previous declaration of 'memcmp' with type 'int(const void *, const void *, long unsigned int)'
+   75 | extern int memcmp (const void *__s1, const void *__s2, size_t __n)
+      |            ^~~~~~
+In file included from tailor.h:238,
+                 from zip.h:88:
+/usr/include/string.h:65:14: note: previous declaration of 'memset' with type 'void *(void *, int,  long unsigned int)'
+   65 | extern void *memset (void *__s, int __c, size_t __n) __THROW __nonnull ((1));
+      |              ^~~~~~
+zip.h:727:10: error: conflicting types for 'memcpy'; have 'char *(char *, char *, unsigned int)'
+  727 |    char *memcpy OF((char *, char *, unsigned int));
+      |          ^~~~~~
+/usr/include/string.h:47:14: note: previous declaration of 'memcpy' with type 'void *(void *, const void *, long unsigned int)'
+   47 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |              ^~~~~~
+zip.h:728:8: error: conflicting types for 'memcmp'; have 'int(char *, char *, unsigned int)'
+  728 |    int memcmp OF((char *, char *, unsigned int));
+      |        ^~~~~~
+In file included from zipup.c:21:
+zip.h:726:10: error: conflicting types for 'memset'; have 'char *(char *, int,  unsigned int)'
+  726 |    char *memset OF((char *, int, unsigned int));
+      |          ^~~~~~
+/usr/include/string.h:75:12: note: previous declaration of 'memcmp' with type 'int(const void *, const void *, long unsigned int)'
+   75 | extern int memcmp (const void *__s1, const void *__s2, size_t __n)
+      |            ^~~~~~
+In file included from tailor.h:238,
+                 from zip.h:88:
+/usr/include/string.h:65:14: note: previous declaration of 'memset' with type 'void *(void *, int,  long unsigned int)'
+   65 | extern void *memset (void *__s, int __c, size_t __n) __THROW __nonnull ((1));
+      |              ^~~~~~
+zip.h:727:10: error: conflicting types for 'memcpy'; have 'char *(char *, char *, unsigned int)'
+  727 |    char *memcpy OF((char *, char *, unsigned int));
+      |          ^~~~~~
+/usr/include/string.h:47:14: note: previous declaration of 'memcpy' with type 'void *(void *, const void *, long unsigned int)'
+   47 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |              ^~~~~~
+zip.h:728:8: error: conflicting types for 'memcmp'; have 'int(char *, char *, unsigned int)'
+  728 |    int memcmp OF((char *, char *, unsigned int));
+      |        ^~~~~~
+/usr/include/string.h:75:12: note: previous declaration of 'memcmp' with type 'int(const void *, const void *, long unsigned int)'
+   75 | extern int memcmp (const void *__s1, const void *__s2, size_t __n)
+      |            ^~~~~~
+fileio.c:1959:1: error: conflicting types for 'memset'; have 'char *(char *, int,  unsigned int)'
+ 1959 | memset(buf, init, len)
+      | ^~~~~~
+/usr/include/string.h:65:14: note: previous declaration of 'memset' with type 'void *(void *, int,  long unsigned int)'
+   65 | extern void *memset (void *__s, int __c, size_t __n) __THROW __nonnull ((1));
+      |              ^~~~~~
+fileio.c:1977:1: error: conflicting types for 'memcpy'; have 'char *(char *, char *, unsigned int)'
+ 1977 | memcpy(dst,src,len)             /* v2.0f */
+      | ^~~~~~
+/usr/include/string.h:47:14: note: previous declaration of 'memcpy' with type 'void *(void *, const void *, long unsigned int)'
+   47 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |              ^~~~~~
+fileio.c:1995:1: error: conflicting types for 'memcmp'; have 'int(char *, char *, unsigned int)'
+ 1995 | memcmp(b1,b2,len)                     /* jpd@usl.edu -- 11/16/90 */
+      | ^~~~~~
+/usr/include/string.h:75:12: note: previous declaration of 'memcmp' with type 'int(const void *, const void *, long unsigned int)'
+   75 | extern int memcmp (const void *__s1, const void *__s2, size_t __n)
+      |            ^~~~~~
+fileio.c: In function 'memcmp':
+fileio.c:1996:16: error: argument 'b1' doesn't match prototype
+ 1996 | register char *b1, *b2;
+      |                ^~
+/usr/include/string.h:75:12: error: prototype declaration
+   75 | extern int memcmp (const void *__s1, const void *__s2, size_t __n)
+      |            ^~~~~~
+fileio.c:1996:21: error: argument 'b2' doesn't match prototype
+ 1996 | register char *b1, *b2;
+      |                     ^~
+/usr/include/string.h:75:12: error: prototype declaration
+   75 | extern int memcmp (const void *__s1, const void *__s2, size_t __n)
+      |            ^~~~~~
+fileio.c:1997:23: error: argument 'len' doesn't match prototype
+ 1997 | register unsigned int len;
+      |                       ^~~
+/usr/include/string.h:75:12: error: prototype declaration
+   75 | extern int memcmp (const void *__s1, const void *__s2, size_t __n)
+      |            ^~~~~~
+make[1]: *** [unix/Makefile:86: zipup.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+make[1]: *** [unix/Makefile:86: zip.o] Error 1
+make[1]: *** [unix/Makefile:86: fileio.o] Error 1
+make[1]: *** [unix/Makefile:86: zipfile.o] Error 1
+make[1]: Leaving directory '/build/work/zip/build'
+make: *** [unix/Makefile:202: generic] Error 2
+emperor-build: zip: build failed

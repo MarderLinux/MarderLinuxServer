@@ -1,124 +1,124 @@
 status: failed
-version: 6.0-2
-failed at: build
+version: 6.0-3
+failed at: test in a clean system
 
-Check for MBCS mbschr
-Check for MBCS mbsrchr
-Check for valloc
-Check for /usr/local/bin and /usr/local/man
-Checking for OS specialties
-Check for symbolic links
-Check bzip2 support
-  Check for bzip2 sources in unzip's bzip2 subdirectory
--- bzip2 sources not found - no bzip2 support
-eval make -f unix/Makefile unzips ACONF_DEP=flags `cat flags`
-make[1]: Entering directory '/build/work/unzip/build'
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  unzip.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  crc32.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  crypt.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  envargs.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  explode.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  extract.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  fileio.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  globals.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  inflate.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  list.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  match.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  process.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  ttyio.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  ubz2err.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  unreduce.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  unshrink.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  zipinfo.c
-gcc -std=gnu17 -c -I. -Ibzip2 -DUNIX -O3 -DLARGE_FILE_SUPPORT -DUNICODE_SUPPORT -DUNICODE_WCHAR -DUNICODE_SUPPORT -DUTF8_MAYBE_NATIVE -DNO_FCHMOD -DNO_FCHOWN -DNO_LCHOWN -DNO_NL_LANGINFO -DNO_LCHMOD -DZMEM -DNO_ERRNO -DNO_DIR -DHAVE_DIRENT_H -DHAVE_TERMIOS_H -D_MBCS -DNO_VALLOC  unix/unix.c
-unix/unix.c:132:14: error: conflicting types for 'DIR'; have 'FILE'
-  132 | typedef FILE DIR;
-      |              ^~~
-In file included from unix/unix.c:56:
-/usr/include/dirent.h:127:28: note: previous declaration of 'DIR' with type 'DIR'
-  127 | typedef struct __dirstream DIR;
-      |                            ^~~
-unix/unix.c:136:6: error: expected ';' before 'DIR'
-  136 | } DIR
-      |      ^
-      |      ;
-  137 | DIR *opendir OF((ZCONST char *dirspec));
-      | ~~~   
-unix/unix.c:137:6: error: conflicting types for 'opendir'; have 'DIR *(const char *)' {aka 'FILE *(const char *)'}
-  137 | DIR *opendir OF((ZCONST char *dirspec));
-      |      ^~~~~~~
-/usr/include/dirent.h:141:13: note: previous declaration of 'opendir' with type 'DIR *(const char *)'
-  141 | extern DIR *opendir (const char *__name) __nonnull ((1))
-      |             ^~~~~~~
-unix/unix.c:138:6: error: conflicting types for 'closedir'; have 'void(DIR *)' {aka 'void(FILE *)'}
-  138 | void closedir OF((DIR *dirp));
-      |      ^~~~~~~~
-/usr/include/dirent.h:134:12: note: previous declaration of 'closedir' with type 'int(DIR *)'
-  134 | extern int closedir (DIR *__dirp) __nonnull ((1));
-      |            ^~~~~~~~
-unix/unix.c:139:16: error: conflicting types for 'readdir'; have 'struct dirent *(DIR *)' {aka 'struct dirent *(FILE *)'}
-  139 | struct dirent *readdir OF((DIR *dirp));
-      |                ^~~~~~~
-In file included from /usr/include/features.h:540,
-                 from /usr/include/sys/types.h:25,
-                 from ./unix/unxcfg.h:53,
-                 from ./unzpriv.h:561,
-                 from ./unzip.h:718,
-                 from unix/unix.c:31:
-/usr/include/dirent.h:167:23: note: previous declaration of 'readdir' with type 'struct dirent *(DIR *)'
-  167 | extern struct dirent *__REDIRECT (readdir, (DIR *__dirp), readdir64)
-      |                       ^~~~~~~~~~
-unix/unix.c:130:34: error: expected ')' before string constant
-  130 | #define opendir(path) fopen(path,"r")
-      |                                  ^~~
-unix/unix.c:141:6: note: in expansion of macro 'opendir'
-  141 | DIR *opendir(dirspec)
-      |      ^~~~~~~
-unix/unix.c:143:1: error: expected identifier or '(' before '{' token
-  143 | {
-      | ^
-unix/unix.c:131:23: error: conflicting types for 'fclose'; have 'void()'
-  131 | #define closedir(dir) fclose(dir)
-      |                       ^~~~~~
-unix/unix.c:155:6: note: in expansion of macro 'closedir'
-  155 | void closedir(dirp)
-      |      ^~~~~~~~
-In file included from ./unzpriv.h:634:
-/usr/include/stdio.h:191:12: note: previous declaration of 'fclose' with type 'int(FILE *)'
-  191 | extern int fclose (FILE *__stream) __nonnull ((1));
-      |            ^~~~~~
-unix/unix.c: In function 'fclose':
-unix/unix.c:158:16: error: 'DIR' {aka 'FILE'} has no member named 'dirhandle'
-  158 |     fclose(dirp->dirhandle);
-      |                ^~
-unix/unix.c: At top level:
-unix/unix.c:166:16: error: conflicting types for 'readdir'; have 'struct dirent *(DIR *)' {aka 'struct dirent *(FILE *)'}
-  166 | struct dirent *readdir(dirp)
-      |                ^~~~~~~
-/usr/include/dirent.h:167:23: note: previous declaration of 'readdir' with type 'struct dirent *(DIR *)'
-  167 | extern struct dirent *__REDIRECT (readdir, (DIR *__dirp), readdir64)
-      |                       ^~~~~~~~~~
-unix/unix.c: In function 'readdir':
-unix/unix.c:167:10: error: argument 'dirp' doesn't match prototype
-  167 |     DIR *dirp;
-      |          ^~~~
-/usr/include/dirent.h:167:23: error: prototype declaration
-  167 | extern struct dirent *__REDIRECT (readdir, (DIR *__dirp), readdir64)
-      |                       ^~~~~~~~~~
-unix/unix.c:174:25: error: 'DIR' {aka 'FILE'} has no member named 'entry'
-  174 |         if (fread(&(dirp->entry), sizeof (struct dirent), 1,
-      |                         ^~
-unix/unix.c:175:23: error: 'DIR' {aka 'FILE'} has no member named 'dirhandle'
-  175 |                   dirp->dirhandle) == 0)
-      |                       ^~
-unix/unix.c:177:23: error: 'DIR' {aka 'FILE'} has no member named 'entry'
-  177 |         else if ((dirp->entry).d_ino)
-      |                       ^~
-unix/unix.c:178:26: error: 'DIR' {aka 'FILE'} has no member named 'entry'
-  178 |             return &(dirp->entry);
-      |                          ^~
-make[1]: *** [unix/Makefile:403: unix.o] Error 1
-make[1]: *** Waiting for unfinished jobs....
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DFUNZIP -o ttyiof.o ttyio.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o unzipsfx.o unzip.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o crc32_.o crc32.c
+zipinfo.c: In function 'zipinfo':
+zipinfo.c:1924:31: warning: '%03u' directive writing between 3 and 5 bytes into a region of size 4 [-Wformat-overflow=]
+ 1924 |         sprintf(&methbuf[1], "%03u", G.crec.compression_method);
+      |                               ^~~~
+In function 'zi_short',
+    inlined from 'zipinfo' at zipinfo.c:857:34:
+zipinfo.c:1924:30: note: directive argument in the range [0, 65535]
+ 1924 |         sprintf(&methbuf[1], "%03u", G.crec.compression_method);
+      |                              ^~~~~~
+zipinfo.c:1924:9: note: 'sprintf' output between 4 and 6 bytes into a destination of size 4
+ 1924 |         sprintf(&methbuf[1], "%03u", G.crec.compression_method);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+zipinfo.c: In function 'zipinfo':
+zipinfo.c:2015:41: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 2015 |             sprintf(&attribs[12], "%u.%u", hostver/10, hostver%10);
+      |                                         ^
+In function 'zi_short',
+    inlined from 'zipinfo' at zipinfo.c:857:34:
+zipinfo.c:2015:13: note: 'sprintf' output between 4 and 5 bytes into a destination of size 4
+ 2015 |             sprintf(&attribs[12], "%u.%u", hostver/10, hostver%10);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+zipinfo.c: In function 'zipinfo':
+zipinfo.c:2061:52: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 2061 |                 sprintf(attribs, ".r.-...     %u.%u", hostver/10, hostver%10);
+      |                                                    ^
+In function 'zi_short',
+    inlined from 'zipinfo' at zipinfo.c:857:34:
+zipinfo.c:2061:17: note: 'sprintf' output between 16 and 17 bytes into a destination of size 16
+ 2061 |                 sprintf(attribs, ".r.-...     %u.%u", hostver/10, hostver%10);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+zipinfo.c: In function 'zipinfo':
+zipinfo.c:2061:52: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 2061 |                 sprintf(attribs, ".r.-...     %u.%u", hostver/10, hostver%10);
+      |                                                    ^
+In function 'zi_short',
+    inlined from 'zipinfo' at zipinfo.c:857:34:
+zipinfo.c:2061:17: note: 'sprintf' output between 16 and 17 bytes into a destination of size 16
+ 2061 |                 sprintf(attribs, ".r.-...     %u.%u", hostver/10, hostver%10);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+zipinfo.c: In function 'zipinfo':
+zipinfo.c:2061:52: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 2061 |                 sprintf(attribs, ".r.-...     %u.%u", hostver/10, hostver%10);
+      |                                                    ^
+In function 'zi_short',
+    inlined from 'zipinfo' at zipinfo.c:857:34:
+zipinfo.c:2061:17: note: 'sprintf' output between 16 and 17 bytes into a destination of size 16
+ 2061 |                 sprintf(attribs, ".r.-...     %u.%u", hostver/10, hostver%10);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+zipinfo.c: In function 'zipinfo':
+zipinfo.c:1972:49: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 1972 |                     sprintf(&attribs[12], "%u.%u", hostver/10, hostver%10);
+      |                                                 ^
+In function 'zi_short',
+    inlined from 'zipinfo' at zipinfo.c:857:34:
+zipinfo.c:1972:21: note: 'sprintf' output between 4 and 5 bytes into a destination of size 4
+ 1972 |                     sprintf(&attribs[12], "%u.%u", hostver/10, hostver%10);
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+zipinfo.c: In function 'zipinfo':
+zipinfo.c:1990:41: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 1990 |             sprintf(&attribs[12], "%u.%u", hostver/10, hostver%10);
+      |                                         ^
+In function 'zi_short',
+    inlined from 'zipinfo' at zipinfo.c:857:34:
+zipinfo.c:1990:13: note: 'sprintf' output between 4 and 5 bytes into a destination of size 4
+ 1990 |             sprintf(&attribs[12], "%u.%u", hostver/10, hostver%10);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+zipinfo.c: In function 'zipinfo':
+zipinfo.c:2117:41: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 2117 |             sprintf(&attribs[12], "%u.%u", hostver/10, hostver%10);
+      |                                         ^
+In function 'zi_short',
+    inlined from 'zipinfo' at zipinfo.c:857:34:
+zipinfo.c:2117:13: note: 'sprintf' output between 4 and 5 bytes into a destination of size 4
+ 2117 |             sprintf(&attribs[12], "%u.%u", hostver/10, hostver%10);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o crypt_.o crypt.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o extract_.o extract.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o fileio_.o fileio.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o globals_.o globals.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o inflate_.o inflate.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o match_.o match.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o process_.o process.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o ttyio_.o ttyio.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o ubz2err_.o ubz2err.c
+gcc -std=gnu17 -c -O -Wall -I. -Ibzip2 -DUNIX   -DSFX -o unix_.o unix/unix.c
+gcc -o unzip  -Lbzip2 unzip.o crc32.o  crypt.o envargs.o explode.o extract.o fileio.o globals.o inflate.o list.o match.o process.o ttyio.o ubz2err.o unreduce.o unshrink.o zipinfo.o unix.o  -s
+gcc -o funzip  funzip.o crc32.o  cryptf.o globalsf.o inflatef.o ttyiof.o -s
+unix/unix.c: In function 'checkdir':
+unix/unix.c:981:17: warning: pointer 'tmproot' may be used after 'realloc' [-Wuse-after-free=]
+  981 |                 free(tmproot);
+      |                 ^~~~~~~~~~~~~
+unix/unix.c:980:39: note: call to 'realloc' here
+  980 |             if ((G.rootpath = (char *)realloc(tmproot, G.rootlen+1)) == NULL) {
+      |                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -o unzipsfx  unzipsfx.o crc32_.o  crypt_.o extract_.o fileio_.o globals_.o inflate_.o match_.o process_.o ttyio_.o ubz2err_.o unix_.o -s
 make[1]: Leaving directory '/build/work/unzip/build'
-make: *** [unix/Makefile:544: generic] Error 2
-emperor-build: unzip: build failed
+mkdir -p /build/work/unzip/stage/usr/bin
+cp unzip funzip unzipsfx /build/work/unzip/stage/usr/bin
+cp unix/zipgrep /build/work/unzip/stage/usr/bin
+rm -f /build/work/unzip/stage/usr/bin/zipinfo
+ln /build/work/unzip/stage/usr/bin/unzip /build/work/unzip/stage/usr/bin/zipinfo
+mkdir -p /build/work/unzip/stage/usr/share/man/man1
+cp man/funzip.1 /build/work/unzip/stage/usr/share/man/man1/funzip.1
+cp man/unzip.1 /build/work/unzip/stage/usr/share/man/man1/unzip.1
+cp man/unzipsfx.1 /build/work/unzip/stage/usr/share/man/man1/unzipsfx.1
+cp man/zipgrep.1 /build/work/unzip/stage/usr/share/man/man1/zipgrep.1
+cp man/zipinfo.1 /build/work/unzip/stage/usr/share/man/man1/zipinfo.1
+chmod 755 /build/work/unzip/stage/usr/bin/funzip /build/work/unzip/stage/usr/bin/unzip /build/work/unzip/stage/usr/bin/unzipsfx /build/work/unzip/stage/usr/bin/zipgrep /build/work/unzip/stage/usr/bin/zipinfo
+chmod 644 /build/work/unzip/stage/usr/share/man/man1/funzip.1 /build/work/unzip/stage/usr/share/man/man1/unzip.1 /build/work/unzip/stage/usr/share/man/man1/unzipsfx.1 /build/work/unzip/stage/usr/share/man/man1/zipgrep.1 /build/work/unzip/stage/usr/share/man/man1/zipinfo.1
+/build/output/unzip-6.0-3-x86_64.emperor.tar.zst
+== test in a clean system
+  unzip 6.0-3
+1 packages, 0.0 MB to fetch at most
+Installing unzip 6.0-3
+Installed without conflicts.
+missing program: /usr/bin/zipgrep needs /bin/sh
+Add the packages with these files to depends.

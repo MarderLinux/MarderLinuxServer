@@ -1,11 +1,10 @@
-commit b5162df5c74a89bafd2f879ea5d822cbd5f485f9
-ok 213, failed 5
+commit f846efcdd58ffd213f58ae001d9f4897565d7784
+ok 214, failed 4
 
 failed libbsd 0.12.2-1 failed at: packages for building
 failed python-pygments 2.21.1-2 failed at: packages for building
-failed renameutils 0.12.0-2 failed at: build
-failed unzip 6.0-2 failed at: build
-failed zip 3.0-2 failed at: packages for building
+failed unzip 6.0-3 failed at: test in a clean system
+failed zip 3.0-3 failed at: build
 ok 64tass 1.60.3243-1 
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
@@ -167,6 +166,7 @@ ok python-xmltodict 1.1.1-1
 ok ranger 1.9.4-2 
 ok rdfind 1.8.0-2 
 ok rename 2.02-2 
+ok renameutils 0.12.0-3 
 ok restic 0.20.0-1 
 ok rlwrap 0.48-2 
 ok rmlint 2.10.3-3 
