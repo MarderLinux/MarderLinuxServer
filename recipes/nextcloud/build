@@ -1,0 +1,4 @@
+dest="$1/usr/share/webapps/nextcloud"
+mkdir -p "$dest" "$1/usr/share/licenses/nextcloud"
+find . -type f -name '*.php' -exec cp --parents -t "$dest" {} +
+if [ -f COPYING ]; then install -m 644 COPYING "$1/usr/share/licenses/nextcloud/COPYING"; fi
