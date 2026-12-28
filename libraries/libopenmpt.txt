@@ -1,4 +1,6 @@
-status: ok
+status: failed
 version: 0.8.10-1
-package: libopenmpt-0.8.10-1-x86_64.emperor.tar.zst, 1456279 bytes, 27 files
-program: /usr/bin/openmpt123 --version gives 0: openmpt123 v0.8.10, libopenmpt 0.8.10+r25841.pkg (OpenMPT 1.32.12.00 https://source.openmpt.org/svn/openmpt/tags/libopenmpt-0.8.10@25841 (2026-10-31T1
+failed at: check of the recipe
+
+== check of the recipe
+libopenmpt: there is no recipe libpulse in depends

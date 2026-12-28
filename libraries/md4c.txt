@@ -1,0 +1,4 @@
+status: ok
+version: 0.5.3-1
+package: md4c-0.5.3-1-x86_64.emperor.tar.zst, 92178 bytes, 11 files
+program: /usr/bin/md2html --version gives 0: 0.5.3

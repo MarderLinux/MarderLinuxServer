@@ -1,6 +1,15 @@
-status: failed
+status: ok
 version: 1.1.1-2
-failed at: check of the recipe
-
-== check of the recipe
-liboggz: there is no recipe libogg in depends
+package: liboggz-1.1.1-2-x86_64.emperor.tar.zst, 175541 bytes, 132 files
+program: /usr/bin/oggz --version gives 0: oggz version 1.1.1
+program: /usr/bin/oggz-chop --version gives 0: /usr/bin/oggz-chop version 1.1.1
+program: /usr/bin/oggz-codecs --version gives 0: /usr/bin/oggz-codecs version 1.1.1
+program: /usr/bin/oggz-comment --version gives 1: Usage: /usr/bin/oggz-comment filename [options] tagname=tagvalue ...
+program: /usr/bin/oggz-diff --version gives 1: /usr/bin/oggz-diff: line 59: getopt: command not found
+program: /usr/bin/oggz-dump --version gives 0: /usr/bin/oggz-dump version 1.1.1
+program: /usr/bin/oggz-info --version gives 0: /usr/bin/oggz-info version 1.1.1
+program: /usr/bin/oggz-known-codecs --version gives 0: /usr/bin/oggz-known-codecs version 1.1.1
+program: /usr/bin/oggz-merge --version gives 0: /usr/bin/oggz-merge version 1.1.1
+program: /usr/bin/oggz-rip --version gives 0: /usr/bin/oggz-rip version 1.1.1
+program: /usr/bin/oggz-scan --version gives 0: /usr/bin/oggz-scan version 1.1.1
+program: /usr/bin/oggz-sort --version gives 0: /usr/bin/oggz-sort version 1.1.1
