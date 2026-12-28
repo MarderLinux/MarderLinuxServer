@@ -1,0 +1,3 @@
+sed -i 's/CC=gcc/CC="gcc -std=gnu17"/g' unix/Makefile
+make -f unix/Makefile linux_noasm
+make -f unix/Makefile install prefix="$1/usr" MANDIR="$1/usr/share/man/man1"
