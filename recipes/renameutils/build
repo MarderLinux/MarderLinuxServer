@@ -1,0 +1,5 @@
+sed -i 's/(\$bindir)/$(bindir)/g' src/Makefile.in
+export CFLAGS="${CFLAGS:--O2} -std=gnu17"
+./configure $options
+make
+make DESTDIR="$1" install

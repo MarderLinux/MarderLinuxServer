@@ -8,4 +8,4 @@ spdlog
 pugixml
 corectrl-helper
 hwdata
-qt6-core5compat
+qt6-5compat

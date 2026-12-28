@@ -1,0 +1,4 @@
+CXXFLAGS="$CXXFLAGS -std=gnu++14" ./configure $options --disable-werror --without-man
+find . -type f -name Makefile -exec sed -i 's|-isystem /usr/include|-I/usr/include|g' {} +
+make -j "$JOBS"
+make DESTDIR="$1" install

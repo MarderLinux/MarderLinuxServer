@@ -12,4 +12,4 @@ pugixml
 polkit
 dbus
 pkgconf
-qt6-core5compat
+qt6-5compat

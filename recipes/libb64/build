@@ -1,0 +1,6 @@
+make -C src CFLAGS="-O2 -fPIC -I../include"
+cc -shared -Wl,-soname,libb64.so.0 -o libb64.so.0 src/cencode.o src/cdecode.o
+mkdir -p "$1/usr/lib" "$1/usr/include/b64"
+cp libb64.so.0 "$1/usr/lib/"
+ln -s libb64.so.0 "$1/usr/lib/libb64.so"
+cp include/b64/*.h "$1/usr/include/b64/"

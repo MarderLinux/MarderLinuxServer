@@ -1,0 +1,6 @@
+cmake
+ninja
+libxml2
+libusb
+flex
+bison
