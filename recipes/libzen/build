@@ -1,4 +1,4 @@
 cd Project/CMake
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DLIB_INSTALL_DIR=/usr/lib
+cmake -S . -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DLIB_INSTALL_DIR=/usr/lib
 cmake --build build -j "$JOBS"
 DESTDIR="$1" cmake --install build
