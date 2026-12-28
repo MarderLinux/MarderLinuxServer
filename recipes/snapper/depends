@@ -1,0 +1,11 @@
+glibc
+gcc-libs
+libsnapper
+dbus
+systemd-libs
+btrfs-progs
+util-linux
+bash
+coreutils
+ncurses
+json-c
