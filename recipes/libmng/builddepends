@@ -1,0 +1,6 @@
+autoconf
+automake
+libtool
+libjpeg-turbo
+zlib
+lcms2

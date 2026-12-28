@@ -1,0 +1,11 @@
+qt6-base
+qt6-declarative
+qt6-charts
+qt6-svg
+quazip
+botan
+spdlog
+pugixml
+corectrl-helper
+hwdata
+qt6-core5compat

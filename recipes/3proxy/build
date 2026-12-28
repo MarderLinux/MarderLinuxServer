@@ -1,0 +1,2 @@
+make -f Makefile.Linux -j "$JOBS" prefix=/usr
+install -Dm755 bin/3proxy "$1/usr/bin/3proxy"

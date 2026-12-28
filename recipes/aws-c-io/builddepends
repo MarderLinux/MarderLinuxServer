@@ -1,0 +1,6 @@
+cmake
+ninja
+aws-c-common
+aws-c-cal
+s2n-tls
+openssl

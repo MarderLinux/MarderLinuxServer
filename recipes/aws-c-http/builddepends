@@ -1,0 +1,7 @@
+cmake
+ninja
+aws-c-common
+aws-c-cal
+aws-c-compression
+aws-c-io
+s2n-tls

@@ -1,0 +1,12 @@
+[Unit]
+Description=Network UPS server
+After=network.target
+
+[Service]
+Type=simple
+User=nut
+Group=nut
+ExecStart=/usr/bin/upsd -F
+
+[Install]
+WantedBy=multi-user.target

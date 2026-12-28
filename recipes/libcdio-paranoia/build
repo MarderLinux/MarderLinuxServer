@@ -1,0 +1,5 @@
+sed -i 's/\$1+\$2/10.2.2.0.2_git20260227/' configure.ac
+autoreconf -fi
+./configure $options --disable-static
+make
+make DESTDIR="$1" install

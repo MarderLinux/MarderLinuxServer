@@ -1,0 +1,7 @@
+make
+readline
+ncurses
+cairo
+pango
+libpng
+zlib

@@ -1,0 +1,4 @@
+patch -p1 < "$SOURCES/gcc-15.patch"
+./configure $options --with-gmp
+make -j "$JOBS"
+make DESTDIR="$1" install

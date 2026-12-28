@@ -1,0 +1,4 @@
+meson
+ninja
+libxml2
+pkgconf

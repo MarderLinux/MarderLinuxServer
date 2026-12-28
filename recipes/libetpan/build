@@ -1,0 +1,6 @@
+patch -p1 < "$SOURCES/fix-build.patch"
+touch README
+autoreconf -fi
+./configure $options --with-gnutls=yes --with-openssl=no --with-gnutls
+make -j "$JOBS"
+make DESTDIR="$1" install

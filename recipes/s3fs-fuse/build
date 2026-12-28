@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --with-openssl
+make
+make DESTDIR="$1" install

@@ -1,0 +1,3 @@
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DVPL_INSTALL_ENVDIR=/usr/share/libvpl/env -DVPL_INSTALL_LICENSEDIR=/usr/share/doc/libvpl -DVPL_INSTALL_MODFILEDIR=/usr/share/libvpl/modulefiles -DBUILD_EXAMPLES=OFF -DINSTALL_EXAMPLES=OFF -DBUILD_TESTS=OFF
+cmake --build build -j "$JOBS"
+DESTDIR="$1" cmake --install build

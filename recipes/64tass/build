@@ -1,0 +1,5 @@
+mkdir -p unpacked
+python3 -m zipfile -e "$SOURCES/64tass-1.60.3243-src.zip" unpacked
+cd unpacked/64tass-1.60.3243-src
+make -j "$JOBS" prefix=/usr
+make prefix=/usr DESTDIR="$1" install

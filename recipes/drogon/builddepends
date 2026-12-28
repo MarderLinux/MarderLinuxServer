@@ -1,0 +1,6 @@
+cmake
+ninja
+trantor
+jsoncpp
+yaml-cpp
+zlib

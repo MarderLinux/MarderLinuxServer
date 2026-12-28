@@ -1,0 +1,6 @@
+python
+python-deprecation
+python-packaging
+python-setuptools
+python-tomlkit
+python-wheel

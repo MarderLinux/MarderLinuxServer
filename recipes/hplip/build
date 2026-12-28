@@ -1,3 +1,4 @@
+sed -i "s/\r$//" scan/sane/orblite.c
 patch -Np1 -i "$recipe/fix-memmove.patch"
 patch -Np1 -i "$recipe/disable_upgrade.patch"
 patch -Np1 -i "$recipe/more-imageprocessor-removes.patch"
@@ -9,4 +10,9 @@ patch -Np1 -i "$recipe/use-correct-macro.patch"
 patch -Np1 -i "$recipe/hplip-no-urlopener.patch"
 ./configure $options --disable-doc-build --disable-gui-build --disable-fax-build --disable-imageProcessor-build --enable-cups-drv-install --enable-cups-ppd-install
 make -j "$JOBS"
-make DESTDIR="$1" install
+# A parallel installation links cupsext before libhpipp is in place
+make -j1 DESTDIR="$1" install
+# sane-backends owns dll.conf, other backends register in dll.d
+rm "$1/etc/sane.d/dll.conf"
+mkdir "$1/etc/sane.d/dll.d"
+echo hpaio > "$1/etc/sane.d/dll.d/hpaio"

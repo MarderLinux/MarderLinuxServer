@@ -1,0 +1,4 @@
+export CHARSET=ISO8859-1 LANG=C
+ac_cv_path_SHUTDOWN=/usr/bin/poweroff ./configure $options --enable-usb --disable-snmp --disable-cgi
+make -j "$JOBS"
+make DESTDIR="$1" install

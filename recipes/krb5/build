@@ -8,4 +8,3 @@ if [ -d "$1/usr/sbin" ]; then
     rmdir "$1/usr/sbin"
 fi
 rm -rf "$1/etc/init.d" "$1/usr/lib/systemd" "$1/var/run"
-chmod 755 "$1/usr/bin/ksu"

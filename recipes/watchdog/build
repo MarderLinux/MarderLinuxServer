@@ -1,0 +1,3 @@
+./configure $options --with-pidfile=/run/watchdog.pid --with-ka_pidfile=/run/wd_keepalive.pid
+make -j "$JOBS"
+make DESTDIR="$1" install

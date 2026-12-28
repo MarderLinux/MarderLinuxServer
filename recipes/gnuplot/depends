@@ -1,0 +1,8 @@
+glibc
+gcc-libs
+readline
+ncurses
+cairo
+pango
+libpng
+zlib

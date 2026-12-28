@@ -1,0 +1,8 @@
+patch -p1 < "$SOURCES/configure.inc.patch"
+./configure.sh --prefix=/usr --mandir=/usr/share/man --enable-all-features --with-fenced-code --pkg-config --shared --container
+make -j1
+make DESTDIR="$1" PREFIX=/usr install.everything
+for n in theme makepage mkd2html; do
+    mv "$1/usr/bin/$n" "$1/usr/bin/discount-$n"
+    mv "$1/usr/share/man/man1/$n.1" "$1/usr/share/man/man1/discount-$n.1"
+done

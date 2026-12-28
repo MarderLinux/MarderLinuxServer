@@ -1,0 +1,3 @@
+./configure --prefix=/usr --enable-shared --enable-pic --disable-opencl
+make
+make DESTDIR="$1" install

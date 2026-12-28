@@ -6,4 +6,5 @@ libjpeg-turbo
 libusb
 net-snmp
 python
-sane
+python-dbus
+sane-backends

@@ -1,0 +1,3 @@
+sed -i '1c#!/usr/bin/perl' cloc
+install -Dm755 cloc "$1/usr/bin/cloc"
+install -Dm644 README.md "$1/usr/share/doc/cloc/README.md"

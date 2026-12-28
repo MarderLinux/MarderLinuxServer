@@ -1,0 +1,5 @@
+glibc
+gcc-libs
+ncurses
+e2fsprogs
+popt

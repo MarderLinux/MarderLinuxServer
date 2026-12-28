@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-shared --with-zlib --with-jpeg --with-lcms2
+make -j "$JOBS"
+make DESTDIR="$1" install

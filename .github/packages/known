@@ -72,12 +72,14 @@ dolphin-plugins
 dosbox-staging
 double-conversion
 dragon-drop
+drawy
 drumgizmo
 duc
 dunst
 dustracing2d
 dvdbackup
 dwm
+dxvk
 dzen
 ecl
 ell
@@ -127,6 +129,7 @@ fuzzel
 fwknop
 fyi
 g4music
+gamescope
 garcon
 gc
 gcab
@@ -154,6 +157,7 @@ gobject-introspection
 gparted
 gpgme
 gpgmepp
+gphoto2
 gpicview
 granatier
 granite7
@@ -227,6 +231,7 @@ jwm
 kactivitymanagerd
 kalgebra
 kalk
+kamera
 kanagram
 kanshi
 kapman
@@ -244,6 +249,7 @@ kbreakout
 kbruch
 kcalc
 kcharselect
+kclock
 kcmutils
 kcodecs
 kcolorchooser
@@ -362,6 +368,7 @@ krita-kseexpr
 kruler
 krunner
 krusader
+ksanecore
 kscreen
 kscreenlocker
 kservice
@@ -429,6 +436,7 @@ libgcab
 libgdiplus
 libgee
 libglvnd
+libgphoto2
 libgtop
 libgudev
 libgusb
@@ -443,6 +451,7 @@ libkdegames
 libkeduvocdocument
 libkexiv2
 libkomparediff2
+libksane
 libkscreen
 libksysguard
 libktorrent
@@ -597,6 +606,7 @@ mpvpaper
 mpvqt
 mqtt-exec
 mrtg
+mrxvt
 mypaint-brushes
 mythes
 ncmpcpp
@@ -606,6 +616,7 @@ networkmanager
 networkmanager-qt
 ngspice
 noson
+noson-app
 noto-emoji
 nsxiv
 nvtop
@@ -615,6 +626,7 @@ ofono
 okular
 onevpl-intel-gpu
 openal-soft
+opencolorio
 openh264
 openjdk17
 openjdk21
@@ -715,6 +727,7 @@ python-cssselect
 python-dasbus
 python-dateutil
 python-filelock
+python-flit-core
 python-hatch-fancy-pypi-readme
 python-hatch-nodejs-version
 python-hatch-vcs
@@ -727,16 +740,23 @@ python-jupyter-server-terminals
 python-libvirt
 python-matplotlib
 python-meson-python
+python-mistune
 python-nbclient
 python-nbformat
+python-nest-asyncio2
 python-pandas
+python-pandocfilters
+python-prometheus-client
 python-pycairo
 python-pygame
 python-pygobject
 python-referencing
 python-s3transfer
 python-scikit-build-core
+python-send2trash
+python-smartypants
 python-terminado
+python-websocket-client
 qalculate-gtk
 qca
 qcoro
@@ -809,6 +829,7 @@ shared-mime-info
 showmethekey
 sierrabreezeenhanced
 simdutf
+skanlite
 skladnik
 slock
 slurp
@@ -818,6 +839,7 @@ sndio
 solid
 sonnet
 sopwith
+soqt
 sord
 sound-theme-freedesktop
 soundtouch
@@ -849,6 +871,7 @@ syntax-highlighting
 systemsettings
 taglib
 tcl.gd
+tcpflow
 tecla
 telly-skout
 termit
@@ -870,6 +893,7 @@ touchegg
 tumbler
 udisks2
 umbrello
+umu-launcher
 unclutter-xfixes
 union
 unl0kr
@@ -886,6 +910,7 @@ vdpauinfo
 virt-viewer
 vitetris
 vkbasalt
+vkd3d-proton
 vkmark
 volk
 volumeicon
@@ -936,6 +961,7 @@ wordgrinder
 wtype
 wvkbd
 wxwidgets
+x11-calc
 x2x
 xapp-symbolic-icons
 xauth

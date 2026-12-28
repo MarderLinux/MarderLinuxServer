@@ -1,0 +1,5 @@
+cmake
+ninja
+lz4
+zlib
+zstd

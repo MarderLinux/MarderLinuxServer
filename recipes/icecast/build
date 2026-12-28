@@ -1,0 +1,9 @@
+./configure $options --with-curl
+make
+make DESTDIR="$1" install
+rm -rf "$1/var" "$1/run"
+install -Dm644 "$recipe/config" "$1/etc/icecast.xml"
+install -Dm644 "$recipe/service" "$1/usr/lib/systemd/system/icecast.service"
+install -Dm644 "$recipe/preset" "$1/usr/lib/systemd/system-preset/80-icecast.preset"
+install -Dm644 "$recipe/sysusers" "$1/usr/lib/sysusers.d/icecast.conf"
+install -Dm644 "$recipe/tmpfiles" "$1/usr/lib/tmpfiles.d/icecast.conf"

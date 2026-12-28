@@ -1,0 +1,4 @@
+cmake
+ninja
+openssl
+linux-headers

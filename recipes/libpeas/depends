@@ -1,0 +1,4 @@
+glibc
+glib
+gtk3
+gobject-introspection

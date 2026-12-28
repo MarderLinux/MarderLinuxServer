@@ -1,0 +1,5 @@
+patch -p1 < "$SOURCES/fix-icu68.patch"
+export CPPFLAGS="${CPPFLAGS:-} -DBOOST_ERROR_CODE_HEADER_ONLY"
+./configure $options --disable-werror
+make -j "$JOBS"
+make DESTDIR="$1" install

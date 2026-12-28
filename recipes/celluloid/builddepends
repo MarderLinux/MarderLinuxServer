@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+gettext
+gtk4
+libadwaita
+mpv

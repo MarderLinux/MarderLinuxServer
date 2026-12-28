@@ -1,0 +1,3 @@
+./configure $options --with-openssl --with-zlib --enable-utf8
+make
+make DESTDIR="$1" install

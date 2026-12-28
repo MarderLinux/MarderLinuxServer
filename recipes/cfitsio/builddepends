@@ -1,0 +1,5 @@
+cmake
+ninja
+bzip2
+curl
+zlib

@@ -1,0 +1,7 @@
+cmake
+ninja
+libnice
+libsrtp
+libusrsctp
+openssl
+plog

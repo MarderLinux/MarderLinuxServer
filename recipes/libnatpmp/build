@@ -1,0 +1,5 @@
+make -j "$JOBS"
+make INSTALLPREFIX="$1/usr" INSTALLDIRINC="$1/usr/include" install
+install -Dm644 natpmp_declspec.h "$1/usr/include/natpmp_declspec.h"
+install -Dm644 LICENSE "$1/usr/share/licenses/libnatpmp/LICENSE"
+install -Dm644 natpmpc.1 "$1/usr/share/man/man1/natpmpc.1"

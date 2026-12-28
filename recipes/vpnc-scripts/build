@@ -1,0 +1,2 @@
+mkdir -p "$1/usr/lib/vpnc"
+install -m755 vpnc-script "$1/usr/lib/vpnc/vpnc-script"

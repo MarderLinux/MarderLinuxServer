@@ -1,0 +1,9 @@
+autoconf
+automake
+libtool
+pkgconf
+fuse3
+curl
+libxml2
+openssl
+bash

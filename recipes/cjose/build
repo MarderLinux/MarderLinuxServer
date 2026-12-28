@@ -1,0 +1,3 @@
+./configure $options --disable-static --with-openssl=/usr --with-jansson=/usr --disable-doxygen-ps --disable-doxygen-pdf
+make -j "$JOBS"
+make DESTDIR="$1" install

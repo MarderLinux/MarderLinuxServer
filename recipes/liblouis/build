@@ -1,0 +1,6 @@
+./configure $options --enable-ucs4
+make
+make DESTDIR="$1" install
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R python/louis "$1$site/"

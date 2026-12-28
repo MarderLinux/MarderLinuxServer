@@ -1,0 +1,17 @@
+glibc
+gcc-libs
+qt6-base
+kconfig
+kconfigwidgets
+kcoreaddons
+kcrash
+kdbusaddons
+ki18n
+kwidgetsaddons
+kxmlgui
+libkdegames
+qt6-svg
+karchive
+kguiaddons
+kio
+kjobwidgets

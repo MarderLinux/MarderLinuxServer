@@ -1,0 +1,11 @@
+patch
+autoconf
+automake
+libtool
+cyrus-sasl
+curl
+expat
+gnutls
+libgcrypt
+libgpg-error
+zlib

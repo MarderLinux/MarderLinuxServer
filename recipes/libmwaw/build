@@ -1,0 +1,3 @@
+./configure $options --disable-static --disable-werror
+make -j "$JOBS"
+make DESTDIR="$1" install

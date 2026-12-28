@@ -1,0 +1,4 @@
+usr/lib/corectrl/*
+usr/share/dbus-1/system.d/org.corectrl.*
+usr/share/dbus-1/system-services/org.corectrl.*
+usr/share/polkit-1/actions/org.corectrl.*
