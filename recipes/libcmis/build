@@ -1,0 +1,3 @@
+CXXFLAGS="$CXXFLAGS -std=gnu++14" ./configure $options --disable-werror --without-man
+make -j "$JOBS"
+make DESTDIR="$1" install
