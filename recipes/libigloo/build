@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-largefile --with-machine-id=/etc/machine-id --enable-shared --disable-static --with-urandom=/dev/urandom
+make
+make DESTDIR="$1" install
