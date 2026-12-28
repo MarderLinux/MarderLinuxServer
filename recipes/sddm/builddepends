@@ -1,8 +1,0 @@
-cmake
-extra-cmake-modules
-gettext
-git
-ninja
-pkgconf
-python
-qt6-tools

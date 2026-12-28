@@ -1,0 +1,3 @@
+./configure $options --without-selinux --without-bzip2
+make -j "$JOBS"
+make DESTDIR="$1" install

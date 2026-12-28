@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/werkzeug" ]; then
+    cp -R "src/werkzeug" "$1$site/"
+else
+    cp -R "werkzeug" "$1$site/"
+fi
+mkdir -p "$1$site/werkzeug-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: werkzeug\nVersion: %s\n' "$version" > "$1$site/werkzeug-$version.dist-info/METADATA"
+

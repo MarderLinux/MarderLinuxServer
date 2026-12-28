@@ -1,0 +1,4 @@
+glibc
+perl
+perl-extutils-depends
+perl-task-weaken

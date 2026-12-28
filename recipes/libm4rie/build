@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/0001-Fix-const-ptr-to-const-syntax.patch"
+patch -Np1 -i "$recipe/0002-no-more-access-to-the-rows-.-field-of-mzd_t-objects.patch"
+patch -Np1 -i "$recipe/0003-fix-reinstated-functions.patch"
+./configure $options --enable-openmp
+make -j "$JOBS"
+make DESTDIR="$1" install

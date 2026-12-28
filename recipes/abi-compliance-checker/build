@@ -1,0 +1,5 @@
+mkdir -p "$1/usr/bin" "$1/usr/sbin" "$1/usr/lib" "$1/usr/share/man/man1" "$1/usr/share/man/man8"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/usr/sbin" "$1/usr/bin"

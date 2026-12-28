@@ -1,0 +1,4 @@
+export CFLAGS="$CFLAGS -fno-omit-frame-pointer -fno-strict-aliasing"
+./configure $options --with-baseruby=no --disable-zjit --enable-shared --disable-install-doc --disable-install-bundled-gems
+make
+make -j1 DESTDIR="$1" install

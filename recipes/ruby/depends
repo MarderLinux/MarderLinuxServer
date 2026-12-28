@@ -1,0 +1,9 @@
+glibc
+gcc-libs
+libyaml
+libffi
+gmp
+openssl
+readline
+zlib
+libxcrypt

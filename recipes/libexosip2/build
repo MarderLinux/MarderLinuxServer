@@ -1,0 +1,3 @@
+./configure $options --disable-tools --enable-pthread --with-gnu-ld
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,5 @@
+meson
+ninja
+pkgconf
+python-pybind11
+python-numpy

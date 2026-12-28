@@ -1,0 +1,4 @@
+./autogen.sh
+./configure $options
+make
+make DESTDIR="$1" install

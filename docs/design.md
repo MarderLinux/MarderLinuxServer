@@ -4,7 +4,7 @@ This document records the decisions behind MarderLinuxServer and MarderLinuxOS. 
 
 ## Goals
 
-- Independent: all packages are built from the original sources.
+- Independent: our own recipes, not the packages of another distribution.
 - Ready to use: users install finished packages and never have to compile.
 - One base for servers and PCs.
 - Safe defaults that an experienced user can change.

@@ -1,0 +1,7 @@
+bison
+cmake
+flex
+ninja
+pkgconf
+python
+texinfo

@@ -1,0 +1,3 @@
+./configure $options --disable-cddb --disable-static
+make
+make DESTDIR="$1" install

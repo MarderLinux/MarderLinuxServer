@@ -1,0 +1,4 @@
+sed -i "s/int read_config();/int read_config(char *file, int whinge_on_error);/" cfgfile.h
+./configure $options
+make CFLAGS="$CFLAGS -std=gnu17 -fcommon"
+make DESTDIR="$1" install

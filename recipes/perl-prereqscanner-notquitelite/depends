@@ -1,0 +1,7 @@
+perl
+perl-data-dump
+perl-extutils-makemaker-cpanfile
+perl-module-cpanfile
+perl-module-find
+perl-parse-distname
+perl-regexp-trie

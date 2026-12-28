@@ -1,4 +1,4 @@
 autoreconf -fi
-./configure $options --disable-silent-rules
+./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install

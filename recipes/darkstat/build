@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --with-privdrop-user=nobody --with-chroot-dir=/var/empty
+make -j "$JOBS"
+make DESTDIR="$1" install

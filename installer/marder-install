@@ -13,6 +13,7 @@ Installs MarderLinuxServer or MarderLinuxOS on a whole disk and asks for everyth
 FILE contains lines like name=value and answers the questions beforehand:
   system, disk, encrypt, passphrase, hostname, user, password, locale, keymap,
   timezone, channel, ssh, packages, confirm (must be the same as disk).
+  password_hash can stand for password, authorized_keys names a file for SSH.
   Names in /dev/disk/by-id always mean the same disk.
 EOF
 }
@@ -82,7 +83,7 @@ is_user() {
 	[[ $1 =~ ^[a-z_][a-z0-9_-]{0,30}$ ]] || bad "Use small letters, digits, hyphens and underscores." || return 1
 	case $1 in root|bin|daemon|nobody|sshd|systemd*|messagebus|wheel|tty|disk|kmem|audio|video|input|kvm|render|\
 	users|adm|lp|tape|cdrom|dialout|utmp|sgx|clock|nogroup|nginx|php|postgres|uuidd|valkey|dnsmasq|empower|polkitd|\
-	http|cups|haproxy|memcached|flatpak|mosquitto|openvpn|pipewire|sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers) bad "This name is reserved." ;; esac
+	http|cups|haproxy|memcached|flatpak|mosquitto|openvpn|pipewire|sddm|rtkit|avahi|colord|geoclue|named|mysql|mariadb|containers|tor|scanner) bad "This name is reserved." ;; esac
 }
 is_zone() { [[ $1 != *..* && -f /usr/share/zoneinfo/$1 ]] || bad "Example: Europe/Berlin"; }
 is_keymap() {
@@ -95,12 +96,27 @@ is_yes_no() { [[ $1 = yes || $1 = no ]] || bad "Type yes or no."; }
 is_system() { [[ $1 = server || $1 = desktop || $1 = light ]] || bad "Type server, desktop or light."; }
 is_text() { [ -n "$1" ]; }
 
+# The start of the system has no modules. Every driver on the way to a device must be part of the kernel.
+built_in() {
+	local path module
+	path=$(realpath "$1")
+	while [ -n "$path" ]; do
+		if [ -e "$path/driver/module" ]; then
+			module=$(realpath "$path/driver/module")
+			! grep -q "^${module##*/} " /proc/modules || return 1
+		fi
+		path=${path%/*}
+	done
+}
+
 # Opening the disk alone with wipefs also finds LVM, RAID and encryption, it writes nothing
 is_disk() {
 	[ -n "$1" ] || bad "Type the name of a disk from the list." || return 1
 	[ "$(lsblk -dnro TYPE "$1" 2>/dev/null)" = disk ] || [ "$(lsblk -dnro TYPE "$1" 2>/dev/null)" = loop ] ||
 		bad "$1 is not a disk." || return 1
-	local used
+	local used device
+	device=/sys/class/block/$(basename "$(realpath "$1")")/device
+	[ ! -e "$device" ] || built_in "$device" || bad "The system could not start from $1, its driver is not part of the kernel." || return 1
 	used=$(lsblk -nro MOUNTPOINTS "$1") && [ -z "$(printf %s "$used" | tr -d '[:space:]')" ] &&
 		wipefs -qan "$1" >/dev/null 2>&1 || bad "$1 is in use." || return 1
 	local size=4
@@ -114,18 +130,23 @@ is_disk() {
 full_name() { case $1 in /*|"") echo "$1" ;; *) echo "/dev/$1" ;; esac; }
 is_disk_name() { is_disk "$(full_name "$1")"; }
 
+# The question at the start and the login take 512 bytes at most
+too_long() { local LC_ALL=C; [ ${#1} -gt 512 ]; }
+
 # read_secret NAME QUESTION
 read_secret() {
 	local first again
 	if [ -n "$answers" ]; then
 		first=$(given "$1")
 		[ ${#first} -ge 8 ] || die "the $1 needs at least 8 characters"
+		! too_long "$first" || die "the $1 is longer than 512 characters"
 		printf -v "$1" '%s' "$first"
 		return
 	fi
 	while true; do
 		IFS= read -rsp "$2: " first; echo
 		[ ${#first} -ge 8 ] || { echo "  Use at least 8 characters."; continue; }
+		! too_long "$first" || { echo "  Use 512 characters at most."; continue; }
 		IFS= read -rsp "Repeat it: " again; echo
 		[ "$first" != "$again" ] || break
 		echo "  They are different."
@@ -150,19 +171,11 @@ trap - EXIT
 available() { awk -F '\t' -v p="$1" 'NR > 1 && $1 == p { found = 1 } END { exit !found }' "$repository/index"; }
 # The question for the passphrase at the start only knows touchscreens whose driver is part of the kernel
 touch_at_start() {
-	local event path module
+	local event
 	available unl0kr && [ -c /dev/fb0 ] || return 1
 	for event in /sys/class/input/event*; do
 		udevadm info -q property -p "$event" 2>/dev/null | grep -qx ID_INPUT_TOUCHSCREEN=1 || continue
-		path=$(realpath "$event/device")
-		while [ -n "$path" ]; do
-			if [ -e "$path/driver/module" ]; then
-				module=$(realpath "$path/driver/module")
-				! grep -q "^${module##*/} " /proc/modules || continue 2
-			fi
-			path=${path%/*}
-		done
-		return 0
+		! built_in "$event/device" || return 0
 	done
 	return 1
 }
@@ -222,7 +235,17 @@ if [ "$encrypt" = yes ]; then
 fi
 ask hostname "Name of this computer" marder is_host
 ask user "Your user name" "" is_user
-read_secret password "Password for $user"
+hashed=
+[ -z "$answers" ] || hashed=$(given password_hash)
+if [ -n "$hashed" ]; then
+	[[ $hashed =~ ^\$(y|6)\$[./A-Za-z0-9\$=,]{40,}$ ]] || die "the password_hash is not usable"
+	password=$hashed
+else
+	read_secret password "Password for $user"
+fi
+login_keys=
+[ -z "$answers" ] || login_keys=$(given authorized_keys)
+[ -z "$login_keys" ] || [ -s "$login_keys" ] || die "cannot read $login_keys"
 ask locale "Language" en_US.UTF-8 is_locale
 ask timezone "Time zone" UTC is_zone
 later=stable
@@ -332,7 +355,13 @@ install_packages "$repository" "$key" "$channel" $packages
 
 echo "Setting up the system"
 configure_system "$hostname" "$locale" "$keymap" "$timezone"
-printf '%s\n' "$password" | add_user "$user"
+printf '%s\n' "$password" | add_user "$user" ${hashed:+-e}
+if [ -n "$login_keys" ]; then
+	install -m 600 "$login_keys" "$root/run/login-keys"
+	inside install -d -m 700 -o "$user" -g "$user" "/home/$user/.ssh"
+	inside install -m 600 -o "$user" -g "$user" /run/login-keys "/home/$user/.ssh/authorized_keys"
+	rm "$root/run/login-keys"
+fi
 inside passwd -l root >/dev/null
 [ "$ssh" = no ] || inside systemctl enable sshd
 system_id=$(blkid -c /dev/null -s PARTUUID -o value "$system")

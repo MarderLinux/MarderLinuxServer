@@ -1,0 +1,5 @@
+fmt
+gcc-libs
+glibc
+libexosip2
+openssl

@@ -1,5 +1,6 @@
 glibc
-openssl
+libbsd
 libevent
-zlib
 libxcrypt
+openssl
+zlib

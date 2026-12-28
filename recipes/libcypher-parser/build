@@ -1,0 +1,3 @@
+./configure $options --disable-doxygen-html --disable-doxygen-pdf
+make -j "$JOBS"
+make DESTDIR="$1" install

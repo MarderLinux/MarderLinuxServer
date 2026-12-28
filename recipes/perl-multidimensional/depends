@@ -1,0 +1,4 @@
+glibc
+perl
+perl-b-hooks-op-check
+perl-extutils-depends

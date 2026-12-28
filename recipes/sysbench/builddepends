@@ -1,0 +1,9 @@
+autoconf
+automake
+libtool
+autoconf-archive
+pkgconf
+luajit
+ck
+libaio
+mariadb

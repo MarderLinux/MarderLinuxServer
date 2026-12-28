@@ -6,6 +6,7 @@ python3 - "$1$site" "$version" <<'PY'
 import pathlib, sys, tomllib
 site, version = pathlib.Path(sys.argv[1]), sys.argv[2]
 project = tomllib.loads(pathlib.Path("pyproject.toml").read_text())["project"]
+version = project["version"]
 dist = site / ("setuptools-" + version + ".dist-info")
 dist.mkdir()
 (dist / "METADATA").write_text("Metadata-Version: 2.1\nName: setuptools\nVersion: " + version + "\n")
@@ -14,5 +15,7 @@ with (dist / "entry_points.txt").open("w") as f:
         f.write("[" + group + "]\n")
         for name, value in entries.items():
             f.write(name + " = " + value + "\n")
+        if group == "distutils.commands":
+            f.write("dist_info = setuptools.command.dist_info:dist_info\n")
         f.write("\n")
 PY

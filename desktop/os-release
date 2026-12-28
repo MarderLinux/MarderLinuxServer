@@ -1,6 +1,0 @@
-NAME="MarderLinuxOS"
-ID=marderlinuxos
-ID_LIKE=marderlinuxserver
-PRETTY_NAME="MarderLinuxOS"
-HOME_URL="https://github.com/MarderLinux"
-BUG_REPORT_URL="https://github.com/MarderLinux/MarderLinuxServer/issues"

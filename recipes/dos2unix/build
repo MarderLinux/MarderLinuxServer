@@ -1,0 +1,2 @@
+make ENABLE_NLS=
+make prefix=/usr docsubdir=dos2unix ENABLE_NLS= DESTDIR="$1" install

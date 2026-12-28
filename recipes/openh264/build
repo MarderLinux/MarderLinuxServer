@@ -1,1 +1,0 @@
-make OS=linux ARCH=x86_64 PREFIX=/usr LIBDIR_NAME=lib DESTDIR="$1" install-shared

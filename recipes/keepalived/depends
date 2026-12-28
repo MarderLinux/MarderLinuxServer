@@ -1,6 +1,6 @@
-glibc
-openssl
-libnl
 file
-
+glibc
+kmod
+libnl
+openssl
 systemd-libs

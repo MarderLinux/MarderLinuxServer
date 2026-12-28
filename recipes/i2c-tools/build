@@ -1,0 +1,4 @@
+set -- "$1" PREFIX=/usr sbindir=/usr/bin BUILD_STATIC_LIB=0 USE_STATIC_LIB=0
+stage=$1; shift
+make -j "$JOBS" "$@"
+make "$@" DESTDIR="$stage" install

@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc14.patch"
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TESTING=OFF
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build

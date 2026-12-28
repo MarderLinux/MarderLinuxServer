@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-systemd --with-systemdsystemunitdir=/usr/lib/systemd/system --with-systemduserunitdir=/usr/lib/systemd/user --enable-tools
+make -j "$JOBS"
+make DESTDIR="$1" install

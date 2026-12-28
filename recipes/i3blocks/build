@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/bash-completion.patch"
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

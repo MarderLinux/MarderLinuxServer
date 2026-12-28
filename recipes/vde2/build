@@ -1,0 +1,4 @@
+autoreconf -fi
+CFLAGS="$CFLAGS -std=gnu17" ./configure $options --disable-python --disable-cryptcab
+make -j1
+make DESTDIR="$1" install

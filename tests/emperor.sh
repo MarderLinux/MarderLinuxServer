@@ -172,6 +172,10 @@ cat > "$dir/mixed/curl" <<'EOF'
 for last; do :; done
 while [ "$1" != -o ]; do shift; done
 file=${last#http://mixed.example/}
+if [ "$file" = index ] && [ "$(cat "$MIXED/away" 2>/dev/null || echo 0)" -gt 0 ]; then
+	echo $(($(cat "$MIXED/away") - 1)) > "$MIXED/away"
+	exit "${CODE:-22}"
+fi
 if [ "$file" = index.sig ] && [ "$(cat "$MIXED/count")" -gt 0 ]; then
 	echo $(($(cat "$MIXED/count") - 1)) > "$MIXED/count"
 	file=index.old.sig
@@ -192,6 +196,17 @@ ok "also when the signature is missing for a moment" mixed 2
 unset GONE
 no "a signature that stays wrong is refused" mixed 9
 ok "with the reason" says "signature of the package index is not valid"
+echo 1 > "$dir/mixed/away"
+ok "an index that is missing for a moment gets another try" mixed 0
+ok "and says why" says "has no index"
+echo 9 > "$dir/mixed/away"
+no "an index that stays missing is an error" mixed 0
+ok "with the reason" says "cannot fetch the package index"
+ok "after two tries" [ "$(cat "$dir/mixed/away")" = 7 ]
+echo 9 > "$dir/mixed/away"; export CODE=6
+no "without a network there is no second try" mixed 0
+ok "it ends at once" [ "$(cat "$dir/mixed/away")" = 8 ]
+unset CODE; rm "$dir/mixed/away"
 mv "$dir/emperor.conf" "$root/etc/emperor/emperor.conf"
 recipe whole 2.0 half <<'EOF'
 mkdir -p "$1/usr/bin" "$1/usr/lib"
@@ -216,6 +231,44 @@ e files whole
 ok "backslash is listed" says "odd"
 no "file is only in the part" says libhalf
 ok "remove both" e remove whole half
+# A server whose packages are in several places, only PLACE has them
+mkdir "$dir/places"
+cat > "$dir/places/curl" <<'EOF'
+#!/bin/sh
+for last; do :; done
+while [ "$1" != -o ]; do shift; done
+echo "$last" >> "$PLACES/asked"
+case $last in
+"http://places.example$PLACE/"*.zst) cp "$PLACES/../repo/${last##*/}" "$2" ;;
+*) echo "404 for $last" >&2; exit "${CODE:-22}" ;;
+esac
+EOF
+chmod 755 "$dir/places/curl"
+cp "$root/etc/emperor/emperor.conf" "$dir/emperor.conf"
+printf 'channel=rolling\nserver=http://places.example\n' > "$root/etc/emperor/emperor.conf"
+places() {
+	place=$1; shift
+	: > "$dir/places/asked"
+	rm -f "$root"/var/cache/emperor/*.zst
+	PATH=$dir/places:$PATH PLACES=$dir/places PLACE=$place e "$@"
+}
+asked() { [ "$(wc -l < "$dir/places/asked")" = "$1" ]; }
+ok "packages from the first place" places "" install whole
+ok "nothing else is asked" asked 2
+e remove whole half
+ok "packages from the third place" places -3 install whole
+ok "they are installed" [ "$(cat "$root/usr/bin/whole")" = whole ]
+ok "the next package is looked for in the same place first" asked 4
+e remove whole half
+no "a package that is nowhere" places -nowhere install whole
+ok "emperor names it" says "cannot fetch"
+ok "and the first address" says "404 for http://places.example/"
+ok "every place is asked once" asked 9
+export CODE=6
+no "without a network no other place is asked" places -3 install whole
+ok "it ends at once" asked 1
+unset CODE
+mv "$dir/emperor.conf" "$root/etc/emperor/emperor.conf"
 
 no "unknown package" e install nothing
 no "an empty name is not a package" e install ""
@@ -255,9 +308,25 @@ ok "install again does nothing" e install app
 ok "install again says so" says "Already installed"
 e list
 ok "list marks dependencies" says "lib 1.0-1 (dependency)"
+ok "show the version" e --version
+[ ! -f "$top/recipes/emperor/version" ] || ok "which is the one of the package" [ "$(cat "$dir/out")" = "emperor $(cat "$top/recipes/emperor/version")" ]
 ok "owns" e owns /usr/bin/app
 ok "owns names the package" says "^app$"
 no "owns with a foreign file" e owns /usr/bin/none
+sh "$top/emperor/emperor" --root / owns /bin > "$dir/out" 2>&1
+no "owns understands files in the root directory" says "//"
+# As a user that may not read everything
+user() {
+	if [ "$(id -u)" = 0 ]; then chroot --userspec=65534:65534 / /usr/bin/env "PATH=$PATH" sh "$top/emperor/emperor" --root "$root" "$@"
+	else sh "$top/emperor/emperor" --root "$root" "$@"; fi > "$dir/out" 2>&1
+}
+chmod 755 "$dir"
+ok "check as a user" user check app
+chmod 700 "$root/etc/app"; [ "$(id -u)" = 0 ] || chmod 0 "$root/etc/app"
+no "check does not hide what it cannot read" user check app
+ok "and says so" says "only root can read"
+no "but does not call it missing" says "missing"
+chmod 755 "$root/etc/app"
 e files app
 ok "files" says "^/etc/app/a.conf$"
 ok "search" e search "PACKAGE LIB"
@@ -844,6 +913,32 @@ ok "because of its age" says "older index"
 index stable
 : > "$root/var/lib/emperor/index"
 ok "an empty index after a power loss is replaced" e update
+
+recipe signal 1.0 "" <<'EOF'
+mkdir -p "$1/usr/share/signal"
+echo a > "$1/usr/share/signal/a"
+echo b > "$1/usr/share/signal/b"
+EOF
+build signal; index stable; e update
+mkdir "$dir/signalbin"
+cat > "$dir/signalbin/mv" <<'EOF'
+#!/bin/sh
+case " $* " in *" -f -t "*) touch "$SIGNALS"; for id in $PPID $$; do kill -INT "$id"; kill -HUP "$id"; kill -TERM "$id"; done ;; esac
+PATH=${PATH#*:}
+exec mv "$@"
+EOF
+chmod 755 "$dir/signalbin/mv"
+signals() { (export SIGNALS="$dir/signals" PATH="$dir/signalbin:$PATH"; e install signal); }
+ok "signals do not stop the exchange of files" signals
+ok "the signals were sent" [ -e "$dir/signals" ]
+ok "all files are there after them" e check signal
+
+printf 'server=file://%s' "$repo" > "$root/etc/emperor/emperor.conf"
+ok "change the channel in a file without a last line break" e channel stable
+ok "the server is still correct" grep -Fqx "server=file://$repo" "$root/etc/emperor/emperor.conf"
+rm "$root/etc/emperor/emperor.conf"
+ok "change the channel without a file" e channel stable
+ok "the file is there" grep -qx channel=stable "$root/etc/emperor/emperor.conf"
 
 echo "$passed passed, $failed failed"
 [ "$failed" = 0 ]

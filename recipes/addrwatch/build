@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/use-HOST_NAME_MAX-macro.patch"
+patch -Np1 -i "$recipe/more-specific-library-linking.patch"
+autoreconf -fi
+./configure $options --enable-mysql --enable-sqlite3
+make -j "$JOBS"
+make DESTDIR="$1" install

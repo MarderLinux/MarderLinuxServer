@@ -1,5 +1,0 @@
-./configure $options --enable-library --disable-manpages --enable-obex --disable-cups \
-	--with-udevdir=/usr/lib/udev --with-dbusconfdir=/usr/share \
-	--with-systemdsystemunitdir=/usr/lib/systemd/system --with-systemduserunitdir=/usr/lib/systemd/user
-make
-make DESTDIR="$1" install

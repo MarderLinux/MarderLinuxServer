@@ -1,0 +1,5 @@
+glibc
+libplist
+libimobiledevice-glue
+libusb
+systemd-libs
