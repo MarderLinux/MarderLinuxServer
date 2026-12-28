@@ -1,0 +1,7 @@
+meson
+ninja
+gtk4
+gtksourceview5
+enchant2
+gobject-introspection
+vala

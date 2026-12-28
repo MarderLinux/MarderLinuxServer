@@ -1,0 +1,8 @@
+meson
+ninja
+gtk4
+libxml2
+pcre2
+gobject-introspection
+vala
+libxslt

@@ -1,0 +1,6 @@
+meson
+ninja
+glib
+dbus
+gobject-introspection
+vala
