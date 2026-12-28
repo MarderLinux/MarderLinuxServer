@@ -1,7 +1,31 @@
 status: failed
-version: 3.4.1-1
+version: 3.4.1-2
 failed at: test in a clean system
 
+-- Installing: /build/work/ledger/stage/usr/include/ledger/report.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/scope.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/select.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/session.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/stats.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/stream.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/temps.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/timelog.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/times.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/token.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/unistring.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/utils.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/value.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/xact.h
+-- Installing: /build/work/ledger/stage/usr/include/ledger/ledger.hh
+-- Installing: /build/work/ledger/stage/usr/include/ledger/system.hh
+-- Installing: /build/work/ledger/stage/usr/bin/ledger
+-- Set non-toolchain portion of runtime path of "/build/work/ledger/stage/usr/bin/ledger" to "/usr/lib"
+-- Installing: /build/work/ledger/stage/usr/share/man/man1/ledger.1
+-- Installing: /build/work/ledger/stage/usr/share/contrib
+-- Installing: /build/work/ledger/stage/usr/share/contrib/README
+-- Installing: /build/work/ledger/stage/usr/share/contrib/to
+-- Installing: /build/work/ledger/stage/usr/share/contrib/compilation-ledger.el
+-- Installing: /build/work/ledger/stage/usr/share/contrib/report
 -- Installing: /build/work/ledger/stage/usr/share/contrib/ti
 -- Installing: /build/work/ledger/stage/usr/share/contrib/repl.sh
 -- Installing: /build/work/ledger/stage/usr/share/contrib/trend
@@ -67,7 +91,7 @@ failed at: test in a clean system
 -- Installing: /build/work/ledger/stage/usr/share/contrib/non-profit-audit-reports/LICENSE
 -- Installing: /build/work/ledger/stage/usr/share/contrib/bal-huquq
 -- Installing: /build/work/ledger/stage/usr/share/contrib/getquote-uk.py
-/build/output/ledger-3.4.1-1-x86_64.emperor.tar.zst
+/build/output/ledger-3.4.1-2-x86_64.emperor.tar.zst
 == test in a clean system
   gcc-libs 16.2.0-1
   bzip2 1.0.8-1
@@ -79,7 +103,7 @@ failed at: test in a clean system
   boost 1.92.0-2
   gmp 6.3.0-1
   mpfr 4.2.2-1
-  ledger 3.4.1-1
+  ledger 3.4.1-2
 11 packages, 37.6 MB to fetch at most
 Installing gcc-libs 16.2.0-1
 Installing bzip2 1.0.8-1
@@ -91,34 +115,10 @@ Installing zstd 1.6.0-1
 Installing boost 1.92.0-2
 Installing gmp 6.3.0-1
 Installing mpfr 4.2.2-1
-Installing ledger 3.4.1-1
+Installing ledger 3.4.1-2
 Installed without conflicts.
 missing library: /usr/bin/ledger
 /usr/bin/ledger: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
 missing library: /usr/lib/libledger.so.3
 /usr/lib/libledger.so.3: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
-missing program: /usr/share/contrib/bal needs /bin/sh
-missing program: /usr/share/contrib/bal-huquq needs /bin/sh
-missing program: /usr/share/contrib/entry needs /bin/sh
-missing program: /usr/share/contrib/getquote-uk.py needs /usr/bin/python3
-missing program: /usr/share/contrib/getquote.pl needs /usr/bin/perl
-missing program: /usr/share/contrib/iso4127-commodities/iso4217ledger.sh needs /bin/sh
-missing program: /usr/share/contrib/ledger-du needs /usr/bin/python3
-missing program: /usr/share/contrib/non-profit-audit-reports/bank-reconcilation.plx needs /usr/bin/perl
-missing program: /usr/share/contrib/non-profit-audit-reports/cash-receipts-and-disbursments-journals.plx needs /usr/bin/perl
-missing program: /usr/share/contrib/non-profit-audit-reports/csv2ods.py needs /usr/bin/python3
-missing program: /usr/share/contrib/non-profit-audit-reports/demo.sh needs /bin/sh
-missing program: /usr/share/contrib/non-profit-audit-reports/fund-report.plx needs /usr/bin/perl
-missing program: /usr/share/contrib/non-profit-audit-reports/general-ledger-report.plx needs /usr/bin/perl
-missing program: /usr/share/contrib/non-profit-audit-reports/readcsv.py needs /usr/bin/python3
-missing program: /usr/share/contrib/non-profit-audit-reports/summary-reports.plx needs /usr/bin/perl
-missing program: /usr/share/contrib/non-profit-audit-reports/unpaid-accruals-report.plx needs /usr/bin/perl
-missing program: /usr/share/contrib/raw/GenerateLatexExpeneseReport.pl needs /usr/bin/perl
-missing program: /usr/share/contrib/raw/VerifyImages.sh needs /bin/sh
-missing program: /usr/share/contrib/repl.sh needs /bin/bash
-missing program: /usr/share/contrib/report needs /bin/sh
-missing program: /usr/share/contrib/tc needs /bin/sh
-missing program: /usr/share/contrib/ti needs /bin/sh
-missing program: /usr/share/contrib/to needs /bin/sh
-missing program: /usr/share/contrib/trend needs /bin/sh
 Add the packages with these files to depends.

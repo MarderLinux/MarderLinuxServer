@@ -1,7 +1,4 @@
-status: failed
-version: 1.26.3-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-pygments is not installed
+status: ok
+version: 1.26.3-2
+package: jc-1.26.3-2-x86_64.emperor.tar.zst, 496500 bytes, 333 files
+program: /usr/bin/jc --version gives 0: jc version:  1.26.3
