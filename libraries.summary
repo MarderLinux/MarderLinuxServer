@@ -1,5 +1,5 @@
-commit b757851463fb84e7a7756662ce5131adc69f0f2c
-ok 220, failed 23
+commit 47aa5fa8ab65872ef5abe5b92e998242b33a6aef
+ok 222, failed 21
 
 failed ffcall 2.5-1 failed at: build
 failed gobject-introspection 1.86.0-2 failed at: check of the recipe
@@ -16,12 +16,10 @@ failed libraqm 0.10.2-1 failed at: check of the recipe
 failed libshout 2.4.6-2 failed at: check of the recipe
 failed libspectre 0.2.12-1 failed at: check of the recipe
 failed libspelling 0.4.11-1 failed at: check of the recipe
-failed libsquish 1.15-1 failed at: build
 failed libvfn 5.1.0-1 failed at: check of the recipe
 failed libwpe 1.16.3-1 failed at: check of the recipe
 failed libxaw3d 1.6.6-1 failed at: check of the recipe
 failed libxscrnsaver 1.2.5-1 failed at: check of the recipe
-failed libzen 0.4.41-1 failed at: build
 failed mm-common 1.0.8-1 failed at: check of the recipe
 failed sparsehash 2.0.4-1 failed at: build
 ok abseil-cpp 20260817.0-1 
@@ -162,6 +160,7 @@ ok libsigsegv 2.16-1
 ok libsirocco 2.1.1-1 
 ok libslirp 4.9.8-1 
 ok libsoundio 2.0.0-1 
+ok libsquish 1.15-2 
 ok libsrtp 2.8.0-1 
 ok libssh2 1.11.1-1 
 ok libtatsu 1.0.5-1 
@@ -183,6 +182,7 @@ ok libxpresent 1.0.2-2
 ok libxres 1.2.3-1 
 ok libyaml 0.2.7-1 
 ok libyang 3.13.6-1 
+ok libzen 0.4.41-2 
 ok lv2 1.18.10-2 
 ok lzlib 1.16-1 
 ok mbedtls3 3.6.6-1 
