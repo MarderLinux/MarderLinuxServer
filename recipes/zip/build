@@ -1,0 +1,2 @@
+make -f unix/Makefile generic
+make -f unix/Makefile install prefix="$1/usr" MANDIR="$1/usr/share/man/man1"
