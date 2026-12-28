@@ -1,3 +1,3 @@
-./configure $options --disable-python
+CXX=g++ CXXFLAGS="$CXXFLAGS -std=gnu++17" ./configure $options --disable-python --with-boost-libdir=/usr/lib
 make -j "$JOBS"
 make DESTDIR="$1" install

@@ -1,3 +1,7 @@
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DWITH_SERIAL_BACKEND=OFF -DWITH_LOCAL_BACKEND=OFF -DHAVE_DNS_SD=OFF -DWITH_IIOD=OFF -DWITH_USB_BACKEND=ON -DWITH_NETWORK_BACKEND=ON -DWITH_TESTS=OFF -DWITH_MAN=OFF -DPYTHON_BINDINGS=OFF
 cmake --build build -j "$JOBS"
 DESTDIR="$1" cmake --install build
+
+mkdir -p "$1/usr/lib/udev/rules.d"
+mv "$1/lib/udev/rules.d/90-libiio.rules" "$1/usr/lib/udev/rules.d/"
+rmdir "$1/lib/udev/rules.d" "$1/lib/udev" "$1/lib"
