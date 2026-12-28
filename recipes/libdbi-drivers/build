@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/gcc14.patch"
+./configure $options --with-mysql --with-pgsql --with-sqlite3 --disable-docs
+make -j "$JOBS"
+make DESTDIR="$1" install

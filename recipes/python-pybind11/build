@@ -1,0 +1,11 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site/pybind11/include"
+cp -R pybind11/. "$1$site/pybind11/"
+cp -R include/pybind11 "$1$site/pybind11/include/"
+mkdir -p "$1$site/pybind11-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: pybind11\nVersion: %s\n' "$version" > "$1$site/pybind11-$version.dist-info/METADATA"
+
+printf '__version__ = "3.0.4"\nversion_info = (3, 0, 4)\n' > "$1$site/pybind11/_version.py"
+
+mkdir -p "$1/usr/lib/pkgconfig"
+printf 'prefix=/usr\nincludedir=%s/pybind11/include\n\nName: pybind11\nDescription: Python C++ bindings\nVersion: %s\nCflags: -I${includedir}\n' "$site" "$version" > "$1/usr/lib/pkgconfig/pybind11.pc"

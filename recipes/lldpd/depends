@@ -1,0 +1,9 @@
+glibc
+jansson
+libbsd
+libcap
+libevent
+libxml2
+net-snmp
+perl
+readline

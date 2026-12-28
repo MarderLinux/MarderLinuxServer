@@ -1,0 +1,4 @@
+mkdir -p "$1/usr/bin" "$1/usr/share/man/man8"
+CFLAGS="$CFLAGS -std=gnu17" ./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

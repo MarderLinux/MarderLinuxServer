@@ -1,3 +1,0 @@
-./configure $options --without-libintl-prefix
-make
-make DESTDIR="$1" install

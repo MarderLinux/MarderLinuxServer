@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/unistd-include.patch"
+autoreconf -fi
+./configure $options --without-lz4 --enable-example=no
+make -j "$JOBS"
+make DESTDIR="$1" install

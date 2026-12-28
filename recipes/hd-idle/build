@@ -1,0 +1,15 @@
+export GOFLAGS=-mod=vendor GOCACHE="$PWD/.cache"
+go build -trimpath -o hd-idle-bin .
+install -D -m 755 hd-idle-bin "$1/usr/bin/hd-idle"
+mkdir -p "$1/usr/lib/systemd/system"
+cat > "$1/usr/lib/systemd/system/hd-idle.service" <<'EOF'
+[Unit]
+Description=Puts unused disks to sleep
+
+[Service]
+EnvironmentFile=-/etc/default/hd-idle
+ExecStart=/usr/bin/hd-idle $HD_IDLE_OPTS
+
+[Install]
+WantedBy=multi-user.target
+EOF

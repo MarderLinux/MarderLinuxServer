@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --enable-pie --enable-hardening --without-embedded-libevent --with-snmp --with-xml
+make -j "$JOBS"
+make DESTDIR="$1" install

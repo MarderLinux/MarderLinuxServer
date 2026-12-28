@@ -1,0 +1,2 @@
+make -j "$JOBS" CC=gcc
+install -D -m 755 dumb-init "$1/usr/bin/dumb-init"

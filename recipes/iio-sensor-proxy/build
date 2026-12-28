@@ -1,4 +1,0 @@
-meson setup build --prefix=/usr --libdir=lib --libexecdir=lib --sysconfdir=/etc --buildtype=release --wrap-mode=nodownload \
-	-Dudevrulesdir=/usr/lib/udev/rules.d -Dsystemdsystemunitdir=/usr/lib/systemd/system -Dssc-support=disabled -Dgeoclue-user=root
-ninja -C build
-DESTDIR="$1" ninja -C build install

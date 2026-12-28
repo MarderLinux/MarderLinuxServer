@@ -1,0 +1,7 @@
+patch -Np1 -i "$recipe/format-security.patch"
+patch -Np1 -i "$recipe/gcc.patch"
+patch -Np1 -i "$recipe/fix-includes.patch"
+./configure $options
+make -j 1
+mkdir -p "$1"/usr/bin "$1"/usr/lib "$1"/usr/include "$1"/usr/share/man/man1
+make -j 1 prefix="$1/usr" BINDIR="$1/usr/bin" MANDIR="$1/usr/share/man" INCLUDEDIR="$1/usr/include" LIBDIR="$1/usr/lib" install

@@ -1,0 +1,5 @@
+python
+python-anyio
+python-certifi
+python-httpcore
+python-idna

@@ -1,0 +1,9 @@
+patch -Np1 -i "$recipe/format-security.patch"
+patch -Np1 -i "$recipe/jfsutils-include-sysmacros.patch"
+patch -Np1 -i "$recipe/missing-stdinth.patch"
+patch -Np1 -i "$recipe/gcc-10.patch"
+patch -Np1 -i "$recipe/fflush-stdout.patch"
+patch -Np1 -i "$recipe/gnu-basename.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

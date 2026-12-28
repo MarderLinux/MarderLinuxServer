@@ -1,0 +1,3 @@
+mkdir -p "$1/usr/bin/minipeg" "$1/usr/man/man1"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

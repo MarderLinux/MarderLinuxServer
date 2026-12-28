@@ -1,0 +1,8 @@
+glibc
+libmnl
+libnetfilter-conntrack
+libnetfilter-cthelper
+libnetfilter-cttimeout
+libnetfilter-queue
+libnfnetlink
+libtirpc

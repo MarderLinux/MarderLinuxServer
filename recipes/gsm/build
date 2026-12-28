@@ -1,0 +1,12 @@
+patch -p1 < "$SOURCES/gsm-64bit.patch"
+patch -p1 < "$SOURCES/gsm-makefile.patch"
+export RPM_OPT_FLAGS="${CFLAGS:-} -fPIC"
+make -j "$JOBS" all
+mkdir -p "$1/usr/bin" "$1/usr/include/gsm" "$1/usr/lib" "$1/usr/share/man/man1" "$1/usr/share/man/man3"
+make install INSTALL_ROOT="$1/usr" GSM_INSTALL_INC="$1/usr/include/gsm" GSM_INSTALL_LIB="$1/usr/lib"
+cp -p lib/libgsm.so.1.0.12 "$1/usr/lib/"
+ln -s libgsm.so.1.0.12 "$1/usr/lib/libgsm.so.1"
+ln -s libgsm.so.1.0.12 "$1/usr/lib/libgsm.so"
+install -m 644 inc/gsm.h "$1/usr/include/gsm/gsm.h"
+ln -s gsm/gsm.h "$1/usr/include/gsm.h"
+rm -f "$1"/usr/lib/lib*.a

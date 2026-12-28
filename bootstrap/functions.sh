@@ -10,7 +10,7 @@ mkdir -p "$top/src" "$top/work" "$top/log" "$top/done" "$tools"
 fetch() {
 	while read -r sum url; do
 		file=$top/src/${url##*/}
-		[ -f "$file" ] || curl -fsSL --retry 3 -o "$file" "$url"
+		[ -f "$file" ] || { curl -fsSL --retry 3 -o "$file.part" "$url" && mv "$file.part" "$file"; }
 		echo "$sum  $file" | sha256sum -c - >/dev/null || {
 			echo "error: wrong checksum: $file" >&2
 			exit 1

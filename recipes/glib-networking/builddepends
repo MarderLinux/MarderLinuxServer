@@ -1,4 +1,5 @@
 meson
-ninja
 pkgconf
-python
+glib
+gnutls
+libgcrypt

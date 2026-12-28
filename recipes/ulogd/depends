@@ -1,0 +1,12 @@
+glibc
+jansson
+libmnl
+libnetfilter-conntrack
+libnetfilter_acct
+libnetfilter_log
+libnfnetlink
+libpcap
+mariadb
+postgresql
+sqlite
+zlib

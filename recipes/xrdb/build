@@ -1,3 +1,0 @@
-./configure $options --with-cpp=/usr/bin/cpp
-make
-make DESTDIR="$1" install

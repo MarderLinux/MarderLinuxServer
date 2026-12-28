@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --disable-rpath --enable-threads
+make -j "$JOBS"
+make DESTDIR="$1" install

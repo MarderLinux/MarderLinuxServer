@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/charset_normalizer" ]; then
+    cp -R "src/charset_normalizer" "$1$site/"
+else
+    cp -R "charset_normalizer" "$1$site/"
+fi
+mkdir -p "$1$site/charset_normalizer-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: charset-normalizer\nVersion: %s\n' "$version" > "$1$site/charset_normalizer-$version.dist-info/METADATA"
+

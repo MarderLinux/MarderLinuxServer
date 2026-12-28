@@ -1,0 +1,3 @@
+./configure $options --with-zlib --with-zstd --with-lzma
+make -j "$JOBS"
+make DESTDIR="$1" install

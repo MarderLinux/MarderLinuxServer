@@ -1,0 +1,3 @@
+./configure $options --disable-libwrap --disable-rpc --disable-nls --disable-ldapmail
+make -j "$JOBS"
+make DESTDIR="$1" install

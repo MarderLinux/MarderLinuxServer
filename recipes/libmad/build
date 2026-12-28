@@ -1,0 +1,10 @@
+patch -Np1 -i "$recipe/libmad-0.15.1b-cflags-O2.patch"
+patch -Np1 -i "$recipe/libmad-0.15.1b-cflags.patch"
+patch -Np1 -i "$recipe/automake.patch"
+patch -Np1 -i "$recipe/libmad.thumb.patch"
+patch -Np1 -i "$recipe/Provide-Thumb-2-alternative-code-for-MAD_F_MLN.patch"
+patch -Np1 -i "$recipe/length-check.patch"
+patch -Np1 -i "$recipe/md_size.patch"
+./configure $options --enable-accuracy
+make -j "$JOBS"
+make DESTDIR="$1" install

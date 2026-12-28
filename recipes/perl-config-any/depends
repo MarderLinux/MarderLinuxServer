@@ -1,0 +1,5 @@
+perl
+perl-module-pluggable
+perl-test-pod
+perl-test-pod-coverage
+perl-yaml

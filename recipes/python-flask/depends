@@ -1,0 +1,6 @@
+python
+python-werkzeug
+python-jinja
+python-click
+python-itsdangerous
+python-blinker

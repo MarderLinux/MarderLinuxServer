@@ -1,4 +1,0 @@
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --buildtype=release --wrap-mode=nodownload -Dauto_features=disabled \
-	-Djpeg=enabled
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install

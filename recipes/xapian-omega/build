@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-ctime.patch"
+./configure $options --disable-rpath
+make -j "$JOBS"
+make DESTDIR="$1" install

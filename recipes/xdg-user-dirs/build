@@ -1,9 +1,0 @@
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload \
-	-Ddocs=false
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install
-# Creates Documents, Downloads and so on at the login
-test -f "$1/usr/lib/systemd/user/xdg-user-dirs.service"
-mkdir -p "$1/usr/lib/systemd/user/graphical-session-pre.target.wants"
-ln -s ../xdg-user-dirs.service "$1/usr/lib/systemd/user/graphical-session-pre.target.wants/"

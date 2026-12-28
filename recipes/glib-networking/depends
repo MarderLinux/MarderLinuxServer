@@ -1,5 +1,5 @@
 glibc
 glib
 gnutls
+libgcrypt
 ca-certificates
-gsettings-desktop-schemas

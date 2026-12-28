@@ -1,0 +1,5 @@
+curl
+glibc
+json-c
+openssl
+util-linux

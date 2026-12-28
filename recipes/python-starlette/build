@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/starlette" ]; then
+    cp -R "src/starlette" "$1$site/"
+else
+    cp -R "starlette" "$1$site/"
+fi
+mkdir -p "$1$site/starlette-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: starlette\nVersion: %s\n' "$version" > "$1$site/starlette-$version.dist-info/METADATA"
+

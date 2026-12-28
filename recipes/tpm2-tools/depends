@@ -1,0 +1,5 @@
+curl
+glibc
+openssl
+tpm2-tss
+util-linux

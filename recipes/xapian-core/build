@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/timeval-t.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

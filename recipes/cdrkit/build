@@ -1,0 +1,10 @@
+patch -Np1 -i "$recipe/cmake4.patch"
+patch -Np1 -i "$recipe/gcc10.patch"
+patch -Np1 -i "$recipe/implicit.patch"
+patch -Np1 -i "$recipe/werrorformat.patch"
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
+	-DCMAKE_INSTALL_SBINDIR=bin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TESTING=OFF
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/usr/sbin" "$1/usr/bin"

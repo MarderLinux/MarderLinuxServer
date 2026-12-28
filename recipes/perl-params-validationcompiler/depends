@@ -1,0 +1,8 @@
+perl
+perl-eval-closure
+perl-exception-class
+perl-mro-compat
+perl-role-tiny
+perl-specio
+perl-test-without-module
+perl-test2-plugin-nowarnings

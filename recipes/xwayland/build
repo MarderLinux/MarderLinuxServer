@@ -1,8 +1,0 @@
-meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
-	--buildtype=release --wrap-mode=nodownload \
-	-Dauto_features=disabled -Dglamor=true -Dxvfb=false -Dlibdecor=false -Dsha1=libcrypto \
-	-Dxkb_dir=/usr/share/X11/xkb -Dxkb_output_dir=/var/lib/xkb -Ddocs=false -Ddevel-docs=false
-ninja -C build -j "$JOBS"
-DESTDIR="$1" ninja -C build install
-# Without gbm Xwayland is built all the same, but every X11 program then draws without the graphics chip
-grep -q 'libgbm\.so' "$1/usr/bin/Xwayland"

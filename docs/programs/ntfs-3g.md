@@ -6,7 +6,7 @@ Disks of Windows: check, repair and create NTFS.
 sudo emperor install ntfs-3g
 ```
 
-Disks of Windows are mounted by the kernel. This package checks, repairs and creates them:
+The kernel mounts these disks by itself. This package is only for:
 
 ```sh
 sudo ntfsfix -n /dev/sdX1          # only look

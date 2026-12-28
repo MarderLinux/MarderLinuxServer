@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+llvm-libs
+zlib
+zstd

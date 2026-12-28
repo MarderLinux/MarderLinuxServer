@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/gcc14-bad-ref.patch"
+patch -Np1 -i "$recipe/gcc14-mismatched-type.patch"
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

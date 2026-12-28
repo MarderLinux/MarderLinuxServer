@@ -1,0 +1,23 @@
+autoreconf -fi
+./configure $options --sysconfdir=/etc/privoxy --with-user=nobody --with-group=nobody
+make -j "$JOBS"
+mkdir -p "$1/usr/bin" "$1/etc/privoxy/templates" "$1/usr/share/man/man8"
+install -m 755 privoxy "$1/usr/bin/"
+install -m 644 config trust default.action default.filter match-all.action user.action user.filter "$1/etc/privoxy/"
+install -m 644 templates/* "$1/etc/privoxy/templates/"
+sed -i 's|^confdir .*|confdir /etc/privoxy|; s|^logdir .*|logdir /var/log/privoxy|' "$1/etc/privoxy/config"
+[ ! -f privoxy.8 ] || install -m 644 privoxy.8 "$1/usr/share/man/man8/"
+mkdir -p "$1/usr/lib/systemd/system"
+cat > "$1/usr/lib/systemd/system/privoxy.service" <<'EOF'
+[Unit]
+Description=Web proxy that takes out advertising and tracking
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/privoxy --no-daemon /etc/privoxy/config
+DynamicUser=yes
+LogsDirectory=privoxy
+
+[Install]
+WantedBy=multi-user.target
+EOF

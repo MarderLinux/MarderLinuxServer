@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/convlib-filepath.patch"
+./configure $options --enable-threads
+make -j "$JOBS"
+make DESTDIR="$1" install

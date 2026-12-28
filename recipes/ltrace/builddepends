@@ -1,0 +1,4 @@
+autoconf
+automake
+elfutils
+linux-headers

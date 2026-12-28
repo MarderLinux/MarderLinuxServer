@@ -38,7 +38,7 @@ Get-FileHash F:\marderlinux.iso
 | `the packages in ... cannot be used` | The image is damaged or the key does not belong to the packages. The disk was not changed. Write the image again. |
 | `damaged packages on this medium` | The stick or the image on it is damaged. The disk was not changed. Compare the checksum of the image, write it again or use another stick. |
 | `answer for ... is not usable` | Correct this line in the answers file. |
-| `Nothing was changed.` | The name at the last question was not the chosen disk. Start again. |
+| `Nothing was changed.` | You answered `no`, or the answers file names another disk. Start again. |
 
 If the installer stops after you confirmed the disk, start it again from the beginning. It repeats everything.
 
@@ -51,7 +51,7 @@ Look at all disks with `lsblk`. If it is missing there too, check the cable. In 
 ### The installed system does not start
 
 - Remove the stick.
-- Choose the disk with the new system in the boot menu of the computer. The installer adds no entry of its own there, so the disk may be listed with its model name.
+- Choose the disk with the new system in the boot menu of the computer. Its entry is called MarderLinux. If the computer did not keep the entry, the disk is listed with its model name.
 - Secure Boot must be off.
 - Without UEFI, disks with sectors of 4096 bytes cannot start the system. `cat /sys/block/sda/queue/logical_block_size` shows the size.
 
@@ -124,6 +124,7 @@ sudo umount /mnt
 ```
 
 Turn the computer off, remove the stick and start again.
+
 ### A tablet asks for the passphrase, but there are no keys on the screen
 
 The start asks with text when it finds no touchscreen. Connect a USB keyboard, enter the passphrase and look at the system:
@@ -158,6 +159,7 @@ journalctl --user -b -p err
 ### The screen turns black for a moment every few minutes
 
 Some monitors do not handle their highest refresh rate well, especially with an adapter or a long cable. In Plasma, open System Settings, then Display & Monitor, and choose 60 Hz. If it still happens, try another cable.
+
 ## Network
 
 ### No connection
@@ -171,7 +173,7 @@ sudo journalctl -b -u systemd-networkd
 - **Only `lo` is listed:** the driver or its firmware is missing. Look with `sudo dmesg | grep -i firmware`. Some network cards need the package `linux-firmware`, which is not installed by default. If the computer has no connection, take the packages from the stick and install them as files, see below.
 - **`no-carrier`:** the cable is not connected, or the device at the other end is off.
 - **`configuring` for a long time:** no router answers with an address. Check the cable and the router, or set a [fixed address](server.md#a-fixed-address).
-- **WiFi:** the desktop supports it, see [WiFi](desktop.md#wifi). The server edition does not set it up.
+- **WiFi:** the desktop supports it, see [WiFi](https://github.com/MarderLinux/MarderLinuxLight/blob/main/docs/light.md#wifi). The server edition does not set it up.
 
 On a stick with the installer the packages are in `/usr/share/marder/repository`. Packages from files are installed like this, all in one command because they need each other:
 
@@ -198,6 +200,7 @@ sudo emperor install firmware-wireless
 ```
 
 Then restart, or unplug a WiFi stick and plug it in again.
+
 ### Addresses work, names do not
 
 If `ping -c 3 1.1.1.1` works but `ping -c 3 example.org` does not, no name server is set or it does not answer:
@@ -273,7 +276,7 @@ sudo systemctl restart nftables
 | `the signature of the package index is not valid` | The public key of this repository is missing in `/etc/emperor/keys`, or the index was changed. Do not go around this. |
 | `the index is for ..., expected ...` | The server offers another channel or processor type. Check `emperor channel` and the address. |
 | `the server sent an older index than the one already known` | The server is not up to date. Try again later. |
-| `package not found: NAME` | Run `sudo emperor update` and check the name with `emperor search`. If the name begins with `-`, you wrote an option after the command. Options come first. |
+| `package not found: NAME` | Run `sudo emperor update` and check the name with `emperor search`. |
 | `cannot fetch NAME` | Check that a server is set. Run `sudo emperor update`, then try again. The list may be older than the server. |
 | `wrong checksum: NAME` | The download was damaged. Try again. |
 | `another emperor is running` | Wait until the other one is finished. |
@@ -282,7 +285,7 @@ sudo systemctl restart nftables
 | `NAME is essential` | The system needs this package. It cannot be removed. |
 | `A needs B` | Remove A first, or both together. |
 | `PATH was changed here, the new version is PATH.new` | Not an error. Your file was kept. Compare both files. |
-| `NAME is not signed` | Packages from a file need the option `--unsigned` before the command. |
+| `NAME is not signed` | Packages from a file need the option `--unsigned`. |
 
 ### An installation was interrupted
 

@@ -1,0 +1,3 @@
+./configure $options --without-python --without-tcl --without-x --without-gpm-support
+make -j "$JOBS"
+make DESTDIR="$1" install

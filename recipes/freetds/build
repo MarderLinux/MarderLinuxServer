@@ -1,0 +1,3 @@
+./configure $options --enable-msdblib --with-openssl=/usr --enable-odbc --with-unixodbc=/usr
+make
+make -j1 DESTDIR="$1" install

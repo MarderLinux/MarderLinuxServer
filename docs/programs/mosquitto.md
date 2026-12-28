@@ -6,7 +6,7 @@ Messages between devices of a smart home (MQTT).
 sudo emperor install mosquitto
 ```
 
-mosquitto passes messages between the devices of a smart home. At first only this computer can connect:
+At first only this computer can connect:
 
 ```sh
 sudo systemctl enable --now mosquitto

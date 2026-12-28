@@ -1,1 +1,0 @@
-install -D -m 755 "$recipe/../../desktop/marder-view" "$1/usr/bin/marder-view"

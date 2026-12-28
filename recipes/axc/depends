@@ -1,0 +1,5 @@
+glib
+glibc
+libgcrypt
+libsignal-protocol-c
+sqlite

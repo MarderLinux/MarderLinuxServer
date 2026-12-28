@@ -15,7 +15,7 @@ This page takes you from an image file to a running server or desktop. The same 
 | Secure Boot | Off. The boot files are not signed. |
 | Disk | At least 4 GB for a server and 16 GB with the desktop, better 20 GB or more. NVMe, SATA and USB disks work without extra drivers, and so do virtio disks in virtual machines and many RAID controllers of servers, for example HPE Smart Array. Create the RAID volume in the menu of the controller first. |
 | Memory | 2 GB for the server, better 4 GB or more for KDE Plasma. |
-| Network | Not needed for the installation. Afterwards the server needs a cable, the desktop also supports [WiFi](desktop.md#wifi). |
+| Network | Not needed for the installation. Afterwards the server needs a cable, the desktop also supports [WiFi](https://github.com/MarderLinux/MarderLinuxLight/blob/main/docs/light.md#wifi). |
 | USB stick | 8 GB. Everything on it is erased, except with [Ventoy](#using-a-stick-with-ventoy). |
 
 The installer takes all packages from the stick, so it does not need the internet.
@@ -179,7 +179,7 @@ Many WiFi, graphics and sound chips need firmware that is not free software. The
    systemctl --failed
    ```
 
-The installed system does not know any package server. [server.md](server.md#updates) explains how to enter one, and how to go on from here.
+Updates come from the package server of MarderLinux. [server.md](server.md#updates) explains them and how to go on from here.
 
 ## The boot menu
 

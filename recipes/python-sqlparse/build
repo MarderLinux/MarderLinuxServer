@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/sqlparse" ]; then
+    cp -R "src/sqlparse" "$1$site/"
+else
+    cp -R "sqlparse" "$1$site/"
+fi
+mkdir -p "$1$site/sqlparse-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: sqlparse\nVersion: %s\n' "$version" > "$1$site/sqlparse-$version.dist-info/METADATA"
+
