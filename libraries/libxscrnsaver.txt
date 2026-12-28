@@ -1,6 +1,3 @@
-status: failed
+status: ok
 version: 1.2.5-1
-failed at: check of the recipe
-
-== check of the recipe
-libxscrnsaver: there is no recipe libx11 in depends
+package: libxscrnsaver-1.2.5-1-x86_64.emperor.tar.zst, 12512 bytes, 16 files

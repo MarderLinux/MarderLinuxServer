@@ -3,4 +3,4 @@ version: 2.6.1-3
 failed at: check of the recipe
 
 == check of the recipe
-sfml: there is no recipe libx11 in depends
+sfml: there is no recipe libxrandr in depends

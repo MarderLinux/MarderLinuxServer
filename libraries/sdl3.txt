@@ -1,3 +1,6 @@
-status: ok
+status: failed
 version: 3.4.22-3
-package: sdl3-3.4.22-3-x86_64.emperor.tar.zst, 2111282 bytes, 98 files
+failed at: check of the recipe
+
+== check of the recipe
+sdl3: there is no recipe alsa-lib in depends

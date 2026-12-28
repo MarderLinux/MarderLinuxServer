@@ -1,7 +1,8 @@
-commit 09d2b08d1d456cddbc704ae852366d2c225beaa9
-ok 231, failed 23
+commit c9de8e960828317d7d74e4981f2c319335bff50f
+ok 231, failed 28
 
 failed geocode-glib 3.26.4-1 failed at: packages for building
+failed glfw 3.5.1-2 failed at: check of the recipe
 failed gobject-introspection 1.86.0-2 failed at: check of the recipe
 failed gtksourceview5 5.22.1-1 failed at: check of the recipe
 failed json-glib 1.10.8-1 failed at: packages for building
@@ -19,11 +20,15 @@ failed libspectre 0.2.12-1 failed at: check of the recipe
 failed libspelling 0.4.11-1 failed at: check of the recipe
 failed libvfn 5.1.0-1 failed at: check of the recipe
 failed libwpe 1.16.3-1 failed at: check of the recipe
+failed libx11 1.8.14-1 failed at: sources
+failed libxaw 1.0.16-1 failed at: check of the recipe
 failed libxaw3d 1.6.6-1 failed at: check of the recipe
-failed libxscrnsaver 1.2.5-1 failed at: check of the recipe
+failed libxpresent 1.0.2-2 failed at: check of the recipe
 failed mm-common 1.0.8-1 failed at: check of the recipe
+failed sdl3 3.4.22-3 failed at: check of the recipe
 failed sfml 2.6.1-3 failed at: check of the recipe
 failed template-glib 3.40.0-1 failed at: packages for building
+failed vulkan-tools 1.4.372-3 failed at: check of the recipe
 ok abseil-cpp 20260817.0-1 
 ok aom 3.15.3-2 
 ok argon2 20190702-1 
@@ -72,7 +77,6 @@ ok fluidsynth 2.6.3-2
 ok freetds 1.5.14-1 
 ok gcem 1.18.0-1 
 ok giflib 6.1.3-1 
-ok glfw 3.5.1-2 
 ok glib-introspection 2.90.3-2 
 ok glm 1.0.3-1 
 ok glpk 5.0-1 
@@ -183,12 +187,13 @@ ok libvorbis 1.3.7-1
 ok libvpl 2.17.0-2 
 ok libvpx 1.17.0-1 
 ok libwebsockets 4.3.5-4 
-ok libxaw 1.0.16-1 
+ok libxext 1.3.7-1 
 ok libxml++ 5.6.1-2 
 ok libxmp 4.7.4-1 
 ok libxpm 3.5.20-1 
-ok libxpresent 1.0.2-2 
+ok libxrender 0.9.13-1 
 ok libxres 1.2.3-1 
+ok libxscrnsaver 1.2.5-1 
 ok libyaml 0.2.7-1 
 ok libyang 3.13.6-1 
 ok libzen 0.4.41-2 
@@ -213,6 +218,7 @@ ok openal-soft 1.25.2-2
 ok opencl-headers 20260512-1 
 ok opencore-amr 0.1.6-1 
 ok openexr 3.4.19-1 
+ok pixman 0.46.4-1 
 ok plog 1.1.11-2 
 ok portaudio 19.7.0-2 
 ok protobuf 31.1-1 
@@ -228,7 +234,6 @@ ok re2 2026.12.08-1
 ok ruby 4.0.10-1 
 ok s2n-tls 1.7.13-1 
 ok sdl2-compat 2.32.76-3 
-ok sdl3 3.4.22-3 
 ok simde 0.8.4-1 
 ok simdjson 5.2.0-1 
 ok soxr 0.1.3-1 
@@ -246,9 +251,9 @@ ok usbmuxd 1.1.1_git20261123-1
 ok userspace-rcu 0.15.3-1 
 ok util-macros 1.20.2-1 
 ok v4l-utils 1.32.0-3 
-ok vulkan-tools 1.4.372-3 
 ok vulkan-utility-libraries 1.4.372-3 
 ok x265 4.3-1 
+ok xtrans 1.6.0-1 
 ok yyjson 0.13.0-1 
 ok zbar 0.23.93-1 
 ok zimg 3.0.6-1 

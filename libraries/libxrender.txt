@@ -1,0 +1,3 @@
+status: ok
+version: 0.9.13-1
+package: libxrender-0.9.13-1-x86_64.emperor.tar.zst, 32847 bytes, 5 files

@@ -1,6 +1,6 @@
-status: ok
+status: failed
 version: 1.4.372-3
-package: vulkan-tools-1.4.372-3-x86_64.emperor.tar.zst, 520995 bytes, 9 files
-program: /usr/bin/vkcube --version gives 1: Usage:
-program: /usr/bin/vkcubepp --version gives 1: Usage:
-program: /usr/bin/vulkaninfo --version gives 1: 
+failed at: check of the recipe
+
+== check of the recipe
+vulkan-tools: there is no recipe vulkan-loader in depends

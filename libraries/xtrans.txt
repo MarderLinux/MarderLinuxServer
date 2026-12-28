@@ -1,0 +1,3 @@
+status: ok
+version: 1.6.0-1
+package: xtrans-1.6.0-1-x86_64.emperor.tar.zst, 44067 bytes, 11 files

@@ -1,3 +1,6 @@
-status: ok
+status: failed
 version: 3.5.1-2
-package: glfw-3.5.1-2-x86_64.emperor.tar.zst, 142859 bytes, 8 files
+failed at: check of the recipe
+
+== check of the recipe
+glfw: there is no recipe libxrandr in depends
