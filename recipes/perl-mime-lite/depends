@@ -1,0 +1,6 @@
+perl
+perl-crypt-sysrandom
+perl-email-date-format
+perl-mailtools
+perl-mime-types
+perl-test-pod-coverage

@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --with-crypto-backend=openssl --with-openssl=/usr --with-sqlite3=/usr --with-objectstore-backend-db
+make -j "$JOBS"
+make DESTDIR="$1" install

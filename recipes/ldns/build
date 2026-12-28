@@ -1,0 +1,3 @@
+./configure $options --with-drill --with-examples --disable-dane-verify
+make -j "$JOBS"
+make DESTDIR="$1" install

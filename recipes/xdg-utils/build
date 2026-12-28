@@ -1,8 +1,0 @@
-# The help texts would need xmlto and lynx
-for script in xdg-desktop-menu xdg-desktop-icon xdg-mime xdg-icon-resource xdg-open xdg-email xdg-screensaver xdg-settings; do
-	printf 'Name\n\n   %s\n\nSynopsis\n\n   See https://portland.freedesktop.org/doc/%s.html\n\nDescription\n' "$script" "$script" > "scripts/$script.txt"
-done
-./configure --prefix=/usr --mandir=/usr/share/man
-make -C scripts scripts
-make -C scripts DESTDIR="$1" install
-rm -rf "$1/usr/share/man"

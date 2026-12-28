@@ -1,0 +1,7 @@
+sed -i 's/ -g users//g' Config.mk.in
+export CFLAGS="$CFLAGS -std=gnu17 -fcommon"
+./configure --prefix=/usr --bindir=/usr/bin --datadir=/usr/share
+make
+make DESTDIR="$1" install
+rm -f "$1/usr/bin/factor" "$1/usr/bin/primes"
+find "$1" -type f -perm /6000 -exec chmod a-s {} +

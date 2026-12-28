@@ -1,8 +1,0 @@
-#!/usr/bin/sh
-# Locks the screen. The keyboard on the screen cannot be above swaylock,
-# so a computer with a touchscreen shows the login window instead
-if marder-keyboard touch 2>/dev/null && busctl --system call org.freedesktop.DisplayManager /org/freedesktop/DisplayManager/Seat0 \
-	org.freedesktop.DisplayManager.Seat SwitchToGreeter >/dev/null 2>&1; then
-	exit 0
-fi
-exec swaylock -f

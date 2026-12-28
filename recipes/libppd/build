@@ -1,4 +1,0 @@
-./configure $options --disable-ghostscript --disable-mutool --disable-acroread --with-pdftops=pdftops --with-pdftops-path=/usr/bin/pdftops \
-	--with-pdftocairo-path=/usr/bin/pdftocairo --with-ippfind-path=/usr/bin/ippfind
-make
-make DESTDIR="$1" install

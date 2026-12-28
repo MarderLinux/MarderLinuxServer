@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/corkscrew-2.0-from-debian-readme.patch"
+patch -Np1 -i "$recipe/corkscrew-2.0-typo.patch"
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

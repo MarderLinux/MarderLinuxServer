@@ -1,0 +1,5 @@
+curl
+gcc-libs
+glibc
+libevent
+spdlog

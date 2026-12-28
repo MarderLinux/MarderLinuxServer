@@ -1,0 +1,8 @@
+bash
+curl
+gdbm
+glibc
+gnutls
+ncurses
+openssl
+readline

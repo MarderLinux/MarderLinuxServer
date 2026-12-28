@@ -1,0 +1,5 @@
+bash
+gcc-libs
+glibc
+gmp
+libffi

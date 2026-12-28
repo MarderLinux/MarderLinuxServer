@@ -1,0 +1,3 @@
+./configure $options --with-runstatedir=/run --with-tctidefaultmodule=device --with-tctidefaultconfig=/dev/tpmrm0 --with-crypto=ossl --with-udevrulesdir=/usr/lib/udev/rules.d --with-sysusersdir=/usr/lib/sysusers.d --with-tmpfilesdir=/usr/lib/tmpfiles.d --disable-doxygen-doc
+make -j "$JOBS"
+make DESTDIR="$1" install

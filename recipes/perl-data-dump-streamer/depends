@@ -1,0 +1,5 @@
+glibc
+perl
+perl-b-utils
+perl-extutils-depends
+perl-module-build

@@ -1,0 +1,33 @@
+mkdir -p .build-setuptools
+tar -xf "$SOURCES/v84.0.0.tar.gz" -C .build-setuptools --strip-components=1
+python3 - <<'PY'
+import pathlib, tomllib
+root = pathlib.Path(".build-setuptools")
+project = tomllib.loads((root / "pyproject.toml").read_text())["project"]
+dist = root / ("setuptools-" + project["version"] + ".dist-info")
+dist.mkdir()
+(dist / "METADATA").write_text("Metadata-Version: 2.1\nName: setuptools\nVersion: " + project["version"] + "\n")
+with (dist / "entry_points.txt").open("w") as f:
+    for group, entries in project["entry-points"].items():
+        f.write("[" + group + "]\n")
+        for name, value in entries.items():
+            f.write(name + " = " + value + "\n")
+        if group == "distutils.commands":
+            f.write("dist_info = setuptools.command.dist_info:dist_info\n")
+        f.write("\n")
+PY
+export PYTHONPATH="$PWD/.build-setuptools${PYTHONPATH:+:$PYTHONPATH}"
+mkdir vendor cargo
+while read -r url; do
+    name=${url##*/}
+    case $name in *.crate) ;; *) continue ;; esac
+    tar -xf "$SOURCES/$name" -C vendor --no-same-owner
+    printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor/${name%.crate}/.cargo-checksum.json"
+done < "$recipe/sources"
+export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true PYO3_PYTHON=/usr/bin/python3 OPENSSL_NO_VENDOR=1
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "%s/vendor"\n' "$PWD" > cargo/config.toml
+cargo build --manifest-path src/rust/Cargo.toml --release --frozen --lib --features pyo3/extension-module
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("platlib"))')
+mkdir -p "$1$site"
+cp -R src/cryptography "$1$site/"
+install -m 755 target/release/libcryptography_rust.so "$1$site/cryptography/hazmat/bindings/_rust.so"

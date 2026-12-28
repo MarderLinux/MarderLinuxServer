@@ -1,0 +1,3 @@
+CFLAGS="$CFLAGS $(pkgconf --cflags libtirpc)" LIBS=$(pkgconf --libs libtirpc) ./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,4 +1,4 @@
-sed -i '/^DOC_DIR/s/-$(RPM_VERSION)//g' makefile
-make -j "$JOBS"
-mkdir -p "$1/usr/bin"
-make PREFIX=/usr INSTALL_DIR="$1/usr/bin" DOC_DIR="$1/usr/share/doc/sloccount" MAN_DIR="$1/usr/share/man" install
+make -j1 CC="gcc $CFLAGS -std=gnu17"
+mkdir -p "$1/usr/bin" "$1/usr/share/man/man1"
+make PREFIX="$1/usr" install_programs
+install -m 644 sloccount.1 "$1/usr/share/man/man1/"

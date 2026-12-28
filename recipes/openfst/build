@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/fix-check.patch"
+./configure $options --disable-bin --disable-dependency-tracking --enable-compact-fsts --enable-compress --enable-const-fsts --enable-far --enable-linear-fsts --enable-lookahead-fsts --enable-mpdt --enable-ngram-fsts --enable-pdt --enable-shared --with-pic
+make -j "$JOBS"
+make DESTDIR="$1" install

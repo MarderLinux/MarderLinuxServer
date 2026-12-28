@@ -1,0 +1,4 @@
+https://github.com/cyrusimap/cyrus-sasl/releases/download/cyrus-sasl-2.1.28/cyrus-sasl-2.1.28.tar.gz
+https://raw.githubusercontent.com/alpinelinux/aports/master/main/cyrus-sasl/sasl2-m4.patch
+https://raw.githubusercontent.com/alpinelinux/aports/master/main/cyrus-sasl/time-h-gcc14.patch
+https://raw.githubusercontent.com/alpinelinux/aports/master/main/cyrus-sasl/gcc15.patch

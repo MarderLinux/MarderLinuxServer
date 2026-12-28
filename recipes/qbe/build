@@ -1,0 +1,3 @@
+patch -Np1 -i "$recipe/e786f06032fefa2e3790d6b1c9e31ed138f475a6.patch"
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

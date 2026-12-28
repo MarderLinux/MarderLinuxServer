@@ -1,0 +1,5 @@
+gcc-libs
+glibc
+libxml2
+lz4
+zstd

@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/httpcore" ]; then
+    cp -R "src/httpcore" "$1$site/"
+else
+    cp -R "httpcore" "$1$site/"
+fi
+mkdir -p "$1$site/httpcore-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: httpcore\nVersion: %s\n' "$version" > "$1$site/httpcore-$version.dist-info/METADATA"
+

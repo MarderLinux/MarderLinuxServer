@@ -1,0 +1,73 @@
+# One compiler for 64 and 32 bit, with POSIX threads, which DXVK needs
+target=x86_64-w64-mingw32
+prefix=/usr/lib/mingw64-toolchain
+top=$PWD
+root=$top/root
+sysroot=$root$prefix
+mkdir binutils gcc
+tar -xf "$SOURCES/binutils-2.47.tar.xz" --no-same-owner -C binutils --strip-components=1
+tar -xf "$SOURCES/gcc-16.2.0.tar.xz" --no-same-owner -C gcc --strip-components=1
+export PATH="$sysroot/bin:$PATH" glibcxx_cv_sys_sdt_h=no
+host=$(sh gcc/config.guess)
+
+# The first two compilers only build the libraries, so they are built quickly
+# step FOLDER SOURCE OPTIONS...
+step() {
+	dir=$top/$1 source=$top/$2; shift 2
+	mkdir -p "$dir"
+	( cd "$dir" && "$source/configure" --build="$host" --docdir=/.skip --infodir=/.skip --mandir=/.skip MAKEINFO=: "$@" &&
+		make -j "$JOBS" MAKEINFO=: && make -j 1 MAKEINFO=: DESTDIR="$root" install )
+}
+gcc_step() {
+	dir=$1; shift
+	step "$dir" gcc --prefix="$prefix" --target="$target" --disable-bootstrap --disable-cet --disable-gcov --disable-gomp \
+		--disable-libquadmath --disable-libsanitizer --disable-libssp --disable-libvtv --disable-shared --disable-werror --disable-nls \
+		--with-gcc-major-version-only --with-system-zlib --without-isl --without-zstd "$@"
+}
+runtime_step() {
+	dir=$1; shift
+	step "$dir" . --prefix="$prefix/$target" --host="$target" --with-sysroot=no --disable-shared "$@"
+}
+
+step build-binutils binutils --prefix="$prefix" --target="$target" --disable-cet --disable-default-execstack --disable-nls \
+	--disable-shared --disable-werror --with-system-zlib --without-debuginfod --without-msgpack --without-xxhash --without-zstd
+mkdir -p "$sysroot/lib/bfd-plugins"
+ln -s "../../libexec/gcc/$target/16/liblto_plugin.so" "$sysroot/lib/bfd-plugins/"
+runtime_step build-headers --without-crt --with-headers --enable-idl --with-default-msvcrt=msvcrt-os
+ln -s "$target" "$sysroot/mingw"
+gcc_step build-gcc1 --enable-languages=c --disable-libatomic --with-sysroot="$sysroot" CFLAGS=-O0 CXXFLAGS=-O0
+mkdir -p build-runtime/mingw-w64-crt/lib32 build-runtime/mingw-w64-crt/lib64
+runtime_step build-runtime --without-headers --with-crt --with-default-msvcrt=msvcrt-os
+gcc_step build-gcc2 --enable-languages=c --disable-libatomic --with-sysroot="$sysroot" CFLAGS=-O0 CXXFLAGS=-O0
+runtime_step build-libraries32 --without-headers --without-crt --with-libraries --libdir="$prefix/$target/lib32" \
+	CC="$target-gcc -m32" RCFLAGS=--target=pe-i386
+runtime_step build-libraries --without-headers --without-crt --with-libraries
+gcc_step build-gcc3 --enable-languages=c,c++ --enable-threads=posix --with-sysroot="$prefix" --with-build-sysroot="$sysroot"
+step build-widl mingw-w64-tools/widl --prefix="$prefix" --target="$target"
+
+# The names for 32 bit call the same programs with the matching option
+cd "$sysroot/bin"
+for tool in "$target"-*; do
+	short=${tool#"$target"-} option=
+	case $short in
+	as) option=--32 ;;
+	cpp|gcc|gcc-16|g++|c++|widl) option=-m32 ;;
+	ld|ld.bfd) option='-m i386pe' ;;
+	windres) option=--target=pe-i386 ;;
+	esac
+	if [ -n "$option" ]; then
+		printf '#!/bin/sh\nexec "%s/bin/%s" %s "$@"\n' "$prefix" "$tool" "$option" > "i686-w64-mingw32-$short"
+		chmod 755 "i686-w64-mingw32-$short"
+	else
+		ln -s "$tool" "i686-w64-mingw32-$short"
+	fi
+done
+cd "$top"
+find "$sysroot/$target" "$sysroot/lib/gcc/$target" -type f -name '*.a' -exec "$target-strip" --strip-unneeded {} +
+find "$sysroot/bin" "$sysroot/libexec" "$sysroot/$target/bin" -type f -exec strip --strip-unneeded {} + 2>/dev/null || true
+find "$sysroot" -type f -name '*.la' -delete
+mkdir -p "$1/usr/lib" "$1/usr/bin"
+mv "$sysroot" "$1/usr/lib/"
+for tool in "$1$prefix"/bin/*-w64-mingw32-*; do ln -s "../lib/mingw64-toolchain/bin/${tool##*/}" "$1/usr/bin/"; done
+printf 'int main() { return 0; }\n' > try.cpp
+PATH=$1$prefix/bin:$PATH "$target-g++" --sysroot="$1$prefix" -static try.cpp -o try.exe

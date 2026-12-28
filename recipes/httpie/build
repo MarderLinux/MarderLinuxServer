@@ -1,0 +1,17 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R httpie "$1$site/"
+mkdir -p "$1$site/httpie-$version.dist-info"
+if [ -f PKG-INFO ]; then
+    cp PKG-INFO "$1$site/httpie-$version.dist-info/METADATA"
+else
+    printf 'Metadata-Version: 2.1\nName: httpie\nVersion: %s\n' "$version" > "$1$site/httpie-$version.dist-info/METADATA"
+fi
+mkdir -p "$1/usr/bin" "$1/usr/share/man/man1"
+for cmd in http https; do
+    printf '#!/usr/bin/python3\nfrom httpie.__main__ import main\nraise SystemExit(main())\n' > "$1/usr/bin/$cmd"
+    chmod 755 "$1/usr/bin/$cmd"
+done
+printf '#!/usr/bin/python3\nfrom httpie.manager.__main__ import main\nraise SystemExit(main())\n' > "$1/usr/bin/httpie"
+chmod 755 "$1/usr/bin/httpie"
+install -m 644 extras/man/*.1 "$1/usr/share/man/man1/"

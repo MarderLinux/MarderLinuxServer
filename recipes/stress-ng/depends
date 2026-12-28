@@ -3,3 +3,4 @@ gcc-libs
 libxcrypt
 zlib
 xz
+acl

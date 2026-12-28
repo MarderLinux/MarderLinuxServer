@@ -1,0 +1,22 @@
+export GOPROXY=off GOTOOLCHAIN=local GOFLAGS="-mod=vendor -trimpath" GOCACHE="$PWD/../go-cache" GOPATH="$PWD/../go-path"
+mkdir binaries
+CGO_ENABLED=1 go build -tags 'seccomp no_btrfs no_devmapper' -o binaries/ ./cmd/containerd ./cmd/ctr ./cmd/containerd-shim-runc-v2
+install -D -m 755 -t "$1/usr/bin" binaries/*
+mkdir -p "$1/usr/lib/systemd/system" "$1/usr/lib/systemd/system-preset"
+echo 'disable containerd.service' > "$1/usr/lib/systemd/system-preset/80-containerd.preset"
+cat > "$1/usr/lib/systemd/system/containerd.service" <<'EOF'
+[Unit]
+Description=Container runtime
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/containerd
+Delegate=yes
+KillMode=process
+Restart=on-failure
+LimitNOFILE=infinity
+TasksMax=infinity
+
+[Install]
+WantedBy=multi-user.target
+EOF

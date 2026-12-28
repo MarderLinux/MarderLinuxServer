@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/redis" ]; then
+    cp -R "src/redis" "$1$site/"
+else
+    cp -R "redis" "$1$site/"
+fi
+mkdir -p "$1$site/redis-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: redis\nVersion: %s\n' "$version" > "$1$site/redis-$version.dist-info/METADATA"
+

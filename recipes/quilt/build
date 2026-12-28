@@ -1,0 +1,3 @@
+./configure $options
+make -j "$JOBS"
+make BUILD_ROOT="$1" install

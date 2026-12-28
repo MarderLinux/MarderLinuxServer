@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --with-openssl --with-pcre2 --disable-logo --enable-unicode --enable-eep --enable-ipv6
+make -j "$JOBS"
+make DESTDIR="$1" install

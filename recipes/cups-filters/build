@@ -1,3 +1,0 @@
-./configure $options --disable-ghostscript --disable-mutool --disable-foomatic --enable-driverless --with-ippfind-path=/usr/bin/ippfind --with-shell=/usr/bin/bash
-make
-make DESTDIR="$1" install

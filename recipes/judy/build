@@ -1,0 +1,4 @@
+export CFLAGS="$CFLAGS -fno-strict-aliasing -fno-aggressive-loop-optimizations"
+./configure $options
+make -j 1
+make DESTDIR="$1" install

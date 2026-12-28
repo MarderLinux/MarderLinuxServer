@@ -1,0 +1,4 @@
+patch -Np1 -i "$recipe/default-to-oftc.patch"
+./configure $options --with-ipv6 --with-ipv6 --without-libarchive --without-perl
+make -j "$JOBS"
+make DESTDIR="$1" install

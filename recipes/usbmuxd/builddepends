@@ -1,0 +1,7 @@
+libplist
+libimobiledevice-glue
+libusb
+systemd-libs
+autoconf
+automake
+libtool

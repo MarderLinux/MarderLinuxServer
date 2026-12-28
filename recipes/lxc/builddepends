@@ -1,0 +1,6 @@
+meson
+pkgconf
+linux-headers
+libcap
+libseccomp
+openssl

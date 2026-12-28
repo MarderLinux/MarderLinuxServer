@@ -1,0 +1,3 @@
+make -j "$JOBS" CC=gcc CFLAGS="$CFLAGS -std=gnu17 -I."
+install -D -m 755 bin/masscan "$1/usr/bin/masscan"
+install -D -m 644 doc/masscan.8 "$1/usr/share/man/man8/masscan.8"

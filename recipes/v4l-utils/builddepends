@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+bash
+perl
+libjpeg-turbo
+systemd-libs
