@@ -1,0 +1,6 @@
+make
+autoconf
+automake
+libtool
+libpng
+pkgconf

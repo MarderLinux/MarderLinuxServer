@@ -1,0 +1,3 @@
+./configure --prefix=/usr --enable-shared --disable-static --enable-pic --disable-examples --disable-unit-tests --disable-docs --disable-install-srcs
+make -j "$JOBS"
+make DESTDIR="$1" install

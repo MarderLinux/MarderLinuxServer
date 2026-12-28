@@ -1,0 +1,7 @@
+make
+nasm
+bash
+perl
+diffutils
+coreutils
+linux-headers
