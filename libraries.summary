@@ -1,16 +1,12 @@
-commit 3fb14b58158661fe5dbbd2d0a1372404d7e94993
-ok 227, failed 21
+commit 6f33cc5c3d66726ff03e9c23766f54938f1fea9e
+ok 232, failed 16
 
-failed ffcall 2.5-1 failed at: build
 failed gobject-introspection 1.86.0-2 failed at: check of the recipe
 failed gtksourceview5 5.22.1-1 failed at: check of the recipe
 failed libaudec 0.3.4-1 failed at: check of the recipe
-failed libcmis 0.6.3-1 failed at: build
 failed libdazzle 3.44.0-1 failed at: check of the recipe
 failed libdex 1.2.1-1 failed at: check of the recipe
-failed libftdi1 1.5-2 failed at: test in a clean system
-failed libiio 0.25-2 failed at: build
-failed libixion 0.20.0-1 failed at: build
+failed libixion 0.20.0-2 failed at: build
 failed libopenmpt 0.8.10-1 failed at: check of the recipe
 failed libraqm 0.10.2-1 failed at: check of the recipe
 failed libspectre 0.2.12-1 failed at: check of the recipe
@@ -21,7 +17,6 @@ failed libxaw3d 1.6.6-1 failed at: check of the recipe
 failed libxscrnsaver 1.2.5-1 failed at: check of the recipe
 failed mm-common 1.0.8-1 failed at: check of the recipe
 failed sfml 2.6.1-3 failed at: check of the recipe
-failed sparsehash 2.0.4-1 failed at: build
 ok abseil-cpp 20260817.0-1 
 ok aom 3.15.3-2 
 ok argon2 20190702-1 
@@ -62,6 +57,7 @@ ok efivar 39-3
 ok eigen 5.0.1-3 
 ok faad2 2.11.2-1 
 ok fann 2.2.0-1 
+ok ffcall 2.5-2 
 ok fftw 3.3.11-3 
 ok flac 1.5.0-1 
 ok flatbuffers 25.12.19-1 
@@ -96,6 +92,7 @@ ok libbsd 0.12.2-1
 ok libcaca 0.99.beta20-3 
 ok libcdio 2.3.0-1 
 ok libcdio-paranoia 10.2.2.0.2_git20260227-1 
+ok libcmis 0.6.3-2 
 ok libcue 2.3.0-2 
 ok libdatachannel 0.24.8-2 
 ok libdatrie 0.2.14-1 
@@ -112,6 +109,7 @@ ok libedit 20260512.3.1-2
 ok libepubgen 0.1.1-2 
 ok libetonyek 0.1.12-3 
 ok libev 4.33-2 
+ok libftdi1 1.5-3 
 ok libgcab 1.6-3 
 ok libgit2 1.9.8-1 
 ok libgme 0.6.5-1 
@@ -121,6 +119,7 @@ ok libgusb 0.4.9-5
 ok libharu 2.4.6-1 
 ok libheif 1.23.7-2 
 ok libhx 5.4-1 
+ok libiio 0.25-3 
 ok libimobiledevice 1.4.0-1 
 ok libimobiledevice-glue 1.3.2-1 
 ok libjaylink 0.5.0-1 
@@ -227,6 +226,7 @@ ok sdl3 3.4.22-3
 ok simde 0.8.4-1 
 ok simdjson 5.2.0-1 
 ok soxr 0.1.3-1 
+ok sparsehash 2.0.4-2 
 ok spdlog 1.17.0-2 
 ok speex 1.2.1-1 
 ok speexdsp 1.2.1-1 
