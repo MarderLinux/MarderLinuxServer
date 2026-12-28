@@ -1,0 +1,3 @@
+status: ok
+version: 0.14.5-1
+package: spice-protocol-0.14.5-1-x86_64.emperor.tar.zst, 20698 bytes, 15 files

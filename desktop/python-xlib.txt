@@ -1,0 +1,3 @@
+status: ok
+version: 0.33-1
+package: python-xlib-0.33-1-any.emperor.tar.zst, 137875 bytes, 69 files

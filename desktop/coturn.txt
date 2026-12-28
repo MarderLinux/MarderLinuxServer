@@ -1,0 +1,10 @@
+status: ok
+version: 4.19.2-1
+package: coturn-4.19.2-1-x86_64.emperor.tar.zst, 407335 bytes, 43 files
+program: /usr/bin/turnadmin --version gives 255: /usr/bin/turnadmin: unrecognized option '--version'
+program: /usr/bin/turnserver --version gives 0: 4.19.2
+program: /usr/bin/turnutils_natdiscovery --version gives 1: /usr/bin/turnutils_natdiscovery: invalid option -- '-'
+program: /usr/bin/turnutils_oauth --version gives 1: /usr/bin/turnutils_oauth: unrecognized option '--version'
+program: /usr/bin/turnutils_peer --version gives 1: /usr/bin/turnutils_peer: invalid option -- '-'
+program: /usr/bin/turnutils_stunclient --version gives 1: /usr/bin/turnutils_stunclient: invalid option -- '-'
+program: /usr/bin/turnutils_uclient --version gives 1: /usr/bin/turnutils_uclient: unrecognized option '--version'

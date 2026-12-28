@@ -1,0 +1,6 @@
+status: failed
+version: 1.1.20-1
+failed at: check of the recipe
+
+== check of the recipe
+solaar: there is no recipe gtk3 in depends
