@@ -1,5 +1,5 @@
-commit 56f94d56a286e3c88b21366b8c7a74ffe093aac1
-ok 241, failed 29
+commit 82d1a1d501983a4becd37e9a771774cc0e6251e2
+ok 242, failed 28
 
 failed geocode-glib 3.26.4-1 failed at: packages for building
 failed glfw 3.5.1-2 failed at: check of the recipe
@@ -11,7 +11,6 @@ failed jsonrpc-glib 3.44.2-1 failed at: packages for building
 failed libaudec 0.3.4-1 failed at: check of the recipe
 failed libdazzle 3.44.0-1 failed at: check of the recipe
 failed libdex 1.2.1-1 failed at: check of the recipe
-failed libfreefare 0.4.0-2 failed at: build
 failed libgusb 0.4.9-5 failed at: packages for building
 failed libixion 0.20.0-2 failed at: build
 failed libjcat 0.2.3-5 failed at: check of the recipe
@@ -124,6 +123,7 @@ ok libedit 20260512.3.1-2
 ok libepubgen 0.1.1-2 
 ok libetonyek 0.1.12-3 
 ok libev 4.33-2 
+ok libfreefare 0.4.0-3 
 ok libftdi1 1.5-3 
 ok libgcab 1.6-3 
 ok libgit2 1.9.8-1 

@@ -1,124 +1,15 @@
-status: failed
-version: 0.4.0-2
-failed at: build
-
-checking for uint16_t... yes
-checking for uint32_t... yes
-checking for size_t... yes
-checking for ssize_t... yes
-checking whether malloc (0) returns nonnull... yes
-checking whether realloc (0, 0) returns nonnull... yes
-checking for sys/types.h... (cached) yes
-checking for memset... yes
-checking for letoh32... no
-checking for htole32... no
-checking for pow... no
-checking for strdup... yes
-checking for strerror... yes
-checking for endian.h... yes
-checking for sys/endian.h... no
-checking for CoreFoundation/CoreFoundation.h... no
-checking for byteswap.h... yes
-checking for DES_ecb_encrypt in -lcrypto... yes
-checking for openssl/aes.h... yes
-checking for openssl/des.h... yes
-checking for openssl/rand.h... yes
-checking for pkg-config... /usr/bin/pkg-config
-checking pkg-config is at least version 0.9.0... yes
-checking for libnfc >= 1.7.0... yes
-checking that generated files are newer than configure... done
-configure: creating ./config.status
-config.status: creating Makefile
-config.status: creating contrib/Makefile
-config.status: creating contrib/libutil/Makefile
-config.status: creating examples/Makefile
-config.status: creating libfreefare/Makefile
-config.status: creating libfreefare.pc
-config.status: creating test/Makefile
-config.status: creating test/common/Makefile
-config.status: creating config.h
-config.status: executing libtool commands
-config.status: executing depfiles commands
-make  all-recursive
-make[1]: Entering directory '/build/work/libfreefare/build'
-Making all in contrib
-make[2]: Entering directory '/build/work/libfreefare/build/contrib'
-Making all in libutil
-make[3]: Entering directory '/build/work/libfreefare/build/contrib/libutil'
-make[3]: Nothing to be done for 'all'.
-make[3]: Leaving directory '/build/work/libfreefare/build/contrib/libutil'
-make[3]: Entering directory '/build/work/libfreefare/build/contrib'
-make[3]: Nothing to be done for 'all-am'.
-make[3]: Leaving directory '/build/work/libfreefare/build/contrib'
-make[2]: Leaving directory '/build/work/libfreefare/build/contrib'
-Making all in libfreefare
-make[2]: Entering directory '/build/work/libfreefare/build/libfreefare'
-  CC       freefare.lo
-  CC       mifare_classic.lo
-  CC       mifare_ultralight.lo
-  CC       mifare_desfire.lo
-  CC       mifare_desfire_aid.lo
-  CC       mifare_desfire_crypto.lo
-  CC       mifare_desfire_error.lo
-  CC       mifare_desfire_key.lo
-  CC       mad.lo
-  CC       mifare_application.lo
-  CC       tlv.lo
-  CCLD     libfreefare.la
-make[2]: Leaving directory '/build/work/libfreefare/build/libfreefare'
-Making all in test
-make[2]: Entering directory '/build/work/libfreefare/build/test'
-Making all in common
-make[3]: Entering directory '/build/work/libfreefare/build/test/common'
-make[3]: Nothing to be done for 'all'.
-make[3]: Leaving directory '/build/work/libfreefare/build/test/common'
-Making all in .
-make[3]: Entering directory '/build/work/libfreefare/build/test'
-make[3]: Nothing to be done for 'all-am'.
-make[3]: Leaving directory '/build/work/libfreefare/build/test'
-make[2]: Leaving directory '/build/work/libfreefare/build/test'
-Making all in examples
-make[2]: Entering directory '/build/work/libfreefare/build/examples'
-  CC       mifare-classic-format.o
-  CC       mifare-classic-write-ndef.o
-  CC       mifare-classic-read-ndef.o
-  CC       mifare-desfire-access.o
-mifare-classic-read-ndef.c: In function 'main':
-mifare-classic-read-ndef.c:75:18: error: implicit declaration of function 'getopt' [-Wimplicit-function-declaration]
-   75 |     while ((ch = getopt (argc, argv, "hyo:")) != -1) {
-      |                  ^~~~~~
-mifare-classic-format.c: In function 'main':
-mifare-classic-format.c:148:18: error: implicit declaration of function 'getopt' [-Wimplicit-function-declaration]
-  148 |     while ((ch = getopt (argc, argv, "fhy")) != -1) {
-      |                  ^~~~~~
-mifare-classic-read-ndef.c:85:27: error: 'optarg' undeclared (first use in this function)
-   85 |             ndef_output = optarg;
-      |                           ^~~~~~
-mifare-classic-read-ndef.c:85:27: note: each undeclared identifier is reported only once for each function it appears in
-mifare-classic-read-ndef.c:88:17: error: 'optopt' undeclared (first use in this function)
-   88 |             if (optopt == 'o')
-      |                 ^~~~~~
-mifare-classic-format.c:169:17: error: 'optind' undeclared (first use in this function)
-  169 |     if ((argc - optind) > 0)
-      |                 ^~~~~~
-mifare-classic-format.c:169:17: note: each undeclared identifier is reported only once for each function it appears in
-mifare-classic-write-ndef.c: In function 'main':
-mifare-classic-write-ndef.c:145:18: error: implicit declaration of function 'getopt' [-Wimplicit-function-declaration]
-  145 |     while ((ch = getopt (argc, argv, "hyi:")) != -1) {
-      |                  ^~~~~~
-mifare-classic-write-ndef.c:155:26: error: 'optarg' undeclared (first use in this function)
-  155 |             ndef_input = optarg;
-      |                          ^~~~~~
-mifare-classic-write-ndef.c:155:26: note: each undeclared identifier is reported only once for each function it appears in
-mifare-classic-write-ndef.c:158:17: error: 'optopt' undeclared (first use in this function)
-  158 |             if (optopt == 'i')
-      |                 ^~~~~~
-make[2]: *** [Makefile:609: mifare-classic-format.o] Error 1
-make[2]: *** Waiting for unfinished jobs....
-make[2]: *** [Makefile:609: mifare-classic-read-ndef.o] Error 1
-make[2]: *** [Makefile:609: mifare-classic-write-ndef.o] Error 1
-make[2]: Leaving directory '/build/work/libfreefare/build/examples'
-make[1]: *** [Makefile:476: all-recursive] Error 1
-make[1]: Leaving directory '/build/work/libfreefare/build'
-make: *** [Makefile:385: all] Error 2
-emperor-build: libfreefare: build failed
+status: ok
+version: 0.4.0-3
+package: libfreefare-0.4.0-3-x86_64.emperor.tar.zst, 79495 bytes, 27 files
+program: /usr/bin/mifare-classic-format --version gives 1: /usr/bin/mifare-classic-format: invalid option -- '-'
+program: /usr/bin/mifare-classic-read-ndef --version gives 1: /usr/bin/mifare-classic-read-ndef: invalid option -- '-'
+program: /usr/bin/mifare-classic-write-ndef --version gives 1: /usr/bin/mifare-classic-write-ndef: invalid option -- '-'
+program: /usr/bin/mifare-desfire-access --version gives 1: mifare-desfire-access: usage: /usr/bin/mifare-desfire-access
+program: /usr/bin/mifare-desfire-create-ndef --version gives 1: /usr/bin/mifare-desfire-create-ndef: invalid option -- '-'
+program: /usr/bin/mifare-desfire-ev1-configure-ats --version gives 1: /usr/bin/mifare-desfire-ev1-configure-ats: invalid option -- '-'
+program: /usr/bin/mifare-desfire-ev1-configure-default-key --version gives 1: /usr/bin/mifare-desfire-ev1-configure-default-key: invalid option -- '-'
+program: /usr/bin/mifare-desfire-ev1-configure-random-uid --version gives 1: /usr/bin/mifare-desfire-ev1-configure-random-uid: invalid option -- '-'
+program: /usr/bin/mifare-desfire-format --version gives 1: /usr/bin/mifare-desfire-format: invalid option -- '-'
+program: /usr/bin/mifare-desfire-info --version gives 1: mifare-desfire-info: usage: /usr/bin/mifare-desfire-info
+program: /usr/bin/mifare-desfire-read-ndef --version gives 1: /usr/bin/mifare-desfire-read-ndef: invalid option -- '-'
+program: /usr/bin/mifare-desfire-write-ndef --version gives 1: /usr/bin/mifare-desfire-write-ndef: invalid option -- '-'
