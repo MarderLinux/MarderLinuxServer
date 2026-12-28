@@ -1,0 +1,4 @@
+cmake
+ninja
+aws-c-common
+openssl
