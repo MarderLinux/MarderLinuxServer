@@ -1,0 +1,7 @@
+autoconf
+automake
+libtool
+gettext
+pkgconf
+ncurses
+zlib
