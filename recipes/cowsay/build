@@ -1,0 +1,3 @@
+echo "$1/usr" | ./install.sh
+# The script writes the place of the build into the program
+sed -i "s|$1||g" "$1/usr/bin/cowsay"

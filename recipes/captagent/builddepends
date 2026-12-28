@@ -1,0 +1,6 @@
+autoconf
+automake
+bison
+libtool
+openssl
+pkgconf

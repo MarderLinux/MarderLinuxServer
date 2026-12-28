@@ -1,0 +1,3 @@
+mkdir -p "$1/usr/bin" "$1/usr/lib" "$1/usr/share/man/man1" "$1/usr/share/man/man8"
+make CC=gcc -j "$JOBS" PREFIX=/usr
+make CC=gcc PREFIX="$1/usr" prefix="$1/usr" install

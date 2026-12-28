@@ -1,0 +1,3 @@
+./configure --prefix=/usr --with-pmdir=/usr/share/perl5/vendor_perl
+make
+make DESTDIR="$1" install

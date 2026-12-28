@@ -1,4 +1,3 @@
-libffi
-libtasn1
 meson
 ninja
+pkgconf

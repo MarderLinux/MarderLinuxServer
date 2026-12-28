@@ -1,0 +1,3 @@
+./configure $options --enable-shared --disable-gnulib-tests
+make -j "$JOBS"
+make DESTDIR="$1" install

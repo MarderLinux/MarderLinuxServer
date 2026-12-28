@@ -1,0 +1,6 @@
+perl
+perl-extutils-builder
+perl-extutils-builder-compiler
+perl-extutils-config
+perl-extutils-helpers
+perl-extutils-installpaths

@@ -1,0 +1,9 @@
+cd libraries/libapparmor
+./autogen.sh
+./configure --prefix=/usr --libdir=/usr/lib --with-python --without-perl
+make
+tmp=$(mktemp -d)
+make DESTDIR="$tmp" install
+mkdir -p "$1/usr/lib"
+cp -a "$tmp"/usr/lib/python* "$1/usr/lib/"
+rm -rf "$tmp"

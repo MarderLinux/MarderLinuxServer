@@ -3,3 +3,4 @@ hdf5
 zlib
 zstd
 bzip2
+libxml2

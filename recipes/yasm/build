@@ -1,0 +1,4 @@
+export CFLAGS="${CFLAGS:-} -std=gnu17"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

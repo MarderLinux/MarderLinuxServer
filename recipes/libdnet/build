@@ -1,0 +1,5 @@
+./configure $options --without-python CHECK_CFLAGS=-I. CHECK_LIBS=-lc
+# The tests need another library
+sed -i "/^SUBDIRS = /s/ test//" Makefile
+make -j "$JOBS"
+make DESTDIR="$1" install

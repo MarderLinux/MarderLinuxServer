@@ -1,0 +1,6 @@
+boost
+gcc-libs
+glibc
+miniupnpc
+openssl
+zlib

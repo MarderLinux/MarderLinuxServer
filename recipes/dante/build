@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/ifdev.patch"
+patch -Np1 -i "$recipe/gaierrval.patch"
+patch -Np1 -i "$recipe/dante-no-bindresvport.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

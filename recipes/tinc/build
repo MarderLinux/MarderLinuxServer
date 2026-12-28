@@ -1,0 +1,3 @@
+./configure $options --enable-jumbograms --enable-lzo --enable-zlib
+make -j "$JOBS"
+make DESTDIR="$1" install

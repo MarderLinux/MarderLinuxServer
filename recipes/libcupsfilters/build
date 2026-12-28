@@ -1,3 +1,0 @@
-./configure $options --disable-exif --without-jpegxl --disable-ghostscript --disable-mutool --with-ippfind-path=/usr/bin/ippfind
-make
-make DESTDIR="$1" install

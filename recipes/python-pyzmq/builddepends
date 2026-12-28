@@ -1,0 +1,4 @@
+cmake
+python-cython
+zeromq
+pkgconf

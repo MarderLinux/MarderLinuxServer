@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/fprobe-1.1-pidfile-sanity.patch"
+patch -Np1 -i "$recipe/fix-setuser.patch"
+patch -Np1 -i "$recipe/fprobe-nflog.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

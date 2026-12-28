@@ -1,0 +1,4 @@
+expat
+gcc-libs
+glibc
+systemd-libs

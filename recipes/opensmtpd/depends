@@ -1,0 +1,6 @@
+glibc
+libbsd
+libevent
+libxcrypt
+openssl
+zlib

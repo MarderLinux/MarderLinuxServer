@@ -1,0 +1,8 @@
+export PIP_NO_INDEX=1
+python3 _setup.py build_ext --inplace
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("platlib"))')
+mkdir -p "$1$site"
+cp -R bson gridfs pymongo "$1$site/"
+find "$1$site/bson" "$1$site/pymongo" -type f \( -name '*.c' -o -name '*.h' \) -delete
+mkdir -p "$1$site/pymongo-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: pymongo\nVersion: %s\n' "$version" > "$1$site/pymongo-$version.dist-info/METADATA"

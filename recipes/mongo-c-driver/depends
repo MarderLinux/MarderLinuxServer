@@ -1,0 +1,7 @@
+bash
+gcc-libs
+glibc
+openssl
+snappy
+zlib
+zstd

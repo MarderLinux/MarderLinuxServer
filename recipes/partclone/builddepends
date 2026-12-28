@@ -1,0 +1,11 @@
+autoconf
+automake
+libtool
+gettext
+pkgconf
+openssl
+zstd
+zlib
+lz4
+ncurses
+systemd-libs

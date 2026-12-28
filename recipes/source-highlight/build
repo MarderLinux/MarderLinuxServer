@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc11.patch"
+patch -Np1 -i "$recipe/gcc12.patch"
+./configure $options --with-bash-completion=/usr/share/bash-completion/completions
+make -j "$JOBS"
+make DESTDIR="$1" install

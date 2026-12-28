@@ -1,0 +1,4 @@
+meson setup build --prefix=/usr --libdir=lib --libexecdir=lib --sbindir=bin --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload -Dlibusb=false -Dlibudev=true -Dlibsystemd=true -Dpolkit=true -Dsystemdunit=system
+ninja -C build -j "$JOBS"
+DESTDIR="$1" ninja -C build install
+rm -f "$1/usr/bin/pcsc-spy" "$1/usr/share/man/man1/pcsc-spy.1" "$1/usr/share/doc/pcsc-lite/setup_spy.sh"

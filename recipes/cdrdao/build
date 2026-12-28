@@ -1,0 +1,3 @@
+./configure $options --without-gcdmaster --without-lame --with-ogg-support=no --with-mp3-support=no
+make -j "$JOBS"
+make DESTDIR="$1" install

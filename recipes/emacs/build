@@ -1,0 +1,3 @@
+./configure $options --without-x --with-native-compilation=no --without-dbus --without-gsettings --without-sound --without-tree-sitter
+make
+make -j1 DESTDIR="$1" install

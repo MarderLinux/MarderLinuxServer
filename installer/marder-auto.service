@@ -1,0 +1,12 @@
+[Unit]
+Description=Installation without questions, if the stick asks for it
+ConditionPathExists=/usr/share/marder/repository/index
+After=systemd-udev-settle.service getty@tty1.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/marder-auto
+StandardOutput=journal+console
+
+[Install]
+WantedBy=multi-user.target

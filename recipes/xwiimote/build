@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

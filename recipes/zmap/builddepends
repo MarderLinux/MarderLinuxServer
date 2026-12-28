@@ -1,0 +1,6 @@
+byacc
+cmake
+flex
+gengetopt
+ninja
+pkgconf

@@ -1,0 +1,8 @@
+autoreconf -fi
+./configure $options --sbindir=/usr/bin --sysconfdir=/etc --localstatedir=/var --disable-zos-remote --with-libcap-ng=yes --with-apparmor=no --without-python --without-python3
+make
+make DESTDIR="$1" install
+mkdir -p "$1/usr/lib/systemd/system-preset"
+echo 'disable auditd.service' > "$1/usr/lib/systemd/system-preset/80-auditd.preset"
+rm -rf "$1/var" "$1/run" 
+rm -rf "$1/usr/lib/initscripts"

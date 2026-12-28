@@ -1,0 +1,5 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site"
+cp -R jupyterlab_pygments "$1$site/"
+mkdir -p "$1$site/jupyterlab_pygments-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: jupyterlab-pygments\nVersion: %s\n' "$version" > "$1$site/jupyterlab_pygments-$version.dist-info/METADATA"

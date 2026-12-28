@@ -1,0 +1,6 @@
+perl
+perl-class-data-inheritable
+perl-dbi
+perl-dbix-contextualfetch
+perl-test-pod
+perl-test-pod-coverage

@@ -1,0 +1,9 @@
+perl
+perl-exporter-tiny
+perl-import-into
+perl-module-runtime
+perl-test-api
+perl-test-deep
+perl-test-fatal
+perl-test-warnings
+perl-try-tiny

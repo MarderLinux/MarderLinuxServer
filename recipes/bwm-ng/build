@@ -1,0 +1,4 @@
+./autogen.sh
+./configure $options --with-ncurses
+make -j "$JOBS"
+make DESTDIR="$1" install

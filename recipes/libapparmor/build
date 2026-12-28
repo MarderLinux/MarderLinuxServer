@@ -1,0 +1,5 @@
+cd libraries/libapparmor
+./autogen.sh
+./configure --prefix=/usr --libdir=/usr/lib --without-python --without-perl
+make
+make DESTDIR="$1" install

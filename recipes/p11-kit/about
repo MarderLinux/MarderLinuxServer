@@ -1,1 +1,1 @@
-PKCS 11 module management library
+Library for loading and sharing PKCS#11 modules

@@ -1,0 +1,4 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site/python_xlib-$version.dist-info"
+cp -R Xlib "$1$site/"
+printf 'Metadata-Version: 2.1\nName: python-xlib\nVersion: %s\nRequires-Dist: six>=1.10.0\n' "$version" > "$1$site/python_xlib-$version.dist-info/METADATA"

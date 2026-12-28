@@ -1,0 +1,4 @@
+cmake
+llvm
+ninja
+python

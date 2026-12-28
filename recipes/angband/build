@@ -1,0 +1,6 @@
+./configure $options --with-private-dirs --enable-release --disable-x11 --disable-sdl2
+make
+make DESTDIR="$1" install
+mkdir -p "$1/usr/bin"
+mv "$1/usr/games/angband" "$1/usr/bin/"
+rmdir "$1/usr/games"

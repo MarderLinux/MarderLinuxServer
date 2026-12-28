@@ -1,0 +1,10 @@
+python-cython
+python-setuptools
+python-setuptools-scm
+python-packaging
+pkgconf
+openssl
+lz4
+zstd
+xxhash
+acl

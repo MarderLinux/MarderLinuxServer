@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/httpx" ]; then
+    cp -R "src/httpx" "$1$site/"
+else
+    cp -R "httpx" "$1$site/"
+fi
+mkdir -p "$1$site/httpx-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: httpx\nVersion: %s\n' "$version" > "$1$site/httpx-$version.dist-info/METADATA"
+

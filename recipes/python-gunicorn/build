@@ -1,0 +1,16 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/gunicorn" ]; then
+    cp -R "src/gunicorn" "$1$site/"
+else
+    cp -R "gunicorn" "$1$site/"
+fi
+mkdir -p "$1$site/gunicorn-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: gunicorn\nVersion: %s\n' "$version" > "$1$site/gunicorn-$version.dist-info/METADATA"
+cat > "$1/usr/bin/gunicorn" <<'EOF'
+#!/usr/bin/python3
+from gunicorn.app.wsgiapp import run
+run()
+EOF
+chmod 755 "$1/usr/bin/gunicorn"
+

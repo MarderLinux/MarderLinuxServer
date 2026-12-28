@@ -1,0 +1,10 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+if [ -d "src/sniffio" ]; then
+    cp -R "src/sniffio" "$1$site/"
+else
+    cp -R "sniffio" "$1$site/"
+fi
+mkdir -p "$1$site/sniffio-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: sniffio\nVersion: %s\n' "$version" > "$1$site/sniffio-$version.dist-info/METADATA"
+

@@ -1,3 +1,0 @@
-./configure $options --without-python3 --without-gtk-doc --without-tools
-make
-make DESTDIR="$1" install

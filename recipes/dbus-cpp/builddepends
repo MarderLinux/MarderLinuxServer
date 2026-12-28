@@ -1,0 +1,4 @@
+cmake
+cmake-extras
+ninja
+pkgconf

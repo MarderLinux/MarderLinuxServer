@@ -1,0 +1,3 @@
+./configure $options --enable-tempstore=yes --enable-fts5
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,3 +1,4 @@
-meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload
+meson setup build --prefix=/usr --sbindir=bin --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var \
+	--buildtype=release --wrap-mode=nodownload -Db_lto=true -Dbackend_max_links=4 -Dlibffi=enabled -Dtrust_module=enabled -Dtrust_paths=/etc/ssl/certs/ca-certificates.crt
 ninja -C build -j "$JOBS"
 DESTDIR="$1" ninja -C build install

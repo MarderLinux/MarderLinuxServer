@@ -1,4 +1,0 @@
-mkdir -p "$1/usr/share/sounds/freedesktop"
-sed 's/^_//' index.theme.in > "$1/usr/share/sounds/freedesktop/index.theme"
-cp -R stereo "$1/usr/share/sounds/freedesktop/"
-rm -f "$1"/usr/share/sounds/freedesktop/stereo/Makefile*

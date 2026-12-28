@@ -1,5 +1,0 @@
-cmake
-llvm
-ninja
-python
-spirv-llvm-translator

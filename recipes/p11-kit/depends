@@ -1,4 +1,4 @@
-gcc-libs
+bash
 glibc
 libffi
 libtasn1

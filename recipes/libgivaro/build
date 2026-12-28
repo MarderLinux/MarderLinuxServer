@@ -1,0 +1,5 @@
+patch -Np1 -i "$recipe/gcc13.patch"
+patch -Np1 -i "$recipe/gcc14.patch"
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install

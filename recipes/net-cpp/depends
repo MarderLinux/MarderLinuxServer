@@ -1,0 +1,7 @@
+boost
+curl
+gcc-libs
+glibc
+jsoncpp
+process-cpp
+properties-cpp

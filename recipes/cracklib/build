@@ -1,0 +1,6 @@
+./configure $options --without-python --with-default-dict=/usr/share/cracklib/pw_dict
+make -j "$JOBS"
+make DESTDIR="$1" install
+mkdir -p "$1/usr/share/cracklib"
+LD_LIBRARY_PATH=$1/usr/lib sh "$1/usr/bin/cracklib-format" dicts/cracklib-small | LD_LIBRARY_PATH=$1/usr/lib "$1/usr/bin/cracklib-packer" "$1/usr/share/cracklib/pw_dict"
+[ -s "$1/usr/share/cracklib/pw_dict.pwd" ]
