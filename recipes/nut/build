@@ -1,0 +1,8 @@
+./configure $options --with-user=nut --with-group=nut --with-statepath=/var/lib/nut --with-drvpath=/usr/lib/nut --with-pidpath=/run/nut --with-altpidpath=/run/nut --without-doc --without-cgi --without-snmp --without-neon --without-avahi --without-ipmi
+make
+make DESTDIR="$1" install
+rm -rf "$1/var" "$1/run"
+install -Dm644 "$recipe/sysusers" "$1/usr/lib/sysusers.d/nut.conf"
+install -Dm644 "$recipe/tmpfiles" "$1/usr/lib/tmpfiles.d/nut.conf"
+install -Dm644 "$recipe/service" "$1/usr/lib/systemd/system/nut-server.service"
+install -Dm644 "$recipe/preset" "$1/usr/lib/systemd/system-preset/80-nut-server.preset"
