@@ -3,3 +3,5 @@ ninja
 boost
 gmp
 mpfr
+
+readline

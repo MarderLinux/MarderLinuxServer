@@ -3,3 +3,5 @@ gcc-libs
 boost
 gmp
 mpfr
+
+readline
