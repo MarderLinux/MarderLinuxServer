@@ -1,0 +1,4 @@
+cmake -S . -B build -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DUSE_PCRE=OFF -DCOOKIEDIR=/usr/share/fortune
+cmake --build build
+DESTDIR="$1" cmake --install build
+if [ -d "$1/usr/games" ]; then mkdir -p "$1/usr/bin"; mv "$1/usr/games/"* "$1/usr/bin/"; rmdir "$1/usr/games"; fi

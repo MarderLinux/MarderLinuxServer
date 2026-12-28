@@ -1,0 +1,2 @@
+make manual sharedlib
+make DESTDIR="$1" PREFIX=/usr LIB_DIR=/usr/lib install
