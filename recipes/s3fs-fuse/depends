@@ -1,0 +1,6 @@
+glibc
+gcc-libs
+fuse3
+curl
+libxml2
+openssl
