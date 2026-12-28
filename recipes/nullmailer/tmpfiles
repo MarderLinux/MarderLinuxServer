@@ -1,0 +1,5 @@
+d /var/spool/nullmailer 0750 nullmail nullmail -
+d /var/spool/nullmailer/queue 0770 nullmail nullmail -
+d /var/spool/nullmailer/failed 0700 nullmail nullmail -
+d /var/spool/nullmailer/tmp 0770 nullmail nullmail -
+p /var/spool/nullmailer/trigger 0600 nullmail nullmail -
