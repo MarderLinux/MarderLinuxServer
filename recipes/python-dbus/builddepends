@@ -1,0 +1,11 @@
+dbus
+glib
+meson
+ninja
+patchelf
+pkgconf
+python
+python-meson-python
+python-pip
+python-setuptools
+python-wheel
