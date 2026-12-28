@@ -1,0 +1,124 @@
+status: failed
+version: 1.30.15-1
+failed at: test in a clean system
+
+-- Performing Test HAVE_LLD_LINKER_SUPPORT - Failed
+-- Found Python3: /usr/bin/python3.14 (found version "3.14.11") found components: Interpreter
+-- Using bundled libbson
+-- Looking for snprintf
+-- Looking for snprintf - found
+-- Performing Test BSON_HAVE_TIMESPEC
+-- Performing Test BSON_HAVE_TIMESPEC - Success
+-- Looking for gmtime_r
+-- Looking for gmtime_r - found
+-- Looking for rand_r
+-- Looking for rand_r - found
+-- Looking for strings.h
+-- Looking for strings.h - found
+-- Looking for strlcpy
+-- Looking for strlcpy - found
+-- Looking for stdbool.h
+-- Looking for stdbool.h - found
+-- Looking for clock_gettime
+-- Looking for clock_gettime - found
+-- Looking for strnlen
+-- Looking for strnlen - found
+-- Looking for aligned_alloc
+-- Looking for aligned_alloc - not found
+-- Build files generated for:
+-- 	build system: Unix Makefiles
+-- 
+-- Configuring done (1.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/libbson/build/build
+[  9%] Building C object src/libbson/CMakeFiles/bson_shared.dir/__/common/src/common-atomic.c.o
+[  9%] Building C object src/libbson/CMakeFiles/bson_shared.dir/__/common/src/common-json.c.o
+[  9%] Building C object src/libbson/CMakeFiles/bson_shared.dir/__/common/src/common-b64.c.o
+[ 12%] Building C object src/libbson/CMakeFiles/bson_shared.dir/__/common/src/common-md5.c.o
+[ 16%] Building C object src/libbson/CMakeFiles/bson_shared.dir/__/common/src/common-oid.c.o
+[ 19%] Building C object src/libbson/CMakeFiles/bson_shared.dir/__/common/src/common-string.c.o
+[ 22%] Building C object src/libbson/CMakeFiles/bson_shared.dir/__/common/src/common-thread.c.o
+[ 25%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bcon.c.o
+[ 29%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-atomic.c.o
+[ 32%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-clock.c.o
+[ 35%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-context.c.o
+[ 38%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-decimal128.c.o
+[ 41%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-error.c.o
+[ 45%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-iso8601.c.o
+[ 48%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-iter.c.o
+[ 51%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-json.c.o
+[ 54%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-keys.c.o
+[ 58%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-md5.c.o
+[ 61%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-memory.c.o
+[ 64%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-oid.c.o
+[ 67%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-reader.c.o
+[ 70%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-string.c.o
+[ 74%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-timegm.c.o
+[ 77%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-utf8.c.o
+[ 80%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-value.c.o
+[ 83%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-version-functions.c.o
+[ 87%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson-writer.c.o
+[ 90%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/bson.c.o
+[ 93%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/bson/validate.c.o
+[ 96%] Building C object src/libbson/CMakeFiles/bson_shared.dir/src/jsonsl/jsonsl.c.o
+[100%] Linking C shared library libbson-1.0.so
+[100%] Built target bson_shared
+-- Install configuration: "Release"
+-- Installing: /build/work/libbson/stage/usr/lib/libbson-1.0.so.0.0.0
+-- Installing: /build/work/libbson/stage/usr/lib/libbson-1.0.so.0
+-- Installing: /build/work/libbson/stage/usr/lib/libbson-1.0.so
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/bson-1.0/bson_shared-targets.cmake
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/bson-1.0/bson_shared-targets-release.cmake
+-- Generating pkg-config file: libbson-1.0.pc
+-- Installing: /build/work/libbson/stage/usr/lib/pkgconfig/libbson-1.0.pc
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-keys.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-prelude.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-md5.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-error.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-types.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-macros.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-cmp.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-endian.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-value.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-clock.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-writer.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-iter.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-utf8.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-compat.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-atomic.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-version-functions.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-decimal128.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-oid.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-context.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-reader.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-json.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-string.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bcon.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-memory.h
+-- Up-to-date: /build/work/libbson/stage/usr/include/libbson-1.0/bson
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-config.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson/bson-version.h
+-- Installing: /build/work/libbson/stage/usr/include/libbson-1.0/bson.h
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/bson-1.0/bson-1.0-config.cmake
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/bson-1.0/bson-1.0-config-version.cmake
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/bson-1.0/bson-targets.cmake
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/bson-1.30.15/bsonConfig.cmake
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/bson-1.30.15/bsonConfigVersion.cmake
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/libbson-1.0/libbson-1.0-config.cmake
+-- Installing: /build/work/libbson/stage/usr/lib/cmake/libbson-1.0/libbson-1.0-config-version.cmake
+-- Installing: /build/work/libbson/stage/usr/share/mongo-c-driver/COPYING
+-- Installing: /build/work/libbson/stage/usr/share/mongo-c-driver/NEWS
+-- Installing: /build/work/libbson/stage/usr/share/mongo-c-driver/README.rst
+-- Installing: /build/work/libbson/stage/usr/share/mongo-c-driver/THIRD_PARTY_NOTICES
+-- Generated uninstaller: /build/work/libbson/build/build/uninstall-bson.sh
+-- Installing: /build/work/libbson/stage/usr/share/mongo-c-driver/uninstall-bson.sh
+/build/output/libbson-1.30.15-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libbson 1.30.15-1
+1 packages, 0.0 MB to fetch at most
+Installing libbson 1.30.15-1
+Installed without conflicts.
+missing program: /usr/share/mongo-c-driver/uninstall-bson.sh needs /usr/bin/bash
+Add the packages with these files to depends.

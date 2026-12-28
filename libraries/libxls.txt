@@ -1,0 +1,4 @@
+status: ok
+version: 1.6.3-1
+package: libxls-1.6.3-1-x86_64.emperor.tar.zst, 45451 bytes, 14 files
+program: /usr/bin/xls2csv --version gives 1: Error reading XLS file: Unable to open file

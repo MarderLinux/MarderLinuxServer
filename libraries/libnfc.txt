@@ -1,0 +1,124 @@
+status: failed
+version: 1.8.0-1
+failed at: test in a clean system
+
+ /usr/bin/install -c -m 644 nfc.h nfc-emulation.h nfc-types.h '/build/work/libnfc/stage/usr/include/nfc'
+make[3]: Leaving directory '/build/work/libnfc/build/include/nfc'
+make[2]: Leaving directory '/build/work/libnfc/build/include/nfc'
+make[2]: Entering directory '/build/work/libnfc/build/include'
+make[3]: Entering directory '/build/work/libnfc/build/include'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libnfc/build/include'
+make[2]: Leaving directory '/build/work/libnfc/build/include'
+make[1]: Leaving directory '/build/work/libnfc/build/include'
+Making install in contrib
+make[1]: Entering directory '/build/work/libnfc/build/contrib'
+Making install in devd
+make[2]: Entering directory '/build/work/libnfc/build/contrib/devd'
+make[3]: Entering directory '/build/work/libnfc/build/contrib/devd'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libnfc/build/contrib/devd'
+make[2]: Leaving directory '/build/work/libnfc/build/contrib/devd'
+Making install in libnfc
+make[2]: Entering directory '/build/work/libnfc/build/contrib/libnfc'
+make[3]: Entering directory '/build/work/libnfc/build/contrib/libnfc'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libnfc/build/contrib/libnfc'
+make[2]: Leaving directory '/build/work/libnfc/build/contrib/libnfc'
+Making install in linux
+make[2]: Entering directory '/build/work/libnfc/build/contrib/linux'
+make[3]: Entering directory '/build/work/libnfc/build/contrib/linux'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libnfc/build/contrib/linux'
+make[2]: Leaving directory '/build/work/libnfc/build/contrib/linux'
+Making install in udev
+make[2]: Entering directory '/build/work/libnfc/build/contrib/udev'
+make[3]: Entering directory '/build/work/libnfc/build/contrib/udev'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libnfc/build/contrib/udev'
+make[2]: Leaving directory '/build/work/libnfc/build/contrib/udev'
+Making install in win32
+make[2]: Entering directory '/build/work/libnfc/build/contrib/win32'
+Making install in libnfc
+make[3]: Entering directory '/build/work/libnfc/build/contrib/win32/libnfc'
+Making install in buses
+make[4]: Entering directory '/build/work/libnfc/build/contrib/win32/libnfc/buses'
+make[5]: Entering directory '/build/work/libnfc/build/contrib/win32/libnfc/buses'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/build/work/libnfc/build/contrib/win32/libnfc/buses'
+make[4]: Leaving directory '/build/work/libnfc/build/contrib/win32/libnfc/buses'
+Making install in .
+make[4]: Entering directory '/build/work/libnfc/build/contrib/win32/libnfc'
+make[5]: Entering directory '/build/work/libnfc/build/contrib/win32/libnfc'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/build/work/libnfc/build/contrib/win32/libnfc'
+make[4]: Leaving directory '/build/work/libnfc/build/contrib/win32/libnfc'
+make[3]: Leaving directory '/build/work/libnfc/build/contrib/win32/libnfc'
+Making install in sys
+make[3]: Entering directory '/build/work/libnfc/build/contrib/win32/sys'
+make[4]: Entering directory '/build/work/libnfc/build/contrib/win32/sys'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/libnfc/build/contrib/win32/sys'
+make[3]: Leaving directory '/build/work/libnfc/build/contrib/win32/sys'
+Making install in .
+make[3]: Entering directory '/build/work/libnfc/build/contrib/win32'
+make[4]: Entering directory '/build/work/libnfc/build/contrib/win32'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/libnfc/build/contrib/win32'
+make[3]: Leaving directory '/build/work/libnfc/build/contrib/win32'
+make[2]: Leaving directory '/build/work/libnfc/build/contrib/win32'
+make[2]: Entering directory '/build/work/libnfc/build/contrib'
+make[3]: Entering directory '/build/work/libnfc/build/contrib'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libnfc/build/contrib'
+make[2]: Leaving directory '/build/work/libnfc/build/contrib'
+make[1]: Leaving directory '/build/work/libnfc/build/contrib'
+Making install in cmake
+make[1]: Entering directory '/build/work/libnfc/build/cmake'
+Making install in modules
+make[2]: Entering directory '/build/work/libnfc/build/cmake/modules'
+make[3]: Entering directory '/build/work/libnfc/build/cmake/modules'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libnfc/build/cmake/modules'
+make[2]: Leaving directory '/build/work/libnfc/build/cmake/modules'
+make[2]: Entering directory '/build/work/libnfc/build/cmake'
+make[3]: Entering directory '/build/work/libnfc/build/cmake'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/libnfc/build/cmake'
+make[2]: Leaving directory '/build/work/libnfc/build/cmake'
+make[1]: Leaving directory '/build/work/libnfc/build/cmake'
+Making install in test
+make[1]: Entering directory '/build/work/libnfc/build/test'
+make[2]: Entering directory '/build/work/libnfc/build/test'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/libnfc/build/test'
+make[1]: Leaving directory '/build/work/libnfc/build/test'
+make[1]: Entering directory '/build/work/libnfc/build'
+make[2]: Entering directory '/build/work/libnfc/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/libnfc/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libnfc.pc '/build/work/libnfc/stage/usr/lib/pkgconfig'
+make[2]: Leaving directory '/build/work/libnfc/build'
+make[1]: Leaving directory '/build/work/libnfc/build'
+/build/output/libnfc-1.8.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  libnfc 1.8.0-1
+1 packages, 0.0 MB to fetch at most
+Installing libnfc 1.8.0-1
+Installed without conflicts.
+missing library: /usr/bin/pn53x-tamashell
+/usr/bin/pn53x-tamashell: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
