@@ -1,0 +1,5 @@
+make
+curl
+libxml2
+boost
+cppunit
