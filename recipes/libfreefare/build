@@ -1,3 +1,4 @@
+export CFLAGS="${CFLAGS:--O2} -Wno-deprecated-declarations -include stdlib.h"
 autoreconf -fi
 ./configure $options
 make
