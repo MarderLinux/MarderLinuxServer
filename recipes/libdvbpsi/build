@@ -1,0 +1,4 @@
+patch -p1 < "$SOURCES/fix-includes.patch"
+./configure $options --disable-static
+make -j "$JOBS"
+make DESTDIR="$1" install
