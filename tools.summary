@@ -1,10 +1,9 @@
-commit f846efcdd58ffd213f58ae001d9f4897565d7784
-ok 214, failed 4
+commit b8d2151335ce63a58b2f92b27e892c15b2164e11
+ok 215, failed 3
 
 failed libbsd 0.12.2-1 failed at: packages for building
 failed python-pygments 2.21.1-2 failed at: packages for building
-failed unzip 6.0-3 failed at: test in a clean system
-failed zip 3.0-3 failed at: build
+failed zip 3.0-4 failed at: build
 ok 64tass 1.60.3243-1 
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
@@ -200,6 +199,7 @@ ok units 2.23-2
 ok unpaper 7.0.0-2 
 ok unrar-free 0.8.0-1 
 ok unshield 1.6.2-2 
+ok unzip 6.0-4 
 ok vifm 0.14.5-4 
 ok vnstat 2.13-1 
 ok wdiff 1.2.3-1 
