@@ -1,0 +1,4 @@
+NOCONFIGURE=1 ./autogen.sh
+./configure $options --disable-journal --enable-stdlog --disable-man-pages
+make -j "$JOBS"
+make DESTDIR="$1" install
