@@ -1,0 +1,9 @@
+mkdir -p "$1/usr/bin" "$1/usr/sbin" "$1/usr/lib" "$1/usr/share/man/man1" "$1/usr/share/man/man8"
+patch -Np1 -i "$recipe/statserial-1.patch"
+patch -Np1 -i "$recipe/statserial-c.patch"
+patch -Np1 -i "$recipe/makefile.patch"
+make -j "$JOBS" PREFIX=/usr
+install -Dm755 statserial "$1/usr/bin/statserial"
+install -Dm644 statserial.1 "$1/usr/share/man/man1/statserial.1"
+move() { [ ! -d "$1" ] || { mkdir -p "$2"; cp -a "$1/." "$2/"; rm -r "$1"; }; }
+move "$1/usr/sbin" "$1/usr/bin"
