@@ -1,0 +1,4 @@
+cmake
+gtest
+ninja
+pkgconf
