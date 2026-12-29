@@ -1,0 +1,6 @@
+patch -Np1 -i "$recipe/no-sysctl.patch"
+patch -Np1 -i "$recipe/basename.patch"
+patch -Np1 -i "$recipe/memrchr.patch"
+patch -Np1 -i "$recipe/pthread.patch"
+make -j "$JOBS" PREFIX=/usr
+install -Dm755 src/cpulimit "$1/usr/bin/cpulimit"
