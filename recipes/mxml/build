@@ -1,0 +1,3 @@
+./configure $options
+make -j "$JOBS"
+make DSTROOT="$1" install
