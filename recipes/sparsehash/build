@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options
+make src/sparsehash/internal/sparseconfig.h
+make DESTDIR="$1" install-exec-am install-data-am
